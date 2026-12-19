@@ -1,0 +1,9 @@
+python make.py && node pdf.cjs && pdftoppm -scale-to 535 -png book.pdf qa
+python - <<'PY'
+from PIL import Image
+for j in range(0,17,6):
+ o=Image.new('RGB',(3*390,2*548),'#b8c8c8')
+ for i in range(6):
+  if i+j<17:o.paste(Image.open(f'qa-{i+j+1:02}.png'),(i%3*390,i//3*548))
+ o.save(f'check{j}.png')
+PY

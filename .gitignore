@@ -1,0 +1,32 @@
+# macOS / Editor / Local temporary files
+.DS_Store
+._*
+.obsidian/
+.codex_tmp/
+__pycache__/
+*.pyc
+.vscode/
+
+# Node dependencies
+node_modules/
+
+# Third-party SDK & large tool installers (>100MB or external packages)
+工程文档/0. 电路板调通部分/fbb_ws63/
+工程文档/0. 电路板调通部分/HiSparkStudioTools.zip
+03_硬件资料与开发指南/肌电传感器_Muscle-Sensor-v3/视频教程/
+03_硬件资料与开发指南/肌电传感器_Muscle-Sensor-v3/Windows开发工具/
+
+# Duplicate zip archives (>100MB, uncompressed datasets are tracked)
+05_训练数据与评估/压缩包/
+
+# Large raw bench session JSONs (keep reports and small metadata)
+工程文档/1. 软件部分/SmartMuscle-source/data/bench-600s-filtered-20261119.json
+工程文档/1. 软件部分/SmartMuscle-source/data/bench-nine-axis-600s-20261119.json
+工程文档/1. 软件部分/SmartMuscle-source/data/sessions/
+
+# Temporary serial/build logs
+工程文档/0. 电路板调通部分/verify_*.log
+工程文档/0. 电路板调通部分/flash_*.log
+工程文档/0. 电路板调通部分/collector_serial.log
+工程文档/0. 电路板调通部分/burn_log.txt
+工程文档/0. 电路板调通部分/macos_build_log.txt

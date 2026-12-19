@@ -1,0 +1,172 @@
+{
+  "log": "verify_20261120_025124.log",
+  "blocks": 447,
+  "six": 0,
+  "errors": 0,
+  "seqBreaks": {
+    "emg": 0,
+    "imu": 0,
+    "flex": 0
+  },
+  "diagnostics": {
+    "spiErrors": 0,
+    "imuErrors": 0,
+    "droppedBlocks": 0
+  },
+  "bootLines": 0,
+  "clockBreaks": 0,
+  "maxHostGap": 0.081,
+  "maxBoardGap": 0.08,
+  "emg": {
+    "n": 17880,
+    "min_uV": -20538.428,
+    "max_uV": 11611.988,
+    "nearRail": 0
+  },
+  "imu": {
+    "n": 3576,
+    "acc": [
+      -0.819,
+      -0.45,
+      9.728
+    ],
+    "gyro_deg_s": [
+      -1.153,
+      0.542,
+      0.198
+    ],
+    "mag": [
+      -47.25,
+      13.65,
+      23.7
+    ],
+    "medAccNorm": 9.842,
+    "gyroP95": 41.272,
+    "gyroPeak": 122.615,
+    "magNorm": 56.673
+  },
+  "phases": {
+    "flat": {
+      "n": 448,
+      "acc": [
+        -0.848,
+        -0.278,
+        9.764
+      ],
+      "gyro_deg_s": [
+        -1.267,
+        0.534,
+        0.206
+      ],
+      "mag": [
+        -49.5,
+        14.4,
+        22.8
+      ],
+      "medAccNorm": 9.804,
+      "gyroP95": 2.155,
+      "gyroPeak": 2.566,
+      "magNorm": 56.284
+    },
+    "out": {
+      "n": 968,
+      "acc": [
+        -0.836,
+        -0.292,
+        9.773
+      ],
+      "gyro_deg_s": [
+        -1.443,
+        0.519,
+        0.229
+      ],
+      "mag": [
+        -49.5,
+        14.1,
+        22.95
+      ],
+      "medAccNorm": 9.824,
+      "gyroP95": 56.507,
+      "gyroPeak": 122.13,
+      "magNorm": 56.402
+    },
+    "tilted": {
+      "n": 448,
+      "acc": [
+        -0.309,
+        -9.857,
+        -0.852
+      ],
+      "gyro_deg_s": [
+        -1.16,
+        0.511,
+        0.099
+      ],
+      "mag": [
+        -41.4,
+        -31.05,
+        35.25
+      ],
+      "medAccNorm": 9.899,
+      "gyroP95": 34.627,
+      "gyroPeak": 68.931,
+      "magNorm": 62.524
+    },
+    "back": {
+      "n": 816,
+      "acc": [
+        -0.342,
+        -9.754,
+        0.251
+      ],
+      "gyro_deg_s": [
+        4.473,
+        0.71,
+        -0.115
+      ],
+      "mag": [
+        -43.95,
+        -28.05,
+        34.05
+      ],
+      "medAccNorm": 9.896,
+      "gyroP95": 38.803,
+      "gyroPeak": 80.889,
+      "magNorm": 62.399
+    },
+    "restored": {
+      "n": 456,
+      "acc": [
+        -0.955,
+        -0.417,
+        9.771
+      ],
+      "gyro_deg_s": [
+        -1.122,
+        0.573,
+        0.214
+      ],
+      "mag": [
+        -47.55,
+        15.45,
+        22.65
+      ],
+      "medAccNorm": 9.826,
+      "gyroP95": 2.024,
+      "gyroPeak": 2.456,
+      "magNorm": 54.768
+    }
+  },
+  "relativeToFlat": {
+    "tilted": {
+      "gravityAngleDeg": 93.144,
+      "magAngleDeg": 47.028,
+      "magDifference_uT": 47.815
+    },
+    "restored": {
+      "gravityAngleDeg": 1.019,
+      "magAngleDeg": 1.704,
+      "magDifference_uT": 2.22
+    }
+  }
+}

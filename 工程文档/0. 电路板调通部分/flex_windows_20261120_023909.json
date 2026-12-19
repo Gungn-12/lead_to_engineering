@@ -1,0 +1,79 @@
+{
+  "blocks": 1382,
+  "windows": [
+    {
+      "phase": "松弛",
+      "start": 1.5,
+      "end": 5.5,
+      "n": 200,
+      "median": 22733.5,
+      "MAD": 2866.5
+    },
+    {
+      "phase": "拉伸",
+      "start": 21.309,
+      "end": 25.309,
+      "n": 200,
+      "median": 58883.5,
+      "MAD": 12136.0
+    },
+    {
+      "phase": "释放",
+      "start": 38.103,
+      "end": 42.103,
+      "n": 200,
+      "median": 176631.5,
+      "MAD": 31021.5
+    },
+    {
+      "phase": "拉伸",
+      "start": 57.137,
+      "end": 61.137,
+      "n": 200,
+      "median": 143104.0,
+      "MAD": 18013.5
+    },
+    {
+      "phase": "释放",
+      "start": 76.088,
+      "end": 80.088,
+      "n": 200,
+      "median": 480497.0,
+      "MAD": 12853.5
+    },
+    {
+      "phase": "拉伸",
+      "start": 92.655,
+      "end": 96.655,
+      "n": 200,
+      "median": 364806.5,
+      "MAD": 86224.0
+    },
+    {
+      "phase": "释放",
+      "start": 106.007,
+      "end": 110.007,
+      "n": 200,
+      "median": 307740.5,
+      "MAD": 137273.5
+    }
+  ],
+  "cycles": [
+    {
+      "stretch_minus_prior_relaxed": 36150.0,
+      "stretch_minus_released": -117748.0,
+      "released_minus_prior_relaxed": 153898.0
+    },
+    {
+      "stretch_minus_prior_relaxed": -33527.5,
+      "stretch_minus_released": -337393.0,
+      "released_minus_prior_relaxed": 303865.5
+    },
+    {
+      "stretch_minus_prior_relaxed": -115690.5,
+      "stretch_minus_released": 57066.0,
+      "released_minus_prior_relaxed": -172756.5
+    }
+  ],
+  "near_rail": 0
+}

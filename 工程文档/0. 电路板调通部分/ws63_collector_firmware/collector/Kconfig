@@ -1,0 +1,11 @@
+config COLLECTOR_I2C_BAUDRATE
+    int
+    prompt "ICM-20948 I2C baudrate."
+    depends on SAMPLE_SUPPORT_COLLECTOR
+    default 400000
+
+config COLLECTOR_SPI_FREQUENCY_HZ
+    int
+    prompt "ADS1294 SPI clock in Hz."
+    depends on SAMPLE_SUPPORT_COLLECTOR
+    default 1000000

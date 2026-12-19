@@ -1,0 +1,19 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "",
+  "outputDirectory": "public",
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Permissions-Policy", "value": "serial=(self), camera=(self), microphone=()" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" }
+      ]
+    },
+    { "source": "/(.*).wasm", "headers": [{ "key": "Content-Type", "value": "application/wasm" }] },
+    { "source": "/(.*).json.gz", "headers": [{ "key": "Content-Type", "value": "application/gzip" }] }
+  ]
+}

@@ -1,0 +1,9 @@
+section:is(:nth-child(2),:nth-child(3),:nth-child(7),:nth-child(8),:nth-child(9),:nth-child(11)) {font-size:15.5px;line-height:1.57}
+section:is(:nth-child(2),:nth-child(3),:nth-child(7),:nth-child(8),:nth-child(9),:nth-child(11)) .lead {font-size:17px;line-height:1.58;margin-bottom:14px}
+section:is(:nth-child(2),:nth-child(7),:nth-child(8),:nth-child(9)) :is(td,th) {padding:8px 10px;line-height:1.48;font-size:14.5px}
+section:is(:nth-child(2),:nth-child(3),:nth-child(8)) .steps{padding:11px 0}
+section:is(:nth-child(2),:nth-child(7),:nth-child(8),:nth-child(9)) h3{margin-top:16px}
+section:is(:nth-child(2),:nth-child(7),:nth-child(8),:nth-child(9)) .call{padding:12px 17px;margin:14px 0 9px}
+section:is(:nth-child(7),:nth-child(9)) .stats{padding:12px 0;margin:12px 0}
+.tight td{font-size:14.5px;line-height:1.48;padding:7px 10px}
+section:nth-child(8) .band{padding:14px 20px;margin:15px 0}

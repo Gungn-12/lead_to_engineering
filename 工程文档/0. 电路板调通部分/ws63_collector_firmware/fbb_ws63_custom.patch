@@ -1,0 +1,422 @@
+diff --git a/src/application/samples/peripheral/CMakeLists.txt b/src/application/samples/peripheral/CMakeLists.txt
+index 594b2d4..6245117 100755
+--- a/src/application/samples/peripheral/CMakeLists.txt
++++ b/src/application/samples/peripheral/CMakeLists.txt
+@@ -2,6 +2,10 @@
+ # @brief    cmake file
+ # Copyright (c) HiSilicon (Shanghai) Technologies Co., Ltd. 2023-2023. All rights reserved.
+ #===============================================================================
++if(DEFINED CONFIG_SAMPLE_SUPPORT_COLLECTOR)
++    add_subdirectory_if_exist(collector)
++endif()
++
+ if(DEFINED CONFIG_SAMPLE_SUPPORT_AMIC)
+     add_subdirectory_if_exist(amic)
+ endif()
+diff --git a/src/application/samples/peripheral/Kconfig b/src/application/samples/peripheral/Kconfig
+index d74aadc..2c2a009 100755
+--- a/src/application/samples/peripheral/Kconfig
++++ b/src/application/samples/peripheral/Kconfig
+@@ -38,6 +38,22 @@ config ENABLE_ALL_PERIPHERAL_SAMPLE
+     help
+         This option means enable all the sample of peripheral, it is just for build.
+ 
++config SAMPLE_SUPPORT_COLLECTOR
++    bool
++    prompt "Support smart muscle collector."
++    default n
++    depends on ENABLE_PERIPHERAL_SAMPLE
++    select DRIVER_SUPPORT_I2C
++    select DRIVER_SUPPORT_SPI
++    select I2C_SUPPORT_MASTER
++    select SPI_SUPPORT_MASTER
++    help
++        Read ICM-20948 and ADS1294 on the smart muscle collector board.
++
++if SAMPLE_SUPPORT_COLLECTOR
++osource "application/samples/peripheral/collector/Kconfig"
++endif
++
+ config SAMPLE_SUPPORT_ADC
+     bool
+     prompt "Support ADC Sample."
+diff --git a/src/build/config/target_config/ws63/menuconfig/acore/ws63_liteos_app.config b/src/build/config/target_config/ws63/menuconfig/acore/ws63_liteos_app.config
+index 7ad49aa..454adec 100755
+--- a/src/build/config/target_config/ws63/menuconfig/acore/ws63_liteos_app.config
++++ b/src/build/config/target_config/ws63/menuconfig/acore/ws63_liteos_app.config
+@@ -23,7 +23,41 @@
+ #
+ CONFIG_SAMPLE_ENABLE=y
+ # CONFIG_ENABLE_BT_SAMPLE is not set
+-# CONFIG_ENABLE_PERIPHERAL_SAMPLE is not set
++CONFIG_ENABLE_PERIPHERAL_SAMPLE=y
++# CONFIG_ENABLE_ALL_PERIPHERAL_SAMPLE is not set
++CONFIG_SAMPLE_SUPPORT_COLLECTOR=y
++CONFIG_COLLECTOR_I2C_BAUDRATE=400000
++CONFIG_COLLECTOR_SPI_FREQUENCY_HZ=1000000
++# CONFIG_SAMPLE_SUPPORT_ADC is not set
++# CONFIG_SAMPLE_SUPPORT_AMIC is not set
++# CONFIG_SAMPLE_SUPPORT_BLINKY is not set
++# CONFIG_SAMPLE_SUPPORT_HELLOWORLD is not set
++# CONFIG_SAMPLE_SUPPORT_HELLOWORLD_OLED is not set
++# CONFIG_SAMPLE_SUPPORT_BUTTON is not set
++# CONFIG_SAMPLE_SUPPORT_CALENDAR is not set
++# CONFIG_SAMPLE_SUPPORT_CAN is not set
++# CONFIG_SAMPLE_SUPPORT_CLOCKS is not set
++# CONFIG_SAMPLE_SUPPORT_DMA is not set
++# CONFIG_SAMPLE_SUPPORT_EFLASH is not set
++# CONFIG_SAMPLE_SUPPORT_I2C is not set
++# CONFIG_SAMPLE_SUPPORT_I2S is not set
++# CONFIG_SAMPLE_SUPPORT_I2S_DMA is not set
++# CONFIG_SAMPLE_SUPPORT_I2S_DMA_LLI is not set
++# CONFIG_SAMPLE_SUPPORT_KEYSCAN is not set
++# CONFIG_SAMPLE_SUPPORT_PDM is not set
++# CONFIG_SAMPLE_SUPPORT_PINCTRL is not set
++# CONFIG_SAMPLE_SUPPORT_PWM is not set
++# CONFIG_SAMPLE_SUPPORT_QDEC is not set
++# CONFIG_SAMPLE_SUPPORT_RTC is not set
++# CONFIG_SAMPLE_SUPPORT_SFC is not set
++# CONFIG_SAMPLE_SUPPORT_SFC_PERF is not set
++# CONFIG_SAMPLE_SUPPORT_SPI is not set
++# CONFIG_SAMPLE_SUPPORT_SYSTICK is not set
++# CONFIG_SAMPLE_SUPPORT_TASKS is not set
++# CONFIG_SAMPLE_SUPPORT_TCXO is not set
++# CONFIG_SAMPLE_SUPPORT_TIMER is not set
++# CONFIG_SAMPLE_SUPPORT_UART is not set
++# CONFIG_SAMPLE_SUPPORT_WDT is not set
+ # CONFIG_ENABLE_WIFI_SAMPLE is not set
+ # CONFIG_ENABLE_PRODUCTS_SAMPLE is not set
+ # CONFIG_ENABLE_RADAR_SAMPLE is not set
+@@ -45,6 +79,7 @@ CONFIG_SAMPLE_ENABLE=y
+ # CONFIG_LOADERBOOT_SUPPORT_UPLOAD_DATA is not set
+ # CONFIG_LOADERBOOT_SUPPORT_READ_VERSION is not set
+ # CONFIG_LOADERBOOT_SUPPORT_SET_BUADRATE is not set
++# CONFIG_YMODEM_SUPPORT_RECEIVE_BUFFER_ONCE is not set
+ # end of Bootloader
+ 
+ #
+@@ -110,6 +145,7 @@ CONFIG_LOG_UART=1
+ CONFIG_LOG_UART_BAUDRATE=921600
+ CONFIG_AT_UART=0
+ CONFIG_AT_UART_BAUDRATE=115200
++# CONFIG_DIAG_BEAT_HEART_SUPPORT is not set
+ CONFIG_WVT_UART=2
+ CONFIG_WVT_UART_BAUDRATE=115200
+ CONFIG_TESTSUIT_UART=0
+@@ -123,6 +159,8 @@ CONFIG_UART_SUPPORT_PORTTING_IRQ=y
+ CONFIG_PM_SUPPORT_WKUP_UART=1
+ # CONFIG_PM_SUPPORT_POWER_EXCEPTION_DEBUG is not set
+ # CONFIG_PM_SUPPORT_SRV_DECOUPLING is not set
++CONFIG_HIGH_FREQUENCY=y
++# CONFIG_LOW_FREQUENCY is not set
+ # end of Chip Configurations for ws63
+ # end of Chips
+ 
+@@ -255,6 +293,7 @@ CONFIG_I2S_WS_PIN_MODE=36
+ CONFIG_I2S_DO_PIN_MODE=37
+ CONFIG_I2S_DI_PIN_MODE=38
+ # CONFIG_I2S_SUPPORT_QUERY_REGS is not set
++# CONFIG_I2S_SUPPORT_DYNAMIC_SAMPLE_RATE is not set
+ # CONFIG_SIO_USING_V150 is not set
+ CONFIG_SIO_USING_V151=y
+ # end of I2S Configuration
+@@ -275,7 +314,6 @@ CONFIG_DRIVER_SUPPORT_PM=y
+ #
+ # Config pm
+ #
+-CONFIG_PM_SUPPORT_CLOCK_CRG_API=y
+ # end of PM Configuration
+ 
+ CONFIG_DRIVER_SUPPORT_PMP=y
+@@ -360,15 +398,6 @@ CONFIG_DRIVER_SUPPORT_SFC=y
+ #
+ # Config  SFC
+ #
+-# CONFIG_SFC_SUPPORT_DMA is not set
+-# CONFIG_SFC_ALLOW_ERASE_WRITEBACK is not set
+-# CONFIG_SFC_ALREADY_INIT is not set
+-# CONFIG_SFC_SUPPORT_LPM is not set
+-# CONFIG_SFC_SUPPORT_SFC_LOCK is not set
+-# CONFIG_SFC_SUPPORT_DATA_CACHE is not set
+-# CONFIG_SFC_SUPPORT_RWE_INDEPENDENT is not set
+-# CONFIG_SFC_SUPPORT_WRITE_PROTECT is not set
+-# CONFIG_SFC_USE_CUSTOMIZED_DEVICE_INFO is not set
+ # CONFIG_SFC_DEBUG is not set
+ # end of SFC Configuration
+ 
+@@ -381,8 +410,9 @@ CONFIG_DRIVER_SUPPORT_SPI=y
+ #
+ # Config SPI
+ #
+-# CONFIG_SPI_SUPPORT_MASTER is not set
++CONFIG_SPI_SUPPORT_MASTER=y
+ # CONFIG_SPI_SUPPORT_SLAVE is not set
++# CONFIG_SPI_SLAVE_SUPPORT_NOTIFY is not set
+ # CONFIG_SPI_SUPPORT_DMA is not set
+ # CONFIG_SPI_SUPPORT_INTERRUPT is not set
+ # CONFIG_SPI_SUPPORT_CONCURRENCY is not set
+@@ -396,6 +426,8 @@ CONFIG_SPI_RXFTLR=1
+ # CONFIG_SPI_SUPPORT_SINGLE_SPI is not set
+ CONFIG_SPI_NOT_SUPPORT_TEXAS_FORMAT=y
+ # CONFIG_SPI_SUPPORT_QUERY_REGS is not set
++# CONFIG_SPI_SUPPORT_TXRX_TRANS_MODE is not set
++# CONFIG_SPI_SUPPORT_DELAY_FOR_WRITEREAD is not set
+ # CONFIG_SPI_USING_V100 is not set
+ CONFIG_SPI_USING_V151=y
+ # end of SPI Configuration
+@@ -434,12 +466,14 @@ CONFIG_DRIVER_SUPPORT_UART=y
+ # CONFIG_UART_SUPPORT_TX is not set
+ CONFIG_UART_SUPPORT_TX_INT=y
+ CONFIG_UART_SUPPORT_RX=y
++# CONFIG_UART_SUPPORT_RX_THREAD is not set
+ CONFIG_SUPPORT_UART_POLL_TIMEOUT=y
+ # CONFIG_UART_SUPPORT_DMA is not set
+ # CONFIG_UART_SUPPORT_FLOW_CTRL is not set
+ # CONFIG_UART_SUPPORT_LPM is not set
+ CONFIG_UART_FIFO_DEPTH=64
+ # CONFIG_UART_SUPPORT_LPC is not set
++# CONFIG_UART_NOT_SUPPORT_RX_CONDITON_SIZE_OPTIMIZE is not set
+ # CONFIG_UART_SUPPORT_QUERY_REGS is not set
+ CONFIG_UART_DLF_SIZE=6
+ # CONFIG_UART_USING_V120 is not set
+@@ -527,9 +561,11 @@ CONFIG_MIDDLEWARE_SUPPORT_NV=y
+ CONFIG_MIDDLEWARE_NV_SUPPORT_HSO_ACCESS=y
+ CONFIG_PARTITION_FEATURE_SUPPORT=y
+ CONFIG_MIDDLEWARE_SUPPORT_UPG=y
++# CONFIG_MIDDLEWARE_SUPPORT_SLICE_UPG is not set
+ # CONFIG_MIDDLEWARE_SUPPORT_EXCEPT_DISABLE_WDT is not set
+-# CONFIG_MIDDLEWARE_SUPPORT_UPG_COMPRESS is not set
++CONFIG_MIDDLEWARE_SUPPORT_UPG_COMPRESS=y
+ # CONFIG_MIDDLEWARE_SUPPORT_UPG_AB is not set
++CONFIG_MIDDLEWARE_SUPPORT_UPG_COMPRESS_ENCRY=y
+ # CONFIG_MIDDLEWARE_SUPPORT_UPG_SAMPLE_VERIFY is not set
+ CONFIG_MIDDLEWARE_SUPPORT_EXCEPT_REBOOT=y
+ # CONFIG_MIDDLEWARE_SUPPORT_EXCEPT_WAITFOREVER is not set
+@@ -564,16 +600,6 @@ CONFIG_MIDDLEWARE_SUPPORT_PM=y
+ #
+ # Config PM
+ #
+-CONFIG_PM_SLEEP_RECORD_ENABLE=y
+-CONFIG_PM_POWER_GATING_ENABLE=y
+-CONFIG_PM_VETO_TRACK_ENABLE=y
+-CONFIG_PM_LIGHT_SLEEP_THRESHOLD_MS=10
+-CONFIG_PM_DEEP_SLEEP_THRESHOLD_MS=20
+-CONFIG_PM_DEBUG=y
+-CONFIG_PM_FSM_TRACE_NUM=32
+-CONFIG_PM_ENABLE_WAKEUP_INTERRUPT=y
+-# CONFIG_PM_SYS_SUPPORT is not set
+-CONFIG_PM_SYS_SUPPORT_MSGQUEUE=y
+ # end of PM Configuration
+ 
+ CONFIG_MIDDLEWARE_SUPPORT_DFX=y
+@@ -612,6 +638,7 @@ CONFIG_AT_SUPPORT_PLT=y
+ # CONFIG_AT_SUPPORT_ASYNCHRONOUS is not set
+ # CONFIG_AT_SUPPORT_NOTIFY_REPORT is not set
+ CONFIG_AT_SUPPORT_ZDIAG=y
++CONFIG_AT_PRINT_BUFFER_SIZE=384
+ # end of Config AT CFBB
+ # end of Config AT
+ 
+@@ -635,14 +662,7 @@ CONFIG_AT_SUPPORT_ZDIAG=y
+ #
+ # Config bluetooth.
+ #
+-
+-#
+-# host
+-#
+-
+-#
+-# Config bluetooth host.
+-#
++CONFIG_AT_BLE=y
+ 
+ #
+ # AT_BLE
+@@ -651,21 +671,10 @@ CONFIG_AT_SUPPORT_ZDIAG=y
+ #
+ # Config bluetooth host AT BLE.
+ #
+-# CONFIG_AT_BLE_LEVEL_ONE is not set
+-CONFIG_AT_BLE_LEVEL_TWO=y
+-CONFIG_AT_BLE_MODULE_GAP_COMMON=y
+-CONFIG_AT_BLE_MODULE_GAP_SLAVE=y
+-CONFIG_AT_BLE_MODULE_GAP_MASTER=y
+-CONFIG_AT_BLE_MODULE_GATT_CLIENT=y
+-CONFIG_AT_BLE_MODULE_GATT_SERVER=y
+-# CONFIG_AT_BLE_SERVICE_HID_MOUSE is not set
+-# CONFIG_AT_BLE_SERVICE_HID_KEYBOARD is not set
+-# CONFIG_AT_BLE_SERVICE_UUID_SERVER is not set
+-# CONFIG_AT_BLE_SERVICE_UUID_CLIENT is not set
+-CONFIG_AT_BLE_REGISTER_TEST=y
+-# CONFIG_AT_PTS_TEST_SUPPORT is not set
+ # end of AT_BLE
+ 
++CONFIG_AT_GLE=y
++
+ #
+ # AT_GLE
+ #
+@@ -673,16 +682,6 @@ CONFIG_AT_BLE_REGISTER_TEST=y
+ #
+ # Config bluetooth host AT GLE.
+ #
+-# CONFIG_AT_GLE_LEVEL_ONE is not set
+-CONFIG_AT_GLE_LEVEL_TWO=y
+-CONFIG_AT_GLE_MODULE_SSAPC=y
+-CONFIG_AT_GLE_MODULE_SSAPS=y
+-CONFIG_AT_GLE_MODULE_DD=y
+-CONFIG_AT_GLE_MODULE_CM=y
+-# CONFIG_AT_GLE_MODULE_SAMPLE is not set
+-# CONFIG_AT_GLE_MODULE_LOW_LATENCY is not set
+-# CONFIG_AT_GLE_MODULE_DFX_CONFIG is not set
+-CONFIG_AT_GLE_MODULE_TM_SIGNAL=y
+ # end of AT_GLE
+ 
+ #
+@@ -733,6 +732,10 @@ CONFIG_RADAR_SERVICE=y
+ #
+ # Config radar.
+ #
++# CONFIG_RADAR_DBG is not set
++# CONFIG_RADAR_AI is not set
++# CONFIG_RADAR_MFG is not set
++# CONFIG_RADAR_MIPS is not set
+ # end of radar
+ # end of Protocol
+ 
+@@ -743,5 +746,4 @@ CONFIG_RADAR_SERVICE=y
+ #
+ # Config the test.
+ #
+-# CONFIG_TEST_SUPPORT_TESTSUITE is not set
+ # end of Test
+diff --git a/src/build/config/target_config/ws63/script/rom_in_one.sh b/src/build/config/target_config/ws63/script/rom_in_one.sh
+index a69e172..070f0cb 100755
+--- a/src/build/config/target_config/ws63/script/rom_in_one.sh
++++ b/src/build/config/target_config/ws63/script/rom_in_one.sh
+@@ -4,35 +4,36 @@ set -e
+ 
+ root_dir=$1
+ bin_name=$2
+-out_dir=${root_dir}/output/ws63/acore/${bin_name}
+-romboot_bin_dir=${root_dir}/output/ws63/acore/ws63-romboot
+-romboot_bin=${root_dir}/output/ws63/acore/ws63-romboot/romboot.bin
+-create_hex_py=${root_dir}/build/script/utils/create_hex.py
++out_dir="${root_dir}/output/ws63/acore/${bin_name}"
++romboot_bin_dir="${root_dir}/output/ws63/acore/ws63-romboot"
++romboot_bin="${root_dir}/output/ws63/acore/ws63-romboot/romboot.bin"
++create_hex_py="${root_dir}/build/script/utils/create_hex.py"
+ 
+ 
+-if [ ! -f ${romboot_bin} ];then
++if [ ! -f "${romboot_bin}" ]; then
+     echo "[*] romboot not found, codepoint files will not be one!"
+     exit 0
+ fi
+ 
+-pushd ${out_dir}
++old_dir=$(pwd)
++cd "${out_dir}"
+ # Fill romboot bin to 36K
+-dd if=${romboot_bin} of=romboot.36K.bin bs=36K seek=0 count=1 conv=sync
++dd if="${romboot_bin}" of=romboot.36K.bin bs=36K seek=0 count=1 conv=sync
+ 
+ # All in one rompack file
+ cat romboot.36K.bin ${bin_name}_rom.bin > ${bin_name}_rompack.bin
+-python3 ${create_hex_py} ${bin_name}_rompack.bin ${bin_name}_rompack.hex
++python3 "${create_hex_py}" ${bin_name}_rompack.bin ${bin_name}_rompack.hex
+ 
+ # Split the rompack bin file into three parts: 128k, 128k, 48k
+ dd bs=128k count=1 if=${bin_name}_rompack.bin of=${bin_name}_rompack_part1.128k.bin
+-python3 ${create_hex_py} ${bin_name}_rompack_part1.128k.bin ${bin_name}_rompack_part1.128k.hex
++python3 "${create_hex_py}" ${bin_name}_rompack_part1.128k.bin ${bin_name}_rompack_part1.128k.hex
+ 
+ dd bs=128k count=1 skip=1 if=${bin_name}_rompack.bin of=${bin_name}_rompack_part2.128k.bin
+-python3 ${create_hex_py} ${bin_name}_rompack_part2.128k.bin ${bin_name}_rompack_part2.128k.hex
++python3 "${create_hex_py}" ${bin_name}_rompack_part2.128k.bin ${bin_name}_rompack_part2.128k.hex
+ 
+ dd bs=128k skip=2 if=${bin_name}_rompack.bin of=${bin_name}_rompack_part3.tmp.bin
+ dd bs=48k count=1 conv=sync if=${bin_name}_rompack_part3.tmp.bin of=${bin_name}_rompack_part3.48k.bin
+ rm -f ${bin_name}_rompack_part3.tmp.bin
+-python3 ${create_hex_py} ${bin_name}_rompack_part3.48k.bin ${bin_name}_rompack_part3.48k.hex
++python3 "${create_hex_py}" ${bin_name}_rompack_part3.48k.bin ${bin_name}_rompack_part3.48k.hex
+ 
+-popd
++cd "${old_dir}"
+diff --git a/src/build/script/utils/elftodu.py b/src/build/script/utils/elftodu.py
+index 0f601fd..fd9c524 100755
+--- a/src/build/script/utils/elftodu.py
++++ b/src/build/script/utils/elftodu.py
+@@ -28,10 +28,11 @@ if __name__ == '__main__':
+     nm = args.nm
+     elf = args.elf
+ 
+-    # build command line and run nm
+-    cmd = nm + ' -l -A -t x -f sysv -S ' + elf
++    # Pass arguments as a list so SDK paths containing spaces or non-ASCII
++    # characters work on macOS/Linux mounts.
++    cmd = [nm, '-l', '-A', '-t', 'x', '-f', 'sysv', '-S', elf]
+     p = subprocess.Popen(
+-        cmd.split(),
++        cmd,
+         stdin=subprocess.PIPE,
+         stdout=subprocess.PIPE)
+     stdout, stderr = p.communicate()
+diff --git a/src/drivers/chips/ws63/porting/liteos/riscv31/tick_timer.c b/src/drivers/chips/ws63/porting/liteos/riscv31/tick_timer.c
+index 9521cc3..529a98d 100755
+--- a/src/drivers/chips/ws63/porting/liteos/riscv31/tick_timer.c
++++ b/src/drivers/chips/ws63/porting/liteos/riscv31/tick_timer.c
+@@ -82,6 +82,7 @@ LITE_OS_SEC_TEXT_INIT void HalClockStart(void)
+ {
+     int32_t ret;
+     uint32_t lock_int_save;
++    osal_printk("[DEBUG-tick] clock start sys=%u\r\n", (unsigned int)OS_SYS_CLOCK);
+ 
+     if ((OS_SYS_CLOCK == 0) ||
+         (LOSCFG_BASE_CORE_TICK_PER_SECOND == 0) ||
+@@ -96,6 +97,7 @@ LITE_OS_SEC_TEXT_INIT void HalClockStart(void)
+     }
+     osal_irq_enable(MACHINE_INT_NUM);
+     machine_timer_init();
++    osal_printk("[DEBUG-tick] timer load=%u irq_ret=%d\r\n", machine_timer_get_load_count(), ret);
+     idle_task_config();
+     LOS_IntRestore(lock_int_save);
+ }
+diff --git a/src/kernel/liteos/liteos_v208.5.0/Huawei_LiteOS/tools/build/config/ws63.config b/src/kernel/liteos/liteos_v208.5.0/Huawei_LiteOS/tools/build/config/ws63.config
+index 35acac7..7bcd626 100755
+--- a/src/kernel/liteos/liteos_v208.5.0/Huawei_LiteOS/tools/build/config/ws63.config
++++ b/src/kernel/liteos/liteos_v208.5.0/Huawei_LiteOS/tools/build/config/ws63.config
+@@ -77,7 +77,7 @@ LOSCFG_BASE_CORE_TIMESLICE_TIMEOUT=2
+ LOSCFG_BASE_CORE_TSK_MONITOR=y
+ # LOSCFG_TASK_STACK_STATIC_ALLOCATION is not set
+ LOSCFG_TASK_STACK_DYNAMIC_ALLOCATION=y
+-LOSCFG_BASE_CORE_TSK_LIMIT=28
++LOSCFG_BASE_CORE_TSK_LIMIT=36
+ LOSCFG_BASE_CORE_TSK_MIN_STACK_SIZE=1024
+ LOSCFG_BASE_CORE_TSK_DEFAULT_STACK_SIZE=2048
+ LOSCFG_BASE_CORE_TSK_SWTMR_STACK_SIZE=2048
+@@ -141,7 +141,7 @@ LOSCFG_MUTEX_WAITMODE_PRIO=y
+ # LOSCFG_MUTEX_WAITMODE_FIFO is not set
+ LOSCFG_BASE_IPC_MUX_LIMIT=60
+ LOSCFG_BASE_IPC_SEM=y
+-LOSCFG_BASE_IPC_SEM_LIMIT=32
++LOSCFG_BASE_IPC_SEM_LIMIT=40
+ # LOSCFG_BASE_IPC_RWSEM is not set
+ # LOSCFG_KERNEL_NX is not set
+ LOSCFG_KERNEL_PRINTF=y
+diff --git a/src/middleware/services/srv_tiot_host/tiot_driver/CMakeLists.txt b/src/middleware/services/srv_tiot_host/tiot_driver/CMakeLists.txt
+index 6958bd1..b4aaeda 100644
+--- a/src/middleware/services/srv_tiot_host/tiot_driver/CMakeLists.txt
++++ b/src/middleware/services/srv_tiot_host/tiot_driver/CMakeLists.txt
+@@ -57,7 +57,9 @@ if(NOT DEFINED TIOT_DEVICE_LIST)
+ endif()
+ 
+ # 初始化CMake全局变量
+-set(TIOT_CFLAGS "SHELL:-include ${TIOT_PORTING_CONFIG_DIR}/tiot_autoconfig.h" CACHE INTERNAL "tiot c flags" FORCE)
++# Keep the forced-include path in one compiler argument. The previous SHELL
++# form split SDK paths containing spaces when building from a macOS mount.
++set(TIOT_CFLAGS "-include${TIOT_PORTING_CONFIG_DIR}/tiot_autoconfig.h" CACHE INTERNAL "tiot c flags" FORCE)
+ # all header and files listed here
+ set(TIOT_HEADER_LIST "" CACHE INTERNAL "tiot header list" FORCE)
+ set(TIOT_SRC_LIST "" CACHE INTERNAL "tiot src list" FORCE)

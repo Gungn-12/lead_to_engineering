@@ -1,0 +1,486 @@
+[
+  {
+    "file": "MyoKi-P26.json.gz",
+    "source": "MyoKi EMG/IMU/FMG v1",
+    "stats": {
+      "emg": {
+        "accepted": 360000,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      },
+      "imu": {
+        "accepted": 18000,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      },
+      "flex": {
+        "accepted": 9000,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      }
+    },
+    "seconds": 179.9995,
+    "windows": 356,
+    "reps": 0,
+    "last_window": {
+      "t0": 177749.5,
+      "t1": 179749,
+      "rms": 33.710362260331515,
+      "mav": 19.92381471405094,
+      "zc": 428,
+      "ssc": 328,
+      "mdf": 97.65625,
+      "mnf": 115.67125874111906
+    },
+    "rpe": 0
+  },
+  {
+    "file": "MyoKi-P27.json.gz",
+    "source": "MyoKi EMG/IMU/FMG v1",
+    "stats": {
+      "emg": {
+        "accepted": 360000,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      },
+      "imu": {
+        "accepted": 18000,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      },
+      "flex": {
+        "accepted": 9000,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      }
+    },
+    "seconds": 179.9995,
+    "windows": 356,
+    "reps": 0,
+    "last_window": {
+      "t0": 177749.5,
+      "t1": 179749,
+      "rms": 11.385406042344075,
+      "mav": 8.764723670626193,
+      "zc": 379,
+      "ssc": 191,
+      "mdf": 70.3125,
+      "mnf": 89.68941886395137
+    },
+    "rpe": 0
+  },
+  {
+    "file": "MyoKi-P28.json.gz",
+    "source": "MyoKi EMG/IMU/FMG v1",
+    "stats": {
+      "emg": {
+        "accepted": 360000,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      },
+      "imu": {
+        "accepted": 18000,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      },
+      "flex": {
+        "accepted": 9000,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      }
+    },
+    "seconds": 179.9995,
+    "windows": 356,
+    "reps": 0,
+    "last_window": {
+      "t0": 177749.5,
+      "t1": 179749,
+      "rms": 16.68436215876503,
+      "mav": 11.29611130978967,
+      "zc": 446,
+      "ssc": 299,
+      "mdf": 78.125,
+      "mnf": 93.63780154532694
+    },
+    "rpe": 0
+  },
+  {
+    "file": "Sub3_DyEl25.json.gz",
+    "source": "SWIFTIES v5 15172815",
+    "stats": {
+      "emg": {
+        "accepted": 76834,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      },
+      "imu": {
+        "accepted": 7814,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      },
+      "flex": {
+        "accepted": 0,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      }
+    },
+    "seconds": 78.13,
+    "windows": 150,
+    "reps": 34,
+    "last_window": {
+      "t0": 74750,
+      "t1": 76749,
+      "rms": 273.58998107580766,
+      "mav": 207.21522826211998,
+      "zc": 269,
+      "ssc": 480,
+      "mdf": 50.78125,
+      "mnf": 59.86777325100477
+    },
+    "rpe": 7
+  },
+  {
+    "file": "Sub3_StEl25.json.gz",
+    "source": "SWIFTIES v5 15172815",
+    "stats": {
+      "emg": {
+        "accepted": 144956,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      },
+      "imu": {
+        "accepted": 14386,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      },
+      "flex": {
+        "accepted": 0,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      }
+    },
+    "seconds": 144.956,
+    "windows": 286,
+    "reps": 0,
+    "last_window": {
+      "t0": 142750,
+      "t1": 144749,
+      "rms": 216.3631485985917,
+      "mav": 157.59140042281405,
+      "zc": 267,
+      "ssc": 487,
+      "mdf": 60.546875,
+      "mnf": 72.0558206289224
+    },
+    "rpe": 11
+  },
+  {
+    "file": "Sub4_DyEl25.json.gz",
+    "source": "SWIFTIES v5 15172815",
+    "stats": {
+      "emg": {
+        "accepted": 105233,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      },
+      "imu": {
+        "accepted": 10599,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      },
+      "flex": {
+        "accepted": 0,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      }
+    },
+    "seconds": 105.98,
+    "windows": 206,
+    "reps": 43,
+    "last_window": {
+      "t0": 102750,
+      "t1": 104749,
+      "rms": 258.7714540802943,
+      "mav": 170.62631615218783,
+      "zc": 332,
+      "ssc": 493,
+      "mdf": 62.5,
+      "mnf": 67.58942006935074
+    },
+    "rpe": 9
+  },
+  {
+    "file": "Sub4_StEl25.json.gz",
+    "source": "SWIFTIES v5 15172815",
+    "stats": {
+      "emg": {
+        "accepted": 151240,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      },
+      "imu": {
+        "accepted": 15227,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      },
+      "flex": {
+        "accepted": 0,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      }
+    },
+    "seconds": 152.26,
+    "windows": 298,
+    "reps": 0,
+    "last_window": {
+      "t0": 148750,
+      "t1": 150749,
+      "rms": 126.73491774051469,
+      "mav": 95.15818309908421,
+      "zc": 262,
+      "ssc": 505,
+      "mdf": 54.6875,
+      "mnf": 64.49642600211226
+    },
+    "rpe": 12
+  },
+  {
+    "file": "Sub5_DyEl25.json.gz",
+    "source": "SWIFTIES v5 15172815",
+    "stats": {
+      "emg": {
+        "accepted": 77307,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      },
+      "imu": {
+        "accepted": 7683,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      },
+      "flex": {
+        "accepted": 0,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      }
+    },
+    "seconds": 77.307,
+    "windows": 151,
+    "reps": 31,
+    "last_window": {
+      "t0": 75250,
+      "t1": 77249,
+      "rms": 808.066407898954,
+      "mav": 542.1856623111039,
+      "zc": 207,
+      "ssc": 349,
+      "mdf": 46.875,
+      "mnf": 51.26173131629444
+    },
+    "rpe": 7
+  },
+  {
+    "file": "Sub5_StEl25.json.gz",
+    "source": "SWIFTIES v5 15172815",
+    "stats": {
+      "emg": {
+        "accepted": 112028,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      },
+      "imu": {
+        "accepted": 11169,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      },
+      "flex": {
+        "accepted": 0,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      }
+    },
+    "seconds": 112.028,
+    "windows": 220,
+    "reps": 0,
+    "last_window": {
+      "t0": 109750,
+      "t1": 111749,
+      "rms": 127.77135365619705,
+      "mav": 92.98500357499742,
+      "zc": 216,
+      "ssc": 464,
+      "mdf": 39.0625,
+      "mnf": 51.669129697894356
+    },
+    "rpe": 9
+  },
+  {
+    "file": "Sub6_DyEl25.json.gz",
+    "source": "SWIFTIES v5 15172815",
+    "stats": {
+      "emg": {
+        "accepted": 155816,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      },
+      "imu": {
+        "accepted": 15149,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      },
+      "flex": {
+        "accepted": 0,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      }
+    },
+    "seconds": 155.816,
+    "windows": 308,
+    "reps": 62,
+    "last_window": {
+      "t0": 153750,
+      "t1": 155749,
+      "rms": 380.8383029044259,
+      "mav": 247.8958595160173,
+      "zc": 311,
+      "ssc": 494,
+      "mdf": 62.5,
+      "mnf": 70.7904629116239
+    },
+    "rpe": 12
+  },
+  {
+    "file": "Sub6_StEl25.json.gz",
+    "source": "SWIFTIES v5 15172815",
+    "stats": {
+      "emg": {
+        "accepted": 154526,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      },
+      "imu": {
+        "accepted": 15328,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      },
+      "flex": {
+        "accepted": 0,
+        "missing": 0,
+        "duplicates": 0,
+        "outOfOrder": 0,
+        "invalid": 0,
+        "gaps": 0
+      }
+    },
+    "seconds": 154.526,
+    "windows": 305,
+    "reps": 0,
+    "last_window": {
+      "t0": 152250,
+      "t1": 154249,
+      "rms": 180.35284327342197,
+      "mav": 136.35024754110586,
+      "zc": 263,
+      "ssc": 532,
+      "mdf": 56.640625,
+      "mnf": 63.92722146560229
+    },
+    "rpe": 12
+  }
+]
