@@ -1,0 +1,70 @@
+{
+  "module": "A15",
+  "final_version": "A15-B6-R1",
+  "note": "All inputs are deterministic synthetic fixtures. Failures below are first-run test/implementation iteration records, not measured performance. Logs are retained; no test was deleted to obtain a pass.",
+  "runs": [
+    {
+      "run": 1,
+      "log": "experiments/A15/logs/pytest_first.log",
+      "junit": "experiments/A15/logs/pytest_first.xml",
+      "result": "44 passed, 6 failed",
+      "failures": [
+        {
+          "test": "tests/unit/A15/test_a09_receipts.py::test_real_a09_ten_right_left_missing_fifth_writes_nine_groups_once_and_replay_does_not_recount",
+          "minimal_input": "left real A09 leaves from starts [10020,12020,14020,16020,20020,22020,24020,26020,28020]; right starts [10000,12000,...,30000]",
+          "first_deviation": "A09 leaf IDs were rep-L1..rep-L9 contiguous because the test helper enumerated input positions after removing #5, while expected labels were rep-L1..4,L6..10. This was a fixture-label defect, not an A15 match shift; the DP pairs found by time were correct.",
+          "resolution": "tests/unit/A15/a15_helpers.py now accepts explicit left/right candidate labels; test passes rep-L1,L2,L3,L4,L6..L10 labels. No matching logic changed for this item."
+        },
+        {
+          "test": "tests/unit/A15/test_delays_required.py::test_component_bounds_and_rss_combiner_are_explicit",
+          "minimal_input": "left onset components sync_ms=3,sampling_ms=4; right onset component sync_ms=0; combine=rss",
+          "first_deviation": "actual uncertainty=7.0, expected 5.0. Initial implementation summed components inside each side before root-sum-square, losing the separate component bounds.",
+          "resolution": "delays.py now expands boundary bounds into individual component half-widths; conservative_sum sums all and rss root-sum-squares all components. Re-run actual=5.0."
+        },
+        {
+          "test": "tests/unit/A15/test_modes_and_config.py::test_overlap_and_match_cost_caps_reject_even_when_onset_lag_is_short",
+          "minimal_input": "left [1000,1100), right [1000,11000), min_overlap_iou=0, max_match_cost=0.5",
+          "first_deviation": "actual matched, expected unpaired. Actual cost for iou=.01 and lag=0 is 0.3*(1-.01)=0.297, which is below 0.5; the test's cap was not restrictive.",
+          "resolution": "Test cap changed to 0.2 so it actually tests max_match_cost rejection; the cost formula and implementation were unchanged."
+        },
+        {
+          "test": "tests/unit/A15/test_stateful_ledger.py::test_t3_wait_is_bounded_then_event_finalizes_unpaired_and_repeat_is_idempotent",
+          "minimal_input": "one right event end 2200, t3_wait_ms=500, watermarks 2700 then finalize_set(None)",
+          "first_deviation": "advance_watermark(None) returned changed=True even when it created no new receipt or mature pending transition (only the finalized_set flag changed). This was an idempotency/change-accounting defect.",
+          "resolution": "state.advance_watermark(None) now returns changed=False if already finalized_set; first transition still changed=True. repeated finalize_set verified changed=False with no new receipt."
+        },
+        {
+          "test": "tests/unit/A15/test_stateful_ledger.py::test_t4_newer_revision_rematches_and_marks_a09_replay_requirement",
+          "minimal_input": "two right events [1000,2200), [3000,4200), one left [1020,2220), then left revision2 [3020,4220)",
+          "first_deviation": "test expected 3 first-run receipts, actual 2: one paired L1-R1 receipt plus one unpaired R2 receipt. The implementation output was correct; test double-counted an unpaired event.",
+          "resolution": "Test expectation corrected to 2 first receipts; T4 renewed pairing and replay note assertions unchanged and pass."
+        },
+        {
+          "test": "tests/unit/A15/test_synergy_required.py::test_common_valid_intersection_clips_activity_before_iou_and_coverage",
+          "minimal_input": "shoulder activity [0,100), arm activity [50,150), common valid [25,125)",
+          "first_deviation": "test expected clipped shoulder (25,75) but it should be (25,100); actual IoU=.5, coverage=(.75,.75), test expected .25. Arithmetic error in the test expectation.",
+          "resolution": "Expected clipped interval and derived coverage/intersection/IoU corrected; implementation unchanged and test passes."
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "log": "experiments/A15/logs/pytest_second.log",
+      "junit": "experiments/A15/logs/pytest_second.xml",
+      "result": "49 passed, 1 failed",
+      "failures": [
+        {
+          "test": "tests/unit/A15/test_a09_receipts.py::test_real_a09_ten_right_left_missing_fifth_writes_nine_groups_once_and_replay_does_not_recount",
+          "first_deviation": "The explicit labels were added to helper but the test call still passed only starts; left became rep-L1..rep-L9, set diff rep-L5/rep-L10.",
+          "resolution": "Pass left_labels/right_labels from the original pure events; run 3 all pass."
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "log": "experiments/A15/logs/pytest_third.log",
+      "junit": "experiments/A15/logs/pytest_third.xml",
+      "result": "50 passed, 0 failed, 0 skipped"
+    }
+  ]
+}

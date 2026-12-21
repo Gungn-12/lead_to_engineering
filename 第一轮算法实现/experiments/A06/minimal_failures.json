@@ -1,0 +1,401 @@
+{
+  "schema": "a06.minimal_failures.v1",
+  "cases": [
+    {
+      "case": "vqf_backend_unavailable",
+      "input": "30 x 10 ms rest samples (gyro=0, acc=(0,0,9.80665)), default (official vqf) backend",
+      "expected": "status=unavailable reason=vqf_backend_unavailable quaternion=null quality=0; gravity_reference.valid=true",
+      "actual": {
+        "t_ms": 290.0,
+        "status": "unavailable",
+        "reason": "vqf_backend_unavailable",
+        "reasons": [
+          "vqf_backend_unavailable",
+          "mag_missing"
+        ],
+        "quality": 0.0,
+        "warmup": false,
+        "warmup_progress": 1.0,
+        "duplicate": false,
+        "out_of_order": false,
+        "quaternion_wxyz": null,
+        "mag_state": "missing",
+        "mag_used": false,
+        "six_axis": true,
+        "bias_source": "none",
+        "dropped_samples": 0,
+        "rejected_mag_samples": 0,
+        "gravity_valid": true
+      },
+      "vqf_availability": {
+        "available": false,
+        "backend": "vqf_python",
+        "version": null,
+        "reason": "vqf_backend_unavailable",
+        "detail": "ModuleNotFoundError: No module named 'vqf'",
+        "paper": "Laidig & Seel, Information Fusion 2023, DOI 10.1016/j.inffus.2022.10.014"
+      }
+    },
+    {
+      "case": "gap_reset_no_confidence_continuation",
+      "input": "25 warm samples (t=0..240, available) then a sample at t=400 ms (dt=160 > max_gap 50)",
+      "expected": "before=available; after: status=pending, warmup=true, quality=0, reasons include gap_reset+warmup, dropped_samples=15",
+      "actual": {
+        "before_status": "available",
+        "t_ms": 400.0,
+        "status": "pending",
+        "reason": "warmup",
+        "reasons": [
+          "gap_reset",
+          "warmup",
+          "mag_missing"
+        ],
+        "quality": 0.0,
+        "warmup": true,
+        "warmup_progress": 0.0,
+        "duplicate": false,
+        "out_of_order": false,
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mag_state": "missing",
+        "mag_used": false,
+        "six_axis": true,
+        "bias_source": "vqf_internal",
+        "dropped_samples": 15,
+        "rejected_mag_samples": 0
+      }
+    },
+    {
+      "case": "duplicate_sample_ignored",
+      "input": "after 30 accepted samples, re-deliver the last message (t=290 ms, sample_index=29)",
+      "expected": "duplicate=true, reason=duplicate_sample_ignored, total_samples stays 30, quaternion equals previous",
+      "actual": {
+        "t_ms": 290.0,
+        "status": "available",
+        "reason": "duplicate_sample_ignored",
+        "reasons": [
+          "mag_missing",
+          "duplicate_sample_ignored"
+        ],
+        "quality": 1.0,
+        "warmup": false,
+        "warmup_progress": 1.0,
+        "duplicate": true,
+        "out_of_order": false,
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mag_state": "missing",
+        "mag_used": false,
+        "six_axis": true,
+        "bias_source": "vqf_internal",
+        "dropped_samples": 0,
+        "rejected_mag_samples": 0,
+        "total_samples_after": 30,
+        "total_samples_before": 30
+      }
+    },
+    {
+      "case": "out_of_order_sample_ignored",
+      "input": "after t=290 ms, an older message t=280 ms sample_index=28",
+      "expected": "out_of_order=true, status=unavailable, reason=out_of_order_sample_ignored, state last_t stays 290",
+      "actual": {
+        "t_ms": 280.0,
+        "status": "unavailable",
+        "reason": "out_of_order_sample_ignored",
+        "reasons": [
+          "out_of_order_sample_ignored"
+        ],
+        "quality": 0.0,
+        "warmup": false,
+        "warmup_progress": 0.0,
+        "duplicate": false,
+        "out_of_order": true,
+        "quaternion_wxyz": null,
+        "mag_state": "missing",
+        "mag_used": false,
+        "six_axis": true,
+        "bias_source": "vqf_internal",
+        "dropped_samples": 0,
+        "rejected_mag_samples": 0,
+        "state_last_t_after": 290.0,
+        "state_last_t_before": 290.0
+      }
+    },
+    {
+      "case": "magnetic_disturbance_rejected_then_reacquired",
+      "input": "30 samples mag=(20,-10,30) uT (~37.4 uT) then a sudden jump to (200,-100,300) uT (~374 uT), then 5 good samples",
+      "expected": "jump -> mag_state=rejected_disturbance, six_axis=true, not fed to backend; 4x reacquiring then used",
+      "actual": {
+        "used_before_mag_calls": 30,
+        "after_jump": {
+          "t_ms": 300.0,
+          "status": "available",
+          "reason": null,
+          "reasons": [
+            "mag_rejected_disturbance"
+          ],
+          "quality": 1.0,
+          "warmup": false,
+          "warmup_progress": 1.0,
+          "duplicate": false,
+          "out_of_order": false,
+          "quaternion_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mag_state": "rejected_disturbance",
+          "mag_used": false,
+          "six_axis": true,
+          "bias_source": "vqf_internal",
+          "dropped_samples": 0,
+          "rejected_mag_samples": 1
+        },
+        "streak_states": [
+          "reacquiring",
+          "reacquiring",
+          "reacquiring",
+          "reacquiring",
+          "used"
+        ],
+        "mag_calls_after_reacquire_cycle": 31
+      }
+    },
+    {
+      "case": "magnetic_removed_falls_back_to_six_axis",
+      "input": "warm 9-axis stream then mag_valid=false",
+      "expected": "mag_state=missing, mag_used=false, six_axis=true, attitude still available (6-axis)",
+      "actual": {
+        "t_ms": 300.0,
+        "status": "available",
+        "reason": null,
+        "reasons": [
+          "mag_missing"
+        ],
+        "quality": 1.0,
+        "warmup": false,
+        "warmup_progress": 1.0,
+        "duplicate": false,
+        "out_of_order": false,
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mag_state": "missing",
+        "mag_used": false,
+        "six_axis": true,
+        "bias_source": "vqf_internal",
+        "dropped_samples": 0,
+        "rejected_mag_samples": 0
+      }
+    },
+    {
+      "case": "zero_rotation_axis_null",
+      "input": "constant identity quaternion trajectory over 600 ms (zero rotation)",
+      "expected": "rotation_angle_deg=0; rotation_axis_world=null; axis_gravity_angle_deg=null; axis_reason=null_rotation_axis_low_motion; motion_level=low",
+      "actual": {
+        "status": "available",
+        "mode": "quaternion",
+        "rotation_angle_deg": 0.0,
+        "rotation_axis_world": null,
+        "axis_gravity_angle_deg": null,
+        "axis_reason": "null_rotation_axis_low_motion",
+        "motion_level": "low",
+        "reasons": [
+          "low_motion_amplitude",
+          "heading_not_reliable"
+        ]
+      }
+    },
+    {
+      "case": "low_motion_amplitude_axis_null",
+      "input": "known 2 deg rotation (< min_rotation_angle_deg 5)",
+      "expected": "rotation_angle_deg=2; motion_level=low; axis=null; axis_reason=null_rotation_axis_low_motion",
+      "actual": {
+        "status": "available",
+        "rotation_angle_deg": 2.0,
+        "motion_level": "low",
+        "rotation_axis_world": null,
+        "axis_gravity_angle_deg": null,
+        "axis_reason": "null_rotation_axis_low_motion",
+        "reasons": [
+          "low_motion_amplitude",
+          "heading_not_reliable"
+        ]
+      }
+    },
+    {
+      "case": "missing_mount_reference_sensor_only",
+      "input": "known 90 deg trajectory, calibration=None",
+      "expected": "mount_used=false; start/end tilt=null, tilt_reason=mount_reference_unavailable; rotation axis/angle still reported",
+      "actual": {
+        "status": "available",
+        "mount_used": false,
+        "start_tilt_deg": null,
+        "end_tilt_deg": null,
+        "tilt_reason": "mount_reference_unavailable",
+        "rotation_axis_world": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "rotation_angle_deg": 89.99999999999999,
+        "reasons": [
+          "mount_reference_unavailable",
+          "heading_not_reliable"
+        ]
+      }
+    },
+    {
+      "case": "review_default_keeps_initial",
+      "input": "available pose features + initial predicted_class=bench; no policy",
+      "expected": "status=advisory, reason=review_rule_not_frozen, recommended_class=bench, applied=false, override_enabled=false",
+      "actual": {
+        "status": "advisory",
+        "reason": "review_rule_not_frozen",
+        "source": "a06_pose_review",
+        "initial_class": "bench",
+        "recommended_class": "bench",
+        "pose_class": null,
+        "confidence": null,
+        "eligible": true,
+        "class_conflict": false,
+        "applied": false,
+        "override_enabled": false,
+        "policy_version": null,
+        "gain_report": null,
+        "evidence": {
+          "start_ms": 0.0,
+          "end_ms": 600.0,
+          "status": "available",
+          "mode": "quaternion",
+          "n_samples": 60,
+          "expected_samples": 60,
+          "coverage": 1.0,
+          "quality": 1.0,
+          "motion_level": "adequate",
+          "mount_used": true,
+          "heading_reliable": false,
+          "rotation_angle_deg": 89.99999999999999,
+          "rotation_axis_world": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "axis_gravity_angle_deg": 90.0,
+          "start_tilt_deg": 0.0,
+          "end_tilt_deg": 90.0,
+          "gravity_change_deg": 89.99999999999999,
+          "peak_tilt_deg": 80.0,
+          "peak_tilt_t_ms": 300.0,
+          "start_up_sensor": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "end_up_sensor": [
+            -1.0,
+            0.0,
+            2.220446049250313e-16
+          ],
+          "source_ids": [],
+          "feature_version": "A06-FEAT-B5-R1"
+        },
+        "review_version": "A06-REVIEW-B5-R1",
+        "algorithm_version": "A06-B5-R1",
+        "config_version": "A06-CFG-B5-R1"
+      }
+    },
+    {
+      "case": "review_negative_gain_no_override",
+      "input": "same features; frozen threshold rule with historical gain corrected=28 new_wrong=400 net_gain=-372",
+      "expected": "class_conflict=true (pose says shoulder_press); recommended_class=bench (initial kept); override_enabled=false; applied=false; reason=no_positive_net_gain",
+      "actual": {
+        "status": "advisory",
+        "reason": "no_positive_net_gain",
+        "source": "a06_pose_review",
+        "initial_class": "bench",
+        "recommended_class": "bench",
+        "pose_class": "shoulder_press",
+        "confidence": null,
+        "eligible": true,
+        "class_conflict": true,
+        "applied": false,
+        "override_enabled": false,
+        "policy_version": "A06-EVIDENCE-NEGATIVE-GAIN",
+        "gain_report": {
+          "same_fold": true,
+          "same_segments": true,
+          "truth_fields_used_for_routing": false,
+          "n_reviewable": 1239,
+          "corrected": 28,
+          "new_wrong": 400,
+          "net_gain": -372,
+          "coverage": 0.3454398708635997,
+          "evidence_level": "historical_saved_prediction_loso_gravity_reference_only"
+        },
+        "evidence": {
+          "start_ms": 0.0,
+          "end_ms": 600.0,
+          "status": "available",
+          "mode": "quaternion",
+          "n_samples": 60,
+          "expected_samples": 60,
+          "coverage": 1.0,
+          "quality": 1.0,
+          "motion_level": "adequate",
+          "mount_used": true,
+          "heading_reliable": false,
+          "rotation_angle_deg": 89.99999999999999,
+          "rotation_axis_world": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "axis_gravity_angle_deg": 90.0,
+          "start_tilt_deg": 0.0,
+          "end_tilt_deg": 90.0,
+          "gravity_change_deg": 89.99999999999999,
+          "peak_tilt_deg": 80.0,
+          "peak_tilt_t_ms": 300.0,
+          "start_up_sensor": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "end_up_sensor": [
+            -1.0,
+            0.0,
+            2.220446049250313e-16
+          ],
+          "source_ids": [],
+          "feature_version": "A06-FEAT-B5-R1"
+        },
+        "review_version": "A06-REVIEW-B5-R1",
+        "algorithm_version": "A06-B5-R1",
+        "config_version": "A06-CFG-B5-R1"
+      }
+    },
+    {
+      "case": "truth_fields_ignored",
+      "input": "features/initial polluted with true_class/label/subject/fold",
+      "expected": "recommended_class=bench, identical to the unpolluted default result",
+      "actual": {
+        "same_as_unpolluted": true,
+        "recommended_class": "bench",
+        "applied": false
+      }
+    }
+  ]
+}

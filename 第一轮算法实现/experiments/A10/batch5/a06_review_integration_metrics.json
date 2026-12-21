@@ -1,0 +1,66 @@
+{
+  "a06_features_csv_sha256": "e01c43ef2d1a8a2729b508ee3b123bec0fd8736b8c49b95d53f580829bf49fa3",
+  "a06_folds_csv_sha256": "6c0a73fa8076798672ee3e7a0cb06a51c56cefd3cd03deda5b81f3ae7dfb1ed8",
+  "a06_folds_with_training_positive_gain": 0,
+  "a06_report_path": "experiments/A06/historical_gain_report.json",
+  "a06_report_sha256": "a41e0701374bb7e41325d28c975699a874cc2eeffd6a3d3bb62613b04e74db40",
+  "a06_reported_gated_policy_result": {
+    "corrected": 0,
+    "coverage": 0.0,
+    "decision": "keep_initial_no_frozen_rule",
+    "n_reviewable": 1239,
+    "net_gain": 0,
+    "new_wrong": 0,
+    "override_enabled": false,
+    "switched": 0
+  },
+  "a06_reported_ungated_candidate": {
+    "corrected": 28,
+    "coverage": 0.3454398708635997,
+    "n_reviewable": 1239,
+    "net_gain": -372,
+    "new_wrong": 400,
+    "note": "what the selected thresholds would have done if forced on; NOT enabled",
+    "switched": 428
+  },
+  "a10_candidate_replay": {
+    "after_accuracy": 0.9556093623890234,
+    "after_errors": 55,
+    "corrected": 0,
+    "coverage_of_override": 0.0,
+    "n_a06_review_conflict_flags": 428,
+    "n_a10_override_applied": 0,
+    "n_candidate_conflicts_from_pose_class": 428,
+    "n_override_enabled_reviews": 0,
+    "net_gain": 0,
+    "new_wrong": 0,
+    "note": "All candidate pose conflicts are flagged as evidence; A10's frozen policy keeps its primary class because A06's same-fold training gain is negative and no independent positive-gain acceptance exists.",
+    "switched": 0
+  },
+  "a10_default_no_policy": {
+    "a06_review_conflict_flags": 0,
+    "a10_override_applied": 0,
+    "eligible": 1239,
+    "override_enabled": 0,
+    "review_reason_counts": {
+      "review_rule_not_frozen": 1239
+    },
+    "review_status_counts": {
+      "advisory": 1239
+    }
+  },
+  "a10_predictions_csv_sha256": "3c5643b6344c1e0da680086188811cfdc2b7b1be5df700ea32b25492eb5ae19d",
+  "base_a10_accuracy": 0.9556093623890234,
+  "base_a10_correct": 1184,
+  "base_a10_errors": 55,
+  "evidence_level": "a06_historical_saved_prediction_review_replay_no_retraining",
+  "module_version": "A10-B5-R1",
+  "n_feature_usable": 1239,
+  "n_reviewable": 1239,
+  "n_segments_total": 3139,
+  "note": "Candidate thresholds are replayed from A06's training folds as NOT-FROZEN counterfactuals; the actual A06 policy remains None and no override is enabled or applied. Ground-truth exercise is used only for aggregate scoring after the review, never passed to review_class.",
+  "same_fold": true,
+  "same_segments": true,
+  "schema_version": "a10.batch5.a06_review_integration_metrics.v1",
+  "truth_fields_used_for_routing": false
+}

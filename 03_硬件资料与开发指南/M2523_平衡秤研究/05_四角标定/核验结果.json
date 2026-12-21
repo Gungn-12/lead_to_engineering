@@ -1,0 +1,28 @@
+{
+  "raw_digest": "fe1dff586edcb112df99b4490d181d8fe5f8a1634746bc490befeba2c67496c0",
+  "frame_count": 2846,
+  "zero_checks": {
+    "check1": {
+      "start_zero_codes": [
+        478201.0,
+        62376.0,
+        319033.0,
+        -78002.0
+      ],
+      "end_offset_U": 0.041321154186912734
+    },
+    "check2": {
+      "start_zero_codes": [
+        478555.0,
+        62469.0,
+        318826.0,
+        -78057.0
+      ],
+      "end_offset_U": -0.22503273176527175
+    }
+  },
+  "status": "仅限单件物品的相对重复性实验，当前禁用",
+  "enabled": false,
+  "kg_calibration": null,
+  "newton_calibration": null
+}

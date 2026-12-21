@@ -1,0 +1,70 @@
+{
+  "a00_time_scale_values": [
+    "T1",
+    "T2",
+    "T3",
+    "T4"
+  ],
+  "a01_role_entries_cover_non_a01_roles": true,
+  "a01_role_entry_count": 19,
+  "a01_role_entry_ids": [
+    "A00",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A10",
+    "A11",
+    "A12",
+    "A13",
+    "A14",
+    "A15",
+    "A16",
+    "A17",
+    "A18",
+    "A19"
+  ],
+  "audit": "A00-B1-R2 contract 1.0.0",
+  "contract_schema_matches_builder": true,
+  "contract_time_scales": [
+    "T1",
+    "T2",
+    "T3",
+    "T4"
+  ],
+  "contract_version": "1.0.0",
+  "jsonschema_version": "4.25.0",
+  "pytest_version": "8.4.2",
+  "python": "3.13.9",
+  "record_type_count": 30,
+  "runtime_envelope_schema_matches_builder": true,
+  "runtime_envelope_version": "1.0.0",
+  "smartmuscle_version": "0.2.0.dev0",
+  "time_scales_match": true,
+  "valid_envelope_fixture_count": 2,
+  "valid_envelopes_validation": [
+    {
+      "checked_records": 1,
+      "errors": [],
+      "record_type": "runtime_envelope",
+      "valid": true
+    },
+    {
+      "checked_records": 1,
+      "errors": [],
+      "record_type": "runtime_envelope",
+      "valid": true
+    }
+  ],
+  "valid_record_fixture_count": 58,
+  "valid_records_validation": {
+    "checked_records": 58,
+    "errors": [],
+    "record_type": null,
+    "valid": true
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "all_ok": true,
+  "audit": "A00-B4-I1 batch-four integration",
+  "checks": {
+    "dependencies_declared": true,
+    "end_to_end_session": true,
+    "historical_h01_h07": true,
+    "model_manifests": true,
+    "tests_all_pass": true,
+    "tests_partition_625": true
+  },
+  "dependencies": {
+    "declared": [
+      "jsonschema>=4.18",
+      "numpy>=2.0,<3",
+      "scikit-learn>=1.7,<1.8",
+      "joblib>=1.5,<1.6"
+    ],
+    "installed": {
+      "joblib": "1.5.2",
+      "jsonschema": "4.25.0",
+      "numpy": "2.3.5",
+      "pandas_reproduction_only": "2.3.3",
+      "pytest": "8.4.2",
+      "scikit-learn": "1.7.2"
+    },
+    "package_include": [
+      "smartmuscle*",
+      "datasets*",
+      "evaluation*"
+    ],
+    "required_declared": {
+      "joblib": true,
+      "jsonschema": true,
+      "numpy": true,
+      "scikit-learn": true
+    }
+  },
+  "end_to_end_stages": {
+    "A00_revision_adapter": true,
+    "candidates_A08_saved": true,
+    "classification_A10": true,
+    "phase_A11": true,
+    "quality_A05_auto": true,
+    "raw_A02": true,
+    "split_count_A09": true
+  },
+  "evidence_files": {
+    "end_to_end_session_audit.json": "experiments/A00/batch4_integration/end_to_end_session_audit.json",
+    "historical_h01_h07_audit.json": "experiments/A00/batch4_integration/historical_h01_h07_audit.json",
+    "model_manifest_audit.json": "experiments/A00/batch4_integration/model_manifest_audit.json"
+  },
+  "h01_h07": {
+    "H01": true,
+    "H02": true,
+    "H03": true,
+    "H04": true,
+    "H05": true,
+    "H06": true,
+    "H07": true
+  },
+  "test_partition_sum": 625,
+  "tests": {
+    "a05": {
+      "errors": 0,
+      "failures": 0,
+      "file": "experiments/A00/batch4_integration/test_results_a05.xml",
+      "skipped": 0,
+      "tests": 29,
+      "time_s": 1.212,
+      "timestamp": "2026-12-21T05:49:55.539834+08:00"
+    },
+    "a09": {
+      "errors": 0,
+      "failures": 0,
+      "file": "experiments/A00/batch4_integration/test_results_a09.xml",
+      "skipped": 0,
+      "tests": 80,
+      "time_s": 0.243,
+      "timestamp": "2026-12-21T05:49:53.083546+08:00"
+    },
+    "a10": {
+      "errors": 0,
+      "failures": 0,
+      "file": "experiments/A00/batch4_integration/test_results_a10.xml",
+      "skipped": 0,
+      "tests": 61,
+      "time_s": 0.56,
+      "timestamp": "2026-12-21T05:49:54.293084+08:00"
+    },
+    "a11": {
+      "errors": 0,
+      "failures": 0,
+      "file": "experiments/A00/batch4_integration/test_results_a11.xml",
+      "skipped": 0,
+      "tests": 57,
+      "time_s": 0.157,
+      "timestamp": "2026-12-21T05:49:55.234111+08:00"
+    },
+    "all": {
+      "errors": 0,
+      "failures": 0,
+      "file": "experiments/A00/batch4_integration/test_results_all.xml",
+      "skipped": 0,
+      "tests": 625,
+      "time_s": 24.433,
+      "timestamp": "2026-12-21T05:50:21.356149+08:00"
+    },
+    "prior": {
+      "errors": 0,
+      "failures": 0,
+      "file": "experiments/A00/batch4_integration/test_results_prior.xml",
+      "skipped": 0,
+      "tests": 398,
+      "time_s": 22.931,
+      "timestamp": "2026-12-21T05:49:56.990790+08:00"
+    }
+  },
+  "versions": {
+    "A02": "A02-B2-R1",
+    "A04": "A04-B3-R1",
+    "A05_batch4_delivery": "A05-B4-R1",
+    "A05_runtime_module": "A05-B3-R1",
+    "A08": "A08-B3-R1",
+    "A09": "A09-B4-R1",
+    "A10": "A10-B4-R1",
+    "A11": "A11-B4-R1",
+    "contract": "1.0.0",
+    "smartmuscle": "0.2.0.dev0"
+  }
+}

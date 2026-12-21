@@ -1,0 +1,18 @@
+{
+  "authorized_roots": [
+    "smartmuscle/alignment",
+    "tests/unit/A12",
+    "configs/A12",
+    "docs/modules/A12.md",
+    "experiments/A12",
+    "reports/handoff/A12_交接报告.md"
+  ],
+  "checked_file_count": 42,
+  "date": "2026-12-21",
+  "files_outside_authorized": [],
+  "notes": "Every delivered A12 file lives under the task-book-authorized paths. A12 itself wrote no A00/A01/A04/A05/A07/A11/A13 source, contract, data, model, task book or shared config. Files outside the authorized roots that show recent mtime changes belong to concurrently running other roles and were not modified by A12. Tests were run with -B and -p no:cacheprovider; ruff used --no-cache; logs were redirected into experiments/A12/logs.",
+  "producer": "A12-B5-R1",
+  "python_bytecode_in_authorized_dirs": [],
+  "schema_version": "a12.scope_audit.v1",
+  "writes_outside_scope": false
+}

@@ -1,0 +1,72 @@
+{
+  "config": {
+    "config_version": "A10-CFG-B4-R1",
+    "path": "configs/A10/classification.v1.json",
+    "sha256": "007d3474472dd7c246eae23747a54f745cd9c28e6e20ae57235ed204daa519d8"
+  },
+  "contract_version": "1.0.0",
+  "deployment_backup": {
+    "available": false,
+    "key": "EMG_FLEX_WS",
+    "reason": "batch 4 reserves the A07 whole-session injection point; retrain and freeze only after batch-5 A07 features arrive"
+  },
+  "evidence": {
+    "a09_actual_prediction_segments": "experiments/A10/a09_actual_prediction_segments.json",
+    "acceptance_map": "experiments/A10/acceptance_map.json",
+    "config": "configs/A10/classification.v1.json",
+    "handoff": "reports/handoff/A10_交接报告.md",
+    "historical_auto_metrics": "experiments/A10/historical_auto_metrics.json",
+    "historical_given_metrics": "experiments/A10/historical_given_metrics.json",
+    "minimal_failures": "experiments/A10/minimal_failures.json",
+    "module_doc": "docs/modules/A10.md"
+  },
+  "families": {
+    "auto_segment_imu": {
+      "feature_orders": "experiments/A10/feature_orders.json",
+      "fold_rule": "leave one subject out; train on other 19 subjects' plan segments; evaluate on held-out subject's A09 predicted segments",
+      "full_models": 3,
+      "loso_models": 60,
+      "manifest": "models/A10/auto_segment/1.0.0/manifest.json",
+      "models": 63,
+      "modes": [
+        "B",
+        "BP",
+        "SP"
+      ],
+      "seed": 20261130,
+      "sha256": "9f4eac2bc0a5eb39bfd0c0da504ae9d87fadc34199feafe95cfd1f4537a9f1cd"
+    },
+    "given_segment_historical": {
+      "deployable": false,
+      "feature_scope": "rep",
+      "fold_rule": "leave one subject out; train other 19 subjects, evaluate held-out subject",
+      "full_models": 2,
+      "loso_models": 40,
+      "manifest": "models/A10/given_segment/1.0.0/manifest.json",
+      "mdf_profile": "history_bin256",
+      "models": 42,
+      "modes": [
+        "L",
+        "LR"
+      ],
+      "seed": 20261130,
+      "sha256": "f4509c7ffe5872f7dc1e04f878614f6b04f243724597ebc13078902d27a8106e"
+    }
+  },
+  "generated_utc": "2026-12-20T13:12:10.050532+00:00",
+  "model_count": 105,
+  "module_version": "A10-B4-R1",
+  "notes": [
+    "No A10 deployment backup weights are present; only historical given-segment L/LR and auto-segment B/BP/SP historical/full-fit candidates exist.",
+    "Full-fit auto models are in-sample interface candidates, not deployment validation; B/BP/SP have no MDF dependency and therefore no A01 model_manifest enum value.",
+    "Historical LR/L models have A01-valid model_manifest records with history_bin256 and feature_scope=rep; they are never deployable whole-session backups."
+  ],
+  "public_entries": [
+    "train_classifier",
+    "extract_features",
+    "classify_rep",
+    "classify_for_a11",
+    "classify_historical_given"
+  ],
+  "schema_version": "a10.model_root_manifest.v1"
+}

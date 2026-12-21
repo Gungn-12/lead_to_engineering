@@ -1,0 +1,78 @@
+{
+  "expected_rejections": [
+    {
+      "actual_code": "too_few_imu_samples_for_quarters",
+      "expected": "reject",
+      "id": "A10-01-short-P",
+      "minimal_input": "3 IMU rows, [0,30) ms, profile=P/BP/SP",
+      "test": "tests/unit/A10/test_a10_features.py::test_fewer_than_four_imu_rows_cannot_produce_full_P"
+    },
+    {
+      "actual_code": "magnetic_axes_missing",
+      "expected": "reject",
+      "id": "A10-02-six-axis-BP",
+      "minimal_input": "6-axis IMU, profile=BP",
+      "test": "tests/unit/A10/test_a10_features.py::test_six_axis_signals_route_to_s_sp_and_nine_axis_requirement_is_explicit"
+    },
+    {
+      "actual_code": "model_feature_contract_mismatch:names.order",
+      "expected": "reject",
+      "id": "A10-03-order",
+      "minimal_input": "BP FeatureVector with names+units+values reversed",
+      "test": "tests/unit/A10/test_a10_models.py::test_feature_order_and_missing_column_are_rejected_not_repaired"
+    },
+    {
+      "actual_code": "model_feature_contract_mismatch:mdf_profile",
+      "expected": "reject",
+      "id": "A10-04-new-mdf",
+      "minimal_input": "historical LR 14-d model + EMG_FLEX_WS welch_v04 whole_session FeatureVector",
+      "test": "tests/unit/A10/test_a10_models.py::test_historical_14d_model_rejects_new_welch_v04_whole_session_features"
+    },
+    {
+      "actual_code": "mdf_unavailable",
+      "expected": "reject",
+      "id": "A10-05-no-mdf",
+      "minimal_input": "historical_given_stats has RMS only",
+      "test": "tests/unit/A10/test_a10_features.py::test_low_amplitude_and_missing_or_incompatible_mdf_are_rejected"
+    },
+    {
+      "actual_code": "low_signal_amplitude",
+      "expected": "reject",
+      "id": "A10-06-low-emg",
+      "minimal_input": "given window with EMG all zero, FLEX non-flat",
+      "test": "tests/unit/A10/test_a10_features.py::test_low_amplitude_and_missing_or_incompatible_mdf_are_rejected"
+    },
+    {
+      "actual_code": "flex_uncalibrated",
+      "expected": "unavailable",
+      "id": "A10-07-uncalibrated",
+      "minimal_input": "no IMU, EMG+FLEX present, flex_calibrated=False",
+      "test": "tests/unit/A10/test_a10_routing.py::test_no_imu_gates_disable_uncalibrated_flex_or_artifact_emg"
+    },
+    {
+      "actual_code": "emg_artifact",
+      "expected": "unavailable",
+      "id": "A10-08-artifact",
+      "minimal_input": "no IMU, EMG+FLEX present, flex_calibrated=True, emg_artifact=True",
+      "test": "tests/unit/A10/test_a10_routing.py::test_no_imu_gates_disable_uncalibrated_flex_or_artifact_emg"
+    },
+    {
+      "actual_code": "deployment_backup_model_unavailable",
+      "expected": "unavailable, no fallback",
+      "id": "A10-09-old-backup",
+      "minimal_input": "no IMU, supply only models={'LR': historical_lr}, a07_feature_provider valid",
+      "test": "tests/unit/A10/test_a10_routing.py::test_no_imu_reserved_route_never_falls_back_to_historical_lr"
+    },
+    {
+      "actual_code": "a07_whole_session_features_unavailable",
+      "expected": "unavailable",
+      "id": "A10-10-no-a07",
+      "minimal_input": "no IMU, future EMG_FLEX_WS model present, no a07_feature_provider",
+      "test": "tests/unit/A10/test_a10_routing.py::test_no_imu_reserved_route_never_falls_back_to_historical_lr"
+    }
+  ],
+  "module_version": "A10-B4-R1",
+  "note": "A10's delivered tests pass; below are intentional negative controls with actual stable result codes. No sample or label was removed to make metrics pass.",
+  "schema_version": "a10.minimal_failures.v1",
+  "unexpected_failures": []
+}

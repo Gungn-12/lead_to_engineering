@@ -1,0 +1,57 @@
+A18 B5-R1 scope check (2026-12-21)
+root=/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现
+files modified/created since 2026-12-21 09:00 in E: 49
+A18-owned files outside allowed paths: 0
+allowed paths: tests/integration/, tests/fixtures/acceptance/, tests/unit/A18/, tests/regression/, tests/performance/, reports/acceptance/, experiments/A18/, configs/A18/, docs/modules/A18.md, reports/handoff/A18_交接报告.md
+authorized A00-B5-I1 closure also rewrote our own batch4.py / batch4 test / batch4 report outputs (all inside the same allowed paths).
+no business code/config/models/data/task-book/shared-contract files modified by A18.
+
+docs/modules/A18.md
+experiments/A18/batch4/run_batch4_acceptance.log
+experiments/A18/batch4/run_batch4_acceptance.py
+experiments/A18/batch5/previous_batch3_manifest_check.log
+experiments/A18/batch5/previous_batch4_manifest_check.log
+experiments/A18/batch5/pytest_A06.log
+experiments/A18/batch5/pytest_A06.xml
+experiments/A18/batch5/pytest_A07.log
+experiments/A18/batch5/pytest_A07.xml
+experiments/A18/batch5/pytest_A09.log
+experiments/A18/batch5/pytest_A09.xml
+experiments/A18/batch5/pytest_A10.log
+experiments/A18/batch5/pytest_A10.xml
+experiments/A18/batch5/pytest_A11.log
+experiments/A18/batch5/pytest_A11.xml
+experiments/A18/batch5/pytest_A12.log
+experiments/A18/batch5/pytest_A12.xml
+experiments/A18/batch5/pytest_A13.log
+experiments/A18/batch5/pytest_A13.xml
+experiments/A18/batch5/pytest_A18_batch4.log
+experiments/A18/batch5/pytest_A18_batch5.log
+experiments/A18/batch5/pytest_all.log
+experiments/A18/batch5/pytest_all.xml
+experiments/A18/batch5/run_batch5_acceptance.log
+experiments/A18/batch5/run_batch5_acceptance.py
+experiments/A18/batch5/test_summary.json
+reports/acceptance/A18_batch4_round1/a05_auto_backtest.json
+reports/acceptance/A18_batch4_round1/batch4_result.json
+reports/acceptance/A18_batch4_round1/blockers.json
+reports/acceptance/A18_batch4_round1/evidence_index.json
+reports/acceptance/A18_batch4_round1/historical_h01_h07.json
+reports/acceptance/A18_batch4_round1/minimal_failure_examples.json
+reports/acceptance/A18_batch4_round1/results_by_id.json
+reports/acceptance/A18_batch4_round1/single_session_chain.json
+reports/acceptance/A18_batch4_round1/summary.md
+reports/acceptance/A18_batch5_round1/batch5_result.json
+reports/acceptance/A18_batch5_round1/blockers.json
+reports/acceptance/A18_batch5_round1/evidence_index.json
+reports/acceptance/A18_batch5_round1/minimal_failure_examples.json
+reports/acceptance/A18_batch5_round1/results_by_id.json
+reports/acceptance/A18_batch5_round1/special_checks.json
+reports/acceptance/A18_batch5_round1/summary.md
+reports/acceptance/README.md
+reports/handoff/A18_交接报告.md
+tests/fixtures/acceptance/batch5/expected.v1.json
+tests/integration/a18_acceptance/batch4.py
+tests/integration/a18_acceptance/batch5.py
+tests/unit/A18/test_batch4_acceptance.py
+tests/unit/A18/test_batch5_acceptance.py

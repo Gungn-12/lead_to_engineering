@@ -1,0 +1,53 @@
+{
+  "contract_version": "1.0.0",
+  "module_version": "A05-B3-R1",
+  "parameters": {
+    "accel_sample_period_ms": 10.0,
+    "accel_slice": "accel[(t-100)//10:(t+100)//10, :3], right-exclusive, expected 20 rows",
+    "class_weight": "balanced_subsample",
+    "classifier": "RandomForestClassifier",
+    "demean_scope": "entire [a,b) segment",
+    "emg_sample_period_ms": 2.0,
+    "emg_slice": "ceil((a)/2):ceil((b)/2) (a,b integer session ms)",
+    "epsilon": 1e-09,
+    "feature_sets": [
+      2,
+      6,
+      9
+    ],
+    "feature_version": "a05_given_segment.v1.0.0",
+    "flex_sample_period_ms": 20.0,
+    "flex_slice": "flex[(t-100)//20:(t+100)//20], right-exclusive, expected 10 values",
+    "fold_rule": "20-fold leave-one-subject-out from A03 loso_splits; train 95 sessions / test 5 sessions",
+    "hann_kind": "symmetric",
+    "low_band_bin_indices": [
+      1,
+      2,
+      3
+    ],
+    "low_band_denominator_bin_indices": [
+      1,
+      42
+    ],
+    "low_power_floor": 1e-12,
+    "low_ratio": "sum(power[1:4]) / (sum(power[1:43]) + eps)",
+    "metric": "pooled out-of-fold Average Precision + threshold>=0.5 hit/false-positive/miss counts",
+    "min_samples_leaf": 2,
+    "n_estimators": 80,
+    "peak_center": "a + 20*i + 100 ms",
+    "peak_selection": "first window attaining max valid low ratio",
+    "positive_label": "A03/逐次动作指标.csv flag=True (saved human-labelled reference; never inferred from waveform)",
+    "power": "abs(rfft(window * symmetric_hann(100)))**2",
+    "profile": "given_segment_historical_reproduction",
+    "random_state": 20261219,
+    "sampling_rate_hz": 500.0,
+    "threshold": 0.5,
+    "window_rms": "unweighted RMS of mean-subtracted 100-sample windows",
+    "window_samples": 100,
+    "window_step_samples": 10
+  },
+  "parameters_sha256": "d91a236836531aba488aaf7d9f945575d1d0070ede1f8aa84aedfdc99dd81924",
+  "schema_version": "a05.config.v1",
+  "source": "task 00 A05 sections 2-3; R/优先级评估/复算组合.py (read-only); parameters and results are separate",
+  "validation_status": "historical_reproduction_parameters"
+}

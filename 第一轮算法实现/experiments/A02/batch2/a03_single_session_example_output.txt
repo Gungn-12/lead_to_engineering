@@ -1,0 +1,43 @@
+session_id: SIM01:curl | source_kind: csv
+sample_counts: {'emg': 180000, 'imu': 36000, 'flex': 18000}
+  emg: n=180000 fs=500.0 Hz units=('uV',) t[0]=0.0 t[-1]=359998.0 first=-5.905 raw=None filtered=False
+  imu: n=36000 fs=100.0 Hz units=('m/s^2', 'm/s^2', 'm/s^2', 'rad/s', 'rad/s', 'rad/s', 'uT', 'uT', 'uT') t[0]=0.0 t[-1]=359990.0 first=(3.11986, -5.61524, 7.38858, -0.0051, -0.0031, 0.00796, -36.44198, -31.54765, 26.432) raw=None filtered=False
+  flex: n=18000 fs=50.0 Hz units=('ADC',) t[0]=0.0 t[-1]=359980.0 first=26883 raw=None filtered=False
+coverage_right_ms: {'emg': 360000.0, 'imu': 360000.0, 'flex': 360000.0}
+gaps: 0 | diagnostics: 0
+inference view session_id: sess-19dfe165fd5508e1
+inference view summary: {"session_id": "sess-19dfe165fd5508e1", "streams": {"emg": 180000, "imu": 36000, "flex": 18000}, "clock": null}
+A03_SINGLE_SESSION_EXAMPLE_OK
+{
+  "a03_call": "load_session(load_index(D/场次索引.csv)[row]) -> LoadedSession",
+  "row": 0,
+  "subject": "SIM01",
+  "exercise": "curl",
+  "source_kind": "csv",
+  "sample_counts": {
+    "emg": 180000,
+    "imu": 36000,
+    "flex": 18000
+  },
+  "emg_first_last_ms": [
+    0.0,
+    359998.0
+  ],
+  "inference_session_id": "sess-19dfe165fd5508e1",
+  "inference_view_summary": {
+    "session_id": "sess-19dfe165fd5508e1",
+    "streams": {
+      "emg": 180000,
+      "imu": 36000,
+      "flex": 18000
+    },
+    "clock": null
+  },
+  "coverage_right_ms": {
+    "emg": 360000.0,
+    "imu": 360000.0,
+    "flex": 360000.0
+  },
+  "gaps": 0,
+  "diagnostics": 0
+}

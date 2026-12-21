@@ -1,0 +1,127 @@
+{
+  "schema_version": "a03.config.v1",
+  "config_version": "A03-B2-R1",
+  "module": "A03",
+  "contract_version": "1.0.0",
+  "status": "candidate_defaults_for_A00_A01_review_not_frozen",
+  "scope": "A03 evaluation/configuration record; values below are the defaults recorded in A03-B2-R1 docs/modules/A03.md",
+  "parameters": {
+    "start_tolerance_ms": {
+      "value": 500.0,
+      "unit": "ms",
+      "comparison": "abs(pred_start_ms - ref_start_ms) <= value",
+      "source": "A03 任务书 §2.3；D/评估/复算.py match_events；历史自动分段与分类对照",
+      "validation_status": "historical_baseline_reproduced_and_unit_tested",
+      "frozen": false
+    },
+    "end_tolerance_ms": {
+      "value": 500.0,
+      "unit": "ms",
+      "comparison": "abs(pred_end_ms - ref_end_ms) <= value on the start-matched pair",
+      "source": "A03 任务书 §2.3；历史自动分段与分类对照（双边界口径）",
+      "validation_status": "historical_baseline_reproduced_and_unit_tested",
+      "frozen": false
+    },
+    "match_order": {
+      "value": "(abs_start_error, reference_index, prediction_index) ascending; greedy one-to-one occupancy",
+      "source": "A03 任务书 §2.3 第 3 条",
+      "validation_status": "unit_tested",
+      "frozen": false
+    },
+    "end_check": {
+      "value": "checked only after start-greedy matching; never re-select by end error",
+      "source": "A03 任务书 §2.3 第 3 条",
+      "validation_status": "unit_tested",
+      "frozen": false
+    },
+    "tail_rule": {
+      "value": "start matched and abs(end_error_ms) > end_tolerance_ms",
+      "source": "A03 任务书 §2.3；D/评估/复算.py strict_tp",
+      "validation_status": "unit_tested",
+      "frozen": false
+    },
+    "joint_rule": {
+      "value": "double-boundary success AND predicted_class == reference_class",
+      "source": "A03 任务书 §2.3 第 3 条",
+      "validation_status": "unit_tested",
+      "frozen": false
+    },
+    "event_f1_formula": {
+      "value": "2*TP/(Nref+Npred) separately for start / double_boundary / joint",
+      "source": "A03 任务书 §2.3 第 3 条；历史报告",
+      "validation_status": "historical_baseline_reproduced_and_unit_tested",
+      "frozen": false
+    },
+    "zero_denominator": {
+      "value": "value=null with explicit status=unavailable and reason; never fabricated 0",
+      "source": "A03 任务书 §2.3；A01 Metric 语义 §5.5",
+      "validation_status": "unit_tested",
+      "frozen": false
+    },
+    "p95_method": {
+      "value": "linear interpolation on sorted absolute errors (Hyndman-Fan type 7); same as numpy/pandas default",
+      "source": "历史 复算.py .quantile(.95) 的观测口径",
+      "validation_status": "unit_tested_and_historical_baseline_reproduced",
+      "frozen": false
+    },
+    "timing_scope": {
+      "value": "all start-matched pairs, including tail; signed error = prediction - reference",
+      "source": "D/评估/复算.py event_metrics；历史评估报告 '起止 MAE 在起点匹配成功的样本上计算'",
+      "validation_status": "historical_baseline_reproduced",
+      "frozen": false
+    },
+    "reference_end": {
+      "value": "pause_start_ms",
+      "unit": "ms (session time)",
+      "source": "A03 任务书 §2.2；逐次动作指标.csv 列名",
+      "validation_status": "unit_tested_full_3173_rows",
+      "frozen": false
+    },
+    "turn_reference": {
+      "value": "ecc_start_ms (turn scoring only; not part of boundary match or joint success)",
+      "unit": "ms (session time)",
+      "source": "A03 任务书 §2.2；逐次动作指标.csv 列名",
+      "validation_status": "unit_tested",
+      "frozen": false
+    },
+    "bootstrap": {
+      "unit": "subject (person), not repetition",
+      "seed": 20261219,
+      "draws": 10000,
+      "quantiles": [0.025, 0.975],
+      "scope": "fixed_model_saved_predictions_only",
+      "resampling": "same subject indices for compared systems; all rows of a subject retained",
+      "source": "06_算法研究与复算/复算自动分段与分类.py 的固定预测区间；任务书 §2.4",
+      "validation_status": "historical_interval_reproduced_with_numpy_pcg64_unit_tested",
+      "retraining_performed": false,
+      "retraining_interval": {
+        "value": null,
+        "reason": "not run in A03-B2-R1; would require refitting A08/A10 per replicate"
+      },
+      "frozen": false
+    },
+    "data_split": {
+      "rule": "leave-one-subject-out; fold order sorted by held_out_subject; rows preserve sessions.csv data-row order and 1-based csv line (header=1)",
+      "row_id": "sessions_csv_line = 2..101 for the 100-row sessions.csv",
+      "source": "A03 任务书 §2.2；场次索引.csv；sessions.csv",
+      "validation_status": "unit_tested_full_20_folds_95_5",
+      "frozen": false
+    },
+    "dataset_manifest_version": "A03-B2-R1",
+    "evaluation_schema_version": "a03.score.v1",
+    "match_schema_version": "a03.match_result.v1",
+    "saved_prediction_audit_schema_version": "a03.saved_prediction_audit.v1"
+  },
+  "evidence_scope": {
+    "saved_prediction_offline_audit": true,
+    "retraining": false,
+    "causal_realtime_replay": false,
+    "on_device": false,
+    "independent_measurement": false
+  },
+  "notes": [
+    "These are A03-B2-R1 candidate defaults, not a new A00-frozen runtime config; no configs/runtime or configs/A01 files were changed.",
+    "Historical numbers verify saved predictions only; they are not a retraining or independent real-world result.",
+    "No parameter is used in a fitting procedure in this batch (A03 performs no training)."
+  ]
+}

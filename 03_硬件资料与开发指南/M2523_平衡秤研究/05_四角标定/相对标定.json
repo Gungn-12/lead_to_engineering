@@ -1,0 +1,76 @@
+{
+  "device": "WSD-Scale",
+  "firmware": "3.1.05_18",
+  "calibration": "relative_static_total_only",
+  "source_session": "20261220_132440",
+  "unit": "M",
+  "unit_definition": "上轮同一件未知质量物品的整体载荷定义为 1 M。",
+  "channel_order": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ],
+  "positions": [
+    "右远",
+    "左近",
+    "左远",
+    "右近"
+  ],
+  "orientation": "指示灯边靠近观察者",
+  "M_per_ADC": [
+    0.00010171794797371948,
+    0.00014064753177434904,
+    0.00014449204878136016,
+    0.00013376715200891204
+  ],
+  "relative_gain_mean_one": [
+    0.7815069225572652,
+    1.0806059492140518,
+    1.1101436730348726,
+    1.0277434551938107
+  ],
+  "requires_fresh_tare": true,
+  "zero_observation": {
+    "session": "20261220_141741",
+    "host_window_s": [
+      10,
+      70
+    ],
+    "raw_n": 562,
+    "qc_n": 560,
+    "reference_s": [
+      60,
+      70
+    ],
+    "median_last10_codes": [
+      506542.0,
+      90371.5,
+      290537.0,
+      -106945.5
+    ],
+    "drift_codes": [
+      -183.0,
+      -161.5,
+      233.5,
+      239.5
+    ],
+    "last10_mad_codes": [
+      13.5,
+      10.5,
+      10.0,
+      11.5
+    ],
+    "drift_relative_pct": 2.4447165435834
+  },
+  "reference_kg": null,
+  "kg_per_ADC": null,
+  "newton_per_ADC": null,
+  "per_foot_force_validated": false,
+  "metric_cop_available": false,
+  "automatic_use": false,
+  "source_hashes": {
+    "corners.csv": "d6b283e00eafa8addc671c38d0c1a293a0eff46ac85f0e542ef0b36f6bd8bba7",
+    "steps.csv": "293be9230065ac7e4520fec3871e5e32e5048377dd58a56bce4cfa92eb329def"
+  }
+}

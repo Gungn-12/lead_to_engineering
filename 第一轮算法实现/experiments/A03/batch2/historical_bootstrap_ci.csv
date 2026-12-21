@@ -1,0 +1,7 @@
+﻿comparison,engine,scope,unit,seed,draws,point,ci_low,ci_high,retraining_performed
+三路加FLEX拆分:BP minus 三路:B,numpy_pcg64,fixed_model_saved_predictions,subject,20261219,10000,0.028787137925749717,0.01974985686519389,0.03914592635746544,False
+三路加FLEX拆分:BP minus 三路:B,stdlib,fixed_model_saved_predictions,subject,20261219,10000,0.028787137925749717,0.019968464399798276,0.038745602805357444,False
+三路加FLEX拆分:BP minus 三路加FLEX拆分:B,numpy_pcg64,fixed_model_saved_predictions,subject,20261219,10000,0.0034854245880862056,-0.0018945448959447775,0.009215492127023495,False
+三路加FLEX拆分:BP minus 三路加FLEX拆分:B,stdlib,fixed_model_saved_predictions,subject,20261219,10000,0.0034854245880862056,-0.001887118859521006,0.009272656079518304,False
+三路加FLEX拆分:BP minus FLEX:BP,numpy_pcg64,fixed_model_saved_predictions,subject,20261219,10000,0.021157030477930272,0.012047866858155277,0.03129516446310705,False
+三路加FLEX拆分:BP minus FLEX:BP,stdlib,fixed_model_saved_predictions,subject,20261219,10000,0.021157030477930272,0.012113616222908883,0.03132766419764608,False

@@ -1,0 +1,105 @@
+{
+  "module_version": "A09-B6-R1",
+  "contract_version": "1.0.0",
+  "test_command": "PYTHONDONTWRITEBYTECODE=1 python3 -B -m pytest -p no:cacheprovider tests/unit/A09/ -q --junitxml=experiments/A09/pytest_results.xml",
+  "result": {
+    "passed": 94,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+  },
+  "items": {
+    "A09-01": {
+      "tests": [
+        "tests/unit/A09/test_historical_split.py"
+      ],
+      "samples": [
+        "experiments/A09/samples/02_merged_split_historical.json"
+      ],
+      "status": "pass",
+      "evidence_level": "synthetic_interface_sample"
+    },
+    "A09-02": {
+      "tests": [
+        "tests/unit/A09/test_deployment_split.py"
+      ],
+      "samples": [
+        "experiments/A09/samples/03_merged_split_deployment.json",
+        "experiments/A09/samples/06_top_hold_route_a11.json",
+        "experiments/A09/samples/07_flex_uncalibrated.json",
+        "experiments/A09/samples/08_conflict_pending.json"
+      ],
+      "status": "pass",
+      "evidence_level": "synthetic_interface_sample"
+    },
+    "A09-03": {
+      "tests": [
+        "tests/unit/A09/test_multisource_counting.py",
+        "tests/unit/A09/test_historical_reproduction.py"
+      ],
+      "samples": [
+        "experiments/A09/samples/11_left_dropout_right_event.json",
+        "experiments/A09/samples/12_vision_optional_candidate.json",
+        "experiments/A09/samples/16_one_long_two_short_review.json"
+      ],
+      "historical_check": "experiments/A09/historical_split_check.json",
+      "status": "pass",
+      "evidence_level": "synthetic_interface_sample + saved_prediction_replay_no_retraining"
+    },
+    "A09-04": {
+      "tests": [
+        "tests/unit/A09/test_reserved_entries.py",
+        "tests/unit/A09/test_bilateral_receipt.py"
+      ],
+      "samples": [
+        "experiments/A09/samples/12_vision_optional_candidate.json",
+        "experiments/A09/samples/13_vision_occluded.json",
+        "experiments/A09/samples/14_pairing_receipt_replay.json",
+        "experiments/A09/samples/15_single_side_empty_pair.json"
+      ],
+      "status": "pass_synthetic_only",
+      "evidence_level": "synthetic_interface_sample; real A13/A15 pending batch 5/6"
+    }
+  },
+  "batch5_a13_integration": {
+    "tests": [
+      "tests/unit/A09/test_a13_vision_integration.py",
+      "tests/unit/A09/test_revision_pending_and_state.py"
+    ],
+    "samples": [
+      "experiments/A09/samples/19_a13_vision_multisource_dedupe.json",
+      "experiments/A09/samples/20_a13_occlusion_main_independent.json",
+      "experiments/A09/samples/21_a13_no_vision_and_vision_only.json"
+    ],
+    "evidence": "experiments/A09/batch5_a13_integration_check.json",
+    "checks": "21/21 passed",
+    "status": "pass_synthetic_a13_keypoints_through_real_a13_and_real_a09",
+    "evidence_level": "synthetic_a13_keypoints; no real video data",
+    "remaining": [
+      "A13 real video/keypoint data not available (A13 itself synthetic)",
+      "A15 real pairing receipt not yet connected (batch 6)",
+      "A00 runtime ModuleBinding registration not done",
+      "pending_window_ms/evidence_interval_tolerance_ms still example_not_frozen"
+    ]
+  },
+  "batch6_a15_integration": {
+    "tests": [
+      "tests/unit/A09/test_a15_pairing_integration.py"
+    ],
+    "samples": [
+      "experiments/A09/samples/22_a15_sync_pairs.json",
+      "experiments/A09/samples/23_a15_alternating_side_counts.json",
+      "experiments/A09/samples/24_a15_unpaired_empty_side.json"
+    ],
+    "evidence": "experiments/A09/batch6_a15_integration_check.json",
+    "checks": "26/26 passed",
+    "status": "pass_synthetic_records_with_real_a15_and_real_a09",
+    "evidence_level": "synthetic_records_with_real_a15_and_real_a09; no real device/video",
+    "remaining": [
+      "A15-B6-GAP-01: no receipt replan/revoke supersedes API in A09",
+      "A15-B6-GAP-02: A09 leaf lacks calibration/reference/clock metadata (caller wrapper only)",
+      "A00 runtime ModuleBinding registration not done",
+      "pending_window_ms/evidence_interval_tolerance_ms still example_not_frozen"
+    ]
+  }
+}

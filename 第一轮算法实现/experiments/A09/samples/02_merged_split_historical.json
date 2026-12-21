@@ -1,0 +1,1252 @@
+{
+ "sample_id": "A09-B4-SAMPLE-02",
+ "title": "合并段拆分（历史离线规则）：[0,3000) 两个 FLEX 间隙 → 3 个子段",
+ "purpose": "复算复算长段拆分.py 的 a+500≤u<v≤b−500；仅离线回归，不是部署授权。",
+ "module_version": "A09-B6-R1",
+ "contract_version": "1.0.0",
+ "evidence_level": "synthetic_interface_sample",
+ "branch": "historical",
+ "tolerance_ms": 0.0,
+ "discrete_assertions": [
+  {
+   "step": 1,
+   "path": "counts.completed_roundtrip",
+   "equals": 3
+  },
+  {
+   "step": 1,
+   "path": "events.0.start_ms",
+   "equals": 0.0
+  },
+  {
+   "step": 1,
+   "path": "events.0.end_ms",
+   "equals": 600.0
+  },
+  {
+   "step": 1,
+   "path": "events.1.start_ms",
+   "equals": 800.0
+  },
+  {
+   "step": 1,
+   "path": "events.1.end_ms",
+   "equals": 1500.0
+  },
+  {
+   "step": 1,
+   "path": "events.2.start_ms",
+   "equals": 1700.0
+  },
+  {
+   "step": 1,
+   "path": "events.2.end_ms",
+   "equals": 3000.0
+  },
+  {
+   "step": 1,
+   "path": "history_events.0.status",
+   "equals": "superseded"
+  },
+  {
+   "step": 1,
+   "path": "history_events.0.countable",
+   "equals": false
+  },
+  {
+   "step": 1,
+   "path": "history_events.0.replaced_by",
+   "equals": [
+    "rep-m-long-s1",
+    "rep-m-long-s2",
+    "rep-m-long-s3"
+   ]
+  },
+  {
+   "step": 1,
+   "path": "replacement_records.0.rest_intervals",
+   "equals": [
+    [
+     600.0,
+     800.0
+    ],
+    [
+     1500.0,
+     1700.0
+    ]
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "op": "ingest_candidates",
+   "input": {
+    "main": [
+     {
+      "id": "m-long",
+      "side": "right",
+      "start_ms": 0.0,
+      "end_ms": 3000.0,
+      "event_time_ms": 0.0,
+      "available_at_ms": 3100.0,
+      "source_path": "arm-ring",
+      "source_device_id": "arm-ring",
+      "source_ids": [
+       "arm-ring"
+      ],
+      "kind": "activity",
+      "score": 1.0
+     }
+    ],
+    "flex": [
+     {
+      "id": "flex-0-0-600",
+      "side": "right",
+      "start_ms": 0.0,
+      "end_ms": 600.0,
+      "event_time_ms": 0.0,
+      "available_at_ms": 700.0,
+      "source_path": "flex-1",
+      "source_device_id": "flex-1",
+      "source_ids": [
+       "flex-1"
+      ],
+      "kind": "flex_activity",
+      "score": 1.0
+     },
+     {
+      "id": "flex-1-800-1500",
+      "side": "right",
+      "start_ms": 800.0,
+      "end_ms": 1500.0,
+      "event_time_ms": 800.0,
+      "available_at_ms": 1600.0,
+      "source_path": "flex-1",
+      "source_device_id": "flex-1",
+      "source_ids": [
+       "flex-1"
+      ],
+      "kind": "flex_activity",
+      "score": 1.0
+     },
+     {
+      "id": "flex-2-1700-3000",
+      "side": "right",
+      "start_ms": 1700.0,
+      "end_ms": 3000.0,
+      "event_time_ms": 1700.0,
+      "available_at_ms": 3100.0,
+      "source_path": "flex-1",
+      "source_device_id": "flex-1",
+      "source_ids": [
+       "flex-1"
+      ],
+      "kind": "flex_activity",
+      "score": 1.0
+     }
+    ],
+    "vision": [],
+    "evidence": []
+   },
+   "expected": {
+    "changed": true,
+    "counts": {
+     "completed_roundtrip": 3,
+     "event_units": 3,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0,
+     "bilateral_groups": 0,
+     "by_side": {
+      "left": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "right": {
+       "completed_roundtrip": 3,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "midline": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "unknown": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "not_applicable": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      }
+     },
+     "alternating_relations": 0
+    },
+    "events": [
+     {
+      "id": "rep-m-long-s1",
+      "revision": 1,
+      "ordinal": 2,
+      "start_ms": 0.0,
+      "end_ms": 600.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": null,
+      "split_branch": "historical",
+      "split_decision": "historical_flex_gap_rule",
+      "split_from": "rep-m-long",
+      "rest_intervals": [
+       [
+        600.0,
+        800.0
+       ],
+       [
+        1500.0,
+        1700.0
+       ]
+      ],
+      "supersedes": [
+       "rep-m-long"
+      ],
+      "replaced_by": [],
+      "flags": [
+       "split_child",
+       "split_branch_historical"
+      ],
+      "handoff": null,
+      "candidate_ids": [
+       "m-long"
+      ],
+      "evidence_ids": [],
+      "source_ids": [
+       "arm-ring"
+      ],
+      "available_at_ms": 3100.0,
+      "revision_time_ms": 3100.0
+     },
+     {
+      "id": "rep-m-long-s2",
+      "revision": 1,
+      "ordinal": 3,
+      "start_ms": 800.0,
+      "end_ms": 1500.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": null,
+      "split_branch": "historical",
+      "split_decision": "historical_flex_gap_rule",
+      "split_from": "rep-m-long",
+      "rest_intervals": [
+       [
+        600.0,
+        800.0
+       ],
+       [
+        1500.0,
+        1700.0
+       ]
+      ],
+      "supersedes": [
+       "rep-m-long"
+      ],
+      "replaced_by": [],
+      "flags": [
+       "split_child",
+       "split_branch_historical"
+      ],
+      "handoff": null,
+      "candidate_ids": [
+       "m-long"
+      ],
+      "evidence_ids": [],
+      "source_ids": [
+       "arm-ring"
+      ],
+      "available_at_ms": 3100.0,
+      "revision_time_ms": 3100.0
+     },
+     {
+      "id": "rep-m-long-s3",
+      "revision": 1,
+      "ordinal": 4,
+      "start_ms": 1700.0,
+      "end_ms": 3000.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": null,
+      "split_branch": "historical",
+      "split_decision": "historical_flex_gap_rule",
+      "split_from": "rep-m-long",
+      "rest_intervals": [
+       [
+        600.0,
+        800.0
+       ],
+       [
+        1500.0,
+        1700.0
+       ]
+      ],
+      "supersedes": [
+       "rep-m-long"
+      ],
+      "replaced_by": [],
+      "flags": [
+       "split_child",
+       "split_branch_historical"
+      ],
+      "handoff": null,
+      "candidate_ids": [
+       "m-long"
+      ],
+      "evidence_ids": [],
+      "source_ids": [
+       "arm-ring"
+      ],
+      "available_at_ms": 3100.0,
+      "revision_time_ms": 3100.0
+     }
+    ],
+    "repetition_records": [
+     {
+      "schema_version": "1.0.0",
+      "record_type": "repetition",
+      "id": "rep-m-long-s1",
+      "revision": 1,
+      "source_ids": [
+       "arm-ring"
+      ],
+      "event_time_ms": 600.0,
+      "available_at_ms": 3100.0,
+      "revision_time_ms": 3100.0,
+      "set_id": "set-a09-sample",
+      "ordinal": 2,
+      "start_ms": 0.0,
+      "end_ms": 600.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "supersedes": [
+       "rep-m-long"
+      ]
+     },
+     {
+      "schema_version": "1.0.0",
+      "record_type": "repetition",
+      "id": "rep-m-long-s2",
+      "revision": 1,
+      "source_ids": [
+       "arm-ring"
+      ],
+      "event_time_ms": 1500.0,
+      "available_at_ms": 3100.0,
+      "revision_time_ms": 3100.0,
+      "set_id": "set-a09-sample",
+      "ordinal": 3,
+      "start_ms": 800.0,
+      "end_ms": 1500.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "supersedes": [
+       "rep-m-long"
+      ]
+     },
+     {
+      "schema_version": "1.0.0",
+      "record_type": "repetition",
+      "id": "rep-m-long-s3",
+      "revision": 1,
+      "source_ids": [
+       "arm-ring"
+      ],
+      "event_time_ms": 3000.0,
+      "available_at_ms": 3100.0,
+      "revision_time_ms": 3100.0,
+      "set_id": "set-a09-sample",
+      "ordinal": 4,
+      "start_ms": 1700.0,
+      "end_ms": 3000.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "supersedes": [
+       "rep-m-long"
+      ]
+     }
+    ],
+    "bilateral_groups": [],
+    "bilateral_group_records": [],
+    "alternating_relations": [],
+    "new_alternating_ids": [],
+    "handoffs": [],
+    "refused_events": [],
+    "history_events": [
+     {
+      "id": "rep-m-long",
+      "revision": 1,
+      "ordinal": 1,
+      "start_ms": 0.0,
+      "end_ms": 3000.0,
+      "side": "right",
+      "status": "superseded",
+      "countable": false,
+      "count_class": "completed_roundtrip",
+      "reason": "superseded_by_split",
+      "split_branch": "historical",
+      "split_decision": "historical_flex_gap_rule",
+      "split_from": null,
+      "rest_intervals": [
+       [
+        600.0,
+        800.0
+       ],
+       [
+        1500.0,
+        1700.0
+       ]
+      ],
+      "supersedes": [],
+      "replaced_by": [
+       "rep-m-long-s1",
+       "rep-m-long-s2",
+       "rep-m-long-s3"
+      ],
+      "flags": [
+       "split_parent",
+       "split_branch_historical"
+      ],
+      "handoff": null,
+      "candidate_ids": [
+       "m-long"
+      ],
+      "evidence_ids": [],
+      "source_ids": [
+       "arm-ring"
+      ],
+      "available_at_ms": 3100.0,
+      "revision_time_ms": 3100.0
+     },
+     {
+      "id": "rep-m-long-s1",
+      "revision": 1,
+      "ordinal": 2,
+      "start_ms": 0.0,
+      "end_ms": 600.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": null,
+      "split_branch": "historical",
+      "split_decision": "historical_flex_gap_rule",
+      "split_from": "rep-m-long",
+      "rest_intervals": [
+       [
+        600.0,
+        800.0
+       ],
+       [
+        1500.0,
+        1700.0
+       ]
+      ],
+      "supersedes": [
+       "rep-m-long"
+      ],
+      "replaced_by": [],
+      "flags": [
+       "split_child",
+       "split_branch_historical"
+      ],
+      "handoff": null,
+      "candidate_ids": [
+       "m-long"
+      ],
+      "evidence_ids": [],
+      "source_ids": [
+       "arm-ring"
+      ],
+      "available_at_ms": 3100.0,
+      "revision_time_ms": 3100.0
+     },
+     {
+      "id": "rep-m-long-s2",
+      "revision": 1,
+      "ordinal": 3,
+      "start_ms": 800.0,
+      "end_ms": 1500.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": null,
+      "split_branch": "historical",
+      "split_decision": "historical_flex_gap_rule",
+      "split_from": "rep-m-long",
+      "rest_intervals": [
+       [
+        600.0,
+        800.0
+       ],
+       [
+        1500.0,
+        1700.0
+       ]
+      ],
+      "supersedes": [
+       "rep-m-long"
+      ],
+      "replaced_by": [],
+      "flags": [
+       "split_child",
+       "split_branch_historical"
+      ],
+      "handoff": null,
+      "candidate_ids": [
+       "m-long"
+      ],
+      "evidence_ids": [],
+      "source_ids": [
+       "arm-ring"
+      ],
+      "available_at_ms": 3100.0,
+      "revision_time_ms": 3100.0
+     },
+     {
+      "id": "rep-m-long-s3",
+      "revision": 1,
+      "ordinal": 4,
+      "start_ms": 1700.0,
+      "end_ms": 3000.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": null,
+      "split_branch": "historical",
+      "split_decision": "historical_flex_gap_rule",
+      "split_from": "rep-m-long",
+      "rest_intervals": [
+       [
+        600.0,
+        800.0
+       ],
+       [
+        1500.0,
+        1700.0
+       ]
+      ],
+      "supersedes": [
+       "rep-m-long"
+      ],
+      "replaced_by": [],
+      "flags": [
+       "split_child",
+       "split_branch_historical"
+      ],
+      "handoff": null,
+      "candidate_ids": [
+       "m-long"
+      ],
+      "evidence_ids": [],
+      "source_ids": [
+       "arm-ring"
+      ],
+      "available_at_ms": 3100.0,
+      "revision_time_ms": 3100.0
+     }
+    ],
+    "replacement_records": [
+     {
+      "replacement_id": "repl-rep-m-long-r1",
+      "session_id": "sess-a09-sample",
+      "set_id": "set-a09-sample",
+      "parent_id": "rep-m-long",
+      "parent_revision": 1,
+      "previous_parent_revision": null,
+      "child_ids": [
+       "rep-m-long-s1",
+       "rep-m-long-s2",
+       "rep-m-long-s3"
+      ],
+      "child_revisions": [
+       1,
+       1,
+       1
+      ],
+      "earliest_affected_ms": 0.0,
+      "affected_ids": [
+       "rep-m-long",
+       "rep-m-long-s1",
+       "rep-m-long-s2",
+       "rep-m-long-s3"
+      ],
+      "rest_intervals": [
+       [
+        600.0,
+        800.0
+       ],
+       [
+        1500.0,
+        1700.0
+       ]
+      ],
+      "branch": "historical",
+      "reason": "historical_flex_gap_rule",
+      "evidence_ids": [],
+      "candidate_ids": [
+       "m-long"
+      ],
+      "revision_time_ms": 3100.0
+     }
+    ],
+    "recompute_notices": [
+     {
+      "notice_id": "a09-notice-set-a09-sample-0000",
+      "session_id": "sess-a09-sample",
+      "set_id": "set-a09-sample",
+      "set_revision": 0,
+      "reason": "ingest",
+      "earliest_affected_ms": 0.0,
+      "affected_ids": [
+       "rep-m-long",
+       "rep-m-long-s1",
+       "rep-m-long-s2",
+       "rep-m-long-s3"
+      ],
+      "replaces": [],
+      "creates": [
+       {
+        "rep_id": "rep-m-long-s1",
+        "start_ms": 0.0,
+        "end_ms": 600.0,
+        "source_ids": [
+         "arm-ring"
+        ],
+        "session_id": "sess-a09-sample"
+       },
+       {
+        "rep_id": "rep-m-long-s2",
+        "start_ms": 800.0,
+        "end_ms": 1500.0,
+        "source_ids": [
+         "arm-ring"
+        ],
+        "session_id": "sess-a09-sample"
+       },
+       {
+        "rep_id": "rep-m-long-s3",
+        "start_ms": 1700.0,
+        "end_ms": 3000.0,
+        "source_ids": [
+         "arm-ring"
+        ],
+        "session_id": "sess-a09-sample"
+       }
+      ],
+      "revision_time_ms": 3100.0
+     }
+    ],
+    "new_event_keys": [
+     "rep-m-long:r1",
+     "rep-m-long-s1:r1",
+     "rep-m-long-s2:r1",
+     "rep-m-long-s3:r1"
+    ],
+    "new_replacement_ids": [
+     "repl-rep-m-long-r1"
+    ],
+    "new_notice_set_revisions": [
+     0
+    ],
+    "new_group_ids": [],
+    "accepted_candidate_ids": [
+     "m-long",
+     "flex-0-0-600",
+     "flex-1-800-1500",
+     "flex-2-1700-3000"
+    ],
+    "duplicate_candidate_ids": [],
+    "accepted_evidence_ids": [],
+    "duplicate_evidence_ids": [],
+    "refused_event_ids": [],
+    "review_event_ids": [],
+    "receipt_results": [],
+    "ledger_watermark_ms": null
+   },
+   "actual": {
+    "changed": true,
+    "counts": {
+     "completed_roundtrip": 3,
+     "event_units": 3,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0,
+     "bilateral_groups": 0,
+     "by_side": {
+      "left": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "right": {
+       "completed_roundtrip": 3,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "midline": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "unknown": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "not_applicable": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      }
+     },
+     "alternating_relations": 0
+    },
+    "events": [
+     {
+      "id": "rep-m-long-s1",
+      "revision": 1,
+      "ordinal": 2,
+      "start_ms": 0.0,
+      "end_ms": 600.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": null,
+      "split_branch": "historical",
+      "split_decision": "historical_flex_gap_rule",
+      "split_from": "rep-m-long",
+      "rest_intervals": [
+       [
+        600.0,
+        800.0
+       ],
+       [
+        1500.0,
+        1700.0
+       ]
+      ],
+      "supersedes": [
+       "rep-m-long"
+      ],
+      "replaced_by": [],
+      "flags": [
+       "split_child",
+       "split_branch_historical"
+      ],
+      "handoff": null,
+      "candidate_ids": [
+       "m-long"
+      ],
+      "evidence_ids": [],
+      "source_ids": [
+       "arm-ring"
+      ],
+      "available_at_ms": 3100.0,
+      "revision_time_ms": 3100.0
+     },
+     {
+      "id": "rep-m-long-s2",
+      "revision": 1,
+      "ordinal": 3,
+      "start_ms": 800.0,
+      "end_ms": 1500.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": null,
+      "split_branch": "historical",
+      "split_decision": "historical_flex_gap_rule",
+      "split_from": "rep-m-long",
+      "rest_intervals": [
+       [
+        600.0,
+        800.0
+       ],
+       [
+        1500.0,
+        1700.0
+       ]
+      ],
+      "supersedes": [
+       "rep-m-long"
+      ],
+      "replaced_by": [],
+      "flags": [
+       "split_child",
+       "split_branch_historical"
+      ],
+      "handoff": null,
+      "candidate_ids": [
+       "m-long"
+      ],
+      "evidence_ids": [],
+      "source_ids": [
+       "arm-ring"
+      ],
+      "available_at_ms": 3100.0,
+      "revision_time_ms": 3100.0
+     },
+     {
+      "id": "rep-m-long-s3",
+      "revision": 1,
+      "ordinal": 4,
+      "start_ms": 1700.0,
+      "end_ms": 3000.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": null,
+      "split_branch": "historical",
+      "split_decision": "historical_flex_gap_rule",
+      "split_from": "rep-m-long",
+      "rest_intervals": [
+       [
+        600.0,
+        800.0
+       ],
+       [
+        1500.0,
+        1700.0
+       ]
+      ],
+      "supersedes": [
+       "rep-m-long"
+      ],
+      "replaced_by": [],
+      "flags": [
+       "split_child",
+       "split_branch_historical"
+      ],
+      "handoff": null,
+      "candidate_ids": [
+       "m-long"
+      ],
+      "evidence_ids": [],
+      "source_ids": [
+       "arm-ring"
+      ],
+      "available_at_ms": 3100.0,
+      "revision_time_ms": 3100.0
+     }
+    ],
+    "repetition_records": [
+     {
+      "schema_version": "1.0.0",
+      "record_type": "repetition",
+      "id": "rep-m-long-s1",
+      "revision": 1,
+      "source_ids": [
+       "arm-ring"
+      ],
+      "event_time_ms": 600.0,
+      "available_at_ms": 3100.0,
+      "revision_time_ms": 3100.0,
+      "set_id": "set-a09-sample",
+      "ordinal": 2,
+      "start_ms": 0.0,
+      "end_ms": 600.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "supersedes": [
+       "rep-m-long"
+      ]
+     },
+     {
+      "schema_version": "1.0.0",
+      "record_type": "repetition",
+      "id": "rep-m-long-s2",
+      "revision": 1,
+      "source_ids": [
+       "arm-ring"
+      ],
+      "event_time_ms": 1500.0,
+      "available_at_ms": 3100.0,
+      "revision_time_ms": 3100.0,
+      "set_id": "set-a09-sample",
+      "ordinal": 3,
+      "start_ms": 800.0,
+      "end_ms": 1500.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "supersedes": [
+       "rep-m-long"
+      ]
+     },
+     {
+      "schema_version": "1.0.0",
+      "record_type": "repetition",
+      "id": "rep-m-long-s3",
+      "revision": 1,
+      "source_ids": [
+       "arm-ring"
+      ],
+      "event_time_ms": 3000.0,
+      "available_at_ms": 3100.0,
+      "revision_time_ms": 3100.0,
+      "set_id": "set-a09-sample",
+      "ordinal": 4,
+      "start_ms": 1700.0,
+      "end_ms": 3000.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "supersedes": [
+       "rep-m-long"
+      ]
+     }
+    ],
+    "bilateral_groups": [],
+    "bilateral_group_records": [],
+    "alternating_relations": [],
+    "new_alternating_ids": [],
+    "handoffs": [],
+    "refused_events": [],
+    "history_events": [
+     {
+      "id": "rep-m-long",
+      "revision": 1,
+      "ordinal": 1,
+      "start_ms": 0.0,
+      "end_ms": 3000.0,
+      "side": "right",
+      "status": "superseded",
+      "countable": false,
+      "count_class": "completed_roundtrip",
+      "reason": "superseded_by_split",
+      "split_branch": "historical",
+      "split_decision": "historical_flex_gap_rule",
+      "split_from": null,
+      "rest_intervals": [
+       [
+        600.0,
+        800.0
+       ],
+       [
+        1500.0,
+        1700.0
+       ]
+      ],
+      "supersedes": [],
+      "replaced_by": [
+       "rep-m-long-s1",
+       "rep-m-long-s2",
+       "rep-m-long-s3"
+      ],
+      "flags": [
+       "split_parent",
+       "split_branch_historical"
+      ],
+      "handoff": null,
+      "candidate_ids": [
+       "m-long"
+      ],
+      "evidence_ids": [],
+      "source_ids": [
+       "arm-ring"
+      ],
+      "available_at_ms": 3100.0,
+      "revision_time_ms": 3100.0
+     },
+     {
+      "id": "rep-m-long-s1",
+      "revision": 1,
+      "ordinal": 2,
+      "start_ms": 0.0,
+      "end_ms": 600.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": null,
+      "split_branch": "historical",
+      "split_decision": "historical_flex_gap_rule",
+      "split_from": "rep-m-long",
+      "rest_intervals": [
+       [
+        600.0,
+        800.0
+       ],
+       [
+        1500.0,
+        1700.0
+       ]
+      ],
+      "supersedes": [
+       "rep-m-long"
+      ],
+      "replaced_by": [],
+      "flags": [
+       "split_child",
+       "split_branch_historical"
+      ],
+      "handoff": null,
+      "candidate_ids": [
+       "m-long"
+      ],
+      "evidence_ids": [],
+      "source_ids": [
+       "arm-ring"
+      ],
+      "available_at_ms": 3100.0,
+      "revision_time_ms": 3100.0
+     },
+     {
+      "id": "rep-m-long-s2",
+      "revision": 1,
+      "ordinal": 3,
+      "start_ms": 800.0,
+      "end_ms": 1500.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": null,
+      "split_branch": "historical",
+      "split_decision": "historical_flex_gap_rule",
+      "split_from": "rep-m-long",
+      "rest_intervals": [
+       [
+        600.0,
+        800.0
+       ],
+       [
+        1500.0,
+        1700.0
+       ]
+      ],
+      "supersedes": [
+       "rep-m-long"
+      ],
+      "replaced_by": [],
+      "flags": [
+       "split_child",
+       "split_branch_historical"
+      ],
+      "handoff": null,
+      "candidate_ids": [
+       "m-long"
+      ],
+      "evidence_ids": [],
+      "source_ids": [
+       "arm-ring"
+      ],
+      "available_at_ms": 3100.0,
+      "revision_time_ms": 3100.0
+     },
+     {
+      "id": "rep-m-long-s3",
+      "revision": 1,
+      "ordinal": 4,
+      "start_ms": 1700.0,
+      "end_ms": 3000.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": null,
+      "split_branch": "historical",
+      "split_decision": "historical_flex_gap_rule",
+      "split_from": "rep-m-long",
+      "rest_intervals": [
+       [
+        600.0,
+        800.0
+       ],
+       [
+        1500.0,
+        1700.0
+       ]
+      ],
+      "supersedes": [
+       "rep-m-long"
+      ],
+      "replaced_by": [],
+      "flags": [
+       "split_child",
+       "split_branch_historical"
+      ],
+      "handoff": null,
+      "candidate_ids": [
+       "m-long"
+      ],
+      "evidence_ids": [],
+      "source_ids": [
+       "arm-ring"
+      ],
+      "available_at_ms": 3100.0,
+      "revision_time_ms": 3100.0
+     }
+    ],
+    "replacement_records": [
+     {
+      "replacement_id": "repl-rep-m-long-r1",
+      "session_id": "sess-a09-sample",
+      "set_id": "set-a09-sample",
+      "parent_id": "rep-m-long",
+      "parent_revision": 1,
+      "previous_parent_revision": null,
+      "child_ids": [
+       "rep-m-long-s1",
+       "rep-m-long-s2",
+       "rep-m-long-s3"
+      ],
+      "child_revisions": [
+       1,
+       1,
+       1
+      ],
+      "earliest_affected_ms": 0.0,
+      "affected_ids": [
+       "rep-m-long",
+       "rep-m-long-s1",
+       "rep-m-long-s2",
+       "rep-m-long-s3"
+      ],
+      "rest_intervals": [
+       [
+        600.0,
+        800.0
+       ],
+       [
+        1500.0,
+        1700.0
+       ]
+      ],
+      "branch": "historical",
+      "reason": "historical_flex_gap_rule",
+      "evidence_ids": [],
+      "candidate_ids": [
+       "m-long"
+      ],
+      "revision_time_ms": 3100.0
+     }
+    ],
+    "recompute_notices": [
+     {
+      "notice_id": "a09-notice-set-a09-sample-0000",
+      "session_id": "sess-a09-sample",
+      "set_id": "set-a09-sample",
+      "set_revision": 0,
+      "reason": "ingest",
+      "earliest_affected_ms": 0.0,
+      "affected_ids": [
+       "rep-m-long",
+       "rep-m-long-s1",
+       "rep-m-long-s2",
+       "rep-m-long-s3"
+      ],
+      "replaces": [],
+      "creates": [
+       {
+        "rep_id": "rep-m-long-s1",
+        "start_ms": 0.0,
+        "end_ms": 600.0,
+        "source_ids": [
+         "arm-ring"
+        ],
+        "session_id": "sess-a09-sample"
+       },
+       {
+        "rep_id": "rep-m-long-s2",
+        "start_ms": 800.0,
+        "end_ms": 1500.0,
+        "source_ids": [
+         "arm-ring"
+        ],
+        "session_id": "sess-a09-sample"
+       },
+       {
+        "rep_id": "rep-m-long-s3",
+        "start_ms": 1700.0,
+        "end_ms": 3000.0,
+        "source_ids": [
+         "arm-ring"
+        ],
+        "session_id": "sess-a09-sample"
+       }
+      ],
+      "revision_time_ms": 3100.0
+     }
+    ],
+    "new_event_keys": [
+     "rep-m-long:r1",
+     "rep-m-long-s1:r1",
+     "rep-m-long-s2:r1",
+     "rep-m-long-s3:r1"
+    ],
+    "new_replacement_ids": [
+     "repl-rep-m-long-r1"
+    ],
+    "new_notice_set_revisions": [
+     0
+    ],
+    "new_group_ids": [],
+    "accepted_candidate_ids": [
+     "m-long",
+     "flex-0-0-600",
+     "flex-1-800-1500",
+     "flex-2-1700-3000"
+    ],
+    "duplicate_candidate_ids": [],
+    "accepted_evidence_ids": [],
+    "duplicate_evidence_ids": [],
+    "refused_event_ids": [],
+    "review_event_ids": [],
+    "receipt_results": [],
+    "ledger_watermark_ms": null
+   }
+  }
+ ],
+ "expected_equals_actual": true,
+ "upstream": {}
+}

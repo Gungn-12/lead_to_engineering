@@ -1,0 +1,114 @@
+{
+  "schema_version": "a17.7b.final_verification.v1",
+  "owner": "A17",
+  "delivery_version": "A17-B7B-R1",
+  "node_version": "v24.15.0",
+  "python_version": "3.13.9",
+  "all_exit_zero": true,
+  "steps": [
+    {
+      "name": "build_reference",
+      "cmd": [
+        "python3",
+        "-B",
+        "experiments/A17/7b/build_7b_reference.py"
+      ],
+      "exit_code": 0,
+      "seconds": 1.199,
+      "log": "experiments/A17/7b/build_7b_reference.log",
+      "stdout_tail": "\"pending\": 0,\n    \"refused\": 0\n   },\n   \"not_applicable\": {\n    \"completed_roundtrip\": 0,\n    \"attempts\": 0,\n    \"non_target\": 0,\n    \"pending\": 0,\n    \"refused\": 0\n   }\n  },\n  \"alternating_relations\": 0\n },\n \"a11_phase\": {\n  \"status\": \"available\",\n  \"turn_time_ms\": 5560.0,\n  \"phases\": [\n   [\n    \"concentric\",\n    5000.0,\n    5560.0\n   ],\n   [\n    \"eccentric\",\n    5560.0,\n    5700.0\n   ]\n  ]\n }\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "node_7b_parity",
+      "cmd": [
+        "node",
+        "deployment/cli/run_7b_parity.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.044,
+      "log": "experiments/A17/7b/run_7b_parity.log",
+      "stdout_tail": "\n  \"max_abs_diff_any_float\": 0,\n  \"first_divergence\": null,\n  \"shadow_stats\": {\n    \"blocksDecoded\": 75,\n    \"decodeErrors\": 0,\n    \"acceptedSteps\": 75,\n    \"duplicateSteps\": 0,\n    \"sessionMismatchSteps\": 0,\n    \"boxes\": 75,\n    \"candidates\": 1,\n    \"ledgerWrites\": 0,\n    \"countWrites\": 0,\n    \"promptWrites\": 0,\n    \"audioCalls\": 0\n  },\n  \"ingest_ok\": true,\n  \"n_boxes\": 75,\n  \"n_candidates\": 1\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "local_injection",
+      "cmd": [
+        "python3",
+        "-B",
+        "experiments/A17/7b/verify_local_injection_7b.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.288,
+      "log": "experiments/A17/7b/local_injection_7b.log",
+      "stdout_tail": "{\"total_checks\": 18, \"passed\": 18, \"failed\": 0, \"ok\": true}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "regression_7a_parity",
+      "cmd": [
+        "node",
+        "deployment/cli/run_parity_7a.mjs",
+        "--quiet"
+      ],
+      "exit_code": 0,
+      "seconds": 0.077,
+      "log": "experiments/A17/7b/regression_7a_parity_7b.log",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "name": "regression_export_check",
+      "cmd": [
+        "python3",
+        "-B",
+        "deployment/export_model.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "seconds": 1.533,
+      "log": "experiments/A17/7b/regression_export_check_7b.log",
+      "stdout_tail": "{\"checked\": 16, \"problems\": [], \"ok\": true}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "node_test_7b",
+      "cmd": [
+        "node",
+        "--test",
+        "deployment/tests/01_bundle_loader.test.mjs",
+        "deployment/tests/02_parity.test.mjs",
+        "deployment/tests/03_numerics.test.mjs",
+        "deployment/tests/04_smb1_stream.test.mjs",
+        "deployment/tests/05_ingest_state.test.mjs",
+        "deployment/tests/06_detector_stream_7b.test.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.3,
+      "log": "experiments/A17/7b/node_test_7b.log",
+      "stdout_tail": " 2 frames (3.415416ms)\n✔ contract names: processBlock/finalizeSet need explicit shadow runtime configuration (2.158667ms)\n✔ 7B parity CLI: 29/29 checks and exact zero float difference (54.962583ms)\n✔ local injection result is explicitly labelled LOCAL_ONLY (not end-to-end, no takeover) (0.108792ms)\nℹ tests 51\nℹ suites 0\nℹ pass 51\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 274.07575\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "pytest_7b",
+      "cmd": [
+        "python3",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "tests/unit/A17/",
+        "-q",
+        "--junitxml=experiments/A17/7b/pytest_7b.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 2.515,
+      "log": "experiments/A17/7b/pytest_7b.log",
+      "stdout_tail": ".................                                                        [100%]\n- generated xml file: /Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A17/7b/pytest_7b.xml -\n17 passed in 2.21s\n",
+      "stderr_tail": ""
+    }
+  ],
+  "w_unchanged": true,
+  "patch_dry_run_exit_code": 0
+}

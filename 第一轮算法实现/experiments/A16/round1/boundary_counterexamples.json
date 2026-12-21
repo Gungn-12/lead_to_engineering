@@ -1,0 +1,54 @@
+{
+  "description": "A16 round-1 boundary counterexamples: exact expected discrete outcomes. Synthetic fixed inputs, no measured data. All are executed by tests/unit/A16/test_a16_acceptance.py and test_a16_review.py; no unresolved implementation failure remains (0 failed).",
+  "condition_notes": "All examples use the standard 7 conditions and a same-set prompt with aggregation=mean, mdc=4.0 deg, valid same-condition MDC metadata.",
+  "examples": [
+    {
+      "id": "delta_equals_mdc",
+      "input": "pre upper_arm_forward_deg=[30,32], post=[27,27], lean_back=[8,8] both, elbow_rom=[100,100] both",
+      "expected": "status=not_confirmed, improved=false, changes.target_deviation_delta=4.0, reasons contains delta_not_above_mdc",
+      "test": "tests/unit/A16/test_a16_acceptance.py::test_acceptance_2_difference_equal_to_mdc_does_not_pass"
+    },
+    {
+      "id": "new_lean_back",
+      "input": "pre target=[30,32], post target=[25,25], post lean_back=[20,20] (was 8), rom unchanged",
+      "expected": "status=not_confirmed, improved=false, changes.trunk_lean_back_delta_deg=12.0, reasons contains lean_back_increased",
+      "test": "tests/unit/A16/test_a16_acceptance.py::test_acceptance_2_obvious_lean_back_increase_or_rom_shrink_does_not_pass"
+    },
+    {
+      "id": "rom_shrink",
+      "input": "pre target=[30,32], post target=[25,25], post elbow_rom=[70,70] (was 100), lean unchanged",
+      "expected": "status=not_confirmed, improved=false, changes.elbow_rom_delta_deg=-30.0, reasons contains rom_shrunk",
+      "test": "tests/unit/A16/test_a16_acceptance.py::test_acceptance_2_obvious_lean_back_increase_or_rom_shrink_does_not_pass"
+    },
+    {
+      "id": "only_one_valid_followup",
+      "input": "single valid post rep 11 (forward=25)",
+      "expected": "status=pending, improved=null, reasons contains insufficient_followup_valid_reps",
+      "test": "tests/unit/A16/test_a16_acceptance.py::test_acceptance_3_only_one_valid_post_prompt_rep_is_pending"
+    },
+    {
+      "id": "hip_occluded",
+      "input": "two valid post reps but visibility.hip=false",
+      "expected": "status=pending, improved=null, reasons contains compensation_evidence_unavailable and hip_landmark_occluded",
+      "test": "tests/unit/A16/test_a16_acceptance.py::test_acceptance_3_hip_occlusion_cannot_claim_compensation_was_excluded"
+    },
+    {
+      "id": "missing_amplitude_evidence",
+      "input": "valid compensation + tempo + EMG clues but no rom_assessment evidence",
+      "expected": "selected=compensation_obvious (not rom_short); rom_short.eligible=false, suppression_reason=amplitude_evidence_missing",
+      "test": "tests/unit/A16/test_a16_acceptance.py::test_acceptance_1_without_amplitude_evidence_short_rom_is_not_judged"
+    },
+    {
+      "id": "insufficient_reference",
+      "input": "two valid tempo reps only (no third valid rep)",
+      "expected": "tempo entry status=pending, value=null, reason=insufficient_valid_repetitions, n_valid=2; ROM has no visible observations -> unavailable/no_observations_visible",
+      "sample": "experiments/A16/round1/reference_insufficient.snapshot.json"
+    },
+    {
+      "id": "revision_invalidation",
+      "input": "rep-2 EMG rev2 available_at_ms=5000 marks emg_clean=false; snapshot before at as_of=4500, after at as_of=6000",
+      "expected": "before revision=1 value=120 n_valid=4; after revision=2 value=140 n_valid=3; old snapshot unchanged and replayed unchanged",
+      "sample": "experiments/A16/round1/revision_invalidation.log.json"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+A18 B3-R1 scope check (2026-12-20)
+root=/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现
+files modified/created since 2026-12-20 15:55 in E: 28
+A18-owned files outside allowed paths: 0
+allowed paths: tests/integration/, tests/fixtures/acceptance/, tests/unit/A18/, tests/regression/, tests/performance/, reports/acceptance/, experiments/A18/, configs/A18/, docs/modules/A18.md, reports/handoff/A18_交接报告.md
+previous batch2 manifest: 51 entries; 3 changed (expected append-only: ['docs/modules/A18.md', 'reports/acceptance/README.md', 'reports/handoff/A18_交接报告.md']); unchanged=48
+note: only three prior authorized files were appended (docs/modules/A18.md, reports/acceptance/README.md, reports/handoff/A18_交接报告.md); all other previous entries still match; old results untouched.
+
+docs/modules/A18.md
+experiments/A18/batch3/negative_control.json
+experiments/A18/batch3/negative_control.log
+experiments/A18/batch3/negative_control.py
+experiments/A18/batch3/previous_manifest_check.log
+experiments/A18/batch3/pytest_A04.log
+experiments/A18/batch3/pytest_A04.xml
+experiments/A18/batch3/pytest_A05.log
+experiments/A18/batch3/pytest_A05.xml
+experiments/A18/batch3/pytest_A08.log
+experiments/A18/batch3/pytest_A08.xml
+experiments/A18/batch3/pytest_A18_batch3.log
+experiments/A18/batch3/pytest_all.log
+experiments/A18/batch3/pytest_all.xml
+experiments/A18/batch3/run_batch3_acceptance.log
+experiments/A18/batch3/run_batch3_acceptance.py
+experiments/A18/batch3/test_summary.json
+reports/acceptance/A18_batch3_round1/batch3_result.json
+reports/acceptance/A18_batch3_round1/blockers.json
+reports/acceptance/A18_batch3_round1/evidence_index.json
+reports/acceptance/A18_batch3_round1/minimal_failure_examples.json
+reports/acceptance/A18_batch3_round1/results_by_id.json
+reports/acceptance/A18_batch3_round1/summary.md
+reports/acceptance/README.md
+reports/handoff/A18_交接报告.md
+tests/fixtures/acceptance/batch3/expected.v1.json
+tests/integration/a18_acceptance/batch3.py
+tests/unit/A18/test_batch3_acceptance.py

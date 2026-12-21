@@ -1,0 +1,267 @@
+{
+ "schema_version": "a18.acceptance.batch6.evidence_index.v1",
+ "by_id": {
+  "A14-01": {
+   "evidence": [
+    {
+     "path": "experiments/A14/acceptance_map.json",
+     "sha256": "0f405e47539b85066259bef357b5a068dbb6801b03262d66c2a5627973f8a237"
+    },
+    {
+     "path": "experiments/A14/minimal_example_output.json",
+     "sha256": "52bf4a2161d6ab7fc631bfd620da151fd36212f01a919a4d370048ea7abcd6b6"
+    },
+    {
+     "path": "docs/modules/A14.md",
+     "sha256": "9ecdcb458cdfab175b38466145bb66a07c4b34f218285e8e095f163cc56f87d2"
+    },
+    {
+     "path": "reports/handoff/A14_交接报告.md",
+     "sha256": "00f41ea99063c7c825cd334d418b07d5b7d7aa4f9fb472c5eed4f39c97b4cc74"
+    }
+   ],
+   "subchecks": [
+    "A14-01_independent_probe"
+   ]
+  },
+  "A14-02": {
+   "evidence": [
+    {
+     "path": "experiments/A14/acceptance_map.json",
+     "sha256": "0f405e47539b85066259bef357b5a068dbb6801b03262d66c2a5627973f8a237"
+    },
+    {
+     "path": "experiments/A14/minimal_example_output.json",
+     "sha256": "52bf4a2161d6ab7fc631bfd620da151fd36212f01a919a4d370048ea7abcd6b6"
+    },
+    {
+     "path": "docs/modules/A14.md",
+     "sha256": "9ecdcb458cdfab175b38466145bb66a07c4b34f218285e8e095f163cc56f87d2"
+    },
+    {
+     "path": "reports/handoff/A14_交接报告.md",
+     "sha256": "00f41ea99063c7c825cd334d418b07d5b7d7aa4f9fb472c5eed4f39c97b4cc74"
+    }
+   ],
+   "subchecks": [
+    "A14-02_independent_probe"
+   ]
+  },
+  "A14-03": {
+   "evidence": [
+    {
+     "path": "experiments/A14/acceptance_map.json",
+     "sha256": "0f405e47539b85066259bef357b5a068dbb6801b03262d66c2a5627973f8a237"
+    },
+    {
+     "path": "experiments/A14/minimal_example_output.json",
+     "sha256": "52bf4a2161d6ab7fc631bfd620da151fd36212f01a919a4d370048ea7abcd6b6"
+    },
+    {
+     "path": "docs/modules/A14.md",
+     "sha256": "9ecdcb458cdfab175b38466145bb66a07c4b34f218285e8e095f163cc56f87d2"
+    },
+    {
+     "path": "reports/handoff/A14_交接报告.md",
+     "sha256": "00f41ea99063c7c825cd334d418b07d5b7d7aa4f9fb472c5eed4f39c97b4cc74"
+    }
+   ],
+   "subchecks": [
+    "A14-03_independent_probe"
+   ]
+  },
+  "A15-01": {
+   "evidence": [
+    {
+     "path": "experiments/A15/required_checks.json",
+     "sha256": "89b4762ceaa5f71d4364a939cabdc2069f6659969c214bc077ab4b19bf18fb33"
+    },
+    {
+     "path": "experiments/A15/minimal_example_output.json",
+     "sha256": "e3f70a94961ddb296f0eee4e255972c2ca26a4fbe236f35f28d8f15c7f548329"
+    },
+    {
+     "path": "docs/modules/A15.md",
+     "sha256": "a9c8bcaeaf8316c3275da6dbe16c5321ecf42f12ac422ef82f18b4fe0d1f7500"
+    },
+    {
+     "path": "reports/handoff/A15_交接报告.md",
+     "sha256": "3ccb8eb17da8724719d874d288d0ece90a26b825b38cb95e7466c3710a222287"
+    }
+   ],
+   "subchecks": [
+    "A15-01_independent_probe"
+   ]
+  },
+  "A15-02": {
+   "evidence": [
+    {
+     "path": "experiments/A15/required_checks.json",
+     "sha256": "89b4762ceaa5f71d4364a939cabdc2069f6659969c214bc077ab4b19bf18fb33"
+    },
+    {
+     "path": "experiments/A15/minimal_example_output.json",
+     "sha256": "e3f70a94961ddb296f0eee4e255972c2ca26a4fbe236f35f28d8f15c7f548329"
+    },
+    {
+     "path": "docs/modules/A15.md",
+     "sha256": "a9c8bcaeaf8316c3275da6dbe16c5321ecf42f12ac422ef82f18b4fe0d1f7500"
+    },
+    {
+     "path": "reports/handoff/A15_交接报告.md",
+     "sha256": "3ccb8eb17da8724719d874d288d0ece90a26b825b38cb95e7466c3710a222287"
+    }
+   ],
+   "subchecks": [
+    "A15-02_independent_probe"
+   ]
+  },
+  "A15-03": {
+   "evidence": [
+    {
+     "path": "experiments/A15/required_checks.json",
+     "sha256": "89b4762ceaa5f71d4364a939cabdc2069f6659969c214bc077ab4b19bf18fb33"
+    },
+    {
+     "path": "experiments/A15/minimal_example_output.json",
+     "sha256": "e3f70a94961ddb296f0eee4e255972c2ca26a4fbe236f35f28d8f15c7f548329"
+    },
+    {
+     "path": "docs/modules/A15.md",
+     "sha256": "a9c8bcaeaf8316c3275da6dbe16c5321ecf42f12ac422ef82f18b4fe0d1f7500"
+    },
+    {
+     "path": "reports/handoff/A15_交接报告.md",
+     "sha256": "3ccb8eb17da8724719d874d288d0ece90a26b825b38cb95e7466c3710a222287"
+    }
+   ],
+   "subchecks": [
+    "A15-03_independent_probe"
+   ]
+  },
+  "A16-01": {
+   "evidence": [
+    {
+     "path": "experiments/A16/round2/round2_integration_evidence.json",
+     "sha256": "8c98f55bf91ca948cf62f21df25e0297b6f5732eec4bae8629f0a62fae9a6fca"
+    },
+    {
+     "path": "tests/unit/A16/test_a16_acceptance.py",
+     "sha256": "9c685e625c6236408de7c35096a87b4dd22015a1c8b1f41e6ff09e1e172f277e"
+    },
+    {
+     "path": "docs/modules/A16.md",
+     "sha256": "df8e25542bd25fae9fa38bf9c5db60ac466e50919584b7a466f5902d16f3401a"
+    },
+    {
+     "path": "reports/handoff/A16_交接报告.md",
+     "sha256": "f75c6c0c62e4bd87dd2d7d736da807c2aa58842894e868a6eaa725b4a3952d22"
+    }
+   ],
+   "subchecks": [
+    "A16-01_independent_probe"
+   ]
+  },
+  "A16-02": {
+   "evidence": [
+    {
+     "path": "experiments/A16/round2/round2_integration_evidence.json",
+     "sha256": "8c98f55bf91ca948cf62f21df25e0297b6f5732eec4bae8629f0a62fae9a6fca"
+    },
+    {
+     "path": "tests/unit/A16/test_a16_acceptance.py",
+     "sha256": "9c685e625c6236408de7c35096a87b4dd22015a1c8b1f41e6ff09e1e172f277e"
+    },
+    {
+     "path": "docs/modules/A16.md",
+     "sha256": "df8e25542bd25fae9fa38bf9c5db60ac466e50919584b7a466f5902d16f3401a"
+    },
+    {
+     "path": "reports/handoff/A16_交接报告.md",
+     "sha256": "f75c6c0c62e4bd87dd2d7d736da807c2aa58842894e868a6eaa725b4a3952d22"
+    }
+   ],
+   "subchecks": [
+    "A16-02_independent_probe"
+   ]
+  },
+  "A16-03": {
+   "evidence": [
+    {
+     "path": "experiments/A16/round2/round2_integration_evidence.json",
+     "sha256": "8c98f55bf91ca948cf62f21df25e0297b6f5732eec4bae8629f0a62fae9a6fca"
+    },
+    {
+     "path": "tests/unit/A16/test_a16_acceptance.py",
+     "sha256": "9c685e625c6236408de7c35096a87b4dd22015a1c8b1f41e6ff09e1e172f277e"
+    },
+    {
+     "path": "docs/modules/A16.md",
+     "sha256": "df8e25542bd25fae9fa38bf9c5db60ac466e50919584b7a466f5902d16f3401a"
+    },
+    {
+     "path": "reports/handoff/A16_交接报告.md",
+     "sha256": "f75c6c0c62e4bd87dd2d7d736da807c2aa58842894e868a6eaa725b4a3952d22"
+    }
+   ],
+   "subchecks": [
+    "A16-03_independent_probe"
+   ]
+  },
+  "A09-04": {
+   "evidence": [
+    {
+     "path": "experiments/A09/batch6_a15_integration_check.json",
+     "sha256": "df66f2bcbed94d5753457d06e21f83e72110b88068265bdb3b65d081fbde4621"
+    },
+    {
+     "path": "experiments/A15/required_checks.json",
+     "sha256": "89b4762ceaa5f71d4364a939cabdc2069f6659969c214bc077ab4b19bf18fb33"
+    },
+    {
+     "path": "tests/unit/A09/test_a15_pairing_integration.py",
+     "sha256": "a6a7ee01f432d773c264be71ce5b1ddcc65bb03b04a8e35eca13d72c55d3fc77"
+    },
+    {
+     "path": "tests/unit/A15/test_a09_receipts.py",
+     "sha256": "e224767895b759eab696f4e6dddb3558040b7fa685a6782c74b16f5d385a2014"
+    },
+    {
+     "path": "docs/modules/A09.md",
+     "sha256": "9e94467d59b10e2e41d5357190b27285dfac7dd1ce845c3f1f1df33fbe7dbbb2"
+    }
+   ],
+   "subchecks": [
+    "A09_04_real_A15_sync_receipts_replay_and_alternating"
+   ]
+  }
+ },
+ "write_order_evidence": [
+  {
+   "path": "experiments/A16/round2/round2_integration_evidence.json",
+   "sha256": "8c98f55bf91ca948cf62f21df25e0297b6f5732eec4bae8629f0a62fae9a6fca"
+  },
+  {
+   "path": "experiments/A16/round2/build_round2_evidence.py",
+   "sha256": "d2a3671852112873d6e1435388f2d63e3035177d642c364cb49f1a3d9838d761"
+  },
+  {
+   "path": "docs/modules/A16.md",
+   "sha256": "df8e25542bd25fae9fa38bf9c5db60ac466e50919584b7a466f5902d16f3401a"
+  },
+  {
+   "path": "reports/handoff/A16_交接报告.md",
+   "sha256": "f75c6c0c62e4bd87dd2d7d736da807c2aa58842894e868a6eaa725b4a3952d22"
+  }
+ ],
+ "special_paths": {
+  "expected_fixture": "tests/fixtures/acceptance/batch6/expected.v1.json",
+  "a00_integration": "docs/integration/batch6_integration.md",
+  "a00_audits": "experiments/A00/batch6_integration/",
+  "a14": "experiments/A14/",
+  "a15": "experiments/A15/",
+  "a16_round2": "experiments/A16/round2/",
+  "a09_batch6": "experiments/A09/batch6_a15_integration_check.json",
+  "tests_logs": "experiments/A18/batch6/"
+ }
+}

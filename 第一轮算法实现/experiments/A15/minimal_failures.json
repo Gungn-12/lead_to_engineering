@@ -1,0 +1,9 @@
+{
+  "module": "A15",
+  "version": "A15-B6-R1",
+  "final_unresolved_unit_or_check_failures": [],
+  "interpretation": "No failing A15 unit or required check remains on deterministic synthetic inputs. This does not claim real-device validation.",
+  "first_iteration_history": "experiments/A15/validation_iteration_history.json",
+  "retained_final_gap": "experiments/A15/unresolved_interface_gap.json",
+  "gap_summary": "A09-B5 has no receipt retraction/supersedes API. After T4 rematching, A15 state correctly emits a new pairing_version/new receipt, but the same existing A09 ledger keeps the old group and rejects the new membership receipt as member_already_grouped. A15 does not modify A09; full-history rebuild or an A09 interface change is required."
+}

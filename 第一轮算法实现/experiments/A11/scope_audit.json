@@ -1,0 +1,219 @@
+{
+  "allowed_roots": [
+    "smartmuscle/phase/",
+    "tests/unit/A11/",
+    "docs/modules/A11.md",
+    "experiments/A11/",
+    "reports/handoff/A11_交接报告.md",
+    "configs/A11/"
+  ],
+  "changed_in_scope": [
+    {
+      "mtime": "2026-12-20T13:34:37.540539+00:00",
+      "path": "configs/A11/README.md",
+      "size": 1234
+    },
+    {
+      "mtime": "2026-12-20T13:34:37.536391+00:00",
+      "path": "configs/A11/phase.v1.json",
+      "size": 6029
+    },
+    {
+      "mtime": "2026-12-20T13:38:01.980549+00:00",
+      "path": "docs/modules/A11.md",
+      "size": 15578
+    },
+    {
+      "mtime": "2026-12-20T13:38:01.984267+00:00",
+      "path": "experiments/A11/README.md",
+      "size": 1836
+    },
+    {
+      "mtime": "2026-12-20T13:38:12.252604+00:00",
+      "path": "experiments/A11/acceptance_map.json",
+      "size": 7037
+    },
+    {
+      "mtime": "2026-12-20T13:39:06.490176+00:00",
+      "path": "experiments/A11/audit_scope.py",
+      "size": 2933
+    },
+    {
+      "mtime": "2026-12-20T13:40:08.150133+00:00",
+      "path": "experiments/A11/full_repo_pytest.log",
+      "size": 757
+    },
+    {
+      "mtime": "2026-12-20T13:39:26.702271+00:00",
+      "path": "experiments/A11/historical_single_turn_metrics.json",
+      "size": 7646
+    },
+    {
+      "mtime": "2026-12-20T13:39:26.696182+00:00",
+      "path": "experiments/A11/historical_single_turn_predictions.csv",
+      "size": 167870
+    },
+    {
+      "mtime": "2026-12-20T13:38:57.577538+00:00",
+      "path": "experiments/A11/minimal_example.log",
+      "size": 2408
+    },
+    {
+      "mtime": "2026-12-20T13:37:19.111621+00:00",
+      "path": "experiments/A11/minimal_example.py",
+      "size": 3321
+    },
+    {
+      "mtime": "2026-12-20T13:38:57.559643+00:00",
+      "path": "experiments/A11/minimal_example_output.json",
+      "size": 2392
+    },
+    {
+      "mtime": "2026-12-20T13:38:57.374421+00:00",
+      "path": "experiments/A11/minimal_failures.json",
+      "size": 6765
+    },
+    {
+      "mtime": "2026-12-20T13:39:42.382777+00:00",
+      "path": "experiments/A11/pytest.log",
+      "size": 242
+    },
+    {
+      "mtime": "2026-12-20T13:39:42.343376+00:00",
+      "path": "experiments/A11/pytest_results.xml",
+      "size": 8747
+    },
+    {
+      "mtime": "2026-12-20T13:39:26.743145+00:00",
+      "path": "experiments/A11/reproduce_historical.log",
+      "size": 124
+    },
+    {
+      "mtime": "2026-12-20T13:39:21.943678+00:00",
+      "path": "experiments/A11/reproduce_historical.py",
+      "size": 10713
+    },
+    {
+      "mtime": "2026-12-20T13:38:57.390935+00:00",
+      "path": "experiments/A11/reproduce_synthetic.log",
+      "size": 5408
+    },
+    {
+      "mtime": "2026-12-20T13:36:54.417286+00:00",
+      "path": "experiments/A11/reproduce_synthetic.py",
+      "size": 11258
+    },
+    {
+      "mtime": "2026-12-20T13:39:42.412392+00:00",
+      "path": "experiments/A11/ruff.log",
+      "size": 35
+    },
+    {
+      "mtime": "2026-12-20T13:40:56.549967+00:00",
+      "path": "experiments/A11/scope_audit.log",
+      "size": 0
+    },
+    {
+      "mtime": "2026-12-20T13:38:57.374169+00:00",
+      "path": "experiments/A11/synthetic_checks.json",
+      "size": 5392
+    },
+    {
+      "mtime": "2026-12-20T13:40:53.593747+00:00",
+      "path": "reports/handoff/A11_交接报告.md",
+      "size": 31724
+    },
+    {
+      "mtime": "2026-12-20T13:36:09.704349+00:00",
+      "path": "smartmuscle/phase/__init__.py",
+      "size": 2498
+    },
+    {
+      "mtime": "2026-12-20T13:35:26.456666+00:00",
+      "path": "smartmuscle/phase/config.py",
+      "size": 6995
+    },
+    {
+      "mtime": "2026-12-20T13:35:26.451576+00:00",
+      "path": "smartmuscle/phase/core.py",
+      "size": 32001
+    },
+    {
+      "mtime": "2026-12-20T13:29:17.192748+00:00",
+      "path": "smartmuscle/phase/errors.py",
+      "size": 674
+    },
+    {
+      "mtime": "2026-12-20T13:36:09.699197+00:00",
+      "path": "smartmuscle/phase/resolver.py",
+      "size": 28165
+    },
+    {
+      "mtime": "2026-12-20T13:32:56.078407+00:00",
+      "path": "smartmuscle/phase/signals.py",
+      "size": 14433
+    },
+    {
+      "mtime": "2026-12-20T13:36:16.969485+00:00",
+      "path": "smartmuscle/phase/state.py",
+      "size": 18273
+    },
+    {
+      "mtime": "2026-12-20T13:36:09.694572+00:00",
+      "path": "smartmuscle/phase/types.py",
+      "size": 13111
+    },
+    {
+      "mtime": "2026-12-20T13:31:14.310723+00:00",
+      "path": "smartmuscle/phase/vision.py",
+      "size": 14666
+    },
+    {
+      "mtime": "2026-12-20T13:33:18.137445+00:00",
+      "path": "tests/unit/A11/a11_helpers.py",
+      "size": 4908
+    },
+    {
+      "mtime": "2026-12-20T13:33:18.142280+00:00",
+      "path": "tests/unit/A11/conftest.py",
+      "size": 535
+    },
+    {
+      "mtime": "2026-12-20T13:33:40.617895+00:00",
+      "path": "tests/unit/A11/test_a11_baseline.py",
+      "size": 16581
+    },
+    {
+      "mtime": "2026-12-20T13:39:28.925790+00:00",
+      "path": "tests/unit/A11/test_a11_evidence.py",
+      "size": 5377
+    },
+    {
+      "mtime": "2026-12-20T13:35:34.416011+00:00",
+      "path": "tests/unit/A11/test_a11_extended.py",
+      "size": 12803
+    },
+    {
+      "mtime": "2026-12-20T13:37:33.087028+00:00",
+      "path": "tests/unit/A11/test_a11_state_contract.py",
+      "size": 16323
+    },
+    {
+      "mtime": "2026-12-20T13:35:29.682474+00:00",
+      "path": "tests/unit/A11/test_a11_vision.py",
+      "size": 9955
+    }
+  ],
+  "changed_in_scope_count": 39,
+  "method": "recursive E mtime audit after session start; excludes .mypy_cache/.ruff_cache; file_manifest.sha256 and manifest_check.log are generated after this audit and are within experiments/A11/",
+  "module_version": "A11-B4-R1",
+  "notes": [
+    "No upstream, original application/data, firmware, taskbook or shared runtime config was written.",
+    "No agent/subagent was started and no network/device access was used."
+  ],
+  "outside_scope": [],
+  "outside_scope_count": 0,
+  "schema_version": "a11.scope_audit.v1",
+  "scope_ok": true,
+  "session_start_cutoff": "2026-12-20T13:25:00+00:00"
+}

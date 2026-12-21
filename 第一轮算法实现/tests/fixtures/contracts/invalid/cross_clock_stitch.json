@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "record_type": "signal_slice",
+  "id": "slice-cross-clock-invalid",
+  "revision": 1,
+  "stream_id": "stream-emg-1",
+  "clock_segment_id": "clock-emg-2",
+  "continuity_id": "cont-emg-reset-1",
+  "start_sample_index": 15000,
+  "end_sample_index": 15100,
+  "start_ms": 30000.0,
+  "end_ms": 30300.0,
+  "available_at_ms": 30400.0,
+  "revision_time_ms": 30500.0
+}

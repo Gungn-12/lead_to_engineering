@@ -1,0 +1,61 @@
+{
+ "blockers": [
+  {
+   "checklist_id": "A09-04",
+   "subcheck": "real_A13_A15_retest",
+   "status": "blocked",
+   "reason": "A13、A15 尚未交付；本轮只有合成双测回执/视觉样例，不能冒充真实 A13/A15 重测",
+   "missing_upstream": [
+    "A13 视觉运动学与行程达标真实 ElbowTrajectory",
+    "A15 双侧配对真实回执"
+   ]
+  },
+  {
+   "checklist_id": "A10-04",
+   "subcheck": "batch5_A07_whole_session_retrain_and_backup_coverage",
+   "status": "blocked",
+   "reason": "A07 整次 welch_v04 特征尚未交付，第五批重训/同折对照/备用覆盖率未运行",
+   "missing_upstream": [
+    "A07 分阶段肌电频谱与包络整次 welch_v04 特征与向量",
+    "A10 EMG_FLEX_WS 部署模型"
+   ]
+  }
+ ],
+ "unresolved_limitations": [
+  {
+   "id": "A09-04-real-A13-A15",
+   "reason": "A13/A15 真实输出未交付；只用合成样例覆盖预留入口",
+   "owner": "A13/A15/A09"
+  },
+  {
+   "id": "A10-04-A07-retrain",
+   "reason": "A07 整次 welch_v04 特征未交付；EMG_FLEX_WS 部署备用重训/同折对照/覆盖率未运行",
+   "owner": "A07/A10"
+  },
+  {
+   "id": "A11-four-stage-accuracy",
+   "reason": "完整四阶段没有独立参考标签，未运行精度/覆盖率；仅合成/门控通过",
+   "owner": "A11/A13"
+  },
+  {
+   "id": "A09-online-causal",
+   "reason": "A09 本轮是 historical 分支，未接入在线流/真实 A13/A15、A00 runtime ModuleBinding",
+   "owner": "A09/A00"
+  },
+  {
+   "id": "A05-T1-population",
+   "reason": "A05 T1 群体 AP/校准/真实到达时延仍未验证；A05-B4 auto AP 不能当 T1",
+   "owner": "A05"
+  },
+  {
+   "id": "real-device-and-endpoint",
+   "reason": "无真实设备、端侧 JS、独立实测或真实到达日志；所有数字是离线/合成",
+   "owner": "A00/A17/全组"
+  },
+  {
+   "id": "A01-contract-pending",
+   "reason": "A05/A10 私有 model manifest 与 contract model_manifest 枚举仍待 A01/A17 决策；A01 rate 文档仍待勘误",
+   "owner": "A01/A17"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "condition": "PRE",
+    "event": "connected",
+    "latency": 0.5643238749999999,
+    "maxNoResponse": 20,
+    "maxWrite": 512,
+    "name": "WSD-Scale",
+    "segment": 1,
+    "t": 0.589511542,
+    "unix": 1797747462.117306
+  },
+  {
+    "condition": "settle",
+    "event": "connected",
+    "latency": 3.8932488749999834,
+    "maxNoResponse": 20,
+    "maxWrite": 512,
+    "name": "WSD-Scale",
+    "segment": 4,
+    "t": 142.550285625,
+    "unix": 1797747604.076943
+  }
+]

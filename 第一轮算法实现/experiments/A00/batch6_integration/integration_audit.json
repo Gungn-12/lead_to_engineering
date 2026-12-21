@@ -1,0 +1,355 @@
+{
+  "algorithm_inventory": {
+    "all_entries_resolve": true,
+    "count": 18,
+    "file": "algorithm_inventory.json"
+  },
+  "all_ok": false,
+  "audit": "A00-B6-I1 batch-six integration",
+  "checks": {
+    "algorithm_01_18_entries": true,
+    "all_current_manifests_pass": true,
+    "all_suite_excluding_known_stale_pass": true,
+    "dependencies_declared": true,
+    "new_role_tests_all_pass": true,
+    "prior_H01_H07_still_ok": true,
+    "scenario_and_write_order_checks": true,
+    "test_partition": true
+  },
+  "dependencies": {
+    "declared": [
+      "jsonschema>=4.18",
+      "numpy>=2.0,<3",
+      "scikit-learn>=1.7,<1.8",
+      "joblib>=1.5,<1.6"
+    ],
+    "installed": {
+      "joblib": "1.5.2",
+      "jsonschema": "4.25.0",
+      "numpy": "2.3.5",
+      "pytest": "8.4.2",
+      "scikit-learn": "1.7.2"
+    },
+    "package_include": [
+      "smartmuscle*",
+      "datasets*",
+      "evaluation*"
+    ],
+    "required_declared": {
+      "joblib": true,
+      "jsonschema": true,
+      "numpy": true,
+      "scikit-learn": true
+    }
+  },
+  "evidence": {
+    "algorithm_inventory": "algorithm_inventory.json",
+    "scenario_order": "scenario_order_audit.json",
+    "upstream_snapshot": "upstream_snapshot_b6.sha256"
+  },
+  "file_manifests": {
+    "A09": {
+      "files": 69,
+      "log": "experiments/A00/batch6_integration/A09_manifest_check.log",
+      "ok": true
+    },
+    "A14": {
+      "files": 37,
+      "log": "experiments/A00/batch6_integration/A14_manifest_check.log",
+      "ok": true
+    },
+    "A15": {
+      "files": 71,
+      "log": "experiments/A00/batch6_integration/A15_manifest_check.log",
+      "ok": true
+    },
+    "A16_round2": {
+      "files": 52,
+      "log": "experiments/A00/batch6_integration/A16_round2_manifest_check.log",
+      "ok": true
+    }
+  },
+  "first_divergence": {
+    "cause": "A09-B6-R1 correctly bumped MODULE_VERSION for A15 receipt integration; A11-B5 test still pins the old A09 version.",
+    "classification": "stale_version_pin_in_A11_test_not_business_regression",
+    "failure": "assert 'A09-B6-R1' == 'A09-B5-R1'",
+    "is_expected_known": true,
+    "location": "tests/unit/A11/test_a11_batch5_integration.py:83 (duplicate at :84)",
+    "next_action": "A11 must refresh its A09 version pin (or compare capability/interface, not old version); A00 does not edit A11.",
+    "nodeid": "tests.unit.A11.test_a11_batch5_integration::test_real_a09_b5_events_a10_b5_class_and_a13_minimum_drive_a11_curl_route",
+    "owner": "A11"
+  },
+  "full_suite_ok": false,
+  "prior_historical_H01_H07": {
+    "all_ok": true,
+    "rows": {
+      "H01": {
+        "actual": {
+          "blocks": 450000,
+          "emg_samples": 18000000,
+          "flagged_reps": 57,
+          "flex_samples": 1800000,
+          "full_audit_all_ok": true,
+          "imu_samples": 3600000,
+          "planned_reps": 3173,
+          "sessions": 100,
+          "sets": 300,
+          "subjects": 20
+        },
+        "evidence_class": "dataset_protocol_inventory",
+        "expected": {
+          "blocks": 450000,
+          "emg_samples": 18000000,
+          "flagged_reps": 57,
+          "flex_samples": 1800000,
+          "imu_samples": 3600000,
+          "planned_reps": 3173,
+          "sessions": 100,
+          "sets": 300,
+          "subjects": 20
+        },
+        "full_audit": "experiments/A00/batch3/a02_full_audit/full_audit.json",
+        "manifest_digest": "9c440148919b1c6be2828168ab994ecccc079820ea64e13e83017a0e2cf98e61",
+        "ok": true
+      },
+      "H02": {
+        "comparison_csv_sha256_ok": true,
+        "double_boundary_tp": 2995,
+        "evidence_class": "saved_prediction_replay_no_retraining",
+        "n_pred": 3079,
+        "ok": true,
+        "source_sha256_ok": true,
+        "start_tp": 3079
+      },
+      "H03": {
+        "comparison_csv_sha256_ok": true,
+        "double_boundary_f1": 0.9841571609632446,
+        "double_boundary_fn": 67,
+        "double_boundary_fp": 33,
+        "double_boundary_tp": 3106,
+        "evidence_class": "saved_prediction_replay_no_retraining",
+        "n_pred": 3139,
+        "ok": true,
+        "source_sha256_ok": true,
+        "start_f1": 0.9946134347275032,
+        "start_fn": 34,
+        "start_fp": 0,
+        "start_tp": 3139
+      },
+      "H04": {
+        "BP_joint_correct": 3052,
+        "BP_joint_f1": 0.9670468948035488,
+        "BP_joint_f1_denominator": 6312,
+        "B_joint_correct": 3041,
+        "B_joint_f1": 0.9635614702154626,
+        "all_detectors_prediction_rows": 9310,
+        "class_sequence_reproduction": {
+          "B": {
+            "matching_original_predictions": 9310,
+            "mismatches": 0,
+            "rows": 9310
+          },
+          "BP": {
+            "matching_original_predictions": 9310,
+            "mismatches": 0,
+            "rows": 9310
+          },
+          "SP": {
+            "matching_original_predictions": 9310,
+            "mismatches": 0,
+            "rows": 9310
+          }
+        },
+        "detector": "三路加FLEX拆分",
+        "evidence_class": "raw_waveform_retrained_loso_on_saved_prediction_boundaries",
+        "n_pred": 3139,
+        "n_ref": 3173,
+        "ok": true
+      },
+      "H05": {
+        "curl": {
+          "mae_ms": 37.42356687898089,
+          "median_ms": 30.0,
+          "n": 628,
+          "over_100ms": 24,
+          "p95_ms": 90.0
+        },
+        "evidence_class": "saved_prediction_selection_plus_raw_waveform_offline_recomputation",
+        "evidence_level": "saved_prediction_selection_plus_raw_waveform_offline_recomputation",
+        "is_four_stage_validation": false,
+        "is_independent_measurement": false,
+        "is_online_causal": false,
+        "n_double_boundary_matches": 3106,
+        "non_curl": {
+          "mae_ms": 7.3841807909604515,
+          "median_ms": 6.0,
+          "n": 2478,
+          "over_100ms": 0,
+          "p95_ms": 16.0
+        },
+        "ok": true,
+        "overall": {
+          "mae_ms": 13.457823567289118,
+          "median_ms": 8.0,
+          "n": 3106,
+          "over_100ms": 24,
+          "p95_ms": 50.0
+        },
+        "target_checks": {
+          "curl_mae_rounded_2dp": true,
+          "curl_n": true,
+          "non_curl_mae_rounded_2dp": true,
+          "non_curl_n": true,
+          "overall_mae_rounded_2dp": true,
+          "overall_n": true
+        }
+      },
+      "H06": {
+        "6d": {
+          "average_precision": 0.9233640297276309,
+          "coverage": 1.0,
+          "detected": 52,
+          "false_positives": 4,
+          "missed": 5,
+          "n": 3173,
+          "n_positive": 57,
+          "rejection_rate": 0.0
+        },
+        "9d": {
+          "average_precision": 0.9387397842076102,
+          "coverage": 1.0,
+          "detected": 52,
+          "false_positives": 3,
+          "missed": 5,
+          "n": 3173,
+          "n_positive": 57,
+          "rejection_rate": 0.0
+        },
+        "evidence_class": "raw_waveform_retrained_loso_on_given_reference_boundaries",
+        "evidence_level": "raw_waveform_retraining_from_saved_reference_boundaries",
+        "ok": true
+      },
+      "H07": {
+        "14d": {
+          "accuracy": 0.7333753545540498,
+          "accuracy_percent": 73.33753545540497,
+          "errors": 846,
+          "n": 3173
+        },
+        "6d": {
+          "accuracy": 0.6671919319256224,
+          "accuracy_percent": 66.71919319256224,
+          "errors": 1056,
+          "n": 3173
+        },
+        "deployable": false,
+        "evidence_class": "historical_given_segment_ablative_retrain_history_bin256",
+        "ok": true
+      }
+    },
+    "source": "experiments/A00/batch4_integration/historical_h01_h07_audit.json"
+  },
+  "scenario_review": {
+    "all_checks_ok": true,
+    "file": "scenario_order_audit.json",
+    "not_claimed_accepted": true,
+    "prompt_reference_write_order": [
+      "get_reference",
+      "decide_feedback",
+      "update_reference"
+    ],
+    "scenario_A_status": "not_run_no_single_scenario_run",
+    "scenario_B_status": "not_run_no_single_scenario_run"
+  },
+  "scope_checks_ok": true,
+  "status": "BLOCKED_BY_STALE_A11_A09_VERSION_PIN",
+  "tests": {
+    "all": {
+      "errors": 0,
+      "failure_details": [
+        {
+          "message": "AssertionError: assert 'A09-B6-R1' == 'A09-B5-R1'\n  \n  - A09-B5-R1\n  ?      ^\n  + A09-B6-R1\n  ?      ^",
+          "nodeid": "tests.unit.A11.test_a11_batch5_integration::test_real_a09_b5_events_a10_b5_class_and_a13_minimum_drive_a11_curl_route"
+        }
+      ],
+      "failures": 1,
+      "file": "experiments/A00/batch6_integration/test_results_all.xml",
+      "skipped": 0,
+      "tests": 1235,
+      "time_s": 32.993,
+      "timestamp": "2026-12-21T12:07:49.511465+08:00"
+    },
+    "all_excluding_a11_stale": {
+      "errors": 0,
+      "failure_details": [],
+      "failures": 0,
+      "file": "experiments/A00/batch6_integration/test_results_all_excluding_a11_stale.xml",
+      "skipped": 0,
+      "tests": 1234,
+      "time_s": 32.509,
+      "timestamp": "2026-12-21T12:09:13.438599+08:00"
+    },
+    "prior_excluding_a11_stale": {
+      "errors": 0,
+      "failure_details": [],
+      "failures": 0,
+      "file": "experiments/A00/batch6_integration/test_results_prior_excluding_a11_stale.xml",
+      "skipped": 0,
+      "tests": 880,
+      "time_s": 30.483,
+      "timestamp": "2026-12-21T12:08:39.884444+08:00"
+    },
+    "role_plus_prior": 1234,
+    "role_sum": 354,
+    "roles": {
+      "a09": {
+        "errors": 0,
+        "failure_details": [],
+        "failures": 0,
+        "file": "experiments/A00/batch6_integration/test_results_a09.xml",
+        "skipped": 0,
+        "tests": 94,
+        "time_s": 0.433,
+        "timestamp": "2026-12-21T12:08:38.413669+08:00"
+      },
+      "a14": {
+        "errors": 0,
+        "failure_details": [],
+        "failures": 0,
+        "file": "experiments/A00/batch6_integration/test_results_a14.xml",
+        "skipped": 0,
+        "tests": 94,
+        "time_s": 0.364,
+        "timestamp": "2026-12-21T12:08:36.895111+08:00"
+      },
+      "a15": {
+        "errors": 0,
+        "failure_details": [],
+        "failures": 0,
+        "file": "experiments/A00/batch6_integration/test_results_a15.xml",
+        "skipped": 0,
+        "tests": 50,
+        "time_s": 0.197,
+        "timestamp": "2026-12-21T12:08:37.488280+08:00"
+      },
+      "a16": {
+        "errors": 0,
+        "failure_details": [],
+        "failures": 0,
+        "file": "experiments/A00/batch6_integration/test_results_a16.xml",
+        "skipped": 0,
+        "tests": 116,
+        "time_s": 0.419,
+        "timestamp": "2026-12-21T12:08:37.817509+08:00"
+      }
+    }
+  },
+  "versions": {
+    "A09": "A09-B6-R1",
+    "A14": "A14-B6-R1",
+    "A15": "A15-B6-R1",
+    "A16": "A16-B6-R2",
+    "contract": "1.0.0",
+    "smartmuscle": "0.2.0.dev0"
+  }
+}

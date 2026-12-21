@@ -1,0 +1,258 @@
+{
+  "computation": {
+    "feature_0_emg_rms_uV": "sqrt(mean(raw_emg^2)) over the ceil-aligned EMG slice",
+    "feature_1_emg_mdf_Hz": "A07 welch_v04 on raw_emg: 500 Hz, 256-point periodic Hann, 128 step, per-window demean, averaged one-sided PSD; endpoints 20/60/120/210 Hz linearly inserted, trapezoid integration, linear interpolation between adjacent cumulative points at half total; reject window_too_short/zero_power/low_power",
+    "features_10_13_flex_rel_mean_q1_q4": "array_split(w,4) mean per quarter divided by mean(abs(w))+1e-8",
+    "features_2_5_flex_percentiles_ADC": "np.percentile(w,[10,50,90,100]) on the 20 ms-aligned complete boxes in the interval",
+    "features_6_9_emg_rel_mean_q1_q4": "array_split(u,4) mean per quarter divided by mean(abs(u))+1e-8, where u= RMS of each complete 20 ms box of raw EMG (ten 500 Hz samples per box) in the same lo..hi range",
+    "flex_20ms_alignment": "complete boxes lo..hi from the full session grid; n_bins=hi-lo must be >=4 and enough EMG/FLEX samples must exist; trailing incomplete boxes ignored",
+    "global_correlation_features": "not computed, not accepted, not part of vector",
+    "reference_python": "smartmuscle/emg_features/whole_session.py A07-B5-R1; compare against experiments/A07/samples/a10_whole_session_feature_sample.v1.json and experiments/A10/batch5/a07_sample_provider_parity.json",
+    "refuse_if_mean_abs_below_epsilon": true,
+    "relative_epsilon": 1e-08
+  },
+  "contract_version": "1.0.0",
+  "end_side_status": {
+    "end_side_test": "not_run",
+    "implemented_in_A10": false,
+    "js_bundle_exported": false,
+    "owner": "A17 for export/adapter; A10 provides frozen contract and source weights only"
+  },
+  "feature_provider_reference": {
+    "algorithm_version": "welch_v04",
+    "band_hz": [
+      20.0,
+      210.0
+    ],
+    "branch": "raw",
+    "feature_dimension": 14,
+    "feature_id": "a10_emg_flex_lr_14d_whole_session",
+    "feature_scope": "whole_session",
+    "feature_version": "2.0.0+welch-v04",
+    "mdf_profile": "welch_v04",
+    "names_and_units_in_order": [
+      {
+        "name": "emg_rms_uV",
+        "unit": "uV"
+      },
+      {
+        "name": "emg_mdf_Hz",
+        "unit": "Hz"
+      },
+      {
+        "name": "flex_delta_p10_ADC",
+        "unit": "ADC"
+      },
+      {
+        "name": "flex_delta_p50_ADC",
+        "unit": "ADC"
+      },
+      {
+        "name": "flex_delta_p90_ADC",
+        "unit": "ADC"
+      },
+      {
+        "name": "flex_delta_p100_ADC",
+        "unit": "ADC"
+      },
+      {
+        "name": "emg_rel_mean_q1",
+        "unit": "1"
+      },
+      {
+        "name": "emg_rel_mean_q2",
+        "unit": "1"
+      },
+      {
+        "name": "emg_rel_mean_q3",
+        "unit": "1"
+      },
+      {
+        "name": "emg_rel_mean_q4",
+        "unit": "1"
+      },
+      {
+        "name": "flex_rel_mean_q1",
+        "unit": "1"
+      },
+      {
+        "name": "flex_rel_mean_q2",
+        "unit": "1"
+      },
+      {
+        "name": "flex_rel_mean_q3",
+        "unit": "1"
+      },
+      {
+        "name": "flex_rel_mean_q4",
+        "unit": "1"
+      }
+    ],
+    "not_compatible_with": [
+      "history_bin256",
+      "app_legacy",
+      "any phase-scope or L/LR batch-4 weights"
+    ],
+    "overlap_samples": 128,
+    "package_version": "A07-B5-R1",
+    "python_entry": "smartmuscle.emg_features.whole_session_features",
+    "sampling_rate_hz": 500.0,
+    "scope": "single effective repetition interval [rep.start_ms,rep.end_ms), not a phase average and not the whole multi-rep session",
+    "window_samples": 256,
+    "window_type": "hann_periodic"
+  },
+  "full_deployment_model": {
+    "card": "models/A10/deployment_backup/2.0.0/full/EMG_FLEX_WS/card.json",
+    "classes_probability_order": [
+      "bench",
+      "curl",
+      "fly",
+      "lateral_raise",
+      "shoulder_press"
+    ],
+    "decision": "argmax predict_proba; first class in classes order on a tie; no confidence/abstention threshold",
+    "ensemble": "sklearn RandomForestClassifier, 100 trees",
+    "model_id": "a10_emg_flex_ws_full",
+    "model_version": "2.0.0",
+    "preprocessing_or_scaler": "none; pass the 14 raw values in exact order below",
+    "weights_sha256": "8ba92140e5c8f61f50afbbe81397954c817c91a9c5a33a216796e60ecc25b75d"
+  },
+  "missing_and_error_behavior": {
+    "fallback_forbidden": "Do not use historical L/LR/history_bin256 weights or a phase MDF average when the whole-session feature path is unavailable.",
+    "feature_codes": [
+      "window_too_short",
+      "zero_power",
+      "low_power",
+      "low_signal_amplitude",
+      "flex_signal_unavailable",
+      "emg_signal_unavailable",
+      "flex_baseline_too_short",
+      "emg_window_out_of_bounds",
+      "flex_window_out_of_bounds",
+      "too_few_20ms_bins_for_quarters",
+      "non_native_time_grid",
+      "invalid_rep_interval"
+    ],
+    "pattern": "return unavailable with a stable reason code; predicted_class must be null",
+    "route_gates": [
+      "emg_artifact",
+      "flex_uncalibrated",
+      "deployment_backup_model_unavailable"
+    ]
+  },
+  "model_family_manifest": "models/A10/deployment_backup/2.0.0/manifest.json",
+  "model_input_vector": {
+    "dimension": 14,
+    "order": [
+      "emg_rms_uV",
+      "emg_mdf_Hz",
+      "flex_delta_p10_ADC",
+      "flex_delta_p50_ADC",
+      "flex_delta_p90_ADC",
+      "flex_delta_p100_ADC",
+      "emg_rel_mean_q1",
+      "emg_rel_mean_q2",
+      "emg_rel_mean_q3",
+      "emg_rel_mean_q4",
+      "flex_rel_mean_q1",
+      "flex_rel_mean_q2",
+      "flex_rel_mean_q3",
+      "flex_rel_mean_q4"
+    ],
+    "order_must_not_change": true,
+    "units": [
+      "uV",
+      "Hz",
+      "ADC",
+      "ADC",
+      "ADC",
+      "ADC",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ]
+  },
+  "model_version": "2.0.0",
+  "module_version": "A10-B5-R1",
+  "port_acceptance_for_A17": {
+    "model_family_manifest": "models/A10/deployment_backup/2.0.0/manifest.json",
+    "reference_fixed_sample": "experiments/A07/samples/a10_whole_session_feature_sample.v1.json",
+    "reference_provider_parity": "experiments/A10/batch5/a07_sample_provider_parity.json",
+    "required_checks": [
+      "bit-exact feature values to documented tolerance (prefer exact float64 for pure arithmetic where practical)",
+      "same class order and probability columns",
+      "argmax parity and unavailable parity on short/low-power/low-amplitude cases",
+      "reject old history_bin256 vectors"
+    ],
+    "train_metrics_do_not_claim_end_side": true
+  },
+  "runtime_inputs": {
+    "availability_gates": {
+      "emg_artifact": false,
+      "emg_available": true,
+      "flex_available": true,
+      "flex_calibrated": true,
+      "imu_available": false
+    },
+    "emg": {
+      "must_be_finite": true,
+      "optional_t_ms": "if present must equal arange(N)*2 ms",
+      "origin": "index 0 is session t=0; no per-rep reset/rebase",
+      "sample_step_ms": 2.0,
+      "sampling_rate_hz": 500.0,
+      "shape": "1-D full-session native array",
+      "unit": "uV",
+      "window_rule": "i0=ceil(start_ms/2 - 1e-9), i1=ceil(end_ms/2 - 1e-9); raw_emg = emg[i0:i1]"
+    },
+    "flex": {
+      "baseline": "median(flex[:250]) from session start",
+      "must_be_finite": true,
+      "optional_t_ms": "if present must equal arange(N)*20 ms",
+      "origin": "index 0 is session t=0",
+      "sample_step_ms": 20.0,
+      "sampling_rate_hz": 50.0,
+      "shape": "1-D full-session native array",
+      "unit": "ADC code (raw)",
+      "window_rule": "lo=ceil(start_ms/20 - 1e-9), hi=floor(end_ms/20 + 1e-9); w=flex[lo:hi]-baseline"
+    },
+    "rep": {
+      "interval": "[start_ms,end_ms)",
+      "must_satisfy": "0 <= start_ms < end_ms",
+      "optional_ids": [
+        "rep_id",
+        "set_id",
+        "session_id"
+      ],
+      "required": [
+        "start_ms",
+        "end_ms"
+      ],
+      "unit": "session milliseconds"
+    },
+    "unsupported_or_forbidden_inference_inputs": [
+      "IMU",
+      "exercise",
+      "label",
+      "subject",
+      "fold",
+      "plan boundary as a feature value",
+      "file paths for class leakage",
+      "phase MDF",
+      "historical table RMS/MDF",
+      "cross-channel global correlations"
+    ]
+  },
+  "schema_version": "a10.end_side_input_contract.v1",
+  "scope": "EMG_FLEX_WS 14-dimensional no-IMU deployment backup only; not the IMU BP/SP route",
+  "state_reset_and_ordering": {
+    "caller_owned": "A00/A09 message dedupe, session/stream reset and revision ordering; A10 has no module-level cache",
+    "python_entry_state": "stateless pure calls; no reset required",
+    "thread_safety": "pure per-rep evaluation with an immutable trained forest; the same full-session arrays must be visible for the call (offline batch contract, not a causal streaming promise)"
+  },
+  "status": "FROZEN_REFERENCE_CONTRACT_FOR_A17_PORT_NOT_END_SIDE_IMPLEMENTED"
+}

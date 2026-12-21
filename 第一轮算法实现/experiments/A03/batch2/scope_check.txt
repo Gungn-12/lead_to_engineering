@@ -1,0 +1,58 @@
+A03-B2-R1 scope check
+Allowed write scope: datasets/, evaluation/, tests/unit/A03/, experiments/A03/, configs/A03/, docs/modules/A03.md, reports/handoff/A03_交接报告.md
+Files written by A03 (relative to E):
+configs/A03/README.md	2270 bytes
+configs/A03/evaluation.json	5612 bytes
+datasets/__init__.py	2332 bytes
+datasets/__main__.py	2534 bytes
+datasets/isolation.py	6586 bytes
+datasets/labels.py	10618 bytes
+datasets/manifest.py	19058 bytes
+datasets/splits.py	12897 bytes
+docs/modules/A03.md	34087 bytes
+evaluation/__init__.py	2102 bytes
+evaluation/__main__.py	79 bytes
+evaluation/bootstrap.py	8495 bytes
+evaluation/cli.py	5309 bytes
+evaluation/historical.py	35879 bytes
+evaluation/matching.py	20390 bytes
+evaluation/scoring.py	31291 bytes
+experiments/A03/batch2/README.md	3484 bytes
+experiments/A03/batch2/cli_audit_saved.log	2044 bytes
+experiments/A03/batch2/evidence_summary.json	1792 bytes
+experiments/A03/batch2/file_manifest.sha256	5071 bytes
+experiments/A03/batch2/full_pytest.log	398 bytes
+experiments/A03/batch2/historical_auto_segment_metrics.csv	1443 bytes
+experiments/A03/batch2/historical_bootstrap_ci.csv	1134 bytes
+experiments/A03/batch2/historical_checks.csv	6509 bytes
+experiments/A03/batch2/historical_given_segment_metrics.csv	610 bytes
+experiments/A03/batch2/historical_match_details.csv	8081344 bytes
+experiments/A03/batch2/inference_manifest_v1.json	65330 bytes
+experiments/A03/batch2/label_summary_v1.json	371 bytes
+experiments/A03/batch2/loso_splits_v1.json	442010 bytes
+experiments/A03/batch2/manifest_v1.json	86471 bytes
+experiments/A03/batch2/minimal_example.py	4736 bytes
+experiments/A03/batch2/minimal_example_output.json	1677 bytes
+experiments/A03/batch2/minimal_example_stdout.log	1677 bytes
+experiments/A03/batch2/pytest_a03.log	235 bytes
+experiments/A03/batch2/run_a03_evidence.log	1792 bytes
+experiments/A03/batch2/run_a03_evidence.py	4379 bytes
+experiments/A03/batch2/saved_prediction_audit.json	96022 bytes
+experiments/A03/batch2/test_results_a03.xml	7720 bytes
+experiments/A03/batch2/test_results_full.xml	28298 bytes
+reports/handoff/A03_交接报告.md	32437 bytes
+tests/unit/A03/_fixture.py	3428 bytes
+tests/unit/A03/conftest.py	1260 bytes
+tests/unit/A03/test_bootstrap.py	4434 bytes
+tests/unit/A03/test_dataset_manifest.py	5098 bytes
+tests/unit/A03/test_historical_audit.py	6443 bytes
+tests/unit/A03/test_isolation.py	5750 bytes
+tests/unit/A03/test_loso_splits.py	5958 bytes
+tests/unit/A03/test_matching.py	10547 bytes
+tests/unit/A03/test_public_api.py	2627 bytes
+tests/unit/A03/test_scoring.py	10989 bytes
+
+Total files listed: 50
+Extra check: find E -type f -newermt "2026-12-20 13:15" had no files outside the seven allowed paths (checked before writing this file).
+No __pycache__ or .pytest_cache found under datasets/evaluation/tests/unit/A03/experiments/A03/configs/A03.
+No writes to contracts/, smartmuscle/, docs/integration/, configs/runtime, configs/A01, configs/A02, docs/modules/A00/A01/A02, data roots, task book, or other role paths.

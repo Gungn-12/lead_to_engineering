@@ -1,0 +1,196 @@
+{
+  "a01_phase_records": [
+    {
+      "available_at_ms": 1200.0,
+      "end_error_ms": 20.0,
+      "end_ms": 600.0,
+      "event_time_ms": 0.0,
+      "id": "phase-rep-a11-b5-main-candidate-concentric",
+      "phase_type": "concentric",
+      "reason": "next_onset_not_observed",
+      "record_type": "phase",
+      "rep_id": "rep-a11-b5-main-candidate",
+      "revision": 1,
+      "revision_time_ms": 1200.0,
+      "schema_version": "1.0.0",
+      "source_ids": [
+        "arm-ring",
+        "video-cam-1"
+      ],
+      "start_error_ms": 35.0,
+      "start_ms": 0.0,
+      "status": "pending"
+    },
+    {
+      "available_at_ms": 1200.0,
+      "end_error_ms": 35.0,
+      "end_ms": 1200.0,
+      "event_time_ms": 600.0,
+      "id": "phase-rep-a11-b5-main-candidate-eccentric",
+      "phase_type": "eccentric",
+      "reason": "next_onset_not_observed",
+      "record_type": "phase",
+      "rep_id": "rep-a11-b5-main-candidate",
+      "revision": 1,
+      "revision_time_ms": 1200.0,
+      "schema_version": "1.0.0",
+      "source_ids": [
+        "arm-ring",
+        "video-cam-1"
+      ],
+      "start_error_ms": 20.0,
+      "start_ms": 600.0,
+      "status": "pending"
+    }
+  ],
+  "checks_passed": true,
+  "evidence_level": "deterministic_synthetic_A13_keypoints_plus_real_upstream_modules_and_A10_saved_class",
+  "input": {
+    "a09_event": {
+      "end_ms": 1200.0,
+      "id": "rep-a11-b5-main-candidate",
+      "session_id": "sess-a13-synth",
+      "side": "right",
+      "source_ids": [
+        "arm-ring"
+      ],
+      "start_ms": 0.0
+    },
+    "a10_curl_prediction": {
+      "confidence": 0.8932320055899408,
+      "predicted_class": "curl",
+      "saved_row_id": "SIM01|curl|35000|37500|0"
+    },
+    "a11_zero_axis": {
+      "candidate_preferred": null,
+      "candidate_status": "axis_degenerate"
+    },
+    "a13": {
+      "trajectory_id": "traj-r-35d1b2a22d",
+      "turn_confidence": 0.95,
+      "turn_hint_ms": 600.0,
+      "version": "A13-B5-R1"
+    }
+  },
+  "module_version": "A11-B5-R1",
+  "note": "No real video; interface evidence only, not independent performance.",
+  "resolution": {
+    "boundaries": [
+      {
+        "confidence": 0.95,
+        "error_ms": 35.0,
+        "method": "a13_elbow_angle_minimum",
+        "name": "up_end",
+        "reason": null,
+        "status": "available",
+        "time_ms": 600.0
+      },
+      {
+        "confidence": 0.95,
+        "error_ms": 35.0,
+        "method": "a13_elbow_angle_minimum",
+        "name": "top_leave",
+        "reason": null,
+        "status": "available",
+        "time_ms": 600.0
+      },
+      {
+        "confidence": null,
+        "error_ms": null,
+        "method": null,
+        "name": "down_end",
+        "reason": "vision_turn_requires_independent_bottom_closure",
+        "status": "unavailable",
+        "time_ms": null
+      },
+      {
+        "confidence": null,
+        "error_ms": null,
+        "method": null,
+        "name": "next_onset",
+        "reason": "vision_turn_requires_independent_bottom_closure",
+        "status": "unavailable",
+        "time_ms": null
+      }
+    ],
+    "four_stage_complete": false,
+    "method": "a13_elbow_angle_minimum",
+    "phases": [
+      {
+        "confidence": 0.95,
+        "end_boundary": "turn",
+        "end_error_ms": 20.0,
+        "end_ms": 600.0,
+        "method": "a13_elbow_angle_minimum",
+        "phase_type": "concentric",
+        "reason": "next_onset_not_observed",
+        "start_boundary": "rep_start",
+        "start_error_ms": 35.0,
+        "start_ms": 0.0,
+        "status": "pending"
+      },
+      {
+        "confidence": 0.95,
+        "end_boundary": "rep_end",
+        "end_error_ms": 35.0,
+        "end_ms": 1200.0,
+        "method": "a13_elbow_angle_minimum",
+        "phase_type": "eccentric",
+        "reason": "next_onset_not_observed",
+        "start_boundary": "turn",
+        "start_error_ms": 20.0,
+        "start_ms": 600.0,
+        "status": "pending"
+      }
+    ],
+    "quality": 0.95,
+    "reasons": [
+      "next_onset_not_observed",
+      "axis_degenerate",
+      "vision_turn_requires_independent_bottom_closure",
+      "vision_replacement_coarse_only_bottom_unclosed",
+      "vision_elbow_minimum_uncalibrated",
+      "vision_replacement_for_axis_degenerate"
+    ],
+    "source_ids": [
+      "arm-ring",
+      "video-cam-1"
+    ],
+    "status": "pending",
+    "turn_candidate": "vision_elbow_minimum",
+    "turn_time_ms": 600.0,
+    "vision": {
+      "break_count": 0,
+      "break_metadata_present": true,
+      "candidate": {
+        "available": true,
+        "confidence": 0.95,
+        "cost": null,
+        "method": "a13_elbow_angle_minimum",
+        "name": "vision_elbow_minimum",
+        "phase": 0.5,
+        "reason": null,
+        "search_high_phase": 1.0,
+        "search_low_phase": 0.0,
+        "time_ms": 600.0
+      },
+      "coverage": 1.0,
+      "median_confidence": 0.95,
+      "prominence_deg": 119.08846518073244,
+      "qualified": true,
+      "reason": null,
+      "side": "right",
+      "source_ids": [
+        "video-cam-1"
+      ],
+      "status": "available",
+      "trajectory_count": 37,
+      "trajectory_id": "traj-r-35d1b2a22d",
+      "version": "A13-B5-R1",
+      "view": "side",
+      "visible_count": 37
+    },
+    "vision_used": true
+  },
+  "schema_version": "a11.batch5.minimal_example_output.v1"
+}

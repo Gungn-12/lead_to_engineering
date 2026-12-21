@@ -1,0 +1,144 @@
+{
+  "role": "A14",
+  "batch": "6",
+  "version": "A14-B6-R1",
+  "config_version": "A14-CFG-B6-R1",
+  "contract_version": "1.0.0",
+  "evidence_level": "deterministic synthetic vectors + real A16 snapshot file; not measured subject data",
+  "requirements": [
+    {
+      "id": "A14-01",
+      "statement": "前三次速度 0.4/0.5/0.6 m/s，本次 0.4 m/s 得 20%；本次 0.6 得 −20%；参考近零 null(invalid_ref_velocity)",
+      "tests": [
+        "tests/unit/A14/test_a14_velocity_loss.py::test_vl_baseline_20_percent_and_minus_20_percent_tempo_snapshot",
+        "tests/unit/A14/test_a14_velocity_loss.py::test_vl_reference_near_zero_gives_invalid_ref_velocity",
+        "tests/unit/A14/test_a14_velocity_loss.py::test_vl_uses_real_a16_reference_available_snapshot_and_echoes_snapshot_ids"
+      ],
+      "expected": {
+        "vl_at_0_4_pct": 20.0,
+        "vl_at_0_6_pct": -20.0,
+        "near_zero_reason": "invalid_ref_velocity"
+      },
+      "actual": {
+        "reference_median_mps": 0.5,
+        "vl_at_0_4_pct": 19.999999999999996,
+        "vl_at_0_6_pct": -19.999999999999996,
+        "near_zero_status": "unavailable",
+        "near_zero_reason": "invalid_ref_velocity",
+        "near_zero_vl": null,
+        "insufficient_status": "pending",
+        "insufficient_reason": "insufficient_valid_repetitions",
+        "angle_only_status": "unavailable",
+        "angle_only_reason": "linear_displacement_unavailable"
+      },
+      "tolerance": "vl pct atol 1e-6; reference median exact",
+      "status": "pass"
+    },
+    {
+      "id": "A14-02",
+      "statement": "10 kg、水平力臂 0.3 m、g=9.80665 时约 29.42 N·m；未标定、只有腕点、无负重值时不输出绝对力矩",
+      "tests": [
+        "tests/unit/A14/test_a14_moment.py::test_moment_10kg_0_3m_is_29_42_nm",
+        "tests/unit/A14/test_a14_moment.py::test_moment_uncalibrated_scale_is_relative_lever_only_never_nm",
+        "tests/unit/A14/test_a14_moment.py::test_moment_wrist_point_alone_is_never_the_dumbbell_com",
+        "tests/unit/A14/test_a14_moment.py::test_moment_missing_load_never_emits_absolute_moment"
+      ],
+      "expected": {
+        "max_moment_nm": 29.41995,
+        "uncalibrated": "unavailable",
+        "wrist_only": "unavailable",
+        "no_load": "unavailable"
+      },
+      "actual": {
+        "max_moment_nm": 29.419949999999996,
+        "absolute_status": "available",
+        "uncalibrated_status": "unavailable",
+        "uncalibrated_reason": "uncalibrated_scale",
+        "uncalibrated_basis": "relative_lever",
+        "uncalibrated_max_moment_nm": null,
+        "wrist_only_status": "unavailable",
+        "wrist_only_reason": "com_unavailable_wrist_not_com",
+        "no_load_status": "unavailable",
+        "no_load_reason": "load_missing"
+      },
+      "tolerance": "abs 0.01 N*m (or 1e-9 relative)",
+      "status": "pass"
+    },
+    {
+      "id": "A14-03",
+      "statement": "目标慢下放且向心稳定时不能仅凭总周期变长给疲劳候选；伪迹时保留速度；三个峰错开时保留各自位置",
+      "tests": [
+        "tests/unit/A14/test_a14_tempo.py::test_tempo_active_slowdown_long_cycle_stable_concentric_is_not_fatigue_candidate",
+        "tests/unit/A14/test_a14_velocity_loss.py::test_vl_artifact_or_emg_contamination_keeps_independent_velocity",
+        "tests/unit/A14/test_a14_moment.py::test_moment_three_families_staggered_keep_each_position"
+      ],
+      "expected": {
+        "slow_same_velocity_candidate": "not candidate",
+        "artifact_velocity_kept": true,
+        "peak_times_ms": [
+          300.0,
+          500.0,
+          700.0
+        ]
+      },
+      "actual": {
+        "tempo_zero_target_max_abs_deviation_ms": 0.0,
+        "slow_cycle_total_deviation_ms": 4000.0,
+        "slow_cycle_candidate_status": "evidence_conflict",
+        "slow_cycle_candidate_reason": "mdf_decline_without_velocity_loss",
+        "contaminated_velocity_status": "available",
+        "contaminated_velocity_loss_pct": 19.999999999999996,
+        "moment_high_peak_times": [
+          300.0
+        ],
+        "deceleration_peak_times": [
+          500.0
+        ],
+        "emg_peak_times": [
+          700.0
+        ],
+        "peak_separations": [
+          {
+            "kind_a": "moment_high",
+            "kind_b": "deceleration",
+            "peak_a_time_ms": 300.0,
+            "peak_b_time_ms": 500.0,
+            "delta_ms": 200.0,
+            "delta_progress_pct": 20.0,
+            "delta_angle_deg": 26.0
+          },
+          {
+            "kind_a": "moment_high",
+            "kind_b": "emg_activity",
+            "peak_a_time_ms": 300.0,
+            "peak_b_time_ms": 700.0,
+            "delta_ms": 400.0,
+            "delta_progress_pct": 40.0,
+            "delta_angle_deg": 50.0
+          },
+          {
+            "kind_a": "deceleration",
+            "kind_b": "emg_activity",
+            "peak_a_time_ms": 500.0,
+            "peak_b_time_ms": 700.0,
+            "delta_ms": 200.0,
+            "delta_progress_pct": 20.0,
+            "delta_angle_deg": 24.0
+          }
+        ],
+        "candidate_all_confounders": "candidate",
+        "missing_order_reason": "tempo_order_missing"
+      },
+      "tolerance": "discrete: candidate status; peak times exact synthetic",
+      "status": "pass"
+    }
+  ],
+  "a16_snapshot": {
+    "file": "experiments/A16/round1/reference_available.snapshot.json",
+    "snapshot_id": "a16ref-b5b13fcb05c939db8f03",
+    "revision": 1,
+    "as_of_ms": 30000.0,
+    "median_velocity_mps": 0.5,
+    "usage": "read-only; not updated by A14"
+  }
+}

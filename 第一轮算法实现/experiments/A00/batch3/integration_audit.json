@@ -1,0 +1,609 @@
+{
+  "a02_full_audit_summary": {
+    "all_ok": true,
+    "column_max_abs_diff": {
+      "ax_m_s2": {
+        "max_abs_diff": 0.00029927490234404885,
+        "n": 3600000,
+        "n_over_tolerance": 0
+      },
+      "ay_m_s2": {
+        "max_abs_diff": 0.00029927490234404885,
+        "n": 3600000,
+        "n_over_tolerance": 0
+      },
+      "az_m_s2": {
+        "max_abs_diff": 0.00029927490234404885,
+        "n": 3600000,
+        "n_over_tolerance": 0
+      },
+      "emg_uV": {
+        "max_abs_diff": 0.023841813426201952,
+        "n": 18000000,
+        "n_over_tolerance": 0
+      },
+      "flex_adc": {
+        "max_abs_diff": 0.0,
+        "n": 1800000,
+        "n_over_tolerance": 0
+      },
+      "gx_rad_s": {
+        "max_abs_diff": 6.661556105713728e-05,
+        "n": 3600000,
+        "n_over_tolerance": 0
+      },
+      "gy_rad_s": {
+        "max_abs_diff": 6.661556105713728e-05,
+        "n": 3600000,
+        "n_over_tolerance": 0
+      },
+      "gz_rad_s": {
+        "max_abs_diff": 6.661556105713728e-05,
+        "n": 3600000,
+        "n_over_tolerance": 0
+      },
+      "mx_uT": {
+        "max_abs_diff": 0.07500000000000284,
+        "n": 3600000,
+        "n_over_tolerance": 0
+      },
+      "my_uT": {
+        "max_abs_diff": 0.07500000000000284,
+        "n": 3600000,
+        "n_over_tolerance": 0
+      },
+      "mz_uT": {
+        "max_abs_diff": 0.07500000000000284,
+        "n": 3600000,
+        "n_over_tolerance": 0
+      }
+    },
+    "elapsed_s": 105.88,
+    "index_inventory": {
+      "exercises": {
+        "bench": 20,
+        "curl": 20,
+        "fly": 20,
+        "lateral_raise": 20,
+        "shoulder_press": 20
+      },
+      "flagged_reps": 57,
+      "reps": 3173,
+      "rows": 100,
+      "sets": 300,
+      "subjects": 20
+    },
+    "sessions_audited": 100,
+    "totals": {
+      "blocks": 450000,
+      "clock_pairs": 225000,
+      "clock_validation_pairs": 225000,
+      "emg_samples": 18000000,
+      "flex_samples": 1800000,
+      "imu_samples": 3600000,
+      "log_bytes": 225900000,
+      "log_lines": 450000,
+      "replay_bytes": 225900000,
+      "replay_fragments": 9000,
+      "sessions": 100,
+      "sessions_replay_bytes_equal_log": 100,
+      "sessions_time_equal": 100,
+      "sessions_zero_gaps": 100
+    }
+  },
+  "a03_saved_prediction_audit": {
+    "Npred": 3139,
+    "Nref": 3173,
+    "checks_summary": {
+      "failed": 0,
+      "passed": 35,
+      "total": 35
+    },
+    "double_boundary_tp": 3106,
+    "f1": {
+      "double_boundary": 0.9841571609632446,
+      "joint_BP": 0.9670468948035488,
+      "start": 0.9946134347275032
+    },
+    "fractions": {
+      "double_boundary": [
+        6212,
+        6312
+      ],
+      "joint_BP": [
+        6104,
+        6312
+      ],
+      "start": [
+        6278,
+        6312
+      ]
+    },
+    "joint_tp": 3052,
+    "ok": true,
+    "retraining": {
+      "performed": false,
+      "reason": "本批只复核已有逐次记录；未重新拟合 A08/A10 模型，固定模型区间不能当作重训区间",
+      "scope": "retraining_not_run"
+    },
+    "tail": 33
+  },
+  "a18_acceptance_rerun_summary": {
+    "baseline_BL03_actual": {
+      "double_boundary_tp": 3106,
+      "joint_tp": 3052,
+      "n_pred": 3139,
+      "n_ref": 3173,
+      "start_matched": 3139,
+      "tail": 33
+    },
+    "baseline_BL04_actual": {
+      "double_boundary": {
+        "denominator": 6312,
+        "numerator": 6212,
+        "value": 0.9841571609632446
+      },
+      "joint": {
+        "denominator": 6312,
+        "numerator": 6104,
+        "value": 0.9670468948035488
+      },
+      "start": {
+        "denominator": 6312,
+        "numerator": 6278,
+        "value": 0.9946134347275032
+      }
+    },
+    "baseline_BL07_actual": {
+      "a03_mismatches": [],
+      "fold0_test_rows": [
+        2,
+        22,
+        42,
+        62,
+        82
+      ],
+      "fold_count": 20,
+      "test_count_each": 5
+    },
+    "baseline_BL08_actual": {
+      "conservation_ok": true,
+      "folds": 20,
+      "joint_tp_delta_sum": 109,
+      "mismatches": 0
+    },
+    "baseline_BL09_actual": {
+      "mismatches": 0,
+      "modes_compared": 7
+    },
+    "baseline_BL10_actual": {
+      "a03_ok": true,
+      "auto_results_a03": 9,
+      "auto_results_expected": 9
+    },
+    "defect_count": 0,
+    "exit_code": 0,
+    "matches_published_defect_count": true,
+    "matches_published_scope_status": true,
+    "matches_published_totals": true,
+    "rerun_file": "experiments/A00/batch3/a18_acceptance_rerun.json",
+    "scope_status": {
+      "baseline": "pass",
+      "causal": "not_run",
+      "contracts": "pass",
+      "integration": "not_run",
+      "parity": "not_run",
+      "support": "not_run"
+    },
+    "totals": {
+      "blocked": 0,
+      "checks": 66,
+      "fail": 0,
+      "not_applicable": 0,
+      "not_run": 44,
+      "pass": 22
+    }
+  },
+  "all_ok": true,
+  "audit": "A00-B2-I1 batch-two integration",
+  "boundary_example": {
+    "agreement": true,
+    "case_500_001ms_end": {
+      "a03_end_error_ms": 500.0010000000002,
+      "a03_start_error_ms": 500.0,
+      "a03_status": "tail",
+      "a18_status": "tail"
+    },
+    "case_500ms_inclusive": {
+      "a03_end_error_ms": 500.0,
+      "a03_start_error_ms": 500.0,
+      "a03_status": "tp",
+      "a18_status": "tp"
+    }
+  },
+  "checks": {
+    "a02_full_audit": true,
+    "boundary_matcher_agreement": true,
+    "cross_checks": true,
+    "loso": true,
+    "saved_prediction_audit": true,
+    "three_sources": true
+  },
+  "config_digests": {
+    "configs/A02/acquisition.json": "1359ec6a55865198a6e92b78696eabd451e0ff55d3d1aacac4eec06ad0c76461",
+    "configs/A03/evaluation.json": "7a2cb008abb8920ca2596ef2f8d87477649addf1738689a85ffda0cc9ebe8b79",
+    "configs/A18/acceptance_rules.v1.json": "66f8170e6855fb1376678528bcf082da03d03259ff4167adbc8496eb1029a2c0",
+    "configs/runtime/bootstrap.json": "9ab407101f1a0accf8a4b64752c067ae47da283fa13cfe80d012553664f1c871"
+  },
+  "cross_checks": {
+    "Npred": true,
+    "Nref": true,
+    "a03_ok": true,
+    "a18_rerun_matches_published": true,
+    "contracts_plus_baseline": true,
+    "double_boundary_tp": true,
+    "f1_double": true,
+    "f1_joint": true,
+    "fold0": true,
+    "joint_tp": true,
+    "loso_fold_count": true,
+    "tail": true
+  },
+  "fixed_input_hashes": {
+    "auto_predictions": {
+      "path": "06_算法研究与复算/自动分段逐次预测.csv",
+      "rows": 9310,
+      "sha256": "484ed7ed344183de08b62cbf1b128fdb18c021ada08ebc9231990550c74f9e01"
+    },
+    "given_metrics": {
+      "path": "05_训练数据与评估/五动作成品数据与评估/评估/七组模态指标.csv",
+      "rows": 7,
+      "sha256": "e3066bc25eb16105b2400b3c7576d821e39fd0076a92b515c1193a30f55c62cb"
+    },
+    "given_predictions": {
+      "path": "05_训练数据与评估/五动作成品数据与评估/评估/随机森林逐次预测.csv",
+      "rows": 22211,
+      "sha256": "5e4e56f3f60960fba1dae2e4306774bca8c83d1a3af3afb1ee83510d9b19fd7c"
+    },
+    "historical_auto_table": {
+      "path": "06_算法研究与复算/自动分段与分类对照.csv",
+      "rows": 9,
+      "sha256": "2d8eff9c84f12cdbcfeba19dc979942fa9199cfd60e77b0872b1b402b96b8796"
+    },
+    "references": {
+      "path": "05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_分析结果/逐次动作指标.csv",
+      "rows": 3173,
+      "sha256": "475199f88b20ed55954a2734634b15d571e8b67d90083b1b25ffd04ca4dd5958"
+    },
+    "sessions": {
+      "path": "05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_时序与标签/sessions.csv",
+      "rows": 100,
+      "sha256": "1e44a136e3b7df314f52f35ae6c00ae90edc5de83b5d1d76d76a7e8e1515c4c4"
+    }
+  },
+  "loso": {
+    "loso": {
+      "all_100_rows_are_test_exactly_once": true,
+      "fold0_held_out_subject": "SIM01",
+      "fold0_test_rows": [
+        2,
+        22,
+        42,
+        62,
+        82
+      ],
+      "fold_count": 20,
+      "folds": [
+        {
+          "counts_95_5": true,
+          "fold_id": "LOSO-SIM01",
+          "held_out_subject": "SIM01",
+          "rows_sorted": true,
+          "test_count": 5,
+          "test_rows_all_from_held_out_subject": true,
+          "train_count": 95,
+          "train_test_rows_disjoint": true,
+          "train_test_subjects_disjoint": true
+        },
+        {
+          "counts_95_5": true,
+          "fold_id": "LOSO-SIM02",
+          "held_out_subject": "SIM02",
+          "rows_sorted": true,
+          "test_count": 5,
+          "test_rows_all_from_held_out_subject": true,
+          "train_count": 95,
+          "train_test_rows_disjoint": true,
+          "train_test_subjects_disjoint": true
+        },
+        {
+          "counts_95_5": true,
+          "fold_id": "LOSO-SIM03",
+          "held_out_subject": "SIM03",
+          "rows_sorted": true,
+          "test_count": 5,
+          "test_rows_all_from_held_out_subject": true,
+          "train_count": 95,
+          "train_test_rows_disjoint": true,
+          "train_test_subjects_disjoint": true
+        },
+        {
+          "counts_95_5": true,
+          "fold_id": "LOSO-SIM04",
+          "held_out_subject": "SIM04",
+          "rows_sorted": true,
+          "test_count": 5,
+          "test_rows_all_from_held_out_subject": true,
+          "train_count": 95,
+          "train_test_rows_disjoint": true,
+          "train_test_subjects_disjoint": true
+        },
+        {
+          "counts_95_5": true,
+          "fold_id": "LOSO-SIM05",
+          "held_out_subject": "SIM05",
+          "rows_sorted": true,
+          "test_count": 5,
+          "test_rows_all_from_held_out_subject": true,
+          "train_count": 95,
+          "train_test_rows_disjoint": true,
+          "train_test_subjects_disjoint": true
+        },
+        {
+          "counts_95_5": true,
+          "fold_id": "LOSO-SIM06",
+          "held_out_subject": "SIM06",
+          "rows_sorted": true,
+          "test_count": 5,
+          "test_rows_all_from_held_out_subject": true,
+          "train_count": 95,
+          "train_test_rows_disjoint": true,
+          "train_test_subjects_disjoint": true
+        },
+        {
+          "counts_95_5": true,
+          "fold_id": "LOSO-SIM07",
+          "held_out_subject": "SIM07",
+          "rows_sorted": true,
+          "test_count": 5,
+          "test_rows_all_from_held_out_subject": true,
+          "train_count": 95,
+          "train_test_rows_disjoint": true,
+          "train_test_subjects_disjoint": true
+        },
+        {
+          "counts_95_5": true,
+          "fold_id": "LOSO-SIM08",
+          "held_out_subject": "SIM08",
+          "rows_sorted": true,
+          "test_count": 5,
+          "test_rows_all_from_held_out_subject": true,
+          "train_count": 95,
+          "train_test_rows_disjoint": true,
+          "train_test_subjects_disjoint": true
+        },
+        {
+          "counts_95_5": true,
+          "fold_id": "LOSO-SIM09",
+          "held_out_subject": "SIM09",
+          "rows_sorted": true,
+          "test_count": 5,
+          "test_rows_all_from_held_out_subject": true,
+          "train_count": 95,
+          "train_test_rows_disjoint": true,
+          "train_test_subjects_disjoint": true
+        },
+        {
+          "counts_95_5": true,
+          "fold_id": "LOSO-SIM10",
+          "held_out_subject": "SIM10",
+          "rows_sorted": true,
+          "test_count": 5,
+          "test_rows_all_from_held_out_subject": true,
+          "train_count": 95,
+          "train_test_rows_disjoint": true,
+          "train_test_subjects_disjoint": true
+        },
+        {
+          "counts_95_5": true,
+          "fold_id": "LOSO-SIM11",
+          "held_out_subject": "SIM11",
+          "rows_sorted": true,
+          "test_count": 5,
+          "test_rows_all_from_held_out_subject": true,
+          "train_count": 95,
+          "train_test_rows_disjoint": true,
+          "train_test_subjects_disjoint": true
+        },
+        {
+          "counts_95_5": true,
+          "fold_id": "LOSO-SIM12",
+          "held_out_subject": "SIM12",
+          "rows_sorted": true,
+          "test_count": 5,
+          "test_rows_all_from_held_out_subject": true,
+          "train_count": 95,
+          "train_test_rows_disjoint": true,
+          "train_test_subjects_disjoint": true
+        },
+        {
+          "counts_95_5": true,
+          "fold_id": "LOSO-SIM13",
+          "held_out_subject": "SIM13",
+          "rows_sorted": true,
+          "test_count": 5,
+          "test_rows_all_from_held_out_subject": true,
+          "train_count": 95,
+          "train_test_rows_disjoint": true,
+          "train_test_subjects_disjoint": true
+        },
+        {
+          "counts_95_5": true,
+          "fold_id": "LOSO-SIM14",
+          "held_out_subject": "SIM14",
+          "rows_sorted": true,
+          "test_count": 5,
+          "test_rows_all_from_held_out_subject": true,
+          "train_count": 95,
+          "train_test_rows_disjoint": true,
+          "train_test_subjects_disjoint": true
+        },
+        {
+          "counts_95_5": true,
+          "fold_id": "LOSO-SIM15",
+          "held_out_subject": "SIM15",
+          "rows_sorted": true,
+          "test_count": 5,
+          "test_rows_all_from_held_out_subject": true,
+          "train_count": 95,
+          "train_test_rows_disjoint": true,
+          "train_test_subjects_disjoint": true
+        },
+        {
+          "counts_95_5": true,
+          "fold_id": "LOSO-SIM16",
+          "held_out_subject": "SIM16",
+          "rows_sorted": true,
+          "test_count": 5,
+          "test_rows_all_from_held_out_subject": true,
+          "train_count": 95,
+          "train_test_rows_disjoint": true,
+          "train_test_subjects_disjoint": true
+        },
+        {
+          "counts_95_5": true,
+          "fold_id": "LOSO-SIM17",
+          "held_out_subject": "SIM17",
+          "rows_sorted": true,
+          "test_count": 5,
+          "test_rows_all_from_held_out_subject": true,
+          "train_count": 95,
+          "train_test_rows_disjoint": true,
+          "train_test_subjects_disjoint": true
+        },
+        {
+          "counts_95_5": true,
+          "fold_id": "LOSO-SIM18",
+          "held_out_subject": "SIM18",
+          "rows_sorted": true,
+          "test_count": 5,
+          "test_rows_all_from_held_out_subject": true,
+          "train_count": 95,
+          "train_test_rows_disjoint": true,
+          "train_test_subjects_disjoint": true
+        },
+        {
+          "counts_95_5": true,
+          "fold_id": "LOSO-SIM19",
+          "held_out_subject": "SIM19",
+          "rows_sorted": true,
+          "test_count": 5,
+          "test_rows_all_from_held_out_subject": true,
+          "train_count": 95,
+          "train_test_rows_disjoint": true,
+          "train_test_subjects_disjoint": true
+        },
+        {
+          "counts_95_5": true,
+          "fold_id": "LOSO-SIM20",
+          "held_out_subject": "SIM20",
+          "rows_sorted": true,
+          "test_count": 5,
+          "test_rows_all_from_held_out_subject": true,
+          "train_count": 95,
+          "train_test_rows_disjoint": true,
+          "train_test_subjects_disjoint": true
+        }
+      ],
+      "ok": true,
+      "session_count": 100,
+      "subject_count": 20,
+      "total_test_rows": 100,
+      "total_train_rows": 1900
+    },
+    "manifest": {
+      "exercise_counts": {
+        "bench": 20,
+        "curl": 20,
+        "fly": 20,
+        "lateral_raise": 20,
+        "shoulder_press": 20
+      },
+      "manifest_digest": "9c440148919b1c6be2828168ab994ecccc079820ea64e13e83017a0e2cf98e61",
+      "row_order_matches_sessions_csv": true,
+      "session_count": 100,
+      "sessions_csv_first_line": 2,
+      "sessions_csv_last_line": 101,
+      "subject_count": 20,
+      "total_duration_s": 36000.0,
+      "total_sets": 300
+    }
+  },
+  "rate_doc_conflict": {
+    "a01_dictionary_claim": "rate: Device seconds per session second",
+    "a01_dictionary_file": "contracts/v1/OBJECT_DICTIONARY.md",
+    "a01_formula_source": "contracts/v1/INTERFACES.md §4.2 + smartmuscle/core/timing.py",
+    "first_divergence": "A01 English dictionary wording implies the reciprocal direction; INTERFACES/core formula and A02 implementation use session_ms=origin_ms+(device_us-origin_us)*rate/1000. A00 uses the formula/implementation as precedence requires.",
+    "observed_rate": 1.0001,
+    "observed_session_ms_for_1s_device_us": 1030.1,
+    "owner_to_fix": "A01",
+    "reproducibility": "Run experiments/A00/batch3/integration_audit.py and read rate_doc_conflict; same result as A02 clock tests.",
+    "severity": "low_documentation"
+  },
+  "three_sources": {
+    "channel_max_abs_differences": {
+      "emg": {
+        "csv_vs_log_max_abs": 0.023841799001908193,
+        "log_vs_replay_max_abs": 0.0
+      },
+      "flex": {
+        "csv_vs_log_max_abs": 0.0,
+        "log_vs_replay_max_abs": 0.0
+      },
+      "imu": {
+        "csv_vs_log_max_abs": 0.07500000000000284,
+        "log_vs_replay_max_abs": 0.0
+      }
+    },
+    "expected_sample_counts": {
+      "emg": 180000,
+      "flex": 18000,
+      "imu": 36000
+    },
+    "identical_counts": true,
+    "log_vs_replay_exact_equal": true,
+    "modes": [
+      "csv",
+      "log",
+      "replay"
+    ],
+    "note": "csv/log values are compared at observed scale; full 100-session half-LSB/column checks are in a02_full_audit/full_audit.json",
+    "ok": true,
+    "sample_counts": {
+      "csv": {
+        "emg": 180000,
+        "flex": 18000,
+        "imu": 36000
+      },
+      "log": {
+        "emg": 180000,
+        "flex": 18000,
+        "imu": 36000
+      },
+      "replay": {
+        "emg": 180000,
+        "flex": 18000,
+        "imu": 36000
+      }
+    },
+    "session": "SIM01:curl"
+  },
+  "versions": {
+    "a02": "A02-B2-R1",
+    "a03_datasets": "A03-B2-R1",
+    "a03_evaluation": "A03-B2-R1",
+    "a18": "A18-B2-R1",
+    "contract": "1.0.0",
+    "smartmuscle": "0.2.0.dev0"
+  }
+}

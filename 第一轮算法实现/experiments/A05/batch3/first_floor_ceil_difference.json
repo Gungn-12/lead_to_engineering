@@ -1,0 +1,24 @@
+{
+  "description": "first row where floor-based historical cross-modal slicing differs from ceil-based implementation; count=2766 rows differ",
+  "count": 2766,
+  "first": {
+    "row_id": "sess-19dfe165fd5508e1:set1:rep2",
+    "subject": "SIM01",
+    "exercise": "curl",
+    "set": "1",
+    "rep": "2",
+    "t_ms": 41038.0,
+    "peak_window_index": 147,
+    "correct_floor_cross_modal": [
+      0.11924026710805331,
+      4508.0,
+      26317.0
+    ],
+    "buggy_ceil_cross_modal": [
+      0.11924026710805331,
+      4604.0,
+      26413.0
+    ],
+    "first_deviation": "ceil slicing shifted by one native sample when t was not divisible by 10/20 ms; fixed by using Python // exactly as historical code"
+  }
+}

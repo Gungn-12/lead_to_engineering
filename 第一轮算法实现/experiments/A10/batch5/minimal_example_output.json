@@ -1,0 +1,163 @@
+{
+  "schema_version": "a10.batch5.minimal_example_output.v1",
+  "module_version": "A10-B5-R1",
+  "evidence_level": "fixed_interface_sample_not_independent_performance",
+  "a07_sample_source": "experiments/A07/samples/a10_whole_session_feature_sample.v1.json",
+  "a11_payload": {
+    "predicted_class": "lateral_raise",
+    "confidence": 0.5746001341702144,
+    "status": "available",
+    "path": "emg_flex_whole_session",
+    "conflict": false,
+    "conflict_flags": [],
+    "reason": null,
+    "class_order": [
+      "bench",
+      "curl",
+      "fly",
+      "lateral_raise",
+      "shoulder_press"
+    ],
+    "feature_version": "2.0.0+welch-v04",
+    "model_version": "2.0.0",
+    "primary_predicted_class": "lateral_raise",
+    "review_applied": false
+  },
+  "classification_result": {
+    "status": "available",
+    "predicted_class": "lateral_raise",
+    "probabilities": {
+      "bench": 0.32418540686704334,
+      "curl": 0.0,
+      "fly": 0.021886442466798987,
+      "lateral_raise": 0.5746001341702143,
+      "shoulder_press": 0.07932801649594337
+    },
+    "path": "emg_flex_whole_session",
+    "conflict_flags": [],
+    "conflict": false,
+    "rejected": false,
+    "reason": null,
+    "confidence": 0.5746001341702143,
+    "class_order": [
+      "bench",
+      "curl",
+      "fly",
+      "lateral_raise",
+      "shoulder_press"
+    ],
+    "feature_version": "2.0.0+welch-v04",
+    "model_id": "a10_emg_flex_ws_full",
+    "model_version": "2.0.0",
+    "review": null,
+    "primary_predicted_class": "lateral_raise",
+    "review_applied": false,
+    "diagnostics": {
+      "feature": {
+        "emg_sample_range": [
+          500,
+          1000
+        ],
+        "emg_window_start_ms": 1000.0,
+        "emg_window_end_ms_exclusive": 2000.0,
+        "emg_window_rule": "sample i is in [start,end) iff t_i=i*2ms is in the half-open interval; i0=ceil(start/2), i1=ceil(end/2)",
+        "mdf_scope": "whole_session (single effective prediction interval [start_ms,end_ms)); never an average of phase MDF",
+        "mdf_profile": "welch_v04",
+        "branch": "raw",
+        "welch_n_windows": 2,
+        "welch_window_start_ms": [
+          1000.0,
+          1256.0
+        ],
+        "welch_status": "available",
+        "welch_reason": null,
+        "welch_window_start_samples_in_slice": [
+          0,
+          128
+        ],
+        "config_version": "A07-CFG-B5-R1",
+        "emg_bin_range": [
+          50,
+          100
+        ],
+        "n_20ms_bins": 50,
+        "emg_quarter_samples": [
+          13,
+          13,
+          12,
+          12
+        ],
+        "flex_quarter_samples": [
+          13,
+          13,
+          12,
+          12
+        ],
+        "emg_abs_mean_uV": 14.137847148529518,
+        "flex_abs_mean_delta_ADC": 1.3899863191250932,
+        "flex_baseline_median_ADC": 6.23191068873886,
+        "relative_epsilon": 1e-08,
+        "window_start_20ms_ms": 1000.0,
+        "flex_baseline_window_samples": [
+          0,
+          250
+        ]
+      },
+      "class_margin": 0.25041472730317094,
+      "a07_provider": "smartmuscle.emg_features.whole_session_features"
+    }
+  },
+  "a06_review_example": {
+    "note": "A06 actual training-fold threshold + negative gain replayed against a synthetic initial A10 verdict; primary retained.",
+    "review": {
+      "supplied": true,
+      "status": "advisory",
+      "reason": "no_positive_net_gain",
+      "source": "a06_pose_review",
+      "initial_class": "bench",
+      "recommended_class": "bench",
+      "pose_class": "shoulder_press",
+      "eligible": true,
+      "class_conflict": true,
+      "override_enabled": false,
+      "policy_version": "A10-B5-MINIMAL-EXAMPLE-A06-HISTORICAL-REPLAY-NOT-FROZEN",
+      "review_version": "A06-REVIEW-B5-R1",
+      "algorithm_version": "A06-B5-R1",
+      "config_version": "A06-CFG-B5-R1",
+      "gain_report": {
+        "same_fold": true,
+        "same_segments": true,
+        "truth_fields_used_for_routing": false,
+        "n_reviewable": 1180,
+        "corrected": 28,
+        "new_wrong": 382,
+        "net_gain": -354,
+        "coverage": 0.3474576271186441,
+        "evidence_level": "a06_historical_training_fold_candidate_not_a_frozen_policy"
+      },
+      "evidence": {
+        "status": "available",
+        "mode": "gravity_reference",
+        "n_samples": 100,
+        "coverage": 1.0,
+        "quality": 1.0,
+        "motion_level": "adequate",
+        "gravity_change_deg": 40.0,
+        "peak_tilt_deg": 80.0,
+        "source_ids": []
+      },
+      "applied": false,
+      "policy": "batch5_a06_evidence_read_only_primary_class_retained",
+      "conflict": true,
+      "primary_predicted_class": "bench",
+      "override_application": "not_applied_batch5_primary_retained_negative_a06_evidence_and_no_independent_acceptance"
+    },
+    "final_predicted_class": "bench",
+    "primary_predicted_class": "bench",
+    "review_applied": false,
+    "conflict_flags": [
+      "a06_review_conflict"
+    ]
+  },
+  "assertions_passed": true
+}

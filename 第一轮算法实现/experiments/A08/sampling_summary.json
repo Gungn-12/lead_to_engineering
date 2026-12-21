@@ -1,0 +1,17 @@
+{
+  "seed": 20261130,
+  "shape": [
+    100,
+    240
+  ],
+  "per_session_samples": 240,
+  "bins_per_session": 3600,
+  "row_order": "sessions.csv original 100-row order",
+  "sorted_rows": true,
+  "dtype": "int32",
+  "table_sha256": "98a7da9dcd2ed97c87f1bb2f7f2096fbf6813df1aca44576b43f60f39119d2cc",
+  "row_order_sha256": "936fba9673f115b48b3a802576e3069a2b4f7ae6606da6bc22f1ba8818a68ec2",
+  "sessions_csv_line_for_row_0": 2,
+  "sessions_csv_line_for_row_99": 101,
+  "definition": "default_rng(20261130) created once over sessions.csv original 100-row order; per session sort(rng.choice(3600,240,replace=False)); depends only on counts and seed"
+}

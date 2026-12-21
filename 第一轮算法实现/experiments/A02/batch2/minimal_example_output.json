@@ -1,0 +1,73 @@
+{
+  "decode_block": {
+    "counts": {
+      "emg": 40,
+      "imu": 8,
+      "flex": 4
+    },
+    "rates_hz": {
+      "emg": 500,
+      "imu": 100,
+      "flex": 50
+    },
+    "seq": {
+      "emg": 0,
+      "imu": 0,
+      "flex": 0
+    },
+    "t0_us": 0,
+    "mag_valid": true,
+    "imu_axes": 9,
+    "last_offset_ms": {
+      "emg": 78.0,
+      "imu": 70.0,
+      "flex": 60.0
+    },
+    "emg_first_uV": -5.912781466577228,
+    "flex_first_adc": 26883
+  },
+  "clock": {
+    "rate": 1.0001,
+    "session_time_origin_ms": 30.0,
+    "fit_residual_bound_ms": 0.0,
+    "validation_error_bound_ms": 0.0,
+    "map_time_us_1234500": 1264.62345,
+    "expected": 1264.62345
+  },
+  "load_session": {
+    "csv_samples": {
+      "emg": 180000,
+      "imu": 36000,
+      "flex": 18000
+    },
+    "csv_last_t_ms": {
+      "emg": 359998.0,
+      "imu": 359990.0,
+      "flex": 359980.0
+    },
+    "csv_coverage_right_ms": {
+      "emg": 360000.0,
+      "imu": 360000.0,
+      "flex": 360000.0
+    },
+    "log_samples": {
+      "emg": 180000,
+      "imu": 36000,
+      "flex": 18000
+    },
+    "log_gaps": 0,
+    "log_clock_rate": 1.0,
+    "log_validation_error_bound_ms": 0.0,
+    "emg_raw_bypass_filtered": false
+  },
+  "gap_demo": {
+    "gap_channel": "emg",
+    "start_sample_index": 40,
+    "end_sample_index": 80,
+    "start_ms": 80.0,
+    "end_ms": 160.0,
+    "continuity_changed": true,
+    "warmup_until_ms": 260.0,
+    "coverage_right_ms_after": 240.0
+  }
+}

@@ -1,0 +1,97 @@
+[
+  {
+    "ad": {
+      "kCBAdvDataIsConnectable": 1,
+      "kCBAdvDataLocalName": "WSD-Scale",
+      "kCBAdvDataRxPrimaryPHY": 129,
+      "kCBAdvDataRxSecondaryPHY": 0,
+      "kCBAdvDataServiceUUIDs": [
+        "FFF0"
+      ],
+      "kCBAdvDataTimestamp": 819437993.711399
+    },
+    "condition": "CYCLE",
+    "event": "advertisement",
+    "name": "WSD-Scale",
+    "rssi": -47,
+    "segment": 1,
+    "t": 912.723631042,
+    "unix": 1797745193.7119741
+  },
+  {
+    "ad": {
+      "kCBAdvDataIsConnectable": 1,
+      "kCBAdvDataLocalName": "WSD-Scale",
+      "kCBAdvDataRxPrimaryPHY": 129,
+      "kCBAdvDataRxSecondaryPHY": 0,
+      "kCBAdvDataServiceUUIDs": [
+        "FFF0"
+      ],
+      "kCBAdvDataTimestamp": 819438004.036183
+    },
+    "condition": "E06_2",
+    "event": "advertisement",
+    "name": "WSD-Scale",
+    "rssi": -53,
+    "segment": 2,
+    "t": 923.048316458,
+    "unix": 1797745204.036624
+  },
+  {
+    "ad": {
+      "kCBAdvDataIsConnectable": 1,
+      "kCBAdvDataLocalName": "WSD-Scale",
+      "kCBAdvDataRxPrimaryPHY": 1,
+      "kCBAdvDataRxSecondaryPHY": 0,
+      "kCBAdvDataServiceUUIDs": [
+        "FFF0"
+      ],
+      "kCBAdvDataTimestamp": 819438014.327493
+    },
+    "condition": "E06_3",
+    "event": "advertisement",
+    "name": "WSD-Scale",
+    "rssi": -48,
+    "segment": 3,
+    "t": 933.339659667,
+    "unix": 1797745214.327934
+  },
+  {
+    "ad": {
+      "kCBAdvDataIsConnectable": 1,
+      "kCBAdvDataLocalName": "WSD-Scale",
+      "kCBAdvDataRxPrimaryPHY": 129,
+      "kCBAdvDataRxSecondaryPHY": 0,
+      "kCBAdvDataServiceUUIDs": [
+        "FFF0"
+      ],
+      "kCBAdvDataTimestamp": 819438024.192237
+    },
+    "condition": "CYCLE",
+    "event": "advertisement",
+    "name": "WSD-Scale",
+    "rssi": -51,
+    "segment": 4,
+    "t": 943.204309542,
+    "unix": 1797745224.192554
+  },
+  {
+    "ad": {
+      "kCBAdvDataIsConnectable": 1,
+      "kCBAdvDataLocalName": "WSD-Scale",
+      "kCBAdvDataRxPrimaryPHY": 129,
+      "kCBAdvDataRxSecondaryPHY": 0,
+      "kCBAdvDataServiceUUIDs": [
+        "FFF0"
+      ],
+      "kCBAdvDataTimestamp": 819438034.271284
+    },
+    "condition": "CYCLE",
+    "event": "advertisement",
+    "name": "WSD-Scale",
+    "rssi": -45,
+    "segment": 5,
+    "t": 953.283554542,
+    "unix": 1797745234.271769
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "record_type": "repetition",
+    "id": "rep-bil-left",
+    "revision": 1,
+    "source_ids": [
+      "stream-emg-1"
+    ],
+    "event_time_ms": 19500.0,
+    "available_at_ms": 19600.0,
+    "revision_time_ms": 19700.0,
+    "set_id": "set-demo-1",
+    "ordinal": 6,
+    "start_ms": 18000.0,
+    "end_ms": 19500.0,
+    "side": "left",
+    "status": "confirmed",
+    "countable": true
+  },
+  {
+    "schema_version": "1.0.0",
+    "record_type": "repetition",
+    "id": "rep-bil-right",
+    "revision": 1,
+    "source_ids": [
+      "stream-emg-1"
+    ],
+    "event_time_ms": 19600.0,
+    "available_at_ms": 19600.0,
+    "revision_time_ms": 19700.0,
+    "set_id": "set-demo-1",
+    "ordinal": 7,
+    "start_ms": 18050.0,
+    "end_ms": 19600.0,
+    "side": "right",
+    "status": "confirmed",
+    "countable": true
+  },
+  {
+    "schema_version": "1.0.0",
+    "record_type": "bilateral_group",
+    "id": "bil-group-1",
+    "revision": 1,
+    "source_ids": [
+      "rep-bil-left",
+      "rep-bil-right"
+    ],
+    "event_time_ms": 19600.0,
+    "available_at_ms": 19650.0,
+    "revision_time_ms": 19700.0,
+    "group_event_id": "bg-1",
+    "role": "bilateral_parent",
+    "member_ids": [
+      "rep-bil-left",
+      "rep-bil-right"
+    ],
+    "member_roles": {
+      "rep-bil-left": "left",
+      "rep-bil-right": "right"
+    },
+    "start_ms": 18000.0,
+    "end_ms": 19600.0,
+    "status": "confirmed",
+    "counts_as_single_event": true
+  },
+  {
+    "schema_version": "1.0.0",
+    "record_type": "evidence",
+    "id": "ev-bilateral-receipt-1",
+    "revision": 1,
+    "source_ids": [
+      "bil-group-1"
+    ],
+    "event_time_ms": 19600.0,
+    "available_at_ms": 19700.0,
+    "revision_time_ms": 19800.0,
+    "kind": "bilateral_relation_receipt",
+    "subject_ids": [
+      "bil-group-1"
+    ],
+    "interval": {
+      "start_ms": 18000.0,
+      "end_ms": 19600.0
+    },
+    "quality": 0.95,
+    "status": "available",
+    "payload": {
+      "group_event_id": "bg-1",
+      "role": "bilateral_parent",
+      "member_ids": [
+        "rep-bil-left",
+        "rep-bil-right"
+      ],
+      "member_roles": {
+        "rep-bil-left": "left",
+        "rep-bil-right": "right"
+      }
+    }
+  }
+]

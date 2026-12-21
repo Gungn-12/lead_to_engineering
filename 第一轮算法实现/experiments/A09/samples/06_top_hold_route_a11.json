@@ -1,0 +1,559 @@
+{
+ "sample_id": "A09-B4-SAMPLE-06",
+ "title": "部署决策 top_hold：不拆，一个事件 + A11 交接记录",
+ "purpose": "顶端保持（高位平台低回落）无 split 授权；A09 不按高位空白切段。",
+ "module_version": "A09-B6-R1",
+ "contract_version": "1.0.0",
+ "evidence_level": "synthetic_interface_sample",
+ "branch": "deployment",
+ "tolerance_ms": 0.0,
+ "discrete_assertions": [
+  {
+   "step": 1,
+   "path": "counts.completed_roundtrip",
+   "equals": 1
+  },
+  {
+   "step": 1,
+   "path": "events.0.split_decision",
+   "equals": "top_hold_route_a11"
+  },
+  {
+   "step": 1,
+   "path": "events.0.handoff",
+   "equals": "A11"
+  },
+  {
+   "step": 1,
+   "path": "handoffs.0.target",
+   "equals": "A11"
+  },
+  {
+   "step": 1,
+   "path": "handoffs.0.start_ms",
+   "equals": 600.0
+  },
+  {
+   "step": 1,
+   "path": "handoffs.0.end_ms",
+   "equals": 800.0
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "op": "ingest_candidates",
+   "input": {
+    "main": [
+     {
+      "id": "m",
+      "side": "right",
+      "start_ms": 0.0,
+      "end_ms": 3000.0,
+      "event_time_ms": 0.0,
+      "available_at_ms": 3100.0,
+      "source_path": "arm-ring",
+      "source_device_id": "arm-ring",
+      "source_ids": [
+       "arm-ring"
+      ],
+      "kind": "activity",
+      "score": 1.0
+     }
+    ],
+    "flex": [
+     {
+      "id": "flex-0-0-600",
+      "side": "right",
+      "start_ms": 0.0,
+      "end_ms": 600.0,
+      "event_time_ms": 0.0,
+      "available_at_ms": 700.0,
+      "source_path": "flex-1",
+      "source_device_id": "flex-1",
+      "source_ids": [
+       "flex-1"
+      ],
+      "kind": "flex_activity",
+      "score": 1.0
+     },
+     {
+      "id": "flex-1-800-3000",
+      "side": "right",
+      "start_ms": 800.0,
+      "end_ms": 3000.0,
+      "event_time_ms": 800.0,
+      "available_at_ms": 3100.0,
+      "source_path": "flex-1",
+      "source_device_id": "flex-1",
+      "source_ids": [
+       "flex-1"
+      ],
+      "kind": "flex_activity",
+      "score": 1.0
+     }
+    ],
+    "vision": [],
+    "evidence": [
+     {
+      "id": "flex-ev-top_hold-600-800",
+      "decision": "top_hold",
+      "status": "available",
+      "reason": "high_plateau_low_drop",
+      "split_allowed": false,
+      "handoff": "A11",
+      "interval": {
+       "start_ms": 600,
+       "end_ms": 800
+      },
+      "calibration": {
+       "id": "cal-a09",
+       "version": "A04-B3-R1"
+      },
+      "directional_features_available": true,
+      "quality": 1.0,
+      "source_ids": [
+       "flex-1"
+      ],
+      "available_at_ms": 820.0,
+      "event_time_ms": 600.0
+     }
+    ]
+   },
+   "expected": {
+    "changed": true,
+    "counts": {
+     "completed_roundtrip": 1,
+     "event_units": 1,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0,
+     "bilateral_groups": 0,
+     "by_side": {
+      "left": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "right": {
+       "completed_roundtrip": 1,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "midline": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "unknown": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "not_applicable": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      }
+     },
+     "alternating_relations": 0
+    },
+    "events": [
+     {
+      "id": "rep-m",
+      "revision": 1,
+      "ordinal": 1,
+      "start_ms": 0.0,
+      "end_ms": 3000.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": "top_hold_route_a11",
+      "split_branch": "deployment",
+      "split_decision": "top_hold_route_a11",
+      "split_from": null,
+      "rest_intervals": [],
+      "supersedes": [],
+      "replaced_by": [],
+      "flags": [
+       "top_hold_route_a11"
+      ],
+      "handoff": "A11",
+      "candidate_ids": [
+       "m"
+      ],
+      "evidence_ids": [
+       "flex-ev-top_hold-600-800"
+      ],
+      "source_ids": [
+       "arm-ring"
+      ],
+      "available_at_ms": 3100.0,
+      "revision_time_ms": 3100.0
+     }
+    ],
+    "repetition_records": [
+     {
+      "schema_version": "1.0.0",
+      "record_type": "repetition",
+      "id": "rep-m",
+      "revision": 1,
+      "source_ids": [
+       "arm-ring"
+      ],
+      "event_time_ms": 3000.0,
+      "available_at_ms": 3100.0,
+      "revision_time_ms": 3100.0,
+      "set_id": "set-a09-sample",
+      "ordinal": 1,
+      "start_ms": 0.0,
+      "end_ms": 3000.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "reason": "top_hold_route_a11"
+     }
+    ],
+    "bilateral_groups": [],
+    "bilateral_group_records": [],
+    "alternating_relations": [],
+    "new_alternating_ids": [],
+    "handoffs": [
+     {
+      "handoff_id": "a11-rep-m-600-800",
+      "target": "A11",
+      "session_id": "sess-a09-sample",
+      "set_id": "set-a09-sample",
+      "event_id": "rep-m",
+      "start_ms": 600.0,
+      "end_ms": 800.0,
+      "side": "right",
+      "reason": "top_hold_route_a11",
+      "evidence_ids": [
+       "flex-ev-top_hold-600-800"
+      ],
+      "candidate_ids": [
+       "m"
+      ],
+      "revision_time_ms": 3100.0
+     }
+    ],
+    "refused_events": [],
+    "history_events": [
+     {
+      "id": "rep-m",
+      "revision": 1,
+      "ordinal": 1,
+      "start_ms": 0.0,
+      "end_ms": 3000.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": "top_hold_route_a11",
+      "split_branch": "deployment",
+      "split_decision": "top_hold_route_a11",
+      "split_from": null,
+      "rest_intervals": [],
+      "supersedes": [],
+      "replaced_by": [],
+      "flags": [
+       "top_hold_route_a11"
+      ],
+      "handoff": "A11",
+      "candidate_ids": [
+       "m"
+      ],
+      "evidence_ids": [
+       "flex-ev-top_hold-600-800"
+      ],
+      "source_ids": [
+       "arm-ring"
+      ],
+      "available_at_ms": 3100.0,
+      "revision_time_ms": 3100.0
+     }
+    ],
+    "replacement_records": [],
+    "recompute_notices": [
+     {
+      "notice_id": "a09-notice-set-a09-sample-0000",
+      "session_id": "sess-a09-sample",
+      "set_id": "set-a09-sample",
+      "set_revision": 0,
+      "reason": "ingest",
+      "earliest_affected_ms": 0.0,
+      "affected_ids": [
+       "rep-m"
+      ],
+      "replaces": [],
+      "creates": [
+       {
+        "rep_id": "rep-m",
+        "start_ms": 0.0,
+        "end_ms": 3000.0,
+        "source_ids": [
+         "arm-ring"
+        ],
+        "session_id": "sess-a09-sample"
+       }
+      ],
+      "revision_time_ms": 3100.0
+     }
+    ],
+    "new_event_keys": [
+     "rep-m:r1"
+    ],
+    "new_replacement_ids": [],
+    "new_notice_set_revisions": [
+     0
+    ],
+    "new_group_ids": [],
+    "accepted_candidate_ids": [
+     "m",
+     "flex-0-0-600",
+     "flex-1-800-3000"
+    ],
+    "duplicate_candidate_ids": [],
+    "accepted_evidence_ids": [
+     "flex-ev-top_hold-600-800"
+    ],
+    "duplicate_evidence_ids": [],
+    "refused_event_ids": [],
+    "review_event_ids": [],
+    "receipt_results": [],
+    "ledger_watermark_ms": null
+   },
+   "actual": {
+    "changed": true,
+    "counts": {
+     "completed_roundtrip": 1,
+     "event_units": 1,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0,
+     "bilateral_groups": 0,
+     "by_side": {
+      "left": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "right": {
+       "completed_roundtrip": 1,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "midline": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "unknown": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "not_applicable": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      }
+     },
+     "alternating_relations": 0
+    },
+    "events": [
+     {
+      "id": "rep-m",
+      "revision": 1,
+      "ordinal": 1,
+      "start_ms": 0.0,
+      "end_ms": 3000.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": "top_hold_route_a11",
+      "split_branch": "deployment",
+      "split_decision": "top_hold_route_a11",
+      "split_from": null,
+      "rest_intervals": [],
+      "supersedes": [],
+      "replaced_by": [],
+      "flags": [
+       "top_hold_route_a11"
+      ],
+      "handoff": "A11",
+      "candidate_ids": [
+       "m"
+      ],
+      "evidence_ids": [
+       "flex-ev-top_hold-600-800"
+      ],
+      "source_ids": [
+       "arm-ring"
+      ],
+      "available_at_ms": 3100.0,
+      "revision_time_ms": 3100.0
+     }
+    ],
+    "repetition_records": [
+     {
+      "schema_version": "1.0.0",
+      "record_type": "repetition",
+      "id": "rep-m",
+      "revision": 1,
+      "source_ids": [
+       "arm-ring"
+      ],
+      "event_time_ms": 3000.0,
+      "available_at_ms": 3100.0,
+      "revision_time_ms": 3100.0,
+      "set_id": "set-a09-sample",
+      "ordinal": 1,
+      "start_ms": 0.0,
+      "end_ms": 3000.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "reason": "top_hold_route_a11"
+     }
+    ],
+    "bilateral_groups": [],
+    "bilateral_group_records": [],
+    "alternating_relations": [],
+    "new_alternating_ids": [],
+    "handoffs": [
+     {
+      "handoff_id": "a11-rep-m-600-800",
+      "target": "A11",
+      "session_id": "sess-a09-sample",
+      "set_id": "set-a09-sample",
+      "event_id": "rep-m",
+      "start_ms": 600.0,
+      "end_ms": 800.0,
+      "side": "right",
+      "reason": "top_hold_route_a11",
+      "evidence_ids": [
+       "flex-ev-top_hold-600-800"
+      ],
+      "candidate_ids": [
+       "m"
+      ],
+      "revision_time_ms": 3100.0
+     }
+    ],
+    "refused_events": [],
+    "history_events": [
+     {
+      "id": "rep-m",
+      "revision": 1,
+      "ordinal": 1,
+      "start_ms": 0.0,
+      "end_ms": 3000.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": "top_hold_route_a11",
+      "split_branch": "deployment",
+      "split_decision": "top_hold_route_a11",
+      "split_from": null,
+      "rest_intervals": [],
+      "supersedes": [],
+      "replaced_by": [],
+      "flags": [
+       "top_hold_route_a11"
+      ],
+      "handoff": "A11",
+      "candidate_ids": [
+       "m"
+      ],
+      "evidence_ids": [
+       "flex-ev-top_hold-600-800"
+      ],
+      "source_ids": [
+       "arm-ring"
+      ],
+      "available_at_ms": 3100.0,
+      "revision_time_ms": 3100.0
+     }
+    ],
+    "replacement_records": [],
+    "recompute_notices": [
+     {
+      "notice_id": "a09-notice-set-a09-sample-0000",
+      "session_id": "sess-a09-sample",
+      "set_id": "set-a09-sample",
+      "set_revision": 0,
+      "reason": "ingest",
+      "earliest_affected_ms": 0.0,
+      "affected_ids": [
+       "rep-m"
+      ],
+      "replaces": [],
+      "creates": [
+       {
+        "rep_id": "rep-m",
+        "start_ms": 0.0,
+        "end_ms": 3000.0,
+        "source_ids": [
+         "arm-ring"
+        ],
+        "session_id": "sess-a09-sample"
+       }
+      ],
+      "revision_time_ms": 3100.0
+     }
+    ],
+    "new_event_keys": [
+     "rep-m:r1"
+    ],
+    "new_replacement_ids": [],
+    "new_notice_set_revisions": [
+     0
+    ],
+    "new_group_ids": [],
+    "accepted_candidate_ids": [
+     "m",
+     "flex-0-0-600",
+     "flex-1-800-3000"
+    ],
+    "duplicate_candidate_ids": [],
+    "accepted_evidence_ids": [
+     "flex-ev-top_hold-600-800"
+    ],
+    "duplicate_evidence_ids": [],
+    "refused_event_ids": [],
+    "review_event_ids": [],
+    "receipt_results": [],
+    "ledger_watermark_ms": null
+   }
+  }
+ ],
+ "expected_equals_actual": true,
+ "upstream": {}
+}

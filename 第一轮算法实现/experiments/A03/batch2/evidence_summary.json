@@ -1,0 +1,68 @@
+{
+  "bootstrap_scope": "fixed_model_saved_predictions",
+  "checks_summary": {
+    "failed": 0,
+    "passed": 35,
+    "total": 35
+  },
+  "detail_rows": 28557,
+  "evidence_level": "saved_prediction_offline_audit",
+  "files": [
+    "README.md",
+    "cli_audit_saved.log",
+    "evidence_summary.json",
+    "full_pytest.log",
+    "historical_auto_segment_metrics.csv",
+    "historical_bootstrap_ci.csv",
+    "historical_checks.csv",
+    "historical_given_segment_metrics.csv",
+    "historical_match_details.csv",
+    "inference_manifest_v1.json",
+    "label_summary_v1.json",
+    "loso_splits_v1.json",
+    "manifest_v1.json",
+    "minimal_example.py",
+    "minimal_example_output.json",
+    "minimal_example_stdout.log",
+    "pytest_a03.log",
+    "run_a03_evidence.log",
+    "run_a03_evidence.py",
+    "saved_prediction_audit.json",
+    "test_results_a03.xml",
+    "test_results_full.xml"
+  ],
+  "fold_count": 20,
+  "manifest_digest": "9c440148919b1c6be2828168ab994ecccc079820ea64e13e83017a0e2cf98e61",
+  "ok": true,
+  "required_f1": {
+    "double_boundary": {
+      "denominator": 6312,
+      "f1": 0.9841571609632446,
+      "note": "起终点均 ≤500ms；历史 98.42%",
+      "numerator": 6212,
+      "tp": 3106
+    },
+    "joint_BP": {
+      "denominator": 6312,
+      "f1": 0.9670468948035488,
+      "note": "双边界 + BP 类别正确；历史 96.70%",
+      "numerator": 6104,
+      "tp": 3052
+    },
+    "start_match": {
+      "denominator": 6312,
+      "f1": 0.9946134347275032,
+      "note": "起点配对成功即 TP（含 tail）；历史 99.46%",
+      "numerator": 6278,
+      "tp": 3139
+    }
+  },
+  "retraining_performed": false,
+  "session_count": 100,
+  "variant_fold_check": {
+    "ok": true,
+    "sessions": 100,
+    "variant_rows_checked": 9310,
+    "violations": 0
+  }
+}

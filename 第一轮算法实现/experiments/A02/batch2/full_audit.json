@@ -1,0 +1,4575 @@
+{
+  "audit": "A02 batch2 full audit",
+  "generated_at": "2026-12-20T13:10:23+08:00",
+  "python": "3.13.9",
+  "data_root": "/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估",
+  "index_csv": "/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估/场次索引.csv",
+  "sessions_audited": 100,
+  "all_ok": true,
+  "elapsed_s": 104.79,
+  "totals": {
+    "sessions": 100,
+    "blocks": 450000,
+    "replay_fragments": 9000,
+    "log_lines": 450000,
+    "emg_samples": 18000000,
+    "imu_samples": 3600000,
+    "flex_samples": 1800000,
+    "replay_bytes": 225900000,
+    "log_bytes": 225900000,
+    "clock_pairs": 225000,
+    "clock_validation_pairs": 225000,
+    "sessions_replay_bytes_equal_log": 100,
+    "sessions_time_equal": 100,
+    "sessions_zero_gaps": 100
+  },
+  "columns": {
+    "emg_uV": {
+      "n": 18000000,
+      "max_abs_diff": 0.023841813426201952,
+      "max_at": {
+        "session": "SIM15:curl",
+        "sample_index": 134974
+      },
+      "n_over_tolerance": 0,
+      "first_over_tolerance": null,
+      "tolerance_half_lsb": 0.023841860752327533
+    },
+    "ax_m_s2": {
+      "n": 3600000,
+      "max_abs_diff": 0.00029927490234404885,
+      "max_at": {
+        "session": "SIM04:curl",
+        "sample_index": 6687
+      },
+      "n_over_tolerance": 0,
+      "first_over_tolerance": null,
+      "tolerance_half_lsb": 0.00029927520751953123
+    },
+    "ay_m_s2": {
+      "n": 3600000,
+      "max_abs_diff": 0.00029927490234404885,
+      "max_at": {
+        "session": "SIM18:curl",
+        "sample_index": 32228
+      },
+      "n_over_tolerance": 0,
+      "first_over_tolerance": null,
+      "tolerance_half_lsb": 0.00029927520751953123
+    },
+    "az_m_s2": {
+      "n": 3600000,
+      "max_abs_diff": 0.00029927490234404885,
+      "max_at": {
+        "session": "SIM08:bench",
+        "sample_index": 12070
+      },
+      "n_over_tolerance": 0,
+      "first_over_tolerance": null,
+      "tolerance_half_lsb": 0.00029927520751953123
+    },
+    "gx_rad_s": {
+      "n": 3600000,
+      "max_abs_diff": 6.661556105713728e-05,
+      "max_at": {
+        "session": "SIM01:curl",
+        "sample_index": 9192
+      },
+      "n_over_tolerance": 0,
+      "first_over_tolerance": null,
+      "tolerance_half_lsb": 6.661562030512709e-05
+    },
+    "gy_rad_s": {
+      "n": 3600000,
+      "max_abs_diff": 6.661556105713728e-05,
+      "max_at": {
+        "session": "SIM01:curl",
+        "sample_index": 13539
+      },
+      "n_over_tolerance": 0,
+      "first_over_tolerance": null,
+      "tolerance_half_lsb": 6.661562030512709e-05
+    },
+    "gz_rad_s": {
+      "n": 3600000,
+      "max_abs_diff": 6.661556105713728e-05,
+      "max_at": {
+        "session": "SIM01:fly",
+        "sample_index": 16090
+      },
+      "n_over_tolerance": 0,
+      "first_over_tolerance": null,
+      "tolerance_half_lsb": 6.661562030512709e-05
+    },
+    "mx_uT": {
+      "n": 3600000,
+      "max_abs_diff": 0.07500000000000284,
+      "max_at": {
+        "session": "SIM01:curl",
+        "sample_index": 9853
+      },
+      "n_over_tolerance": 0,
+      "first_over_tolerance": null,
+      "tolerance_half_lsb": 0.075
+    },
+    "my_uT": {
+      "n": 3600000,
+      "max_abs_diff": 0.07500000000000284,
+      "max_at": {
+        "session": "SIM06:curl",
+        "sample_index": 5517
+      },
+      "n_over_tolerance": 0,
+      "first_over_tolerance": null,
+      "tolerance_half_lsb": 0.075
+    },
+    "mz_uT": {
+      "n": 3600000,
+      "max_abs_diff": 0.07500000000000284,
+      "max_at": {
+        "session": "SIM13:curl",
+        "sample_index": 33714
+      },
+      "n_over_tolerance": 0,
+      "first_over_tolerance": null,
+      "tolerance_half_lsb": 0.075
+    },
+    "flex_adc": {
+      "n": 1800000,
+      "max_abs_diff": 0.0,
+      "max_at": null,
+      "n_over_tolerance": 0,
+      "first_over_tolerance": null,
+      "tolerance_half_lsb": 0.0
+    }
+  },
+  "column_order": [
+    "emg_uV",
+    "ax_m_s2",
+    "ay_m_s2",
+    "az_m_s2",
+    "gx_rad_s",
+    "gy_rad_s",
+    "gz_rad_s",
+    "mx_uT",
+    "my_uT",
+    "mz_uT",
+    "flex_adc"
+  ],
+  "index_inventory": {
+    "rows": 100,
+    "subjects": 20,
+    "exercises": {
+      "curl": 20,
+      "fly": 20,
+      "bench": 20,
+      "shoulder_press": 20,
+      "lateral_raise": 20
+    },
+    "sets": 300,
+    "reps": 3173,
+    "flagged_reps": 57
+  },
+  "per_session": [
+    {
+      "subject": "SIM01",
+      "exercise": "curl",
+      "session_id": "SIM01:curl",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.007,
+      "ok": true
+    },
+    {
+      "subject": "SIM02",
+      "exercise": "curl",
+      "session_id": "SIM02:curl",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.008,
+      "ok": true
+    },
+    {
+      "subject": "SIM03",
+      "exercise": "curl",
+      "session_id": "SIM03:curl",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000007,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.003,
+      "ok": true
+    },
+    {
+      "subject": "SIM04",
+      "exercise": "curl",
+      "session_id": "SIM04:curl",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000018,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.008,
+      "ok": true
+    },
+    {
+      "subject": "SIM05",
+      "exercise": "curl",
+      "session_id": "SIM05:curl",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07499999999999929,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.001,
+      "ok": true
+    },
+    {
+      "subject": "SIM06",
+      "exercise": "curl",
+      "session_id": "SIM06:curl",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.004,
+      "ok": true
+    },
+    {
+      "subject": "SIM07",
+      "exercise": "curl",
+      "session_id": "SIM07:curl",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000018,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.005,
+      "ok": true
+    },
+    {
+      "subject": "SIM08",
+      "exercise": "curl",
+      "session_id": "SIM08:curl",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.004,
+      "ok": true
+    },
+    {
+      "subject": "SIM09",
+      "exercise": "curl",
+      "session_id": "SIM09:curl",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.007,
+      "ok": true
+    },
+    {
+      "subject": "SIM10",
+      "exercise": "curl",
+      "session_id": "SIM10:curl",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000018,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.004,
+      "ok": true
+    },
+    {
+      "subject": "SIM11",
+      "exercise": "curl",
+      "session_id": "SIM11:curl",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000107,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.024,
+      "ok": true
+    },
+    {
+      "subject": "SIM12",
+      "exercise": "curl",
+      "session_id": "SIM12:curl",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.008,
+      "ok": true
+    },
+    {
+      "subject": "SIM13",
+      "exercise": "curl",
+      "session_id": "SIM13:curl",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.014,
+      "ok": true
+    },
+    {
+      "subject": "SIM14",
+      "exercise": "curl",
+      "session_id": "SIM14:curl",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.015,
+      "ok": true
+    },
+    {
+      "subject": "SIM15",
+      "exercise": "curl",
+      "session_id": "SIM15:curl",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841813426201952,
+      "imu_max_abs_diff": 0.07500000000000107,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.013,
+      "ok": true
+    },
+    {
+      "subject": "SIM16",
+      "exercise": "curl",
+      "session_id": "SIM16:curl",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.024,
+      "ok": true
+    },
+    {
+      "subject": "SIM17",
+      "exercise": "curl",
+      "session_id": "SIM17:curl",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.011,
+      "ok": true
+    },
+    {
+      "subject": "SIM18",
+      "exercise": "curl",
+      "session_id": "SIM18:curl",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.011,
+      "ok": true
+    },
+    {
+      "subject": "SIM19",
+      "exercise": "curl",
+      "session_id": "SIM19:curl",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.019,
+      "ok": true
+    },
+    {
+      "subject": "SIM20",
+      "exercise": "curl",
+      "session_id": "SIM20:curl",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.016,
+      "ok": true
+    },
+    {
+      "subject": "SIM01",
+      "exercise": "fly",
+      "session_id": "SIM01:fly",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.037,
+      "ok": true
+    },
+    {
+      "subject": "SIM02",
+      "exercise": "fly",
+      "session_id": "SIM02:fly",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.016,
+      "ok": true
+    },
+    {
+      "subject": "SIM03",
+      "exercise": "fly",
+      "session_id": "SIM03:fly",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.016,
+      "ok": true
+    },
+    {
+      "subject": "SIM04",
+      "exercise": "fly",
+      "session_id": "SIM04:fly",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000001,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.014,
+      "ok": true
+    },
+    {
+      "subject": "SIM05",
+      "exercise": "fly",
+      "session_id": "SIM05:fly",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07499999999999929,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.017,
+      "ok": true
+    },
+    {
+      "subject": "SIM06",
+      "exercise": "fly",
+      "session_id": "SIM06:fly",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.028,
+      "ok": true
+    },
+    {
+      "subject": "SIM07",
+      "exercise": "fly",
+      "session_id": "SIM07:fly",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000107,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.025,
+      "ok": true
+    },
+    {
+      "subject": "SIM08",
+      "exercise": "fly",
+      "session_id": "SIM08:fly",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.017,
+      "ok": true
+    },
+    {
+      "subject": "SIM09",
+      "exercise": "fly",
+      "session_id": "SIM09:fly",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.033,
+      "ok": true
+    },
+    {
+      "subject": "SIM10",
+      "exercise": "fly",
+      "session_id": "SIM10:fly",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.041,
+      "ok": true
+    },
+    {
+      "subject": "SIM11",
+      "exercise": "fly",
+      "session_id": "SIM11:fly",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07499999999999998,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.026,
+      "ok": true
+    },
+    {
+      "subject": "SIM12",
+      "exercise": "fly",
+      "session_id": "SIM12:fly",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.018,
+      "ok": true
+    },
+    {
+      "subject": "SIM13",
+      "exercise": "fly",
+      "session_id": "SIM13:fly",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.024,
+      "ok": true
+    },
+    {
+      "subject": "SIM14",
+      "exercise": "fly",
+      "session_id": "SIM14:fly",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07499999999999929,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.027,
+      "ok": true
+    },
+    {
+      "subject": "SIM15",
+      "exercise": "fly",
+      "session_id": "SIM15:fly",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.029,
+      "ok": true
+    },
+    {
+      "subject": "SIM16",
+      "exercise": "fly",
+      "session_id": "SIM16:fly",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.022,
+      "ok": true
+    },
+    {
+      "subject": "SIM17",
+      "exercise": "fly",
+      "session_id": "SIM17:fly",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.032,
+      "ok": true
+    },
+    {
+      "subject": "SIM18",
+      "exercise": "fly",
+      "session_id": "SIM18:fly",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.027,
+      "ok": true
+    },
+    {
+      "subject": "SIM19",
+      "exercise": "fly",
+      "session_id": "SIM19:fly",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.035,
+      "ok": true
+    },
+    {
+      "subject": "SIM20",
+      "exercise": "fly",
+      "session_id": "SIM20:fly",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.024,
+      "ok": true
+    },
+    {
+      "subject": "SIM01",
+      "exercise": "bench",
+      "session_id": "SIM01:bench",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.039,
+      "ok": true
+    },
+    {
+      "subject": "SIM02",
+      "exercise": "bench",
+      "session_id": "SIM02:bench",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.027,
+      "ok": true
+    },
+    {
+      "subject": "SIM03",
+      "exercise": "bench",
+      "session_id": "SIM03:bench",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.034,
+      "ok": true
+    },
+    {
+      "subject": "SIM04",
+      "exercise": "bench",
+      "session_id": "SIM04:bench",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000107,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.026,
+      "ok": true
+    },
+    {
+      "subject": "SIM05",
+      "exercise": "bench",
+      "session_id": "SIM05:bench",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.035,
+      "ok": true
+    },
+    {
+      "subject": "SIM06",
+      "exercise": "bench",
+      "session_id": "SIM06:bench",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07499999999999929,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.054,
+      "ok": true
+    },
+    {
+      "subject": "SIM07",
+      "exercise": "bench",
+      "session_id": "SIM07:bench",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.047,
+      "ok": true
+    },
+    {
+      "subject": "SIM08",
+      "exercise": "bench",
+      "session_id": "SIM08:bench",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.061,
+      "ok": true
+    },
+    {
+      "subject": "SIM09",
+      "exercise": "bench",
+      "session_id": "SIM09:bench",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.034,
+      "ok": true
+    },
+    {
+      "subject": "SIM10",
+      "exercise": "bench",
+      "session_id": "SIM10:bench",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.052,
+      "ok": true
+    },
+    {
+      "subject": "SIM11",
+      "exercise": "bench",
+      "session_id": "SIM11:bench",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07499999999999998,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.031,
+      "ok": true
+    },
+    {
+      "subject": "SIM12",
+      "exercise": "bench",
+      "session_id": "SIM12:bench",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.046,
+      "ok": true
+    },
+    {
+      "subject": "SIM13",
+      "exercise": "bench",
+      "session_id": "SIM13:bench",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.032,
+      "ok": true
+    },
+    {
+      "subject": "SIM14",
+      "exercise": "bench",
+      "session_id": "SIM14:bench",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.026,
+      "ok": true
+    },
+    {
+      "subject": "SIM15",
+      "exercise": "bench",
+      "session_id": "SIM15:bench",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.031,
+      "ok": true
+    },
+    {
+      "subject": "SIM16",
+      "exercise": "bench",
+      "session_id": "SIM16:bench",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.032,
+      "ok": true
+    },
+    {
+      "subject": "SIM17",
+      "exercise": "bench",
+      "session_id": "SIM17:bench",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.031,
+      "ok": true
+    },
+    {
+      "subject": "SIM18",
+      "exercise": "bench",
+      "session_id": "SIM18:bench",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.029,
+      "ok": true
+    },
+    {
+      "subject": "SIM19",
+      "exercise": "bench",
+      "session_id": "SIM19:bench",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.033,
+      "ok": true
+    },
+    {
+      "subject": "SIM20",
+      "exercise": "bench",
+      "session_id": "SIM20:bench",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.039,
+      "ok": true
+    },
+    {
+      "subject": "SIM01",
+      "exercise": "shoulder_press",
+      "session_id": "SIM01:shoulder_press",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.033,
+      "ok": true
+    },
+    {
+      "subject": "SIM02",
+      "exercise": "shoulder_press",
+      "session_id": "SIM02:shoulder_press",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.034,
+      "ok": true
+    },
+    {
+      "subject": "SIM03",
+      "exercise": "shoulder_press",
+      "session_id": "SIM03:shoulder_press",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.033,
+      "ok": true
+    },
+    {
+      "subject": "SIM04",
+      "exercise": "shoulder_press",
+      "session_id": "SIM04:shoulder_press",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.041,
+      "ok": true
+    },
+    {
+      "subject": "SIM05",
+      "exercise": "shoulder_press",
+      "session_id": "SIM05:shoulder_press",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.034,
+      "ok": true
+    },
+    {
+      "subject": "SIM06",
+      "exercise": "shoulder_press",
+      "session_id": "SIM06:shoulder_press",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.036,
+      "ok": true
+    },
+    {
+      "subject": "SIM07",
+      "exercise": "shoulder_press",
+      "session_id": "SIM07:shoulder_press",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.036,
+      "ok": true
+    },
+    {
+      "subject": "SIM08",
+      "exercise": "shoulder_press",
+      "session_id": "SIM08:shoulder_press",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000018,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.039,
+      "ok": true
+    },
+    {
+      "subject": "SIM09",
+      "exercise": "shoulder_press",
+      "session_id": "SIM09:shoulder_press",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07499999999999996,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.034,
+      "ok": true
+    },
+    {
+      "subject": "SIM10",
+      "exercise": "shoulder_press",
+      "session_id": "SIM10:shoulder_press",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.034,
+      "ok": true
+    },
+    {
+      "subject": "SIM11",
+      "exercise": "shoulder_press",
+      "session_id": "SIM11:shoulder_press",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000018,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.036,
+      "ok": true
+    },
+    {
+      "subject": "SIM12",
+      "exercise": "shoulder_press",
+      "session_id": "SIM12:shoulder_press",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.033,
+      "ok": true
+    },
+    {
+      "subject": "SIM13",
+      "exercise": "shoulder_press",
+      "session_id": "SIM13:shoulder_press",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.044,
+      "ok": true
+    },
+    {
+      "subject": "SIM14",
+      "exercise": "shoulder_press",
+      "session_id": "SIM14:shoulder_press",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.037,
+      "ok": true
+    },
+    {
+      "subject": "SIM15",
+      "exercise": "shoulder_press",
+      "session_id": "SIM15:shoulder_press",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.036,
+      "ok": true
+    },
+    {
+      "subject": "SIM16",
+      "exercise": "shoulder_press",
+      "session_id": "SIM16:shoulder_press",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.037,
+      "ok": true
+    },
+    {
+      "subject": "SIM17",
+      "exercise": "shoulder_press",
+      "session_id": "SIM17:shoulder_press",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07499999999999929,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.037,
+      "ok": true
+    },
+    {
+      "subject": "SIM18",
+      "exercise": "shoulder_press",
+      "session_id": "SIM18:shoulder_press",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.037,
+      "ok": true
+    },
+    {
+      "subject": "SIM19",
+      "exercise": "shoulder_press",
+      "session_id": "SIM19:shoulder_press",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.04,
+      "ok": true
+    },
+    {
+      "subject": "SIM20",
+      "exercise": "shoulder_press",
+      "session_id": "SIM20:shoulder_press",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000107,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.071,
+      "ok": true
+    },
+    {
+      "subject": "SIM01",
+      "exercise": "lateral_raise",
+      "session_id": "SIM01:lateral_raise",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.038,
+      "ok": true
+    },
+    {
+      "subject": "SIM02",
+      "exercise": "lateral_raise",
+      "session_id": "SIM02:lateral_raise",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000107,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.039,
+      "ok": true
+    },
+    {
+      "subject": "SIM03",
+      "exercise": "lateral_raise",
+      "session_id": "SIM03:lateral_raise",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07499999999999973,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.04,
+      "ok": true
+    },
+    {
+      "subject": "SIM04",
+      "exercise": "lateral_raise",
+      "session_id": "SIM04:lateral_raise",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.032,
+      "ok": true
+    },
+    {
+      "subject": "SIM05",
+      "exercise": "lateral_raise",
+      "session_id": "SIM05:lateral_raise",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.033,
+      "ok": true
+    },
+    {
+      "subject": "SIM06",
+      "exercise": "lateral_raise",
+      "session_id": "SIM06:lateral_raise",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.033,
+      "ok": true
+    },
+    {
+      "subject": "SIM07",
+      "exercise": "lateral_raise",
+      "session_id": "SIM07:lateral_raise",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07499999999999929,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.041,
+      "ok": true
+    },
+    {
+      "subject": "SIM08",
+      "exercise": "lateral_raise",
+      "session_id": "SIM08:lateral_raise",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000107,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.036,
+      "ok": true
+    },
+    {
+      "subject": "SIM09",
+      "exercise": "lateral_raise",
+      "session_id": "SIM09:lateral_raise",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.034,
+      "ok": true
+    },
+    {
+      "subject": "SIM10",
+      "exercise": "lateral_raise",
+      "session_id": "SIM10:lateral_raise",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.034,
+      "ok": true
+    },
+    {
+      "subject": "SIM11",
+      "exercise": "lateral_raise",
+      "session_id": "SIM11:lateral_raise",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000018,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.036,
+      "ok": true
+    },
+    {
+      "subject": "SIM12",
+      "exercise": "lateral_raise",
+      "session_id": "SIM12:lateral_raise",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.036,
+      "ok": true
+    },
+    {
+      "subject": "SIM13",
+      "exercise": "lateral_raise",
+      "session_id": "SIM13:lateral_raise",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.039,
+      "ok": true
+    },
+    {
+      "subject": "SIM14",
+      "exercise": "lateral_raise",
+      "session_id": "SIM14:lateral_raise",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.034,
+      "ok": true
+    },
+    {
+      "subject": "SIM15",
+      "exercise": "lateral_raise",
+      "session_id": "SIM15:lateral_raise",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.034,
+      "ok": true
+    },
+    {
+      "subject": "SIM16",
+      "exercise": "lateral_raise",
+      "session_id": "SIM16:lateral_raise",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.035,
+      "ok": true
+    },
+    {
+      "subject": "SIM17",
+      "exercise": "lateral_raise",
+      "session_id": "SIM17:lateral_raise",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.034,
+      "ok": true
+    },
+    {
+      "subject": "SIM18",
+      "exercise": "lateral_raise",
+      "session_id": "SIM18:lateral_raise",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000018,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.037,
+      "ok": true
+    },
+    {
+      "subject": "SIM19",
+      "exercise": "lateral_raise",
+      "session_id": "SIM19:lateral_raise",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.036,
+      "ok": true
+    },
+    {
+      "subject": "SIM20",
+      "exercise": "lateral_raise",
+      "session_id": "SIM20:lateral_raise",
+      "blocks": 4500,
+      "samples": {
+        "emg": 180000,
+        "imu": 36000,
+        "flex": 18000
+      },
+      "gaps": 0,
+      "diagnostics": 0,
+      "clock_segments": 1,
+      "replay_bytes_equal_log": true,
+      "replay_fragment_count": 90,
+      "log_line_count": 4500,
+      "replay_reconstructed_bytes": 2259000,
+      "log_bytes": 2259000,
+      "clock": {
+        "rate": 1.0,
+        "session_time_origin_ms": 0.0,
+        "fit_residual_bound_ms": 0.0,
+        "validation_error_bound_ms": 0.0,
+        "pair_count": 2250,
+        "validation_pair_count": 2250,
+        "device_max_us": "359840000"
+      },
+      "time_equal": {
+        "emg": true,
+        "imu": true,
+        "flex": true
+      },
+      "coverage_right": {
+        "emg": 360000.0,
+        "imu": 360000.0,
+        "flex": 360000.0
+      },
+      "emg_max_abs_diff": 0.023841799001908193,
+      "imu_max_abs_diff": 0.07500000000000284,
+      "flex_exact_equal": true,
+      "flex_diff_count": 0,
+      "elapsed_s": 1.038,
+      "ok": true
+    }
+  ]
+}

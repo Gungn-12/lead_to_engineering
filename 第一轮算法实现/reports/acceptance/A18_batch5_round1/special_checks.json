@@ -1,0 +1,185 @@
+{
+ "time_axis": {
+  "status": "pass",
+  "expected": {
+   "replay_equal": true,
+   "phase_has_progress_or_template_param": false,
+   "whole_session_has_progress_or_template_param": false,
+   "envelope_first_ms": 10325.0,
+   "envelope_last_ms": 11175.0,
+   "envelope_samples": 86,
+   "envelope_values_preserved": true,
+   "mdf_hz": 79.98638797241695,
+   "mdf_value_preserved": true,
+   "window_start_ms": [
+    10300.0,
+    10556.0
+   ],
+   "mdf_window_progress_attached": true,
+   "progress_start_end_pct": [
+    0.0,
+    50.0
+   ],
+   "welch_window_count": 2,
+   "mapping_status": "available",
+   "projection_status": "available",
+   "n_projected": 86,
+   "a13_native_len": 37,
+   "a13_native_equal": true,
+   "a13_first_ms": 0.0,
+   "a13_last_ms": 1200.0
+  },
+  "actual": {
+   "replay_equal": true,
+   "phase_has_progress_or_template_param": false,
+   "whole_session_has_progress_or_template_param": false,
+   "envelope_first_ms": 10325.0,
+   "envelope_last_ms": 11175.0,
+   "envelope_samples": 86,
+   "envelope_values_preserved": true,
+   "mdf_hz": 79.98638797241695,
+   "mdf_value_preserved": true,
+   "window_start_ms": [
+    10300.0,
+    10556.0
+   ],
+   "mdf_window_progress_attached": true,
+   "progress_start_end_pct": [
+    0.0,
+    50.0
+   ],
+   "welch_window_count": 2,
+   "mapping_status": "available",
+   "projection_status": "available",
+   "n_projected": 86,
+   "a13_native_len": 37,
+   "a13_native_equal": true,
+   "a13_first_ms": 0.0,
+   "a13_last_ms": 1200.0
+  },
+  "evidence": [
+   {
+    "path": "experiments/A07/samples/a12_phase_feature_sample.v1.json",
+    "sha256": "9ddc3a95e44277ad1e0683a7528c99c3b2c1e95d54909c9179187f9b099809e9"
+   },
+   {
+    "path": "experiments/A07/fixed_vectors/welch_v04_vectors.v1.json",
+    "sha256": "d3d6c7f2a0e1992564a2a44897d1d326ad8a0959fb468eb289313468c6bd327e"
+   },
+   {
+    "path": "experiments/A13/synthetic_checks.json",
+    "sha256": "9a8e7c3d4e64349b335f5c3e2443157168fbbee7b47597228aefdef5be0dff8b"
+   },
+   {
+    "path": "docs/modules/A12.md",
+    "sha256": "b34e35c53f19e54b3d62474eafeb035ea4794e5d5f4497b2cbcd65fd43ada64f"
+   }
+  ],
+  "evidence_level": "deterministic_synthetic_fixed_sample_real_production_modules"
+ },
+ "three_mdf": {
+  "profiles": [
+   "app_legacy",
+   "history_bin256",
+   "welch_v04"
+  ],
+  "all_distinct": true,
+  "independent_a07_04_actual": {
+   "profiles": [
+    "app_legacy",
+    "history_bin256",
+    "welch_v04"
+   ],
+   "contract_interchangeable": false,
+   "mdf_768": {
+    "welch_v04": 79.986515758077,
+    "history_bin256": 80.078125,
+    "app_legacy": 80.078125
+   },
+   "status_255": {
+    "welch_v04": "unavailable",
+    "history_bin256": "unavailable",
+    "app_legacy": "available"
+   },
+   "status_tiny_256": {
+    "welch_v04": "unavailable",
+    "history_bin256": "available",
+    "app_legacy": "available"
+   },
+   "fixed_vector_fields_compared": 528,
+   "fixed_vector_mismatches": 0,
+   "history_3173": {
+    "n_rows": 3173,
+    "n_match": 3173,
+    "max_abs_diff_mdf_hz": 5.000000001587068e-06,
+    "tolerance": 5.1e-06,
+    "table_sha_matches": true,
+    "max_abs_diff_rms_uV": 4.999592363219563e-06,
+    "welch_vs_history_max_diff_hz": 1.4123354666261747
+   }
+  },
+  "a00_read_only_crosscheck": {
+   "status": "pass",
+   "a00_audit_all_ok": true,
+   "a00_mdf_ok": true,
+   "a00_time_ok": true,
+   "a00_rom_ok": true,
+   "read_only_cross_check": true,
+   "note": "A00-B5-I1 audit is read-only cross-check; A18's own independent values are in A07-04 and special_checks.time_axis."
+  }
+ },
+ "rom_statistics": {
+  "source": "A13-02 independent recompute from A13 reproducer / summarize_rom",
+  "actual": {
+   "base": {
+    "total_roundtrips": 12,
+    "achieved": 9,
+    "below_target": 2,
+    "unknown": 1,
+    "judgeable": 11,
+    "achieved_rate": 0.8181818181818182,
+    "coverage": 0.9166666666666666,
+    "fractions": {
+     "achieved_rate": "9/11",
+     "coverage": "11/12"
+    },
+    "conservation_ok": true
+   },
+   "with_failed_attempts": {
+    "total_roundtrips": 12,
+    "judgeable": 11,
+    "failed_attempts": 2,
+    "achieved_rate": 0.8181818181818182,
+    "coverage": 0.9166666666666666
+   },
+   "duplicate_merge": {
+    "total_roundtrips": 12,
+    "achieved": 9,
+    "duplicates_merged": 1,
+    "duplicate_conflicts": 0
+   },
+   "all_occluded": {
+    "coverage": 0.0,
+    "achieved_rate": null,
+    "reason": "no_judgable_reps"
+   },
+   "empty": {
+    "total_roundtrips": 0,
+    "coverage": null,
+    "achieved_rate": null,
+    "reason": "no_reps"
+   },
+   "synthetic_checks": {
+    "total": 28,
+    "passed": 28,
+    "failed": 0
+   }
+  }
+ },
+ "real_upstream_replaces_test_double": {
+  "A13_to_A09_to_A10_saved_class_to_A11": "pass",
+  "A07_whole_session_to_A10_default_provider": "checked in A10-04 / A00-B5-I1 chain; see A10-04 metrics and a07 sample",
+  "A06_review_to_A10_primary_kept": "pass",
+  "note": "production modules imported; only input data/keypoints are deterministic synthetic, and A06 state probe uses a clearly labelled state-machine test double because vqf is absent."
+ }
+}

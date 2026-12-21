@@ -1,0 +1,209 @@
+{
+  "all_ok": true,
+  "audit": "A00-B4-I1 historical H01-H07 checks",
+  "evidence_boundary": {
+    "dataset_inventory": [
+      "H01"
+    ],
+    "raw_waveform_offline_recomputation_no_retrain": [
+      "H05"
+    ],
+    "retraining": [
+      "H04",
+      "H06",
+      "H07"
+    ],
+    "saved_prediction_replay": [
+      "H02",
+      "H03"
+    ]
+  },
+  "rows": {
+    "H01": {
+      "actual": {
+        "blocks": 450000,
+        "emg_samples": 18000000,
+        "flagged_reps": 57,
+        "flex_samples": 1800000,
+        "full_audit_all_ok": true,
+        "imu_samples": 3600000,
+        "planned_reps": 3173,
+        "sessions": 100,
+        "sets": 300,
+        "subjects": 20
+      },
+      "evidence_class": "dataset_protocol_inventory",
+      "expected": {
+        "blocks": 450000,
+        "emg_samples": 18000000,
+        "flagged_reps": 57,
+        "flex_samples": 1800000,
+        "imu_samples": 3600000,
+        "planned_reps": 3173,
+        "sessions": 100,
+        "sets": 300,
+        "subjects": 20
+      },
+      "full_audit": "experiments/A00/batch3/a02_full_audit/full_audit.json",
+      "manifest_digest": "9c440148919b1c6be2828168ab994ecccc079820ea64e13e83017a0e2cf98e61",
+      "ok": true
+    },
+    "H02": {
+      "comparison_csv_sha256_ok": true,
+      "double_boundary_tp": 2995,
+      "evidence_class": "saved_prediction_replay_no_retraining",
+      "n_pred": 3079,
+      "ok": true,
+      "source_sha256_ok": true,
+      "start_tp": 3079
+    },
+    "H03": {
+      "comparison_csv_sha256_ok": true,
+      "double_boundary_f1": 0.9841571609632446,
+      "double_boundary_fn": 67,
+      "double_boundary_fp": 33,
+      "double_boundary_tp": 3106,
+      "evidence_class": "saved_prediction_replay_no_retraining",
+      "n_pred": 3139,
+      "ok": true,
+      "source_sha256_ok": true,
+      "start_f1": 0.9946134347275032,
+      "start_fn": 34,
+      "start_fp": 0,
+      "start_tp": 3139
+    },
+    "H04": {
+      "BP_joint_correct": 3052,
+      "BP_joint_f1": 0.9670468948035488,
+      "BP_joint_f1_denominator": 6312,
+      "B_joint_correct": 3041,
+      "B_joint_f1": 0.9635614702154626,
+      "all_detectors_prediction_rows": 9310,
+      "class_sequence_reproduction": {
+        "B": {
+          "matching_original_predictions": 9310,
+          "mismatches": 0,
+          "rows": 9310
+        },
+        "BP": {
+          "matching_original_predictions": 9310,
+          "mismatches": 0,
+          "rows": 9310
+        },
+        "SP": {
+          "matching_original_predictions": 9310,
+          "mismatches": 0,
+          "rows": 9310
+        }
+      },
+      "detector": "三路加FLEX拆分",
+      "evidence_class": "raw_waveform_retrained_loso_on_saved_prediction_boundaries",
+      "n_pred": 3139,
+      "n_ref": 3173,
+      "ok": true
+    },
+    "H05": {
+      "curl": {
+        "mae_ms": 37.42356687898089,
+        "median_ms": 30.0,
+        "n": 628,
+        "over_100ms": 24,
+        "p95_ms": 90.0
+      },
+      "evidence_class": "saved_prediction_selection_plus_raw_waveform_offline_recomputation",
+      "evidence_level": "saved_prediction_selection_plus_raw_waveform_offline_recomputation",
+      "is_four_stage_validation": false,
+      "is_independent_measurement": false,
+      "is_online_causal": false,
+      "n_double_boundary_matches": 3106,
+      "non_curl": {
+        "mae_ms": 7.3841807909604515,
+        "median_ms": 6.0,
+        "n": 2478,
+        "over_100ms": 0,
+        "p95_ms": 16.0
+      },
+      "ok": true,
+      "overall": {
+        "mae_ms": 13.457823567289118,
+        "median_ms": 8.0,
+        "n": 3106,
+        "over_100ms": 24,
+        "p95_ms": 50.0
+      },
+      "target_checks": {
+        "curl_mae_rounded_2dp": true,
+        "curl_n": true,
+        "non_curl_mae_rounded_2dp": true,
+        "non_curl_n": true,
+        "overall_mae_rounded_2dp": true,
+        "overall_n": true
+      }
+    },
+    "H06": {
+      "6d": {
+        "average_precision": 0.9233640297276309,
+        "coverage": 1.0,
+        "detected": 52,
+        "false_positives": 4,
+        "missed": 5,
+        "n": 3173,
+        "n_positive": 57,
+        "rejection_rate": 0.0
+      },
+      "9d": {
+        "average_precision": 0.9387397842076102,
+        "coverage": 1.0,
+        "detected": 52,
+        "false_positives": 3,
+        "missed": 5,
+        "n": 3173,
+        "n_positive": 57,
+        "rejection_rate": 0.0
+      },
+      "evidence_class": "raw_waveform_retrained_loso_on_given_reference_boundaries",
+      "evidence_level": "raw_waveform_retraining_from_saved_reference_boundaries",
+      "ok": true
+    },
+    "H07": {
+      "14d": {
+        "accuracy": 0.7333753545540498,
+        "accuracy_percent": 73.33753545540497,
+        "errors": 846,
+        "n": 3173
+      },
+      "6d": {
+        "accuracy": 0.6671919319256224,
+        "accuracy_percent": 66.71919319256224,
+        "errors": 1056,
+        "n": 3173
+      },
+      "deployable": false,
+      "evidence_class": "historical_given_segment_ablative_retrain_history_bin256",
+      "ok": true
+    }
+  },
+  "separate_evidence": {
+    "a05_auto_boundary_backtest": {
+      "coverage": 1.0,
+      "evidence_class": "raw_waveform_retraining_loso_with_saved_A09_automatic_boundaries",
+      "given_segment_ap_reused": false,
+      "n_auto": 3139,
+      "n_reference": 3173,
+      "note": "A05-B4 automatic-boundary backtest is separate new evidence; it is NOT the H06/H07 given-boundary result.",
+      "primary_6d_ap": 0.8688773540092013,
+      "primary_6d_detected": 44,
+      "primary_6d_false_positives": 10,
+      "primary_6d_missed": 12,
+      "primary_9d_ap": 0.8783966287217112,
+      "primary_9d_detected": 42,
+      "primary_9d_false_positives": 9,
+      "primary_9d_missed": 14,
+      "primary_double_boundary_assessed": 3106,
+      "sensitivity_6d_ap": 0.8577775657571263,
+      "sensitivity_9d_ap": 0.8656143595422183,
+      "unjudgeable_primary": 0
+    },
+    "causal_replay_used_for_H": false
+  }
+}

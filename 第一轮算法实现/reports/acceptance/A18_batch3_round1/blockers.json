@@ -1,0 +1,41 @@
+{
+ "blockers": [
+  {
+   "checklist_id": "A05-03",
+   "subcheck": "auto_boundary_coverage_false_positive",
+   "status": "blocked",
+   "reason": "A09 自动段/自动边界未交付；A05 没有 a09_auto 模型，自动段覆盖率/误报未运行",
+   "missing_upstream": [
+    "A09 连做拆分与统一计次 自动段",
+    "A05 a09_auto 折内模型"
+   ]
+  }
+ ],
+ "unresolved_limitations": [
+  {
+   "id": "A05-03-auto-boundary",
+   "reason": "A09 自动段未交付；自动段覆盖率/误报未运行（A05-03 子项 blocked）",
+   "owner": "A05/A09"
+  },
+  {
+   "id": "A08-04-real-arrival-latency",
+   "reason": "无真实到包/到达日志；P50/P95 只按 coverage_right 假设计算",
+   "owner": "A08/A00"
+  },
+  {
+   "id": "A04-real-rewear-thresholds",
+   "reason": "A04 真实重戴/顶端停顿标注/阈值泛化未验证（本批仅合成样例）",
+   "owner": "A04"
+  },
+  {
+   "id": "A05-T1-population-validity",
+   "reason": "A05 T1 是未验证启发式；无窗口级真值/群体 AP/校准",
+   "owner": "A05"
+  },
+  {
+   "id": "A08-real-count-integration",
+   "reason": "A09 真实计次/自动段联调、A10 非目标门控、端侧 JS 未运行",
+   "owner": "A08/A09/A10/A17"
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+  "module_version": "A09-B6-R1",
+  "contract_version": "1.0.0",
+  "failures": [],
+  "first_deviation": null,
+  "note": "B6: tests/unit/A09 全通过 (94)，没有发现失败输入。boundary_counterexamples 是刻意验证的预期拒绝/边界反例（它们通过，不是失败）。全库唯一失败是 A11 batch5 集成测试固定断言 A09 MODULE_VERSION==A09-B5-R1；A09-B6-R1 正常升版后需 A11 刷新版本 pin。",
+  "boundary_counterexamples": [
+    {
+      "id": "A09-01-499ms-left",
+      "input": "main [0,2000), FLEX gap [499,1500)",
+      "expected": "no split -> [0,2000)",
+      "actual": "no split -> [0,2000)",
+      "test": "tests/unit/A09/test_historical_split.py::test_exactly_500_ms_is_allowed_and_499_is_not"
+    },
+    {
+      "id": "A09-01-500ms-exact",
+      "input": "main [0,2000), FLEX gap [500,1500)",
+      "expected": "split -> [0,500),[1500,2000)",
+      "actual": "split -> [0,500),[1500,2000)",
+      "test": "tests/unit/A09/test_historical_split.py::test_exactly_500_ms_is_allowed_and_499_is_not"
+    },
+    {
+      "id": "A09-02-conflict",
+      "input": "same gap with bottom_release and top_hold evidence",
+      "expected": "pending evidence_conflict (countable=false, T2 frozen)",
+      "actual": "pending evidence_conflict (countable=false, T2 frozen)",
+      "test": "tests/unit/A09/test_deployment_split.py::test_conflicting_evidence_is_pending_not_a_guess"
+    },
+    {
+      "id": "A09-02-uncalibrated",
+      "input": "same gap with decision=unavailable, calibration_version=null",
+      "expected": "no split; one completed_roundtrip with split_refused_uncalibrated",
+      "actual": "no split; one completed_roundtrip with split_refused_uncalibrated",
+      "test": "tests/unit/A09/test_deployment_split.py::test_flex_uncalibrated_same_gap_refuses_split_and_keeps_single_event"
+    },
+    {
+      "id": "A09-03-one-long-two-short",
+      "input": "one main [0,3000) + vision [0,1000) and [1500,2500) on the same side",
+      "expected": "one pending review leaf, ambiguous_one_to_many, no count",
+      "actual": "one pending review leaf, ambiguous_one_to_many, no count",
+      "test": "tests/unit/A09/test_multisource_counting.py::test_one_long_versus_two_short_views_is_pending_not_summed"
+    },
+    {
+      "id": "A09-03-watermark-rewind",
+      "input": "same continuity watermark 6000 then 5000",
+      "expected": "WatermarkOrderError code WATERMARK_ORDER; no state change",
+      "actual": "WatermarkOrderError code WATERMARK_ORDER; no state change",
+      "test": "tests/unit/A09/test_revision_pending_and_state.py::test_watermark_rewind_rejected_and_new_continuity_restarts_baseline"
+    }
+  ],
+  "test_run": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 python3 -B -m pytest -p no:cacheprovider tests/unit/A09/ -q --junitxml=experiments/A09/pytest_results.xml",
+    "exit_code": 0,
+    "passed": 94,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0,
+    "log": "experiments/A09/pytest.log",
+    "junit": "experiments/A09/pytest_results.xml",
+    "date": "2026-12-21",
+    "environment": "Python 3.13.9, pytest 8.4.2, jsonschema 4.25.0",
+    "a13_integration_check": {
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3 -B experiments/A09/run_a13_integration_check.py",
+      "checks_passed": 21,
+      "checks_total": 21,
+      "evidence": "experiments/A09/batch5_a13_integration_check.json"
+    },
+    "a15_integration_check": {
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3 -B experiments/A09/run_a15_integration_check.py",
+      "checks_passed": 26,
+      "checks_total": 26,
+      "evidence": "experiments/A09/batch6_a15_integration_check.json"
+    }
+  },
+  "full_repo_regression": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 python3 -B -m pytest -p no:cacheprovider -q",
+    "exit_code": 1,
+    "passed": 1226,
+    "failed": 1,
+    "skipped": 0,
+    "log": "experiments/A09/full_repo_pytest_b6.log",
+    "known_failure": {
+      "test": "tests/unit/A11/test_a11_batch5_integration.py::test_real_a09_b5_events_a10_b5_class_and_a13_minimum_drive_a11_curl_route",
+      "why": "A11 batch5 integration test pins A09 MODULE_VERSION == A09-B5-R1. A09-B6-R1 legitimately bumped the module version for the sixth-batch A15 receipt integration; A11 should refresh the version pin. Not an A09 logic failure. (A18 previous stale defect test was already updated by A18.)"
+    },
+    "excluding_stale_a11": {
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3 -B -m pytest -p no:cacheprovider -q -k \"not test_real_a09_b5_events_a10_b5_class_and_a13_minimum_drive_a11_curl_route\"",
+      "exit_code": 0,
+      "passed": 1226,
+      "deselected": 1,
+      "log": "experiments/A09/full_repo_pytest_b6_excluding_stale_a11.log"
+    }
+  }
+}

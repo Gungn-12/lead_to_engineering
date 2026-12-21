@@ -1,0 +1,4 @@
+calibration: cal-a04-sample-three-trials valid flex_valid= True flex_polarity= 1 record_valid= True
+bottom_release: bottom_release split_allowed= True handoff= A09 relative_drop= 0.8
+top_hold: top_hold split_allowed= False handoff= A11
+pending_release: pending_release split_allowed= False reason= reload_not_observed

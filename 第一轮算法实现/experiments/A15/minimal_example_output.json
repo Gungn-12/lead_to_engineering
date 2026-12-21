@@ -1,0 +1,49 @@
+{
+  "evidence_grade": "synthetic_constructed_example_not_measured",
+  "shoulder_arm": {
+    "status": "available",
+    "valid_intersection_ms": [
+      0.0,
+      150.0
+    ],
+    "iou": 0.3333333333333333,
+    "coverage": {
+      "shoulder": 0.6666666666666666,
+      "arm": 0.6666666666666666
+    },
+    "trajectory_status": "unavailable"
+  },
+  "pairing": {
+    "status": "matched",
+    "mode": "synchronous",
+    "pairing_version": "A15-B6-R1:1b35ba35129bf3d4b96ff638",
+    "left_id": "rep-L1",
+    "left_revision": 1,
+    "right_id": "rep-R1",
+    "right_revision": 1,
+    "receipt_kind": "bilateral_relation_receipt",
+    "summary_suggestion": "count_as_one_bilateral_parent"
+  },
+  "decomposition": {
+    "onset_difference_ms": 120.0,
+    "onset_interval_ms": [
+      80.0,
+      160.0
+    ],
+    "up_duration_difference_ms": 30.0,
+    "up_duration_interval_ms": [
+      -30.0,
+      90.0
+    ],
+    "confirmed_claims": [
+      "left_started_later"
+    ]
+  },
+  "a09_actual_writer": {
+    "before_event_units": 2,
+    "after_event_units": 1,
+    "after_bilateral_groups": 1,
+    "replay_changed": false,
+    "replay_event_units": 1
+  }
+}

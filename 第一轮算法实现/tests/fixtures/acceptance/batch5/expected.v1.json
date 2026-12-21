@@ -1,0 +1,442 @@
+{
+ "schema_version": "a18.acceptance.batch5_expected.v1",
+ "acceptance_version": "A18-B5-R1",
+ "rule_version": "A18-RULES-B5-R1",
+ "contract_version": "1.0.0",
+ "source": "00_任务管理/02_验收清单.md A06/A07/A12/A13 第5批条目 + A09-04/A10-04 回接 + A11-B5/A11-03；A00-B5-I1 docs/integration/batch5_integration.md；A06/A07/A12/A13/A09/A10/A11 实际交付；期望为 A18 按公式/固定输入独立复核。",
+ "checklist": {
+  "A06-01": {
+   "static_all_identity": true,
+   "static_quality": 1.0,
+   "static_up_sensor": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "known_90_angle_deg": 90.0,
+   "known_90_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "known_90_end_tilt_deg": 90.0,
+   "known_90_long_axis_x": 1.0,
+   "neg_q_same_features": true
+  },
+  "A06-02": {
+   "mag_used_after30": true,
+   "jump_mag_state": "rejected_disturbance",
+   "jump_six_axis": true,
+   "jump_status": "available",
+   "reacquire_states": [
+    "reacquiring",
+    "reacquiring",
+    "reacquiring",
+    "reacquiring",
+    "used"
+   ],
+   "removal_mag_state": "missing",
+   "removal_six_axis": true,
+   "removal_event": true,
+   "zero_axis_angle_deg": 0.0,
+   "zero_axis_world": null,
+   "zero_axis_reason": "null_rotation_axis_low_motion",
+   "zero_axis_motion_level": "low",
+   "gap_status": "pending",
+   "gap_quality": 0.0,
+   "gap_warmup": true,
+   "gap_reasons_include_reset": true,
+   "gap_reasons_include_warmup": true,
+   "gap_event_present": true,
+   "gap_dropped_samples": 15
+  },
+  "A06-03": {
+   "truth_pollution_same_result": true,
+   "negative_gain_status": "advisory",
+   "negative_gain_reason": "no_positive_net_gain",
+   "negative_gain_pose_class": "shoulder_press",
+   "negative_gain_recommended_class": "bench",
+   "negative_gain_class_conflict": true,
+   "negative_gain_override_enabled": false,
+   "negative_gain_applied": false,
+   "a10_reviewable": 1239,
+   "a10_base_correct": 1184,
+   "a10_base_errors": 55,
+   "a10_positive_gain_folds": 0,
+   "a10_conflict_flags": 428,
+   "a10_override_applied": 0,
+   "a10_net_gain": 0,
+   "a10_final_equals_primary": true,
+   "a10_final_class": "bench",
+   "a10_review_applied": false,
+   "a10_conflict_flag_present": true
+  },
+  "A07-01": {
+   "window_counts": {
+    "255": 0,
+    "256": 1,
+    "384": 2
+   },
+   "short_status": "unavailable",
+   "short_reason": "window_too_short",
+   "mdf_768_hz": 79.986515758,
+   "abs_error_hz": 0.013484242,
+   "declared_tolerance_hz": 0.05,
+   "frequency_resolution_hz": 1.953125,
+   "band_sum_abs_error": 0.0,
+   "band_60_120_ratio": 0.999999998008,
+   "n_windows_768": 5
+  },
+  "A07-02": {
+   "gap_valid_samples": 400,
+   "gap_coverage": 0.8,
+   "gap_n_windows": 0,
+   "gap_mdf_hz": null,
+   "gap_mdf_reason": "window_too_short",
+   "gap_valid_runs": [
+    [
+     0,
+     200
+    ],
+    [
+     300,
+     500
+    ]
+   ],
+   "no_gap_n_windows": 2,
+   "no_gap_window_starts": [
+    0,
+    128
+   ],
+   "artifact_phase_status": "unavailable",
+   "artifact_phase_reason": "emg_artifact_suspected",
+   "other_phase_status": "available",
+   "other_phase_mdf_unchanged": true,
+   "zero_status": "unavailable",
+   "zero_reason": "zero_power",
+   "zero_mdf_hz": null
+  },
+  "A07-03": {
+   "uniform_top10": 0.1,
+   "burst_top10": 1.0,
+   "uniform_cog": 47.5,
+   "burst_cog": 0.0,
+   "same_energy": true,
+   "uniform_active_ms": 200.0,
+   "burst_active_ms": 10.0,
+   "phase_has_progress_or_template_param": false,
+   "whole_session_has_progress_or_template_param": false
+  },
+  "A07-04": {
+   "profiles": [
+    "app_legacy",
+    "history_bin256",
+    "welch_v04"
+   ],
+   "contract_interchangeable": false,
+   "mdf_768": {
+    "app_legacy": 80.078125,
+    "history_bin256": 80.078125,
+    "welch_v04": 79.986515758077
+   },
+   "status_255": {
+    "app_legacy": "available",
+    "history_bin256": "unavailable",
+    "welch_v04": "unavailable"
+   },
+   "status_tiny_256": {
+    "app_legacy": "available",
+    "history_bin256": "available",
+    "welch_v04": "unavailable"
+   },
+   "fixed_vector_fields_compared": 528,
+   "fixed_vector_mismatches": 0,
+   "history_3173": {
+    "n_rows": 3173,
+    "n_match": 3173,
+    "max_abs_diff_mdf_hz": 5.000000001587068e-06,
+    "tolerance": 5.1e-06,
+    "table_sha_matches": true,
+    "max_abs_diff_rms_uV": 4.999592363219563e-06,
+    "welch_vs_history_max_diff_hz": 1.4123354666261747
+   }
+  },
+  "A12-01": {
+   "observed_emg": 104.0,
+   "observed_imu": 135.0,
+   "delay_emg": 4.0,
+   "delay_imu": 5.0,
+   "corrected_emg": 100.0,
+   "corrected_imu": 130.0,
+   "difference_ms": 30.0,
+   "uncertainty_ms": 35.0,
+   "interval_lower_ms": -5.0,
+   "interval_upper_ms": 65.0,
+   "includes_zero": true,
+   "order": "uncertain",
+   "later_channel": null
+  },
+  "A12-02": {
+   "mapping_status": "available",
+   "anchor_progress_pct": [
+    0.0,
+    12.5,
+    50.0,
+    100.0
+   ],
+   "template_source_rep_ids": [
+    "rep-2s",
+    "rep-4s",
+    "rep-3s"
+   ],
+   "p_2s_250": 12.5,
+   "p_4s_500": 12.5,
+   "p_2s_600_equals_4s_1200": true,
+   "inverse_roundtrip": true,
+   "digest_same_after_emg_change": true,
+   "emg_participated_in_fit": false,
+   "emg_keys_ignored_has_envelope": true
+  },
+  "A12-03": {
+   "two_reps_status": "unavailable",
+   "two_reps_reason": "insufficient_qualified_reps",
+   "two_reps_provided": 2,
+   "two_reps_eligible": 2,
+   "two_reps_required": 3,
+   "two_reps_template": null,
+   "contaminated_status": "unavailable",
+   "contaminated_reason": "insufficient_qualified_reps",
+   "contaminated_excluded_reason": "contaminated_window",
+   "missing_sync_status": "unavailable",
+   "missing_sync_reason": "insufficient_qualified_reps",
+   "missing_sync_excluded_reason": "sync_missing",
+   "monotonicity_status": "unavailable",
+   "monotonicity_reason": "non_monotonic_anchors",
+   "unfrozen_parameter_count": 19
+  },
+  "A13-01": {
+   "opposite_deg": 180.0,
+   "orthogonal_deg": 90.0,
+   "scale_max_abs_diff": 0.0,
+   "mirror_max_abs_diff": 0.0,
+   "mirrored": true,
+   "zero_angle": null,
+   "zero_visible": false,
+   "zero_confidence": 0.0,
+   "zero_reason": "degenerate_upper_arm"
+  },
+  "A13-02": {
+   "base": {
+    "total_roundtrips": 12,
+    "achieved": 9,
+    "below_target": 2,
+    "unknown": 1,
+    "judgeable": 11,
+    "achieved_rate": 0.8181818181818182,
+    "coverage": 0.9166666666666666,
+    "fractions": {
+     "achieved_rate": "9/11",
+     "coverage": "11/12"
+    },
+    "conservation_ok": true
+   },
+   "with_failed_attempts": {
+    "total_roundtrips": 12,
+    "judgeable": 11,
+    "failed_attempts": 2,
+    "achieved_rate": 0.8181818181818182,
+    "coverage": 0.9166666666666666
+   },
+   "duplicate_merge": {
+    "total_roundtrips": 12,
+    "achieved": 9,
+    "duplicates_merged": 1,
+    "duplicate_conflicts": 0
+   },
+   "all_occluded": {
+    "coverage": 0.0,
+    "achieved_rate": null,
+    "reason": "no_judgable_reps"
+   },
+   "empty": {
+    "total_roundtrips": 0,
+    "coverage": null,
+    "achieved_rate": null,
+    "reason": "no_reps"
+   },
+   "synthetic_checks": {
+    "total": 28,
+    "passed": 28,
+    "failed": 0
+   }
+  },
+  "A13-03": {
+   "half_status": "achieved",
+   "half_rom": 60.0,
+   "half_failure_codes": [],
+   "duplicate_merged": 1,
+   "duplicate_conflicts": 0,
+   "duplicate_total": 12,
+   "duplicate_achieved": 9,
+   "hip_trunk_all_none": true,
+   "hip_status": "achieved",
+   "hip_rom": 120.0
+  }
+ },
+ "return_link": {
+  "A09-04": {
+   "a13_candidate_count": 1,
+   "a13_candidate_interval_ms": [
+    0.0,
+    1200.0
+   ],
+   "a13_candidate_status": "tentative",
+   "a13_candidate_countable": false,
+   "vision_only_events": 1,
+   "vision_only_event_units": 1,
+   "after_main_count": 1,
+   "after_main_event_units": 1,
+   "after_main_sources": [
+    "arm-ring",
+    "video-cam-1"
+   ],
+   "after_second_camera_sources": [
+    "arm-ring",
+    "video-cam-1",
+    "video-cam-2"
+   ],
+   "after_second_camera_candidate_count": 3,
+   "after_second_camera_events": 1,
+   "after_second_camera_event_units": 1,
+   "replay_changed": false,
+   "a15_status": "blocked"
+  },
+  "A10-04": {
+   "versions": {
+    "module": "A10-B5-R1",
+    "config": "A10-CFG-B5-R1",
+    "model": "2.0.0"
+   },
+   "root_model_count": 126,
+   "new_model_count": 21,
+   "new_model_loso": 20,
+   "new_model_full": 1,
+   "new_weights_unique": true,
+   "new_old_hash_overlap": 0,
+   "old_weight_reused": false,
+   "old_105_unchanged": true,
+   "primary": {
+    "n": 3125,
+    "correct": 2088,
+    "errors": 1037,
+    "accuracy": 0.66816,
+    "macro_f1": 0.6622984347043509
+   },
+   "plan_control": {
+    "n": 3173,
+    "errors": 855,
+    "accuracy": 0.7305389221556886,
+    "macro_f1": 0.7253590464424258,
+    "old_accuracy": 0.7333753545540498,
+    "delta_new_minus_old": -0.0028364323983611772,
+    "prediction_changes": 158,
+    "corrected_old_wrong": 61,
+    "old_correct_new_wrong": 70
+   },
+   "coverage": {
+    "plan_feature_coverage": 1.0,
+    "no_imu_raw_feature_coverage": 1.0,
+    "no_imu_split_feature_coverage": 1.0,
+    "start_coverage": 0.9848723605420737,
+    "double_boundary_coverage": 0.9697447210841474,
+    "double_boundary_f1": 0.977135598602731,
+    "n_ref": 3173,
+    "n_split": 3125,
+    "double_boundary_tp_split": 3077
+   },
+   "nested_a08_retraining": false,
+   "old_lr_reject_code": "model_feature_contract_mismatch:mdf_profile",
+   "old_model_count": 105
+  },
+  "A11-B5": {
+   "frames": 37,
+   "a13_ok": true,
+   "turn_ms": 600.0,
+   "turn_confidence": 0.95,
+   "a13_candidate_count": 1,
+   "a13_candidate_tentative": true,
+   "a09_event_count": 1,
+   "a09_event_units": 1,
+   "a09_sources": [
+    "arm-ring",
+    "video-cam-1"
+   ],
+   "a10_saved_class": "curl",
+   "a11_candidate_status": "axis_degenerate",
+   "a11_resolution_status": "pending",
+   "a11_turn_candidate": "vision_elbow_minimum",
+   "a11_method": "a13_elbow_angle_minimum",
+   "a11_turn_time_ms": 600.0,
+   "a11_quality": 0.95,
+   "a11_sources": [
+    "arm-ring",
+    "video-cam-1"
+   ],
+   "phase_intervals": [
+    [
+     "concentric",
+     0.0,
+     600.0
+    ],
+    [
+     "eccentric",
+     600.0,
+     1200.0
+    ]
+   ],
+   "four_stage_complete": false,
+   "vision_used": true,
+   "a01_phase_records_valid": true,
+   "a13_a11_elbow_has_break_metadata": false
+  },
+  "A11-03": {
+   "n": 3106,
+   "overall_mae_ms": 13.457823567289118,
+   "curl_mae_ms": 37.42356687898089,
+   "noncurl_mae_ms": 7.3841807909604515,
+   "curl_n": 628,
+   "noncurl_n": 2478,
+   "over_100ms": 24,
+   "over_100ms_all_curl": true,
+   "b5_csv_sha_equals_b4": true
+  }
+ },
+ "time_axis": {
+  "replay_equal": true,
+  "phase_has_progress_or_template_param": false,
+  "whole_session_has_progress_or_template_param": false,
+  "envelope_first_ms": 10325.0,
+  "envelope_last_ms": 11175.0,
+  "envelope_samples": 86,
+  "envelope_values_preserved": true,
+  "mdf_hz": 79.98638797241695,
+  "mdf_value_preserved": true,
+  "window_start_ms": [
+   10300.0,
+   10556.0
+  ],
+  "mdf_window_progress_attached": true,
+  "progress_start_end_pct": [
+   0.0,
+   50.0
+  ],
+  "welch_window_count": 2,
+  "mapping_status": "available",
+  "projection_status": "available",
+  "n_projected": 86,
+  "a13_native_len": 37,
+  "a13_native_equal": true,
+  "a13_first_ms": 0.0,
+  "a13_last_ms": 1200.0
+ }
+}

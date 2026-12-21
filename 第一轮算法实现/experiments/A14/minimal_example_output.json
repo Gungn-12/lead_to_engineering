@@ -1,0 +1,175 @@
+{
+  "evidence": "synthetic fixed vectors + real A16 snapshot file; not measured data",
+  "snapshot_input": {
+    "path": "experiments/A16/round1/reference_available.snapshot.json",
+    "snapshot_id": "a16ref-b5b13fcb05c939db8f03",
+    "revision": 1,
+    "as_of_ms": 30000.0,
+    "value_median_mps": 0.5
+  },
+  "velocity_loss_0_4": {
+    "status": "available",
+    "current_velocity_mps": 0.4,
+    "reference_velocity_mps": 0.5,
+    "velocity_loss_pct": 19.999999999999996,
+    "signed_delta_mps": -0.09999999999999998,
+    "reference_snapshot_id": "a16ref-b5b13fcb05c939db8f03",
+    "reference_revision": 1,
+    "as_of_ms": 30000.0,
+    "warnings": [
+      "tempo_condition_profile_not_checked"
+    ]
+  },
+  "velocity_loss_0_6": {
+    "status": "available",
+    "velocity_loss_pct": -19.999999999999996,
+    "signed_delta_mps": 0.09999999999999998
+  },
+  "velocity_loss_near_zero_ref": {
+    "status": "unavailable",
+    "reason": "invalid_ref_velocity",
+    "velocity_loss_pct": null,
+    "reference_velocity_mps": 0.001
+  },
+  "tempo": {
+    "status": "available",
+    "target_tempo": "concentric=2000ms|eccentric=3000ms|top_hold=0ms|bottom_hold=0ms",
+    "phase_deviations": [
+      {
+        "phase": "concentric",
+        "target_ms": 2000.0,
+        "observed_ms": 2000.0,
+        "deviation_ms": 0.0,
+        "deviation_pct": 0.0,
+        "deviation_pct_reason": null
+      },
+      {
+        "phase": "eccentric",
+        "target_ms": 3000.0,
+        "observed_ms": 3000.0,
+        "deviation_ms": 0.0,
+        "deviation_pct": 0.0,
+        "deviation_pct_reason": null
+      },
+      {
+        "phase": "top_hold",
+        "target_ms": 0.0,
+        "observed_ms": 0.0,
+        "deviation_ms": 0.0,
+        "deviation_pct": null,
+        "deviation_pct_reason": "zero_target_duration"
+      },
+      {
+        "phase": "bottom_hold",
+        "target_ms": 0.0,
+        "observed_ms": 0.0,
+        "deviation_ms": 0.0,
+        "deviation_pct": null,
+        "deviation_pct_reason": "zero_target_duration"
+      }
+    ],
+    "total_deviation_ms": 0.0,
+    "total_deviation_pct": 0.0,
+    "active_slowdown": false,
+    "fatigue_candidate": {
+      "status": "not_assessed",
+      "reason": "velocity_loss_missing",
+      "reasons": [
+        "velocity_loss_missing"
+      ],
+      "velocity_loss_pct": null,
+      "mdf_direction": null,
+      "mdf_delta": null,
+      "mdf_metric_key": null,
+      "mdf_unit": null,
+      "active_slowdown": false,
+      "comparable": true,
+      "emg_clean": null,
+      "confounders_controlled": null,
+      "confounders_missing": [],
+      "confounders_not_controlled": [],
+      "velocity_loss_threshold_pct": 5.0
+    },
+    "warnings": [
+      "tempo_condition_profile_not_checked"
+    ]
+  },
+  "moment": {
+    "status": "available",
+    "absolute_moment_status": "available",
+    "max_moment_nm": 29.419949999999996,
+    "moment_high": [
+      {
+        "peak_time_ms": 300.0,
+        "peak_progress_pct": 30.0,
+        "peak_angle_deg": 95.0,
+        "peak_value": 29.419949999999996,
+        "unit": "N*m"
+      }
+    ],
+    "deceleration": [
+      {
+        "start_ms": 200.0,
+        "end_ms": 500.0,
+        "peak_time_ms": 500.0,
+        "peak_progress_pct": 50.0,
+        "peak_angle_deg": 121.0,
+        "peak_value": 113.33333333333333,
+        "unit": "deg/s"
+      }
+    ],
+    "emg": [
+      {
+        "start_ms": 600.0,
+        "end_ms": 700.0,
+        "peak_time_ms": 700.0,
+        "peak_progress_pct": 70.0,
+        "peak_value": 80.0,
+        "unit": "uV"
+      }
+    ],
+    "peak_separations": [
+      {
+        "kind_a": "moment_high",
+        "kind_b": "deceleration",
+        "peak_a_time_ms": 300.0,
+        "peak_b_time_ms": 500.0,
+        "delta_ms": 200.0,
+        "delta_progress_pct": 20.0,
+        "delta_angle_deg": 26.0
+      },
+      {
+        "kind_a": "moment_high",
+        "kind_b": "emg_activity",
+        "peak_a_time_ms": 300.0,
+        "peak_b_time_ms": 700.0,
+        "delta_ms": 400.0,
+        "delta_progress_pct": 40.0,
+        "delta_angle_deg": 50.0
+      },
+      {
+        "kind_a": "deceleration",
+        "kind_b": "emg_activity",
+        "peak_a_time_ms": 500.0,
+        "peak_b_time_ms": 700.0,
+        "delta_ms": 200.0,
+        "delta_progress_pct": 20.0,
+        "delta_angle_deg": 24.0
+      }
+    ],
+    "disclaimer": "M_ext = m*g*d 仅为外部哑铃重力矩模长：d 为肘关节旋转轴到通过哑铃重心的重力作用线的垂直距离。未计入前臂自重与角加速度惯性项，不是净关节力矩、肌肉力量或增肌量指标。"
+  },
+  "moment_uncalibrated_relative_only": {
+    "status": "partial",
+    "absolute_moment_status": "unavailable",
+    "absolute_moment_reason": "uncalibrated_scale",
+    "max_moment_nm": null,
+    "moment_high_basis": "relative_lever",
+    "moment_high_peak_time_ms": [
+      300.0
+    ],
+    "moment_high_peak_relative_lever": [
+      1.0
+    ]
+  }
+}

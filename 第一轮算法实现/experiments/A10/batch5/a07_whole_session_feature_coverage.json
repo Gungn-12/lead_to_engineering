@@ -1,0 +1,47 @@
+{
+  "algorithm_version": "welch_v04",
+  "coverage_note": "The official no-IMU path assumed here is A08 EMG+FLEX saved candidates plus A09 FLEX-gap splitting. Feature extraction coverage is conditional on the supplied candidate being detected and passing explicit calibration/artifact gates. End-to-end start coverage is 3125/3173; double-boundary coverage is 3077/3173.",
+  "feature_id": "a10_emg_flex_lr_14d_whole_session",
+  "feature_scope": "whole_session",
+  "feature_version": "2.0.0+welch-v04",
+  "inputs": {
+    "no_imu_a09_split_intervals": {
+      "coverage_rate": 1.0,
+      "feature_available": 3125,
+      "n": 3125,
+      "rejected": 0
+    },
+    "no_imu_emg_flex_raw_intervals": {
+      "coverage_rate": 1.0,
+      "feature_available": 3085,
+      "n": 3085,
+      "rejected": 0
+    },
+    "plan_reference_intervals": {
+      "coverage_rate": 1.0,
+      "feature_available": 3173,
+      "n": 3173,
+      "rejected": 0
+    }
+  },
+  "mdf_definition_sha256": "9299ade24c20f0b9581e20611191fe190412fd565b679a02de8c1c27342f7d71",
+  "mdf_profile": "welch_v04",
+  "module_version": "A10-B5-R1",
+  "no_imu_boundary_coverage": {
+    "double_boundary_coverage_split": 0.9697447210841474,
+    "double_boundary_f1_split": 0.977135598602731,
+    "double_boundary_tp_raw": 3004,
+    "double_boundary_tp_split": 3077,
+    "n_pred_raw": 3085,
+    "n_pred_split": 3125,
+    "n_reference": 3173,
+    "start_coverage_split": 0.9848723605420737,
+    "start_f1_split": 0.992378532867577,
+    "start_tp_raw": 3085,
+    "start_tp_split": 3125
+  },
+  "no_imu_failures_sample": [],
+  "plan_failures_sample": [],
+  "rejection_reasons": {},
+  "schema_version": "a10.batch5.a07_feature_coverage.v1"
+}

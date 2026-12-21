@@ -1,0 +1,65 @@
+{
+  "device": "WSD-Scale",
+  "firmware": "3.1.05_18",
+  "session": "20261220_140834",
+  "sha256": "b9b0d7501f97ce9ad6362da9a6e703b94b3b62ebd6675ae521670e9dc9d09c43",
+  "scope": "仅限本次实测秤。正面朝上，指示灯边靠近观察者，X向右、Y朝远端。底面视图保持灯边在下。",
+  "channel_order": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ],
+  "corners": {
+    "A": {
+      "top_view": "左近",
+      "bottom_view": "右下",
+      "channel": "S2",
+      "adc_index": 1,
+      "x_sign": -1,
+      "y_sign": -1,
+      "support_center_mm": null,
+      "direct_confirmations": 3,
+      "previous_late_confirmations": 5
+    },
+    "B": {
+      "top_view": "左远",
+      "bottom_view": "右上",
+      "channel": "S3",
+      "adc_index": 2,
+      "x_sign": -1,
+      "y_sign": 1,
+      "support_center_mm": null,
+      "direct_confirmations": 3,
+      "previous_late_confirmations": 5
+    },
+    "C": {
+      "top_view": "右远",
+      "bottom_view": "左上",
+      "channel": "S1",
+      "adc_index": 0,
+      "x_sign": 1,
+      "y_sign": 1,
+      "support_center_mm": null,
+      "direct_confirmations": 3,
+      "previous_late_confirmations": 5
+    },
+    "D": {
+      "top_view": "右近",
+      "bottom_view": "左下",
+      "channel": "S4",
+      "adc_index": 3,
+      "x_sign": 1,
+      "y_sign": -1,
+      "support_center_mm": null,
+      "direct_confirmations": 3,
+      "previous_late_confirmations": 5
+    }
+  },
+  "spacing_mm": {
+    "horizontal": null,
+    "longitudinal": null
+  },
+  "force_calibrated": false,
+  "metric_cop_available": false
+}

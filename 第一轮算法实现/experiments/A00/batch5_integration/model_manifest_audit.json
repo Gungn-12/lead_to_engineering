@@ -1,0 +1,55 @@
+{
+  "all_ok": true,
+  "audit": "A00-B5-I1 A10 B5 model/manifest audit",
+  "config_ok": true,
+  "config_version": "A10-CFG-B5-R1",
+  "deployment_backup": {
+    "a01_model_manifest_present": 21,
+    "a01_model_manifest_valid": 21,
+    "card_link_bad": [],
+    "feature_scope": "whole_session",
+    "feature_version": "2.0.0+welch-v04",
+    "manifest": "models/A10/deployment_backup/2.0.0/manifest.json",
+    "mdf_profile": "welch_v04",
+    "model_count": 21,
+    "model_version": "2.0.0",
+    "roles": {
+      "full": 1,
+      "loso": 20
+    },
+    "sha256": "4f72d7b3ca99cb8e2b6648fc28b0c70de7914d1ed4853385f569521386bb2323",
+    "weights_bad": []
+  },
+  "end_side_contract_schema": "a10.end_side_input_contract.v1",
+  "end_side_input_contract_ok": true,
+  "families": {
+    "auto_segment_imu": {
+      "manifest": "models/A10/auto_segment/1.0.0/manifest.json",
+      "manifest_sha256_matches": true,
+      "models": 63
+    },
+    "deployment_backup_emg_flex_whole_session": {
+      "manifest": "models/A10/deployment_backup/2.0.0/manifest.json",
+      "manifest_sha256_matches": true,
+      "models": 21
+    },
+    "given_segment_historical": {
+      "manifest": "models/A10/given_segment/1.0.0/manifest.json",
+      "manifest_sha256_matches": true,
+      "models": 42
+    }
+  },
+  "freeze_critical_artifacts": 54,
+  "freeze_critical_bad": [],
+  "freeze_id": "A10-FREEZE-B5-R1",
+  "new_vs_old_weight_overlap": [],
+  "old_105": {
+    "count": 105,
+    "distinct_weight_hashes": 105,
+    "mismatches": []
+  },
+  "root_manifest": "models/A10/manifest.v2.json",
+  "root_model_count": 126,
+  "root_module_version": "A10-B5-R1",
+  "root_sha256": "6b736bdd4672867507a80a45c8b3a615447577fed8f1e96c92aadb7f1aa93bd7"
+}

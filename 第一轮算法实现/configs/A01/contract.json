@@ -1,0 +1,31 @@
+{
+  "contract_version": "1.0.0",
+  "supported_schema_versions": ["1.0.0"],
+  "status": "a01_batch1_candidate_for_a00_review",
+  "schema_path": "contracts/v1/schema/contract.schema.json",
+  "runtime_envelope_schema_path": "contracts/v1/schema/runtime_envelope.schema.json",
+  "mdf_profiles_path": "contracts/v1/mdf_profiles.json",
+  "documents": {
+    "interfaces": "contracts/v1/INTERFACES.md",
+    "object_dictionary": "contracts/v1/OBJECT_DICTIONARY.md",
+    "versioning": "contracts/v1/VERSIONING.md",
+    "a00_review_response": "contracts/v1/A00_REVIEW_RESPONSE.md"
+  },
+  "python": {
+    "requires": ">=3.11",
+    "runtime_dependencies": ["jsonschema>=4.18"],
+    "test_dependencies": ["pytest>=8"]
+  },
+  "timestamps": {
+    "session_time_fields": "*_ms as finite JSON numbers in [0, 9007199254740991]",
+    "device_time_fields": "*_us as base-10 strings parsed with BigInt",
+    "interval_convention": "[start_ms,end_ms)"
+  },
+  "watermark": {
+    "box_ms": 100,
+    "coverage_right_rule": "map_time(grid_origin_us + (first_sample_index + sample_count) * 1000000 / sample_rate_hz)",
+    "path_value": "min(coverage_right_ms of required_stream_ids)",
+    "same_signature_rewind": "reject",
+    "new_signature": "new monotone epoch; close prior signature"
+  }
+}

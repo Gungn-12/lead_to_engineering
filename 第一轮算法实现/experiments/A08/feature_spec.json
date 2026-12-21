@@ -1,0 +1,3379 @@
+{
+  "schema_version": "a08.feature_spec.v1",
+  "module_version": "A08-B3-R1",
+  "contract_version": "1.0.0",
+  "rest_reference": {
+    "emg": "median of first 50 bin RMS (500 Hz, 50 samples/bin), µV",
+    "imu": "median over first 50 bin accel means (100 Hz, 10 samples/bin), axis-wise m/s^2",
+    "flex": "median of first 250 raw ADC points together (50 Hz, 5 samples/bin = 50 bins)",
+    "causal_scope": "rebuilt from first 50 closed bins of each continuous segment; warmup until ready"
+  },
+  "profiles": {
+    "offline_baseline": {
+      "feature_version": "a08.baseline_window.v1.0.0",
+      "modes": {
+        "emg": {
+          "profile": "offline_baseline",
+          "mode": "emg",
+          "feature_version": "a08.baseline_window.v1.0.0",
+          "offsets_bins": [
+            -4,
+            -2,
+            0,
+            2,
+            4
+          ],
+          "components": [
+            "emg"
+          ],
+          "dimension": 10,
+          "columns": [
+            {
+              "name": "emg_log1p_rms_uv[offset=-4bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": -4
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=-4bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": -4
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=-2bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": -2
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=-2bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": -2
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=+0bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": 0
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=+0bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": 0
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=+2bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": 2
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=+2bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": 2
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=+4bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": 4
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=+4bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": 4
+            }
+          ],
+          "ts_convert": "float32_after_all_modalities_and_offsets_concatenated"
+        },
+        "imu": {
+          "profile": "offline_baseline",
+          "mode": "imu",
+          "feature_version": "a08.baseline_window.v1.0.0",
+          "offsets_bins": [
+            -4,
+            -2,
+            0,
+            2,
+            4
+          ],
+          "components": [
+            "imu"
+          ],
+          "dimension": 35,
+          "columns": [
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=-4bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=-4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=-4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=-4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=-4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=-4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=-4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=-2bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=-2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=-2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=-2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=-2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=-2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=-2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=+0bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=+0bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=+0bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=+0bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=+0bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=+0bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=+0bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=+2bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=+2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=+2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=+2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=+2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=+2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=+2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=+4bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": 4
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=+4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": 4
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=+4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": 4
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=+4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": 4
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=+4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": 4
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=+4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": 4
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=+4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": 4
+            }
+          ],
+          "ts_convert": "float32_after_all_modalities_and_offsets_concatenated"
+        },
+        "flex": {
+          "profile": "offline_baseline",
+          "mode": "flex",
+          "feature_version": "a08.baseline_window.v1.0.0",
+          "offsets_bins": [
+            -4,
+            -2,
+            0,
+            2,
+            4
+          ],
+          "components": [
+            "flex"
+          ],
+          "dimension": 10,
+          "columns": [
+            {
+              "name": "flex_delta_scaled_adc[offset=-4bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": -4
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=-4bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": -4
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=-2bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": -2
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=-2bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": -2
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=+0bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": 0
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=+0bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": 0
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=+2bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": 2
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=+2bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": 2
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=+4bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": 4
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=+4bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": 4
+            }
+          ],
+          "ts_convert": "float32_after_all_modalities_and_offsets_concatenated"
+        },
+        "emg_imu": {
+          "profile": "offline_baseline",
+          "mode": "emg_imu",
+          "feature_version": "a08.baseline_window.v1.0.0",
+          "offsets_bins": [
+            -4,
+            -2,
+            0,
+            2,
+            4
+          ],
+          "components": [
+            "emg",
+            "imu"
+          ],
+          "dimension": 45,
+          "columns": [
+            {
+              "name": "emg_log1p_rms_uv[offset=-4bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": -4
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=-4bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": -4
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=-2bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": -2
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=-2bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": -2
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=+0bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": 0
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=+0bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": 0
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=+2bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": 2
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=+2bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": 2
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=+4bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": 4
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=+4bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": 4
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=-4bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=-4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=-4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=-4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=-4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=-4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=-4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=-2bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=-2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=-2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=-2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=-2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=-2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=-2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=+0bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=+0bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=+0bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=+0bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=+0bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=+0bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=+0bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=+2bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=+2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=+2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=+2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=+2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=+2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=+2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=+4bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": 4
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=+4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": 4
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=+4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": 4
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=+4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": 4
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=+4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": 4
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=+4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": 4
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=+4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": 4
+            }
+          ],
+          "ts_convert": "float32_after_all_modalities_and_offsets_concatenated"
+        },
+        "emg_flex": {
+          "profile": "offline_baseline",
+          "mode": "emg_flex",
+          "feature_version": "a08.baseline_window.v1.0.0",
+          "offsets_bins": [
+            -4,
+            -2,
+            0,
+            2,
+            4
+          ],
+          "components": [
+            "emg",
+            "flex"
+          ],
+          "dimension": 20,
+          "columns": [
+            {
+              "name": "emg_log1p_rms_uv[offset=-4bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": -4
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=-4bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": -4
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=-2bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": -2
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=-2bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": -2
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=+0bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": 0
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=+0bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": 0
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=+2bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": 2
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=+2bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": 2
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=+4bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": 4
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=+4bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": 4
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=-4bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": -4
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=-4bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": -4
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=-2bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": -2
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=-2bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": -2
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=+0bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": 0
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=+0bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": 0
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=+2bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": 2
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=+2bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": 2
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=+4bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": 4
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=+4bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": 4
+            }
+          ],
+          "ts_convert": "float32_after_all_modalities_and_offsets_concatenated"
+        },
+        "imu_flex": {
+          "profile": "offline_baseline",
+          "mode": "imu_flex",
+          "feature_version": "a08.baseline_window.v1.0.0",
+          "offsets_bins": [
+            -4,
+            -2,
+            0,
+            2,
+            4
+          ],
+          "components": [
+            "imu",
+            "flex"
+          ],
+          "dimension": 45,
+          "columns": [
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=-4bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=-4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=-4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=-4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=-4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=-4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=-4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=-2bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=-2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=-2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=-2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=-2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=-2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=-2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=+0bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=+0bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=+0bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=+0bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=+0bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=+0bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=+0bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=+2bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=+2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=+2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=+2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=+2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=+2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=+2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=+4bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": 4
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=+4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": 4
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=+4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": 4
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=+4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": 4
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=+4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": 4
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=+4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": 4
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=+4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": 4
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=-4bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": -4
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=-4bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": -4
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=-2bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": -2
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=-2bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": -2
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=+0bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": 0
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=+0bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": 0
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=+2bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": 2
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=+2bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": 2
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=+4bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": 4
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=+4bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": 4
+            }
+          ],
+          "ts_convert": "float32_after_all_modalities_and_offsets_concatenated"
+        },
+        "emg_imu_flex": {
+          "profile": "offline_baseline",
+          "mode": "emg_imu_flex",
+          "feature_version": "a08.baseline_window.v1.0.0",
+          "offsets_bins": [
+            -4,
+            -2,
+            0,
+            2,
+            4
+          ],
+          "components": [
+            "emg",
+            "imu",
+            "flex"
+          ],
+          "dimension": 55,
+          "columns": [
+            {
+              "name": "emg_log1p_rms_uv[offset=-4bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": -4
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=-4bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": -4
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=-2bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": -2
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=-2bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": -2
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=+0bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": 0
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=+0bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": 0
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=+2bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": 2
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=+2bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": 2
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=+4bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": 4
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=+4bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": 4
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=-4bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=-4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=-4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=-4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=-4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=-4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=-4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=-2bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=-2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=-2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=-2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=-2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=-2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=-2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=+0bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=+0bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=+0bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=+0bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=+0bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=+0bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=+0bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=+2bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=+2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=+2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=+2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=+2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=+2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=+2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": 2
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=+4bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": 4
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=+4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": 4
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=+4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": 4
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=+4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": 4
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=+4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": 4
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=+4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": 4
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=+4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": 4
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=-4bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": -4
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=-4bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": -4
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=-2bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": -2
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=-2bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": -2
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=+0bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": 0
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=+0bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": 0
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=+2bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": 2
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=+2bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": 2
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=+4bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": 4
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=+4bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": 4
+            }
+          ],
+          "ts_convert": "float32_after_all_modalities_and_offsets_concatenated"
+        }
+      }
+    },
+    "causal_streaming": {
+      "feature_version": "a08.causal_trailing5.v1.0.0",
+      "modes": {
+        "emg": {
+          "profile": "causal_streaming",
+          "mode": "emg",
+          "feature_version": "a08.causal_trailing5.v1.0.0",
+          "offsets_bins": [
+            -8,
+            -6,
+            -4,
+            -2,
+            0
+          ],
+          "components": [
+            "emg"
+          ],
+          "dimension": 10,
+          "columns": [
+            {
+              "name": "emg_log1p_rms_uv[offset=-8bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": -8
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=-8bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": -8
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=-6bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": -6
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=-6bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": -6
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=-4bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": -4
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=-4bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": -4
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=-2bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": -2
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=-2bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": -2
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=+0bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": 0
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=+0bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": 0
+            }
+          ],
+          "ts_convert": "float32_after_all_modalities_and_offsets_concatenated"
+        },
+        "imu": {
+          "profile": "causal_streaming",
+          "mode": "imu",
+          "feature_version": "a08.causal_trailing5.v1.0.0",
+          "offsets_bins": [
+            -8,
+            -6,
+            -4,
+            -2,
+            0
+          ],
+          "components": [
+            "imu"
+          ],
+          "dimension": 35,
+          "columns": [
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=-8bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=-8bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=-8bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=-8bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=-8bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=-8bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=-8bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=-6bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=-6bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=-6bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=-6bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=-6bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=-6bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=-6bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=-4bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=-4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=-4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=-4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=-4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=-4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=-4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=-2bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=-2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=-2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=-2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=-2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=-2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=-2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=+0bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=+0bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=+0bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=+0bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=+0bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=+0bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=+0bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": 0
+            }
+          ],
+          "ts_convert": "float32_after_all_modalities_and_offsets_concatenated"
+        },
+        "flex": {
+          "profile": "causal_streaming",
+          "mode": "flex",
+          "feature_version": "a08.causal_trailing5.v1.0.0",
+          "offsets_bins": [
+            -8,
+            -6,
+            -4,
+            -2,
+            0
+          ],
+          "components": [
+            "flex"
+          ],
+          "dimension": 10,
+          "columns": [
+            {
+              "name": "flex_delta_scaled_adc[offset=-8bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": -8
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=-8bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": -8
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=-6bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": -6
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=-6bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": -6
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=-4bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": -4
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=-4bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": -4
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=-2bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": -2
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=-2bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": -2
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=+0bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": 0
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=+0bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": 0
+            }
+          ],
+          "ts_convert": "float32_after_all_modalities_and_offsets_concatenated"
+        },
+        "emg_imu": {
+          "profile": "causal_streaming",
+          "mode": "emg_imu",
+          "feature_version": "a08.causal_trailing5.v1.0.0",
+          "offsets_bins": [
+            -8,
+            -6,
+            -4,
+            -2,
+            0
+          ],
+          "components": [
+            "emg",
+            "imu"
+          ],
+          "dimension": 45,
+          "columns": [
+            {
+              "name": "emg_log1p_rms_uv[offset=-8bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": -8
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=-8bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": -8
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=-6bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": -6
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=-6bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": -6
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=-4bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": -4
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=-4bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": -4
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=-2bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": -2
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=-2bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": -2
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=+0bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": 0
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=+0bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=-8bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=-8bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=-8bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=-8bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=-8bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=-8bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=-8bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=-6bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=-6bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=-6bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=-6bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=-6bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=-6bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=-6bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=-4bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=-4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=-4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=-4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=-4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=-4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=-4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=-2bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=-2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=-2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=-2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=-2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=-2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=-2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=+0bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=+0bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=+0bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=+0bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=+0bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=+0bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=+0bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": 0
+            }
+          ],
+          "ts_convert": "float32_after_all_modalities_and_offsets_concatenated"
+        },
+        "emg_flex": {
+          "profile": "causal_streaming",
+          "mode": "emg_flex",
+          "feature_version": "a08.causal_trailing5.v1.0.0",
+          "offsets_bins": [
+            -8,
+            -6,
+            -4,
+            -2,
+            0
+          ],
+          "components": [
+            "emg",
+            "flex"
+          ],
+          "dimension": 20,
+          "columns": [
+            {
+              "name": "emg_log1p_rms_uv[offset=-8bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": -8
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=-8bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": -8
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=-6bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": -6
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=-6bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": -6
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=-4bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": -4
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=-4bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": -4
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=-2bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": -2
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=-2bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": -2
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=+0bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": 0
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=+0bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": 0
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=-8bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": -8
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=-8bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": -8
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=-6bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": -6
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=-6bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": -6
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=-4bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": -4
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=-4bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": -4
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=-2bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": -2
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=-2bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": -2
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=+0bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": 0
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=+0bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": 0
+            }
+          ],
+          "ts_convert": "float32_after_all_modalities_and_offsets_concatenated"
+        },
+        "imu_flex": {
+          "profile": "causal_streaming",
+          "mode": "imu_flex",
+          "feature_version": "a08.causal_trailing5.v1.0.0",
+          "offsets_bins": [
+            -8,
+            -6,
+            -4,
+            -2,
+            0
+          ],
+          "components": [
+            "imu",
+            "flex"
+          ],
+          "dimension": 45,
+          "columns": [
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=-8bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=-8bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=-8bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=-8bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=-8bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=-8bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=-8bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=-6bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=-6bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=-6bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=-6bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=-6bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=-6bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=-6bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=-4bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=-4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=-4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=-4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=-4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=-4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=-4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=-2bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=-2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=-2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=-2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=-2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=-2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=-2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=+0bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=+0bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=+0bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=+0bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=+0bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=+0bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=+0bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": 0
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=-8bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": -8
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=-8bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": -8
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=-6bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": -6
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=-6bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": -6
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=-4bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": -4
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=-4bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": -4
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=-2bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": -2
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=-2bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": -2
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=+0bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": 0
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=+0bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": 0
+            }
+          ],
+          "ts_convert": "float32_after_all_modalities_and_offsets_concatenated"
+        },
+        "emg_imu_flex": {
+          "profile": "causal_streaming",
+          "mode": "emg_imu_flex",
+          "feature_version": "a08.causal_trailing5.v1.0.0",
+          "offsets_bins": [
+            -8,
+            -6,
+            -4,
+            -2,
+            0
+          ],
+          "components": [
+            "emg",
+            "imu",
+            "flex"
+          ],
+          "dimension": 55,
+          "columns": [
+            {
+              "name": "emg_log1p_rms_uv[offset=-8bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": -8
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=-8bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": -8
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=-6bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": -6
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=-6bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": -6
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=-4bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": -4
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=-4bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": -4
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=-2bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": -2
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=-2bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": -2
+            },
+            {
+              "name": "emg_log1p_rms_uv[offset=+0bin]",
+              "unit": "log1p(uV)",
+              "modality": "emg",
+              "base_name": "emg_log1p_rms_uv",
+              "offset_bins": 0
+            },
+            {
+              "name": "emg_log_ratio_to_rest[offset=+0bin]",
+              "unit": "1",
+              "modality": "emg",
+              "base_name": "emg_log_ratio_to_rest",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=-8bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=-8bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=-8bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=-8bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=-8bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=-8bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=-8bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": -8
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=-6bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=-6bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=-6bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=-6bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=-6bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=-6bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=-6bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": -6
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=-4bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=-4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=-4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=-4bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=-4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=-4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=-4bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": -4
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=-2bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=-2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=-2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=-2bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=-2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=-2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=-2bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": -2
+            },
+            {
+              "name": "imu_log1p_gyro_norm_deg_s[offset=+0bin]",
+              "unit": "log1p(deg/s)",
+              "modality": "imu",
+              "base_name": "imu_log1p_gyro_norm_deg_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_gx_mean_rad_s[offset=+0bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gx_mean_rad_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_gy_mean_rad_s[offset=+0bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gy_mean_rad_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_gz_mean_rad_s[offset=+0bin]",
+              "unit": "rad/s",
+              "modality": "imu",
+              "base_name": "imu_gz_mean_rad_s",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_ax_rest_centered_m_s2[offset=+0bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ax_rest_centered_m_s2",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_ay_rest_centered_m_s2[offset=+0bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_ay_rest_centered_m_s2",
+              "offset_bins": 0
+            },
+            {
+              "name": "imu_az_rest_centered_m_s2[offset=+0bin]",
+              "unit": "m/s^2",
+              "modality": "imu",
+              "base_name": "imu_az_rest_centered_m_s2",
+              "offset_bins": 0
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=-8bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": -8
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=-8bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": -8
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=-6bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": -6
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=-6bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": -6
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=-4bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": -4
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=-4bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": -4
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=-2bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": -2
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=-2bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": -2
+            },
+            {
+              "name": "flex_delta_scaled_adc[offset=+0bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_scaled_adc",
+              "offset_bins": 0
+            },
+            {
+              "name": "flex_delta_diff_scaled_adc[offset=+0bin]",
+              "unit": "ADC/100000",
+              "modality": "flex",
+              "base_name": "flex_delta_diff_scaled_adc",
+              "offset_bins": 0
+            }
+          ],
+          "ts_convert": "float32_after_all_modalities_and_offsets_concatenated"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": "a10.minimal_example_output.v1",
+  "module_version": "A10-B4-R1",
+  "evidence_level": "interface_demo_in_sample_full_fit_not_performance_evidence",
+  "warning": "The full-fit BP candidate was trained on all 20 subjects including this rep. This output demonstrates the A11 payload only; use LOSO metrics for evaluation. No deployment EMG+FLEX backup is available in batch 4.",
+  "input": {
+    "rep": {
+      "start_ms": 35000.0,
+      "end_ms": 37444.0
+    },
+    "availability": {
+      "imu_available": true,
+      "mag_valid": true,
+      "emg_available": false,
+      "flex_available": false
+    },
+    "model_card": "models/A10/auto_segment/1.0.0/full/BP/card.json",
+    "imu_source": "05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_时序与标签/curl/SIM01/imu.csv",
+    "imu_source_sha256": "8b507413f8a92170a2c197badaa29c0871f90022a3d975d905473ebffceee7aa",
+    "imu_shape": [
+      36000,
+      9
+    ],
+    "feature_profile": "BP",
+    "feature_dimension": 43
+  },
+  "expected": {
+    "predicted_class": "curl",
+    "status": "available",
+    "path": "imu9_bp",
+    "feature_version": "1.0.0+imu-bp"
+  },
+  "a11_payload": {
+    "predicted_class": "curl",
+    "confidence": 1.0,
+    "status": "available",
+    "path": "imu9_bp",
+    "conflict": false,
+    "conflict_flags": [],
+    "reason": null,
+    "class_order": [
+      "bench",
+      "curl",
+      "fly",
+      "lateral_raise",
+      "shoulder_press"
+    ],
+    "feature_version": "1.0.0+imu-bp",
+    "model_version": "1.0.0"
+  },
+  "reserved_no_imu_path": {
+    "predicted_class": null,
+    "confidence": null,
+    "status": "unavailable",
+    "path": "emg_flex_whole_session",
+    "conflict": false,
+    "conflict_flags": [],
+    "reason": "deployment_backup_model_unavailable",
+    "class_order": [],
+    "feature_version": null,
+    "model_version": null
+  },
+  "assertions_passed": true
+}

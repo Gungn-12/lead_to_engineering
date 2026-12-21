@@ -1,0 +1,1223 @@
+[
+  {
+    "condition": "PRE",
+    "event": "session",
+    "limit": 1200,
+    "segment": 0,
+    "t": 8.5708e-05,
+    "target": "483C3376-BD91-AF54-DFE5-795BFBE3F3DA",
+    "unix": 1797747461.5279279
+  },
+  {
+    "auth": 3,
+    "condition": "PRE",
+    "event": "bluetooth",
+    "segment": 0,
+    "state": 5,
+    "t": 0.015509042,
+    "unix": 1797747461.5433059
+  },
+  {
+    "condition": "PRE",
+    "event": "scan",
+    "segment": 0,
+    "t": 0.015625583,
+    "unix": 1797747461.543421
+  },
+  {
+    "condition": "PRE",
+    "event": "connect",
+    "name": "WSD-Scale",
+    "preconnected": false,
+    "segment": 1,
+    "t": 0.025188125,
+    "unix": 1797747461.552984
+  },
+  {
+    "ad": {
+      "kCBAdvDataIsConnectable": 1,
+      "kCBAdvDataLocalName": "WSD-Scale",
+      "kCBAdvDataRxPrimaryPHY": 1,
+      "kCBAdvDataRxSecondaryPHY": 0,
+      "kCBAdvDataServiceUUIDs": [
+        "FFF0"
+      ],
+      "kCBAdvDataTimestamp": 819440261.634357
+    },
+    "condition": "PRE",
+    "event": "advertisement",
+    "name": "WSD-Scale",
+    "rssi": -59,
+    "segment": 1,
+    "t": 0.107026458,
+    "unix": 1797747461.6348228
+  },
+  {
+    "condition": "PRE",
+    "event": "connected",
+    "latency": 0.5643238749999999,
+    "maxNoResponse": 20,
+    "maxWrite": 512,
+    "name": "WSD-Scale",
+    "segment": 1,
+    "t": 0.589511542,
+    "unix": 1797747462.117306
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "services",
+    "segment": 1,
+    "t": 1.426754792,
+    "unix": 1797747462.9545488,
+    "uuids": [
+      "180A",
+      "FFF0",
+      "180F",
+      "5833FF01-9B8B-5191-6142-22A4536EF123"
+    ]
+  },
+  {
+    "condition": "PRE",
+    "event": "characteristic",
+    "key": "180A/2A23",
+    "props": 2,
+    "segment": 1,
+    "t": 1.607334542,
+    "unix": 1797747463.135128
+  },
+  {
+    "condition": "PRE",
+    "event": "characteristic",
+    "key": "180A/2A24",
+    "props": 2,
+    "segment": 1,
+    "t": 1.607608458,
+    "unix": 1797747463.1353989
+  },
+  {
+    "condition": "PRE",
+    "event": "characteristic",
+    "key": "180A/2A25",
+    "props": 2,
+    "segment": 1,
+    "t": 1.607722542,
+    "unix": 1797747463.1355119
+  },
+  {
+    "condition": "PRE",
+    "event": "characteristic",
+    "key": "180A/2A26",
+    "props": 2,
+    "segment": 1,
+    "t": 1.607808292,
+    "unix": 1797747463.135598
+  },
+  {
+    "condition": "PRE",
+    "event": "characteristic",
+    "key": "180A/2A27",
+    "props": 2,
+    "segment": 1,
+    "t": 1.607892792,
+    "unix": 1797747463.135682
+  },
+  {
+    "condition": "PRE",
+    "event": "characteristic",
+    "key": "180A/2A28",
+    "props": 2,
+    "segment": 1,
+    "t": 1.607972917,
+    "unix": 1797747463.135762
+  },
+  {
+    "condition": "PRE",
+    "event": "characteristic",
+    "key": "180A/2A29",
+    "props": 2,
+    "segment": 1,
+    "t": 1.608044583,
+    "unix": 1797747463.135834
+  },
+  {
+    "condition": "PRE",
+    "event": "characteristic",
+    "key": "180A/2A2A",
+    "props": 2,
+    "segment": 1,
+    "t": 1.608116792,
+    "unix": 1797747463.135906
+  },
+  {
+    "condition": "PRE",
+    "event": "characteristic",
+    "key": "180A/2A50",
+    "props": 2,
+    "segment": 1,
+    "t": 1.608186625,
+    "unix": 1797747463.1359758
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "included",
+    "segment": 1,
+    "service": "180A",
+    "t": 1.7864595,
+    "unix": 1797747463.3142529,
+    "uuids": []
+  },
+  {
+    "condition": "PRE",
+    "event": "characteristic",
+    "key": "FFF0/FFF1",
+    "props": 16,
+    "segment": 1,
+    "t": 1.966671875,
+    "unix": 1797747463.4944649
+  },
+  {
+    "condition": "PRE",
+    "event": "characteristic",
+    "key": "FFF0/FFF2",
+    "props": 4,
+    "segment": 1,
+    "t": 1.966869208,
+    "unix": 1797747463.494658
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "included",
+    "segment": 1,
+    "service": "FFF0",
+    "t": 2.206406,
+    "unix": 1797747463.734198,
+    "uuids": []
+  },
+  {
+    "condition": "PRE",
+    "event": "characteristic",
+    "key": "180F/2A19",
+    "props": 18,
+    "segment": 1,
+    "t": 2.386546208,
+    "unix": 1797747463.914338
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "included",
+    "segment": 1,
+    "service": "180F",
+    "t": 2.626412417,
+    "unix": 1797747464.1542048,
+    "uuids": []
+  },
+  {
+    "condition": "PRE",
+    "event": "characteristic",
+    "key": "5833FF01-9B8B-5191-6142-22A4536EF123/5833FF02-9B8B-5191-6142-22A4536EF123",
+    "props": 8,
+    "segment": 1,
+    "t": 2.98662025,
+    "unix": 1797747464.51441
+  },
+  {
+    "condition": "PRE",
+    "event": "characteristic",
+    "key": "5833FF01-9B8B-5191-6142-22A4536EF123/5833FF03-9B8B-5191-6142-22A4536EF123",
+    "props": 16,
+    "segment": 1,
+    "t": 2.986825417,
+    "unix": 1797747464.514611
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "included",
+    "segment": 1,
+    "service": "5833FF01-9B8B-5191-6142-22A4536EF123",
+    "t": 3.166248333,
+    "unix": 1797747464.694041,
+    "uuids": []
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "descriptors",
+    "key": "180A/2A23",
+    "segment": 1,
+    "t": 3.166530167,
+    "unix": 1797747464.694316,
+    "uuids": []
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "read",
+    "hex": "E426AC0000FCB740",
+    "key": "180A/2A23",
+    "segment": 1,
+    "t": 3.346681333,
+    "unix": 1797747464.874469
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "descriptors",
+    "key": "180A/2A24",
+    "segment": 1,
+    "t": 3.346871375,
+    "unix": 1797747464.8746572,
+    "uuids": []
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "read",
+    "hex": "4D6F64656C204E756D626572",
+    "key": "180A/2A24",
+    "segment": 1,
+    "t": 3.526695417,
+    "unix": 1797747465.054483
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "descriptors",
+    "key": "180A/2A25",
+    "segment": 1,
+    "t": 3.526866917,
+    "unix": 1797747465.054652,
+    "uuids": []
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "read",
+    "hex": "53657269616C204E756D626572",
+    "key": "180A/2A25",
+    "segment": 1,
+    "t": 3.706816417,
+    "unix": 1797747465.234603
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "descriptors",
+    "key": "180A/2A26",
+    "segment": 1,
+    "t": 3.706947042,
+    "unix": 1797747465.23473,
+    "uuids": []
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "read",
+    "hex": "332E312E30355F3138",
+    "key": "180A/2A26",
+    "segment": 1,
+    "t": 3.886629583,
+    "unix": 1797747465.414417
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "descriptors",
+    "key": "180A/2A27",
+    "segment": 1,
+    "t": 3.886809917,
+    "unix": 1797747465.4145942,
+    "uuids": []
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "read",
+    "hex": "4861726477617265205265766973696F6E",
+    "key": "180A/2A27",
+    "segment": 1,
+    "t": 4.126913875,
+    "unix": 1797747465.6547
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "descriptors",
+    "key": "180A/2A28",
+    "segment": 1,
+    "t": 4.127081708,
+    "unix": 1797747465.654865,
+    "uuids": []
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "read",
+    "hex": "536F667477617265205265766973696F6E",
+    "key": "180A/2A28",
+    "segment": 1,
+    "t": 4.306766583,
+    "unix": 1797747465.83455
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "descriptors",
+    "key": "180A/2A29",
+    "segment": 1,
+    "t": 4.306885667,
+    "unix": 1797747465.834667,
+    "uuids": []
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "read",
+    "hex": "4D616E756661637475726572204E616D65",
+    "key": "180A/2A29",
+    "segment": 1,
+    "t": 4.546892625,
+    "unix": 1797747466.074677
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "descriptors",
+    "key": "180A/2A2A",
+    "segment": 1,
+    "t": 4.547045833,
+    "unix": 1797747466.074827,
+    "uuids": []
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "read",
+    "hex": "FE006578706572696D656E74616C",
+    "key": "180A/2A2A",
+    "segment": 1,
+    "t": 4.726928292,
+    "unix": 1797747466.254713
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "descriptors",
+    "key": "180A/2A50",
+    "segment": 1,
+    "t": 4.727099958,
+    "unix": 1797747466.254881,
+    "uuids": []
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "read",
+    "hex": "01A70600000802",
+    "key": "180A/2A50",
+    "segment": 1,
+    "t": 4.906619458,
+    "unix": 1797747466.434403
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "descriptors",
+    "key": "FFF0/FFF1",
+    "segment": 1,
+    "t": 5.086594125,
+    "unix": 1797747466.614378,
+    "uuids": [
+      "2902"
+    ]
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "descriptors",
+    "key": "FFF0/FFF2",
+    "segment": 1,
+    "t": 5.086819292,
+    "unix": 1797747466.6146,
+    "uuids": []
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "notify",
+    "key": "FFF0/FFF1",
+    "on": true,
+    "segment": 1,
+    "t": 5.266403542,
+    "unix": 1797747466.794187
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "descriptors",
+    "key": "180F/2A19",
+    "segment": 1,
+    "t": 5.446548625,
+    "unix": 1797747466.974331,
+    "uuids": [
+      "2902"
+    ]
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "read",
+    "hex": "13",
+    "key": "180F/2A19",
+    "segment": 1,
+    "t": 5.626656208,
+    "unix": 1797747467.154438
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "descriptors",
+    "key": "5833FF01-9B8B-5191-6142-22A4536EF123/5833FF02-9B8B-5191-6142-22A4536EF123",
+    "segment": 1,
+    "t": 5.626842458,
+    "unix": 1797747467.1546211,
+    "uuids": []
+  },
+  {
+    "condition": "PRE",
+    "event": "write",
+    "hex": "0200",
+    "segment": 1,
+    "t": 5.739074667,
+    "unix": 1797747467.266855
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "descriptors",
+    "key": "5833FF01-9B8B-5191-6142-22A4536EF123/5833FF03-9B8B-5191-6142-22A4536EF123",
+    "segment": 1,
+    "t": 5.986613917,
+    "unix": 1797747467.514394,
+    "uuids": [
+      "2902"
+    ]
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "descriptor",
+    "key": "FFF0/FFF1",
+    "segment": 1,
+    "t": 6.16661925,
+    "unix": 1797747467.694398,
+    "uuid": "2902",
+    "value": 1
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "descriptor",
+    "key": "180F/2A19",
+    "segment": 1,
+    "t": 6.346573875,
+    "unix": 1797747467.874352,
+    "uuid": "2902",
+    "value": 0
+  },
+  {
+    "condition": "PRE",
+    "event": "response",
+    "hex": "020100",
+    "segment": 1,
+    "t": 6.526494375,
+    "unix": 1797747468.0542722
+  },
+  {
+    "condition": "PRE",
+    "error": "",
+    "event": "descriptor",
+    "key": "5833FF01-9B8B-5191-6142-22A4536EF123/5833FF03-9B8B-5191-6142-22A4536EF123",
+    "segment": 1,
+    "t": 6.706585417,
+    "unix": 1797747468.2343621,
+    "uuid": "2902",
+    "value": 0
+  },
+  {
+    "condition": "zero",
+    "event": "label",
+    "segment": 1,
+    "t": 9.507309208,
+    "unix": 1797747471.03508
+  },
+  {
+    "condition": "zero",
+    "error": "The connection has timed out unexpectedly.",
+    "event": "disconnected",
+    "segment": 1,
+    "state": "active",
+    "t": 98.751991208,
+    "unix": 1797747560.278794
+  },
+  {
+    "condition": "zero",
+    "event": "scan",
+    "segment": 1,
+    "t": 98.752185875,
+    "unix": 1797747560.278983
+  },
+  {
+    "condition": "zero",
+    "event": "connect",
+    "name": "WSD-Scale",
+    "preconnected": false,
+    "segment": 2,
+    "t": 101.900466667,
+    "unix": 1797747563.4272552
+  },
+  {
+    "condition": "zero",
+    "error": "",
+    "event": "disconnected",
+    "segment": 2,
+    "state": "joining",
+    "t": 117.006652458,
+    "unix": 1797747578.5333881
+  },
+  {
+    "condition": "zero",
+    "event": "scan",
+    "segment": 2,
+    "t": 117.0067515,
+    "unix": 1797747578.533486
+  },
+  {
+    "condition": "zero",
+    "event": "connect",
+    "name": "WSD-Scale",
+    "preconnected": false,
+    "segment": 3,
+    "t": 120.156979792,
+    "unix": 1797747581.683708
+  },
+  {
+    "condition": "settle",
+    "event": "label",
+    "segment": 3,
+    "t": 132.006430875,
+    "unix": 1797747593.533123
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "disconnected",
+    "segment": 3,
+    "state": "joining",
+    "t": 135.506851125,
+    "unix": 1797747597.033533
+  },
+  {
+    "condition": "settle",
+    "event": "scan",
+    "segment": 3,
+    "t": 135.507080333,
+    "unix": 1797747597.0337582
+  },
+  {
+    "condition": "settle",
+    "event": "connect",
+    "name": "WSD-Scale",
+    "preconnected": false,
+    "segment": 4,
+    "t": 138.657040875,
+    "unix": 1797747600.183711
+  },
+  {
+    "ad": {
+      "kCBAdvDataIsConnectable": 1,
+      "kCBAdvDataLocalName": "WSD-Scale",
+      "kCBAdvDataRxPrimaryPHY": 1,
+      "kCBAdvDataRxSecondaryPHY": 0,
+      "kCBAdvDataServiceUUIDs": [
+        "FFF0"
+      ],
+      "kCBAdvDataTimestamp": 819440403.614181
+    },
+    "condition": "settle",
+    "event": "advertisement",
+    "name": "WSD-Scale",
+    "rssi": -62,
+    "segment": 4,
+    "t": 142.08793275,
+    "unix": 1797747603.6145911
+  },
+  {
+    "condition": "settle",
+    "event": "connected",
+    "latency": 3.8932488749999834,
+    "maxNoResponse": 20,
+    "maxWrite": 512,
+    "name": "WSD-Scale",
+    "segment": 4,
+    "t": 142.550285625,
+    "unix": 1797747604.076943
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "services",
+    "segment": 4,
+    "t": 143.447184083,
+    "unix": 1797747604.9738421,
+    "uuids": [
+      "180A",
+      "FFF0",
+      "180F",
+      "5833FF01-9B8B-5191-6142-22A4536EF123"
+    ]
+  },
+  {
+    "condition": "settle",
+    "event": "characteristic",
+    "key": "180A/2A23",
+    "props": 2,
+    "segment": 4,
+    "t": 143.627809375,
+    "unix": 1797747605.1544662
+  },
+  {
+    "condition": "settle",
+    "event": "characteristic",
+    "key": "180A/2A24",
+    "props": 2,
+    "segment": 4,
+    "t": 143.628180208,
+    "unix": 1797747605.154831
+  },
+  {
+    "condition": "settle",
+    "event": "characteristic",
+    "key": "180A/2A25",
+    "props": 2,
+    "segment": 4,
+    "t": 143.628322667,
+    "unix": 1797747605.154973
+  },
+  {
+    "condition": "settle",
+    "event": "characteristic",
+    "key": "180A/2A26",
+    "props": 2,
+    "segment": 4,
+    "t": 143.628434625,
+    "unix": 1797747605.155085
+  },
+  {
+    "condition": "settle",
+    "event": "characteristic",
+    "key": "180A/2A27",
+    "props": 2,
+    "segment": 4,
+    "t": 143.62852575,
+    "unix": 1797747605.155175
+  },
+  {
+    "condition": "settle",
+    "event": "characteristic",
+    "key": "180A/2A28",
+    "props": 2,
+    "segment": 4,
+    "t": 143.628605,
+    "unix": 1797747605.1552548
+  },
+  {
+    "condition": "settle",
+    "event": "characteristic",
+    "key": "180A/2A29",
+    "props": 2,
+    "segment": 4,
+    "t": 143.628683042,
+    "unix": 1797747605.155333
+  },
+  {
+    "condition": "settle",
+    "event": "characteristic",
+    "key": "180A/2A2A",
+    "props": 2,
+    "segment": 4,
+    "t": 143.6287595,
+    "unix": 1797747605.1554089
+  },
+  {
+    "condition": "settle",
+    "event": "characteristic",
+    "key": "180A/2A50",
+    "props": 2,
+    "segment": 4,
+    "t": 143.62883325,
+    "unix": 1797747605.155483
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "included",
+    "segment": 4,
+    "service": "180A",
+    "t": 143.807092292,
+    "unix": 1797747605.3337522,
+    "uuids": []
+  },
+  {
+    "condition": "settle",
+    "event": "characteristic",
+    "key": "FFF0/FFF1",
+    "props": 16,
+    "segment": 4,
+    "t": 143.987038167,
+    "unix": 1797747605.513692
+  },
+  {
+    "condition": "settle",
+    "event": "characteristic",
+    "key": "FFF0/FFF2",
+    "props": 4,
+    "segment": 4,
+    "t": 143.987281375,
+    "unix": 1797747605.513931
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "included",
+    "segment": 4,
+    "service": "FFF0",
+    "t": 144.166999875,
+    "unix": 1797747605.693656,
+    "uuids": []
+  },
+  {
+    "condition": "settle",
+    "event": "characteristic",
+    "key": "180F/2A19",
+    "props": 18,
+    "segment": 4,
+    "t": 144.347074458,
+    "unix": 1797747605.8737268
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "included",
+    "segment": 4,
+    "service": "180F",
+    "t": 144.58694925,
+    "unix": 1797747606.113605,
+    "uuids": []
+  },
+  {
+    "condition": "settle",
+    "event": "characteristic",
+    "key": "5833FF01-9B8B-5191-6142-22A4536EF123/5833FF02-9B8B-5191-6142-22A4536EF123",
+    "props": 8,
+    "segment": 4,
+    "t": 144.94735975,
+    "unix": 1797747606.474011
+  },
+  {
+    "condition": "settle",
+    "event": "characteristic",
+    "key": "5833FF01-9B8B-5191-6142-22A4536EF123/5833FF03-9B8B-5191-6142-22A4536EF123",
+    "props": 16,
+    "segment": 4,
+    "t": 144.947628375,
+    "unix": 1797747606.474275
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "included",
+    "segment": 4,
+    "service": "5833FF01-9B8B-5191-6142-22A4536EF123",
+    "t": 145.127153833,
+    "unix": 1797747606.6538038,
+    "uuids": []
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "descriptors",
+    "key": "180A/2A23",
+    "segment": 4,
+    "t": 145.127428708,
+    "unix": 1797747606.6540751,
+    "uuids": []
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "read",
+    "hex": "E426AC0000FCB740",
+    "key": "180A/2A23",
+    "segment": 4,
+    "t": 145.306820792,
+    "unix": 1797747606.833468
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "descriptors",
+    "key": "180A/2A24",
+    "segment": 4,
+    "t": 145.306936,
+    "unix": 1797747606.83358,
+    "uuids": []
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "read",
+    "hex": "4D6F64656C204E756D626572",
+    "key": "180A/2A24",
+    "segment": 4,
+    "t": 145.487224667,
+    "unix": 1797747607.013873
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "descriptors",
+    "key": "180A/2A25",
+    "segment": 4,
+    "t": 145.487405292,
+    "unix": 1797747607.01405,
+    "uuids": []
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "read",
+    "hex": "53657269616C204E756D626572",
+    "key": "180A/2A25",
+    "segment": 4,
+    "t": 145.667259125,
+    "unix": 1797747607.193907
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "descriptors",
+    "key": "180A/2A26",
+    "segment": 4,
+    "t": 145.667507333,
+    "unix": 1797747607.194166,
+    "uuids": []
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "read",
+    "hex": "332E312E30355F3138",
+    "key": "180A/2A26",
+    "segment": 4,
+    "t": 145.847384625,
+    "unix": 1797747607.374033
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "descriptors",
+    "key": "180A/2A27",
+    "segment": 4,
+    "t": 145.847619625,
+    "unix": 1797747607.374264,
+    "uuids": []
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "read",
+    "hex": "4861726477617265205265766973696F6E",
+    "key": "180A/2A27",
+    "segment": 4,
+    "t": 146.027077458,
+    "unix": 1797747607.553722
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "descriptors",
+    "key": "180A/2A28",
+    "segment": 4,
+    "t": 146.027175333,
+    "unix": 1797747607.553817,
+    "uuids": []
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "read",
+    "hex": "536F667477617265205265766973696F6E",
+    "key": "180A/2A28",
+    "segment": 4,
+    "t": 146.207443042,
+    "unix": 1797747607.734103
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "descriptors",
+    "key": "180A/2A29",
+    "segment": 4,
+    "t": 146.207787583,
+    "unix": 1797747607.734431,
+    "uuids": []
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "read",
+    "hex": "4D616E756661637475726572204E616D65",
+    "key": "180A/2A29",
+    "segment": 4,
+    "t": 146.387607208,
+    "unix": 1797747607.914257
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "descriptors",
+    "key": "180A/2A2A",
+    "segment": 4,
+    "t": 146.387934042,
+    "unix": 1797747607.914577,
+    "uuids": []
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "read",
+    "hex": "FE006578706572696D656E74616C",
+    "key": "180A/2A2A",
+    "segment": 4,
+    "t": 146.627309667,
+    "unix": 1797747608.1539578
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "descriptors",
+    "key": "180A/2A50",
+    "segment": 4,
+    "t": 146.627585708,
+    "unix": 1797747608.154228,
+    "uuids": []
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "read",
+    "hex": "01A70600000802",
+    "key": "180A/2A50",
+    "segment": 4,
+    "t": 146.807527333,
+    "unix": 1797747608.334177
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "descriptors",
+    "key": "FFF0/FFF1",
+    "segment": 4,
+    "t": 146.9870995,
+    "unix": 1797747608.513746,
+    "uuids": [
+      "2902"
+    ]
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "descriptors",
+    "key": "FFF0/FFF2",
+    "segment": 4,
+    "t": 146.987386042,
+    "unix": 1797747608.514027,
+    "uuids": []
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "notify",
+    "key": "FFF0/FFF1",
+    "on": true,
+    "segment": 4,
+    "t": 147.166942375,
+    "unix": 1797747608.693589
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "descriptors",
+    "key": "180F/2A19",
+    "segment": 4,
+    "t": 147.347398083,
+    "unix": 1797747608.874042,
+    "uuids": [
+      "2902"
+    ]
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "read",
+    "hex": "17",
+    "key": "180F/2A19",
+    "segment": 4,
+    "t": 147.526991042,
+    "unix": 1797747609.053633
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "descriptors",
+    "key": "5833FF01-9B8B-5191-6142-22A4536EF123/5833FF02-9B8B-5191-6142-22A4536EF123",
+    "segment": 4,
+    "t": 147.527189208,
+    "unix": 1797747609.053827,
+    "uuids": []
+  },
+  {
+    "condition": "settle",
+    "event": "write",
+    "hex": "0200",
+    "segment": 4,
+    "t": 147.637738583,
+    "unix": 1797747609.164382
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "descriptors",
+    "key": "5833FF01-9B8B-5191-6142-22A4536EF123/5833FF03-9B8B-5191-6142-22A4536EF123",
+    "segment": 4,
+    "t": 147.887308375,
+    "unix": 1797747609.41395,
+    "uuids": [
+      "2902"
+    ]
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "descriptor",
+    "key": "FFF0/FFF1",
+    "segment": 4,
+    "t": 148.069672417,
+    "unix": 1797747609.596312,
+    "uuid": "2902",
+    "value": 1
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "descriptor",
+    "key": "180F/2A19",
+    "segment": 4,
+    "t": 148.247537625,
+    "unix": 1797747609.7741752,
+    "uuid": "2902",
+    "value": 0
+  },
+  {
+    "condition": "settle",
+    "event": "response",
+    "hex": "020100",
+    "segment": 4,
+    "t": 148.427349458,
+    "unix": 1797747609.95399
+  },
+  {
+    "condition": "settle",
+    "error": "",
+    "event": "descriptor",
+    "key": "5833FF01-9B8B-5191-6142-22A4536EF123/5833FF03-9B8B-5191-6142-22A4536EF123",
+    "segment": 4,
+    "t": 148.547113083,
+    "unix": 1797747610.073752,
+    "uuid": "2902",
+    "value": 0
+  },
+  {
+    "condition": "check1",
+    "event": "label",
+    "segment": 4,
+    "t": 158.506559375,
+    "unix": 1797747620.0331678
+  },
+  {
+    "condition": "postcheck",
+    "event": "label",
+    "segment": 4,
+    "t": 244.007031583,
+    "unix": 1797747705.532738
+  },
+  {
+    "condition": "check2",
+    "event": "label",
+    "segment": 4,
+    "t": 274.00642525,
+    "unix": 1797747735.531995
+  },
+  {
+    "condition": "endzero",
+    "event": "label",
+    "segment": 4,
+    "t": 354.007393583,
+    "unix": 1797747815.532702
+  },
+  {
+    "condition": "STOP",
+    "event": "label",
+    "segment": 4,
+    "t": 361.007268625,
+    "unix": 1797747822.532556
+  },
+  {
+    "condition": "STOP",
+    "event": "write",
+    "hex": "0300",
+    "segment": 4,
+    "t": 361.007526,
+    "unix": 1797747822.532803,
+    "why": "STOP"
+  },
+  {
+    "condition": "STOP",
+    "event": "response",
+    "hex": "030100",
+    "segment": 4,
+    "t": 361.187584708,
+    "unix": 1797747822.7128692
+  },
+  {
+    "condition": "STOP",
+    "event": "cancel",
+    "segment": 4,
+    "t": 361.187766917,
+    "unix": 1797747822.7130442
+  },
+  {
+    "condition": "STOP",
+    "error": "",
+    "event": "disconnected",
+    "segment": 4,
+    "state": "leaving",
+    "t": 361.188155333,
+    "unix": 1797747822.713433
+  }
+]

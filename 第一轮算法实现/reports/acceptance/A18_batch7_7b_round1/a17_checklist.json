@@ -1,0 +1,42 @@
+{
+ "A17-01": {
+  "full_status": "not_run",
+  "7a_subset": "pass",
+  "7b_subset": "partial_decode_to_candidate_only",
+  "7b_verified": "decode + ingest watermarks + A08 boxes/candidate 29/29 parity",
+  "not_7b": [
+   "event revision in JS",
+   "prompt phase",
+   "decode/event still separate from JS A09/A11"
+  ]
+ },
+ "A17-02": {
+  "full_status": "not_run",
+  "7a_subset": "pass",
+  "7b_subset": "pass_rejection_guards_but_no_fallback_prompt",
+  "not_7b": [
+   "failure fallback",
+   "no duplicate prompt"
+  ]
+ },
+ "A17-03": {
+  "full_status": "not_run",
+  "7a_subset": "not_run",
+  "7b_subset": "not_run",
+  "not_7b": [
+   "<800 ms or <20° candidate reaches new detection",
+   "145° gate",
+   "W behavior"
+  ]
+ },
+ "A17-04": {
+  "full_status": "not_run",
+  "7a_subset": "pass",
+  "7b_subset": "partial_node_outputs",
+  "7b_verified": "Node v24.15.0 7B CLI + 29/29; wrong MDF rejected 7A",
+  "not_7b": [
+   "7C Node commands/output",
+   "full takeover disabled/untested"
+  ]
+ }
+}

@@ -1,0 +1,730 @@
+{
+  "batch": 5,
+  "checks": [
+    {
+      "name": "A13_B5 trajectory/candidates available",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "A13 turns give elbow minimum at 600 ms",
+      "observed": {
+        "candidate_id": "vc-r-elb-0-1200000-9b9ea5e4",
+        "confidence": 0.95,
+        "elbow_angle_deg": 45.00000000000003,
+        "prominence": 119.99999999999997,
+        "prominence_deg": 119.99999999999997,
+        "side": "right",
+        "signal": "elbow_angle_deg",
+        "source_ids": [
+          "video-cam-1"
+        ],
+        "time_index": 18,
+        "time_ms": 600.0,
+        "value": 45.00000000000003,
+        "version": "A13-B5-R1",
+        "view": "side"
+      },
+      "pass": true
+    },
+    {
+      "name": "A13 turn confidence 0.95",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "A13 full Trajectory carries break metadata",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "A13 a11_elbow mapping has angle fields",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "A11 coerces full A13 Trajectory",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "A11 records A13 version",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "A09-B5 returns a real RepetitionEvent",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "A09 event interval/side/session align with A13",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "A10-B5 module current",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "A10-B5 saved output has curl class",
+      "observed": {
+        "confidence": 0.8932320055899408,
+        "evidence_level": "saved_A10_B5_LOSO_prediction_not_independent_measurement",
+        "predicted_class": "curl",
+        "row_id": "SIM01|curl|35000|37500|0",
+        "saved_end_ms": 37500.0,
+        "saved_start_ms": 35000.0,
+        "source": "experiments/A10/batch5/deployment_backup_loso_predictions.csv",
+        "subject": "SIM01"
+      },
+      "pass": true
+    },
+    {
+      "name": "zero motion axis is explicitly gated",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "zero axis + real A13 has vision turn 600 ms",
+      "observed": {
+        "boundaries": [
+          {
+            "confidence": 0.95,
+            "error_ms": 35.0,
+            "method": "a13_elbow_angle_minimum",
+            "name": "up_end",
+            "reason": null,
+            "status": "available",
+            "time_ms": 600.0
+          },
+          {
+            "confidence": 0.95,
+            "error_ms": 35.0,
+            "method": "a13_elbow_angle_minimum",
+            "name": "top_leave",
+            "reason": null,
+            "status": "available",
+            "time_ms": 600.0
+          },
+          {
+            "confidence": null,
+            "error_ms": null,
+            "method": null,
+            "name": "down_end",
+            "reason": "vision_turn_requires_independent_bottom_closure",
+            "status": "unavailable",
+            "time_ms": null
+          },
+          {
+            "confidence": null,
+            "error_ms": null,
+            "method": null,
+            "name": "next_onset",
+            "reason": "vision_turn_requires_independent_bottom_closure",
+            "status": "unavailable",
+            "time_ms": null
+          }
+        ],
+        "four_stage_complete": false,
+        "method": "a13_elbow_angle_minimum",
+        "phases": [
+          {
+            "confidence": 0.95,
+            "end_boundary": "turn",
+            "end_error_ms": 20.0,
+            "end_ms": 600.0,
+            "method": "a13_elbow_angle_minimum",
+            "phase_type": "concentric",
+            "reason": "next_onset_not_observed",
+            "start_boundary": "rep_start",
+            "start_error_ms": 35.0,
+            "start_ms": 0.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 0.95,
+            "end_boundary": "rep_end",
+            "end_error_ms": 35.0,
+            "end_ms": 1200.0,
+            "method": "a13_elbow_angle_minimum",
+            "phase_type": "eccentric",
+            "reason": "next_onset_not_observed",
+            "start_boundary": "turn",
+            "start_error_ms": 20.0,
+            "start_ms": 600.0,
+            "status": "pending"
+          }
+        ],
+        "quality": 0.95,
+        "reasons": [
+          "next_onset_not_observed",
+          "axis_degenerate",
+          "vision_turn_requires_independent_bottom_closure",
+          "vision_replacement_coarse_only_bottom_unclosed",
+          "vision_elbow_minimum_uncalibrated",
+          "vision_replacement_for_axis_degenerate"
+        ],
+        "source_ids": [
+          "arm-ring",
+          "video-cam-1"
+        ],
+        "status": "pending",
+        "turn_candidate": "vision_elbow_minimum",
+        "turn_time_ms": 600.0,
+        "vision": {
+          "break_count": 0,
+          "break_metadata_present": true,
+          "candidate": {
+            "available": true,
+            "confidence": 0.95,
+            "cost": null,
+            "method": "a13_elbow_angle_minimum",
+            "name": "vision_elbow_minimum",
+            "phase": 0.5,
+            "reason": null,
+            "search_high_phase": 1.0,
+            "search_low_phase": 0.0,
+            "time_ms": 600.0
+          },
+          "coverage": 1.0,
+          "median_confidence": 0.95,
+          "prominence_deg": 119.08846518073244,
+          "qualified": true,
+          "reason": null,
+          "side": "right",
+          "source_ids": [
+            "video-cam-1"
+          ],
+          "status": "available",
+          "trajectory_count": 37,
+          "trajectory_id": "traj-r-35d1b2a22d",
+          "version": "A13-B5-R1",
+          "view": "side",
+          "visible_count": 37
+        },
+        "vision_used": true
+      },
+      "pass": true
+    },
+    {
+      "name": "vision replacement is pending, not confirmed four-stage",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "A09+vision sources union and quality recorded",
+      "observed": {
+        "coverage": 1.0,
+        "median_confidence": 0.95,
+        "source_ids": [
+          "video-cam-1"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "coarse vision replacement is two half-open phases",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "vision phase records validate against A01 with both sources",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "axis_degenerate replacement reason recorded",
+      "observed": [
+        "next_onset_not_observed",
+        "axis_degenerate",
+        "vision_turn_requires_independent_bottom_closure",
+        "vision_replacement_coarse_only_bottom_unclosed",
+        "vision_elbow_minimum_uncalibrated",
+        "vision_replacement_for_axis_degenerate"
+      ],
+      "pass": true
+    },
+    {
+      "name": "two A13 cycles map to events and 600/1800 ms elbow minima",
+      "observed": [
+        600.0,
+        1800.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "A13 two-cycle A09 event count is two",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "A13 occlusion emits no visual candidate",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "zero axis + occluded vision has zero phases",
+      "observed": {
+        "boundaries": [
+          {
+            "confidence": null,
+            "error_ms": null,
+            "method": null,
+            "name": "up_end",
+            "reason": "extended_candidate_unavailable",
+            "status": "unavailable",
+            "time_ms": null
+          },
+          {
+            "confidence": null,
+            "error_ms": null,
+            "method": null,
+            "name": "top_leave",
+            "reason": "extended_candidate_unavailable",
+            "status": "unavailable",
+            "time_ms": null
+          },
+          {
+            "confidence": null,
+            "error_ms": null,
+            "method": null,
+            "name": "down_end",
+            "reason": "extended_candidate_unavailable",
+            "status": "unavailable",
+            "time_ms": null
+          },
+          {
+            "confidence": null,
+            "error_ms": null,
+            "method": null,
+            "name": "next_onset",
+            "reason": "extended_candidate_unavailable",
+            "status": "unavailable",
+            "time_ms": null
+          }
+        ],
+        "four_stage_complete": false,
+        "method": null,
+        "phases": [],
+        "quality": null,
+        "reasons": [
+          "vision_no_usable_elbow_minimum",
+          "axis_degenerate"
+        ],
+        "source_ids": [
+          "arm-ring"
+        ],
+        "status": "axis_degenerate",
+        "turn_candidate": null,
+        "turn_time_ms": null,
+        "vision": {
+          "break_count": 0,
+          "break_metadata_present": true,
+          "candidate": null,
+          "coverage": 0.0,
+          "median_confidence": null,
+          "prominence_deg": null,
+          "qualified": true,
+          "reason": "vision_no_usable_elbow_minimum",
+          "side": "right",
+          "source_ids": [
+            "video-cam-1"
+          ],
+          "status": "unavailable",
+          "trajectory_count": 37,
+          "trajectory_id": "traj-r-35d1b2a22d",
+          "version": "A13-B5-R1",
+          "view": "side",
+          "visible_count": 0
+        },
+        "vision_used": false
+      },
+      "pass": true
+    },
+    {
+      "name": "occlusion quality zero/visible zero recorded",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "VisualCandidateSet unavailable verdict is honored",
+      "observed": {
+        "boundaries": [
+          {
+            "confidence": null,
+            "error_ms": null,
+            "method": null,
+            "name": "up_end",
+            "reason": "extended_candidate_unavailable",
+            "status": "unavailable",
+            "time_ms": null
+          },
+          {
+            "confidence": null,
+            "error_ms": null,
+            "method": null,
+            "name": "top_leave",
+            "reason": "extended_candidate_unavailable",
+            "status": "unavailable",
+            "time_ms": null
+          },
+          {
+            "confidence": null,
+            "error_ms": null,
+            "method": null,
+            "name": "down_end",
+            "reason": "extended_candidate_unavailable",
+            "status": "unavailable",
+            "time_ms": null
+          },
+          {
+            "confidence": null,
+            "error_ms": null,
+            "method": null,
+            "name": "next_onset",
+            "reason": "extended_candidate_unavailable",
+            "status": "unavailable",
+            "time_ms": null
+          }
+        ],
+        "four_stage_complete": false,
+        "method": null,
+        "phases": [],
+        "quality": null,
+        "reasons": [
+          "visual_occluded",
+          "axis_degenerate"
+        ],
+        "source_ids": [
+          "arm-ring"
+        ],
+        "status": "axis_degenerate",
+        "turn_candidate": null,
+        "turn_time_ms": null,
+        "vision": {
+          "break_count": 0,
+          "break_metadata_present": false,
+          "candidate": null,
+          "coverage": 0.0,
+          "median_confidence": null,
+          "prominence_deg": null,
+          "qualified": true,
+          "reason": "visual_occluded",
+          "side": "right",
+          "source_ids": [
+            "video-cam-1"
+          ],
+          "status": "unavailable",
+          "trajectory_count": 37,
+          "trajectory_id": null,
+          "version": "A13-B5-R1",
+          "view": "side",
+          "visible_count": 0
+        },
+        "vision_used": false
+      },
+      "pass": true
+    },
+    {
+      "name": "independent IMU fallback candidate exists",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "missing vision falls back pending with vision_unavailable",
+      "observed": {
+        "boundaries": [
+          {
+            "confidence": 0.9693846693846694,
+            "error_ms": 35.0,
+            "method": "axis_zero_crossing",
+            "name": "up_end",
+            "reason": null,
+            "status": "available",
+            "time_ms": 613.8461538461538
+          },
+          {
+            "confidence": 0.9693846693846694,
+            "error_ms": 35.0,
+            "method": "axis_zero_crossing",
+            "name": "top_leave",
+            "reason": null,
+            "status": "available",
+            "time_ms": 613.8461538461538
+          },
+          {
+            "confidence": null,
+            "error_ms": null,
+            "method": null,
+            "name": "down_end",
+            "reason": "bottom_not_closed",
+            "status": "unavailable",
+            "time_ms": null
+          },
+          {
+            "confidence": null,
+            "error_ms": null,
+            "method": null,
+            "name": "next_onset",
+            "reason": "bottom_not_closed",
+            "status": "unavailable",
+            "time_ms": null
+          }
+        ],
+        "four_stage_complete": false,
+        "method": "extended_axis_plus_flex_cost_sustained_sign",
+        "phases": [
+          {
+            "confidence": 0.9693846693846694,
+            "end_boundary": "up_end",
+            "end_error_ms": 35.0,
+            "end_ms": 613.8461538461538,
+            "method": "axis_zero_crossing",
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_boundary": "rep_start",
+            "start_error_ms": 35.0,
+            "start_ms": 0.0,
+            "status": "pending"
+          }
+        ],
+        "quality": 0.9693846693846694,
+        "reasons": [
+          "vision_unavailable",
+          "next_onset_not_observed",
+          "bottom_not_closed"
+        ],
+        "source_ids": [
+          "arm-ring"
+        ],
+        "status": "pending",
+        "turn_candidate": "adaptive_axis_plus_flex",
+        "turn_time_ms": 620.0,
+        "vision": {
+          "break_count": 0,
+          "break_metadata_present": false,
+          "candidate": null,
+          "coverage": null,
+          "median_confidence": null,
+          "prominence_deg": null,
+          "qualified": null,
+          "reason": "vision_unavailable",
+          "side": null,
+          "source_ids": [],
+          "status": "unavailable",
+          "trajectory_count": 0,
+          "trajectory_id": null,
+          "version": null,
+          "view": null,
+          "visible_count": 0
+        },
+        "vision_used": false
+      },
+      "pass": true
+    },
+    {
+      "name": "occluded vision fallback does not use vision and preserves IMU turn",
+      "observed": {
+        "boundaries": [
+          {
+            "confidence": 0.9693846693846694,
+            "error_ms": 35.0,
+            "method": "axis_zero_crossing",
+            "name": "up_end",
+            "reason": null,
+            "status": "available",
+            "time_ms": 613.8461538461538
+          },
+          {
+            "confidence": 0.9693846693846694,
+            "error_ms": 35.0,
+            "method": "axis_zero_crossing",
+            "name": "top_leave",
+            "reason": null,
+            "status": "available",
+            "time_ms": 613.8461538461538
+          },
+          {
+            "confidence": null,
+            "error_ms": null,
+            "method": null,
+            "name": "down_end",
+            "reason": "bottom_not_closed",
+            "status": "unavailable",
+            "time_ms": null
+          },
+          {
+            "confidence": null,
+            "error_ms": null,
+            "method": null,
+            "name": "next_onset",
+            "reason": "bottom_not_closed",
+            "status": "unavailable",
+            "time_ms": null
+          }
+        ],
+        "four_stage_complete": false,
+        "method": "extended_axis_plus_flex_cost_sustained_sign",
+        "phases": [
+          {
+            "confidence": 0.9693846693846694,
+            "end_boundary": "up_end",
+            "end_error_ms": 35.0,
+            "end_ms": 613.8461538461538,
+            "method": "axis_zero_crossing",
+            "phase_type": "concentric",
+            "reason": "vision_no_usable_elbow_minimum",
+            "start_boundary": "rep_start",
+            "start_error_ms": 35.0,
+            "start_ms": 0.0,
+            "status": "pending"
+          }
+        ],
+        "quality": 0.9693846693846694,
+        "reasons": [
+          "vision_no_usable_elbow_minimum",
+          "next_onset_not_observed",
+          "bottom_not_closed"
+        ],
+        "source_ids": [
+          "arm-ring"
+        ],
+        "status": "pending",
+        "turn_candidate": "adaptive_axis_plus_flex",
+        "turn_time_ms": 620.0,
+        "vision": {
+          "break_count": 0,
+          "break_metadata_present": true,
+          "candidate": null,
+          "coverage": 0.0,
+          "median_confidence": null,
+          "prominence_deg": null,
+          "qualified": true,
+          "reason": "vision_no_usable_elbow_minimum",
+          "side": "right",
+          "source_ids": [
+            "video-cam-1"
+          ],
+          "status": "unavailable",
+          "trajectory_count": 37,
+          "trajectory_id": "traj-r-35d1b2a22d",
+          "version": "A13-B5-R1",
+          "view": "side",
+          "visible_count": 0
+        },
+        "vision_used": false
+      },
+      "pass": true
+    },
+    {
+      "name": "fallback source has no video",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "A13 position change creates break_before",
+      "observed": 1,
+      "pass": true
+    },
+    {
+      "name": "A11 refuses elbow minimum across position_change break",
+      "observed": {
+        "break_count": 1,
+        "break_metadata_present": true
+      },
+      "pass": true
+    },
+    {
+      "name": "angle-only mapping exposes missing break metadata warning",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "augmented mapping with break_before restores refusal",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "A13 long_gap / >250 ms cut prevents bridging",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "A10-B5 real non-curl payload is lateral_raise",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "A10-B5 for_a11 carries primary/review fields",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "real A10 non-curl payload preserves single-turn baseline",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "real A10 non-curl never reads A13 vision",
+      "observed": [
+        "vision_ignored_predicted_class_not_curl"
+      ],
+      "pass": true
+    },
+    {
+      "name": "non-curl old phase intervals unchanged",
+      "observed": null,
+      "pass": true
+    }
+  ],
+  "checks_passed": 38,
+  "checks_total": 38,
+  "commands": [
+    "PYTHONDONTWRITEBYTECODE=1 python3 -B experiments/A11/batch5/reproduce_integration_b5.py",
+    "PYTHONDONTWRITEBYTECODE=1 python3 -B -m pytest -p no:cacheprovider tests/unit/A11/ -q"
+  ],
+  "contract_version": "1.0.0",
+  "evidence_level": "real_A13_B5_code_on_deterministic_synthetic_keypoints_plus_real_A09_B5_ledger_plus_actual_saved_A10_B5_predicted_class_through_real_A11_B5",
+  "inputs": {
+    "a09_module_version": "A09-B5-R1",
+    "a10_curl_row": {
+      "confidence": 0.8932320055899408,
+      "evidence_level": "saved_A10_B5_LOSO_prediction_not_independent_measurement",
+      "predicted_class": "curl",
+      "row_id": "SIM01|curl|35000|37500|0",
+      "saved_end_ms": 37500.0,
+      "saved_start_ms": 35000.0,
+      "source": "experiments/A10/batch5/deployment_backup_loso_predictions.csv",
+      "subject": "SIM01"
+    },
+    "a10_minimal_output_sha256": "a3b305617581a7f9abcf417d7bf55683510340ad8a6f7c9883814f8849917663",
+    "a10_module_version": "A10-B5-R1",
+    "a10_noncurl_payload": {
+      "feature_version": "2.0.0+welch-v04",
+      "model_version": "2.0.0",
+      "path": "emg_flex_whole_session",
+      "predicted_class": "lateral_raise",
+      "primary_predicted_class": "lateral_raise",
+      "review_applied": false,
+      "status": "available"
+    },
+    "a10_noncurl_source": "experiments/A10/batch5/minimal_example_output.json",
+    "a10_saved_predictions_sha256": "69f28930e8ec370497bba66eaa4dd76669a8f1200cdc639f6d6ff394f868c1ba",
+    "a13_fixture": "tests/unit/A13/a13_helpers.py:curl_series deterministic synthetic keypoint geometry",
+    "a13_module_version": "A13-B5-R1"
+  },
+  "is_independent_measurement": false,
+  "is_online_causal": false,
+  "is_real_keypoint_data": false,
+  "is_real_video": false,
+  "module_version": "A11-B5-R1",
+  "note": "No real video/keypoint data exists; A13 frames are deterministic synthetic curl geometry. A10 class comes from its actual saved B5 LOSO prediction row (curl) or actual fixed non-curl payload. A11 receives only the A10 predicted_class string, never truth/probabilities/file path.",
+  "schema_version": "a11.batch5.integration_checks.v1",
+  "upstream_versions": {
+    "A09": "A09-B5-R1",
+    "A10": "A10-B5-R1",
+    "A13": "A13-B5-R1"
+  }
+}

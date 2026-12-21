@@ -1,0 +1,132 @@
+{
+  "canonical_root_manifest": "models/A10/manifest.v2.json",
+  "config": {
+    "config_version": "A10-CFG-B5-R1",
+    "path": "configs/A10/classification.v2.json",
+    "sha256": "967ee3595835b39031297d402028c0524299933ea5364f91566200a197e9dc3b"
+  },
+  "contract_version": "1.0.0",
+  "deployment_backup": {
+    "available": true,
+    "end_side_input_contract": {
+      "path": "models/A10/end_side_input_contract.v1.json",
+      "sha256": "679a4be10aa0eddcd25cf84ee27662c9837bf87f12fe34cce0dc580a57cd97b5"
+    },
+    "family_manifest": "models/A10/deployment_backup/2.0.0/manifest.json",
+    "feature_scope": "whole_session",
+    "feature_version": "2.0.0+welch-v04",
+    "freeze_id": "A10-FREEZE-B5-R1",
+    "full_card": "models/A10/deployment_backup/2.0.0/full/EMG_FLEX_WS/card.json",
+    "key": "EMG_FLEX_WS",
+    "mdf_profile": "welch_v04",
+    "model_version": "2.0.0",
+    "provider_default": "smartmuscle.emg_features.whole_session_features (A07-B5-R1)",
+    "status": "FROZEN_BATCH5",
+    "weights_reused_from_previous_versions": false
+  },
+  "evidence": {
+    "a06_review_integration_metrics": "experiments/A10/batch5/a06_review_integration_metrics.json",
+    "a07_whole_session_feature_coverage": "experiments/A10/batch5/a07_whole_session_feature_coverage.json",
+    "a09_actual_prediction_segments": "experiments/A10/a09_actual_prediction_segments.json",
+    "acceptance_map": "experiments/A10/acceptance_map.json",
+    "config": "configs/A10/classification.v1.json",
+    "deployment_backup_metrics": "experiments/A10/batch5/deployment_backup_metrics.json",
+    "end_side_input_contract": "models/A10/end_side_input_contract.v1.json",
+    "freeze_record": "models/A10/FREEZE-B5-R1.json",
+    "handoff": "reports/handoff/A10_交接报告.md",
+    "historical_auto_metrics": "experiments/A10/historical_auto_metrics.json",
+    "historical_given_metrics": "experiments/A10/historical_given_metrics.json",
+    "minimal_failures": "experiments/A10/minimal_failures.json",
+    "module_doc": "docs/modules/A10.md",
+    "no_imu_segments": "experiments/A10/batch5/a09_no_imu_emg_flex_segments.json",
+    "training_audit": "experiments/A10/batch5/training_audit.json"
+  },
+  "families": {
+    "auto_segment_imu": {
+      "feature_orders": "experiments/A10/feature_orders.json",
+      "fold_rule": "leave one subject out; train on other 19 subjects' plan segments; evaluate on held-out subject's A09 predicted segments",
+      "full_models": 3,
+      "loso_models": 60,
+      "manifest": "models/A10/auto_segment/1.0.0/manifest.json",
+      "models": 63,
+      "modes": [
+        "B",
+        "BP",
+        "SP"
+      ],
+      "seed": 20261130,
+      "sha256": "9f4eac2bc0a5eb39bfd0c0da504ae9d87fadc34199feafe95cfd1f4537a9f1cd"
+    },
+    "deployment_backup_emg_flex_whole_session": {
+      "deployable": true,
+      "end_side_input_contract": {
+        "path": "models/A10/end_side_input_contract.v1.json",
+        "sha256": "679a4be10aa0eddcd25cf84ee27662c9837bf87f12fe34cce0dc580a57cd97b5"
+      },
+      "feature_scope": "whole_session",
+      "feature_version": "2.0.0+welch-v04",
+      "fold_rule": "leave one subject out; train on other 19 subjects' A08 OOF no-IMU EMG+FLEX predicted intervals; evaluate heldout subject; full model trains on all 20",
+      "full_models": 1,
+      "loso_models": 20,
+      "manifest": "models/A10/deployment_backup/2.0.0/manifest.json",
+      "mdf_profile": "welch_v04",
+      "model_version": "2.0.0",
+      "models": 21,
+      "modes": [
+        "EMG_FLEX_WS"
+      ],
+      "seed": 20261130,
+      "sha256": "4f72d7b3ca99cb8e2b6648fc28b0c70de7914d1ed4853385f569521386bb2323",
+      "status": "FROZEN_BATCH5"
+    },
+    "given_segment_historical": {
+      "deployable": false,
+      "feature_scope": "rep",
+      "fold_rule": "leave one subject out; train other 19 subjects, evaluate held-out subject",
+      "full_models": 2,
+      "loso_models": 40,
+      "manifest": "models/A10/given_segment/1.0.0/manifest.json",
+      "mdf_profile": "history_bin256",
+      "models": 42,
+      "modes": [
+        "L",
+        "LR"
+      ],
+      "seed": 20261130,
+      "sha256": "f4509c7ffe5872f7dc1e04f878614f6b04f243724597ebc13078902d27a8106e"
+    }
+  },
+  "freeze": {
+    "freeze_id": "A10-FREEZE-B5-R1",
+    "record": "models/A10/FREEZE-B5-R1.json",
+    "scope": "new batch-5 deployment_backup/2.0.0 weights plus config/feature contract; previous v1 families remain unchanged historical artifacts",
+    "status": "frozen"
+  },
+  "generated_utc": "2026-12-20T23:03:58.123644+00:00",
+  "model_count": 126,
+  "module_version": "A10-B5-R1",
+  "notes": [
+    "models/A10/manifest.json is the immutable batch-4 root manifest read by the batch-4 A18 audit; current batch-5 users must read models/A10/manifest.v2.json.",
+    "The previous 105 models remain unchanged and are not replaced by the new 21 deployment backup models.",
+    "Batch-5 config is configs/A10/classification.v2.json; classification.v1.json remains the historical batch-4 record.",
+    "Frozen deployment backup uses A07 whole-session welch_v04 features on no-IMU EMG+FLEX OOF predicted intervals; it never uses historical table RMS/MDF or batch-4 L/LR weights.",
+    "A06 review evidence is read and conflict-flagged but never overrides A10's primary class; A06's delivered same-fold gain is negative.",
+    "No end-side JS are implemented in A10; end_side_input_contract.v1.json is the frozen contract handed to A17."
+  ],
+  "previous_root_manifest_snapshot": {
+    "note": "batch-4 root manifest and all its source models are retained unchanged; batch-4 A18 audit still reads models/A10/manifest.json",
+    "path": "experiments/A10/batch5/batch4_root_manifest.snapshot.json",
+    "sha256": "d904f2adad5c8b5c16765ff974c03ef5286c16e7db953640862d5631674b04b6"
+  },
+  "public_entries": [
+    "train_classifier",
+    "extract_features",
+    "classify_rep",
+    "classify_for_a11",
+    "classify_historical_given",
+    "load_classifier_model",
+    "apply_a06_review",
+    "default_a07_feature_provider"
+  ],
+  "schema_version": "a10.model_root_manifest.v2"
+}

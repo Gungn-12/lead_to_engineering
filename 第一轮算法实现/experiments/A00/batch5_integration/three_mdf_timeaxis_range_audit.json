@@ -1,0 +1,430 @@
+{
+  "all_ok": true,
+  "audit": "A00-B5-I1 three-MDF / time-axis / ROM statistics audit",
+  "mdf": {
+    "MDF_PROFILES": [
+      "history_bin256",
+      "app_legacy",
+      "welch_v04"
+    ],
+    "contract": {
+      "interchangeable": false,
+      "path": "contracts/v1/mdf_profiles.json",
+      "profiles": [
+        "app_legacy",
+        "history_bin256",
+        "welch_v04"
+      ],
+      "sha256": "9299ade24c20f0b9581e20611191fe190412fd565b679a02de8c1c27342f7d71"
+    },
+    "fixed_cases": [
+      {
+        "n_samples": 768,
+        "name": "pure_80hz_768",
+        "profiles": {
+          "app_legacy": {
+            "mdf_hz": 80.078125,
+            "mismatched_keys": [],
+            "n_windows": 2,
+            "reason": null,
+            "status": "available",
+            "window_samples": 512
+          },
+          "history_bin256": {
+            "mdf_hz": 80.078125,
+            "mismatched_keys": [],
+            "n_windows": 5,
+            "reason": null,
+            "status": "available",
+            "window_samples": 256
+          },
+          "welch_v04": {
+            "mdf_hz": 79.98651575807651,
+            "mismatched_keys": [],
+            "n_windows": 5,
+            "reason": null,
+            "status": "available",
+            "window_samples": 256
+          }
+        }
+      },
+      {
+        "n_samples": 1024,
+        "name": "mixed_60_120_170_1024",
+        "profiles": {
+          "app_legacy": {
+            "mdf_hz": 60.546875,
+            "mismatched_keys": [],
+            "n_windows": 3,
+            "reason": null,
+            "status": "available",
+            "window_samples": 512
+          },
+          "history_bin256": {
+            "mdf_hz": 60.546875,
+            "mismatched_keys": [],
+            "n_windows": 7,
+            "reason": null,
+            "status": "available",
+            "window_samples": 256
+          },
+          "welch_v04": {
+            "mdf_hz": 61.055715945502335,
+            "mismatched_keys": [],
+            "n_windows": 7,
+            "reason": null,
+            "status": "available",
+            "window_samples": 256
+          }
+        }
+      },
+      {
+        "n_samples": 384,
+        "name": "two_tone_80_160_384",
+        "profiles": {
+          "app_legacy": {
+            "mdf_hz": 80.078125,
+            "mismatched_keys": [],
+            "n_windows": 2,
+            "reason": null,
+            "status": "available",
+            "window_samples": 256
+          },
+          "history_bin256": {
+            "mdf_hz": 80.078125,
+            "mismatched_keys": [],
+            "n_windows": 2,
+            "reason": null,
+            "status": "available",
+            "window_samples": 256
+          },
+          "welch_v04": {
+            "mdf_hz": 80.36656562494545,
+            "mismatched_keys": [],
+            "n_windows": 2,
+            "reason": null,
+            "status": "available",
+            "window_samples": 256
+          }
+        }
+      },
+      {
+        "n_samples": 512,
+        "name": "chirp_40_to_200_512",
+        "profiles": {
+          "app_legacy": {
+            "mdf_hz": 122.0703125,
+            "mismatched_keys": [],
+            "n_windows": 1,
+            "reason": null,
+            "status": "available",
+            "window_samples": 512
+          },
+          "history_bin256": {
+            "mdf_hz": 121.09375,
+            "mismatched_keys": [],
+            "n_windows": 3,
+            "reason": null,
+            "status": "available",
+            "window_samples": 256
+          },
+          "welch_v04": {
+            "mdf_hz": 121.92023404031173,
+            "mismatched_keys": [],
+            "n_windows": 3,
+            "reason": null,
+            "status": "available",
+            "window_samples": 256
+          }
+        }
+      },
+      {
+        "n_samples": 255,
+        "name": "pure_80hz_255_short",
+        "profiles": {
+          "app_legacy": {
+            "mdf_hz": 78.125,
+            "mismatched_keys": [],
+            "n_windows": 2,
+            "reason": null,
+            "status": "available",
+            "window_samples": 128
+          },
+          "history_bin256": {
+            "mdf_hz": null,
+            "mismatched_keys": [],
+            "n_windows": 0,
+            "reason": "window_too_short",
+            "status": "unavailable",
+            "window_samples": 256
+          },
+          "welch_v04": {
+            "mdf_hz": null,
+            "mismatched_keys": [],
+            "n_windows": 0,
+            "reason": "window_too_short",
+            "status": "unavailable",
+            "window_samples": 256
+          }
+        }
+      },
+      {
+        "n_samples": 256,
+        "name": "zero_256",
+        "profiles": {
+          "app_legacy": {
+            "mdf_hz": null,
+            "mismatched_keys": [],
+            "n_windows": 1,
+            "reason": "zero_power",
+            "status": "unavailable",
+            "window_samples": 256
+          },
+          "history_bin256": {
+            "mdf_hz": null,
+            "mismatched_keys": [],
+            "n_windows": 1,
+            "reason": "zero_power",
+            "status": "unavailable",
+            "window_samples": 256
+          },
+          "welch_v04": {
+            "mdf_hz": null,
+            "mismatched_keys": [],
+            "n_windows": 1,
+            "reason": "zero_power",
+            "status": "unavailable",
+            "window_samples": 256
+          }
+        }
+      },
+      {
+        "n_samples": 256,
+        "name": "dc_256",
+        "profiles": {
+          "app_legacy": {
+            "mdf_hz": null,
+            "mismatched_keys": [],
+            "n_windows": 1,
+            "reason": "zero_power",
+            "status": "unavailable",
+            "window_samples": 256
+          },
+          "history_bin256": {
+            "mdf_hz": null,
+            "mismatched_keys": [],
+            "n_windows": 1,
+            "reason": "zero_power",
+            "status": "unavailable",
+            "window_samples": 256
+          },
+          "welch_v04": {
+            "mdf_hz": null,
+            "mismatched_keys": [],
+            "n_windows": 1,
+            "reason": "zero_power",
+            "status": "unavailable",
+            "window_samples": 256
+          }
+        }
+      },
+      {
+        "n_samples": 256,
+        "name": "tiny_80hz_256",
+        "profiles": {
+          "app_legacy": {
+            "mdf_hz": 80.078125,
+            "mismatched_keys": [],
+            "n_windows": 1,
+            "reason": null,
+            "status": "available",
+            "window_samples": 256
+          },
+          "history_bin256": {
+            "mdf_hz": 80.078125,
+            "mismatched_keys": [],
+            "n_windows": 1,
+            "reason": null,
+            "status": "available",
+            "window_samples": 256
+          },
+          "welch_v04": {
+            "mdf_hz": null,
+            "mismatched_keys": [],
+            "n_windows": 1,
+            "reason": "low_power",
+            "status": "unavailable",
+            "window_samples": 256
+          }
+        }
+      }
+    ],
+    "fixed_vector_mismatched_keys": 0,
+    "fixed_vector_values_compared": 528,
+    "history_bin256_reproduction": {
+      "max_abs_diff_mdf_hz": 5.000000001587068e-06,
+      "max_abs_diff_rms_uV": 4.999592363219563e-06,
+      "n_match_within_table_5dp_rounding": 3173,
+      "n_mismatches": 0,
+      "n_rows": 3173,
+      "ok": true,
+      "table_sha256_matches": true,
+      "tolerance_abs": 5.1e-06,
+      "welch_v04_vs_history_note": {
+        "max_abs_welch_v04_minus_history_mdf_hz": 1.4123354666261747,
+        "n_rows_welch_available": 3173,
+        "note": "history_bin256 and welch_v04 are different definitions and are not required to agree"
+      }
+    },
+    "not_interchangeable_examples": {
+      "255_samples": {
+        "app_legacy": "available",
+        "history_bin256": "unavailable",
+        "welch_v04": "unavailable"
+      },
+      "255_samples_reason": {
+        "app_legacy": null,
+        "history_bin256": "window_too_short",
+        "welch_v04": "window_too_short"
+      },
+      "pure_80hz_768_mdf_hz": {
+        "app_legacy": 80.078125,
+        "history_bin256": 80.078125,
+        "welch_v04": 79.98651575807651
+      },
+      "tiny_80hz_256_status": {
+        "app_legacy": "available",
+        "history_bin256": "available",
+        "welch_v04": "unavailable"
+      }
+    },
+    "ok": true,
+    "profile_catalog": [
+      "history_bin256",
+      "app_legacy",
+      "welch_v04"
+    ],
+    "welch_band_ratio_max_abs_sum_error": 0.0
+  },
+  "rom_statistics": {
+    "all_occluded": {
+      "achieved_rate": null,
+      "coverage": 0.0,
+      "reason": "no_judgable_reps"
+    },
+    "base_summary": {
+      "achieved": 9,
+      "achieved_rate": 0.8181818181818182,
+      "below_target": 2,
+      "conservation_ok": true,
+      "coverage": 0.9166666666666666,
+      "fractions": {
+        "achieved_rate": "9/11",
+        "coverage": "11/12"
+      },
+      "judgeable": 11,
+      "total_roundtrips": 12,
+      "unknown": 1
+    },
+    "duplicate_merge": {
+      "achieved": 9,
+      "duplicate_conflicts": 0,
+      "duplicates_merged": 1,
+      "total_roundtrips": 12
+    },
+    "empty": {
+      "achieved_rate": null,
+      "coverage": null,
+      "reason": "no_reps",
+      "total_roundtrips": 0
+    },
+    "evidence_class": "deterministic_synthetic_only",
+    "ok": true,
+    "preservation": "total = achieved + below_target + unknown; failed_attempt is not in denominator",
+    "synthetic_checks": {
+      "failed": 0,
+      "passed": 28,
+      "total": 28
+    },
+    "with_failed_attempts": {
+      "achieved_rate": 0.8181818181818182,
+      "coverage": 0.9166666666666666,
+      "failed_attempts": 2,
+      "judgeable": 11,
+      "total_roundtrips": 12
+    }
+  },
+  "time_axis": {
+    "checks": {
+      "envelope_times_preserved": true,
+      "envelope_values_preserved": true,
+      "mdf_value_preserved": true,
+      "mdf_window_progress_attached": true,
+      "phase_features_has_no_progress_or_template_input": true,
+      "processed_sample_reproduces_official_result": true,
+      "time_grid_is_physical_10ms": true,
+      "whole_session_features_has_no_progress_or_template_input": true
+    },
+    "inputs": {
+      "phase": {
+        "end_ms": 11200.0,
+        "phase_id": "a07-demo-phase-concentric-1",
+        "phase_type": "concentric",
+        "rep_id": "a07-demo-rep-1",
+        "session_id": "a07-demo-session-1",
+        "set_id": "a07-demo-set-1",
+        "start_ms": 10300.0,
+        "status": "pending"
+      },
+      "sample_input_rest_baseline": null,
+      "sample_is_synthetic": true,
+      "source_sample": "experiments/A07/samples/a12_phase_feature_sample.v1.json"
+    },
+    "observed": {
+      "envelope_first_last_ms": [
+        10325.0,
+        11175.0
+      ],
+      "envelope_samples": 86,
+      "mapping_digest": "b45701785aac51a4a498cc27131c0cb7ae52828a461af75c12317fb0d0e334e6",
+      "mapping_status": "available",
+      "mdf_hz": 79.98638797241695,
+      "phase_result_start_end_ms": [
+        10300.0,
+        11200.0
+      ],
+      "projected_progress_mdf_pct": [
+        0.0,
+        50.0
+      ],
+      "projection_n_projected": 86,
+      "projection_repetition_id": "a07-demo-rep-1",
+      "projection_status": "available",
+      "spectrum_window_start_ms": [
+        10300.0,
+        10556.0
+      ],
+      "welch_window_progress": [
+        {
+          "part_index": 0,
+          "progress_end_pct": 28.444444444444443,
+          "progress_start_pct": 0.0,
+          "status": "available",
+          "window_end_ms": 10812.0,
+          "window_index": 0,
+          "window_start_ms": 10300.0
+        },
+        {
+          "part_index": 0,
+          "progress_end_pct": 42.66666666666667,
+          "progress_start_pct": 14.222222222222221,
+          "status": "available",
+          "window_end_ms": 11068.0,
+          "window_index": 1,
+          "window_start_ms": 10556.0
+        }
+      ]
+    },
+    "ok": true
+  }
+}

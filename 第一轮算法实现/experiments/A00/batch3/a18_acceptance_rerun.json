@@ -1,0 +1,2832 @@
+{
+  "acceptance_version": "A18-B2-R1",
+  "available_scopes": [
+    "contracts",
+    "baseline",
+    "causal",
+    "integration",
+    "parity",
+    "support"
+  ],
+  "combining": "各 scope 独立核验；本轮只对已交付的 contracts/baseline 给出通过，其余 not_run",
+  "contract_version": "1.0.0",
+  "data_root": "/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估",
+  "defect_count": 0,
+  "defects": [],
+  "exit_code": 0,
+  "exit_code_semantics": {
+    "0": "所有已选 scope 无 fail/blocked（not_run 仍明确列出，不当作通过）",
+    "1": "至少一个 scope 有 fail 或 blocked",
+    "2": "用法错误或验收输入缺失"
+  },
+  "research_root": "/Users/huangleran/Desktop/lead_to_engineering/06_算法研究与复算",
+  "root": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+  "rule_version": "A18-RULES-B2-R1",
+  "schema_version": "a18.acceptance.result.v1",
+  "scope_status": {
+    "baseline": "pass",
+    "causal": "not_run",
+    "contracts": "pass",
+    "integration": "not_run",
+    "parity": "not_run",
+    "support": "not_run"
+  },
+  "scopes": {
+    "baseline": {
+      "checks": [
+        {
+          "actual": {
+            "auto_predictions": "484ed7ed344183de08b62cbf1b128fdb18c021ada08ebc9231990550c74f9e01",
+            "given_metrics": "e3066bc25eb16105b2400b3c7576d821e39fd0076a92b515c1193a30f55c62cb",
+            "given_predictions": "5e4e56f3f60960fba1dae2e4306774bca8c83d1a3af3afb1ee83510d9b19fd7c",
+            "historical_auto_table": "2d8eff9c84f12cdbcfeba19dc979942fa9199cfd60e77b0872b1b402b96b8796",
+            "references": "475199f88b20ed55954a2734634b15d571e8b67d90083b1b25ffd04ca4dd5958",
+            "sessions": "1e44a136e3b7df314f52f35ae6c00ae90edc5de83b5d1d76d76a7e8e1515c4c4"
+          },
+          "detail": "6 个只读输入文件的 sha256 与验收 golden 固定指纹一致（utf-8-sig 读取）",
+          "evidence": [
+            {
+              "path": "tests/fixtures/acceptance/expected/baseline_golden.v1.json",
+              "sha256": "d4f86ecd27ec31a7168d18e53c275a5ecf8c80045daa85689ba2ab536cbe484c"
+            },
+            {
+              "path": "experiments/A03/batch2/saved_prediction_audit.json",
+              "sha256": "b7d65fed0892df047d90125966d7c26695cbe1e08ff0017ebea445e172853da5"
+            },
+            {
+              "path": "experiments/A03/batch2/loso_splits_v1.json",
+              "sha256": "edcfd45a96d28544f09425f36283b8b951ed513e262bdc4c1b3917e2e80bd1a6"
+            },
+            {
+              "path": "experiments/A03/batch2/file_manifest.sha256",
+              "sha256": "83b8f22092e50f7a056cf405ec71f77c6d39779a6fcaf3a1421f15a52dca1e96"
+            }
+          ],
+          "expected": {
+            "auto_predictions": "484ed7ed344183de08b62cbf1b128fdb18c021ada08ebc9231990550c74f9e01",
+            "given_metrics": "e3066bc25eb16105b2400b3c7576d821e39fd0076a92b515c1193a30f55c62cb",
+            "given_predictions": "5e4e56f3f60960fba1dae2e4306774bca8c83d1a3af3afb1ee83510d9b19fd7c",
+            "historical_auto_table": "2d8eff9c84f12cdbcfeba19dc979942fa9199cfd60e77b0872b1b402b96b8796",
+            "references": "475199f88b20ed55954a2734634b15d571e8b67d90083b1b25ffd04ca4dd5958",
+            "sessions": "1e44a136e3b7df314f52f35ae6c00ae90edc5de83b5d1d76d76a7e8e1515c4c4"
+          },
+          "first_deviation": null,
+          "id": "BL-00",
+          "missing_upstream": null,
+          "owner": "A18",
+          "reason": null,
+          "requirement": "任务书 §5 输入版本/指纹；§2 本机数据定位",
+          "scope": "baseline",
+          "severity": "high",
+          "status": "pass",
+          "status_zh": "通过",
+          "title": "6 个只读输入文件 sha256 与固定 golden 指纹一致",
+          "tolerance": "sha256 逐位相等"
+        },
+        {
+          "actual": {
+            "duplicate_keys": 0,
+            "flagged": 57,
+            "pause_before_raw_end": 3173,
+            "pause_gt_start": 3173,
+            "positive_duration": 3173,
+            "rows": 3173,
+            "sessions": 100,
+            "sorted_within_session": true,
+            "subjects": 20
+          },
+          "detail": "参考事件表：3173 行、100 场、20 人、57 flag、无重复；终点= pause_start_ms（3173 行均早于 raw end）",
+          "evidence": [
+            {
+              "path": "tests/fixtures/acceptance/expected/baseline_golden.v1.json",
+              "sha256": "d4f86ecd27ec31a7168d18e53c275a5ecf8c80045daa85689ba2ab536cbe484c"
+            },
+            {
+              "path": "experiments/A03/batch2/saved_prediction_audit.json",
+              "sha256": "b7d65fed0892df047d90125966d7c26695cbe1e08ff0017ebea445e172853da5"
+            },
+            {
+              "path": "experiments/A03/batch2/loso_splits_v1.json",
+              "sha256": "edcfd45a96d28544f09425f36283b8b951ed513e262bdc4c1b3917e2e80bd1a6"
+            },
+            {
+              "path": "experiments/A03/batch2/file_manifest.sha256",
+              "sha256": "83b8f22092e50f7a056cf405ec71f77c6d39779a6fcaf3a1421f15a52dca1e96"
+            }
+          ],
+          "expected": {
+            "duplicate_keys": 0,
+            "flagged": 57,
+            "pause_before_raw_end": 3173,
+            "pause_gt_start": 3173,
+            "positive_duration": 3173,
+            "rows": 3173,
+            "sessions": 100,
+            "sorted_within_session": true,
+            "subjects": 20
+          },
+          "first_deviation": null,
+          "id": "BL-01",
+          "missing_upstream": null,
+          "owner": "A03",
+          "reason": null,
+          "requirement": "任务书 §2 本机数据定位 + §2.2",
+          "scope": "baseline",
+          "severity": "high",
+          "status": "pass",
+          "status_zh": "通过",
+          "title": "参考事件表 3173 行/100 场/20 人/57 flag/无重复；终点=pause_start_ms，不是 end_ms",
+          "tolerance": "计数离散；pause_gt_start 且 pause<raw end 各 3173"
+        },
+        {
+          "actual": {
+            "FLEX": 3092,
+            "三路": 3079,
+            "三路加FLEX拆分": 3139
+          },
+          "detail": "自动分段预测段数：三路 3079 / FLEX 3092 / 三路加FLEX拆分 3139",
+          "evidence": [
+            {
+              "path": "tests/fixtures/acceptance/expected/baseline_golden.v1.json",
+              "sha256": "d4f86ecd27ec31a7168d18e53c275a5ecf8c80045daa85689ba2ab536cbe484c"
+            },
+            {
+              "path": "experiments/A03/batch2/saved_prediction_audit.json",
+              "sha256": "b7d65fed0892df047d90125966d7c26695cbe1e08ff0017ebea445e172853da5"
+            },
+            {
+              "path": "experiments/A03/batch2/loso_splits_v1.json",
+              "sha256": "edcfd45a96d28544f09425f36283b8b951ed513e262bdc4c1b3917e2e80bd1a6"
+            },
+            {
+              "path": "experiments/A03/batch2/file_manifest.sha256",
+              "sha256": "83b8f22092e50f7a056cf405ec71f77c6d39779a6fcaf3a1421f15a52dca1e96"
+            }
+          ],
+          "expected": {
+            "FLEX": 3092,
+            "三路": 3079,
+            "三路加FLEX拆分": 3139
+          },
+          "first_deviation": null,
+          "id": "BL-02",
+          "missing_upstream": null,
+          "owner": "A03",
+          "reason": null,
+          "requirement": "任务书 §2.2 3173→3079→3139 不同分母；R/自动分段与分类对照.csv",
+          "scope": "baseline",
+          "severity": "high",
+          "status": "pass",
+          "status_zh": "通过",
+          "title": "自动分段预测段数：三路 3079 / FLEX 3092 / 三路加FLEX拆分 3139",
+          "tolerance": "计数离散"
+        },
+        {
+          "actual": {
+            "double_boundary_tp": 3106,
+            "joint_tp": 3052,
+            "n_pred": 3139,
+            "n_ref": 3173,
+            "start_matched": 3139,
+            "tail": 33
+          },
+          "detail": "三路加FLEX拆分 + BP：3173 参照、3139 预测、起点配对 3139、双边界成功 3106、tail 33、联合成功 3052",
+          "evidence": [
+            {
+              "path": "tests/fixtures/acceptance/expected/baseline_golden.v1.json",
+              "sha256": "d4f86ecd27ec31a7168d18e53c275a5ecf8c80045daa85689ba2ab536cbe484c"
+            },
+            {
+              "path": "experiments/A03/batch2/saved_prediction_audit.json",
+              "sha256": "b7d65fed0892df047d90125966d7c26695cbe1e08ff0017ebea445e172853da5"
+            },
+            {
+              "path": "experiments/A03/batch2/loso_splits_v1.json",
+              "sha256": "edcfd45a96d28544f09425f36283b8b951ed513e262bdc4c1b3917e2e80bd1a6"
+            },
+            {
+              "path": "experiments/A03/batch2/file_manifest.sha256",
+              "sha256": "83b8f22092e50f7a056cf405ec71f77c6d39779a6fcaf3a1421f15a52dca1e96"
+            }
+          ],
+          "expected": {
+            "double_boundary_tp": 3106,
+            "joint_tp": 3052,
+            "n_pred": 3139,
+            "n_ref": 3173,
+            "start_matched": 3139,
+            "tail": 33
+          },
+          "first_deviation": null,
+          "id": "BL-03",
+          "missing_upstream": null,
+          "owner": "A03",
+          "reason": null,
+          "requirement": "任务书 §2.2 双边界成功 3106、联合成功 3052",
+          "scope": "baseline",
+          "severity": "high",
+          "status": "pass",
+          "status_zh": "通过",
+          "title": "主目标 detector=三路加FLEX拆分, code=BP：3173、3139、起点配对 3139、双边界 3106、tail 33、联合 3052",
+          "tolerance": "计数离散"
+        },
+        {
+          "actual": {
+            "double_boundary": {
+              "denominator": 6312,
+              "numerator": 6212,
+              "value": 0.9841571609632446
+            },
+            "joint": {
+              "denominator": 6312,
+              "numerator": 6104,
+              "value": 0.9670468948035488
+            },
+            "start": {
+              "denominator": 6312,
+              "numerator": 6278,
+              "value": 0.9946134347275032
+            }
+          },
+          "detail": "F1 分母均为 n_ref+n_pred=3173+3139=6312；2*3139/6312、2*3106/6312、2*3052/6312",
+          "evidence": [
+            {
+              "path": "tests/fixtures/acceptance/expected/baseline_golden.v1.json",
+              "sha256": "d4f86ecd27ec31a7168d18e53c275a5ecf8c80045daa85689ba2ab536cbe484c"
+            },
+            {
+              "path": "experiments/A03/batch2/saved_prediction_audit.json",
+              "sha256": "b7d65fed0892df047d90125966d7c26695cbe1e08ff0017ebea445e172853da5"
+            },
+            {
+              "path": "experiments/A03/batch2/loso_splits_v1.json",
+              "sha256": "edcfd45a96d28544f09425f36283b8b951ed513e262bdc4c1b3917e2e80bd1a6"
+            },
+            {
+              "path": "experiments/A03/batch2/file_manifest.sha256",
+              "sha256": "83b8f22092e50f7a056cf405ec71f77c6d39779a6fcaf3a1421f15a52dca1e96"
+            }
+          ],
+          "expected": {
+            "double_boundary": {
+              "denominator": 6312,
+              "numerator": 6212,
+              "value": 0.9841571609632446
+            },
+            "joint": {
+              "denominator": 6312,
+              "numerator": 6104,
+              "value": 0.9670468948035488
+            },
+            "start": {
+              "denominator": 6312,
+              "numerator": 6278,
+              "value": 0.9946134347275032
+            }
+          },
+          "first_deviation": null,
+          "id": "BL-04",
+          "missing_upstream": null,
+          "owner": "A03",
+          "reason": null,
+          "requirement": "任务书 §2.2；F1 = 2TP/(Nref+Npred)",
+          "scope": "baseline",
+          "severity": "high",
+          "status": "pass",
+          "status_zh": "通过",
+          "title": "主目标 F1 精确分子/分母：start 6278/6312、double 6212/6312、joint 6104/6312",
+          "tolerance": "分子分母精确相等；value 绝对差 ≤1e-15"
+        },
+        {
+          "actual": {
+            "first": [],
+            "mismatches": 0,
+            "rows_compared": 9
+          },
+          "detail": "全部 9 个 detector×code 的预测次数/双边界成功/联合成功/边界对类错与 R/自动分段与分类对照.csv 一致",
+          "evidence": [
+            {
+              "path": "tests/fixtures/acceptance/expected/baseline_golden.v1.json",
+              "sha256": "d4f86ecd27ec31a7168d18e53c275a5ecf8c80045daa85689ba2ab536cbe484c"
+            },
+            {
+              "path": "experiments/A03/batch2/saved_prediction_audit.json",
+              "sha256": "b7d65fed0892df047d90125966d7c26695cbe1e08ff0017ebea445e172853da5"
+            },
+            {
+              "path": "experiments/A03/batch2/loso_splits_v1.json",
+              "sha256": "edcfd45a96d28544f09425f36283b8b951ed513e262bdc4c1b3917e2e80bd1a6"
+            },
+            {
+              "path": "experiments/A03/batch2/file_manifest.sha256",
+              "sha256": "83b8f22092e50f7a056cf405ec71f77c6d39779a6fcaf3a1421f15a52dca1e96"
+            }
+          ],
+          "expected": {
+            "first": [],
+            "mismatches": 0,
+            "rows_compared": 9
+          },
+          "first_deviation": null,
+          "id": "BL-05",
+          "missing_upstream": null,
+          "owner": "A03",
+          "reason": null,
+          "requirement": "任务书 §2.2 按组合输出差异及证据",
+          "scope": "baseline",
+          "severity": "high",
+          "status": "pass",
+          "status_zh": "通过",
+          "title": "全部 9 个 detector×code 与 R/自动分段与分类对照.csv 一致（预测数/双边界/联合/类错/F1 6dp）",
+          "tolerance": "计数离散相等；联合 F1 按 6 位小数报告值逐位相同（|差|≤5e-7）"
+        },
+        {
+          "actual": {
+            "checked": 9310,
+            "mismatches": 0,
+            "missing": 0
+          },
+          "detail": "9310 条保存 boundary_ok 与 A18 独立重配逐条一致；未用保存标志生成任何期望",
+          "evidence": [
+            {
+              "path": "tests/fixtures/acceptance/expected/baseline_golden.v1.json",
+              "sha256": "d4f86ecd27ec31a7168d18e53c275a5ecf8c80045daa85689ba2ab536cbe484c"
+            },
+            {
+              "path": "experiments/A03/batch2/saved_prediction_audit.json",
+              "sha256": "b7d65fed0892df047d90125966d7c26695cbe1e08ff0017ebea445e172853da5"
+            },
+            {
+              "path": "experiments/A03/batch2/loso_splits_v1.json",
+              "sha256": "edcfd45a96d28544f09425f36283b8b951ed513e262bdc4c1b3917e2e80bd1a6"
+            },
+            {
+              "path": "experiments/A03/batch2/file_manifest.sha256",
+              "sha256": "83b8f22092e50f7a056cf405ec71f77c6d39779a6fcaf3a1421f15a52dca1e96"
+            }
+          ],
+          "expected": {
+            "checked": 9310,
+            "mismatches": 0,
+            "missing": 0
+          },
+          "first_deviation": null,
+          "id": "BL-06",
+          "missing_upstream": null,
+          "owner": "A03",
+          "reason": null,
+          "requirement": "任务书 §2 自动分段逐次预测.csv：独立重新配对后再比较 boundary_ok",
+          "scope": "baseline",
+          "severity": "high",
+          "status": "pass",
+          "status_zh": "通过",
+          "title": "9310 条保存 boundary_ok 与 A18 独立重配逐条一致，无 missing",
+          "tolerance": "checked=9310, mismatches=0, missing=0"
+        },
+        {
+          "actual": {
+            "a03_mismatches": [],
+            "fold0_test_rows": [
+              2,
+              22,
+              42,
+              62,
+              82
+            ],
+            "fold_count": 20,
+            "test_count_each": 5
+          },
+          "detail": "sessions.csv 原行号（表头=1）按 subject 留一：20 折、每折 5 场，fold0 行号 [2,22,42,62,82]，与 A03 loso 文件逐折一致",
+          "evidence": [
+            {
+              "path": "tests/fixtures/acceptance/expected/baseline_golden.v1.json",
+              "sha256": "d4f86ecd27ec31a7168d18e53c275a5ecf8c80045daa85689ba2ab536cbe484c"
+            },
+            {
+              "path": "experiments/A03/batch2/saved_prediction_audit.json",
+              "sha256": "b7d65fed0892df047d90125966d7c26695cbe1e08ff0017ebea445e172853da5"
+            },
+            {
+              "path": "experiments/A03/batch2/loso_splits_v1.json",
+              "sha256": "edcfd45a96d28544f09425f36283b8b951ed513e262bdc4c1b3917e2e80bd1a6"
+            },
+            {
+              "path": "experiments/A03/batch2/file_manifest.sha256",
+              "sha256": "83b8f22092e50f7a056cf405ec71f77c6d39779a6fcaf3a1421f15a52dca1e96"
+            }
+          ],
+          "expected": {
+            "a03_mismatches": [],
+            "fold0_test_rows": [
+              2,
+              22,
+              42,
+              62,
+              82
+            ],
+            "fold_count": 20,
+            "test_count_each": 5
+          },
+          "first_deviation": null,
+          "id": "BL-07",
+          "missing_upstream": null,
+          "owner": "A03",
+          "reason": null,
+          "requirement": "任务书 §2 按人划分/原行序；§2.2 按折输出差异及证据",
+          "scope": "baseline",
+          "severity": "high",
+          "status": "pass",
+          "status_zh": "通过",
+          "title": "按 sessions.csv 原行号独立推导 LOSO：20 折×5 场，fold0 行号 [2,22,42,62,82]，与 A03 loso 文件逐折一致",
+          "tolerance": "离散"
+        },
+        {
+          "actual": {
+            "conservation_ok": true,
+            "folds": 20,
+            "joint_tp_delta_sum": 109,
+            "mismatches": 0
+          },
+          "detail": "按折输出 main(三路加FLEX拆分 BP) 与 三路 BP 的 n_ref/n_pred/双边界/联合 TP 及差值；20 折求和还原总体",
+          "evidence": [
+            {
+              "path": "tests/fixtures/acceptance/expected/baseline_golden.v1.json",
+              "sha256": "d4f86ecd27ec31a7168d18e53c275a5ecf8c80045daa85689ba2ab536cbe484c"
+            },
+            {
+              "path": "experiments/A03/batch2/saved_prediction_audit.json",
+              "sha256": "b7d65fed0892df047d90125966d7c26695cbe1e08ff0017ebea445e172853da5"
+            },
+            {
+              "path": "experiments/A03/batch2/loso_splits_v1.json",
+              "sha256": "edcfd45a96d28544f09425f36283b8b951ed513e262bdc4c1b3917e2e80bd1a6"
+            },
+            {
+              "path": "experiments/A03/batch2/file_manifest.sha256",
+              "sha256": "83b8f22092e50f7a056cf405ec71f77c6d39779a6fcaf3a1421f15a52dca1e96"
+            }
+          ],
+          "expected": {
+            "conservation_ok": true,
+            "folds": 20,
+            "joint_tp_delta_sum": 109,
+            "mismatches": 0
+          },
+          "first_deviation": null,
+          "id": "BL-08",
+          "missing_upstream": null,
+          "owner": "A03",
+          "reason": null,
+          "requirement": "任务书 §2.2 按折输出差异及证据",
+          "scope": "baseline",
+          "severity": "medium",
+          "status": "pass",
+          "status_zh": "通过",
+          "title": "按折输出 main(三路加FLEX拆分 BP) 与 三路 BP 的 n_ref/n_pred/双边界/联合/差值；20 折求和还原总体",
+          "tolerance": "逐折计数与 golden 相同（mismatches=0）；delta sum=109"
+        },
+        {
+          "actual": {
+            "first": [],
+            "mismatches": 0,
+            "modes_compared": 7
+          },
+          "detail": "给定段保存预测（随机森林逐次预测.csv，7 模态×3173）独立 confusion/accuracy/macro-F1，与 D/评估/七组模态指标.csv 一致",
+          "evidence": [
+            {
+              "path": "tests/fixtures/acceptance/expected/baseline_golden.v1.json",
+              "sha256": "d4f86ecd27ec31a7168d18e53c275a5ecf8c80045daa85689ba2ab536cbe484c"
+            },
+            {
+              "path": "experiments/A03/batch2/saved_prediction_audit.json",
+              "sha256": "b7d65fed0892df047d90125966d7c26695cbe1e08ff0017ebea445e172853da5"
+            },
+            {
+              "path": "experiments/A03/batch2/loso_splits_v1.json",
+              "sha256": "edcfd45a96d28544f09425f36283b8b951ed513e262bdc4c1b3917e2e80bd1a6"
+            },
+            {
+              "path": "experiments/A03/batch2/file_manifest.sha256",
+              "sha256": "83b8f22092e50f7a056cf405ec71f77c6d39779a6fcaf3a1421f15a52dca1e96"
+            }
+          ],
+          "expected": {
+            "first": [],
+            "mismatches": 0,
+            "modes_compared": 7
+          },
+          "first_deviation": null,
+          "id": "BL-09",
+          "missing_upstream": null,
+          "owner": "A03",
+          "reason": null,
+          "requirement": "任务书 §2.2 给定段口径；§5 证据等级：保存预测复核",
+          "scope": "baseline",
+          "severity": "medium",
+          "status": "pass",
+          "status_zh": "通过",
+          "title": "给定段保存预测（随机森林逐次预测.csv，7 模态×3173）独立 accuracy/macro-F1 与 D/评估/七组模态指标.csv 一致",
+          "tolerance": "|accuracy/macro-F1 绝对差| ≤5e-9（历史表 8 位小数舍入）"
+        },
+        {
+          "actual": {
+            "a03_boundary_agreement": {
+              "checked_predictions": 9310,
+              "first_mismatches": [],
+              "mismatches": 0,
+              "missing_in_recompute": 0
+            },
+            "a03_ok": true,
+            "auto_results_a03": 9,
+            "auto_results_expected": 9,
+            "given_mismatches": 0,
+            "mismatches": 0
+          },
+          "detail": "A03 已发布 saved_prediction_audit.json 的 9 组自动指标与 7 组给定段数值逐项与 A18 独立重算一致",
+          "evidence": [
+            {
+              "path": "tests/fixtures/acceptance/expected/baseline_golden.v1.json",
+              "sha256": "d4f86ecd27ec31a7168d18e53c275a5ecf8c80045daa85689ba2ab536cbe484c"
+            },
+            {
+              "path": "experiments/A03/batch2/saved_prediction_audit.json",
+              "sha256": "b7d65fed0892df047d90125966d7c26695cbe1e08ff0017ebea445e172853da5"
+            },
+            {
+              "path": "experiments/A03/batch2/loso_splits_v1.json",
+              "sha256": "edcfd45a96d28544f09425f36283b8b951ed513e262bdc4c1b3917e2e80bd1a6"
+            },
+            {
+              "path": "experiments/A03/batch2/file_manifest.sha256",
+              "sha256": "83b8f22092e50f7a056cf405ec71f77c6d39779a6fcaf3a1421f15a52dca1e96"
+            }
+          ],
+          "expected": {
+            "a03_boundary_agreement": {
+              "checked_predictions": 9310,
+              "first_mismatches": [],
+              "mismatches": 0,
+              "missing_in_recompute": 0
+            },
+            "a03_ok": true,
+            "auto_results_a03": 9,
+            "auto_results_expected": 9,
+            "given_mismatches": 0,
+            "mismatches": 0
+          },
+          "first_deviation": null,
+          "id": "BL-10",
+          "missing_upstream": null,
+          "owner": "A03",
+          "reason": null,
+          "requirement": "任务书 §1 独立核对 A03；不能仅汇总保存标志",
+          "scope": "baseline",
+          "severity": "medium",
+          "status": "pass",
+          "status_zh": "通过",
+          "title": "A03 已发布 audit 的 9 组自动指标与 7 模态数值逐项与 A18 独立重算一致（仅对照，不作期望来源）",
+          "tolerance": "9×6 计数 + 9×3 F1 + 7×2 指标，mismatch=0"
+        },
+        {
+          "actual": {
+            "bad": [],
+            "entries": 50,
+            "mismatches": 0
+          },
+          "detail": "A03 交付文件 manifest 50 条 sha256 全部一致（只读校验，未改 A03 任何文件）",
+          "evidence": [
+            {
+              "path": "tests/fixtures/acceptance/expected/baseline_golden.v1.json",
+              "sha256": "d4f86ecd27ec31a7168d18e53c275a5ecf8c80045daa85689ba2ab536cbe484c"
+            },
+            {
+              "path": "experiments/A03/batch2/saved_prediction_audit.json",
+              "sha256": "b7d65fed0892df047d90125966d7c26695cbe1e08ff0017ebea445e172853da5"
+            },
+            {
+              "path": "experiments/A03/batch2/loso_splits_v1.json",
+              "sha256": "edcfd45a96d28544f09425f36283b8b951ed513e262bdc4c1b3917e2e80bd1a6"
+            },
+            {
+              "path": "experiments/A03/batch2/file_manifest.sha256",
+              "sha256": "83b8f22092e50f7a056cf405ec71f77c6d39779a6fcaf3a1421f15a52dca1e96"
+            }
+          ],
+          "expected": {
+            "bad": [],
+            "entries": 50,
+            "mismatches": 0
+          },
+          "first_deviation": null,
+          "id": "BL-11",
+          "missing_upstream": null,
+          "owner": "A03",
+          "reason": null,
+          "requirement": "任务书 §1 先核对已有改动/范围；§5 文件指纹",
+          "scope": "baseline",
+          "severity": "low",
+          "status": "pass",
+          "status_zh": "通过",
+          "title": "A03 交付 manifest 50 条 sha256 全部一致（只读 provenance 校验）",
+          "tolerance": "entries=50, mismatches=0"
+        }
+      ],
+      "defects": [],
+      "missing_upstream": [],
+      "owner": "A03；A18 独立核验",
+      "scope": "baseline",
+      "status": "pass",
+      "status_zh": "通过",
+      "summary": {
+        "blocked": 0,
+        "fail": 0,
+        "not_applicable": 0,
+        "not_run": 0,
+        "pass": 12,
+        "total": 12
+      },
+      "title": "A03 保存预测独立重算：3173→3079→3139、3106、3052 与按折差异"
+    },
+    "causal": {
+      "checks": [
+        {
+          "actual": null,
+          "detail": "T1 未来样本篡改不变性：as_of 后样本任意改动，已发 T1 消息/主计数/提示逐字段不变",
+          "evidence": [],
+          "expected": {
+            "future_tail_changed": true,
+            "main_count": "exactly_equal",
+            "messages_before_as_of": "exactly_equal",
+            "prompt_log": "unchanged"
+          },
+          "first_deviation": null,
+          "id": "CS-01",
+          "missing_upstream": [
+            "A08 活动状态机",
+            "A09 统一计次",
+            "A16 参考与反馈"
+          ],
+          "owner": "A08/A09/A16",
+          "reason": "A08 push_samples / A09 主计数 / A16 提示仲裁本批未交付；不能以离线 A03 保存预测冒充因果",
+          "requirement": "任务书 §3.1 篡改未来样本；§4 T1 只看已到达样本",
+          "scope": "causal",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "T1 未来样本篡改不变性：as_of 后样本任意改动，已发 T1 消息/主计数/提示逐字段不变",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "打乱预测输入中的目录信息与标签：同上输入、无身份泄漏、预测逐项不变",
+          "evidence": [],
+          "expected": {
+            "forbidden_keys": [],
+            "prediction_input_digest": "unchanged",
+            "predictions": "exactly_equal",
+            "subject_exercise_path_leak": false
+          },
+          "first_deviation": null,
+          "id": "CS-02",
+          "missing_upstream": [
+            "A08 多路径活动检测与因果状态机（push_samples/flush）",
+            "A09 连做拆分与统一计次",
+            "A16 个人参考与反馈仲裁"
+          ],
+          "owner": "A08/A10/A11/A16",
+          "reason": "A08/A10/A11/A16 未交付；A03 的 InferenceView 隔离只有离线清单层证据，不覆盖因果推理",
+          "requirement": "任务书 §3.1 打乱目录信息与标签；§5 防泄漏",
+          "scope": "causal",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "打乱预测输入中的目录信息与标签：同上输入、无身份泄漏、预测逐项不变",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "交换设备接入顺序：同一事件 ID、次数、已发消息不变",
+          "evidence": [],
+          "expected": {
+            "main_count": "equal",
+            "messages": "permutation_equivalent",
+            "new_independent_evidence": false
+          },
+          "first_deviation": null,
+          "id": "CS-03",
+          "missing_upstream": [
+            "A08 多路径活动检测与因果状态机（push_samples/flush）",
+            "A09 连做拆分与统一计次",
+            "A16 个人参考与反馈仲裁"
+          ],
+          "owner": "A00/A08/A09",
+          "reason": "A08/A09 与多设备组合尚未交付",
+          "requirement": "任务书 §3.1 交换设备顺序；§2.5 跨组合回归",
+          "scope": "causal",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "交换设备接入顺序：同一事件 ID、次数、已发消息不变",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "复制同源数据流：同一原生来源只算一份证据，不重复加权/计次",
+          "evidence": [],
+          "expected": {
+            "event_id_duplicates": 0,
+            "grouped_evidence_per_native_source": 1,
+            "main_count": "unchanged"
+          },
+          "first_deviation": null,
+          "id": "CS-04",
+          "missing_upstream": [
+            "A08 多路径活动检测与因果状态机（push_samples/flush）",
+            "A09 连做拆分与统一计次",
+            "A16 个人参考与反馈仲裁"
+          ],
+          "owner": "A09/A15",
+          "reason": "A09 统一计次 / A15 双侧配对未交付",
+          "requirement": "任务书 §3.1 复制数据流；§4 一个来源多转发副本只算一份",
+          "scope": "causal",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "复制同源数据流：同一原生来源只算一份证据，不重复加权/计次",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "短动作、顶端停顿、快速连做：候选不删（<20°、<800 ms、半程）；合并段 T2 冻结、T3 拆分重算",
+          "evidence": [],
+          "expected": {
+            "after_T3": "both_subrepetitions_recomputed",
+            "duration_below_800ms": "candidate_kept",
+            "half_range": "candidate_kept",
+            "rapid_consecutive_T2": "pending_not_counted",
+            "top_pause": "no_extra_rep",
+            "uparm_below_20deg": "candidate_kept"
+          },
+          "first_deviation": null,
+          "id": "CS-05",
+          "missing_upstream": [
+            "A08 多路径活动检测与因果状态机（push_samples/flush）",
+            "A09 连做拆分与统一计次",
+            "A16 个人参考与反馈仲裁"
+          ],
+          "owner": "A08/A09/A11",
+          "reason": "A08/A09/A11 未交付",
+          "requirement": "任务书 §3.2；§4 上臂不足20°/时长不足800ms/半程均保留候选",
+          "scope": "causal",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "短动作、顶端停顿、快速连做：候选不删（<20°、<800 ms、半程）；合并段 T2 冻结、T3 拆分重算",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "末端缺包、迟到补传、修订重复：不跨缺口闭合正常箱，不改写历史 T1 提示，重包不推进",
+          "evidence": [],
+          "expected": {
+            "cross_gap_fill": false,
+            "duplicate_revision": "idempotent",
+            "end_gap_box": "not_closed_normal",
+            "late_revision": "new_revision_no_history_rewrite"
+          },
+          "first_deviation": null,
+          "id": "CS-06",
+          "missing_upstream": [
+            "A08 多路径活动检测与因果状态机（push_samples/flush）",
+            "A09 连做拆分与统一计次",
+            "A16 个人参考与反馈仲裁"
+          ],
+          "owner": "A08/A09/A02",
+          "reason": "A08 状态机 / A09 修订 / A02 水位未接入 A18 全链",
+          "requirement": "任务书 §3.2/§2 分箱水位；§4 T4 可修订复盘不改历史",
+          "scope": "causal",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "末端缺包、迟到补传、修订重复：不跨缺口闭合正常箱，不改写历史 T1 提示，重包不推进",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "磁场异常/遮挡：受影响模态 unavailable+pending 原因，不补零，不删次；独立指标保留",
+          "evidence": [],
+          "expected": {
+            "affected_modality_status": "unavailable_or_pending",
+            "count_deleted": false,
+            "independent_metrics_kept": true,
+            "reason_present": true,
+            "zero_fill": false
+          },
+          "first_deviation": null,
+          "id": "CS-07",
+          "missing_upstream": [
+            "A08 多路径活动检测与因果状态机（push_samples/flush）",
+            "A09 连做拆分与统一计次",
+            "A16 个人参考与反馈仲裁"
+          ],
+          "owner": "A05/A06/A13",
+          "reason": "A05/A06/A13 未交付",
+          "requirement": "任务书 §3.2；§4 缺测给 null 与原因、09 污染只暂停肌电解释",
+          "scope": "causal",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "磁场异常/遮挡：受影响模态 unavailable+pending 原因，不补零，不删次；独立指标保留",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "反馈冻结与参考泄漏：疑似合并时冻结单次提示/参考更新；参考只用 as-of 可见证据",
+          "evidence": [],
+          "expected": {
+            "future_evidence_read": false,
+            "historical_prompt_append_only": true,
+            "reference_snapshot_as_of": "only_visible_evidence",
+            "suspected_merge": "freeze_prompt_and_reference_updates"
+          },
+          "first_deviation": null,
+          "id": "CS-08",
+          "missing_upstream": [
+            "A08 多路径活动检测与因果状态机（push_samples/flush）",
+            "A09 连做拆分与统一计次",
+            "A16 个人参考与反馈仲裁"
+          ],
+          "owner": "A16/A09",
+          "reason": "A16 参考与反馈仲裁、A09 拆分未交付",
+          "requirement": "任务书 §3.2 反馈冻结及参考泄漏；§4 T3 确认前 pending",
+          "scope": "causal",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "反馈冻结与参考泄漏：疑似合并时冻结单次提示/参考更新；参考只用 as-of 可见证据",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "逐样本重放/孤立时间戳/flush：可靠网格才按 N×周期推进；无连续性证据须等后续样本或可信覆盖结束；flush 不补样",
+          "evidence": [],
+          "expected": {
+            "compare_alignment": "same_known_coverage_then_report_arrival_delay",
+            "isolated_timestamp_without_continuity": "wait_or_cover_end",
+            "plain_flush": "does_not_fabricate_samples",
+            "reliable_grid_coverage": "N_times_period"
+          },
+          "first_deviation": null,
+          "id": "CS-09",
+          "missing_upstream": [
+            "A08 多路径活动检测与因果状态机（push_samples/flush）",
+            "A09 连做拆分与统一计次",
+            "A16 个人参考与反馈仲裁"
+          ],
+          "owner": "A08/A02",
+          "reason": "A08 逐样本状态机未交付；本批只独立验证了契约算术 CT-06/07/08",
+          "requirement": "任务书 §2 分箱水位：逐样本重放、孤立时间戳、flush",
+          "scope": "causal",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "逐样本重放/孤立时间戳/flush：可靠网格才按 N×周期推进；无连续性证据须等后续样本或可信覆盖结束；flush 不补样",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "有状态入口：重复消息、切换场次、断流重置、乱序到达",
+          "evidence": [],
+          "expected": {
+            "disconnect_reset": "reestablish_watermark",
+            "duplicate_message": "no_duplicate_count",
+            "out_of_order": "buffer_or_gap; no_cross_gap_normal_box",
+            "session_switch": "no_watermark_leak"
+          },
+          "first_deviation": null,
+          "id": "CS-10",
+          "missing_upstream": [
+            "A08 多路径活动检测与因果状态机（push_samples/flush）",
+            "A09 连做拆分与统一计次",
+            "A16 个人参考与反馈仲裁"
+          ],
+          "owner": "A08/A09/A16",
+          "reason": "有状态算法入口 A08/A09/A16 未交付",
+          "requirement": "任务书 §3 对有状态入口要求",
+          "scope": "causal",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "有状态入口：重复消息、切换场次、断流重置、乱序到达",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "100 ms 分箱/路径水位/available_at_ms/A09 确认：全程按同时间语义，箱闭合不能替代拆分确认",
+          "evidence": [],
+          "expected": {
+            "A09_confirmation": "not_replaced_by_box_closure",
+            "available_at_ms": "recorded_separately",
+            "box_close": "watermark>=e and complete",
+            "new_clock_or_continuity": "new_epoch",
+            "watermark": "min(required_channel_coverage_right_ms)"
+          },
+          "first_deviation": null,
+          "id": "CS-11",
+          "missing_upstream": [
+            "A08 多路径活动检测与因果状态机（push_samples/flush）",
+            "A09 连做拆分与统一计次",
+            "A16 个人参考与反馈仲裁"
+          ],
+          "owner": "A08/A09/A17",
+          "reason": "A08 路径水位、A09 拆分确认与 A17 加载校验未交付；契约算术已由 CT-06/07/08 独立验证",
+          "requirement": "任务书 §2 分箱水位与可见时间；§4 T3",
+          "scope": "causal",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "100 ms 分箱/路径水位/available_at_ms/A09 确认：全程按同时间语义，箱闭合不能替代拆分确认",
+          "tolerance": null
+        }
+      ],
+      "defects": [],
+      "missing_upstream": [
+        "A08 多路径活动检测与因果状态机（push_samples/flush）",
+        "A08 活动状态机",
+        "A09 统一计次",
+        "A09 连做拆分与统一计次",
+        "A16 个人参考与反馈仲裁",
+        "A16 参考与反馈"
+      ],
+      "owner": "A08/A09/A16；A18 独立验收",
+      "scope": "causal",
+      "status": "not_run",
+      "status_zh": "未运行",
+      "summary": {
+        "blocked": 0,
+        "fail": 0,
+        "not_applicable": 0,
+        "not_run": 11,
+        "pass": 0,
+        "total": 11
+      },
+      "title": "因果流水线、泄漏防护与 T1–T4 时间语义（A08/A09/A16 等）"
+    },
+    "contracts": {
+      "checks": [
+        {
+          "actual": {
+            "all_unique": true,
+            "contract_version": "1.0.0",
+            "oneof_branches": 30,
+            "record_type_count": 30,
+            "schema_id": "urn:smartmuscle:contract:v1:record",
+            "types_match_a01_record_types": true
+          },
+          "detail": "v1 Contract 身份与 30 个 record_type 分支",
+          "evidence": [
+            {
+              "path": "contracts/v1/schema/contract.schema.json",
+              "sha256": "7b1a0193db840fbb661ebdd15c849718cf2275054509f1c03fc8acb943b4d9cc"
+            }
+          ],
+          "expected": {
+            "all_unique": true,
+            "contract_version": "1.0.0",
+            "oneof_branches": 30,
+            "record_type_count": 30,
+            "schema_id": "urn:smartmuscle:contract:v1:record",
+            "types_match_a01_record_types": true
+          },
+          "first_deviation": null,
+          "id": "CT-01",
+          "missing_upstream": null,
+          "owner": "A01",
+          "reason": null,
+          "requirement": "任务书 §4 + contracts/v1/INTERFACES.md + docs/integration/freeze.md",
+          "scope": "contracts",
+          "severity": "high",
+          "status": "pass",
+          "status_zh": "通过",
+          "title": "冻结契约身份：contract 1.0.0、30 个 oneOf record_type 分支",
+          "tolerance": "离散相等"
+        },
+        {
+          "actual": {
+            "a01_manifest_entries": 64,
+            "a01_manifest_mismatches": 0,
+            "freeze_entries": 12,
+            "freeze_id_present": true,
+            "freeze_mismatches": 0
+          },
+          "detail": "冻结登记 12 条 + A01 manifest 64 条逐个 sha256 核对",
+          "evidence": [
+            {
+              "path": "docs/integration/freeze.md",
+              "sha256": "6ff92d2df22d0e773d33144124d64d1e6acd4c6e689edbabb9d1f02f64a270cf"
+            },
+            {
+              "path": "experiments/A01/file_manifest.sha256",
+              "sha256": "b90150285e5007a487e5b4c3409dedf7b3953c2aff264c6bb2c85d731b0e5702"
+            }
+          ],
+          "expected": {
+            "a01_manifest_entries": 64,
+            "a01_manifest_mismatches": 0,
+            "freeze_entries": 12,
+            "freeze_id_present": true,
+            "freeze_mismatches": 0
+          },
+          "first_deviation": null,
+          "id": "CT-02",
+          "missing_upstream": null,
+          "owner": "A01/A00",
+          "reason": null,
+          "requirement": "任务书 §3.4 配置与模型来源；docs/integration/freeze.md §2",
+          "scope": "contracts",
+          "severity": "high",
+          "status": "pass",
+          "status_zh": "通过",
+          "title": "冻结摘要与 A01 manifest 完整性（12 + 64 条 sha256）",
+          "tolerance": "sha256 逐位相等"
+        },
+        {
+          "actual": {
+            "a01_invalid_records": 0,
+            "jsonschema_error_records": 0,
+            "record_types_covered": 30,
+            "records": 58,
+            "types_missing": []
+          },
+          "detail": "58 条 valid 样例通过原始 Draft 2020-12 Schema；A01 validate_record 同判；30/30 类型有样例",
+          "evidence": [
+            {
+              "path": "tests/fixtures/contracts/valid/all_valid.json",
+              "sha256": "b2330da4497d2092e7c009eaaa960fd83ebc0680f7e139f984064d688898211c"
+            }
+          ],
+          "expected": {
+            "a01_invalid_records": 0,
+            "jsonschema_error_records": 0,
+            "record_types_covered": 30,
+            "records": 58,
+            "types_missing": []
+          },
+          "first_deviation": null,
+          "id": "CT-03",
+          "missing_upstream": null,
+          "owner": "A01",
+          "reason": null,
+          "requirement": "任务书 §4 JSON Schema；tests/fixtures/contracts/valid/all_valid.json",
+          "scope": "contracts",
+          "severity": "high",
+          "status": "pass",
+          "status_zh": "通过",
+          "title": "58 条 valid 记录通过原始 JSON Schema，30/30 类型有样例；A01 validator 同判",
+          "tolerance": "离散：错误数必须 0"
+        },
+        {
+          "actual": {
+            "a01_code_matches": 11,
+            "a01_rejected": 11,
+            "by_detector": {
+              "json_schema": 2,
+              "semantic": 8,
+              "strict_json": 1
+            },
+            "cases": 11,
+            "details": [
+              {
+                "a01_codes": [
+                  "INVALID_INTERVAL"
+                ],
+                "a01_valid": false,
+                "detail": "end_ms 3100.0 < start_ms 3300.0",
+                "detected_by": "semantic",
+                "detected_code": "INVALID_INTERVAL",
+                "expected_code": "INVALID_INTERVAL",
+                "file": "negative_duration.json",
+                "mode": "single",
+                "semantic_codes": [
+                  "INVALID_INTERVAL"
+                ],
+                "strict_json_ok": true
+              },
+              {
+                "a01_codes": [
+                  "SCHEMA_MAXIMUM"
+                ],
+                "a01_valid": false,
+                "detail": "1.2 is greater than the maximum of 1",
+                "detected_by": "json_schema",
+                "detected_code": "SCHEMA_MAXIMUM",
+                "expected_code": "SCHEMA_MAXIMUM",
+                "file": "quality_out_of_range.json",
+                "mode": "single",
+                "strict_json_ok": true
+              },
+              {
+                "detail": "non-finite JSON token: NaN",
+                "detected_by": "strict_json",
+                "detected_code": "NON_FINITE_NUMBER",
+                "expected_code": "NON_FINITE_NUMBER",
+                "file": "nonfinite_number.json",
+                "mode": "single",
+                "strict_json_ok": false
+              },
+              {
+                "a01_codes": [
+                  "SCHEMA_ENUM"
+                ],
+                "a01_valid": false,
+                "detail": "'banana' is not one of ['1', '%', 'ms', 's', 'Hz', 'uV', 'mV', 'm/s^2', 'rad/s', 'uT', 'ADC', 'deg', 'deg/s', 'mm', 'cm', 'm', 'm/s', 'N', 'N*m', 'kg', 'px', 'frame', 'count', 'rep', 'dB', 'bpm', 'step']",
+                "detected_by": "json_schema",
+                "detected_code": "SCHEMA_ENUM",
+                "expected_code": "SCHEMA_ENUM",
+                "file": "illegal_unit.json",
+                "mode": "single",
+                "strict_json_ok": true
+              },
+              {
+                "a01_codes": [
+                  "MISSING_REASON"
+                ],
+                "a01_valid": false,
+                "detail": "metric value is null without a reason",
+                "detected_by": "semantic",
+                "detected_code": "MISSING_REASON",
+                "expected_code": "MISSING_REASON",
+                "file": "missing_reason.json",
+                "mode": "single",
+                "semantic_codes": [
+                  "MISSING_REASON",
+                  "REFERENCE_NOT_FOUND"
+                ],
+                "strict_json_ok": true
+              },
+              {
+                "a01_codes": [
+                  "LINEAGE_CYCLE"
+                ],
+                "a01_valid": false,
+                "detail": "candidate lineage cycle: cycle-cand-a -> cycle-cand-b",
+                "detected_by": "semantic",
+                "detected_code": "LINEAGE_CYCLE",
+                "expected_code": "LINEAGE_CYCLE",
+                "file": "reference_cycle.json",
+                "mode": "append_base",
+                "semantic_codes": [
+                  "LINEAGE_CYCLE"
+                ],
+                "strict_json_ok": true
+              },
+              {
+                "a01_codes": [
+                  "CROSS_CLOCK_STITCH"
+                ],
+                "a01_valid": false,
+                "detail": "slice clock clock-emg-2 != stream clock clock-emg-1",
+                "detected_by": "semantic",
+                "detected_code": "CROSS_CLOCK_STITCH",
+                "expected_code": "CROSS_CLOCK_STITCH",
+                "file": "cross_clock_stitch.json",
+                "mode": "append_base",
+                "semantic_codes": [
+                  "CROSS_CLOCK_STITCH"
+                ],
+                "strict_json_ok": true
+              },
+              {
+                "a01_codes": [
+                  "REFERENCE_NOT_FOUND"
+                ],
+                "a01_valid": false,
+                "detail": "scope.rep_id='rep-does-not-exist' not found",
+                "detected_by": "semantic",
+                "detected_code": "REFERENCE_NOT_FOUND",
+                "expected_code": "REFERENCE_NOT_FOUND",
+                "file": "missing_reference.json",
+                "mode": "append_base",
+                "semantic_codes": [
+                  "REFERENCE_NOT_FOUND"
+                ],
+                "strict_json_ok": true
+              },
+              {
+                "a01_codes": [
+                  "WATERMARK_VALUE_MISMATCH"
+                ],
+                "a01_valid": false,
+                "detail": "watermark 501.0 != min 500.0",
+                "detected_by": "semantic",
+                "detected_code": "WATERMARK_VALUE_MISMATCH",
+                "expected_code": "WATERMARK_VALUE_MISMATCH",
+                "file": "watermark_not_min.json",
+                "mode": "append_base",
+                "semantic_codes": [
+                  "WATERMARK_VALUE_MISMATCH"
+                ],
+                "strict_json_ok": true
+              },
+              {
+                "a01_codes": [
+                  "COVERAGE_RIGHT_MISMATCH"
+                ],
+                "a01_valid": false,
+                "detail": "claimed 500.0 != independent 498.0",
+                "detected_by": "semantic",
+                "detected_code": "COVERAGE_RIGHT_MISMATCH",
+                "expected_code": "COVERAGE_RIGHT_MISMATCH",
+                "file": "coverage_wrong_right.json",
+                "mode": "append_base",
+                "semantic_codes": [
+                  "COVERAGE_RIGHT_MISMATCH"
+                ],
+                "strict_json_ok": true
+              },
+              {
+                "a01_codes": [
+                  "BINDING_INTERVAL_OVERLAP"
+                ],
+                "a01_valid": false,
+                "detail": "device dev-emg-1: binding bind-emg-overlap starts before bind-emg-1 ends",
+                "detected_by": "semantic",
+                "detected_code": "BINDING_INTERVAL_OVERLAP",
+                "expected_code": "BINDING_INTERVAL_OVERLAP",
+                "file": "binding_overlap.json",
+                "mode": "append_base",
+                "semantic_codes": [
+                  "BINDING_INTERVAL_OVERLAP"
+                ],
+                "strict_json_ok": true
+              }
+            ],
+            "oracle_code_matches": 11,
+            "oracle_rejected": 11
+          },
+          "detail": "11 个无效例：2 raw schema + 1 严格 JSON + 8 独立语义规则；A01 同判且 code 相同",
+          "evidence": [
+            {
+              "path": "tests/fixtures/contracts/invalid/index.json",
+              "sha256": "fa3dcb0e528e2b934530c90767df8011e9904921c8ba0a566d9abc34928cb13a"
+            }
+          ],
+          "expected": {
+            "a01_code_matches": 11,
+            "a01_rejected": 11,
+            "by_detector": {
+              "json_schema": 2,
+              "semantic": 8,
+              "strict_json": 1
+            },
+            "cases": 11,
+            "oracle_code_matches": 11,
+            "oracle_rejected": 11
+          },
+          "first_deviation": null,
+          "id": "CT-04",
+          "missing_upstream": null,
+          "owner": "A01",
+          "reason": null,
+          "requirement": "任务书 §3.4 冻结契约/无效例；tests/fixtures/contracts/invalid/index.json",
+          "scope": "contracts",
+          "severity": "high",
+          "status": "pass",
+          "status_zh": "通过",
+          "title": "11 个无效例全部被独立 oracle 拒绝且 code 一致（2 schema + 1 strict JSON + 8 语义）；A01 同判",
+          "tolerance": "11/11；code 离散相等"
+        },
+        {
+          "actual": {
+            "a01_valid": true,
+            "early_available_rejected": true,
+            "envelopes": 2,
+            "jsonschema_error_records": 0,
+            "missing_envelope_version_rejected": true
+          },
+          "detail": "runtime envelope v1.0.0：2 条合法；缺 envelope_version / available<event 均拒绝",
+          "evidence": [
+            {
+              "path": "tests/fixtures/contracts/valid_envelopes.json",
+              "sha256": "b779a8e8cb6d146e12409baf48a18e17b2649f618d854579e19d2673f6d1b241"
+            },
+            {
+              "path": "contracts/v1/schema/runtime_envelope.schema.json",
+              "sha256": "57e818e344553e067045013fac1ad97b8a0b52ee50a62b9c3b4a09a3fb780166"
+            }
+          ],
+          "expected": {
+            "a01_valid": true,
+            "early_available_rejected": true,
+            "envelopes": 2,
+            "jsonschema_error_records": 0,
+            "missing_envelope_version_rejected": true
+          },
+          "first_deviation": null,
+          "id": "CT-05",
+          "missing_upstream": null,
+          "owner": "A01/A00",
+          "reason": null,
+          "requirement": "任务书 §4 runtime envelope / A00 freeze.md §3",
+          "scope": "contracts",
+          "severity": "high",
+          "status": "pass",
+          "status_zh": "通过",
+          "title": "runtime envelope v1.0.0：2 条合法、缺 envelope_version 拒绝、available_at_ms<event_time_ms 拒绝",
+          "tolerance": "离散"
+        },
+        {
+          "actual": {
+            "a01_mismatches": 0,
+            "cases": 4,
+            "details": [
+              {
+                "a01_abs_error_ms": 0.0,
+                "a01_right_ms": 500.0,
+                "abs_error_ms": 0.0,
+                "expected_last_sample_ms": 498.0,
+                "expected_right_ms": 500.0,
+                "id": "COV-01-EMG-250",
+                "independent_right_ms": 500.0,
+                "last_sample_ms": 498.0
+              },
+              {
+                "a01_abs_error_ms": 0.0,
+                "a01_right_ms": 2.0,
+                "abs_error_ms": 0.0,
+                "expected_last_sample_ms": 0.0,
+                "expected_right_ms": 2.0,
+                "id": "COV-02-BIGINT-1sample",
+                "independent_right_ms": 2.0,
+                "last_sample_ms": 0.0
+              },
+              {
+                "a01_abs_error_ms": 0.0,
+                "a01_right_ms": 770.52,
+                "abs_error_ms": 0.0,
+                "expected_last_sample_ms": 768.518,
+                "expected_right_ms": 770.52,
+                "id": "COV-03-RATE-1p001-OFFSET",
+                "independent_right_ms": 770.52,
+                "last_sample_ms": 768.518
+              },
+              {
+                "a01_abs_error_ms": 0.0,
+                "a01_right_ms": 1000.0,
+                "abs_error_ms": 0.0,
+                "expected_last_sample_ms": 966.6666666666666,
+                "expected_right_ms": 1000.0,
+                "id": "COV-04-VIDEO-30Hz",
+                "independent_right_ms": 1000.0,
+                "last_sample_ms": 966.6666666666666
+              }
+            ],
+            "independent_mismatches": 0,
+            "max_abs_error_ms": 0.0
+          },
+          "detail": "coverage right = map_time(grid + N 周期)；与末样本时间 (N-1) 明确不同；A01 helper 同意",
+          "evidence": [
+            {
+              "path": "tests/fixtures/acceptance/expected/coverage_cases.v1.json",
+              "sha256": "5698669f42fed51bd9511c6201955328e92614c4186bfb2b6dc632d87f5c79e6"
+            }
+          ],
+          "expected": {
+            "a01_mismatches": 0,
+            "cases": 4,
+            "independent_mismatches": 0
+          },
+          "first_deviation": null,
+          "id": "CT-06",
+          "missing_upstream": null,
+          "owner": "A02/A01",
+          "reason": null,
+          "requirement": "任务书 §2 分箱水位与可见时间",
+          "scope": "contracts",
+          "severity": "high",
+          "status": "pass",
+          "status_zh": "通过",
+          "title": "覆盖右界 = map_time(grid + N 周期)，不是末样本时间；含 BigInt µs 与 rate 非 1 的独立精确算术",
+          "tolerance": "1e-9 ms（独立），1e-6 ms（A01 浮点 helper）"
+        },
+        {
+          "actual": {
+            "a01_mismatches": 0,
+            "cases": 6,
+            "details": [
+              {
+                "a01": true,
+                "expected": true,
+                "id": "BOX-01-exact-end",
+                "independent": true
+              },
+              {
+                "a01": false,
+                "expected": false,
+                "id": "BOX-02-below-by-1ms",
+                "independent": false
+              },
+              {
+                "a01": false,
+                "expected": false,
+                "id": "BOX-03-components-incomplete",
+                "independent": false
+              },
+              {
+                "a01": false,
+                "expected": false,
+                "id": "BOX-04-not-yet-visible",
+                "independent": false
+              },
+              {
+                "a01": true,
+                "expected": true,
+                "id": "BOX-05-visible-at",
+                "independent": true
+              },
+              {
+                "a01": true,
+                "expected": true,
+                "id": "BOX-06-watermark-above-end",
+                "independent": true
+              }
+            ],
+            "independent_mismatches": 0
+          },
+          "detail": "水位≥e 且 components_complete；证据未 available 时 as_of 不可见；等号是闭合侧",
+          "evidence": [
+            {
+              "path": "tests/fixtures/acceptance/expected/box_closure_cases.v1.json",
+              "sha256": "0f7fd42975dfaa5a71c9efea9b6396269f383950c636ccd68e2dd2d7513d0abd"
+            }
+          ],
+          "expected": {
+            "a01_mismatches": 0,
+            "cases": 6,
+            "independent_mismatches": 0
+          },
+          "first_deviation": null,
+          "id": "CT-07",
+          "missing_upstream": null,
+          "owner": "A01/A08",
+          "reason": null,
+          "requirement": "任务书 §2 分箱水位与可见时间",
+          "scope": "contracts",
+          "severity": "high",
+          "status": "pass",
+          "status_zh": "通过",
+          "title": "100 ms 箱闭合谓词：水位≥e、所需样本完整、available 在 as_of 可见",
+          "tolerance": "布尔离散"
+        },
+        {
+          "actual": {
+            "session_isolation": true,
+            "step_mismatches": 0,
+            "steps": [
+              {
+                "accepted": true,
+                "effective_watermark_ms": 500.0,
+                "label": "initial",
+                "state_changed": true,
+                "status": "initial"
+              },
+              {
+                "accepted": true,
+                "effective_watermark_ms": 500.0,
+                "label": "duplicate",
+                "state_changed": false,
+                "status": "duplicate"
+              },
+              {
+                "accepted": true,
+                "effective_watermark_ms": 500.0,
+                "label": "unchanged",
+                "state_changed": false,
+                "status": "unchanged"
+              },
+              {
+                "accepted": false,
+                "effective_watermark_ms": 500.0,
+                "label": "rewound",
+                "state_changed": false,
+                "status": "rewound"
+              },
+              {
+                "accepted": true,
+                "effective_watermark_ms": 600.0,
+                "label": "advance",
+                "state_changed": true,
+                "status": "advance"
+              },
+              {
+                "accepted": false,
+                "effective_watermark_ms": 600.0,
+                "label": "stale_visibility",
+                "state_changed": false,
+                "status": "stale_visibility"
+              },
+              {
+                "accepted": true,
+                "effective_watermark_ms": 400.0,
+                "label": "new_segment",
+                "state_changed": true,
+                "status": "new_segment"
+              },
+              {
+                "accepted": false,
+                "effective_watermark_ms": 400.0,
+                "label": "stale_segment",
+                "state_changed": false,
+                "status": "stale_segment"
+              },
+              {
+                "accepted": true,
+                "effective_watermark_ms": 600.0,
+                "label": "other_session",
+                "state_changed": true,
+                "status": "initial"
+              }
+            ],
+            "steps_compared": 9
+          },
+          "detail": "同连续段 duplicate/unchanged 不推进；rewound 拒绝；新连续段可降；旧签名 replay 拒绝；跨 session 隔离",
+          "evidence": [
+            {
+              "path": "tests/fixtures/acceptance/expected/watermark_ledger_sequence.v1.json",
+              "sha256": "caac7cf35be4ddb5c47c0cda3293e701785739fc3eed09a60c48df9a758caf90"
+            }
+          ],
+          "expected": {
+            "session_isolation": true,
+            "step_mismatches": 0,
+            "steps_compared": 9
+          },
+          "first_deviation": null,
+          "id": "CT-08",
+          "missing_upstream": null,
+          "owner": "A01/A08",
+          "reason": null,
+          "requirement": "任务书 §2 分箱水位与可见时间；§3 有状态入口",
+          "scope": "contracts",
+          "severity": "high",
+          "status": "pass",
+          "status_zh": "通过",
+          "title": "watermark ledger：duplicate/unchanged 不推进，rewound 拒绝，新连续段可降，旧签名 replay 拒绝，跨 session 隔离",
+          "tolerance": "状态/布尔/水位离散相等"
+        },
+        {
+          "actual": {
+            "contract_version": "1.0.0",
+            "history_discrete_rule": "first_discrete_bin_at_or_above_half_cumulative_power",
+            "interchangeable": false,
+            "profile_matches": {
+              "app_legacy": true,
+              "history_bin256": true,
+              "welch_v04": true
+            },
+            "profile_names": [
+              "app_legacy",
+              "history_bin256",
+              "welch_v04"
+            ],
+            "profile_rules_differ": true,
+            "welch_has_linear_interpolation_rule": true
+          },
+          "detail": "三套 MDF 不可互换：history_bin256(20–210) / app_legacy(500Hz 上限 225) / welch_v04(线性插值)",
+          "evidence": [
+            {
+              "path": "contracts/v1/mdf_profiles.json",
+              "sha256": "9299ade24c20f0b9581e20611191fe190412fd565b679a02de8c1c27342f7d71"
+            }
+          ],
+          "expected": {
+            "contract_version": "1.0.0",
+            "history_discrete_rule": "first_discrete_bin_at_or_above_half_cumulative_power",
+            "interchangeable": false,
+            "profile_matches": {
+              "app_legacy": true,
+              "history_bin256": true,
+              "welch_v04": true
+            },
+            "profile_names": [
+              "app_legacy",
+              "history_bin256",
+              "welch_v04"
+            ],
+            "profile_rules_differ": true,
+            "welch_has_linear_interpolation_rule": true
+          },
+          "first_deviation": null,
+          "id": "CT-09",
+          "missing_upstream": null,
+          "owner": "A01/A07",
+          "reason": null,
+          "requirement": "任务书 §2 MDF 口径与模型兼容性；contracts/v1/mdf_profiles.json",
+          "scope": "contracts",
+          "severity": "high",
+          "status": "pass",
+          "status_zh": "通过",
+          "title": "三套 MDF profile 不可互换：history_bin256 / app_legacy / welch_v04 字段与频带",
+          "tolerance": "离散字段相等"
+        },
+        {
+          "actual": {
+            "manifest_feature_scope": "whole_session",
+            "manifest_mdf_profile": "welch_v04",
+            "match_compatible": true,
+            "mismatch_codes": {
+              "feature_version": [
+                "MODEL_FIELD_MISMATCH"
+              ],
+              "profile": [
+                "MODEL_FIELD_MISMATCH"
+              ],
+              "scope": [
+                "MODEL_FIELD_MISMATCH"
+              ]
+            },
+            "mismatch_feature_version_compatible": false,
+            "mismatch_profile_compatible": false,
+            "mismatch_scope_compatible": false,
+            "missing_compatibility_fields": [],
+            "missing_profile_compatible": false
+          },
+          "detail": "模型清单必须带全 profile/scope/branch/rate/window/overlap/band/algver；不匹配即拒绝该路径，不取最新",
+          "evidence": [
+            {
+              "path": "tests/fixtures/contracts/valid/00_base_bundle.json",
+              "sha256": "3570dbb3dbe0c0c4cf156de11ec50b1d3b8ca37c50ea7db70ca6912e69786869"
+            },
+            {
+              "path": "contracts/v1/mdf_profiles.json",
+              "sha256": "9299ade24c20f0b9581e20611191fe190412fd565b679a02de8c1c27342f7d71"
+            }
+          ],
+          "expected": {
+            "manifest_feature_scope": "whole_session",
+            "manifest_mdf_profile": "welch_v04",
+            "match_compatible": true,
+            "mismatch_feature_version_compatible": false,
+            "mismatch_profile_compatible": false,
+            "mismatch_scope_compatible": false,
+            "missing_compatibility_fields": [],
+            "missing_profile_compatible": false
+          },
+          "first_deviation": null,
+          "id": "CT-10",
+          "missing_upstream": null,
+          "owner": "A01/A17",
+          "reason": null,
+          "requirement": "任务书 §2 MDF 口径与模型兼容性；A01 check_model_compatibility",
+          "scope": "contracts",
+          "severity": "high",
+          "status": "pass",
+          "status_zh": "通过",
+          "title": "MDF 兼容性门：profile/scope/feature_version 不符或缺失即拒绝该路径，不取最新；清单含全兼容字段",
+          "tolerance": "离散"
+        }
+      ],
+      "defects": [],
+      "missing_upstream": [],
+      "owner": "A01/A00；A18 独立核验",
+      "scope": "contracts",
+      "status": "pass",
+      "status_zh": "通过",
+      "summary": {
+        "blocked": 0,
+        "fail": 0,
+        "not_applicable": 0,
+        "not_run": 0,
+        "pass": 10,
+        "total": 10
+      },
+      "title": "冻结 contract v1：schema/样例/无效例/覆盖与水位/MDF 兼容"
+    },
+    "integration": {
+      "checks": [
+        {
+          "actual": null,
+          "detail": "固定输入单因素消融：10 原规则 vs 新增保护（每次只动一个因素）",
+          "evidence": [],
+          "expected": {
+            "fixed_input": true,
+            "new_scenes_without_ground_truth": "synthetic_property_check_only",
+            "report": [
+              "coverage",
+              "rejection_rate",
+              "sample_source"
+            ],
+            "single_factor_only": true
+          },
+          "first_deviation": null,
+          "id": "IN-01",
+          "missing_upstream": [
+            "A04 佩戴校准与柔性形变",
+            "A05 肌电质量与接触伪迹",
+            "A06 IMU 姿态与重力轨迹",
+            "A07 分阶段肌电频谱",
+            "A08 活动检测状态机",
+            "A09 统一计次",
+            "A10 五动作分类与备用",
+            "A11 换向点与四阶段分相",
+            "A12 启动时差与对齐",
+            "A13 视觉运动学",
+            "A14 速度损失与力矩",
+            "A15 同侧协同与双侧配对",
+            "A16 参考与反馈",
+            "A17 App 独立适配"
+          ],
+          "owner": "A08/A09/A16",
+          "reason": "A08/A09/A16 未交付",
+          "requirement": "任务书 §2.3；§3.4",
+          "scope": "integration",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "固定输入单因素消融：10 原规则 vs 新增保护（每次只动一个因素）",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "09 肌电保护 vs 联合：单独计分并报告覆盖率、拒判率、样本来源",
+          "evidence": [],
+          "expected": {
+            "arms": "09_emg_protection vs joint",
+            "equal_frozen_split": true,
+            "report": [
+              "coverage",
+              "rejection_rate",
+              "sample_source",
+              "by_subject",
+              "by_exercise"
+            ]
+          },
+          "first_deviation": null,
+          "id": "IN-02",
+          "missing_upstream": [
+            "A04 佩戴校准与柔性形变",
+            "A05 肌电质量与接触伪迹",
+            "A06 IMU 姿态与重力轨迹",
+            "A07 分阶段肌电频谱",
+            "A08 活动检测状态机",
+            "A09 统一计次",
+            "A10 五动作分类与备用",
+            "A11 换向点与四阶段分相",
+            "A12 启动时差与对齐",
+            "A13 视觉运动学",
+            "A14 速度损失与力矩",
+            "A15 同侧协同与双侧配对",
+            "A16 参考与反馈",
+            "A17 App 独立适配"
+          ],
+          "owner": "A08/A09/A16",
+          "reason": "A09/A16 与 A08 的多路径候选用例未交付",
+          "requirement": "任务书 §2.3 09 肌电与联合",
+          "scope": "integration",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "09 肌电保护 vs 联合：单独计分并报告覆盖率、拒判率、样本来源",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "04 B vs BP：固定输入只换复判/类别来源，报告分母差异",
+          "evidence": [],
+          "expected": {
+            "arms": [
+              "B",
+              "BP"
+            ],
+            "input_frozen": true,
+            "report": [
+              "n_ref",
+              "n_pred",
+              "double_boundary_tp",
+              "joint_tp",
+              "per_fold_delta"
+            ]
+          },
+          "first_deviation": null,
+          "id": "IN-03",
+          "missing_upstream": [
+            "A04 佩戴校准与柔性形变",
+            "A05 肌电质量与接触伪迹",
+            "A06 IMU 姿态与重力轨迹",
+            "A07 分阶段肌电频谱",
+            "A08 活动检测状态机",
+            "A09 统一计次",
+            "A10 五动作分类与备用",
+            "A11 换向点与四阶段分相",
+            "A12 启动时差与对齐",
+            "A13 视觉运动学",
+            "A14 速度损失与力矩",
+            "A15 同侧协同与双侧配对",
+            "A16 参考与反馈",
+            "A17 App 独立适配"
+          ],
+          "owner": "A10/A11/A04",
+          "reason": "A04/A10/A11 未交付",
+          "requirement": "任务书 §2.3 04 B/BP；§2.2 类别联合",
+          "scope": "integration",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "04 B vs BP：固定输入只换复判/类别来源，报告分母差异",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "11 纯主轴 vs 联合：固定输入对照四阶段边界/阶段误差",
+          "evidence": [],
+          "expected": {
+            "arms": [
+              "pure_axis",
+              "joint"
+            ],
+            "input_frozen": true,
+            "report": [
+              "phase_boundary_error_ms",
+              "coverage",
+              "rejection_rate"
+            ]
+          },
+          "first_deviation": null,
+          "id": "IN-04",
+          "missing_upstream": [
+            "A04 佩戴校准与柔性形变",
+            "A05 肌电质量与接触伪迹",
+            "A06 IMU 姿态与重力轨迹",
+            "A07 分阶段肌电频谱",
+            "A08 活动检测状态机",
+            "A09 统一计次",
+            "A10 五动作分类与备用",
+            "A11 换向点与四阶段分相",
+            "A12 启动时差与对齐",
+            "A13 视觉运动学",
+            "A14 速度损失与力矩",
+            "A15 同侧协同与双侧配对",
+            "A16 参考与反馈",
+            "A17 App 独立适配"
+          ],
+          "owner": "A11",
+          "reason": "A11 未交付",
+          "requirement": "任务书 §2.3 11 纯主轴与联合",
+          "scope": "integration",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "11 纯主轴 vs 联合：固定输入对照四阶段边界/阶段误差",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "02 复判：固定输入比较初判与复判的混淆/差异",
+          "evidence": [],
+          "expected": {
+            "arms": [
+              "initial",
+              "review"
+            ],
+            "report": [
+              "confusion_matrix",
+              "macro_f1",
+              "delta"
+            ],
+            "same_fold_split": true
+          },
+          "first_deviation": null,
+          "id": "IN-05",
+          "missing_upstream": [
+            "A04 佩戴校准与柔性形变",
+            "A05 肌电质量与接触伪迹",
+            "A06 IMU 姿态与重力轨迹",
+            "A07 分阶段肌电频谱",
+            "A08 活动检测状态机",
+            "A09 统一计次",
+            "A10 五动作分类与备用",
+            "A11 换向点与四阶段分相",
+            "A12 启动时差与对齐",
+            "A13 视觉运动学",
+            "A14 速度损失与力矩",
+            "A15 同侧协同与双侧配对",
+            "A16 参考与反馈",
+            "A17 App 独立适配"
+          ],
+          "owner": "A06/A10",
+          "reason": "A06/A10 未交付",
+          "requirement": "任务书 §2.3 02 复判",
+          "scope": "integration",
+          "severity": "medium",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "02 复判：固定输入比较初判与复判的混淆/差异",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "12 备用：固定输入比较主路径与无 IMU 备用路径，不得重复计次",
+          "evidence": [],
+          "expected": {
+            "arms": [
+              "main",
+              "backup"
+            ],
+            "dedupe_source": true,
+            "report": [
+              "coverage",
+              "rejection_rate",
+              "delta"
+            ]
+          },
+          "first_deviation": null,
+          "id": "IN-06",
+          "missing_upstream": [
+            "A04 佩戴校准与柔性形变",
+            "A05 肌电质量与接触伪迹",
+            "A06 IMU 姿态与重力轨迹",
+            "A07 分阶段肌电频谱",
+            "A08 活动检测状态机",
+            "A09 统一计次",
+            "A10 五动作分类与备用",
+            "A11 换向点与四阶段分相",
+            "A12 启动时差与对齐",
+            "A13 视觉运动学",
+            "A14 速度损失与力矩",
+            "A15 同侧协同与双侧配对",
+            "A16 参考与反馈",
+            "A17 App 独立适配"
+          ],
+          "owner": "A12/A10",
+          "reason": "A12/A10 未交付",
+          "requirement": "任务书 §2.3 12 备用",
+          "scope": "integration",
+          "severity": "medium",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "12 备用：固定输入比较主路径与无 IMU 备用路径，不得重复计次",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "场景 A 单臂环+固定标定侧拍：单因素消融/真值缺口只做合成性质检查",
+          "evidence": [],
+          "expected": {
+            "new_scene_without_truth": "synthetic_property_check_only",
+            "report": [
+              "coverage",
+              "rejection_rate",
+              "sample_source"
+            ],
+            "scene": "A"
+          },
+          "first_deviation": null,
+          "id": "IN-07",
+          "missing_upstream": [
+            "A04 佩戴校准与柔性形变",
+            "A05 肌电质量与接触伪迹",
+            "A06 IMU 姿态与重力轨迹",
+            "A07 分阶段肌电频谱",
+            "A08 活动检测状态机",
+            "A09 统一计次",
+            "A10 五动作分类与备用",
+            "A11 换向点与四阶段分相",
+            "A12 启动时差与对齐",
+            "A13 视觉运动学",
+            "A14 速度损失与力矩",
+            "A15 同侧协同与双侧配对",
+            "A16 参考与反馈",
+            "A17 App 独立适配"
+          ],
+          "owner": "A00 主控与集成",
+          "reason": "场景 A 所需 A04–A16 模块未交付",
+          "requirement": "任务书 §2.3 场景 A；§6 10.1",
+          "scope": "integration",
+          "severity": "medium",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "场景 A 单臂环+固定标定侧拍：单因素消融/真值缺口只做合成性质检查",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "场景 B 三同步节点/双侧相机：多设备与 15/18 配对、支撑衔接",
+          "evidence": [],
+          "expected": {
+            "camera": "bilateral",
+            "devices": 3,
+            "pairing": "tolerance_one_to_one",
+            "scene": "B",
+            "support_linked": true
+          },
+          "first_deviation": null,
+          "id": "IN-08",
+          "missing_upstream": [
+            "A04 佩戴校准与柔性形变",
+            "A05 肌电质量与接触伪迹",
+            "A06 IMU 姿态与重力轨迹",
+            "A07 分阶段肌电频谱",
+            "A08 活动检测状态机",
+            "A09 统一计次",
+            "A10 五动作分类与备用",
+            "A11 换向点与四阶段分相",
+            "A12 启动时差与对齐",
+            "A13 视觉运动学",
+            "A14 速度损失与力矩",
+            "A15 同侧协同与双侧配对",
+            "A16 参考与反馈",
+            "A17 App 独立适配"
+          ],
+          "owner": "A00/A15/A19",
+          "reason": "多节点/双侧/相机与 A19 尚未交付（A19 只在第 8 批）",
+          "requirement": "任务书 §2.3 场景 B；§6 10.2",
+          "scope": "integration",
+          "severity": "medium",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "场景 B 三同步节点/双侧相机：多设备与 15/18 配对、支撑衔接",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "跨组合回归：无关设备/接入顺序不变、同侧→双侧、组间换位、断连重连、时钟回退、迟到补传",
+          "evidence": [],
+          "expected": {
+            "clock_rollback": "new_epoch",
+            "duplicate_source": "no_double_count",
+            "late_arrival": "revision_no_history_rewrite",
+            "missing": "pending_unavailable_not_skipped",
+            "unrelated_device_or_order": "original_results_unchanged"
+          },
+          "first_deviation": null,
+          "id": "IN-09",
+          "missing_upstream": [
+            "A04 佩戴校准与柔性形变",
+            "A05 肌电质量与接触伪迹",
+            "A06 IMU 姿态与重力轨迹",
+            "A07 分阶段肌电频谱",
+            "A08 活动检测状态机",
+            "A09 统一计次",
+            "A10 五动作分类与备用",
+            "A11 换向点与四阶段分相",
+            "A12 启动时差与对齐",
+            "A13 视觉运动学",
+            "A14 速度损失与力矩",
+            "A15 同侧协同与双侧配对",
+            "A16 参考与反馈",
+            "A17 App 独立适配"
+          ],
+          "owner": "A00/A08/A09/A15",
+          "reason": "A04–A17 未交付；当前只有 A00 替身控制面测试",
+          "requirement": "任务书 §2.3/§6 10.5；§3.3",
+          "scope": "integration",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "跨组合回归：无关设备/接入顺序不变、同侧→双侧、组间换位、断连重连、时钟回退、迟到补传",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "配置/模型来源、跨批回接、MDF 数值（A07）与同输入逐项比对",
+          "evidence": [],
+          "expected": {
+            "history_vs_deploy_never_mixed": true,
+            "mdf_profile_scope_version_recorded": true,
+            "model_manifest_fields_match": true,
+            "same_input_feature_parity": true
+          },
+          "first_deviation": null,
+          "id": "IN-10",
+          "missing_upstream": [
+            "A04 佩戴校准与柔性形变",
+            "A05 肌电质量与接触伪迹",
+            "A06 IMU 姿态与重力轨迹",
+            "A07 分阶段肌电频谱",
+            "A08 活动检测状态机",
+            "A09 统一计次",
+            "A10 五动作分类与备用",
+            "A11 换向点与四阶段分相",
+            "A12 启动时差与对齐",
+            "A13 视觉运动学",
+            "A14 速度损失与力矩",
+            "A15 同侧协同与双侧配对",
+            "A16 参考与反馈",
+            "A17 App 独立适配"
+          ],
+          "owner": "A07/A10/A17/A00",
+          "reason": "A07 频谱、A10 模型、A17 bundle 未交付；本批只验证静态 MDF 契约（CT-09/10）",
+          "requirement": "任务书 §3.4；§2 MDF 口径",
+          "scope": "integration",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "配置/模型来源、跨批回接、MDF 数值（A07）与同输入逐项比对",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "T1/T2/T3/T4 时间尺度隔离与历史提示只追加：T1 只发已到达；T2 初判；T3 拆分确认；T4 组后重算不改历史",
+          "evidence": [],
+          "expected": {
+            "T1_only_arrived": true,
+            "T2_provisional_within_300_500ms": true,
+            "T3_after_subsequent_evidence": true,
+            "T4_recompute_no_history_rewrite": true
+          },
+          "first_deviation": null,
+          "id": "IN-11",
+          "missing_upstream": [
+            "A04 佩戴校准与柔性形变",
+            "A05 肌电质量与接触伪迹",
+            "A06 IMU 姿态与重力轨迹",
+            "A07 分阶段肌电频谱",
+            "A08 活动检测状态机",
+            "A09 统一计次",
+            "A10 五动作分类与备用",
+            "A11 换向点与四阶段分相",
+            "A12 启动时差与对齐",
+            "A13 视觉运动学",
+            "A14 速度损失与力矩",
+            "A15 同侧协同与双侧配对",
+            "A16 参考与反馈",
+            "A17 App 独立适配"
+          ],
+          "owner": "A00/A08/A09/A16",
+          "reason": "A00 控制面已冻结但 T1–T4 真实算法未接入；不能以控制面替身测试当集成通过",
+          "requirement": "任务书 §4 时间尺度、§6 8.2",
+          "scope": "integration",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "T1/T2/T3/T4 时间尺度隔离与历史提示只追加：T1 只发已到达；T2 初判；T3 拆分确认；T4 组后重算不改历史",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "每场 sort(rng.choice(3600,240,replace=False))，单折也按原序重建整张表，不能跳过留出场次的 RNG 消耗",
+          "evidence": [],
+          "expected": {
+            "held_out_signal_or_label_in_training": false,
+            "index_shape": [
+              100,
+              240
+            ],
+            "per_fold_rebuild_uses_full_table": true,
+            "per_session_samples": 240,
+            "row_order": "sessions.csv original 100 rows",
+            "seed": 20261130,
+            "sessions": 100
+          },
+          "first_deviation": null,
+          "id": "IN-12",
+          "missing_upstream": [
+            "A08 多路径活动检测与因果状态机"
+          ],
+          "owner": "A08",
+          "reason": "A08 未交付；全局抽样行序对照待 A08 真实入口/索引产物",
+          "requirement": "A18 任务书 §2 对照 A08 全局抽样行序；A08 任务书 §3.4",
+          "scope": "integration",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "A08 全局抽样行序：sessions.csv 原 100 行顺序、seed=20261130、每场 240 样本、100×240 索引；单折复用整表不跳 RNG",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "第 11 个 FLEX 点不影响特征；部署先裁至有效非负范围；短窗/缺样/零 RMS 显式处理",
+          "evidence": [],
+          "expected": {
+            "acc_points": 20,
+            "acc_slice": "m[(t-100)//10:(t+100)//10, :3]",
+            "center_formula_ms": "a + 20*i + 100",
+            "flex_points": 10,
+            "flex_slice": "f[(t-100)//20:(t+100)//20]",
+            "incomplete_or_gap": "affected_feature_disabled",
+            "nearest_point_resampling": false,
+            "negative_index_wrap": false,
+            "right_endpoint_included": false
+          },
+          "first_deviation": null,
+          "id": "IN-13",
+          "missing_upstream": [
+            "A05 肌电质量与接触伪迹"
+          ],
+          "owner": "A05",
+          "reason": "A05 未交付；A18 只能把切片规则作为期望，不能以 A03 给定段结果代替",
+          "requirement": "A18 任务书 §2 对照 A05 峰窗切片；A05 任务书 §3.4",
+          "scope": "integration",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "A05 峰窗切片：t=a+20i+100 ms；acc 20 点/FLEX 10 点，两端整除、右端不含；负索引不回绕；缺样跨缺口禁用",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "不要改成最近点或包含右端；跨缺口/不完整时按 A11 规则 pending/unavailable",
+          "evidence": [],
+          "expected": {
+            "flex_last_index": "b//20",
+            "flex_smooth_independent": true,
+            "imu_grid_start": "ceil(a/10)",
+            "imu_grid_stop": "ceil(b/10) exclusive",
+            "main_axis": "mean(late)-mean(early)",
+            "phase_early_window": [
+              0.1,
+              0.3
+            ],
+            "phase_late_window": [
+              0.7,
+              0.9
+            ],
+            "right_overshoot": "clamp",
+            "signed_projection_smooth_points": 7
+          },
+          "first_deviation": null,
+          "id": "IN-14",
+          "missing_upstream": [
+            "A11 换向点与四阶段分相"
+          ],
+          "owner": "A11",
+          "reason": "A11 未交付；右端夹紧的真实边界样例待 A11 传输入口后测",
+          "requirement": "A18 任务书 §2 对照 A11 右端夹紧；A11 任务书 §3.1",
+          "scope": "integration",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "A11 右端夹紧：IMU 网格 ceil(a/10) 到 ceil(b/10) 前；FLEX 末索引 b//20 线性插值、右侧超界夹紧；相位窗/平滑按给定口径",
+          "tolerance": null
+        }
+      ],
+      "defects": [],
+      "missing_upstream": [
+        "A04 佩戴校准与柔性形变",
+        "A05 肌电质量与接触伪迹",
+        "A06 IMU 姿态与重力轨迹",
+        "A07 分阶段肌电频谱",
+        "A08 多路径活动检测与因果状态机",
+        "A08 活动检测状态机",
+        "A09 统一计次",
+        "A10 五动作分类与备用",
+        "A11 换向点与四阶段分相",
+        "A12 启动时差与对齐",
+        "A13 视觉运动学",
+        "A14 速度损失与力矩",
+        "A15 同侧协同与双侧配对",
+        "A16 参考与反馈",
+        "A17 App 独立适配"
+      ],
+      "owner": "A00/A04–A17；A18 独立验收",
+      "scope": "integration",
+      "status": "not_run",
+      "status_zh": "未运行",
+      "summary": {
+        "blocked": 0,
+        "fail": 0,
+        "not_applicable": 0,
+        "not_run": 14,
+        "pass": 0,
+        "total": 14
+      },
+      "title": "场景 A/B 单因素消融与跨模块集成（A04–A17）"
+    },
+    "parity": {
+      "checks": [
+        {
+          "actual": null,
+          "detail": "A17 export_model → models/bundles/ 后 Node loadModel 与 Python 清单/摘要/版本一致",
+          "evidence": [],
+          "expected": {
+            "features_and_units": "equal",
+            "manifest_digest": "equal",
+            "model_version": "equal"
+          },
+          "first_deviation": null,
+          "id": "PA-01",
+          "missing_upstream": [
+            "A17 模型导出与 App 独立适配（models/bundles/、deployment/tests/*.test.mjs）"
+          ],
+          "owner": "A17",
+          "reason": "A17 JS 适配与 models/bundles 未交付",
+          "requirement": "任务书 §1 第七批接 A17；§4 A17 入口 export_model/loadModel",
+          "scope": "parity",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "A17 export_model → models/bundles/ 后 Node loadModel 与 Python 清单/摘要/版本一致",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "Node processBlock 分步推理与 Python 参考逐项同输入比对（不预设误差方向/固定偏移）",
+          "evidence": [],
+          "expected": {
+            "feature_scope": "whole_session",
+            "prediction_and_probability": "itemwise_equal_within_tolerance",
+            "same_input": true,
+            "threshold_source": "same_frozen_config"
+          },
+          "first_deviation": null,
+          "id": "PA-02",
+          "missing_upstream": [
+            "A17 模型导出与 App 独立适配（models/bundles/、deployment/tests/*.test.mjs）"
+          ],
+          "owner": "A17/A10",
+          "reason": "A17 未交付；无冻结模型/权重",
+          "requirement": "任务书 §2.2 同输入逐项比对；A17 processBlock",
+          "scope": "parity",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "Node processBlock 分步推理与 Python 参考逐项同输入比对（不预设误差方向/固定偏移）",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "Node finalizeSet 与 Python 参考一致：分母、拒判、版本、pending",
+          "evidence": [],
+          "expected": {
+            "counts": "equal",
+            "model_version": "equal",
+            "pending_fields": "equal",
+            "rejection": "equal"
+          },
+          "first_deviation": null,
+          "id": "PA-03",
+          "missing_upstream": [
+            "A17 模型导出与 App 独立适配（models/bundles/、deployment/tests/*.test.mjs）"
+          ],
+          "owner": "A17",
+          "reason": "A17 finalizeSet 未交付",
+          "requirement": "任务书 §4 A17 finalizeSet；§3.4 Node 分轮结果",
+          "scope": "parity",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "Node finalizeSet 与 Python 参考一致：分母、拒判、版本、pending",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "加载时校验 mdf_profile/作用域/feature_version；缺失或不符拒绝该路径并记录原因（无 fallback）",
+          "evidence": [],
+          "expected": {
+            "fallback": false,
+            "mismatch_rejected": true,
+            "missing_rejected": true,
+            "reason_recorded": true
+          },
+          "first_deviation": null,
+          "id": "PA-04",
+          "missing_upstream": [
+            "A17 模型导出与 App 独立适配（models/bundles/、deployment/tests/*.test.mjs）"
+          ],
+          "owner": "A17",
+          "reason": "A17 loadModel 未交付；静态契约门 CT-10 已通过",
+          "requirement": "任务书 §2 MDF 口径与模型兼容性；A17 loadModel",
+          "scope": "parity",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "加载时校验 mdf_profile/作用域/feature_version；缺失或不符拒绝该路径并记录原因（无 fallback）",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "Node BigInt 读取 *_us 与 Python 时间映射一致（>2^53 设备微秒不失真）",
+          "evidence": [],
+          "expected": {
+            "device_us_exact": true,
+            "envelope_version": "1.0.0",
+            "session_ms_error_le_1e-9": true,
+            "set_revision_range": "from_0"
+          },
+          "first_deviation": null,
+          "id": "PA-05",
+          "missing_upstream": [
+            "A17 模型导出与 App 独立适配（models/bundles/、deployment/tests/*.test.mjs）"
+          ],
+          "owner": "A17",
+          "reason": "A17 JS 未交付",
+          "requirement": "任务书 §4/§5 跨语言；A17 另用本地 JavaScript",
+          "scope": "parity",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "Node BigInt 读取 *_us 与 Python 时间映射一致（>2^53 设备微秒不失真）",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "证据分层：固定树/冻结模型/注入中间量/全链回放分别报告；缺正式权重时明确夹具结果",
+          "evidence": [],
+          "expected": {
+            "levels_separated": [
+              "fixed_tree",
+              "frozen_model",
+              "injected_intermediate",
+              "full_replay"
+            ],
+            "missing_weights": "fixture_result_only_not_deployment"
+          },
+          "first_deviation": null,
+          "id": "PA-06",
+          "missing_upstream": [
+            "A17 模型导出与 App 独立适配（models/bundles/、deployment/tests/*.test.mjs）"
+          ],
+          "owner": "A17/A10",
+          "reason": "无 A10 正式模型与 A17 bundle；不能宣称部署结果",
+          "requirement": "任务书 §2 A17/模型交接；§3.4 缺正式权重区分夹具/部署",
+          "scope": "parity",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "证据分层：固定树/冻结模型/注入中间量/全链回放分别报告；缺正式权重时明确夹具结果",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "7A/7B/7C 分轮重测与 node --test deployment/tests/*.test.mjs；缺环境路径不得计入通过",
+          "evidence": [],
+          "expected": {
+            "node_test_exit_code": 0,
+            "not_run_paths": "not_counted_as_pass",
+            "rounds": [
+              "7A",
+              "7B",
+              "7C"
+            ]
+          },
+          "first_deviation": null,
+          "id": "PA-07",
+          "missing_upstream": [
+            "A17 模型导出与 App 独立适配（models/bundles/、deployment/tests/*.test.mjs）"
+          ],
+          "owner": "A17/A18",
+          "reason": "deployment/tests 与 A17 未交付，未运行 node --test",
+          "requirement": "任务书 §2 A18 第七批 7A/7B/7C；§2 Node 测试",
+          "scope": "parity",
+          "severity": "medium",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "7A/7B/7C 分轮重测与 node --test deployment/tests/*.test.mjs；缺环境路径不得计入通过",
+          "tolerance": null
+        }
+      ],
+      "defects": [],
+      "missing_upstream": [
+        "A17 模型导出与 App 独立适配（models/bundles/、deployment/tests/*.test.mjs）"
+      ],
+      "owner": "A17/A10；A18 独立验收",
+      "scope": "parity",
+      "status": "not_run",
+      "status_zh": "未运行",
+      "summary": {
+        "blocked": 0,
+        "fail": 0,
+        "not_applicable": 0,
+        "not_run": 7,
+        "pass": 0,
+        "total": 7
+      },
+      "title": "A17 Node/Python 模型导出加载与分步推理一致性"
+    },
+    "support": {
+      "checks": [
+        {
+          "actual": null,
+          "detail": "锁定体重 70 kg 仅给一条锁定测量：0 重复、无 CoP、无方向/左右脚比例",
+          "evidence": [],
+          "expected": {
+            "cop": null,
+            "direction": null,
+            "foot_ratio": null,
+            "input": "locked_weight_70kg",
+            "measurements": 1,
+            "repetitions": 0
+          },
+          "first_deviation": null,
+          "id": "SU-01",
+          "missing_upstream": [
+            "A19 体重秤与平衡支撑分析（A19 入口未交付；须在无秤主线冻结后才接入）"
+          ],
+          "owner": "A19",
+          "reason": "A19 未交付；支撑扩展只在第 8 批测",
+          "requirement": "任务书 §3.3 + A19 §3.1",
+          "scope": "support",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "锁定体重 70 kg 仅给一条锁定测量：0 重复、无 CoP、无方向/左右脚比例",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "四角共板 100/200/100/200 N、x=±200 mm → 600 N、+66.67 mm、前后偏移 0；不得给右脚比例",
+          "evidence": [],
+          "expected": {
+            "cop_x_mm": 66.6666666667,
+            "cop_x_tolerance_mm": 0.01,
+            "cop_y_mm": 0.0,
+            "right_foot_ratio": null,
+            "total_force_N": 600.0
+          },
+          "first_deviation": null,
+          "id": "SU-02",
+          "missing_upstream": [
+            "A19 体重秤与平衡支撑分析（A19 入口未交付；须在无秤主线冻结后才接入）"
+          ],
+          "owner": "A19",
+          "reason": "A19 compute_support 未交付；期望值已由 reference_math 独立复算于 support_golden",
+          "requirement": "任务书 §3.3；A19 §3.7 公式",
+          "scope": "support",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "四角共板 100/200/100/200 N、x=±200 mm → 600 N、+66.67 mm、前后偏移 0；不得给右脚比例",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "独立分脚 330/270 N → 左脚占比 55%、左右差值 +10 个百分点",
+          "evidence": [],
+          "expected": {
+            "left_minus_right_pct_points": 10.0,
+            "left_share_pct": 55.0,
+            "total_n": 600.0
+          },
+          "first_deviation": null,
+          "id": "SU-03",
+          "missing_upstream": [
+            "A19 体重秤与平衡支撑分析（A19 入口未交付；须在无秤主线冻结后才接入）"
+          ],
+          "owner": "A19",
+          "reason": "A19 未交付",
+          "requirement": "任务书 §3.3；A19 §3.7",
+          "scope": "support",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "独立分脚 330/270 N → 左脚占比 55%、左右差值 +10 个百分点",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "四角缺一/断连：禁止三角求总力、禁止零补齐；输出 unavailable+reason",
+          "evidence": [],
+          "expected": {
+            "missing_corner_total_force": null,
+            "reason_present": true,
+            "status": "unavailable",
+            "zero_fill": false
+          },
+          "first_deviation": null,
+          "id": "SU-04",
+          "missing_upstream": [
+            "A19 体重秤与平衡支撑分析（A19 入口未交付；须在无秤主线冻结后才接入）"
+          ],
+          "owner": "A19",
+          "reason": "A19 未交付",
+          "requirement": "任务书 §3.3 缺角或断连不补零",
+          "scope": "support",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "四角缺一/断连：禁止三角求总力、禁止零补齐；输出 unavailable+reason",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "单板断开：立即暂停双侧比例，另一板本地有效量保留（不补零、不双计）",
+          "evidence": [],
+          "expected": {
+            "bilateral_ratio": "paused",
+            "local_valid_plate_value": "retained",
+            "zero_fill": false
+          },
+          "first_deviation": null,
+          "id": "SU-05",
+          "missing_upstream": [
+            "A19 体重秤与平衡支撑分析（A19 入口未交付；须在无秤主线冻结后才接入）"
+          ],
+          "owner": "A19",
+          "reason": "A19 未交付",
+          "requirement": "任务书 §3.3；A19 §3.1",
+          "scope": "support",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "单板断开：立即暂停双侧比例，另一板本地有效量保留（不补零、不双计）",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "CoP 路径速度 (0,0),(3,4),(6,8) mm @0,1,2 s → 5 mm/s；中间缺口禁止跨缺口累加",
+          "evidence": [],
+          "expected": {
+            "cross_gap_accumulation": false,
+            "speed_mm_per_s": 5.0
+          },
+          "first_deviation": null,
+          "id": "SU-06",
+          "missing_upstream": [
+            "A19 体重秤与平衡支撑分析（A19 入口未交付；须在无秤主线冻结后才接入）"
+          ],
+          "owner": "A19",
+          "reason": "A19 未交付",
+          "requirement": "任务书 §3.3；A19 §3.7",
+          "scope": "support",
+          "severity": "medium",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "CoP 路径速度 (0,0),(3,4),(6,8) mm @0,1,2 s → 5 mm/s；中间缺口禁止跨缺口累加",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "阶段 [100,600) ms、两端误差 20/30 ms、接触有效交 [150,590) → [150,570) ms，覆盖 84%；误差吃空则降级",
+          "evidence": [],
+          "expected": {
+            "coverage_pct": 84.0,
+            "duration_ms": 420.0,
+            "empty_case": "unavailable_degrade_not_zero",
+            "window_ms": [
+              150.0,
+              570.0
+            ]
+          },
+          "first_deviation": null,
+          "id": "SU-07",
+          "missing_upstream": [
+            "A19 体重秤与平衡支撑分析（A19 入口未交付；须在无秤主线冻结后才接入）"
+          ],
+          "owner": "A19",
+          "reason": "A19 未交付",
+          "requirement": "任务书 §3.3；A19 §3.7",
+          "scope": "support",
+          "severity": "medium",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "阶段 [100,600) ms、两端误差 20/30 ms、接触有效交 [150,590) → [150,570) ms，覆盖 84%；误差吃空则降级",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "交换设备顺序、拔掉秤前后主动作/提示/计次完全一致（只读关联、不得反向触发）",
+          "evidence": [],
+          "expected": {
+            "reverse_trigger": false,
+            "scale_unplugged": "actions_prompts_count_identical",
+            "swap_device_order": "identical"
+          },
+          "first_deviation": null,
+          "id": "SU-08",
+          "missing_upstream": [
+            "A19 体重秤与平衡支撑分析（A19 入口未交付；须在无秤主线冻结后才接入）"
+          ],
+          "owner": "A00/A19",
+          "reason": "A19 未交付；无秤主线尚未冻结",
+          "requirement": "任务书 §3.3；§4 A19 最后接入不得反向触发动作",
+          "scope": "support",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "交换设备顺序、拔掉秤前后主动作/提示/计次完全一致（只读关联、不得反向触发）",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "同源去重：固件 CoP 与四角反算 CoP 只能交叉核查，不增加独立证据数；多副本不重复加权",
+          "evidence": [],
+          "expected": {
+            "cross_check_only": true,
+            "duplicate_weighting": false,
+            "independent_evidence_count": 1
+          },
+          "first_deviation": null,
+          "id": "SU-09",
+          "missing_upstream": [
+            "A19 体重秤与平衡支撑分析（A19 入口未交付；须在无秤主线冻结后才接入）"
+          ],
+          "owner": "A19/A15",
+          "reason": "A19 未交付",
+          "requirement": "任务书 §6 8.1 同源观测与融合；§3.3",
+          "scope": "support",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "同源去重：固件 CoP 与四角反算 CoP 只能交叉核查，不增加独立证据数；多副本不重复加权",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "支撑有状态入口：重复消息、切场、断流重置、乱序到达",
+          "evidence": [],
+          "expected": {
+            "disconnect_reset": "reestablish",
+            "duplicate_message": "idempotent",
+            "out_of_order": "no_cross_gap_fill",
+            "session_switch": "isolated"
+          },
+          "first_deviation": null,
+          "id": "SU-10",
+          "missing_upstream": [
+            "A19 体重秤与平衡支撑分析（A19 入口未交付；须在无秤主线冻结后才接入）"
+          ],
+          "owner": "A19",
+          "reason": "A19 未交付",
+          "requirement": "任务书 §3 对有状态入口要求",
+          "scope": "support",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "支撑有状态入口：重复消息、切场、断流重置、乱序到达",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "只在第 8 批且无秤主线冻结后测试支撑扩展；锁定体重不可输出轨迹/CoP 推断",
+          "evidence": [],
+          "expected": {
+            "batch_gate": "after_scalefree_freeze",
+            "locked_weight_trajectory": false,
+            "no_scale_mainline_still_works": true
+          },
+          "first_deviation": null,
+          "id": "SU-11",
+          "missing_upstream": [
+            "A19 体重秤与平衡支撑分析（A19 入口未交付；须在无秤主线冻结后才接入）"
+          ],
+          "owner": "A19/A18",
+          "reason": "第 8 批未到；无秤主线尚未冻结",
+          "requirement": "任务书 §3.3 支撑扩展只在第八批；§4 A19",
+          "scope": "support",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "只在第 8 批且无秤主线冻结后测试支撑扩展；锁定体重不可输出轨迹/CoP 推断",
+          "tolerance": null
+        },
+        {
+          "actual": null,
+          "detail": "动态支撑/真实设备/同步与负载承载未验证时保持关闭或降级，不拿静态测试开放动态分析",
+          "evidence": [],
+          "expected": {
+            "dynamic_analysis_open": false,
+            "real_device_measured": false,
+            "static_only_gate": true
+          },
+          "first_deviation": null,
+          "id": "SU-12",
+          "missing_upstream": [
+            "A19 体重秤与平衡支撑分析（A19 入口未交付；须在无秤主线冻结后才接入）"
+          ],
+          "owner": "A19",
+          "reason": "无真实秤/同步/负载实测数据，未运行",
+          "requirement": "任务书 §2.3/§6 10.5；A19 第 2 步",
+          "scope": "support",
+          "severity": "high",
+          "status": "not_run",
+          "status_zh": "未运行",
+          "title": "动态支撑/真实设备/同步与负载承载未验证时保持关闭或降级，不拿静态测试开放动态分析",
+          "tolerance": null
+        }
+      ],
+      "defects": [],
+      "missing_upstream": [
+        "A19 体重秤与平衡支撑分析（A19 入口未交付；须在无秤主线冻结后才接入）"
+      ],
+      "owner": "A19；A18 独立验收",
+      "scope": "support",
+      "status": "not_run",
+      "status_zh": "未运行",
+      "summary": {
+        "blocked": 0,
+        "fail": 0,
+        "not_applicable": 0,
+        "not_run": 12,
+        "pass": 0,
+        "total": 12
+      },
+      "title": "A19 体重秤与平衡支撑：第 8 批扩展与无秤主线冻结后只读关联"
+    }
+  },
+  "selected_scopes": [
+    "contracts",
+    "baseline",
+    "causal",
+    "integration",
+    "parity",
+    "support"
+  ],
+  "totals": {
+    "blocked": 0,
+    "checks": 66,
+    "fail": 0,
+    "not_applicable": 0,
+    "not_run": 44,
+    "pass": 22
+  }
+}

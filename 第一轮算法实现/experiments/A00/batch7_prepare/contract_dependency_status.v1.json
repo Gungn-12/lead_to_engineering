@@ -1,0 +1,92 @@
+{
+ "schema_version": "a00.batch7_prepare.contract_dependency_status.v1",
+ "owner": "A00",
+ "contract": {
+  "version": "1.0.0",
+  "freeze_tag": "A00-FREEZE-B1-R2",
+  "mdf_profiles_interchangeable": false,
+  "mdf_profiles": [
+   "history_bin256",
+   "app_legacy",
+   "welch_v04"
+  ],
+  "files": {
+   "contracts/v1/INTERFACES.md": {
+    "sha256": "cb114e0f801e0cdbc5b241fb6568e0f03cae5d51fb9e75dedf412103f3134246",
+    "bytes": 38685
+   },
+   "contracts/v1/OBJECT_DICTIONARY.md": {
+    "sha256": "70e7e2c00eb708b19c7d0a8022bdaeb6fb9adb6d1aee69f26d3e0294f57d55f0",
+    "bytes": 65702
+   },
+   "contracts/v1/VERSIONING.md": {
+    "sha256": "6eebacf1c0aa0fe587fcdd710fc421c0ac3a2b70150a9707b8fbbb61cfe51e9a",
+    "bytes": 7042
+   },
+   "contracts/v1/mdf_profiles.json": {
+    "sha256": "9299ade24c20f0b9581e20611191fe190412fd565b679a02de8c1c27342f7d71",
+    "bytes": 3096
+   },
+   "contracts/v1/A00_REVIEW_RESPONSE.md": {
+    "sha256": "d988115caa1130d2dc13c70949596c7d8cd7b30b7f04b16fac84d91665cb1293",
+    "bytes": 12277
+   },
+   "contracts/v1/schema/contract.schema.json": {
+    "sha256": "7b1a0193db840fbb661ebdd15c849718cf2275054509f1c03fc8acb943b4d9cc",
+    "bytes": 116291
+   },
+   "contracts/v1/schema/runtime_envelope.schema.json": {
+    "sha256": "57e818e344553e067045013fac1ad97b8a0b52ee50a62b9c3b4a09a3fb780166",
+    "bytes": 2308
+   },
+   "docs/integration/freeze.md": {
+    "sha256": "6ff92d2df22d0e773d33144124d64d1e6acd4c6e689edbabb9d1f02f64a270cf",
+    "bytes": 18703
+   },
+   "pyproject.toml": {
+    "sha256": "faa927dcb15855ab83cae1a5be71d304447e3d2f29eb6e8394306e161c809bd1",
+    "bytes": 632
+   }
+  },
+  "pyproject_sha256": "faa927dcb15855ab83cae1a5be71d304447e3d2f29eb6e8394306e161c809bd1",
+  "dependency_declaration_from_pyproject": "[build-system]\nrequires = [\"setuptools>=68\"]\nbuild-backend = \"setuptools.build_meta\"\n\n[project]\nname = \"smartmuscle-first-round\"\nversion = \"0.2.0.dev0\"\ndescription = \"SmartMuscle first-round A00 control plane (contract 1.0.0)\"\nreadme = \"README.md\"\nrequires-python = \">=3.11\"\ndependencies = [\n  \"jsonschema>=4.18\",\n  \"numpy>=2.0,<3\",\n  \"scikit-learn>=1.7,<1.8\",\n  \"joblib>=1.5,<1.6\",\n]\n\n[project.optional-dependencies]\ntest = [\"pytest>=8\"]\n\n[tool.setuptools.packages.find]\ninclude = [\"smartmuscle*\", \"datasets*\", \"evaluation*\"]\n\n[tool.pytest.ini_options]\naddopts = [\"-p\", \"no:cacheprovider\"]\ntestpaths = [\"tests\"]\npythonpath = [\".\"]\n"
+ },
+ "python": {
+  "version": "3.13.9",
+  "implementation": "CPython",
+  "executable": "/opt/anaconda3/bin/python3",
+  "platform": "macOS-27.2-arm64-arm-64bit-Mach-O"
+ },
+ "python_packages": {
+  "numpy": "2.3.5",
+  "scikit-learn": "1.7.2",
+  "joblib": "1.5.2",
+  "jsonschema": "4.25.0",
+  "pytest": "8.4.2",
+  "pandas": "2.3.3",
+  "scipy": "1.16.3"
+ },
+ "node": {
+  "path": "/Users/huangleran/.nvm/versions/node/v24.15.0/bin/node",
+  "version": "v24.15.0",
+  "available_for_offline_7A_parity": true
+ },
+ "optional_dependency_flags": {
+  "vqf": {
+   "available": false,
+   "note": "A06 official VQF not installed; gravity_reference only; not needed for batch-7 no-scale model export"
+  },
+  "camera_or_sensor_sdk": {
+   "available": false,
+   "note": "not used / not permitted"
+  }
+ },
+ "no_new_dependency_declared": true,
+ "a19_included": false,
+ "contract_rule_notes": [
+  "contract 1.0.0 schema types and runtime envelope are frozen; A00 only reads contracts/v1",
+  "feature_scope/mdf_profile/branch/sampling/window/band/algorithm_version must be exact in model manifests",
+  "A07 welch_v04 whole_session feature_version is 2.0.0+welch-v04",
+  "app_legacy/history_bin256 remain read-only comparison profiles; not deployable model features"
+ ]
+}

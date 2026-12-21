@@ -1,0 +1,53 @@
+{
+ "A18_batch7b": {
+  "tests": 12,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "log": "experiments/A18/batch7_7b/pytest_A18_batch7b.log"
+ },
+ "A18_all_tests": {
+  "tests": 105,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "log": "experiments/A18/batch7_7b/pytest_A18_all.log"
+ },
+ "A17_mirror_pytest": {
+  "tests": 17,
+  "passed": 17,
+  "failures": 0,
+  "log": "experiments/A18/batch7_7b/pytest_A17_7b_mirror.log"
+ },
+ "node_tests_mirror": {
+  "tests": 51,
+  "pass": 51,
+  "fail": 0,
+  "skipped": 0,
+  "log": "experiments/A18/batch7_7b/node_test_7b_mirror.log"
+ },
+ "node_parity_7b": {
+  "checks": 29,
+  "passed": 29,
+  "failed": 0,
+  "log": "experiments/A18/batch7_7b/run_7b_parity_mirror.log"
+ },
+ "local_injection_mirror": {
+  "checks": 18,
+  "passed": 18,
+  "failed": 0,
+  "not_end_to_end": true,
+  "log": "experiments/A18/batch7_7b/local_injection_7b_mirror.log"
+ },
+ "all_excluding_A17": {
+  "tests": 1273,
+  "failures": 1,
+  "errors": 0,
+  "skipped": 0,
+  "failures_known": "A18-B6-D01 A11 stale A09-B5-R1 pin",
+  "log": "experiments/A18/batch7_7b/pytest_all_excluding_A17.log",
+  "junit": "experiments/A18/batch7_7b/pytest_all_excluding_A17.xml",
+  "note": "A17 directory excluded because its tests write A17-owned evidence; A17 tests rerun in A18 mirror 17 passed."
+ },
+ "full_suite_with_A17_original": "not rerun in place; mirror only to avoid writing other-role files"
+}

@@ -1,0 +1,106 @@
+{
+ "status": "pass",
+ "expected": {
+  "cycle_equals_saved": true,
+  "frozen_equals_saved": true,
+  "calls": [
+   "get_reference",
+   "decide_feedback",
+   "update_reference"
+  ],
+  "order": [
+   "get_reference",
+   "decide_feedback",
+   "update_reference"
+  ],
+  "selected": "rom_short",
+  "feedback_count": 1,
+  "decision_snapshot_matches_frozen_snapshot": true,
+  "decision_feedback_reference_snapshot_matches": true,
+  "old_snapshot_unchanged": true,
+  "feedback_log_unchanged_after_read_and_review": true,
+  "snapshot_before": {
+   "revision": 1,
+   "value_mps": 0.5,
+   "n_valid": 3,
+   "snapshot_id": "a16ref-31b5ca1b721049320df7"
+  },
+  "snapshot_after": {
+   "revision": 2,
+   "value_mps": 0.5,
+   "n_valid": 4,
+   "snapshot_id": "a16ref-31b5ca1b721049320df7"
+  },
+  "a14_velocity_loss_pct": 20.0,
+  "frozen_order": [
+   "get_reference",
+   "decide_feedback",
+   "update_reference_skipped"
+  ],
+  "frozen_decision_status": "frozen_suspected_merge",
+  "frozen_feedback_count": 0,
+  "frozen_n_observations": 0,
+  "frozen_skipped_update_reason": "suspected_merge_frozen"
+ },
+ "actual": {
+  "cycle_equals_saved": true,
+  "frozen_equals_saved": true,
+  "calls": [
+   "get_reference",
+   "decide_feedback",
+   "update_reference"
+  ],
+  "order": [
+   "get_reference",
+   "decide_feedback",
+   "update_reference"
+  ],
+  "selected": "rom_short",
+  "feedback_count": 1,
+  "decision_snapshot_matches_frozen_snapshot": true,
+  "decision_feedback_reference_snapshot_matches": true,
+  "old_snapshot_unchanged": true,
+  "feedback_log_unchanged_after_read_and_review": true,
+  "snapshot_before": {
+   "revision": 1,
+   "value_mps": 0.5,
+   "n_valid": 3,
+   "snapshot_id": "a16ref-31b5ca1b721049320df7"
+  },
+  "snapshot_after": {
+   "revision": 2,
+   "value_mps": 0.5,
+   "n_valid": 4,
+   "snapshot_id": "a16ref-31b5ca1b721049320df7"
+  },
+  "a14_velocity_loss_pct": 20.0,
+  "frozen_order": [
+   "get_reference",
+   "decide_feedback",
+   "update_reference_skipped"
+  ],
+  "frozen_decision_status": "frozen_suspected_merge",
+  "frozen_feedback_count": 0,
+  "frozen_n_observations": 0,
+  "frozen_skipped_update_reason": "suspected_merge_frozen"
+ },
+ "evidence": [
+  {
+   "path": "experiments/A16/round2/round2_integration_evidence.json",
+   "sha256": "8c98f55bf91ca948cf62f21df25e0297b6f5732eec4bae8629f0a62fae9a6fca"
+  },
+  {
+   "path": "experiments/A16/round2/build_round2_evidence.py",
+   "sha256": "d2a3671852112873d6e1435388f2d63e3035177d642c364cb49f1a3d9838d761"
+  },
+  {
+   "path": "docs/modules/A16.md",
+   "sha256": "df8e25542bd25fae9fa38bf9c5db60ac466e50919584b7a466f5902d16f3401a"
+  },
+  {
+   "path": "reports/handoff/A16_交接报告.md",
+   "sha256": "f75c6c0c62e4bd87dd2d7d736da807c2aa58842894e868a6eaa725b4a3952d22"
+  }
+ ],
+ "evidence_level": "synthetic_fixed_vectors_through_real_A14_A16_A13_A15_modules; not measured"
+}

@@ -1,0 +1,98 @@
+"""Public runtime surface of the first-batch A00 skeleton."""
+
+from .config import (
+    DEFAULT_RUNTIME_CONFIG,
+    PROJECT_ROOT,
+    RuntimeConfig,
+    RouteSpec,
+    TaskSpec,
+    ensure_runtime_config,
+    load_runtime_config,
+)
+from .diagnostics import (
+    DiagnosticsReport,
+    ModuleIssue,
+    RouteDiagnosis,
+    TaskDiagnosis,
+    build_diagnostics,
+)
+from .errors import (
+    ConfigError,
+    InvalidEnvelopeError,
+    ModuleExecutionError,
+    ModuleRegistrationError,
+    PipelineStateError,
+    RegistryCycleError,
+    RevisionError,
+    RevisionOrderError,
+    SmartMuscleError,
+    TaskUnavailableError,
+    TimeScaleViolationError,
+    UnknownRepetitionError,
+)
+from .models import (
+    RUNTIME_SCHEMA_VERSION,
+    DispatchResult,
+    EvidenceKind,
+    InvocationContext,
+    ModuleBinding,
+    ModuleSpec,
+    RepetitionRecord,
+    ResetEvent,
+    ResetResult,
+    ResetScope,
+    RevisionApplyResult,
+    TimeScale,
+)
+from .pipeline import Pipeline, build_pipeline
+from .registry import Registry, describe_registry, validate_module_spec
+from .revisions import RevisionLedger
+from .snapshots import freeze_snapshot, thaw_snapshot
+
+__all__ = [
+    "ConfigError",
+    "DEFAULT_RUNTIME_CONFIG",
+    "DiagnosticsReport",
+    "DispatchResult",
+    "EvidenceKind",
+    "InvalidEnvelopeError",
+    "InvocationContext",
+    "ModuleBinding",
+    "ModuleExecutionError",
+    "ModuleIssue",
+    "ModuleRegistrationError",
+    "ModuleSpec",
+    "PROJECT_ROOT",
+    "Pipeline",
+    "PipelineStateError",
+    "RUNTIME_SCHEMA_VERSION",
+    "Registry",
+    "RegistryCycleError",
+    "RepetitionRecord",
+    "ResetEvent",
+    "ResetResult",
+    "ResetScope",
+    "RevisionApplyResult",
+    "RevisionError",
+    "RevisionLedger",
+    "RevisionOrderError",
+    "RouteDiagnosis",
+    "RouteSpec",
+    "RuntimeConfig",
+    "SmartMuscleError",
+    "TaskDiagnosis",
+    "TaskSpec",
+    "TaskUnavailableError",
+    "TimeScale",
+    "TimeScaleViolationError",
+    "UnknownRepetitionError",
+    "build_diagnostics",
+    "build_pipeline",
+    "describe_registry",
+    "ensure_runtime_config",
+    "freeze_snapshot",
+    "load_runtime_config",
+    "thaw_snapshot",
+    "validate_module_spec",
+]
+

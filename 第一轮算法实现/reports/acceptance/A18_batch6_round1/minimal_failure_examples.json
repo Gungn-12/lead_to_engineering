@@ -1,0 +1,66 @@
+[
+ {
+  "defect_id": "A18-B6-D01",
+  "owner": "A11",
+  "severity": "high",
+  "kind": "stale_upstream_version_pin",
+  "status": "open",
+  "test": "tests/unit/A11/test_a11_batch5_integration.py::test_real_a09_b5_events_a10_b5_class_and_a13_minimum_drive_a11_curl_route",
+  "source_lines": [
+   83,
+   84
+  ],
+  "minimal_input": "run the named existing test after A09-B6-R1 normal version bump",
+  "assertion": "A09_VERSION == 'A09-B5-R1' (also duplicate line)",
+  "expected_by_test": "A09-B5-R1",
+  "actual": "A09-B6-R1",
+  "first_deviation": "assert 'A09-B6-R1' == 'A09-B5-R1'",
+  "impact": "A00-B6-I1 snapshot: 1235 tests, 1234 passed, 1 failed; after A18-B6 added 10 tests: 1245 tests, 1244 passed, 1 failed; deselect this one test: 1244 passed; all other tests pass. Not a functional regression.",
+  "command": "PYTHONDONTWRITEBYTECODE=1 python3 -B -m pytest -p no:cacheprovider -q tests/unit/A11/test_a11_batch5_integration.py::test_real_a09_b5_events_a10_b5_class_and_a13_minimum_drive_a11_curl_route",
+  "repair_request": "A11 refresh the version pin to A09-B6-R1 (or assert capability) and rerun the full suite; do not change A09 back.",
+  "regression": "full suite after A11 fix should be 1235 passed; `--deselect` is only diagnostic, not full pass."
+ },
+ {
+  "id": "A15-B6-GAP-01",
+  "owner": "A09/A15",
+  "severity": "medium",
+  "status": "open",
+  "minimal_input": "two right leaves [1000,2200],[3000,4200], left rev1 [1020,2220], then left rev2 [3020,4220]",
+  "a15_action": "revision_updated",
+  "a15_new_match": [
+   [
+    "rep-L1",
+    2,
+    "rep-R2",
+    1
+   ]
+  ],
+  "first_event_units": 2,
+  "after_revision_event_units": 2,
+  "first_bilateral_groups": 1,
+  "after_revision_bilateral_groups": 1,
+  "rejected_reasons": [
+   "member_already_grouped"
+  ],
+  "first_deviation": "old rep-L1(rev1)+rep-R1 group remains after the A15 T4 revision; new rep-L1(rev2)+rep-R2 receipt is rejected 'member_already_grouped'.",
+  "impact": "T4 re-pairing revision cannot close in the same A09 ledger; old groups remain; requires replay/rebuild in a fresh ledger.",
+  "repair_request": "A09 add receipt revision/supersede or atomic full-history rebuild API; A15/A00 agree protocol. Workaround: rebuild fresh ledger from all side candidates then ingest only new final receipt set."
+ },
+ {
+  "id": "A15-B6-GAP-02",
+  "owner": "A00/A04/A09/A15",
+  "severity": "medium",
+  "status": "open",
+  "minimal_input": "a real A09 side leaf to_dict() before calling pair_bilateral",
+  "missing_leaf_fields": [
+   "body_site",
+   "calibration_id",
+   "calibration_version",
+   "reference_id",
+   "clock_group_id"
+  ],
+  "first_deviation": "A15 requires body_site/calibration_id/calibration_version/reference_id/clock_group_id; A09 leaf to_dict() does not carry these; caller must attach an enrichment copy.",
+  "impact": "no production binding->A15 adapter; all A15 pairing inputs must be wrapped by caller, otherwise blocked/unavailable.",
+  "repair_request": "A00/A04/A09/A15 define a versioned enrichment adapter or carry context in A09 leaf; do not mutate A09 leaf."
+ }
+]

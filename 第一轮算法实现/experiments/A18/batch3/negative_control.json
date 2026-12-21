@@ -1,0 +1,43 @@
+{
+ "schema_version": "a18.acceptance.batch3.negative_control.v1",
+ "purpose": "自验验收器能检测期望篡改并带 first_deviation；不是上游缺陷，不改 A04/A05/A08、不改 expected fixture",
+ "mutation": "in-memory: expected.checklist.A04-02.relative_drop 0.8 -> 0.9",
+ "summary": {
+  "total": 12,
+  "pass": 10,
+  "fail": 1,
+  "blocked": 1,
+  "not_run": 0,
+  "not_applicable": 0
+ },
+ "failed": [
+  {
+   "checklist_id": "A04-02",
+   "subcheck": "relative_drop_base0_peak100_valley20",
+   "first_deviation": {
+    "expected": {
+     "relative_drop": 0.9
+    },
+    "actual": {
+     "relative_drop": 0.8,
+     "decision": "bottom_release"
+    }
+   }
+  }
+ ],
+ "minimal_failure_examples": [
+  {
+   "checklist_id": "A04-02",
+   "subcheck": "relative_drop_base0_peak100_valley20",
+   "first_deviation": {
+    "expected": {
+     "relative_drop": 0.9
+    },
+    "actual": {
+     "relative_drop": 0.8,
+     "decision": "bottom_release"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "record_type": "watermark",
+  "id": "wm-bad-min",
+  "revision": 1,
+  "source_ids": [
+    "cov-emg-1",
+    "cov-imu-1"
+  ],
+  "session_id": "sess-demo",
+  "path_id": "activity_main",
+  "required_stream_ids": [
+    "stream-emg-1",
+    "stream-imu-1"
+  ],
+  "coverage_ids": [
+    "cov-emg-1",
+    "cov-imu-1"
+  ],
+  "watermark_ms": 501.0,
+  "available_at_ms": 510.0,
+  "revision_time_ms": 515.0,
+  "note": "min(500,500) over required channels; not the 498 ms last-sample time."
+}

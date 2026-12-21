@@ -1,0 +1,45 @@
+{
+ "schema_version": "a18.acceptance.negative_control.v1",
+ "purpose": "自验缺陷单结构：只在内存中把 baseline_golden.historical.task_numbers.double_boundary_tp 改成 99999；不写回 golden、不改 A03",
+ "scope_status": "fail",
+ "failed_check_ids": [
+  "BL-03"
+ ],
+ "defect_count": 1,
+ "defect": {
+  "id": "A18-B2R1-baseline-BL-03",
+  "severity": "high",
+  "scope": "baseline",
+  "check_id": "BL-03",
+  "title": "主目标 detector=三路加FLEX拆分, code=BP：3173、3139、起点配对 3139、双边界 3106、tail 33、联合 3052",
+  "input": "R/自动分段逐次预测.csv detector=三路加FLEX拆分; 逐次动作指标.csv",
+  "command": "cd /Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现 && PYTHONDONTWRITEBYTECODE=1 python3 -B -m tests.integration.a18_acceptance --scope baseline",
+  "expected": {
+   "n_ref": 3173,
+   "n_pred": 3139,
+   "start_matched": 3139,
+   "double_boundary_tp": 99999,
+   "tail": 33,
+   "joint_tp": 3052
+  },
+  "actual": {
+   "n_ref": 3173,
+   "n_pred": 3139,
+   "start_matched": 3139,
+   "double_boundary_tp": 3106,
+   "tail": 33,
+   "joint_tp": 3052
+  },
+  "first_deviation": {
+   "double_boundary_tp": [
+    99999,
+    3106
+   ]
+  },
+  "impact": "该检查所属 scope 的验收结论受影响；下游见 requirement",
+  "owner": "A03",
+  "regression": "修复后重跑同一 scope，保留原证据，不覆盖历史",
+  "status": "open"
+ },
+ "note": "这不是上游缺陷。真正上游缺陷只有在正常数据运行中出现失败检查时才进入 reports/acceptance/.../defects.json"
+}

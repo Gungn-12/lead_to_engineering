@@ -1,0 +1,68 @@
+[
+  {
+    "condition": "PRE",
+    "event": "connected",
+    "latency": 0.0005810420000003091,
+    "maxNoResponse": 244,
+    "maxWrite": 512,
+    "name": "WSD-Scale",
+    "segment": 1,
+    "t": 7.44412275,
+    "unix": 1797744288.438601
+  },
+  {
+    "condition": "E06_1",
+    "event": "connected",
+    "latency": 0.9863621250000278,
+    "maxNoResponse": 20,
+    "maxWrite": 512,
+    "name": "WSD-Scale",
+    "segment": 2,
+    "t": 913.710170292,
+    "unix": 1797745194.698512
+  },
+  {
+    "condition": "E06_2",
+    "event": "connected",
+    "latency": 0.5911757090000265,
+    "maxNoResponse": 20,
+    "maxWrite": 512,
+    "name": "WSD-Scale",
+    "segment": 3,
+    "t": 923.6397425,
+    "unix": 1797745204.628048
+  },
+  {
+    "condition": "E06_3",
+    "event": "connected",
+    "latency": 0.5907324999999446,
+    "maxNoResponse": 20,
+    "maxWrite": 512,
+    "name": "WSD-Scale",
+    "segment": 4,
+    "t": 933.930676667,
+    "unix": 1797745214.91895
+  },
+  {
+    "condition": "E06_4",
+    "event": "connected",
+    "latency": 0.5655510000000277,
+    "maxNoResponse": 20,
+    "maxWrite": 512,
+    "name": "WSD-Scale",
+    "segment": 5,
+    "t": 943.770045542,
+    "unix": 1797745224.7582889
+  },
+  {
+    "condition": "E06_5",
+    "event": "connected",
+    "latency": 0.7757123330000013,
+    "maxNoResponse": 20,
+    "maxWrite": 512,
+    "name": "WSD-Scale",
+    "segment": 6,
+    "t": 954.059451708,
+    "unix": 1797745235.047663
+  }
+]

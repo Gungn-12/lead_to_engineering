@@ -1,0 +1,125 @@
+{
+  "schema_version": "a11.batch5.acceptance_map.v1",
+  "module_version": "A11-B5-R1",
+  "contract_version": "1.0.0",
+  "upstream_versions": {
+    "A09": "A09-B5-R1",
+    "A10": "A10-B5-R1",
+    "A13": "A13-B5-R1"
+  },
+  "test_command": "PYTHONDONTWRITEBYTECODE=1 python3 -B -m pytest -p no:cacheprovider tests/unit/A11/ -q --junitxml=experiments/A11/batch5/pytest_results.xml",
+  "items": [
+    {
+      "id": "A11-B5-01",
+      "requirement": "Consume real A13-B5 Trajectory / visual_candidates.a11_elbow and preserve A13 turn 600 ms / confidence 0.95",
+      "status": "pass_synthetic_keypoints_real_A13_B5_code",
+      "tests": [
+        "tests/unit/A11/test_a11_batch5_integration.py::test_real_a13_b5_trajectory_and_a11_elbow_mapping_are_consumed",
+        "tests/unit/A11/test_a11_batch5_integration.py::test_real_a13_b5_two_cycles_map_one_elbow_minimum_to_each_a09_event"
+      ],
+      "evidence": "experiments/A11/batch5/batch5_integration_checks.json"
+    },
+    {
+      "id": "A11-B5-02",
+      "requirement": "Consume real A09-B5 RepetitionEvent and actual A10-B5 predicted_class for curl route",
+      "status": "pass_real_A09_A10_saved_output_on_synthetic_geometry",
+      "tests": [
+        "tests/unit/A11/test_a11_batch5_integration.py::test_real_a09_b5_events_a10_b5_class_and_a13_minimum_drive_a11_curl_route",
+        "tests/unit/A11/test_a11_batch5_integration.py::test_real_a10_b5_noncurl_payload_does_not_trigger_a13_route_or_change_old_baseline"
+      ],
+      "evidence": "experiments/A11/batch5/minimal_example_output.json"
+    },
+    {
+      "id": "A11-B5-03",
+      "requirement": "Axis degeneration with qualified curl A13 replacement; sources/quality/A01 records",
+      "status": "pass_synthetic_keypoints_real_modules",
+      "tests": [
+        "tests/unit/A11/test_a11_batch5_integration.py::test_real_a09_b5_events_a10_b5_class_and_a13_minimum_drive_a11_curl_route"
+      ],
+      "numeric_result": {
+        "turn_time_ms": 600.0,
+        "quality": 0.95,
+        "source_ids": ["arm-ring", "video-cam-1"],
+        "four_stage_complete": false,
+        "phases": ["concentric", "eccentric"]
+      }
+    },
+    {
+      "id": "A11-B5-04",
+      "requirement": "Occluded visual evidence must not create a vision turn or phase on degenerate axis; whole VisualCandidateSet unavailable reason respected",
+      "status": "pass_synthetic_keypoints_real_modules",
+      "tests": [
+        "tests/unit/A11/test_a11_batch5_integration.py::test_real_a13_occlusion_and_missing_vision_do_not_invent_phases_on_degenerate_axis"
+      ],
+      "numeric_result": {
+        "vision_coverage": 0.0,
+        "visible_count": 0,
+        "phases": 0,
+        "status": "axis_degenerate"
+      }
+    },
+    {
+      "id": "A11-B5-05",
+      "requirement": "Vision absence with valid independent IMU direction falls back pending, does not fabricate four-stage; occluded vision fallback does not use vision",
+      "status": "pass_synthetic_keypoints_real_modules",
+      "tests": [
+        "tests/unit/A11/test_a11_batch5_integration.py::test_real_a13_occlusion_and_missing_vision_do_not_invent_phases_on_degenerate_axis"
+      ]
+    },
+    {
+      "id": "A11-B5-06",
+      "requirement": "A13 break_before position_change and long_gap cut elbow runs; angle-only mapping without break metadata is explicitly warned",
+      "status": "pass_synthetic_keypoints_real_A13_B5_code",
+      "tests": [
+        "tests/unit/A11/test_a11_batch5_integration.py::test_a13_break_before_and_gaps_are_not_bridged_by_elbow_minimum",
+        "tests/unit/A11/test_a11_batch5_integration.py::test_a13_source_window_mismatch_blocks_vision_and_break_absent_is_recorded"
+      ],
+      "limits": "A13 a11_elbow convenience mapping lacks break_before; use full Trajectory or augment mapping. A11 flags vision_break_metadata_absent and does not claim break gating."
+    },
+    {
+      "id": "A11-B5-07",
+      "requirement": "Recheck non-curl historical single-turn baseline under A11-B5",
+      "status": "pass_historical_read_only_replay_exact_same_as_batch4",
+      "tests": [
+        "tests/unit/A11/test_a11_batch5_evidence.py::test_batch5_noncurl_historical_snapshot_is_exactly_unchanged_from_batch4"
+      ],
+      "numeric_result": {
+        "non_curl_n": 2478,
+        "non_curl_mae_ms": 7.3841807909604515,
+        "overall_n": 3106,
+        "overall_mae_ms": 13.457823567289118,
+        "curl_n": 628,
+        "curl_mae_ms": 37.42356687898089,
+        "same_actual_metrics_as_batch4": true,
+        "same_prediction_csv_sha256": true
+      }
+    },
+    {
+      "id": "A11-B5-08",
+      "requirement": "Final source_ids, quality, trajectory_id/version/coverage/break metadata are recorded; A01 phase source_ids include rep+vision",
+      "status": "pass_synthetic_keypoints_real_modules",
+      "tests": [
+        "tests/unit/A11/test_a11_batch5_integration.py::test_real_a09_b5_events_a10_b5_class_and_a13_minimum_drive_a11_curl_route",
+        "tests/unit/A11/test_a11_batch5_evidence.py::test_batch5_minimal_output_records_sources_quality_and_valid_a01_phases"
+      ],
+      "evidence": "experiments/A11/batch5/minimal_example_output.json"
+    }
+  ],
+  "evidence_index": [
+    "experiments/A11/batch5/batch5_integration_checks.json",
+    "experiments/A11/batch5/historical_single_turn_metrics.json",
+    "experiments/A11/batch5/minimal_example_output.json",
+    "experiments/A11/batch5/pytest.log",
+    "experiments/A11/batch5/pytest_results.xml",
+    "experiments/A11/batch5/full_repo_pytest_after.log",
+    "experiments/A11/batch5/scope_audit.json",
+    "experiments/A11/batch5/file_manifest.sha256"
+  ],
+  "not_run": [
+    "real video/keypoint data (none in E or read-only data roots)",
+    "four-stage independent-label accuracy/coverage",
+    "real A04 object integration",
+    "A00/A07/A12/A14/A15/A16 end-to-end consumption",
+    "online causal T1, edge/T2 latency, real device or independent measurement"
+  ]
+}

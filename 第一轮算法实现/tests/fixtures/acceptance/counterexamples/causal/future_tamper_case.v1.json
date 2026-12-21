@@ -1,0 +1,59 @@
+{
+ "schema_version": "a18.acceptance.causal_case.v1",
+ "id": "CS-01-future-tamper",
+ "status_now": "not_run",
+ "description": "同一流两个副本在 as_of 之后样本不同；要求 as_of 之前已发 T1 消息、主计数、历史提示不变；未来样本不得被提前使用",
+ "inputs": {
+  "as_of_ms": 200.0,
+  "stream_original": {
+   "samples": [
+    [
+     0,
+     1.0
+    ],
+    [
+     100,
+     1.0
+    ],
+    [
+     200,
+     2.0
+    ],
+    [
+     300,
+     2.0
+    ]
+   ],
+   "note": "仅示意，真实测例由 A08 交付输入定义"
+  },
+  "stream_tampered": {
+   "samples": [
+    [
+     0,
+     1.0
+    ],
+    [
+     100,
+     1.0
+    ],
+    [
+     200,
+     2.0
+    ],
+    [
+     300,
+     999.0
+    ]
+   ],
+   "note": "只改 t>as_of 的样本值"
+  }
+ },
+ "expected": {
+  "future_tail_changed": true,
+  "messages_at_or_before_as_of": "exactly_equal",
+  "main_count": "exactly_equal",
+  "prompt_log": "unchanged",
+  "uses_future_sample": false
+ },
+ "not_run_reason": "A08/A09/A16 未交付"
+}

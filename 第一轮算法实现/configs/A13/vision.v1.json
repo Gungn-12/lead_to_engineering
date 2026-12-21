@@ -1,0 +1,124 @@
+{
+  "module": "A13",
+  "config_version": "A13-CFG-B5-R1",
+  "algorithm_version": "A13-B5-R1",
+  "contract_version": "1.0.0",
+  "values": {
+    "min_confidence": 0.65,
+    "min_bone_px": 1e-06,
+    "max_gap_ms": 250.0,
+    "edge_tolerance_ms": 250.0,
+    "hysteresis_deg": 10.0,
+    "hysteresis_wrist_ratio": 0.1,
+    "min_visible_frames": 3,
+    "min_rom_coverage": 1.0,
+    "min_visible_excursion_deg": 5.0,
+    "min_visible_excursion_ratio": 0.05,
+    "smoothing_samples": 1
+  },
+  "parameter_registry": {
+    "min_confidence": {
+      "value": 0.65,
+      "unit": "keypoint_confidence_0_to_1",
+      "source": "W assets/studio/camera.js line 50 uses visibility >= .65 for required landmarks (read-only comparison)",
+      "validation_status": "copied_project_heuristic_not_independently_calibrated"
+    },
+    "min_bone_px": {
+      "value": 1e-06,
+      "unit": "pixel",
+      "source": "A13 zero-vector guard (dot product uses norm product in denominator)",
+      "validation_status": "example_not_frozen"
+    },
+    "max_gap_ms": {
+      "value": 250.0,
+      "unit": "ms",
+      "source": "A13 proposal: ~7.5 frames at 30 fps; longer gaps split a trajectory segment",
+      "validation_status": "example_not_frozen"
+    },
+    "edge_tolerance_ms": {
+      "value": 250.0,
+      "unit": "ms",
+      "source": "A13 proposal: a rep window must be covered by trajectory frames within this distance of both edges",
+      "validation_status": "example_not_frozen"
+    },
+    "hysteresis_deg": {
+      "value": 10.0,
+      "unit": "degree",
+      "source": "A13 proposed reversal prominence for a turning point; deliberately not the old 145 degree gate",
+      "validation_status": "example_not_frozen"
+    },
+    "hysteresis_wrist_ratio": {
+      "value": 0.1,
+      "unit": "body_scale_units",
+      "source": "A13 proposed reversal prominence for wrist-above-shoulder height",
+      "validation_status": "example_not_frozen"
+    },
+    "min_visible_frames": {
+      "value": 3,
+      "unit": "frame",
+      "source": "A13 proposal: minimum visible samples for an extremum",
+      "validation_status": "example_not_frozen"
+    },
+    "min_rom_coverage": {
+      "value": 1.0,
+      "unit": "fraction_of_frames_in_confirmed_rep",
+      "source": "A13 conservative proposal: any missing/low-confidence metric frame hides a possible extremum, so amplitude is unknown",
+      "validation_status": "example_not_frozen"
+    },
+    "min_visible_excursion_deg": {
+      "value": 5.0,
+      "unit": "degree",
+      "source": "A13 proposed observability guard; below it a confirmed rep has no judgeable visible excursion",
+      "validation_status": "example_not_frozen"
+    },
+    "min_visible_excursion_ratio": {
+      "value": 0.05,
+      "unit": "body_scale_units",
+      "source": "A13 proposed observability guard for wrist_above_shoulder",
+      "validation_status": "example_not_frozen"
+    },
+    "smoothing_samples": {
+      "value": 1,
+      "unit": "frame",
+      "source": "A13 default disables smoothing so extrema are not shifted; odd values > 1 use a centered moving average",
+      "validation_status": "example_not_frozen"
+    }
+  },
+  "action_contract": {
+    "curl": {
+      "metric": "elbow_angle_deg",
+      "unit": "deg",
+      "qualified_projections": ["sagittal"],
+      "note": "shoulder-elbow-wrist interior angle; side/sagittal view only"
+    },
+    "lateral_raise": {
+      "metric": "upper_arm_trunk_deg",
+      "unit": "deg",
+      "qualified_projections": ["frontal"],
+      "note": "abduction plane must be visible (front/back view); side view is projection_insufficient"
+    },
+    "shoulder_press": {
+      "metric": "wrist_above_shoulder",
+      "unit": "1",
+      "qualified_projections": ["frontal", "sagittal"],
+      "note": "dimensionless wrist height above the shoulder, positive up"
+    },
+    "bench": {
+      "metric": null,
+      "unit": null,
+      "qualified_projections": [],
+      "note": "no validated camera position in batch 5: amplitude unknown (action_view_unvalidated)"
+    },
+    "fly": {
+      "metric": null,
+      "unit": null,
+      "qualified_projections": [],
+      "note": "no validated camera position in batch 5: amplitude unknown (action_view_unvalidated)"
+    }
+  },
+  "assumptions": [
+    "These are example parameters proposed in batch 5, not frozen thresholds.",
+    "No real keypoint/video dataset exists in E or read-only R/D; all runtime evidence uses synthetic frames.",
+    "The 145 degree gate, 0.8 s duration filter and the first-three-reps reference rule from the original camera.js are not used."
+  ]
+}

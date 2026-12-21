@@ -1,0 +1,772 @@
+{
+  "applicable_path": "frozen_deployment_backup_emg_flex_whole_session_a07_welch_v04",
+  "classes": [
+    "bench",
+    "curl",
+    "fly",
+    "lateral_raise",
+    "shoulder_press"
+  ],
+  "config": {
+    "config_version": "A10-CFG-B5-R1",
+    "path": "configs/A10/classification.v2.json",
+    "sha256": "967ee3595835b39031297d402028c0524299933ea5364f91566200a197e9dc3b"
+  },
+  "contract_version": "1.0.0",
+  "data": {
+    "a07_provider_sample_sha256": "24ad147c13bcc01d38c544229bdef3bc112c1aa2b5246822fb4dea15ba28d863",
+    "feature_csv_no_imu_sha256": "a5d7b7e597b697f9892f9cbb8de5103268b029e2dc941aa568c2fe828a63a5ce",
+    "feature_csv_plan_sha256": "b9419c0817cc9c44a208fb1e68804f1c8339824002b8d640754677c76428d6dc",
+    "matched_control_plan_sha256": "b9419c0817cc9c44a208fb1e68804f1c8339824002b8d640754677c76428d6dc",
+    "no_imu_segments_path": "experiments/A10/batch5/a09_no_imu_emg_flex_segments.json",
+    "no_imu_segments_sha256": "df1549c885a5ceddbc532ea56bf1dfd7e85d39029b8fb0ae9d3220de9fdf5023",
+    "reps_csv_sha256": "475199f88b20ed55954a2734634b15d571e8b67d90083b1b25ffd04ca4dd5958",
+    "source_events_csv_sha256": "a5b1fd87a2d0bf4621f7fc26d2c2fc2ce4176a709550016859ec7d1a3e534b75"
+  },
+  "dependencies": {
+    "joblib": "1.5.2",
+    "jsonschema": "4.25.0",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "pytest": "8.4.2",
+    "python": "3.13.9",
+    "scikit-learn": "1.7.2"
+  },
+  "deployable": true,
+  "end_side_input_contract": {
+    "path": "models/A10/end_side_input_contract.v1.json",
+    "sha256": "679a4be10aa0eddcd25cf84ee27662c9837bf87f12fe34cce0dc580a57cd97b5"
+  },
+  "entries": [
+    {
+      "card": "models/A10/deployment_backup/2.0.0/loso/fold-SIM01/EMG_FLEX_WS/card.json",
+      "feature_scope": "whole_session",
+      "feature_version": "2.0.0+welch-v04",
+      "fold_id": "LOSO-SIM01",
+      "held_out_subject": "SIM01",
+      "mdf_profile": "welch_v04",
+      "mode": "EMG_FLEX_WS",
+      "model_id": "a10_emg_flex_ws_loso-sim01",
+      "model_version": "2.0.0",
+      "role": "loso",
+      "test_subject_ids": [
+        "SIM01"
+      ],
+      "train_example_count": 2967,
+      "train_subject_count": 19,
+      "weights": "models/A10/deployment_backup/2.0.0/loso/fold-SIM01/EMG_FLEX_WS/model.joblib",
+      "weights_sha256": "d3442e334ea1f7c7a06ab3cde8b1af8ef5e3e328165535be5f92f565b7f5d099"
+    },
+    {
+      "card": "models/A10/deployment_backup/2.0.0/loso/fold-SIM02/EMG_FLEX_WS/card.json",
+      "feature_scope": "whole_session",
+      "feature_version": "2.0.0+welch-v04",
+      "fold_id": "LOSO-SIM02",
+      "held_out_subject": "SIM02",
+      "mdf_profile": "welch_v04",
+      "mode": "EMG_FLEX_WS",
+      "model_id": "a10_emg_flex_ws_loso-sim02",
+      "model_version": "2.0.0",
+      "role": "loso",
+      "test_subject_ids": [
+        "SIM02"
+      ],
+      "train_example_count": 2972,
+      "train_subject_count": 19,
+      "weights": "models/A10/deployment_backup/2.0.0/loso/fold-SIM02/EMG_FLEX_WS/model.joblib",
+      "weights_sha256": "2bc11f6e41fcf31cef30468c22b3ab0f1f97ad2db63b6eec2f21af46a1572720"
+    },
+    {
+      "card": "models/A10/deployment_backup/2.0.0/loso/fold-SIM03/EMG_FLEX_WS/card.json",
+      "feature_scope": "whole_session",
+      "feature_version": "2.0.0+welch-v04",
+      "fold_id": "LOSO-SIM03",
+      "held_out_subject": "SIM03",
+      "mdf_profile": "welch_v04",
+      "mode": "EMG_FLEX_WS",
+      "model_id": "a10_emg_flex_ws_loso-sim03",
+      "model_version": "2.0.0",
+      "role": "loso",
+      "test_subject_ids": [
+        "SIM03"
+      ],
+      "train_example_count": 2964,
+      "train_subject_count": 19,
+      "weights": "models/A10/deployment_backup/2.0.0/loso/fold-SIM03/EMG_FLEX_WS/model.joblib",
+      "weights_sha256": "25e41fd9c2c1f407b54ee9b599316ad0524e278c28da3047730b5383acea3ef0"
+    },
+    {
+      "card": "models/A10/deployment_backup/2.0.0/loso/fold-SIM04/EMG_FLEX_WS/card.json",
+      "feature_scope": "whole_session",
+      "feature_version": "2.0.0+welch-v04",
+      "fold_id": "LOSO-SIM04",
+      "held_out_subject": "SIM04",
+      "mdf_profile": "welch_v04",
+      "mode": "EMG_FLEX_WS",
+      "model_id": "a10_emg_flex_ws_loso-sim04",
+      "model_version": "2.0.0",
+      "role": "loso",
+      "test_subject_ids": [
+        "SIM04"
+      ],
+      "train_example_count": 2969,
+      "train_subject_count": 19,
+      "weights": "models/A10/deployment_backup/2.0.0/loso/fold-SIM04/EMG_FLEX_WS/model.joblib",
+      "weights_sha256": "c198a40923b8d034ec8e3a242d1de9af53fec14b140cfe86bb67f37b3a0c2a7b"
+    },
+    {
+      "card": "models/A10/deployment_backup/2.0.0/loso/fold-SIM05/EMG_FLEX_WS/card.json",
+      "feature_scope": "whole_session",
+      "feature_version": "2.0.0+welch-v04",
+      "fold_id": "LOSO-SIM05",
+      "held_out_subject": "SIM05",
+      "mdf_profile": "welch_v04",
+      "mode": "EMG_FLEX_WS",
+      "model_id": "a10_emg_flex_ws_loso-sim05",
+      "model_version": "2.0.0",
+      "role": "loso",
+      "test_subject_ids": [
+        "SIM05"
+      ],
+      "train_example_count": 2969,
+      "train_subject_count": 19,
+      "weights": "models/A10/deployment_backup/2.0.0/loso/fold-SIM05/EMG_FLEX_WS/model.joblib",
+      "weights_sha256": "9e67883b106cd477ecd7a2a22c2d1d5d97025de5c774f97d40116d97e93f13c3"
+    },
+    {
+      "card": "models/A10/deployment_backup/2.0.0/loso/fold-SIM06/EMG_FLEX_WS/card.json",
+      "feature_scope": "whole_session",
+      "feature_version": "2.0.0+welch-v04",
+      "fold_id": "LOSO-SIM06",
+      "held_out_subject": "SIM06",
+      "mdf_profile": "welch_v04",
+      "mode": "EMG_FLEX_WS",
+      "model_id": "a10_emg_flex_ws_loso-sim06",
+      "model_version": "2.0.0",
+      "role": "loso",
+      "test_subject_ids": [
+        "SIM06"
+      ],
+      "train_example_count": 2971,
+      "train_subject_count": 19,
+      "weights": "models/A10/deployment_backup/2.0.0/loso/fold-SIM06/EMG_FLEX_WS/model.joblib",
+      "weights_sha256": "b934fb8fa85f0044fdcf4191a828c647de98cc0b87ed12231fd8e7864d62f98e"
+    },
+    {
+      "card": "models/A10/deployment_backup/2.0.0/loso/fold-SIM07/EMG_FLEX_WS/card.json",
+      "feature_scope": "whole_session",
+      "feature_version": "2.0.0+welch-v04",
+      "fold_id": "LOSO-SIM07",
+      "held_out_subject": "SIM07",
+      "mdf_profile": "welch_v04",
+      "mode": "EMG_FLEX_WS",
+      "model_id": "a10_emg_flex_ws_loso-sim07",
+      "model_version": "2.0.0",
+      "role": "loso",
+      "test_subject_ids": [
+        "SIM07"
+      ],
+      "train_example_count": 2973,
+      "train_subject_count": 19,
+      "weights": "models/A10/deployment_backup/2.0.0/loso/fold-SIM07/EMG_FLEX_WS/model.joblib",
+      "weights_sha256": "a4ee0f32ef890418455980a97c9fc54221a86a1c2d9c818202f535f1138f4ba2"
+    },
+    {
+      "card": "models/A10/deployment_backup/2.0.0/loso/fold-SIM08/EMG_FLEX_WS/card.json",
+      "feature_scope": "whole_session",
+      "feature_version": "2.0.0+welch-v04",
+      "fold_id": "LOSO-SIM08",
+      "held_out_subject": "SIM08",
+      "mdf_profile": "welch_v04",
+      "mode": "EMG_FLEX_WS",
+      "model_id": "a10_emg_flex_ws_loso-sim08",
+      "model_version": "2.0.0",
+      "role": "loso",
+      "test_subject_ids": [
+        "SIM08"
+      ],
+      "train_example_count": 2971,
+      "train_subject_count": 19,
+      "weights": "models/A10/deployment_backup/2.0.0/loso/fold-SIM08/EMG_FLEX_WS/model.joblib",
+      "weights_sha256": "1f0ec0da0aebc04f950b37d5b3631651dec320ee10594f651aefa2f0581a248f"
+    },
+    {
+      "card": "models/A10/deployment_backup/2.0.0/loso/fold-SIM09/EMG_FLEX_WS/card.json",
+      "feature_scope": "whole_session",
+      "feature_version": "2.0.0+welch-v04",
+      "fold_id": "LOSO-SIM09",
+      "held_out_subject": "SIM09",
+      "mdf_profile": "welch_v04",
+      "mode": "EMG_FLEX_WS",
+      "model_id": "a10_emg_flex_ws_loso-sim09",
+      "model_version": "2.0.0",
+      "role": "loso",
+      "test_subject_ids": [
+        "SIM09"
+      ],
+      "train_example_count": 2978,
+      "train_subject_count": 19,
+      "weights": "models/A10/deployment_backup/2.0.0/loso/fold-SIM09/EMG_FLEX_WS/model.joblib",
+      "weights_sha256": "570f91abad97b123595a4b7e9af71587d79feb7e0730ac0e47ae67c284f89f7d"
+    },
+    {
+      "card": "models/A10/deployment_backup/2.0.0/loso/fold-SIM10/EMG_FLEX_WS/card.json",
+      "feature_scope": "whole_session",
+      "feature_version": "2.0.0+welch-v04",
+      "fold_id": "LOSO-SIM10",
+      "held_out_subject": "SIM10",
+      "mdf_profile": "welch_v04",
+      "mode": "EMG_FLEX_WS",
+      "model_id": "a10_emg_flex_ws_loso-sim10",
+      "model_version": "2.0.0",
+      "role": "loso",
+      "test_subject_ids": [
+        "SIM10"
+      ],
+      "train_example_count": 2982,
+      "train_subject_count": 19,
+      "weights": "models/A10/deployment_backup/2.0.0/loso/fold-SIM10/EMG_FLEX_WS/model.joblib",
+      "weights_sha256": "94e6c2f0018141fe5a333c7043efe7fa99494e37edaf2d74dacc8532b0d91453"
+    },
+    {
+      "card": "models/A10/deployment_backup/2.0.0/loso/fold-SIM11/EMG_FLEX_WS/card.json",
+      "feature_scope": "whole_session",
+      "feature_version": "2.0.0+welch-v04",
+      "fold_id": "LOSO-SIM11",
+      "held_out_subject": "SIM11",
+      "mdf_profile": "welch_v04",
+      "mode": "EMG_FLEX_WS",
+      "model_id": "a10_emg_flex_ws_loso-sim11",
+      "model_version": "2.0.0",
+      "role": "loso",
+      "test_subject_ids": [
+        "SIM11"
+      ],
+      "train_example_count": 2964,
+      "train_subject_count": 19,
+      "weights": "models/A10/deployment_backup/2.0.0/loso/fold-SIM11/EMG_FLEX_WS/model.joblib",
+      "weights_sha256": "c034f2c556fd1c039b448433a5e051579759374f9b1b158988180ccf208ead4d"
+    },
+    {
+      "card": "models/A10/deployment_backup/2.0.0/loso/fold-SIM12/EMG_FLEX_WS/card.json",
+      "feature_scope": "whole_session",
+      "feature_version": "2.0.0+welch-v04",
+      "fold_id": "LOSO-SIM12",
+      "held_out_subject": "SIM12",
+      "mdf_profile": "welch_v04",
+      "mode": "EMG_FLEX_WS",
+      "model_id": "a10_emg_flex_ws_loso-sim12",
+      "model_version": "2.0.0",
+      "role": "loso",
+      "test_subject_ids": [
+        "SIM12"
+      ],
+      "train_example_count": 2972,
+      "train_subject_count": 19,
+      "weights": "models/A10/deployment_backup/2.0.0/loso/fold-SIM12/EMG_FLEX_WS/model.joblib",
+      "weights_sha256": "98affeb2b46de9191af7e9d1d57d97d0bb1775e652825015a64bd1bf38b9ec83"
+    },
+    {
+      "card": "models/A10/deployment_backup/2.0.0/loso/fold-SIM13/EMG_FLEX_WS/card.json",
+      "feature_scope": "whole_session",
+      "feature_version": "2.0.0+welch-v04",
+      "fold_id": "LOSO-SIM13",
+      "held_out_subject": "SIM13",
+      "mdf_profile": "welch_v04",
+      "mode": "EMG_FLEX_WS",
+      "model_id": "a10_emg_flex_ws_loso-sim13",
+      "model_version": "2.0.0",
+      "role": "loso",
+      "test_subject_ids": [
+        "SIM13"
+      ],
+      "train_example_count": 2967,
+      "train_subject_count": 19,
+      "weights": "models/A10/deployment_backup/2.0.0/loso/fold-SIM13/EMG_FLEX_WS/model.joblib",
+      "weights_sha256": "311360ad367d2f83b3e6dadcc79012dcb67463895fb1ed8aaad44c126ea1f331"
+    },
+    {
+      "card": "models/A10/deployment_backup/2.0.0/loso/fold-SIM14/EMG_FLEX_WS/card.json",
+      "feature_scope": "whole_session",
+      "feature_version": "2.0.0+welch-v04",
+      "fold_id": "LOSO-SIM14",
+      "held_out_subject": "SIM14",
+      "mdf_profile": "welch_v04",
+      "mode": "EMG_FLEX_WS",
+      "model_id": "a10_emg_flex_ws_loso-sim14",
+      "model_version": "2.0.0",
+      "role": "loso",
+      "test_subject_ids": [
+        "SIM14"
+      ],
+      "train_example_count": 2958,
+      "train_subject_count": 19,
+      "weights": "models/A10/deployment_backup/2.0.0/loso/fold-SIM14/EMG_FLEX_WS/model.joblib",
+      "weights_sha256": "b246a2578729eb6d99e333400de454cde50bc22ecd0fa1d54fb69501a24f5d7b"
+    },
+    {
+      "card": "models/A10/deployment_backup/2.0.0/loso/fold-SIM15/EMG_FLEX_WS/card.json",
+      "feature_scope": "whole_session",
+      "feature_version": "2.0.0+welch-v04",
+      "fold_id": "LOSO-SIM15",
+      "held_out_subject": "SIM15",
+      "mdf_profile": "welch_v04",
+      "mode": "EMG_FLEX_WS",
+      "model_id": "a10_emg_flex_ws_loso-sim15",
+      "model_version": "2.0.0",
+      "role": "loso",
+      "test_subject_ids": [
+        "SIM15"
+      ],
+      "train_example_count": 2967,
+      "train_subject_count": 19,
+      "weights": "models/A10/deployment_backup/2.0.0/loso/fold-SIM15/EMG_FLEX_WS/model.joblib",
+      "weights_sha256": "77784b5388492b76c09d77299c229b0007c2e76ab415752f7640fe4e8a2abdf3"
+    },
+    {
+      "card": "models/A10/deployment_backup/2.0.0/loso/fold-SIM16/EMG_FLEX_WS/card.json",
+      "feature_scope": "whole_session",
+      "feature_version": "2.0.0+welch-v04",
+      "fold_id": "LOSO-SIM16",
+      "held_out_subject": "SIM16",
+      "mdf_profile": "welch_v04",
+      "mode": "EMG_FLEX_WS",
+      "model_id": "a10_emg_flex_ws_loso-sim16",
+      "model_version": "2.0.0",
+      "role": "loso",
+      "test_subject_ids": [
+        "SIM16"
+      ],
+      "train_example_count": 2966,
+      "train_subject_count": 19,
+      "weights": "models/A10/deployment_backup/2.0.0/loso/fold-SIM16/EMG_FLEX_WS/model.joblib",
+      "weights_sha256": "93faa4c32f15f8b8ed7491798a809c9170530d7c875aaea227b5598dc8805c08"
+    },
+    {
+      "card": "models/A10/deployment_backup/2.0.0/loso/fold-SIM17/EMG_FLEX_WS/card.json",
+      "feature_scope": "whole_session",
+      "feature_version": "2.0.0+welch-v04",
+      "fold_id": "LOSO-SIM17",
+      "held_out_subject": "SIM17",
+      "mdf_profile": "welch_v04",
+      "mode": "EMG_FLEX_WS",
+      "model_id": "a10_emg_flex_ws_loso-sim17",
+      "model_version": "2.0.0",
+      "role": "loso",
+      "test_subject_ids": [
+        "SIM17"
+      ],
+      "train_example_count": 2968,
+      "train_subject_count": 19,
+      "weights": "models/A10/deployment_backup/2.0.0/loso/fold-SIM17/EMG_FLEX_WS/model.joblib",
+      "weights_sha256": "ff46c7796ea4243f8b6590538cf30050835af238b9d6ea8e224ac0c11efaeca2"
+    },
+    {
+      "card": "models/A10/deployment_backup/2.0.0/loso/fold-SIM18/EMG_FLEX_WS/card.json",
+      "feature_scope": "whole_session",
+      "feature_version": "2.0.0+welch-v04",
+      "fold_id": "LOSO-SIM18",
+      "held_out_subject": "SIM18",
+      "mdf_profile": "welch_v04",
+      "mode": "EMG_FLEX_WS",
+      "model_id": "a10_emg_flex_ws_loso-sim18",
+      "model_version": "2.0.0",
+      "role": "loso",
+      "test_subject_ids": [
+        "SIM18"
+      ],
+      "train_example_count": 2968,
+      "train_subject_count": 19,
+      "weights": "models/A10/deployment_backup/2.0.0/loso/fold-SIM18/EMG_FLEX_WS/model.joblib",
+      "weights_sha256": "4263fddb114643f3137f22eebab0f85ea2bcd4c20659d98bf04781160f801ed1"
+    },
+    {
+      "card": "models/A10/deployment_backup/2.0.0/loso/fold-SIM19/EMG_FLEX_WS/card.json",
+      "feature_scope": "whole_session",
+      "feature_version": "2.0.0+welch-v04",
+      "fold_id": "LOSO-SIM19",
+      "held_out_subject": "SIM19",
+      "mdf_profile": "welch_v04",
+      "mode": "EMG_FLEX_WS",
+      "model_id": "a10_emg_flex_ws_loso-sim19",
+      "model_version": "2.0.0",
+      "role": "loso",
+      "test_subject_ids": [
+        "SIM19"
+      ],
+      "train_example_count": 2970,
+      "train_subject_count": 19,
+      "weights": "models/A10/deployment_backup/2.0.0/loso/fold-SIM19/EMG_FLEX_WS/model.joblib",
+      "weights_sha256": "98ea17a0d0c81dbfa1d5fb605c674e6ba45a9486472d0c33c9b5476b8fd8ee57"
+    },
+    {
+      "card": "models/A10/deployment_backup/2.0.0/loso/fold-SIM20/EMG_FLEX_WS/card.json",
+      "feature_scope": "whole_session",
+      "feature_version": "2.0.0+welch-v04",
+      "fold_id": "LOSO-SIM20",
+      "held_out_subject": "SIM20",
+      "mdf_profile": "welch_v04",
+      "mode": "EMG_FLEX_WS",
+      "model_id": "a10_emg_flex_ws_loso-sim20",
+      "model_version": "2.0.0",
+      "role": "loso",
+      "test_subject_ids": [
+        "SIM20"
+      ],
+      "train_example_count": 2959,
+      "train_subject_count": 19,
+      "weights": "models/A10/deployment_backup/2.0.0/loso/fold-SIM20/EMG_FLEX_WS/model.joblib",
+      "weights_sha256": "8dadf0ea88b305fe03e1856c743cd4ee74d29dc7f0b9af0c20d0dd91faa3d8a2"
+    },
+    {
+      "card": "models/A10/deployment_backup/2.0.0/full/EMG_FLEX_WS/card.json",
+      "feature_scope": "whole_session",
+      "feature_version": "2.0.0+welch-v04",
+      "fold_id": "full",
+      "held_out_subject": null,
+      "mdf_profile": "welch_v04",
+      "mode": "EMG_FLEX_WS",
+      "model_id": "a10_emg_flex_ws_full",
+      "model_version": "2.0.0",
+      "role": "full",
+      "test_subject_ids": null,
+      "train_example_count": 3125,
+      "train_subject_count": 20,
+      "weights": "models/A10/deployment_backup/2.0.0/full/EMG_FLEX_WS/model.joblib",
+      "weights_sha256": "8ba92140e5c8f61f50afbbe81397954c817c91a9c5a33a216796e60ecc25b75d"
+    }
+  ],
+  "evaluation": {
+    "a06_review_integration": "experiments/A10/batch5/a06_review_integration_metrics.json",
+    "a07_sample_parity_path": "experiments/A10/batch5/a07_sample_provider_parity.json",
+    "feature_coverage_path": "experiments/A10/batch5/a07_whole_session_feature_coverage.json",
+    "loso_metrics": {
+      "accuracy": 0.66816,
+      "errors": 1037,
+      "macro_f1": 0.6622984347043509,
+      "n": 3125,
+      "per_fold": [
+        {
+          "accuracy": 0.6392405063291139,
+          "correct": 101,
+          "errors": 57,
+          "fold_id": "LOSO-SIM01",
+          "held_out_subject": "SIM01",
+          "test_example_count": 158,
+          "train_example_count": 2967
+        },
+        {
+          "accuracy": 0.7124183006535948,
+          "correct": 109,
+          "errors": 44,
+          "fold_id": "LOSO-SIM02",
+          "held_out_subject": "SIM02",
+          "test_example_count": 153,
+          "train_example_count": 2972
+        },
+        {
+          "accuracy": 0.7080745341614907,
+          "correct": 114,
+          "errors": 47,
+          "fold_id": "LOSO-SIM03",
+          "held_out_subject": "SIM03",
+          "test_example_count": 161,
+          "train_example_count": 2964
+        },
+        {
+          "accuracy": 0.6474358974358975,
+          "correct": 101,
+          "errors": 55,
+          "fold_id": "LOSO-SIM04",
+          "held_out_subject": "SIM04",
+          "test_example_count": 156,
+          "train_example_count": 2969
+        },
+        {
+          "accuracy": 0.5833333333333334,
+          "correct": 91,
+          "errors": 65,
+          "fold_id": "LOSO-SIM05",
+          "held_out_subject": "SIM05",
+          "test_example_count": 156,
+          "train_example_count": 2969
+        },
+        {
+          "accuracy": 0.6493506493506493,
+          "correct": 100,
+          "errors": 54,
+          "fold_id": "LOSO-SIM06",
+          "held_out_subject": "SIM06",
+          "test_example_count": 154,
+          "train_example_count": 2971
+        },
+        {
+          "accuracy": 0.8026315789473685,
+          "correct": 122,
+          "errors": 30,
+          "fold_id": "LOSO-SIM07",
+          "held_out_subject": "SIM07",
+          "test_example_count": 152,
+          "train_example_count": 2973
+        },
+        {
+          "accuracy": 0.6753246753246753,
+          "correct": 104,
+          "errors": 50,
+          "fold_id": "LOSO-SIM08",
+          "held_out_subject": "SIM08",
+          "test_example_count": 154,
+          "train_example_count": 2971
+        },
+        {
+          "accuracy": 0.6326530612244898,
+          "correct": 93,
+          "errors": 54,
+          "fold_id": "LOSO-SIM09",
+          "held_out_subject": "SIM09",
+          "test_example_count": 147,
+          "train_example_count": 2978
+        },
+        {
+          "accuracy": 0.6713286713286714,
+          "correct": 96,
+          "errors": 47,
+          "fold_id": "LOSO-SIM10",
+          "held_out_subject": "SIM10",
+          "test_example_count": 143,
+          "train_example_count": 2982
+        },
+        {
+          "accuracy": 0.6956521739130435,
+          "correct": 112,
+          "errors": 49,
+          "fold_id": "LOSO-SIM11",
+          "held_out_subject": "SIM11",
+          "test_example_count": 161,
+          "train_example_count": 2964
+        },
+        {
+          "accuracy": 0.6405228758169934,
+          "correct": 98,
+          "errors": 55,
+          "fold_id": "LOSO-SIM12",
+          "held_out_subject": "SIM12",
+          "test_example_count": 153,
+          "train_example_count": 2972
+        },
+        {
+          "accuracy": 0.620253164556962,
+          "correct": 98,
+          "errors": 60,
+          "fold_id": "LOSO-SIM13",
+          "held_out_subject": "SIM13",
+          "test_example_count": 158,
+          "train_example_count": 2967
+        },
+        {
+          "accuracy": 0.8682634730538922,
+          "correct": 145,
+          "errors": 22,
+          "fold_id": "LOSO-SIM14",
+          "held_out_subject": "SIM14",
+          "test_example_count": 167,
+          "train_example_count": 2958
+        },
+        {
+          "accuracy": 0.6392405063291139,
+          "correct": 101,
+          "errors": 57,
+          "fold_id": "LOSO-SIM15",
+          "held_out_subject": "SIM15",
+          "test_example_count": 158,
+          "train_example_count": 2967
+        },
+        {
+          "accuracy": 0.5094339622641509,
+          "correct": 81,
+          "errors": 78,
+          "fold_id": "LOSO-SIM16",
+          "held_out_subject": "SIM16",
+          "test_example_count": 159,
+          "train_example_count": 2966
+        },
+        {
+          "accuracy": 0.6242038216560509,
+          "correct": 98,
+          "errors": 59,
+          "fold_id": "LOSO-SIM17",
+          "held_out_subject": "SIM17",
+          "test_example_count": 157,
+          "train_example_count": 2968
+        },
+        {
+          "accuracy": 0.6624203821656051,
+          "correct": 104,
+          "errors": 53,
+          "fold_id": "LOSO-SIM18",
+          "held_out_subject": "SIM18",
+          "test_example_count": 157,
+          "train_example_count": 2968
+        },
+        {
+          "accuracy": 0.6451612903225806,
+          "correct": 100,
+          "errors": 55,
+          "fold_id": "LOSO-SIM19",
+          "held_out_subject": "SIM19",
+          "test_example_count": 155,
+          "train_example_count": 2970
+        },
+        {
+          "accuracy": 0.7228915662650602,
+          "correct": 120,
+          "errors": 46,
+          "fold_id": "LOSO-SIM20",
+          "held_out_subject": "SIM20",
+          "test_example_count": 166,
+          "train_example_count": 2959
+        }
+      ]
+    },
+    "metrics_path": "experiments/A10/batch5/deployment_backup_metrics.json",
+    "primary": "deployment backup LOSO: training-side no-IMU predicted OOF boundaries",
+    "same_fold_plan_a07_control": {
+      "accuracy": 0.7305389221556886,
+      "errors": 855,
+      "historical_given_lr_comparison": {
+        "accuracy_delta_new_minus_old": -0.0028364323983611772,
+        "method": "same 3173 given intervals and same 20 LOSO folds; only features/old weights differ from old historical given L/LR (history_bin256 table)",
+        "new_a07_plan_lr_accuracy": 0.7305389221556886,
+        "new_a07_plan_lr_errors": 855,
+        "new_corrected_old_wrong": 61,
+        "old_correct_new_wrong": 70,
+        "old_historical_lr_accuracy": 0.7333753545540498,
+        "old_historical_lr_errors": 846,
+        "old_to_new_prediction_changes": 158
+      },
+      "macro_f1": 0.7253590464424258,
+      "n": 3173
+    },
+    "training_audit_path": "experiments/A10/batch5/training_audit.json"
+  },
+  "feature_spec": {
+    "algorithm_version": "welch_v04",
+    "band_hz": [
+      20.0,
+      210.0
+    ],
+    "branch": "raw",
+    "dimension": 14,
+    "feature_id": "a10_emg_flex_lr_14d_whole_session",
+    "feature_scope": "whole_session",
+    "feature_version": "2.0.0+welch-v04",
+    "mdf_profile": "welch_v04",
+    "names": [
+      "emg_rms_uV",
+      "emg_mdf_Hz",
+      "flex_delta_p10_ADC",
+      "flex_delta_p50_ADC",
+      "flex_delta_p90_ADC",
+      "flex_delta_p100_ADC",
+      "emg_rel_mean_q1",
+      "emg_rel_mean_q2",
+      "emg_rel_mean_q3",
+      "emg_rel_mean_q4",
+      "flex_rel_mean_q1",
+      "flex_rel_mean_q2",
+      "flex_rel_mean_q3",
+      "flex_rel_mean_q4"
+    ],
+    "overlap_samples": 128,
+    "profile": "EMG_FLEX_WS",
+    "sampling_rate_hz": 500.0,
+    "units": [
+      "uV",
+      "Hz",
+      "ADC",
+      "ADC",
+      "ADC",
+      "ADC",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "window_samples": 256,
+    "window_type": "hann_periodic"
+  },
+  "freeze_id": "A10-FREEZE-B5-R1",
+  "freeze_record": "models/A10/FREEZE-B5-R1.json",
+  "frozen_at_utc": "2026-12-20T23:03:58.123644+00:00",
+  "full_deployment_card": {
+    "model_id": "a10_emg_flex_ws_full",
+    "model_version": "2.0.0",
+    "path": "models/A10/deployment_backup/2.0.0/full/EMG_FLEX_WS/card.json",
+    "weights_sha256": "8ba92140e5c8f61f50afbbe81397954c817c91a9c5a33a216796e60ecc25b75d"
+  },
+  "full_model_count": 1,
+  "loso_model_count": 20,
+  "mdf": {
+    "algorithm_version": "welch_v04",
+    "band_hz": [
+      20.0,
+      210.0
+    ],
+    "branch": "raw",
+    "feature_version": "2.0.0+welch-v04",
+    "not_compatible_with": [
+      "history_bin256 / rep / batch4 L/LR weights",
+      "any phase-scope MDF average"
+    ],
+    "overlap_samples": 128,
+    "profile": "welch_v04",
+    "provenance": "A07-B5-R1 whole_session_features on [rep.start_ms, rep.end_ms) raw EMG+FLEX; not phase average; not history_bin256 table",
+    "sampling_rate_hz": 500.0,
+    "scope": "whole_session",
+    "window_samples": 256,
+    "window_type": "hann_periodic"
+  },
+  "model_count": 21,
+  "model_family": "deployment_backup_emg_flex_whole_session",
+  "model_version": "2.0.0",
+  "module_training_run_id": "A10-B5-EMGWS-OOF-20261221",
+  "module_version": "A10-B5-R1",
+  "notes": [
+    "This family is a new batch-5 training run; every weight SHA-256 is distinct from all 105 batch-4 model weights.",
+    "Training intervals are training-side cross-fitted no-IMU OOF predicted segments, not historical plan/table features; the extra plan-boundary control is kept only as metrics, not deployment weights.",
+    "MDF profile welch_v04 and feature_scope whole_session are exact; phase-scope features and history_bin256/rep features must be rejected.",
+    "No end-side JS implementation is claimed; end-side contract is recorded separately for A17.",
+    "Full model is the frozen deployment weight after LOSO validation; it saw all 20 subjects' training-side OOF predictions and is not an external independent test."
+  ],
+  "purpose": "frozen batch-5 deployment backup for no-IMU EMG+FLEX whole-session classification",
+  "random_forest": {
+    "class_weight": "balanced_subsample",
+    "max_features": "sqrt",
+    "min_samples_leaf": 2,
+    "n_estimators": 100,
+    "n_jobs": 4,
+    "n_jobs_runtime_recorded": 4,
+    "random_state": 20261130
+  },
+  "schema_version": "a10.artifact_manifest.v1",
+  "status": "FROZEN_BATCH5",
+  "training": {
+    "artifact_exclusion": "none in historical replay; deployment gate still rejects explicit emg_artifact; historical flags not mapped to predicted segments",
+    "boundary_source": "A09 historical FLEX-gap splitting applied to saved A08 EMG+FLEX predictions (derived in batch5)",
+    "feature_source": "smartmuscle.emg_features.whole_session_features A07-B5-R1 (reference Python provider)",
+    "fold_rule": "leave one subject out; train on other 19 subjects' A08 OOF no-IMU EMG+FLEX predicted intervals; evaluate heldout subject; full model trains on all 20",
+    "freshly_retrained": true,
+    "n_train_per_fold_max": 2982,
+    "n_train_per_fold_min": 2958,
+    "n_training_rows_total": 3125,
+    "nested_a08_retraining": false,
+    "seed": 20261130,
+    "test_subject_used_in_fit": false,
+    "training_run_id": "A10-B5-EMGWS-OOF-20261221",
+    "upstream_crossfit": "per-subject A08 OOF predicted boundaries; heldout subject rows excluded from each fit"
+  }
+}

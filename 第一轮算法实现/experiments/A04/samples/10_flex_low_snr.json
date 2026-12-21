@@ -1,0 +1,430 @@
+{
+  "sample_id": "A04-B3-SAMPLE-10",
+  "title": "近噪声：峰谷幅度 < 3σ_FLEX → flex_low_snr，relative_drop=null（不除零）",
+  "contract_version": "1.0.0",
+  "algorithm_version": "A04-B3-R1",
+  "config_version": "A04-CFG-B3-R1",
+  "entry": "analyze_flex(samples, calibration, interval) -> FlexEvidence",
+  "input": {
+    "calibration": {
+      "schema_version": "1.0.0",
+      "record_type": "calibration",
+      "id": "cal-a04-sample-three-trials",
+      "revision": 1,
+      "source_ids": [
+        "rest-flex-demo",
+        "trial-flex-1",
+        "trial-flex-2",
+        "trial-flex-3",
+        "bind-a04-1"
+      ],
+      "event_time_ms": 10700.0,
+      "available_at_ms": 10700.0,
+      "revision_time_ms": 10700.0,
+      "device_id": "dev-a04-1",
+      "binding_segment_id": "bind-a04-1",
+      "session_id": "sess-a04-1",
+      "calibration_version": "A04-B3-R1",
+      "method": "rest_reference_three_trials_flex_polarity_v1",
+      "parameters": {
+        "algorithm_version": "A04-B3-R1",
+        "config_version": "A04-CFG-B3-R1",
+        "contract_version": "1.0.0",
+        "reasons": [],
+        "channels": {
+          "emg": {
+            "calibrated": true,
+            "reason": null,
+            "rest_mean_uV": 0.01451670221291857,
+            "rest_sigma_uV": 1.5822458390878062,
+            "rest_rms_uV": 1.581817922919463,
+            "ref_p50_uV": 100.02509294053688,
+            "ref_p90_uV": 102.19525104341162,
+            "ref_method": "percentile_abs_deviation_from_rest_mean_during_loading",
+            "ref_reason": null
+          },
+          "gyro": {
+            "calibrated": true,
+            "reason": null,
+            "bias_rad_s": [
+              0.010001888818869643,
+              -0.02000214824489395,
+              0.005018284453289837
+            ],
+            "sigma_rad_s": [
+              0.0014165713266473517,
+              0.001416282688318237,
+              0.0014158158557520753
+            ]
+          },
+          "flex": {
+            "calibrated": true,
+            "reason": null,
+            "rest_median_adc": 100.0,
+            "sigma_adc": 0.5930400000000084,
+            "polarity": 1,
+            "trials_consistent": true,
+            "trial_polarities": [
+              1,
+              1,
+              1
+            ],
+            "trial_amplitudes_adc": [
+              40.0,
+              40.0,
+              40.0
+            ],
+            "amplitude_cv": 0.0,
+            "mean_amplitude_adc": 40.0,
+            "noise_epsilon_adc": 1.7791200000000253,
+            "n_trials_valid": 3
+          },
+          "mount": {
+            "main_axis_device": [
+              0.999999898560482,
+              6.58672735496933e-05,
+              -0.00044557886841846693
+            ],
+            "axis_consistency": 1.0,
+            "axis_valid": true,
+            "reason": "insufficient_posture_constraints",
+            "rotation": {
+              "calibrated": false,
+              "matrix": null,
+              "determinant": null,
+              "orthogonality_max_error": null,
+              "direction": null,
+              "body_frame": null,
+              "reason": "insufficient_posture_constraints",
+              "status": "unavailable"
+            },
+            "calibrated": false
+          }
+        },
+        "rest": {
+          "status": "valid",
+          "usable": true,
+          "reasons": [],
+          "checks": {
+            "gap": {
+              "ok": true,
+              "channels": {
+                "emg": {
+                  "ok": true,
+                  "median_dt_ms": 2.0,
+                  "max_gap_ms": 2.0,
+                  "coverage_ms": 3200.0,
+                  "coverage_fraction": 1.0,
+                  "n": 1600
+                },
+                "gyro": {
+                  "ok": true,
+                  "median_dt_ms": 10.0,
+                  "max_gap_ms": 10.0,
+                  "coverage_ms": 3200.0,
+                  "coverage_fraction": 1.0,
+                  "n": 320
+                },
+                "flex": {
+                  "ok": true,
+                  "median_dt_ms": 20.0,
+                  "max_gap_ms": 20.0,
+                  "coverage_ms": 3200.0,
+                  "coverage_fraction": 1.0,
+                  "n": 160
+                }
+              }
+            },
+            "saturation": {
+              "ok": true
+            },
+            "flatline": {
+              "ok": true
+            },
+            "motion": {
+              "ok": true,
+              "gyro_p95_norm_rad_s": 0.025046619985433564,
+              "gyro_limit_rad_s": 0.05,
+              "emg_activity_ratio": 1.0136490570516763,
+              "emg_activity_ratio_max": 4.0
+            },
+            "flex_drift": {
+              "ok": true,
+              "first_quarter_median_adc": 100.0,
+              "last_quarter_median_adc": 100.0,
+              "shift_adc": 0.0,
+              "limit_adc": 2.372160000000034
+            },
+            "duration": {
+              "ok": true,
+              "duration_ms": 3200.0,
+              "min_duration_ms": 3000.0
+            }
+          },
+          "estimates": {
+            "emg": {
+              "mean_uV": 0.01451670221291857,
+              "sigma_uV": 1.5822458390878062,
+              "rms_uV": 1.581817922919463,
+              "n": 1600
+            },
+            "gyro": {
+              "bias_rad_s": [
+                0.010001888818869643,
+                -0.02000214824489395,
+                0.005018284453289837
+              ],
+              "sigma_rad_s": [
+                0.0014165713266473517,
+                0.001416282688318237,
+                0.0014158158557520753
+              ],
+              "n": 320
+            },
+            "flex": {
+              "rest_median_adc": 100.0,
+              "sigma_adc": 0.5930400000000084,
+              "std_adc": 0.40125589006042106,
+              "n": 160
+            }
+          },
+          "sample_counts": {
+            "emg": 1600,
+            "gyro": 320,
+            "flex": 160
+          },
+          "duration_ms": 3200.0,
+          "source_ids": [
+            "rest-flex-demo"
+          ],
+          "config_version": "A04-CFG-B3-R1",
+          "algorithm_version": "A04-B3-R1"
+        },
+        "trials": [
+          {
+            "index": 1,
+            "valid": true,
+            "reasons": [],
+            "motion": "concentric",
+            "direction_verified": true,
+            "start_ms": 3200.0,
+            "end_ms": 5700.0,
+            "loading_interval_ms": [
+              3700.0,
+              4400.0
+            ],
+            "loading_samples": 35,
+            "signed_loading_change_adc": 40.0,
+            "amplitude_adc": 40.0,
+            "polarity": 1,
+            "emg_p50_uV": 100.02509294053688,
+            "emg_p90_uV": 102.19525104341162,
+            "main_axis_device": [
+              0.999999898560482,
+              6.58672735496933e-05,
+              -0.00044557886841846693
+            ],
+            "axis_consistency": null,
+            "source_ids": [
+              "trial-flex-1"
+            ],
+            "n_flex_samples": 125,
+            "noise_epsilon_adc": 1.7791200000000253,
+            "loading_sign_consistency": 1.0,
+            "loading_gyro_mean_rad_s": [
+              0.39999001152626334,
+              2.634625417889669e-05,
+              -0.00017822711479383458
+            ]
+          },
+          {
+            "index": 2,
+            "valid": true,
+            "reasons": [],
+            "motion": "concentric",
+            "direction_verified": true,
+            "start_ms": 5700.0,
+            "end_ms": 8200.0,
+            "loading_interval_ms": [
+              6200.0,
+              6900.0
+            ],
+            "loading_samples": 35,
+            "signed_loading_change_adc": 40.0,
+            "amplitude_adc": 40.0,
+            "polarity": 1,
+            "emg_p50_uV": 100.02509294053688,
+            "emg_p90_uV": 102.19525104341162,
+            "main_axis_device": [
+              0.999999898560482,
+              6.58672735496933e-05,
+              -0.00044557886841846693
+            ],
+            "axis_consistency": null,
+            "source_ids": [
+              "trial-flex-2"
+            ],
+            "n_flex_samples": 125,
+            "noise_epsilon_adc": 1.7791200000000253,
+            "loading_sign_consistency": 1.0,
+            "loading_gyro_mean_rad_s": [
+              0.39999001152626334,
+              2.634625417889669e-05,
+              -0.00017822711479383458
+            ]
+          },
+          {
+            "index": 3,
+            "valid": true,
+            "reasons": [],
+            "motion": "concentric",
+            "direction_verified": true,
+            "start_ms": 8200.0,
+            "end_ms": 10700.0,
+            "loading_interval_ms": [
+              8700.0,
+              9400.0
+            ],
+            "loading_samples": 35,
+            "signed_loading_change_adc": 40.0,
+            "amplitude_adc": 40.0,
+            "polarity": 1,
+            "emg_p50_uV": 100.02509294053688,
+            "emg_p90_uV": 102.19525104341162,
+            "main_axis_device": [
+              0.999999898560482,
+              6.58672735496933e-05,
+              -0.00044557886841846693
+            ],
+            "axis_consistency": null,
+            "source_ids": [
+              "trial-flex-3"
+            ],
+            "n_flex_samples": 125,
+            "noise_epsilon_adc": 1.7791200000000253,
+            "loading_sign_consistency": 1.0,
+            "loading_gyro_mean_rad_s": [
+              0.39999001152626334,
+              2.634625417889669e-05,
+              -0.00017822711479383458
+            ]
+          }
+        ],
+        "emg_reference": {
+          "p50_uV": 100.02509294053688,
+          "p90_uV": 102.19525104341162,
+          "n": 1050,
+          "method": "percentile_abs_deviation_from_rest_mean_during_loading",
+          "reason": null
+        },
+        "gain": {
+          "emg": {
+            "available": false,
+            "alpha": null,
+            "numerator": null,
+            "denominator": null,
+            "unit": "1",
+            "reason": "no_reliable_personal_reference"
+          },
+          "flex": {
+            "available": false,
+            "alpha": null,
+            "numerator": null,
+            "denominator": null,
+            "unit": "1",
+            "reason": "no_reliable_personal_reference"
+          },
+          "cross_day_comparison": "blocked_until_A16_conditions_verified",
+          "note": "alpha is descriptive only; 缺可靠个人参考时保留原始 µV / ADC，不制造跨日可比性"
+        },
+        "notes": [
+          "deployment standard calibration: rest + 3 verified trials; not historical first-5s",
+          "FLEX polarity gate only: use_flex iff channels.flex.calibrated and polarity in {+1,-1}",
+          "R_mount solved only with posture constraints; otherwise main_axis_device retained",
+          "thresholds are example defaults in configs/A04/calibration.json; not validated on real rewear data"
+        ]
+      },
+      "valid_from_ms": 10700.0,
+      "valid_to_ms": null,
+      "status": "valid"
+    },
+    "samples": {
+      "t_ms": [
+        0.0,
+        20.0,
+        40.0,
+        60.0,
+        80.0,
+        100.0,
+        120.0
+      ],
+      "adc": [
+        100.0,
+        100.0,
+        100.3,
+        100.6,
+        100.3,
+        100.1,
+        100.0
+      ]
+    },
+    "interval": [
+      60.0,
+      120.0
+    ]
+  },
+  "expected": {
+    "algorithm_version": "A04-B3-R1",
+    "config_version": "A04-CFG-B3-R1",
+    "decision": "unavailable",
+    "status": "unavailable",
+    "reason": "flex_low_snr",
+    "reasons": [
+      "flex_low_snr"
+    ],
+    "split_allowed": false,
+    "handoff": null,
+    "interval": {
+      "start_ms": 60.0,
+      "end_ms": 120.0
+    },
+    "window": {
+      "start_ms": 0.0,
+      "end_ms": 120.0
+    },
+    "features": {
+      "delta_base_adc": 0.0,
+      "delta_peak_adc": 0.5999999999999943,
+      "delta_valley_adc": null,
+      "relative_drop": null,
+      "noise_epsilon_adc": 1.7791200000000253,
+      "noise_sigma_adc": 0.5930400000000084,
+      "valley_dwell_ms": null,
+      "plateau_dwell_ms": null,
+      "reload_rise_adc": null,
+      "reload_slope_adc_per_s": null,
+      "zero_residual_adc": null,
+      "peak_t_ms": 60.0,
+      "valley_t_ms": null,
+      "n_window_samples": 7,
+      "n_interval_samples": 3,
+      "n_post_samples": null
+    },
+    "quality": 0.0,
+    "source_ids": [
+      "rest-flex-demo",
+      "trial-flex-1",
+      "trial-flex-2",
+      "trial-flex-3",
+      "bind-a04-1"
+    ],
+    "calibration": {
+      "id": "cal-a04-sample-three-trials",
+      "version": "A04-B3-R1"
+    },
+    "binding_segment_id": "bind-a04-1",
+    "session_id": "sess-a04-1",
+    "directional_features_available": true,
+    "notes": []
+  }
+}

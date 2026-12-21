@@ -1,0 +1,428 @@
+[
+  {
+    "file": "tests/fixtures/contracts/invalid/negative_duration.json",
+    "mode": "single",
+    "description": "half-open phase interval with end_ms < start_ms",
+    "expected_code": "INVALID_INTERVAL",
+    "actual_valid": false,
+    "first_deviation": {
+      "code": "INVALID_INTERVAL",
+      "path": "$.end_ms",
+      "message": "half-open interval requires end_ms > start_ms, got [3300.0, 3100.0)"
+    },
+    "all_codes": [
+      "INVALID_INTERVAL"
+    ],
+    "invalid_input_records": {
+      "schema_version": "1.0.0",
+      "record_type": "phase",
+      "id": "phase-negative-duration",
+      "revision": 1,
+      "source_ids": [
+        "rep-1"
+      ],
+      "event_time_ms": 3300.0,
+      "available_at_ms": 3400.0,
+      "revision_time_ms": 3500.0,
+      "rep_id": "rep-1",
+      "phase_type": "concentric",
+      "start_ms": 3300.0,
+      "end_ms": 3100.0,
+      "start_error_ms": 15.0,
+      "end_error_ms": 20.0,
+      "status": "confirmed"
+    }
+  },
+  {
+    "file": "tests/fixtures/contracts/invalid/quality_out_of_range.json",
+    "mode": "single",
+    "description": "quality=1.2 is outside [0,1]",
+    "expected_code": "SCHEMA_MAXIMUM",
+    "actual_valid": false,
+    "first_deviation": {
+      "code": "SCHEMA_MAXIMUM",
+      "path": "$.quality",
+      "message": "1.2 is greater than the maximum of 1"
+    },
+    "all_codes": [
+      "SCHEMA_MAXIMUM"
+    ],
+    "invalid_input_records": {
+      "schema_version": "1.0.0",
+      "record_type": "metric",
+      "id": "metric-quality-overflow",
+      "revision": 1,
+      "source_ids": [
+        "rep-1"
+      ],
+      "event_time_ms": 4500.0,
+      "available_at_ms": 4700.0,
+      "revision_time_ms": 4800.0,
+      "metric_key": "velocity_loss_pct",
+      "value": 0,
+      "unit": "%",
+      "quality": 1.2,
+      "status": "available",
+      "scope": {
+        "rep_id": "rep-1"
+      },
+      "version": "v1"
+    }
+  },
+  {
+    "file": "tests/fixtures/contracts/invalid/nonfinite_number.json",
+    "mode": "single",
+    "description": "deliberately non-standard NaN token; a strict parser must reject it",
+    "expected_code": "NON_FINITE_NUMBER",
+    "actual_valid": false,
+    "first_deviation": {
+      "code": "NON_FINITE_NUMBER",
+      "path": "$.value",
+      "message": "numeric value nan is not finite; JSON must use finite numbers only"
+    },
+    "all_codes": [
+      "NON_FINITE_NUMBER"
+    ],
+    "invalid_input_records": {
+      "schema_version": "1.0.0",
+      "record_type": "metric",
+      "id": "metric-nonfinite-value",
+      "revision": 1,
+      "source_ids": [
+        "rep-1"
+      ],
+      "event_time_ms": 4500.0,
+      "available_at_ms": 4700.0,
+      "revision_time_ms": 4800.0,
+      "metric_key": "velocity_loss_pct",
+      "value": NaN,
+      "unit": "%",
+      "quality": 1.0,
+      "status": "available",
+      "scope": {
+        "rep_id": "rep-1"
+      },
+      "version": "v1"
+    }
+  },
+  {
+    "file": "tests/fixtures/contracts/invalid/illegal_unit.json",
+    "mode": "single",
+    "description": "unit token outside the v1 Unit enum",
+    "expected_code": "SCHEMA_ENUM",
+    "actual_valid": false,
+    "first_deviation": {
+      "code": "SCHEMA_ENUM",
+      "path": "$.unit",
+      "message": "'banana' is not one of ['1', '%', 'ms', 's', 'Hz', 'uV', 'mV', 'm/s^2', 'rad/s', 'uT', 'ADC', 'deg', 'deg/s', 'mm', 'cm', 'm', 'm/s', 'N', 'N*m', 'kg', 'px', 'frame', 'count', 'rep', 'dB', 'bpm', 'step']"
+    },
+    "all_codes": [
+      "SCHEMA_ENUM"
+    ],
+    "invalid_input_records": {
+      "schema_version": "1.0.0",
+      "record_type": "metric",
+      "id": "metric-invalid-unit",
+      "revision": 1,
+      "source_ids": [
+        "rep-1"
+      ],
+      "event_time_ms": 4500.0,
+      "available_at_ms": 4700.0,
+      "revision_time_ms": 4800.0,
+      "metric_key": "velocity_loss_pct",
+      "value": 0,
+      "unit": "banana",
+      "quality": 1.0,
+      "status": "available",
+      "scope": {
+        "rep_id": "rep-1"
+      },
+      "version": "v1"
+    }
+  },
+  {
+    "file": "tests/fixtures/contracts/invalid/missing_reason.json",
+    "mode": "single",
+    "description": "null metric with status=unavailable and no reason",
+    "expected_code": "MISSING_REASON",
+    "actual_valid": false,
+    "first_deviation": {
+      "code": "MISSING_REASON",
+      "path": "$.reason",
+      "message": "a missing/unavailable value requires a non-empty reason"
+    },
+    "all_codes": [
+      "MISSING_REASON"
+    ],
+    "invalid_input_records": {
+      "schema_version": "1.0.0",
+      "record_type": "metric",
+      "id": "metric-missing-reason",
+      "revision": 1,
+      "source_ids": [
+        "stream-emg-1"
+      ],
+      "event_time_ms": 4500.0,
+      "available_at_ms": 4700.0,
+      "revision_time_ms": 4800.0,
+      "metric_key": "mdf_hz",
+      "value": null,
+      "unit": "Hz",
+      "quality": 0.0,
+      "status": "unavailable",
+      "scope": {
+        "session_id": "sess-demo",
+        "set_id": "set-demo-1",
+        "rep_id": "rep-1"
+      },
+      "version": "welch_v04"
+    }
+  },
+  {
+    "file": "tests/fixtures/contracts/invalid/reference_cycle.json",
+    "mode": "append_base",
+    "description": "two candidates supersede/replace each other symmetrically; a lineage cycle",
+    "expected_code": "LINEAGE_CYCLE",
+    "actual_valid": false,
+    "first_deviation": {
+      "code": "LINEAGE_CYCLE",
+      "path": "$.supersedes",
+      "message": "replacement/supersedes graph contains a cycle: cycle-cand-a -> cycle-cand-b -> cycle-cand-a"
+    },
+    "all_codes": [
+      "LINEAGE_CYCLE"
+    ],
+    "invalid_input_records": [
+      {
+        "schema_version": "1.0.0",
+        "record_type": "candidate",
+        "id": "cycle-cand-a",
+        "revision": 1,
+        "source_ids": [
+          "stream-emg-1"
+        ],
+        "event_time_ms": 10000.0,
+        "available_at_ms": 10100.0,
+        "revision_time_ms": 10200.0,
+        "kind": "repetition",
+        "side": "left",
+        "source_path": "emg_main",
+        "start_ms": 10000.0,
+        "end_ms": 11000.0,
+        "score": 0.8,
+        "status": "superseded",
+        "countable": false,
+        "supersedes": [
+          "cycle-cand-b"
+        ],
+        "replaced_by": [
+          "cycle-cand-b"
+        ]
+      },
+      {
+        "schema_version": "1.0.0",
+        "record_type": "candidate",
+        "id": "cycle-cand-b",
+        "revision": 1,
+        "source_ids": [
+          "stream-emg-1"
+        ],
+        "event_time_ms": 10000.0,
+        "available_at_ms": 10100.0,
+        "revision_time_ms": 10200.0,
+        "kind": "repetition",
+        "side": "left",
+        "source_path": "emg_main",
+        "start_ms": 10000.0,
+        "end_ms": 11000.0,
+        "score": 0.8,
+        "status": "superseded",
+        "countable": false,
+        "supersedes": [
+          "cycle-cand-a"
+        ],
+        "replaced_by": [
+          "cycle-cand-a"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "tests/fixtures/contracts/invalid/cross_clock_stitch.json",
+    "mode": "append_base",
+    "description": "a slice binds clock-emg-2 to the old clock-emg-1 stream; cannot stitch clocks",
+    "expected_code": "CROSS_CLOCK_STITCH",
+    "actual_valid": false,
+    "first_deviation": {
+      "code": "CROSS_CLOCK_STITCH",
+      "path": "$.clock_segment_id",
+      "message": "signal_slice 'slice-cross-clock-invalid' claims clock 'clock-emg-2' but stream uses 'clock-emg-1'; stitching across clock segments is forbidden"
+    },
+    "all_codes": [
+      "CROSS_CLOCK_STITCH"
+    ],
+    "invalid_input_records": [
+      {
+        "schema_version": "1.0.0",
+        "record_type": "signal_slice",
+        "id": "slice-cross-clock-invalid",
+        "revision": 1,
+        "stream_id": "stream-emg-1",
+        "clock_segment_id": "clock-emg-2",
+        "continuity_id": "cont-emg-reset-1",
+        "start_sample_index": 15000,
+        "end_sample_index": 15100,
+        "start_ms": 30000.0,
+        "end_ms": 30300.0,
+        "available_at_ms": 30400.0,
+        "revision_time_ms": 30500.0
+      }
+    ]
+  },
+  {
+    "file": "tests/fixtures/contracts/invalid/missing_reference.json",
+    "mode": "append_base",
+    "description": "metric scope points to a repetition absent from the collection",
+    "expected_code": "REFERENCE_NOT_FOUND",
+    "actual_valid": false,
+    "first_deviation": {
+      "code": "REFERENCE_NOT_FOUND",
+      "path": "$[42].scope.rep_id",
+      "message": "referenced id 'rep-does-not-exist' is not in this collection"
+    },
+    "all_codes": [
+      "REFERENCE_NOT_FOUND"
+    ],
+    "invalid_input_records": [
+      {
+        "schema_version": "1.0.0",
+        "record_type": "metric",
+        "id": "metric-dangling-rep",
+        "revision": 1,
+        "source_ids": [
+          "rep-1"
+        ],
+        "event_time_ms": 4500.0,
+        "available_at_ms": 4700.0,
+        "revision_time_ms": 4800.0,
+        "metric_key": "velocity_loss_pct",
+        "value": 0,
+        "unit": "%",
+        "quality": 1.0,
+        "status": "available",
+        "scope": {
+          "rep_id": "rep-does-not-exist"
+        },
+        "version": "v1"
+      }
+    ]
+  },
+  {
+    "file": "tests/fixtures/contracts/invalid/watermark_not_min.json",
+    "mode": "append_base",
+    "description": "watermark_ms is not the minimum of the required coverage right bounds",
+    "expected_code": "WATERMARK_VALUE_MISMATCH",
+    "actual_valid": false,
+    "first_deviation": {
+      "code": "WATERMARK_VALUE_MISMATCH",
+      "path": "$.watermark_ms",
+      "message": "watermark_ms must equal min(coverage_right_ms)=500.0; got 501.0"
+    },
+    "all_codes": [
+      "WATERMARK_VALUE_MISMATCH"
+    ],
+    "invalid_input_records": [
+      {
+        "schema_version": "1.0.0",
+        "record_type": "watermark",
+        "id": "wm-bad-min",
+        "revision": 1,
+        "source_ids": [
+          "cov-emg-1",
+          "cov-imu-1"
+        ],
+        "session_id": "sess-demo",
+        "path_id": "activity_main",
+        "required_stream_ids": [
+          "stream-emg-1",
+          "stream-imu-1"
+        ],
+        "coverage_ids": [
+          "cov-emg-1",
+          "cov-imu-1"
+        ],
+        "watermark_ms": 501.0,
+        "available_at_ms": 510.0,
+        "revision_time_ms": 515.0,
+        "note": "min(500,500) over required channels; not the 498 ms last-sample time."
+      }
+    ]
+  },
+  {
+    "file": "tests/fixtures/contracts/invalid/coverage_wrong_right.json",
+    "mode": "append_base",
+    "description": "249 samples at 500 Hz cannot claim a 500 ms coverage right bound",
+    "expected_code": "COVERAGE_RIGHT_MISMATCH",
+    "actual_valid": false,
+    "first_deviation": {
+      "code": "COVERAGE_RIGHT_MISMATCH",
+      "path": "$.coverage_right_ms",
+      "message": "coverage_right_ms=500.0 does not equal the coverage convention 498.0 ms (N samples, right edge, mapped after device-time arithmetic)"
+    },
+    "all_codes": [
+      "COVERAGE_RIGHT_MISMATCH"
+    ],
+    "invalid_input_records": [
+      {
+        "schema_version": "1.0.0",
+        "record_type": "coverage_boundary",
+        "id": "cov-emg-wrong-right",
+        "revision": 1,
+        "source_ids": [
+          "stream-emg-1"
+        ],
+        "stream_id": "stream-emg-1",
+        "clock_segment_id": "clock-emg-1",
+        "continuity_id": "cont-emg-1",
+        "first_sample_index": 0,
+        "sample_count": 249,
+        "coverage_right_ms": 500.0,
+        "available_at_ms": 510.0,
+        "revision_time_ms": 515.0
+      }
+    ]
+  },
+  {
+    "file": "tests/fixtures/contracts/invalid/binding_overlap.json",
+    "mode": "append_base",
+    "description": "new binding on the same device overlaps the still-open existing binding",
+    "expected_code": "BINDING_INTERVAL_OVERLAP",
+    "actual_valid": false,
+    "first_deviation": {
+      "code": "BINDING_INTERVAL_OVERLAP",
+      "path": "$",
+      "message": "binding segments 'bind-emg-1' and 'bind-emg-overlap' overlap for device 'dev-emg-1'; a new binding must start at/after the prior end"
+    },
+    "all_codes": [
+      "BINDING_INTERVAL_OVERLAP"
+    ],
+    "invalid_input_records": [
+      {
+        "schema_version": "1.0.0",
+        "record_type": "binding_segment",
+        "id": "bind-emg-overlap",
+        "revision": 1,
+        "device_id": "dev-emg-1",
+        "session_id": "sess-demo",
+        "subject_id": "subject-demo",
+        "body_site": "forearm",
+        "side": "left",
+        "placement_orientation": "anterior_long_axis_distal",
+        "started_at_ms": 10000.0,
+        "ended_at_ms": 20000.0,
+        "calibration_id": null
+      }
+    ]
+  }
+]

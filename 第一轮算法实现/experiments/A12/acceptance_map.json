@@ -1,0 +1,163 @@
+{
+  "schema_version": "a12.acceptance_map.v1",
+  "producer": "A12-B5-R1",
+  "contract_version": "1.0.0",
+  "evidence_level": "synthetic + real A11 phase calls + saved synthetic A07 sample; no real-device validation",
+  "requirements": [
+    {
+      "id": "A12-REQ-01",
+      "requirement": "07 and 08 are independent entries; 07 uses native time, 08 only projects pre-computed features",
+      "tests": [
+        "tests/unit/A12/test_a12_contract_config.py::test_three_public_entries_are_pure_functions_no_module_state",
+        "tests/unit/A12/test_a12_projection.py::test_raw_emg_samples_are_rejected_explicitly"
+      ],
+      "evidence": ["smartmuscle/alignment/onsets.py", "smartmuscle/alignment/projection.py"]
+    },
+    {
+      "id": "A12-REQ-02",
+      "requirement": "sustained-threshold baseline; preserve pre-boundary rest context and never use candidate start as EMG onset",
+      "tests": [
+        "tests/unit/A12/test_a12_onsets.py::test_rest_context_is_required_and_never_uses_candidate_start_as_onsets",
+        "tests/unit/A12/test_a12_onsets.py::test_threshold_warmup_and_consecutive_run_are_recorded",
+        "tests/unit/A12/test_a12_onsets.py::test_no_sustained_crossing_is_a_specific_unavailable_reason"
+      ],
+      "evidence": ["experiments/A12/required_checks.v1.json"]
+    },
+    {
+      "id": "A12-REQ-03",
+      "requirement": "fixed-parameter GARCH(1,1) recursion with non-negative/stationarity/initial value/variance floor checks, warmup, threshold and consecutive length",
+      "tests": [
+        "tests/unit/A12/test_a12_garch.py::test_recursion_matches_hand_computed_three_samples",
+        "tests/unit/A12/test_a12_garch.py::test_parameter_validation_codes",
+        "tests/unit/A12/test_a12_garch.py::test_variance_floor_clamps_and_counts_clips",
+        "tests/unit/A12/test_a12_garch.py::test_garch_onset_detected_on_a_sustained_amplitude_step"
+      ]
+    },
+    {
+      "id": "A12-REQ-04",
+      "requirement": "LCH definition missing: explicit formular likelihood is a separate experimental path, not called paper reproduction",
+      "tests": [
+        "tests/unit/A12/test_a12_garch.py::test_likelihood_proxy_formula_is_explicit_and_paper_reproduction_is_false",
+        "tests/unit/A12/test_a12_garch.py::test_garch_onset_detected_on_a_sustained_amplitude_step"
+      ],
+      "evidence": ["experiments/A12/diagnostics_garch_noise_step.json", "experiments/A12/minimal_failures.json"]
+    },
+    {
+      "id": "A12-REQ-05",
+      "requirement": "IMU angular-speed magnitude and calibrated FLEX slope detected separately; delay correction reports raw, corrected, sampling and sync error",
+      "tests": [
+        "tests/unit/A12/test_a12_onsets.py::test_flex_calibrated_slope_onset_and_polarity",
+        "tests/unit/A12/test_a12_onsets.py::test_flex_negative_polarity_uses_polarity_corrected_slope",
+        "tests/unit/A12/test_a12_onsets.py::test_uncertainty_without_override_is_rss_of_components"
+      ]
+    },
+    {
+      "id": "A12-REQ-06",
+      "requirement": "unknown delay is not zero; missing EMG keeps qualified mechanical onset without cross-modal difference",
+      "tests": [
+        "tests/unit/A12/test_a12_onsets.py::test_unknown_delay_is_not_zero_and_blocks_cross_modal_difference",
+        "tests/unit/A12/test_a12_onsets.py::test_explicit_zero_delay_is_known_and_differs_from_unknown",
+        "tests/unit/A12/test_a12_onsets.py::test_missing_emg_keeps_qualified_mechanical_onset_without_cross_modal_diff",
+        "tests/unit/A12/test_a12_onsets.py::test_contaminated_emg_pauses_emg_only_mechanical_onset_stays_valid"
+      ]
+    },
+    {
+      "id": "A12-REQ-07",
+      "requirement": "stage-wise linear interpolation; template from first three qualified reps' kinematic anchors; fixed endpoints and common stages; zero-duration merged or rejected",
+      "tests": [
+        "tests/unit/A12/test_a12_progress.py::test_template_anchors_endpoints_and_median_progress",
+        "tests/unit/A12/test_a12_progress.py::test_four_eligible_reps_use_first_three_as_template_and_map_the_fourth",
+        "tests/unit/A12/test_a12_progress.py::test_zero_duration_phase_is_merged_and_recorded",
+        "tests/unit/A12/test_a12_progress.py::test_zero_duration_anchor_conflict_is_rejected",
+        "tests/unit/A12/test_a12_progress.py::test_non_common_phase_interleaved_is_rejected_with_reason"
+      ]
+    },
+    {
+      "id": "A12-REQ-08",
+      "requirement": "strict monotonicity, inverse mapping, extrapolation limits, EMG not in template fit, progress is not joint angle",
+      "tests": [
+        "tests/unit/A12/test_a12_progress.py::test_mapping_is_strictly_increasing_and_inverse_roundtrips",
+        "tests/unit/A12/test_a12_progress.py::test_out_of_range_is_none_and_reported_no_extrapolation_by_default",
+        "tests/unit/A12/test_a12_progress.py::test_emg_keys_do_not_participate_in_fit_and_digest_is_unchanged",
+        "tests/unit/A12/test_a12_progress.py::test_result_carries_not_joint_angle_interpretation"
+      ]
+    },
+    {
+      "id": "A12-REQ-09",
+      "requirement": "project envelope and windowed spectral scalar; don't recompute raw EMG",
+      "tests": [
+        "tests/unit/A12/test_a12_projection.py::test_envelope_projection_only_attaches_progress_and_keeps_values",
+        "tests/unit/A12/test_a12_projection.py::test_spectral_scalars_carry_window_progress_width_and_unchanged_values",
+        "tests/unit/A12/test_a12_projection.py::test_generic_spectral_scalar_and_window_width_are_supported",
+        "tests/unit/A12/test_a12_projection.py::test_real_a07_sample_projects_onto_template_progress_without_recompute"
+      ]
+    },
+    {
+      "id": "A12-REQ-10",
+      "requirement": "mandatory check 1: EMG 104-4, IMU 135-5 -> +30; +/-35 contains zero -> order uncertain",
+      "tests": [
+        "tests/unit/A12/test_a12_onsets.py::test_check1_observed_delay_corrected_and_plus30_difference",
+        "tests/unit/A12/test_a12_onsets.py::test_check1_larger_difference_than_uncertainty_orders_the_channels"
+      ],
+      "evidence": ["experiments/A12/required_checks.v1.json"]
+    },
+    {
+      "id": "A12-REQ-11",
+      "requirement": "mandatory check 2: 2 s and 4 s same-shape peaks share progress; EMG change leaves mapping identical; inverse restores time",
+      "tests": [
+        "tests/unit/A12/test_a12_progress.py::test_check2_two_second_and_four_second_same_shape_peaks_map_to_same_progress",
+        "tests/unit/A12/test_a12_projection.py::test_check2_envelope_peaks_of_2s_and_4s_trajectories_share_progress",
+        "tests/unit/A12/test_a12_progress.py::test_mapping_is_strictly_increasing_and_inverse_roundtrips"
+      ],
+      "evidence": ["experiments/A12/required_checks.v1.json"]
+    },
+    {
+      "id": "A12-REQ-12",
+      "requirement": "mandatory check 3: two valid reps cannot establish a three-rep template; contamination, missing sync, monotonicity, unfrozen parameters diagnosable",
+      "tests": [
+        "tests/unit/A12/test_a12_progress.py::test_only_two_valid_reps_cannot_establish_three_rep_template",
+        "tests/unit/A12/test_a12_progress.py::test_contaminated_window_is_diagnosed_and_skipped_when_three_others_remain",
+        "tests/unit/A12/test_a12_progress.py::test_missing_sync_is_diagnosed_not_silently_accepted",
+        "tests/unit/A12/test_a12_progress.py::test_monotonicity_violation_is_diagnosed_with_first_bad_anchor",
+        "tests/unit/A12/test_a12_contract_config.py::test_estimate_and_fit_results_carry_unfrozen_parameter_diagnostics"
+      ],
+      "evidence": ["experiments/A12/required_checks.v1.json"]
+    },
+    {
+      "id": "A12-REQ-13",
+      "requirement": "stateful entry covers duplicate messages, session switch, stream reset, out-of-order arrival",
+      "tests": [
+        "tests/unit/A12/test_a12_ledger.py::test_duplicate_message_same_content_is_idempotent",
+        "tests/unit/A12/test_a12_ledger.py::test_session_switch_resets_state_and_accepts_new_scope",
+        "tests/unit/A12/test_a12_ledger.py::test_stream_reset_clears_watermark_and_allows_lower_seq_again",
+        "tests/unit/A12/test_a12_ledger.py::test_out_of_order_seq_is_rejected_without_changing_state",
+        "tests/unit/A12/test_a12_ledger.py::test_out_of_order_event_time_is_rejected_even_with_higher_seq"
+      ]
+    },
+    {
+      "id": "A12-REQ-14",
+      "requirement": "read real A07 features and A11 phases; integration",
+      "tests": [
+        "tests/unit/A12/test_a12_integration.py::test_real_a11_historical_phase_dictionaries_fit_a_three_speed_template",
+        "tests/unit/A12/test_a12_integration.py::test_actual_a11_turn_candidates_align_with_the_a07_phase_window_and_project"
+      ],
+      "evidence": ["experiments/A12/integration_sample.v1.json"]
+    },
+    {
+      "id": "A12-REQ-15",
+      "requirement": "configurable parameters with units/source/status; unfrozen diagnosed; JSON matches code",
+      "tests": [
+        "tests/unit/A12/test_a12_contract_config.py::test_config_json_matches_in_code_values_and_registry",
+        "tests/unit/A12/test_a12_contract_config.py::test_registry_covers_every_field_with_unit_source_status",
+        "tests/unit/A12/test_a12_contract_config.py::test_unfrozen_parameters_are_diagnosed_and_template_count_only_design_defined"
+      ]
+    },
+    {
+      "id": "A12-REQ-16",
+      "requirement": "minimal failing input and first deviation saved in the experiment directory",
+      "tests": [],
+      "evidence": ["experiments/A12/minimal_failures.json", "experiments/A12/diagnostics_garch_noise_step.json"]
+    }
+  ],
+  "summary": {"total_requirements": 16, "a12_unit_tests": 86, "a12_passed": 86, "full_repo_tests": 929, "full_repo_passed": 929}
+}

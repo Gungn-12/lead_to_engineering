@@ -1,0 +1,700 @@
+{
+  "available_snapshot_for_reference": {
+    "comparability_status": "comparable",
+    "revision": 1,
+    "snapshot_id": "a16ref-b5b13fcb05c939db8f03"
+  },
+  "condition_mismatch": {
+    "entry": {
+      "metric_key": "concentric_mean_velocity_mps",
+      "quality": 0.0,
+      "reason": "condition_mismatch",
+      "source_ids": [
+        "obs-rep-1-concentric_mean_velocity_mps-r1",
+        "obs-rep-2-concentric_mean_velocity_mps-r1",
+        "obs-rep-3-concentric_mean_velocity_mps-r1",
+        "obs-rep-4-concentric_mean_velocity_mps-r1"
+      ],
+      "status": "unavailable",
+      "unit": "m/s",
+      "value": null,
+      "version": "encoder_mean_velocity.v1|median3|A16-B6-R1"
+    },
+    "mismatched_keys": [
+      "load_kg"
+    ],
+    "snapshot": {
+      "algorithm_version": "A16-B6-R1",
+      "as_of_ms": 30000.0,
+      "comparability": {
+        "checks": [
+          {
+            "current": "curl/dumbbell/right_sagittal",
+            "key": "action_variant",
+            "match": true,
+            "reference": "curl/dumbbell/right_sagittal",
+            "status": "match"
+          },
+          {
+            "current": 12,
+            "key": "load_kg",
+            "match": false,
+            "reference": 8,
+            "status": "mismatch"
+          },
+          {
+            "current": "right_sagittal",
+            "key": "camera_position",
+            "match": true,
+            "reference": "right_sagittal",
+            "status": "match"
+          },
+          {
+            "current": "right",
+            "key": "side",
+            "match": true,
+            "reference": "right",
+            "status": "match"
+          },
+          {
+            "current": "band_arrow_proximal_to_distal",
+            "key": "wear_orientation",
+            "match": true,
+            "reference": "band_arrow_proximal_to_distal",
+            "status": "match"
+          },
+          {
+            "current": "3",
+            "key": "strap_tightness",
+            "match": true,
+            "reference": "3",
+            "status": "match"
+          },
+          {
+            "current": "cal-a04-demo-v1",
+            "key": "calibration_version",
+            "match": true,
+            "reference": "cal-a04-demo-v1",
+            "status": "match"
+          }
+        ],
+        "comparable": false,
+        "cross_day": true,
+        "current_day_id": "2026-12-21",
+        "matched_keys": [
+          "action_variant",
+          "camera_position",
+          "side",
+          "wear_orientation",
+          "strap_tightness",
+          "calibration_version"
+        ],
+        "mismatched_keys": [
+          "load_kg"
+        ],
+        "missing_keys": [],
+        "profile": "standard",
+        "reference_day_ids": [
+          "2026-12-20"
+        ],
+        "required_keys": [
+          "action_variant",
+          "load_kg",
+          "camera_position",
+          "side",
+          "wear_orientation",
+          "strap_tightness",
+          "calibration_version"
+        ],
+        "status": "condition_mismatch",
+        "visible_history_count": 4
+      },
+      "condition_profile": "standard",
+      "conditions": {
+        "action_variant": "curl/dumbbell/right_sagittal",
+        "calibration_version": "cal-a04-demo-v1",
+        "camera_position": "right_sagittal",
+        "load_kg": 12,
+        "side": "right",
+        "strap_tightness": "3",
+        "wear_orientation": "band_arrow_proximal_to_distal"
+      },
+      "context_key": "action_variant=\"curl/dumbbell/right_sagittal\"|load_kg=12|camera_position=\"right_sagittal\"|side=\"right\"|wear_orientation=\"band_arrow_proximal_to_distal\"|strap_tightness=\"3\"|calibration_version=\"cal-a04-demo-v1\"",
+      "contributing_event_versions": {
+        "concentric_mean_velocity_mps": []
+      },
+      "entries": [
+        {
+          "metric_key": "concentric_mean_velocity_mps",
+          "quality": 0.0,
+          "reason": "condition_mismatch",
+          "source_ids": [
+            "obs-rep-1-concentric_mean_velocity_mps-r1",
+            "obs-rep-2-concentric_mean_velocity_mps-r1",
+            "obs-rep-3-concentric_mean_velocity_mps-r1",
+            "obs-rep-4-concentric_mean_velocity_mps-r1"
+          ],
+          "status": "unavailable",
+          "unit": "m/s",
+          "value": null,
+          "version": "encoder_mean_velocity.v1|median3|A16-B6-R1"
+        }
+      ],
+      "measurement_definitions": {
+        "concentric_mean_velocity_mps": "encoder_mean_velocity.v1"
+      },
+      "metrics": {
+        "concentric_mean_velocity_mps": {
+          "aggregation": "median",
+          "contributions": [],
+          "eligible_observation_ids": [],
+          "excluded": [
+            {
+              "event_version": "rep-1@1",
+              "observation_id": "obs-rep-1-concentric_mean_velocity_mps-r1",
+              "reason": "condition_mismatch",
+              "revision": 1
+            },
+            {
+              "event_version": "rep-2@1",
+              "observation_id": "obs-rep-2-concentric_mean_velocity_mps-r1",
+              "reason": "condition_mismatch",
+              "revision": 1
+            },
+            {
+              "event_version": "rep-3@1",
+              "observation_id": "obs-rep-3-concentric_mean_velocity_mps-r1",
+              "reason": "condition_mismatch",
+              "revision": 1
+            },
+            {
+              "event_version": "rep-4@1",
+              "observation_id": "obs-rep-4-concentric_mean_velocity_mps-r1",
+              "reason": "condition_mismatch",
+              "revision": 1
+            }
+          ],
+          "measurement_definition": "encoder_mean_velocity.v1",
+          "metric_key": "concentric_mean_velocity_mps",
+          "n_required": 3,
+          "n_valid": 0,
+          "phase": "concentric",
+          "quality": 0.0,
+          "reason": "condition_mismatch",
+          "status": "unavailable",
+          "superseded": [],
+          "unit": "m/s",
+          "value": null,
+          "version": "encoder_mean_velocity.v1|median3|A16-B6-R1"
+        }
+      },
+      "reasons": {
+        "concentric_mean_velocity_mps": "condition_mismatch"
+      },
+      "record": {
+        "as_of_ms": 30000.0,
+        "available_at_ms": 30000.0,
+        "context_key": "action_variant=\"curl/dumbbell/right_sagittal\"|load_kg=12|camera_position=\"right_sagittal\"|side=\"right\"|wear_orientation=\"band_arrow_proximal_to_distal\"|strap_tightness=\"3\"|calibration_version=\"cal-a04-demo-v1\"",
+        "entries": [
+          {
+            "metric_key": "concentric_mean_velocity_mps",
+            "quality": 0.0,
+            "reason": "condition_mismatch",
+            "source_ids": [
+              "obs-rep-1-concentric_mean_velocity_mps-r1",
+              "obs-rep-2-concentric_mean_velocity_mps-r1",
+              "obs-rep-3-concentric_mean_velocity_mps-r1",
+              "obs-rep-4-concentric_mean_velocity_mps-r1"
+            ],
+            "status": "unavailable",
+            "unit": "m/s",
+            "value": null,
+            "version": "encoder_mean_velocity.v1|median3|A16-B6-R1"
+          }
+        ],
+        "event_time_ms": 30000.0,
+        "id": "a16ref-8e0fbe200ac23299873e",
+        "record_type": "reference_snapshot",
+        "revision": 1,
+        "revision_time_ms": 30000.0,
+        "schema_version": "1.0.0",
+        "snapshot_version": "1.0.0",
+        "source_ids": [
+          "obs-rep-1-concentric_mean_velocity_mps-r1",
+          "obs-rep-2-concentric_mean_velocity_mps-r1",
+          "obs-rep-3-concentric_mean_velocity_mps-r1",
+          "obs-rep-4-concentric_mean_velocity_mps-r1"
+        ],
+        "subject_id": "subject-demo-a16"
+      },
+      "revision": 1,
+      "snapshot_id": "a16ref-8e0fbe200ac23299873e",
+      "snapshot_version": "1.0.0",
+      "statuses": {
+        "concentric_mean_velocity_mps": "unavailable"
+      },
+      "subject_id": "subject-demo-a16",
+      "units": {
+        "concentric_mean_velocity_mps": "m/s"
+      },
+      "values": {
+        "concentric_mean_velocity_mps": null
+      },
+      "visible_history": [
+        {
+          "available_at_ms": 1100.0,
+          "conditions": {
+            "action_variant": "curl/dumbbell/right_sagittal",
+            "calibration_version": "cal-a04-demo-v1",
+            "camera_position": "right_sagittal",
+            "load_kg": 8,
+            "side": "right",
+            "strap_tightness": "3",
+            "wear_orientation": "band_arrow_proximal_to_distal"
+          },
+          "day_id": "2026-12-20",
+          "eligible": false,
+          "event_time_ms": 1000.0,
+          "event_version": "rep-1@1",
+          "metric_key": "concentric_mean_velocity_mps",
+          "observation_id": "obs-rep-1-concentric_mean_velocity_mps-r1",
+          "phase": "concentric",
+          "quality": 0.9,
+          "rep_id": "rep-1",
+          "revision": 1,
+          "set_id": "set-1",
+          "status": "available",
+          "unit": "m/s",
+          "value": 0.5
+        },
+        {
+          "available_at_ms": 2100.0,
+          "conditions": {
+            "action_variant": "curl/dumbbell/right_sagittal",
+            "calibration_version": "cal-a04-demo-v1",
+            "camera_position": "right_sagittal",
+            "load_kg": 8,
+            "side": "right",
+            "strap_tightness": "3",
+            "wear_orientation": "band_arrow_proximal_to_distal"
+          },
+          "day_id": "2026-12-20",
+          "eligible": false,
+          "event_time_ms": 2000.0,
+          "event_version": "rep-2@1",
+          "metric_key": "concentric_mean_velocity_mps",
+          "observation_id": "obs-rep-2-concentric_mean_velocity_mps-r1",
+          "phase": "concentric",
+          "quality": 0.9,
+          "rep_id": "rep-2",
+          "revision": 1,
+          "set_id": "set-1",
+          "status": "available",
+          "unit": "m/s",
+          "value": 0.48
+        },
+        {
+          "available_at_ms": 3100.0,
+          "conditions": {
+            "action_variant": "curl/dumbbell/right_sagittal",
+            "calibration_version": "cal-a04-demo-v1",
+            "camera_position": "right_sagittal",
+            "load_kg": 8,
+            "side": "right",
+            "strap_tightness": "3",
+            "wear_orientation": "band_arrow_proximal_to_distal"
+          },
+          "day_id": "2026-12-20",
+          "eligible": false,
+          "event_time_ms": 3000.0,
+          "event_version": "rep-3@1",
+          "metric_key": "concentric_mean_velocity_mps",
+          "observation_id": "obs-rep-3-concentric_mean_velocity_mps-r1",
+          "phase": "concentric",
+          "quality": 0.9,
+          "rep_id": "rep-3",
+          "revision": 1,
+          "set_id": "set-1",
+          "status": "available",
+          "unit": "m/s",
+          "value": 0.52
+        },
+        {
+          "available_at_ms": 4100.0,
+          "conditions": {
+            "action_variant": "curl/dumbbell/right_sagittal",
+            "calibration_version": "cal-a04-demo-v1",
+            "camera_position": "right_sagittal",
+            "load_kg": 8,
+            "side": "right",
+            "strap_tightness": "3",
+            "wear_orientation": "band_arrow_proximal_to_distal"
+          },
+          "day_id": "2026-12-20",
+          "eligible": false,
+          "event_time_ms": 4000.0,
+          "event_version": "rep-4@1",
+          "metric_key": "concentric_mean_velocity_mps",
+          "observation_id": "obs-rep-4-concentric_mean_velocity_mps-r1",
+          "phase": "concentric",
+          "quality": 0.9,
+          "rep_id": "rep-4",
+          "revision": 1,
+          "set_id": "set-1",
+          "status": "available",
+          "unit": "m/s",
+          "value": 0.6
+        }
+      ]
+    },
+    "status": "condition_mismatch",
+    "visible_history_count": 4
+  },
+  "condition_missing": {
+    "entry": {
+      "metric_key": "concentric_mean_velocity_mps",
+      "quality": 0.0,
+      "reason": "condition_key_missing",
+      "source_ids": [
+        "obs-rep-1-concentric_mean_velocity_mps-r1",
+        "obs-rep-2-concentric_mean_velocity_mps-r1",
+        "obs-rep-3-concentric_mean_velocity_mps-r1",
+        "obs-rep-4-concentric_mean_velocity_mps-r1"
+      ],
+      "status": "unavailable",
+      "unit": "m/s",
+      "value": null,
+      "version": "encoder_mean_velocity.v1|median3|A16-B6-R1"
+    },
+    "missing_keys": [
+      "load_kg"
+    ],
+    "snapshot": {
+      "algorithm_version": "A16-B6-R1",
+      "as_of_ms": 30000.0,
+      "comparability": {
+        "checks": [
+          {
+            "current": "curl/dumbbell/right_sagittal",
+            "key": "action_variant",
+            "match": true,
+            "reference": "curl/dumbbell/right_sagittal",
+            "status": "match"
+          },
+          {
+            "current": null,
+            "key": "load_kg",
+            "match": false,
+            "reference": null,
+            "status": "missing"
+          },
+          {
+            "current": "right_sagittal",
+            "key": "camera_position",
+            "match": true,
+            "reference": "right_sagittal",
+            "status": "match"
+          },
+          {
+            "current": "right",
+            "key": "side",
+            "match": true,
+            "reference": "right",
+            "status": "match"
+          },
+          {
+            "current": "band_arrow_proximal_to_distal",
+            "key": "wear_orientation",
+            "match": true,
+            "reference": "band_arrow_proximal_to_distal",
+            "status": "match"
+          },
+          {
+            "current": "3",
+            "key": "strap_tightness",
+            "match": true,
+            "reference": "3",
+            "status": "match"
+          },
+          {
+            "current": "cal-a04-demo-v1",
+            "key": "calibration_version",
+            "match": true,
+            "reference": "cal-a04-demo-v1",
+            "status": "match"
+          }
+        ],
+        "comparable": false,
+        "cross_day": true,
+        "current_day_id": "2026-12-21",
+        "matched_keys": [
+          "action_variant",
+          "camera_position",
+          "side",
+          "wear_orientation",
+          "strap_tightness",
+          "calibration_version"
+        ],
+        "mismatched_keys": [],
+        "missing_keys": [
+          "load_kg"
+        ],
+        "profile": "standard",
+        "reason": "condition_key_missing",
+        "reference_day_ids": [
+          "2026-12-20"
+        ],
+        "required_keys": [
+          "action_variant",
+          "load_kg",
+          "camera_position",
+          "side",
+          "wear_orientation",
+          "strap_tightness",
+          "calibration_version"
+        ],
+        "status": "condition_missing",
+        "visible_history_count": 4
+      },
+      "condition_profile": "standard",
+      "conditions": {
+        "action_variant": "curl/dumbbell/right_sagittal",
+        "calibration_version": "cal-a04-demo-v1",
+        "camera_position": "right_sagittal",
+        "side": "right",
+        "strap_tightness": "3",
+        "wear_orientation": "band_arrow_proximal_to_distal"
+      },
+      "context_key": "action_variant=\"curl/dumbbell/right_sagittal\"|load_kg=<missing>|camera_position=\"right_sagittal\"|side=\"right\"|wear_orientation=\"band_arrow_proximal_to_distal\"|strap_tightness=\"3\"|calibration_version=\"cal-a04-demo-v1\"",
+      "contributing_event_versions": {
+        "concentric_mean_velocity_mps": []
+      },
+      "entries": [
+        {
+          "metric_key": "concentric_mean_velocity_mps",
+          "quality": 0.0,
+          "reason": "condition_key_missing",
+          "source_ids": [
+            "obs-rep-1-concentric_mean_velocity_mps-r1",
+            "obs-rep-2-concentric_mean_velocity_mps-r1",
+            "obs-rep-3-concentric_mean_velocity_mps-r1",
+            "obs-rep-4-concentric_mean_velocity_mps-r1"
+          ],
+          "status": "unavailable",
+          "unit": "m/s",
+          "value": null,
+          "version": "encoder_mean_velocity.v1|median3|A16-B6-R1"
+        }
+      ],
+      "measurement_definitions": {
+        "concentric_mean_velocity_mps": "encoder_mean_velocity.v1"
+      },
+      "metrics": {
+        "concentric_mean_velocity_mps": {
+          "aggregation": "median",
+          "contributions": [],
+          "eligible_observation_ids": [],
+          "excluded": [
+            {
+              "event_version": "rep-1@1",
+              "observation_id": "obs-rep-1-concentric_mean_velocity_mps-r1",
+              "reason": "condition_missing",
+              "revision": 1
+            },
+            {
+              "event_version": "rep-2@1",
+              "observation_id": "obs-rep-2-concentric_mean_velocity_mps-r1",
+              "reason": "condition_missing",
+              "revision": 1
+            },
+            {
+              "event_version": "rep-3@1",
+              "observation_id": "obs-rep-3-concentric_mean_velocity_mps-r1",
+              "reason": "condition_missing",
+              "revision": 1
+            },
+            {
+              "event_version": "rep-4@1",
+              "observation_id": "obs-rep-4-concentric_mean_velocity_mps-r1",
+              "reason": "condition_missing",
+              "revision": 1
+            }
+          ],
+          "measurement_definition": "encoder_mean_velocity.v1",
+          "metric_key": "concentric_mean_velocity_mps",
+          "n_required": 3,
+          "n_valid": 0,
+          "phase": "concentric",
+          "quality": 0.0,
+          "reason": "condition_key_missing",
+          "status": "unavailable",
+          "superseded": [],
+          "unit": "m/s",
+          "value": null,
+          "version": "encoder_mean_velocity.v1|median3|A16-B6-R1"
+        }
+      },
+      "reasons": {
+        "concentric_mean_velocity_mps": "condition_key_missing"
+      },
+      "record": {
+        "as_of_ms": 30000.0,
+        "available_at_ms": 30000.0,
+        "context_key": "action_variant=\"curl/dumbbell/right_sagittal\"|load_kg=<missing>|camera_position=\"right_sagittal\"|side=\"right\"|wear_orientation=\"band_arrow_proximal_to_distal\"|strap_tightness=\"3\"|calibration_version=\"cal-a04-demo-v1\"",
+        "entries": [
+          {
+            "metric_key": "concentric_mean_velocity_mps",
+            "quality": 0.0,
+            "reason": "condition_key_missing",
+            "source_ids": [
+              "obs-rep-1-concentric_mean_velocity_mps-r1",
+              "obs-rep-2-concentric_mean_velocity_mps-r1",
+              "obs-rep-3-concentric_mean_velocity_mps-r1",
+              "obs-rep-4-concentric_mean_velocity_mps-r1"
+            ],
+            "status": "unavailable",
+            "unit": "m/s",
+            "value": null,
+            "version": "encoder_mean_velocity.v1|median3|A16-B6-R1"
+          }
+        ],
+        "event_time_ms": 30000.0,
+        "id": "a16ref-5f16ae3b1ad17bd9ca01",
+        "record_type": "reference_snapshot",
+        "revision": 1,
+        "revision_time_ms": 30000.0,
+        "schema_version": "1.0.0",
+        "snapshot_version": "1.0.0",
+        "source_ids": [
+          "obs-rep-1-concentric_mean_velocity_mps-r1",
+          "obs-rep-2-concentric_mean_velocity_mps-r1",
+          "obs-rep-3-concentric_mean_velocity_mps-r1",
+          "obs-rep-4-concentric_mean_velocity_mps-r1"
+        ],
+        "subject_id": "subject-demo-a16"
+      },
+      "revision": 1,
+      "snapshot_id": "a16ref-5f16ae3b1ad17bd9ca01",
+      "snapshot_version": "1.0.0",
+      "statuses": {
+        "concentric_mean_velocity_mps": "unavailable"
+      },
+      "subject_id": "subject-demo-a16",
+      "units": {
+        "concentric_mean_velocity_mps": "m/s"
+      },
+      "values": {
+        "concentric_mean_velocity_mps": null
+      },
+      "visible_history": [
+        {
+          "available_at_ms": 1100.0,
+          "conditions": {
+            "action_variant": "curl/dumbbell/right_sagittal",
+            "calibration_version": "cal-a04-demo-v1",
+            "camera_position": "right_sagittal",
+            "load_kg": 8,
+            "side": "right",
+            "strap_tightness": "3",
+            "wear_orientation": "band_arrow_proximal_to_distal"
+          },
+          "day_id": "2026-12-20",
+          "eligible": false,
+          "event_time_ms": 1000.0,
+          "event_version": "rep-1@1",
+          "metric_key": "concentric_mean_velocity_mps",
+          "observation_id": "obs-rep-1-concentric_mean_velocity_mps-r1",
+          "phase": "concentric",
+          "quality": 0.9,
+          "rep_id": "rep-1",
+          "revision": 1,
+          "set_id": "set-1",
+          "status": "available",
+          "unit": "m/s",
+          "value": 0.5
+        },
+        {
+          "available_at_ms": 2100.0,
+          "conditions": {
+            "action_variant": "curl/dumbbell/right_sagittal",
+            "calibration_version": "cal-a04-demo-v1",
+            "camera_position": "right_sagittal",
+            "load_kg": 8,
+            "side": "right",
+            "strap_tightness": "3",
+            "wear_orientation": "band_arrow_proximal_to_distal"
+          },
+          "day_id": "2026-12-20",
+          "eligible": false,
+          "event_time_ms": 2000.0,
+          "event_version": "rep-2@1",
+          "metric_key": "concentric_mean_velocity_mps",
+          "observation_id": "obs-rep-2-concentric_mean_velocity_mps-r1",
+          "phase": "concentric",
+          "quality": 0.9,
+          "rep_id": "rep-2",
+          "revision": 1,
+          "set_id": "set-1",
+          "status": "available",
+          "unit": "m/s",
+          "value": 0.48
+        },
+        {
+          "available_at_ms": 3100.0,
+          "conditions": {
+            "action_variant": "curl/dumbbell/right_sagittal",
+            "calibration_version": "cal-a04-demo-v1",
+            "camera_position": "right_sagittal",
+            "load_kg": 8,
+            "side": "right",
+            "strap_tightness": "3",
+            "wear_orientation": "band_arrow_proximal_to_distal"
+          },
+          "day_id": "2026-12-20",
+          "eligible": false,
+          "event_time_ms": 3000.0,
+          "event_version": "rep-3@1",
+          "metric_key": "concentric_mean_velocity_mps",
+          "observation_id": "obs-rep-3-concentric_mean_velocity_mps-r1",
+          "phase": "concentric",
+          "quality": 0.9,
+          "rep_id": "rep-3",
+          "revision": 1,
+          "set_id": "set-1",
+          "status": "available",
+          "unit": "m/s",
+          "value": 0.52
+        },
+        {
+          "available_at_ms": 4100.0,
+          "conditions": {
+            "action_variant": "curl/dumbbell/right_sagittal",
+            "calibration_version": "cal-a04-demo-v1",
+            "camera_position": "right_sagittal",
+            "load_kg": 8,
+            "side": "right",
+            "strap_tightness": "3",
+            "wear_orientation": "band_arrow_proximal_to_distal"
+          },
+          "day_id": "2026-12-20",
+          "eligible": false,
+          "event_time_ms": 4000.0,
+          "event_version": "rep-4@1",
+          "metric_key": "concentric_mean_velocity_mps",
+          "observation_id": "obs-rep-4-concentric_mean_velocity_mps-r1",
+          "phase": "concentric",
+          "quality": 0.9,
+          "rep_id": "rep-4",
+          "revision": 1,
+          "set_id": "set-1",
+          "status": "available",
+          "unit": "m/s",
+          "value": 0.6
+        }
+      ]
+    },
+    "status": "condition_missing",
+    "visible_history_count": 4
+  },
+  "description": "Comparability gate: missing or mismatching condition keys pause trend inference while the visible history stays side by side."
+}

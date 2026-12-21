@@ -1,0 +1,40 @@
+[
+  {
+    "ad": {
+      "kCBAdvDataIsConnectable": 1,
+      "kCBAdvDataLocalName": "WSD-Scale",
+      "kCBAdvDataRxPrimaryPHY": 1,
+      "kCBAdvDataRxSecondaryPHY": 0,
+      "kCBAdvDataServiceUUIDs": [
+        "FFF0"
+      ],
+      "kCBAdvDataTimestamp": 819440261.634357
+    },
+    "condition": "PRE",
+    "event": "advertisement",
+    "name": "WSD-Scale",
+    "rssi": -59,
+    "segment": 1,
+    "t": 0.107026458,
+    "unix": 1797747461.6348228
+  },
+  {
+    "ad": {
+      "kCBAdvDataIsConnectable": 1,
+      "kCBAdvDataLocalName": "WSD-Scale",
+      "kCBAdvDataRxPrimaryPHY": 1,
+      "kCBAdvDataRxSecondaryPHY": 0,
+      "kCBAdvDataServiceUUIDs": [
+        "FFF0"
+      ],
+      "kCBAdvDataTimestamp": 819440403.614181
+    },
+    "condition": "settle",
+    "event": "advertisement",
+    "name": "WSD-Scale",
+    "rssi": -62,
+    "segment": 4,
+    "t": 142.08793275,
+    "unix": 1797747603.6145911
+  }
+]

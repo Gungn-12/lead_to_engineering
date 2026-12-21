@@ -1,0 +1,158 @@
+{
+ "schema_version": "a18.acceptance.evidence_summary.v1",
+ "acceptance_version": "A18-B2-R1",
+ "rule_version": "A18-RULES-B2-R1",
+ "generated_at_utc": "2026-12-20T06:05:51+00:00",
+ "command": "PYTHONDONTWRITEBYTECODE=1 python3 -B -m tests.integration.a18_acceptance --scope all --out reports/acceptance/A18_batch2_round1",
+ "scope_status": {
+  "contracts": "pass",
+  "baseline": "pass",
+  "causal": "not_run",
+  "integration": "not_run",
+  "parity": "not_run",
+  "support": "not_run"
+ },
+ "totals": {
+  "checks": 66,
+  "pass": 22,
+  "fail": 0,
+  "blocked": 0,
+  "not_run": 44,
+  "not_applicable": 0
+ },
+ "defect_count": 0,
+ "exit_code": 0,
+ "key_baseline": {
+  "main_target": {
+   "n_ref": 3173,
+   "n_pred": 3139,
+   "start_matched": 3139,
+   "double_boundary_tp": 3106,
+   "tail": 33,
+   "joint_tp": 3052
+  },
+  "f1_fractions": {
+   "start": {
+    "numerator": 6278,
+    "denominator": 6312,
+    "value": 0.9946134347275032
+   },
+   "double_boundary": {
+    "numerator": 6212,
+    "denominator": 6312,
+    "value": 0.9841571609632446
+   },
+   "joint": {
+    "numerator": 6104,
+    "denominator": 6312,
+    "value": 0.9670468948035488
+   }
+  },
+  "detector_counts": {
+   "FLEX": 3092,
+   "三路": 3079,
+   "三路加FLEX拆分": 3139
+  },
+  "boundary_flag_agreement": {
+   "checked": 9310,
+   "mismatches": 0,
+   "missing": 0
+  },
+  "fold_count": 20,
+  "fold0_test_rows": [
+   2,
+   22,
+   42,
+   62,
+   82
+  ],
+  "joint_tp_delta_sum": 109
+ },
+ "key_contracts": {
+  "record_types": 30,
+  "valid_records": 58,
+  "invalid_oracle": 11,
+  "coverage_cases": 4,
+  "ledger_steps": 9,
+  "mdf_profiles": [
+   "app_legacy",
+   "history_bin256",
+   "welch_v04"
+  ]
+ },
+ "expected_fixture_sha256": {
+  "baseline_golden.v1.json": "d4f86ecd27ec31a7168d18e53c275a5ecf8c80045daa85689ba2ab536cbe484c",
+  "box_closure_cases.v1.json": "0f7fd42975dfaa5a71c9efea9b6396269f383950c636ccd68e2dd2d7513d0abd",
+  "coverage_cases.v1.json": "5698669f42fed51bd9511c6201955328e92614c4186bfb2b6dc632d87f5c79e6",
+  "matcher_cases.v1.json": "e4b0f8741538b65a2fbcb6d9fcecd245b636ac060ffb3100e93c79aae0357077",
+  "mdf_expected.v1.json": "d071e9c885cb0efecfa7663bff215328cf935e44de118438d17b99ede69e1e1c",
+  "support_golden.v1.json": "7b185aed2a9d7c224b6e1ab4beaa6b1bdcea66f909b7795542f32854c13cd341",
+  "watermark_ledger_sequence.v1.json": "caac7cf35be4ddb5c47c0cda3293e701785739fc3eed09a60c48df9a758caf90"
+ },
+ "baseline_golden_inputs": {
+  "references": {
+   "path": "05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_分析结果/逐次动作指标.csv",
+   "sha256": "475199f88b20ed55954a2734634b15d571e8b67d90083b1b25ffd04ca4dd5958",
+   "rows": 3173
+  },
+  "sessions": {
+   "path": "05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_时序与标签/sessions.csv",
+   "sha256": "1e44a136e3b7df314f52f35ae6c00ae90edc5de83b5d1d76d76a7e8e1515c4c4",
+   "rows": 100
+  },
+  "auto_predictions": {
+   "path": "06_算法研究与复算/自动分段逐次预测.csv",
+   "sha256": "484ed7ed344183de08b62cbf1b128fdb18c021ada08ebc9231990550c74f9e01",
+   "rows": 9310
+  },
+  "historical_auto_table": {
+   "path": "06_算法研究与复算/自动分段与分类对照.csv",
+   "sha256": "2d8eff9c84f12cdbcfeba19dc979942fa9199cfd60e77b0872b1b402b96b8796",
+   "rows": 9
+  },
+  "given_predictions": {
+   "path": "05_训练数据与评估/五动作成品数据与评估/评估/随机森林逐次预测.csv",
+   "sha256": "5e4e56f3f60960fba1dae2e4306774bca8c83d1a3af3afb1ee83510d9b19fd7c",
+   "rows": 22211
+  },
+  "given_metrics": {
+   "path": "05_训练数据与评估/五动作成品数据与评估/评估/七组模态指标.csv",
+   "sha256": "e3066bc25eb16105b2400b3c7576d821e39fd0076a92b515c1193a30f55c62cb",
+   "rows": 7
+  }
+ },
+ "not_run_scope_missing_upstream": {
+  "causal": [
+   "A08 多路径活动检测与因果状态机（push_samples/flush）",
+   "A08 活动状态机",
+   "A09 统一计次",
+   "A09 连做拆分与统一计次",
+   "A16 个人参考与反馈仲裁",
+   "A16 参考与反馈"
+  ],
+  "integration": [
+   "A04 佩戴校准与柔性形变",
+   "A05 肌电质量与接触伪迹",
+   "A06 IMU 姿态与重力轨迹",
+   "A07 分阶段肌电频谱",
+   "A08 多路径活动检测与因果状态机",
+   "A08 活动检测状态机",
+   "A09 统一计次",
+   "A10 五动作分类与备用",
+   "A11 换向点与四阶段分相",
+   "A12 启动时差与对齐",
+   "A13 视觉运动学",
+   "A14 速度损失与力矩",
+   "A15 同侧协同与双侧配对",
+   "A16 参考与反馈",
+   "A17 App 独立适配"
+  ],
+  "parity": [
+   "A17 模型导出与 App 独立适配（models/bundles/、deployment/tests/*.test.mjs）"
+  ],
+  "support": [
+   "A19 体重秤与平衡支撑分析（A19 入口未交付；须在无秤主线冻结后才接入）"
+  ]
+ },
+ "evidence_note": "契约/保存预测离线独立复算；不是重训、因果回放、端侧或独立实测"
+}

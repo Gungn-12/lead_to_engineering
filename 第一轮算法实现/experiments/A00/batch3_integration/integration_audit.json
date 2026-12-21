@@ -1,0 +1,304 @@
+{
+  "all_ok": true,
+  "audit": "A00-B3-I1 batch-three integration",
+  "causal_prefix_invariance": {
+    "a05": {
+      "snapshots": 14,
+      "unchanged_after_future_branches": true
+    },
+    "a08": {
+      "checks": {
+        "predict_offline_prefix_active_mask_equal_under_mutated_suffix": true,
+        "predict_offline_prefix_completed_candidates_equal": true,
+        "prefix_messages_identical_full_vs_prefix_only_vs_mutated_suffix": true,
+        "prefix_messages_unchanged_after_suffix": true,
+        "suffix_is_not_the_same_after_cutoff": true
+      },
+      "cutoff_bin": 480,
+      "offline_model_rejected_code": "offline_model_not_streamable",
+      "prefix_message_count": 480,
+      "prefix_messages_sha256": "98725a8d493c65cb3290b69fc0564f2022ca5ec739e5900310c1aaf6c6b78fb7",
+      "prefix_probability_max_abs_diff": 0.0,
+      "state_vs_offline_probability_max_abs_diff": 0.0
+    },
+    "ok": true
+  },
+  "checks": {
+    "causal_prefix_invariance": true,
+    "dependencies": true,
+    "model_manifests": true,
+    "packet_80ms_to_bins_100ms": true,
+    "raw_emg_branch": true,
+    "uncalibrated_degradation": true
+  },
+  "model_manifests": {
+    "a05": {
+      "auto_segment_eligible_without_refit": false,
+      "config_hash_checks": {
+        "baseline": true,
+        "causal": true
+      },
+      "feature_version": "a05_given_segment.v1.0.0",
+      "loso_fold_artifacts": 60,
+      "manifest_path": "models/A05/given_segment/1.0.0/manifest.json",
+      "model_version": "1.0.0",
+      "ok": true,
+      "research_full_artifacts": 3,
+      "sha_mismatches": [],
+      "streaming_eligible": false
+    },
+    "a08": {
+      "config_hash_matches": true,
+      "ok": true,
+      "profiles": {
+        "causal_streaming": {
+          "all_have_future_offsets": null,
+          "all_streaming_eligible": true,
+          "bad": [],
+          "deployment_full_models": 7,
+          "entries": 147,
+          "loso_models": 140,
+          "manifest_model_count": 147,
+          "modes": {
+            "emg": 21,
+            "emg_flex": 21,
+            "emg_imu": 21,
+            "emg_imu_flex": 21,
+            "flex": 21,
+            "imu": 21,
+            "imu_flex": 21
+          },
+          "no_future_feature_offsets": true,
+          "streaming_eligibility_as_expected": true
+        },
+        "offline_baseline": {
+          "all_have_future_offsets": true,
+          "all_streaming_eligible": false,
+          "bad": [],
+          "deployment_full_models": 7,
+          "entries": 147,
+          "loso_models": 140,
+          "manifest_model_count": 147,
+          "modes": {
+            "emg": 21,
+            "emg_flex": 21,
+            "emg_imu": 21,
+            "emg_imu_flex": 21,
+            "flex": 21,
+            "imu": 21,
+            "imu_flex": 21
+          },
+          "no_future_feature_offsets": null,
+          "streaming_eligibility_as_expected": true
+        }
+      },
+      "root_manifest": "models/A08/manifest.json",
+      "sha_mismatches": [],
+      "total_entries_checked": 294
+    },
+    "ok": true
+  },
+  "packet_80ms_to_bins_100ms": {
+    "box_boundaries_ms": [
+      [
+        0.0,
+        100.0
+      ],
+      [
+        100.0,
+        200.0
+      ],
+      [
+        200.0,
+        300.0
+      ],
+      [
+        300.0,
+        400.0
+      ]
+    ],
+    "box_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "box_ms": 100.0,
+    "boxes_per_packet": [
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "first_box_available_at_ms": 160.0,
+    "first_five_packets": {
+      "counts_per_packet": [
+        {
+          "emg": 40,
+          "flex": 4,
+          "imu": 8
+        },
+        {
+          "emg": 40,
+          "flex": 4,
+          "imu": 8
+        },
+        {
+          "emg": 40,
+          "flex": 4,
+          "imu": 8
+        },
+        {
+          "emg": 40,
+          "flex": 4,
+          "imu": 8
+        },
+        {
+          "emg": 40,
+          "flex": 4,
+          "imu": 8
+        }
+      ],
+      "implied_covered_ms": {
+        "emg": 80.0,
+        "flex": 80.0,
+        "imu": 80.0
+      },
+      "mode": "emg_imu_flex"
+    },
+    "ok": true,
+    "source": "SIM01:curl",
+    "watermark_ms_after_five_packets": 400.0
+  },
+  "raw_emg_branch": {
+    "emg_stream": {
+      "filtered": false,
+      "sample_rate_hz": 500.0,
+      "samples_in_rep": 1222,
+      "units": [
+        "uV"
+      ]
+    },
+    "ok": true,
+    "q09_causal_hit": {
+      "protected_metric_affected": {
+        "encoder.speed": false,
+        "pace.rhythm": false,
+        "rep.count": false,
+        "rep.status": false,
+        "video.rom": false
+      },
+      "rest_snapshots": 14,
+      "restricted_metric_keys": [
+        "emg.cross_modal.*",
+        "emg.local.*"
+      ],
+      "status": "suspected"
+    },
+    "raw_assessment": {
+      "expected_probability": 0.012124305782424044,
+      "feature_set": 9,
+      "probability": 0.012124305782424044,
+      "probability_matches_saved_oof": true,
+      "status": "clean"
+    },
+    "real_session": "SIM01:curl",
+    "rep_id": "sess-19dfe165fd5508e1:set1:rep1",
+    "window_ms": [
+      35000.0,
+      37444.0
+    ]
+  },
+  "uncalibrated_degradation": {
+    "no_calibration_allowed_modes": [
+      "imu",
+      "emg_imu"
+    ],
+    "no_calibration_primary": "emg_imu",
+    "ok": true,
+    "release_decisions": {
+      "07_flex_bottom_release.json": {
+        "decision": "bottom_release",
+        "handoff": "A09",
+        "reason": "bottom_release_confirmed",
+        "split_allowed": true
+      },
+      "08_flex_top_hold.json": {
+        "decision": "top_hold",
+        "handoff": "A11",
+        "reason": "high_plateau_low_drop",
+        "split_allowed": false
+      },
+      "09_flex_pending_release.json": {
+        "decision": "pending_release",
+        "handoff": null,
+        "reason": "reload_not_observed",
+        "split_allowed": false
+      },
+      "10_flex_low_snr.json": {
+        "decision": "unavailable",
+        "handoff": null,
+        "reason": "flex_low_snr",
+        "split_allowed": false
+      }
+    },
+    "uncalibrated_allowed_modes": [
+      "imu",
+      "emg_imu"
+    ],
+    "uncalibrated_disabled_reason": "flex_gate_closed:flex_polarity_conflict",
+    "uncalibrated_features_all_none": true,
+    "uncalibrated_flex_decision": "unavailable",
+    "uncalibrated_flex_reason": "flex_polarity_conflict",
+    "uncalibrated_gate": {
+      "reason": "flex_polarity_conflict",
+      "use_flex": false
+    },
+    "uncalibrated_primary": "emg_imu",
+    "valid_allowed_modes": [
+      "imu",
+      "emg_imu",
+      "emg_imu_flex",
+      "flex",
+      "emg_flex"
+    ],
+    "valid_calibration_record": true,
+    "valid_gate": {
+      "reason": null,
+      "use_flex": true
+    },
+    "valid_primary": "emg_imu_flex"
+  },
+  "versions_and_dependencies": {
+    "declared_dependencies": [
+      "jsonschema>=4.18",
+      "numpy>=2.0,<3",
+      "scikit-learn>=1.7,<1.8",
+      "joblib>=1.5,<1.6"
+    ],
+    "installed": {
+      "joblib": "1.5.2",
+      "jsonschema": "4.25.0",
+      "numpy": "2.3.5",
+      "pytest": "8.4.2",
+      "scikit-learn": "1.7.2"
+    },
+    "ok": true,
+    "required_dependencies_declared": {
+      "joblib": true,
+      "jsonschema": true,
+      "numpy": true,
+      "scikit-learn": true
+    },
+    "versions": {
+      "A02": "A02-B2-R1",
+      "A03_datasets": "A03-B2-R1",
+      "A04": "A04-B3-R1",
+      "A05": "A05-B3-R1",
+      "A08": "A08-B3-R1",
+      "contract": "1.0.0",
+      "smartmuscle": "0.2.0.dev0"
+    }
+  }
+}

@@ -1,0 +1,565 @@
+{
+  "a07_sample_parity": {
+    "a07_sample_schema": "a07.a10_whole_session_feature_sample.v1",
+    "a07_sample_sha256": "24ad147c13bcc01d38c544229bdef3bc112c1aa2b5246822fb4dea15ba28d863",
+    "dimension": 14,
+    "feature_scope": "whole_session",
+    "feature_version": "2.0.0+welch-v04",
+    "fields_equal": true,
+    "mdf_hz": 79.98651575314055,
+    "mdf_profile": "welch_v04",
+    "rms_uv": 14.142135623730946,
+    "schema_version": "a10.batch5.a07_sample_provider_parity.v1",
+    "values_bitwise_equal": true
+  },
+  "coverage": {
+    "algorithm_version": "welch_v04",
+    "coverage_note": "The official no-IMU path assumed here is A08 EMG+FLEX saved candidates plus A09 FLEX-gap splitting. Feature extraction coverage is conditional on the supplied candidate being detected and passing explicit calibration/artifact gates. End-to-end start coverage is 3125/3173; double-boundary coverage is 3077/3173.",
+    "feature_id": "a10_emg_flex_lr_14d_whole_session",
+    "feature_scope": "whole_session",
+    "feature_version": "2.0.0+welch-v04",
+    "inputs": {
+      "no_imu_a09_split_intervals": {
+        "coverage_rate": 1.0,
+        "feature_available": 3125,
+        "n": 3125,
+        "rejected": 0
+      },
+      "no_imu_emg_flex_raw_intervals": {
+        "coverage_rate": 1.0,
+        "feature_available": 3085,
+        "n": 3085,
+        "rejected": 0
+      },
+      "plan_reference_intervals": {
+        "coverage_rate": 1.0,
+        "feature_available": 3173,
+        "n": 3173,
+        "rejected": 0
+      }
+    },
+    "mdf_definition_sha256": "9299ade24c20f0b9581e20611191fe190412fd565b679a02de8c1c27342f7d71",
+    "mdf_profile": "welch_v04",
+    "module_version": "A10-B5-R1",
+    "no_imu_boundary_coverage": {
+      "double_boundary_coverage_split": 0.9697447210841474,
+      "double_boundary_f1_split": 0.977135598602731,
+      "double_boundary_tp_raw": 3004,
+      "double_boundary_tp_split": 3077,
+      "n_pred_raw": 3085,
+      "n_pred_split": 3125,
+      "n_reference": 3173,
+      "start_coverage_split": 0.9848723605420737,
+      "start_f1_split": 0.992378532867577,
+      "start_tp_raw": 3085,
+      "start_tp_split": 3125
+    },
+    "no_imu_failures_sample": [],
+    "plan_failures_sample": [],
+    "rejection_reasons": {},
+    "schema_version": "a10.batch5.a07_feature_coverage.v1"
+  },
+  "deployment_model_version": "2.0.0",
+  "diagnostic_plan_train_a07_to_no_imu_predicted": {
+    "accuracy": 0.6288,
+    "confusion_matrix_rows_actual_columns_predicted": {
+      "bench": {
+        "bench": 342,
+        "curl": 0,
+        "fly": 76,
+        "lateral_raise": 100,
+        "shoulder_press": 102
+      },
+      "curl": {
+        "bench": 1,
+        "curl": 618,
+        "fly": 16,
+        "lateral_raise": 0,
+        "shoulder_press": 0
+      },
+      "fly": {
+        "bench": 51,
+        "curl": 60,
+        "fly": 358,
+        "lateral_raise": 34,
+        "shoulder_press": 122
+      },
+      "lateral_raise": {
+        "bench": 99,
+        "curl": 0,
+        "fly": 30,
+        "lateral_raise": 439,
+        "shoulder_press": 58
+      },
+      "shoulder_press": {
+        "bench": 135,
+        "curl": 1,
+        "fly": 181,
+        "lateral_raise": 94,
+        "shoulder_press": 208
+      }
+    },
+    "correct_by_subject": {
+      "SIM01": 95,
+      "SIM02": 103,
+      "SIM03": 118,
+      "SIM04": 104,
+      "SIM05": 89,
+      "SIM06": 97,
+      "SIM07": 116,
+      "SIM08": 96,
+      "SIM09": 87,
+      "SIM10": 82,
+      "SIM11": 103,
+      "SIM12": 93,
+      "SIM13": 103,
+      "SIM14": 136,
+      "SIM15": 89,
+      "SIM16": 68,
+      "SIM17": 91,
+      "SIM18": 90,
+      "SIM19": 89,
+      "SIM20": 116
+    },
+    "errors": 1160,
+    "errors_by_action": {
+      "bench": 278,
+      "curl": 17,
+      "fly": 267,
+      "lateral_raise": 187,
+      "shoulder_press": 411
+    },
+    "errors_by_subject": {
+      "SIM01": 63,
+      "SIM02": 50,
+      "SIM03": 43,
+      "SIM04": 52,
+      "SIM05": 67,
+      "SIM06": 57,
+      "SIM07": 36,
+      "SIM08": 58,
+      "SIM09": 60,
+      "SIM10": 61,
+      "SIM11": 58,
+      "SIM12": 60,
+      "SIM13": 55,
+      "SIM14": 31,
+      "SIM15": 69,
+      "SIM16": 91,
+      "SIM17": 66,
+      "SIM18": 67,
+      "SIM19": 66,
+      "SIM20": 50
+    },
+    "macro_f1": 0.6199270119766243,
+    "n": 3125
+  },
+  "evidence_level": "raw_waveform_A07_retraining_LOSO_saved_prediction_no_imu",
+  "family_manifest_path": "models/A10/deployment_backup/2.0.0/manifest.json",
+  "feature_scope": "whole_session",
+  "feature_version": "2.0.0+welch-v04",
+  "fresh_weight_audit_path": "experiments/A10/batch5/training_audit.json",
+  "is_end_side": false,
+  "is_independent_measurement": false,
+  "is_online_causal": false,
+  "is_retraining": true,
+  "mdf_profile": "welch_v04",
+  "module_version": "A10-B5-R1",
+  "primary": {
+    "accuracy": 0.66816,
+    "confidence_max": 1.0,
+    "confidence_mean": 0.6585574782121492,
+    "confusion_matrix_rows_actual_columns_predicted": {
+      "bench": {
+        "bench": 344,
+        "curl": 0,
+        "fly": 64,
+        "lateral_raise": 104,
+        "shoulder_press": 108
+      },
+      "curl": {
+        "bench": 2,
+        "curl": 614,
+        "fly": 19,
+        "lateral_raise": 0,
+        "shoulder_press": 0
+      },
+      "fly": {
+        "bench": 51,
+        "curl": 33,
+        "fly": 372,
+        "lateral_raise": 45,
+        "shoulder_press": 124
+      },
+      "lateral_raise": {
+        "bench": 71,
+        "curl": 0,
+        "fly": 15,
+        "lateral_raise": 490,
+        "shoulder_press": 50
+      },
+      "shoulder_press": {
+        "bench": 132,
+        "curl": 0,
+        "fly": 131,
+        "lateral_raise": 88,
+        "shoulder_press": 268
+      }
+    },
+    "correct_by_subject": {
+      "SIM01": 101,
+      "SIM02": 109,
+      "SIM03": 114,
+      "SIM04": 101,
+      "SIM05": 91,
+      "SIM06": 100,
+      "SIM07": 122,
+      "SIM08": 104,
+      "SIM09": 93,
+      "SIM10": 96,
+      "SIM11": 112,
+      "SIM12": 98,
+      "SIM13": 98,
+      "SIM14": 145,
+      "SIM15": 101,
+      "SIM16": 81,
+      "SIM17": 98,
+      "SIM18": 104,
+      "SIM19": 100,
+      "SIM20": 120
+    },
+    "errors": 1037,
+    "errors_by_action": {
+      "bench": 276,
+      "curl": 21,
+      "fly": 253,
+      "lateral_raise": 136,
+      "shoulder_press": 351
+    },
+    "errors_by_subject": {
+      "SIM01": 57,
+      "SIM02": 44,
+      "SIM03": 47,
+      "SIM04": 55,
+      "SIM05": 65,
+      "SIM06": 54,
+      "SIM07": 30,
+      "SIM08": 50,
+      "SIM09": 54,
+      "SIM10": 47,
+      "SIM11": 49,
+      "SIM12": 55,
+      "SIM13": 60,
+      "SIM14": 22,
+      "SIM15": 57,
+      "SIM16": 78,
+      "SIM17": 59,
+      "SIM18": 53,
+      "SIM19": 55,
+      "SIM20": 46
+    },
+    "macro_f1": 0.6622984347043509,
+    "n": 3125,
+    "name": "A07 whole_session_features LOSO, training-side cross-fitted no-IMU predicted intervals",
+    "per_fold": [
+      {
+        "accuracy": 0.6392405063291139,
+        "correct": 101,
+        "errors": 57,
+        "fold_id": "LOSO-SIM01",
+        "held_out_subject": "SIM01",
+        "test_example_count": 158,
+        "train_example_count": 2967
+      },
+      {
+        "accuracy": 0.7124183006535948,
+        "correct": 109,
+        "errors": 44,
+        "fold_id": "LOSO-SIM02",
+        "held_out_subject": "SIM02",
+        "test_example_count": 153,
+        "train_example_count": 2972
+      },
+      {
+        "accuracy": 0.7080745341614907,
+        "correct": 114,
+        "errors": 47,
+        "fold_id": "LOSO-SIM03",
+        "held_out_subject": "SIM03",
+        "test_example_count": 161,
+        "train_example_count": 2964
+      },
+      {
+        "accuracy": 0.6474358974358975,
+        "correct": 101,
+        "errors": 55,
+        "fold_id": "LOSO-SIM04",
+        "held_out_subject": "SIM04",
+        "test_example_count": 156,
+        "train_example_count": 2969
+      },
+      {
+        "accuracy": 0.5833333333333334,
+        "correct": 91,
+        "errors": 65,
+        "fold_id": "LOSO-SIM05",
+        "held_out_subject": "SIM05",
+        "test_example_count": 156,
+        "train_example_count": 2969
+      },
+      {
+        "accuracy": 0.6493506493506493,
+        "correct": 100,
+        "errors": 54,
+        "fold_id": "LOSO-SIM06",
+        "held_out_subject": "SIM06",
+        "test_example_count": 154,
+        "train_example_count": 2971
+      },
+      {
+        "accuracy": 0.8026315789473685,
+        "correct": 122,
+        "errors": 30,
+        "fold_id": "LOSO-SIM07",
+        "held_out_subject": "SIM07",
+        "test_example_count": 152,
+        "train_example_count": 2973
+      },
+      {
+        "accuracy": 0.6753246753246753,
+        "correct": 104,
+        "errors": 50,
+        "fold_id": "LOSO-SIM08",
+        "held_out_subject": "SIM08",
+        "test_example_count": 154,
+        "train_example_count": 2971
+      },
+      {
+        "accuracy": 0.6326530612244898,
+        "correct": 93,
+        "errors": 54,
+        "fold_id": "LOSO-SIM09",
+        "held_out_subject": "SIM09",
+        "test_example_count": 147,
+        "train_example_count": 2978
+      },
+      {
+        "accuracy": 0.6713286713286714,
+        "correct": 96,
+        "errors": 47,
+        "fold_id": "LOSO-SIM10",
+        "held_out_subject": "SIM10",
+        "test_example_count": 143,
+        "train_example_count": 2982
+      },
+      {
+        "accuracy": 0.6956521739130435,
+        "correct": 112,
+        "errors": 49,
+        "fold_id": "LOSO-SIM11",
+        "held_out_subject": "SIM11",
+        "test_example_count": 161,
+        "train_example_count": 2964
+      },
+      {
+        "accuracy": 0.6405228758169934,
+        "correct": 98,
+        "errors": 55,
+        "fold_id": "LOSO-SIM12",
+        "held_out_subject": "SIM12",
+        "test_example_count": 153,
+        "train_example_count": 2972
+      },
+      {
+        "accuracy": 0.620253164556962,
+        "correct": 98,
+        "errors": 60,
+        "fold_id": "LOSO-SIM13",
+        "held_out_subject": "SIM13",
+        "test_example_count": 158,
+        "train_example_count": 2967
+      },
+      {
+        "accuracy": 0.8682634730538922,
+        "correct": 145,
+        "errors": 22,
+        "fold_id": "LOSO-SIM14",
+        "held_out_subject": "SIM14",
+        "test_example_count": 167,
+        "train_example_count": 2958
+      },
+      {
+        "accuracy": 0.6392405063291139,
+        "correct": 101,
+        "errors": 57,
+        "fold_id": "LOSO-SIM15",
+        "held_out_subject": "SIM15",
+        "test_example_count": 158,
+        "train_example_count": 2967
+      },
+      {
+        "accuracy": 0.5094339622641509,
+        "correct": 81,
+        "errors": 78,
+        "fold_id": "LOSO-SIM16",
+        "held_out_subject": "SIM16",
+        "test_example_count": 159,
+        "train_example_count": 2966
+      },
+      {
+        "accuracy": 0.6242038216560509,
+        "correct": 98,
+        "errors": 59,
+        "fold_id": "LOSO-SIM17",
+        "held_out_subject": "SIM17",
+        "test_example_count": 157,
+        "train_example_count": 2968
+      },
+      {
+        "accuracy": 0.6624203821656051,
+        "correct": 104,
+        "errors": 53,
+        "fold_id": "LOSO-SIM18",
+        "held_out_subject": "SIM18",
+        "test_example_count": 157,
+        "train_example_count": 2968
+      },
+      {
+        "accuracy": 0.6451612903225806,
+        "correct": 100,
+        "errors": 55,
+        "fold_id": "LOSO-SIM19",
+        "held_out_subject": "SIM19",
+        "test_example_count": 155,
+        "train_example_count": 2970
+      },
+      {
+        "accuracy": 0.7228915662650602,
+        "correct": 120,
+        "errors": 46,
+        "fold_id": "LOSO-SIM20",
+        "held_out_subject": "SIM20",
+        "test_example_count": 166,
+        "train_example_count": 2959
+      }
+    ],
+    "rejection_count_features": 0,
+    "rejection_rate_features": 0.0,
+    "training_boundary": "training-side no-IMU predicted OOF intervals (not plan/table)"
+  },
+  "runtime_seconds": 136.052,
+  "same_fold_control_a07_plan": {
+    "accuracy": 0.7305389221556886,
+    "confusion_matrix_rows_actual_columns_predicted": {
+      "bench": {
+        "bench": 430,
+        "curl": 0,
+        "fly": 31,
+        "lateral_raise": 45,
+        "shoulder_press": 126
+      },
+      "curl": {
+        "bench": 0,
+        "curl": 636,
+        "fly": 7,
+        "lateral_raise": 2,
+        "shoulder_press": 0
+      },
+      "fly": {
+        "bench": 16,
+        "curl": 23,
+        "fly": 431,
+        "lateral_raise": 57,
+        "shoulder_press": 116
+      },
+      "lateral_raise": {
+        "bench": 25,
+        "curl": 0,
+        "fly": 35,
+        "lateral_raise": 533,
+        "shoulder_press": 33
+      },
+      "shoulder_press": {
+        "bench": 148,
+        "curl": 0,
+        "fly": 126,
+        "lateral_raise": 65,
+        "shoulder_press": 288
+      }
+    },
+    "correct_by_subject": {
+      "SIM01": 115,
+      "SIM02": 119,
+      "SIM03": 116,
+      "SIM04": 109,
+      "SIM05": 112,
+      "SIM06": 109,
+      "SIM07": 136,
+      "SIM08": 129,
+      "SIM09": 97,
+      "SIM10": 117,
+      "SIM11": 120,
+      "SIM12": 114,
+      "SIM13": 107,
+      "SIM14": 144,
+      "SIM15": 124,
+      "SIM16": 82,
+      "SIM17": 100,
+      "SIM18": 116,
+      "SIM19": 118,
+      "SIM20": 134
+    },
+    "errors": 855,
+    "errors_by_action": {
+      "bench": 202,
+      "curl": 9,
+      "fly": 212,
+      "lateral_raise": 93,
+      "shoulder_press": 339
+    },
+    "errors_by_subject": {
+      "SIM01": 43,
+      "SIM02": 35,
+      "SIM03": 45,
+      "SIM04": 47,
+      "SIM05": 47,
+      "SIM06": 45,
+      "SIM07": 21,
+      "SIM08": 31,
+      "SIM09": 54,
+      "SIM10": 31,
+      "SIM11": 43,
+      "SIM12": 44,
+      "SIM13": 51,
+      "SIM14": 23,
+      "SIM15": 41,
+      "SIM16": 77,
+      "SIM17": 58,
+      "SIM18": 41,
+      "SIM19": 46,
+      "SIM20": 32
+    },
+    "historical_given_lr_comparison": {
+      "accuracy_delta_new_minus_old": -0.0028364323983611772,
+      "method": "same 3173 given intervals and same 20 LOSO folds; only features/old weights differ from old historical given L/LR (history_bin256 table)",
+      "new_a07_plan_lr_accuracy": 0.7305389221556886,
+      "new_a07_plan_lr_errors": 855,
+      "new_corrected_old_wrong": 61,
+      "old_correct_new_wrong": 70,
+      "old_historical_lr_accuracy": 0.7333753545540498,
+      "old_historical_lr_errors": 846,
+      "old_to_new_prediction_changes": 158
+    },
+    "macro_f1": 0.7253590464424258,
+    "n": 3173
+  },
+  "schema_version": "a10.batch5.deployment_backup_metrics.v1",
+  "source_sha256": {
+    "a07_sample": "24ad147c13bcc01d38c544229bdef3bc112c1aa2b5246822fb4dea15ba28d863",
+    "events_csv": "a5b1fd87a2d0bf4621f7fc26d2c2fc2ce4176a709550016859ec7d1a3e534b75",
+    "no_imu_features_csv": "a5d7b7e597b697f9892f9cbb8de5103268b029e2dc941aa568c2fe828a63a5ce",
+    "no_imu_segments": "df1549c885a5ceddbc532ea56bf1dfd7e85d39029b8fb0ae9d3220de9fdf5023",
+    "plan_features_csv": "b9419c0817cc9c44a208fb1e68804f1c8339824002b8d640754677c76428d6dc"
+  },
+  "training_run_id": "A10-B5-EMGWS-OOF-20261221"
+}

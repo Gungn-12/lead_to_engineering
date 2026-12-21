@@ -1,0 +1,33 @@
+{
+ "schema_version": "a18.acceptance.causal_case.v1",
+ "id": "CS-02-label-shuffle",
+ "status_now": "not_run",
+ "description": "预测输入只带匿名 stream/candidate 与信号，打乱目录信息/真实类别/路径；输出预测必须逐项相同",
+ "inputs": {
+  "original_metadata": {
+   "subject": "SIM01",
+   "exercise": "curl",
+   "path": "D/.../curl/SIM01/emg.csv"
+  },
+  "shuffled_metadata": {
+   "subject": "SIM99",
+   "exercise": "bench",
+   "path": "Z:/decoy/bench/SIM99/emg.csv"
+  },
+  "signal_bytes_sha256": "same_in_both",
+  "forbidden_input_keys": [
+   "subject",
+   "exercise",
+   "class_label",
+   "scheduled_boundaries",
+   "path"
+  ]
+ },
+ "expected": {
+  "prediction_input_digest": "unchanged",
+  "predictions": "exactly_equal",
+  "forbidden_keys": [],
+  "subject_exercise_path_leak": false
+ },
+ "not_run_reason": "A08/A10/A11/A16 的预测输入与因果推理未交付；A03 离线隔离测试不能替代"
+}

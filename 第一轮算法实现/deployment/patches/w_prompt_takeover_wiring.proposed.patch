@@ -1,0 +1,39 @@
+--- a/assets/studio/advice.js
++++ b/assets/studio/advice.js
+@@ -43,7 +43,9 @@
+   if (!host) return;
+   host.replaceChildren();
+   const snap = session.snapshot();
+-  for (const a of buildAdvice(snap)) {
++  const adviceRows = buildAdvice(snap);
++  const allowedAdvice = window.A17PromptBridge ? window.A17PromptBridge.filterAdvice(adviceRows, snap) : adviceRows;
++  for (const a of allowedAdvice) {
+     const row = document.createElement('article');
+     row.className = 'advice-row tone-' + a.tone;
+     row.append(textNode('strong', a.title), textNode('p', a.body));
+diff --git a/assets/studio/a17-prompt-bridge.js b/assets/studio/a17-prompt-bridge.js
+new file mode 100644
+index 0000000..0000000
+--- /dev/null
++++ b/assets/studio/a17-prompt-bridge.js
+@@ -0,0 +1,20 @@
++/* A17 7C PROPOSED, UNAPPLIED read-only prompt-gate bridge.
++ *
++ * This bridge is a guarded no-op unless an explicit host installs
++ * window.A17Prompt.admit(rows, snap) AND A17PromptBridge.enabled is true.
++ * With no host it returns the original advice rows unchanged.
++ * It never issues audio, never writes counts, never edits the old session.
++ */
++(function () {
++  'use strict';
++  window.A17PromptBridge = {
++    enabled: false,
++    filterAdvice: function (rows, snap) {
++      if (!this.enabled) return rows;
++      if (window.A17Prompt && typeof window.A17Prompt.admit === 'function') {
++        return window.A17Prompt.admit(rows, snap);
++      }
++      return rows;
++    },
++  };
++})();

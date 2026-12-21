@@ -1,0 +1,135 @@
+{
+  "all_checks_ok": true,
+  "audit": "A00-B6-I1 scenario A/B coverage and prompt/reference write order",
+  "prompt_reference_write_order": {
+    "evidence_class": "synthetic fixed vectors + real A14/A16 code; not measured",
+    "frozen_suspected_merge": {
+      "decision_status": "frozen_suspected_merge",
+      "feedback_count": 0,
+      "n_observations": 0,
+      "order": [
+        "get_reference",
+        "decide_feedback",
+        "update_reference_skipped"
+      ],
+      "skipped_update_reason": "suspected_merge_frozen"
+    },
+    "interpretation": "read frozen as-of reference -> decide/append feedback with that snapshot -> write the reference update only after the decision; prior snapshot/feedback immutable. suspected_merge freezes and skips update.",
+    "normal_cycle": {
+      "a14_velocity_loss_pct": 19.999999999999996,
+      "calls": [
+        "get_reference",
+        "decide_feedback",
+        "update_reference"
+      ],
+      "decision_snapshot_matches_frozen_snapshot": true,
+      "feedback_count": 1,
+      "feedback_log_unchanged_after_read_and_review": true,
+      "old_snapshot_unchanged": true,
+      "order": [
+        "get_reference",
+        "decide_feedback",
+        "update_reference"
+      ],
+      "selected": "rom_short",
+      "snapshot_after": {
+        "n_valid": 4,
+        "revision": 2,
+        "snapshot_id": "a16ref-31b5ca1b721049320df7",
+        "value_mps": 0.5
+      },
+      "snapshot_before": {
+        "n_valid": 3,
+        "revision": 1,
+        "snapshot_id": "a16ref-31b5ca1b721049320df7",
+        "value_mps": 0.5
+      }
+    },
+    "ok": true,
+    "recomputed_equals_saved_round2_evidence": true,
+    "source": "experiments/A16/round2/round2_integration_evidence.json, replay of builder functions"
+  },
+  "scenario_evidence": {
+    "a09_a15_receipt_checks": {
+      "checks_passed": 26,
+      "checks_total": 26
+    },
+    "a15_required_checks": {
+      "case_count": 15,
+      "failed": 0,
+      "passed": 15
+    },
+    "unresolved_a15_a09_gap": {
+      "id": "A15-B6-GAP-01",
+      "owner": "A09 (receipt revision/retract API); A15 state already recomputes",
+      "severity": "medium"
+    }
+  },
+  "scenarios": {
+    "A": {
+      "all_expected_entries_present": true,
+      "available_evidence": "仅逐模块的合成/固定向量/接口证据与 A14↔A16/A13 适配样例；A16 有一轮短的 reference→prompt→update 合成 cycle",
+      "blockers": [
+        "无真实侧拍关键点/视频、真机校准、真实同步到达",
+        "无 A00 runtime ModuleBinding / T1–T4 调度接线",
+        "A06 官方 vqf 未安装；A11 完整四阶段无独立标签",
+        "A16 的真实 MDC 标定与 A14 真实编码器/负重未到位"
+      ],
+      "definition": "单臂环+固定标定侧拍；12次右侧坐姿哑铃弯举；覆盖01–14、16、17共16项",
+      "end_to_end_status": "not_run_no_single_scenario_run",
+      "expected_algorithm_ids": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "16",
+        "17"
+      ]
+    },
+    "A18_batch6_acceptance_dirs": [],
+    "B": {
+      "all_expected_entries_present": true,
+      "available_evidence": "A15 15/15 synthetic required checks；A09 26/26 real A15→A09 receipt checks（9 groups/event_units10、缺#5留空不串位）；A16 A15 evidence adapter 合成验证",
+      "blockers": [
+        "无三节点同步硬件/双侧相机/实测时钟误差与独立校准",
+        "A09 receipt 改配/撤回 API 缺口 A15-B6-GAP-01 未修",
+        "A09 leaf 不携带 calibration/reference/clock 上下文 A15-B6-GAP-02；需调用方包装",
+        "无 A00 runtime 注册"
+      ],
+      "definition": "三同步节点(右肩+左右上臂)+双侧可见相机；10次双臂坐姿推肩；补全15、18",
+      "end_to_end_status": "not_run_no_single_scenario_run",
+      "expected_algorithm_ids": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ]
+    },
+    "claim_boundary": "这些是模块级合成证据与适配器通过；不是完整场景A/B的端到端或实测通过。",
+    "independently_accepted": false
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "schema_version": "a08.a17_model_spec.v1",
+  "module_version": "A08-B3-R1",
+  "contract_version": "1.0.0",
+  "purpose": "A17 export/load specification for A08 activity detectors; A08 only emits candidates, A09 owns final counting",
+  "root_manifest": "models/A08/manifest.json",
+  "feature_spec": "models/A08/specs/feature_spec.json",
+  "profiles": {
+    "causal_streaming": {
+      "streaming_eligible": true,
+      "feature_version": "a08.causal_trailing5.v1.0.0",
+      "offsets_bins": [
+        -8,
+        -6,
+        -4,
+        -2,
+        0
+      ],
+      "warmup_bins": 50,
+      "bin_ms": 100.0,
+      "recommended_sources": {
+        "emg": "models/A08/causal_streaming/1.0.0/deployment_full/emg/model_card.json",
+        "imu": "models/A08/causal_streaming/1.0.0/deployment_full/imu/model_card.json",
+        "flex": "models/A08/causal_streaming/1.0.0/deployment_full/flex/model_card.json",
+        "emg_imu": "models/A08/causal_streaming/1.0.0/deployment_full/emg_imu/model_card.json",
+        "emg_flex": "models/A08/causal_streaming/1.0.0/deployment_full/emg_flex/model_card.json",
+        "imu_flex": "models/A08/causal_streaming/1.0.0/deployment_full/imu_flex/model_card.json",
+        "emg_imu_flex": "models/A08/causal_streaming/1.0.0/deployment_full/emg_imu_flex/model_card.json"
+      },
+      "thresholds_path": "per model_card thresholds {enter,exit,confirm_frames,source}",
+      "availability_basis": "caller must supply real arrival/available_at_ms; CSV replay uses coverage-right assumption",
+      "feature_order_rule": "exact feature_names array in model_card; do not reorder",
+      "sign_rule": "apply A04 Calibration.flex_polarity by multiplying only the raw FLEX feature inputs when -1 (absent polarity -> no-FLEX path)"
+    },
+    "offline_baseline": {
+      "streaming_eligible": false,
+      "feature_version": "a08.baseline_window.v1.0.0",
+      "offsets_bins": [
+        -4,
+        -2,
+        0,
+        2,
+        4
+      ],
+      "export_allowed_for_T1": false,
+      "note": "future +2/+4 bins; use only offline comparison"
+    }
+  },
+  "config": {
+    "config_version": "A08-B3-R1",
+    "config_sha256": "aad7883e9093d6ac01f01531a706f320f7006eb216c3bc38041deb2c2d843e71",
+    "parameters": {
+      "bin_ms": 100.0,
+      "n_bins": 3600,
+      "n_sessions": 100,
+      "fs_hz": {
+        "emg": 500,
+        "imu": 100,
+        "flex": 50
+      },
+      "samples_per_bin": {
+        "emg": 50,
+        "imu": 10,
+        "flex": 5
+      },
+      "rest_bins": 50,
+      "rest_flex_raw_points": 250,
+      "baseline_offsets_bins": [
+        -4,
+        -2,
+        0,
+        2,
+        4
+      ],
+      "causal_offsets_bins": [
+        -8,
+        -6,
+        -4,
+        -2,
+        0
+      ],
+      "sampling_seed": 20261130,
+      "samples_per_session": 240,
+      "model": {
+        "n_estimators": 36,
+        "max_depth": 11,
+        "min_samples_leaf": 5,
+        "max_features": "sqrt",
+        "random_state": 20261130
+      },
+      "historical_postprocess": {
+        "bridge_max_internal_negative_bins": 1,
+        "min_positive_bins": 5
+      },
+      "causal_threshold_grid": {
+        "enter": [
+          0.3,
+          0.4,
+          0.5,
+          0.6,
+          0.7,
+          0.8
+        ],
+        "exit": [
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "confirm_frames": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "causal_threshold_fallback": {
+        "enter": 0.6,
+        "exit": 0.3,
+        "confirm_frames": 2,
+        "source": "unvalidated_example_default"
+      },
+      "warmup_bins": 50
+    }
+  },
+  "model_card_required_fields": [
+    "model_id",
+    "model_version",
+    "profile",
+    "mode",
+    "feature_version",
+    "feature_names",
+    "feature_units",
+    "seed",
+    "thresholds",
+    "config_sha256",
+    "file_sha256",
+    "training"
+  ],
+  "output_semantics": "BoxOutput.state in {warmup,prep,active,rest,unavailable}; non_target reserved to A10/A09 target gate; Candidate countable=false; no final count",
+  "warnings": [
+    "No live/real-arrival validation exists in A08-B3-R1",
+    "Do not use offline_baseline model as causal streaming model"
+  ]
+}

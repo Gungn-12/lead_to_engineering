@@ -1,0 +1,56 @@
+{
+ "blockers": [
+  {
+   "checklist_id": "A09-04",
+   "subcheck": "A09_04_real_A15_bilateral_receipt",
+   "status": "blocked",
+   "reason": "A15 配对回执仍未交付（第六批）；本轮只完成真实 A13 候选去重，不冒充 A15 同步训练/回执重放",
+   "missing_upstream": [
+    "A15 真实双侧配对回执",
+    "同步训练汇总事件真实输出"
+   ]
+  }
+ ],
+ "unresolved_limitations": [
+  {
+   "id": "no-real-video-keypoints",
+   "owner": "A13/A11/A06/A07/A12",
+   "reason": "E/R/D 无真实视频/关键点/真实摄像头；A13 37 帧等为确定性合成，A11/A09 回接仅模块接口证据；不能报真实视觉或四阶段性能。"
+  },
+  {
+   "id": "vqf-not-installed",
+   "owner": "A06",
+   "reason": "官方 vqf 未安装；A06 gravity_reference 可用，四元数/偏航/动态姿态未由真 VQF 运行；状态机测试用的是测试替身 IntegratingTestBackend，不得混为 VQF。"
+  },
+  {
+   "id": "A11-four-stage-unvalidated",
+   "owner": "A11/A13",
+   "reason": "完整四阶段没有独立标签，A11-03 仅核对 3106 单点换向 MAE；A13 视觉只给 pending 粗二分，未跑到四阶段验收。"
+  },
+  {
+   "id": "A09-15-bilateral-not-delivered",
+   "owner": "A15",
+   "reason": "A15 真实双侧配对回执/同步训练仍属第6批，A09-04 只有 A13 候选去重回接通过；A09 未注册 runtime，无在线因果。"
+  },
+  {
+   "id": "A10-nested-a08-limit",
+   "owner": "A10/A08",
+   "reason": "B5 部署备用 LOSO 使用了 A08 subject-OOF 保存边界，nested_a08_retraining=false；分类器每折未见 held-out 人，但边界未在 A10 折内嵌套重训，可能乐观。"
+  },
+  {
+   "id": "real-device-t1-and-thresholds",
+   "owner": "A12/A13/A07/A06/A00/A17",
+   "reason": "真实设备/阈值/同步误差标注/T1 实时性能/端侧 JS/A17 导出均未验证；A06 VQF 缺包；A12 A13 阈值/质量启发式未校准；A10 端侧侧未运行。"
+  },
+  {
+   "id": "A16-A14-and-runtime",
+   "owner": "A16/A14/A00/A01",
+   "reason": "A16 目标/参考真实消费者、A14 后续、A15/A06/A07/A12/A13/A09/A10/A11 的 A00 runtime ModuleBinding 与 A01 冻结接口/模型清单扩展未完成。A14/A16 本批未运行。"
+  },
+  {
+   "id": "A06-review-negative-gain",
+   "owner": "A06/A10",
+   "reason": "A06 同折同段复判 0/20 折正增益（基 1184 正确/55 错，428 conflict flag），不启用覆盖；A10 主判保留；不作为正增益建议。"
+  }
+ ]
+}

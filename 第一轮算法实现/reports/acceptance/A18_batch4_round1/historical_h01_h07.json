@@ -1,0 +1,421 @@
+{
+ "H01": {
+  "id": "H01",
+  "title": "H01 数据与协议 20/100/300/3173/57、450000 包、三路点数",
+  "owner": "A02/A03",
+  "requirement": "02_验收清单.md H01",
+  "status": "pass",
+  "subchecks": [
+   {
+    "name": "H01_inventory_and_existing_A02_full_audit",
+    "status": "pass",
+    "expected": {
+     "subjects": 20,
+     "sessions": 100,
+     "sets": 300,
+     "reps": 3173,
+     "flags": 57,
+     "blocks": 450000,
+     "emg_samples": 18000000,
+     "imu_samples": 3600000,
+     "flex_samples": 1800000,
+     "full_audit_sessions": 100,
+     "full_audit_all_ok": true,
+     "gaps": 0
+    },
+    "actual": {
+     "subjects": 20,
+     "sessions": 100,
+     "sets": 300,
+     "reps": 3173,
+     "flags": 57,
+     "blocks": 450000,
+     "emg_samples": 18000000,
+     "imu_samples": 3600000,
+     "flex_samples": 1800000,
+     "full_audit_sessions": 100,
+     "full_audit_all_ok": true,
+     "gaps": 0
+    },
+    "tolerance": null,
+    "detail": "本轮未重跑 105s 全量 A02；按 per-session audit 100 行求和与 A00/A02 记录对账。",
+    "first_deviation": null
+   }
+  ],
+  "evidence": [
+   {
+    "path": "experiments/A02/batch2/full_audit.json",
+    "sha256": "64f2536adb48045dce2355a22014e0344f1e3ae176996d680342a91e5773e21d"
+   },
+   {
+    "path": "experiments/A02/batch2/full_audit_sessions.csv",
+    "sha256": "999e9e0c39765a69269506ac380e9f678197987a729274b27ba41d1c43451cce"
+   },
+   {
+    "path": "experiments/A03/batch2/manifest_v1.json",
+    "sha256": "7ab1e5245eac1cf40f75ff16866e4603e19c3b47b7ae23c591b0f5e5e2b6db34"
+   },
+   {
+    "path": "experiments/A03/batch2/label_summary_v1.json",
+    "sha256": "d857514f10b4bdda2c0ba3db1e71fa69c8462d04203f45fa515f07f701b5e850"
+   }
+  ],
+  "first_deviation": null,
+  "evidence_level": "data_inventory_plus_existing_A02_full_audit_not_rerun"
+ },
+ "H02": {
+  "id": "H02",
+  "title": "H02 三路原检测 3079 预测、起点 TP 3079、双边界 2995",
+  "owner": "A03/A09",
+  "requirement": "02_验收清单.md H02",
+  "status": "pass",
+  "subchecks": [
+   {
+    "name": "H02_independent_greedy_match",
+    "status": "pass",
+    "expected": {
+     "n_ref": 3173,
+     "n_pred": 3079,
+     "start_tp": 3079,
+     "double_boundary_tp": 2995
+    },
+    "actual": {
+     "n_ref": 3173,
+     "n_pred": 3079,
+     "start_tp": 3079,
+     "double_boundary_tp": 2995
+    },
+    "tolerance": null,
+    "detail": "",
+    "first_deviation": null
+   }
+  ],
+  "evidence": [
+   {
+    "path": "experiments/A09/historical_split_check.json",
+    "sha256": "3710bde2f8be659fcd0fcf36f32ed7662c0066832209dda06867b8f07b1c2288"
+   }
+  ],
+  "first_deviation": null,
+  "evidence_level": "saved_prediction_replay_no_retraining"
+ },
+ "H03": {
+  "id": "H03",
+  "title": "H03 10 原规则 3139、起点 FN/FP 34/0、双边界 TP 3106、F1 99.46/98.42",
+  "owner": "A09/A03",
+  "requirement": "02_验收清单.md H03",
+  "status": "pass",
+  "subchecks": [
+   {
+    "name": "H03_counts",
+    "status": "pass",
+    "expected": {
+     "n_ref": 3173,
+     "n_pred": 3139,
+     "start_tp": 3139,
+     "start_fn": 34,
+     "start_fp": 0,
+     "double_boundary_tp": 3106,
+     "double_boundary_fn": 67,
+     "double_boundary_fp": 33,
+     "tail": 33
+    },
+    "actual": {
+     "n_ref": 3173,
+     "n_pred": 3139,
+     "start_tp": 3139,
+     "start_fn": 34,
+     "start_fp": 0,
+     "double_boundary_tp": 3106,
+     "double_boundary_fn": 67,
+     "double_boundary_fp": 33,
+     "tail": 33
+    },
+    "tolerance": null,
+    "detail": "",
+    "first_deviation": null
+   },
+   {
+    "name": "H03_f1",
+    "status": "pass",
+    "expected": {
+     "start_f1": 0.9946134347275032,
+     "double_boundary_f1": 0.9841571609632446
+    },
+    "actual": {
+     "start_f1": 0.9946134347275032,
+     "double_boundary_f1": 0.9841571609632446
+    },
+    "tolerance": "abs<=1e-14",
+    "detail": "",
+    "first_deviation": null
+   }
+  ],
+  "evidence": [
+   {
+    "path": "experiments/A09/historical_split_check.json",
+    "sha256": "3710bde2f8be659fcd0fcf36f32ed7662c0066832209dda06867b8f07b1c2288"
+   }
+  ],
+  "first_deviation": null,
+  "evidence_level": "saved_prediction_replay_no_retraining"
+ },
+ "H04": {
+  "id": "H04",
+  "title": "H04 同一拆分段 B=3041、BP=3052、SP=3036；BP 联合 F1 6104/6312",
+  "owner": "A10",
+  "requirement": "02_验收清单.md H04",
+  "status": "pass",
+  "subchecks": [
+   {
+    "name": "H04_independent_rematch_classes_and_class_sequence",
+    "status": "pass",
+    "expected": {
+     "boundary_correct": 3106,
+     "B_joint_correct": 3041,
+     "BP_joint_correct": 3052,
+     "SP_joint_correct": 3036,
+     "BP_joint_f1": 0.9670468948035488,
+     "BP_joint_f1_denominator": 6312,
+     "BP_joint_f1_numerator": 6104,
+     "class_sequence_rows": {
+      "B": 9310,
+      "BP": 9310,
+      "SP": 9310
+     },
+     "class_sequence_mismatches": {
+      "B": 0,
+      "BP": 0,
+      "SP": 0
+     },
+     "all_a10_rows": 9310,
+     "missing_key": 0
+    },
+    "actual": {
+     "boundary_correct": 3106,
+     "B_joint_correct": 3041,
+     "BP_joint_correct": 3052,
+     "SP_joint_correct": 3036,
+     "BP_joint_f1": 0.9670468948035488,
+     "BP_joint_f1_denominator": 6312,
+     "BP_joint_f1_numerator": 6104,
+     "class_sequence_rows": {
+      "B": 3139,
+      "BP": 3139,
+      "SP": 3139
+     },
+     "class_sequence_mismatches": {
+      "B": 0,
+      "BP": 0,
+      "SP": 0
+     },
+     "all_a10_rows": 9310,
+     "missing_key": 0
+    },
+    "tolerance": "count discrete; F1 abs<=1e-15",
+    "detail": "",
+    "first_deviation": null
+   }
+  ],
+  "evidence": [
+   {
+    "path": "experiments/A10/historical_auto_predictions.csv",
+    "sha256": "3c5643b6344c1e0da680086188811cfdc2b7b1be5df700ea32b25492eb5ae19d"
+   },
+   {
+    "path": "experiments/A10/historical_auto_metrics.json",
+    "sha256": "52c1f8e39d9a9670669cc92c4a7200ff2eb37a272b69c92e0bbae7e34f2aee7b"
+   }
+  ],
+  "first_deviation": null,
+  "evidence_level": "raw_waveform_retrained_loso_classifier_plus_saved_prediction_boundaries"
+ },
+ "H05": {
+  "id": "H05",
+  "title": "H05 3106 段换向 MAE：非弯举 7.38 / 弯举 37.42 / 整体 13.46 ms",
+  "owner": "A11",
+  "requirement": "02_验收清单.md H05",
+  "status": "pass",
+  "subchecks": [
+   {
+    "name": "H05_3106_double_boundary_phase_mae",
+    "status": "pass",
+    "expected": {
+     "n": 3106,
+     "overall_mae_ms": 13.457823567289118,
+     "curl_mae_ms": 37.42356687898089,
+     "noncurl_mae_ms": 7.3841807909604515,
+     "curl_n": 628,
+     "noncurl_n": 2478,
+     "over_100ms": 24,
+     "over_100ms_all_curl": true
+    },
+    "actual": {
+     "n": 3106,
+     "overall_mae_ms": 13.457823567289118,
+     "curl_mae_ms": 37.42356687898089,
+     "noncurl_mae_ms": 7.3841807909604515,
+     "curl_n": 628,
+     "noncurl_n": 2478,
+     "over_100ms": 24,
+     "over_100ms_all_curl": true
+    },
+    "tolerance": "abs<=1e-9 ms; count discrete",
+    "detail": "",
+    "first_deviation": null
+   }
+  ],
+  "evidence": [
+   {
+    "path": "experiments/A11/historical_single_turn_predictions.csv",
+    "sha256": "e2373aff550fb03e9585fd8286477536270d685a453a3165769e26ca4269e1d2"
+   },
+   {
+    "path": "experiments/A11/historical_single_turn_metrics.json",
+    "sha256": "16ab0495daf0925245ef44a2d6816f35ddcc80ec9ea1f6cd172a3ddf60f3ef5a"
+   }
+  ],
+  "first_deviation": null,
+  "notes": "完整四阶段没有独立标签，未运行精度/覆盖率验收（见 unresolved_limitations）。",
+  "evidence_level": "saved_prediction_selected_plus_raw_waveform_offline_recomputation"
+ },
+ "H06": {
+  "id": "H06",
+  "title": "H06 给定段 57 flag：6D AP 0.923、9D AP 0.939",
+  "owner": "A05",
+  "requirement": "02_验收清单.md H06",
+  "status": "pass",
+  "subchecks": [
+   {
+    "name": "H06_independent_OOF_AP_recompute",
+    "status": "pass",
+    "expected": {
+     "n": 3173,
+     "n_positive": 57,
+     "average_precision": {
+      "2": 0.47849542492273095,
+      "6": 0.9233640297276305,
+      "9": 0.9387397842076101
+     },
+     "detected": {
+      "2": 24,
+      "6": 52,
+      "9": 52
+     },
+     "false_positives": {
+      "2": 12,
+      "6": 4,
+      "9": 3
+     },
+     "missed": {
+      "2": 33,
+      "6": 5,
+      "9": 5
+     },
+     "historical_reported_ap": {
+      "6": 0.923364,
+      "9": 0.9387398
+     }
+    },
+    "actual": {
+     "n": 3173,
+     "n_positive": 57,
+     "average_precision": {
+      "2": 0.47849542492273095,
+      "6": 0.9233640297276305,
+      "9": 0.9387397842076101
+     },
+     "detected": {
+      "2": 24,
+      "6": 52,
+      "9": 52
+     },
+     "false_positives": {
+      "2": 12,
+      "6": 4,
+      "9": 3
+     },
+     "missed": {
+      "2": 33,
+      "6": 5,
+      "9": 5
+     }
+    },
+    "tolerance": "AP abs<=1e-12（历史 0.923/0.939 对 2e-6）",
+    "detail": "",
+    "first_deviation": null
+   }
+  ],
+  "evidence": [
+   {
+    "path": "experiments/A05/batch3/loso_predictions.csv",
+    "sha256": "0fa4240b3d7c29ac4c6f4d33854f2e5a3716deb60fe0c62eab2b868dc9cfbd1a"
+   },
+   {
+    "path": "experiments/A05/batch3/loso_metrics.json",
+    "sha256": "a6900c39867fa43bec832cee14e20e7cc9ee090915eda762184584d8c033f999"
+   }
+  ],
+  "first_deviation": null,
+  "evidence_level": "raw_waveform_retrained_given_reference_boundary_loso"
+ },
+ "H07": {
+  "id": "H07",
+  "title": "H07 给定段 L 6 维 66.72%、LR 14 维 73.34% 历史消融",
+  "owner": "A10",
+  "requirement": "02_验收清单.md H07",
+  "status": "pass",
+  "subchecks": [
+   {
+    "name": "H07_given_segment_historical_ablation_accuracy",
+    "status": "pass",
+    "expected": {
+     "n": 3173,
+     "L_correct": 2117,
+     "LR_correct": 2327,
+     "L_wrong": 1056,
+     "LR_wrong": 846,
+     "L_accuracy": 0.6671919319256224,
+     "LR_accuracy": 0.7333753545540498,
+     "mdf_profile": "history_bin256",
+     "feature_scope": "rep",
+     "LR_dimension": 14,
+     "L_dimension": 6
+    },
+    "actual": {
+     "n": 3173,
+     "L_correct": 2117,
+     "LR_correct": 2327,
+     "L_wrong": 1056,
+     "LR_wrong": 846,
+     "L_accuracy": 0.6671919319256224,
+     "LR_accuracy": 0.7333753545540498,
+     "mdf_profile": "history_bin256",
+     "feature_scope": "rep",
+     "LR_dimension": 14,
+     "L_dimension": 6
+    },
+    "tolerance": null,
+    "detail": "",
+    "first_deviation": null
+   }
+  ],
+  "evidence": [
+   {
+    "path": "experiments/A10/historical_given_predictions.csv",
+    "sha256": "3c20987e727680449fb1988170b31f874e4a5423e430ed5b9685a50d2fe0ce88"
+   },
+   {
+    "path": "experiments/A10/historical_given_metrics.json",
+    "sha256": "f3782dbf3d8c853e14137caf244360f03d76b89b3ca26a589240294833ae2b66"
+   },
+   {
+    "path": "models/A10/given_segment/1.0.0/manifest.json",
+    "sha256": "f4509c7ffe5872f7dc1e04f878614f6b04f243724597ebc13078902d27a8106e"
+   }
+  ],
+  "first_deviation": null,
+  "notes": "history_bin256 / feature_scope=rep；不是第五批部署整次 welch_v04 备用模型。",
+  "evidence_level": "historical_given_segment_ablation_retraining_not_deployable"
+ }
+}

@@ -1,0 +1,39 @@
+{
+  "all_rows_close_rtol1e6": true,
+  "input_grid_all_ok": true,
+  "input_grid_failures": [],
+  "max_abs_diff_by_column": {
+    "accel_vector_diff_norm_max": 4.994799223112523e-07,
+    "crest_factor": 4.999013110129624e-07,
+    "flex_abs_span": 0.0,
+    "flex_abs_step_diff_max": 0.0,
+    "low_ratio_max": 4.5625624889300553e-08,
+    "low_ratio_max_minus_median": 4.594642880051403e-08,
+    "low_ratio_median": 4.977713436750408e-10,
+    "peak_abs": 0.0003387201034001919,
+    "rms": 4.9751205409620525e-05
+  },
+  "max_abs_global": 0.0003387201034001919,
+  "max_relative_diff_by_column": {
+    "accel_vector_diff_norm_max": 4.848682934504131e-07,
+    "crest_factor": 3.7386074305307724e-07,
+    "flex_abs_span": 0.0,
+    "flex_abs_step_diff_max": 0.0,
+    "low_ratio_max": 4.80601801488769e-07,
+    "low_ratio_max_minus_median": 4.73116226910024e-07,
+    "low_ratio_median": 4.916628284626694e-07,
+    "peak_abs": 4.703341006624842e-07,
+    "rms": 4.88212348979037e-07
+  },
+  "missing_feature_rows": [],
+  "n_flag_equal": 3173,
+  "n_input_sessions": 100,
+  "n_rows": 3173,
+  "n_rows_close_rtol1e6": 3173,
+  "schema_version": "a05.feature_parity.v1",
+  "source": "/Users/huangleran/Desktop/lead_to_engineering/06_算法研究与复算/优先级评估/伪迹逐次.csv",
+  "tolerance": {
+    "atol": 1e-09,
+    "rtol": 1e-06
+  }
+}

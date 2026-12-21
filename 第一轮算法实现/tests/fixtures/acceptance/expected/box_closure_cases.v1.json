@@ -1,0 +1,62 @@
+{
+ "schema_version": "a18.acceptance.box_closure_cases.v1",
+ "rule_source": "A18 任务书 §2：100 ms 箱 [s,e) 仅在水位≥e且所需样本完整时闭合；另记 available_at_ms",
+ "unit": "ms",
+ "generator": "experiments/A18/batch2_round1/build_expected.py",
+ "cases": [
+  {
+   "id": "BOX-01-exact-end",
+   "watermark_ms": 500.0,
+   "box_end_ms": 500.0,
+   "components_complete": true,
+   "available_at_ms": 510.0,
+   "as_of_ms": null,
+   "expected": true
+  },
+  {
+   "id": "BOX-02-below-by-1ms",
+   "watermark_ms": 499.0,
+   "box_end_ms": 500.0,
+   "components_complete": true,
+   "available_at_ms": 510.0,
+   "as_of_ms": null,
+   "expected": false
+  },
+  {
+   "id": "BOX-03-components-incomplete",
+   "watermark_ms": 600.0,
+   "box_end_ms": 500.0,
+   "components_complete": false,
+   "available_at_ms": 510.0,
+   "as_of_ms": null,
+   "expected": false
+  },
+  {
+   "id": "BOX-04-not-yet-visible",
+   "watermark_ms": 500.0,
+   "box_end_ms": 500.0,
+   "components_complete": true,
+   "available_at_ms": 510.0,
+   "as_of_ms": 509.999,
+   "expected": false
+  },
+  {
+   "id": "BOX-05-visible-at",
+   "watermark_ms": 500.0,
+   "box_end_ms": 500.0,
+   "components_complete": true,
+   "available_at_ms": 510.0,
+   "as_of_ms": 510.0,
+   "expected": true
+  },
+  {
+   "id": "BOX-06-watermark-above-end",
+   "watermark_ms": 700.0,
+   "box_end_ms": 500.0,
+   "components_complete": true,
+   "available_at_ms": 510.0,
+   "as_of_ms": 600.0,
+   "expected": true
+  }
+ ]
+}

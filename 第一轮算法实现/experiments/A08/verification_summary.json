@@ -1,0 +1,220 @@
+{
+  "schema_version": "a08.verification_summary.v1",
+  "module_version": "A08-B3-R1",
+  "contract_version": "1.0.0",
+  "date": "2026-12-20",
+  "evidence_levels": [
+    "synthetic_unit_test",
+    "retrained_historical_offline_baseline",
+    "retrained_causal_streaming_replay_coverage_right_assumed"
+  ],
+  "tests": {
+    "a08_command": "PYTHONDONTWRITEBYTECODE=1 python3 -B -m pytest -p no:cacheprovider tests/unit/A08/ -q",
+    "a08_tests": 51,
+    "a08_passed": 51,
+    "a08_failed": 0,
+    "a08_errors": 0,
+    "a08_skipped": 0,
+    "a08_log": "experiments/A08/pytest_A08_final.log",
+    "a08_junit": "experiments/A08/pytest_A08_final.xml",
+    "full_repo_command": "PYTHONDONTWRITEBYTECODE=1 python3 -B -m pytest -p no:cacheprovider -q",
+    "full_repo_passed": 414,
+    "full_repo_log": "experiments/A08/pytest_all_final.log"
+  },
+  "checklist": [
+    {
+      "id": "A08-01",
+      "status": "pass",
+      "summary": "same prefix + different suffix: T1 messages before cutoff identical (synthetic unit + real K=480 session replay)",
+      "evidence": [
+        "tests/unit/A08/test_state_machine.py",
+        "experiments/A08/leakage_checks.json"
+      ]
+    },
+    {
+      "id": "A08-02",
+      "status": "pass",
+      "summary": "five 80 ms packets (last samples 398/390/380 ms, coverage 400) -> four 100 ms boxes; coverage 380 -> 3 boxes then completion evidence -> 4th; per-sample/random chunks identical; A02 DecodedBlock path tested",
+      "evidence": [
+        "tests/unit/A08/test_state_streaming.py",
+        "experiments/A08/leakage_checks.json"
+      ]
+    },
+    {
+      "id": "A08-03",
+      "status": "pass",
+      "summary": "historical internal single-bin negative bridged, two-bin not; edge negatives not filled; FLEX polarity unknown selects no-FLEX routing (A04 samples 02/05)",
+      "evidence": [
+        "tests/unit/A08/test_segmentation.py",
+        "tests/unit/A08/test_routing_records.py"
+      ]
+    },
+    {
+      "id": "A08-04",
+      "status": "pass",
+      "summary": "per-path candidates, leakage checks, model manifests, event latency P50/P95 + coverage; historical three-way retrain exactly 3079 saved intervals only for offline comparison",
+      "evidence": [
+        "experiments/A08/historical_results.json",
+        "experiments/A08/causal_results.json",
+        "experiments/A08/leakage_checks.json",
+        "models/A08/manifest.json",
+        "experiments/A08/a09_candidates_main.json",
+        "experiments/A08/a09_candidates_flex.json"
+      ]
+    },
+    {
+      "id": "A08-05",
+      "status": "pass",
+      "summary": "55-dim three-way columns names/units/order verified; opposite equal-magnitude gyro not cancelled; FLEX rest uses first-250-raw median not bin-mean median; single-fold and full 100-session sampling table bitwise identical",
+      "evidence": [
+        "tests/unit/A08/test_features.py",
+        "experiments/A08/sampling_indices.npy",
+        "experiments/A08/sampling_summary.json",
+        "experiments/A08/feature_spec.json"
+      ]
+    }
+  ],
+  "key_numbers": {
+    "historical_three_path": {
+      "n_ref": 3173,
+      "n_pred": 3079,
+      "event_tp": 3079,
+      "event_fp": 0,
+      "event_fn": 94,
+      "event_f1": 0.9849648112603967,
+      "double_boundary_tp": 2995,
+      "double_boundary_f1": 0.9580934101087651,
+      "saved_3079_exact_interval_match": true
+    },
+    "causal_three_path": {
+      "n_ref": 3173,
+      "n_pred": 3140,
+      "start_tp": 3133,
+      "start_fp": 7,
+      "start_fn": 40,
+      "start_f1": 0.992555045144939,
+      "double_boundary_tp": 3106,
+      "double_boundary_f1": 0.9840012672263583,
+      "start_coverage": 0.9873936337850615,
+      "double_boundary_coverage": 0.978884336589978,
+      "onset_p50_ms": 30.0,
+      "onset_p95_ms": 104.0,
+      "confirm_from_end_p50_ms": 100.0,
+      "confirm_from_end_p95_ms": 100.0,
+      "thresholds_confirm_values": [
+        1
+      ]
+    },
+    "sampling_table_sha256": "98a7da9dcd2ed97c87f1bb2f7f2096fbf6813df1aca44576b43f60f39119d2cc",
+    "sampling_row_order_sha256": "936fba9673f115b48b3a802576e3069a2b4f7ae6606da6bc22f1ba8818a68ec2",
+    "model_cards_total": 294,
+    "model_cards_sha_failed": 0,
+    "a09_main_candidates": 12,
+    "a09_flex_candidates": 32,
+    "leakage_prefix_digest_equal": true,
+    "leakage_state_vs_offline_prob_diff": 0.0,
+    "minimal_example_n_boxes": 55,
+    "candidate_rejection_rate": 0.0,
+    "breakdown_metrics_csv": "experiments/A08/breakdown_metrics.csv",
+    "breakdown_metrics_rows": 350,
+    "main_three_exercise_breakdown": [
+      {
+        "profile": "causal_streaming",
+        "exercise": "bench",
+        "n_ref": 632,
+        "n_pred": 625,
+        "start_f1": 0.9912490055688147,
+        "double_boundary_f1": 0.9817024661893397,
+        "rejection_rate": 0.0
+      },
+      {
+        "profile": "causal_streaming",
+        "exercise": "curl",
+        "n_ref": 645,
+        "n_pred": 636,
+        "start_f1": 0.9929742388758782,
+        "double_boundary_f1": 0.9804839968774395,
+        "rejection_rate": 0.0
+      },
+      {
+        "profile": "causal_streaming",
+        "exercise": "fly",
+        "n_ref": 643,
+        "n_pred": 627,
+        "start_f1": 0.9811023622047244,
+        "double_boundary_f1": 0.9637795275590552,
+        "rejection_rate": 0.0
+      },
+      {
+        "profile": "causal_streaming",
+        "exercise": "lateral_raise",
+        "n_ref": 626,
+        "n_pred": 627,
+        "start_f1": 0.9992019154030327,
+        "double_boundary_f1": 0.9992019154030327,
+        "rejection_rate": 0.0
+      },
+      {
+        "profile": "causal_streaming",
+        "exercise": "shoulder_press",
+        "n_ref": 627,
+        "n_pred": 625,
+        "start_f1": 0.9984025559105432,
+        "double_boundary_f1": 0.9952076677316294,
+        "rejection_rate": 0.0
+      },
+      {
+        "profile": "offline_baseline",
+        "exercise": "bench",
+        "n_ref": 632,
+        "n_pred": 607,
+        "start_f1": 0.9798224374495561,
+        "double_boundary_f1": 0.9443099273607748,
+        "rejection_rate": 0.0
+      },
+      {
+        "profile": "offline_baseline",
+        "exercise": "curl",
+        "n_ref": 645,
+        "n_pred": 630,
+        "start_f1": 0.9882352941176471,
+        "double_boundary_f1": 0.967843137254902,
+        "rejection_rate": 0.0
+      },
+      {
+        "profile": "offline_baseline",
+        "exercise": "fly",
+        "n_ref": 643,
+        "n_pred": 624,
+        "start_f1": 0.9850039463299132,
+        "double_boundary_f1": 0.9581689029202841,
+        "rejection_rate": 0.0
+      },
+      {
+        "profile": "offline_baseline",
+        "exercise": "lateral_raise",
+        "n_ref": 626,
+        "n_pred": 616,
+        "start_f1": 0.9919484702093397,
+        "double_boundary_f1": 0.9774557165861514,
+        "rejection_rate": 0.0
+      },
+      {
+        "profile": "offline_baseline",
+        "exercise": "shoulder_press",
+        "n_ref": 627,
+        "n_pred": 602,
+        "start_f1": 0.9796582587469488,
+        "double_boundary_f1": 0.9422294548413345,
+        "rejection_rate": 0.0
+      }
+    ]
+  },
+  "unverified": [
+    "no live serial/wireless stream and no real arrival timestamps; available_at_ms uses coverage_right assumption",
+    "no independent device/real-person validation, no JS/end-side inference, no A09 real counting integration",
+    "A01 did not freeze concrete signatures/dataclasses; A08-B3-R1 signatures are proposals",
+    "A08 model manifest is a08.model_manifest.v1, not contract model_manifest record (MDF profile enum mismatch)",
+    "non_target state is reserved for A10/A09 target gating, not asserted from unlabeled signal"
+  ]
+}

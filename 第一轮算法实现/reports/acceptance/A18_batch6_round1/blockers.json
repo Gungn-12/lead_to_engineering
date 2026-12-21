@@ -1,0 +1,76 @@
+{
+ "blockers": [
+  {
+   "id": "A18-B6-D01",
+   "owner": "A11",
+   "severity": "high",
+   "text": "A11-B5 tests hard-pin A09-B5-R1; A09-B6-R1 normal version bump → full suite currently 1245 tests: 1244 passed/1 failed (before A18-B6 10 new tests: 1235/1234/1); only this version pin fails.",
+   "ref": "defects[0]"
+  },
+  {
+   "id": "A15-B6-GAP-01",
+   "owner": "A09/A15",
+   "severity": "medium",
+   "text": "A09 same-ledger receipt revision/supersede missing; T4 re-pairing requires fresh ledger rebuild.",
+   "ref": "defects[1]"
+  },
+  {
+   "id": "A15-B6-GAP-02",
+   "owner": "A00/A04/A09/A15",
+   "severity": "medium",
+   "text": "A09 leaf lacks body_site/calibration/reference/clock context; caller must attach enrichment for A15.",
+   "ref": "defects[2]"
+  },
+  {
+   "id": "SCENARIO-A",
+   "owner": "A18",
+   "severity": "medium",
+   "text": "not_run_no_single_scenario_run: all 16 expected entries resolve but no 12-rep right-curl end-to-end run; missing real video/keypoints, runtime, VQF, true MDC and calibrated encoder.",
+   "ref": "scenario_audit.A"
+  },
+  {
+   "id": "SCENARIO-B",
+   "owner": "A18",
+   "severity": "medium",
+   "text": "not_run_no_single_scenario_run: all 18 expected entries resolve; module-level A15 15/15 / A09 26/26, no 10-rep bilateral-press end-to-end hardware/clock run.",
+   "ref": "scenario_audit.B"
+  }
+ ],
+ "unresolved_limitations": [
+  {
+   "id": "no-real-device-video",
+   "owner": "all",
+   "reason": "E/R/D 无真实视频/关键点/摄像头、真实同步时钟、真实校准/负重/编码器；A14/A15/A16 是合成固定输入 + 真实模块接口证据，不是设备/受试者实测。"
+  },
+  {
+   "id": "runtime-missing",
+   "owner": "A00",
+   "reason": "A14/A15/A16 未注册 A00 runtime ModuleBinding；T1–T4 调度、在线因果、端侧/A17 未运行。"
+  },
+  {
+   "id": "A16-MDC-thresholds",
+   "owner": "A16/A14/A15",
+   "reason": "A14/A15/A16 阈值与 A16 MDC 均 example_not_frozen；无真实同条件重测；A14 tempo 无顶层 quality，A16 取分段 metrics 最小值是保守约定。"
+  },
+  {
+   "id": "A16-no-real-frame",
+   "owner": "A16/A13/A14/A15",
+   "reason": "A16 round2 真实适配器使用合成 A13 Trajectory/A14 TempoAssessment/A15 DelayDecomposition；无真实视频/编码器/负重，所有条件/时长/目标由测试输入。"
+  },
+  {
+   "id": "A09-receipt-gaps",
+   "owner": "A09/A15/A00",
+   "reason": "A15-B6-GAP-01 receipt revoke/re-pairing 的原子 supersede API 未实现；GAP-02 leaves 的 context enrichment 无生产 adapter。"
+  },
+  {
+   "id": "four-stage-and-aggregate",
+   "owner": "A11/A13",
+   "reason": "A11 完整四阶段无独立标签；A16 review短期改善只在合成前后各2次/固定 MDC 下验证，不是临床/因果疗效。"
+  },
+  {
+   "id": "previous-stage-uncertainty",
+   "owner": "A06/A07/A10/A11/A12/A13",
+   "reason": "A06 官方 vqf 未安装、A11 真实 A13 路径仅合成关键点、A10 外层 A08 边界非嵌套重训等前批限制仍未关闭。"
+  }
+ ]
+}

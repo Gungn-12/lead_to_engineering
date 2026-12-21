@@ -1,0 +1,160 @@
+{
+  "session": "SIM01:curl",
+  "counts": {
+    "csv": {
+      "emg": 180000,
+      "imu": 36000,
+      "flex": 18000
+    },
+    "log": {
+      "emg": 180000,
+      "imu": 36000,
+      "flex": 18000
+    },
+    "replay": {
+      "emg": 180000,
+      "imu": 36000,
+      "flex": 18000
+    }
+  },
+  "counts_equal": true,
+  "time_equality_csv_vs_wire": {
+    "emg": true,
+    "imu": true,
+    "flex": true
+  },
+  "replay_vs_log": {
+    "block_count": 4500,
+    "fragment_count": 90,
+    "line_count": 4500,
+    "diagnostic_count": 0,
+    "trailing_residual_bytes": 0,
+    "reconstructed_bytes_equal_log_bytes": true,
+    "reconstructed_bytes_len": 2259000,
+    "log_bytes_len": 2259000
+  },
+  "clock": {
+    "log": {
+      "rate": 1.0,
+      "fit_residual_bound_ms": 0.0,
+      "validation_error_bound_ms": 0.0,
+      "pair_count": 2250,
+      "validation_pair_count": 2250,
+      "clock_segments": 1
+    },
+    "replay": {
+      "rate": 1.0,
+      "fit_residual_bound_ms": 0.0,
+      "validation_error_bound_ms": 0.0,
+      "pair_count": 2250,
+      "validation_pair_count": 2250,
+      "clock_segments": 1
+    }
+  },
+  "gaps": {
+    "csv": 0,
+    "log": 0,
+    "replay": 0
+  },
+  "diagnostics": {
+    "log": 0,
+    "replay": 0
+  },
+  "coverage_right_ms": {
+    "csv": {
+      "emg": 360000.0,
+      "imu": 360000.0,
+      "flex": 360000.0
+    },
+    "log": {
+      "emg": 360000.0,
+      "imu": 360000.0,
+      "flex": 360000.0
+    },
+    "replay": {
+      "emg": 360000.0,
+      "imu": 360000.0,
+      "flex": 360000.0
+    }
+  },
+  "columns": {
+    "emg_uV": {
+      "max_abs_diff": 0.023841799001908193,
+      "max_at_sample_index": 6820,
+      "tolerance_half_lsb": 0.023841860752327533,
+      "n_over_tolerance": 0,
+      "first_over_tolerance_sample_index": null
+    },
+    "ax_m_s2": {
+      "max_abs_diff": 0.0002992700195312281,
+      "max_at_sample_index": 2723,
+      "tolerance_half_lsb": 0.00029927520751953123,
+      "n_over_tolerance": 0,
+      "first_over_tolerance_sample_index": null
+    },
+    "ay_m_s2": {
+      "max_abs_diff": 0.00029927062988299724,
+      "max_at_sample_index": 237,
+      "tolerance_half_lsb": 0.00029927520751953123,
+      "n_over_tolerance": 0,
+      "first_over_tolerance_sample_index": null
+    },
+    "az_m_s2": {
+      "max_abs_diff": 0.00029925231933525254,
+      "max_at_sample_index": 6868,
+      "tolerance_half_lsb": 0.00029927520751953123,
+      "n_over_tolerance": 0,
+      "first_over_tolerance_sample_index": null
+    },
+    "gx_rad_s": {
+      "max_abs_diff": 6.661556105713728e-05,
+      "max_at_sample_index": 9192,
+      "tolerance_half_lsb": 6.661562030512709e-05,
+      "n_over_tolerance": 0,
+      "first_over_tolerance_sample_index": null
+    },
+    "gy_rad_s": {
+      "max_abs_diff": 6.661556105713728e-05,
+      "max_at_sample_index": 13539,
+      "tolerance_half_lsb": 6.661562030512709e-05,
+      "n_over_tolerance": 0,
+      "first_over_tolerance_sample_index": null
+    },
+    "gz_rad_s": {
+      "max_abs_diff": 4.1225112676950004e-05,
+      "max_at_sample_index": 24,
+      "tolerance_half_lsb": 6.661562030512709e-05,
+      "n_over_tolerance": 0,
+      "first_over_tolerance_sample_index": null
+    },
+    "mx_uT": {
+      "max_abs_diff": 0.07500000000000284,
+      "max_at_sample_index": 9853,
+      "tolerance_half_lsb": 0.075,
+      "n_over_tolerance": 0,
+      "first_over_tolerance_sample_index": null
+    },
+    "my_uT": {
+      "max_abs_diff": 0.07498999999999967,
+      "max_at_sample_index": 22644,
+      "tolerance_half_lsb": 0.075,
+      "n_over_tolerance": 0,
+      "first_over_tolerance_sample_index": null
+    },
+    "mz_uT": {
+      "max_abs_diff": 0.07499999999999929,
+      "max_at_sample_index": 13743,
+      "tolerance_half_lsb": 0.075,
+      "n_over_tolerance": 0,
+      "first_over_tolerance_sample_index": null
+    },
+    "flex_adc": {
+      "max_abs_diff": 0.0,
+      "max_at_sample_index": null,
+      "tolerance_half_lsb": 0.0,
+      "n_over_tolerance": 0,
+      "first_over_tolerance_sample_index": null
+    }
+  },
+  "all_pass": true
+}

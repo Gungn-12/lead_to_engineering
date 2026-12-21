@@ -1,0 +1,37 @@
+{
+  "a05_features": {
+    "auto_segments_feature_available": 3139,
+    "auto_segments_feature_status": {
+      "available:None": 3139
+    },
+    "auto_segments_feature_unavailable": 0,
+    "missing_feature_counts": {}
+  },
+  "a05_predictions_by_feature_set": {
+    "2": {
+      "primary_rejection_rate": 0.0,
+      "primary_unjudgeable": 0,
+      "sensitivity_unjudgeable": 0
+    },
+    "6": {
+      "primary_rejection_rate": 0.0,
+      "primary_unjudgeable": 0,
+      "sensitivity_unjudgeable": 0
+    },
+    "9": {
+      "primary_rejection_rate": 0.0,
+      "primary_unjudgeable": 0,
+      "sensitivity_unjudgeable": 0
+    }
+  },
+  "matching": {
+    "auto_boundary_unqualified_not_in_primary": 33,
+    "auto_without_reference_label": 0,
+    "reference_positive_without_any_auto_prediction": 1,
+    "reference_without_any_auto_prediction": 34,
+    "reference_without_strict_boundary_match": 67
+  },
+  "notes": "33 auto segments fail the predeclared double-boundary match and are excluded from the primary denominator; they are not A05 feature refusals. 34 reference repetitions have no A09 automatic segment (1 positive, 33 negative), so they cannot be scored as automatic outputs. All 3139 auto segments have finite 9-column features.",
+  "schema_version": "a05.auto_segment_unjudgeable.v1",
+  "total_a09_auto_segments": 3139
+}

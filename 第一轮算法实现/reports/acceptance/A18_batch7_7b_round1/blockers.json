@@ -1,0 +1,60 @@
+{
+ "blockers": [
+  {
+   "id": "JS-A09-A11",
+   "owner": "A17",
+   "severity": "blocking-full-7B",
+   "text": "JS shadow reaches candidate only; no JS RepetitionLedger/revision and no JS A11 phase; Python local injection is 18/18 but explicitly not end-to-end."
+  },
+  {
+   "id": "7C-NOT-RUN",
+   "owner": "A17",
+   "severity": "blocking-7C",
+   "text": "prompt suppression/audio dedupe/history/explicit takeover/rollback and 7C Node outputs not implemented."
+  },
+  {
+   "id": "real-device",
+   "owner": "all",
+   "severity": "medium",
+   "text": "fixed synthetic SMB1 only: no real serial/WebSocket arrival clock, real browser/WebView, real sensor/video or device latency/memory/thermal."
+  }
+ ],
+ "unresolved_limitations": [
+  {
+   "id": "JS-A09-A11",
+   "owner": "A17",
+   "severity": "blocking-full-7B",
+   "text": "JS shadow reaches candidate only; no JS RepetitionLedger/revision and no JS A11 phase; Python local injection is 18/18 but explicitly not end-to-end."
+  },
+  {
+   "id": "7C-NOT-RUN",
+   "owner": "A17",
+   "severity": "blocking-7C",
+   "text": "prompt suppression/audio dedupe/history/explicit takeover/rollback and 7C Node outputs not implemented."
+  },
+  {
+   "id": "real-device",
+   "owner": "all",
+   "severity": "medium",
+   "text": "fixed synthetic SMB1 only: no real serial/WebSocket arrival clock, real browser/WebView, real sensor/video or device latency/memory/thermal."
+  },
+  {
+   "id": "A02-ClockFit",
+   "owner": "A17/A02",
+   "severity": "medium",
+   "text": "JS shadow only identity clock; non-identity TimeFit not ported."
+  },
+  {
+   "id": "A05-no-model",
+   "owner": "A05/A17",
+   "severity": "medium",
+   "text": "A05 has no deployable frozen streaming model; remains not exported."
+  },
+  {
+   "id": "prior-A11-pin",
+   "owner": "A11",
+   "severity": "high",
+   "text": "A18-B6-D01 remains open in prior suite (A09-B5-R1 stale pin); not changed by 7B."
+  }
+ ]
+}

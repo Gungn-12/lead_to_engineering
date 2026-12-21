@@ -1,0 +1,31 @@
+{
+  "contract_version": "1.0.0",
+  "module_version": "A05-B3-R1",
+  "parameters": {
+    "clear_z": 2.0,
+    "crest_scale_floor": 0.5,
+    "epsilon": 1e-09,
+    "eval_step_ms": 100.0,
+    "evidence_note": "uses only previously observed rest baseline, trailing 100-sample window, crest factor and observed recovery; no future and no global peak",
+    "feature_version": "a05_causal_screen.v1.0.0",
+    "low_power_floor": 1e-12,
+    "low_ratio": "sum(power[1:4]) / (sum(power[1:43]) + 1e-9)",
+    "low_scale_floor": 0.05,
+    "mean_center": "per trailing window before spectrum",
+    "min_rest_windows": 6,
+    "profile": "t1_causal_screening_heuristic",
+    "recovery_windows": 2,
+    "rest_history_max": 120,
+    "rms_scale_floor": 1.0,
+    "sampling_rate_hz": 500.0,
+    "suspect_z": 4.0,
+    "trailing_window_ms": 200.0,
+    "trailing_window_samples": 100,
+    "validation_status": "unvalidated_heuristic_not_an_AP_or_probability",
+    "window_power": "abs(rfft(window * symmetric_hann(100)))**2"
+  },
+  "parameters_sha256": "730e633806e4c19b91a550e604197bf91b08a8fb89bcea2bfd1e094d2d055ed7",
+  "schema_version": "a05.config.v1",
+  "source": "task 00 A05 section 2 causal screening requirement; no population tuning or T1 AP claimed",
+  "validation_status": "unvalidated_heuristic_proposal"
+}

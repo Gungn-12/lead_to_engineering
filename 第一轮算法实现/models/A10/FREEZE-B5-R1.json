@@ -1,0 +1,319 @@
+{
+  "config": {
+    "config_version": "A10-CFG-B5-R1",
+    "path": "configs/A10/classification.v2.json",
+    "sha256": "967ee3595835b39031297d402028c0524299933ea5364f91566200a197e9dc3b"
+  },
+  "contract_version": "1.0.0",
+  "critical_artifacts": [
+    {
+      "bytes": 25511,
+      "path": "configs/A10/classification.v2.json",
+      "sha256": "967ee3595835b39031297d402028c0524299933ea5364f91566200a197e9dc3b"
+    },
+    {
+      "bytes": 2620,
+      "path": "experiments/A10/batch5/a06_review_integration_metrics.json",
+      "sha256": "43504655994c2166fe187d25ec46654c5a3a1b1ac1a5b2201584fc9d528745c1"
+    },
+    {
+      "bytes": 468,
+      "path": "experiments/A10/batch5/a07_sample_provider_parity.json",
+      "sha256": "2048694679d050673df9b414d5413b543b4b5de45fd7bb4b471e487d64346d97"
+    },
+    {
+      "bytes": 1686,
+      "path": "experiments/A10/batch5/a07_whole_session_feature_coverage.json",
+      "sha256": "235868ac3fa6eff15ac342435faf642bc38f421ba45e5e07c61821c188836eb0"
+    },
+    {
+      "bytes": 783296,
+      "path": "experiments/A10/batch5/a09_no_imu_emg_flex_segments.json",
+      "sha256": "df1549c885a5ceddbc532ea56bf1dfd7e85d39029b8fb0ae9d3220de9fdf5023"
+    },
+    {
+      "bytes": 15016,
+      "path": "experiments/A10/batch5/deployment_backup_metrics.json",
+      "sha256": "ce14a979ade965b0dc747e1f3fd147a1997a446c74fe295956f5258b04ab2240"
+    },
+    {
+      "bytes": 931132,
+      "path": "experiments/A10/batch5/emg_flex_ws_features_no_imu.csv",
+      "sha256": "a5d7b7e597b697f9892f9cbb8de5103268b029e2dc941aa568c2fe828a63a5ce"
+    },
+    {
+      "bytes": 892311,
+      "path": "experiments/A10/batch5/emg_flex_ws_features_plan.csv",
+      "sha256": "b9419c0817cc9c44a208fb1e68804f1c8339824002b8d640754677c76428d6dc"
+    },
+    {
+      "bytes": 4776,
+      "path": "experiments/A10/batch5/training_audit.json",
+      "sha256": "1ac96cfabe9e707b3e57dc278e8ed8cf3e6a92f089bc0d672cc18233c25ca22c"
+    },
+    {
+      "bytes": 3773,
+      "path": "models/A10/deployment_backup/2.0.0/full/EMG_FLEX_WS/card.json",
+      "sha256": "30512ff63d553f7a84828fb6241611ca4f0b8476e5dca137824ede2b90648a84"
+    },
+    {
+      "bytes": 2970346,
+      "path": "models/A10/deployment_backup/2.0.0/full/EMG_FLEX_WS/model.joblib",
+      "sha256": "8ba92140e5c8f61f50afbbe81397954c817c91a9c5a33a216796e60ecc25b75d"
+    },
+    {
+      "bytes": 3791,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM01/EMG_FLEX_WS/card.json",
+      "sha256": "8766e52df0ad5feff0d36fe9b04f3bf9f34bc2bb6cea748e9a1990f1bfa1b3a9"
+    },
+    {
+      "bytes": 2818724,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM01/EMG_FLEX_WS/model.joblib",
+      "sha256": "d3442e334ea1f7c7a06ab3cde8b1af8ef5e3e328165535be5f92f565b7f5d099"
+    },
+    {
+      "bytes": 3791,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM02/EMG_FLEX_WS/card.json",
+      "sha256": "eb8260f2526438c5572943bd4197e5a1b6c189e3dcd5daeabddc6bd830f65b8d"
+    },
+    {
+      "bytes": 2847667,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM02/EMG_FLEX_WS/model.joblib",
+      "sha256": "2bc11f6e41fcf31cef30468c22b3ab0f1f97ad2db63b6eec2f21af46a1572720"
+    },
+    {
+      "bytes": 3791,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM03/EMG_FLEX_WS/card.json",
+      "sha256": "8f25ee7865a2a2e296a9275e2126a2e05dd4e2a8981a0510cde05d2704c31ac1"
+    },
+    {
+      "bytes": 2851525,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM03/EMG_FLEX_WS/model.joblib",
+      "sha256": "25e41fd9c2c1f407b54ee9b599316ad0524e278c28da3047730b5383acea3ef0"
+    },
+    {
+      "bytes": 3791,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM04/EMG_FLEX_WS/card.json",
+      "sha256": "40bee7533448e90c194184083065e4031dc3c24d5d39f25dac88ebaa4b32ebd4"
+    },
+    {
+      "bytes": 2860748,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM04/EMG_FLEX_WS/model.joblib",
+      "sha256": "c198a40923b8d034ec8e3a242d1de9af53fec14b140cfe86bb67f37b3a0c2a7b"
+    },
+    {
+      "bytes": 3791,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM05/EMG_FLEX_WS/card.json",
+      "sha256": "4d496d7ea9479d2b86b86272e875d5bea39e899051611e2c0f48e68971851a41"
+    },
+    {
+      "bytes": 2829307,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM05/EMG_FLEX_WS/model.joblib",
+      "sha256": "9e67883b106cd477ecd7a2a22c2d1d5d97025de5c774f97d40116d97e93f13c3"
+    },
+    {
+      "bytes": 3791,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM06/EMG_FLEX_WS/card.json",
+      "sha256": "4239f023fa0aca854fc0504ca342c8eb6b5bc18902ff22305aa38c4748fab9b1"
+    },
+    {
+      "bytes": 2839977,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM06/EMG_FLEX_WS/model.joblib",
+      "sha256": "b934fb8fa85f0044fdcf4191a828c647de98cc0b87ed12231fd8e7864d62f98e"
+    },
+    {
+      "bytes": 3791,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM07/EMG_FLEX_WS/card.json",
+      "sha256": "7fe5a7ba1af5db1180e6ac74d6f6b14b595fe16239787015e2997b74a0b799d8"
+    },
+    {
+      "bytes": 2890074,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM07/EMG_FLEX_WS/model.joblib",
+      "sha256": "a4ee0f32ef890418455980a97c9fc54221a86a1c2d9c818202f535f1138f4ba2"
+    },
+    {
+      "bytes": 3791,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM08/EMG_FLEX_WS/card.json",
+      "sha256": "dba3f3aef8134693c5a17fb563ea1f28c36b1b36785e595218698cd91fb17f6c"
+    },
+    {
+      "bytes": 2850257,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM08/EMG_FLEX_WS/model.joblib",
+      "sha256": "1f0ec0da0aebc04f950b37d5b3631651dec320ee10594f651aefa2f0581a248f"
+    },
+    {
+      "bytes": 3791,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM09/EMG_FLEX_WS/card.json",
+      "sha256": "f3a21b1aa8c5a062a3009367ab4de7fb4869aeb6a15aa3c9cda8639efc7a2bfc"
+    },
+    {
+      "bytes": 2838286,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM09/EMG_FLEX_WS/model.joblib",
+      "sha256": "570f91abad97b123595a4b7e9af71587d79feb7e0730ac0e47ae67c284f89f7d"
+    },
+    {
+      "bytes": 3791,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM10/EMG_FLEX_WS/card.json",
+      "sha256": "7630dcfb816afdfb413526ab8baba92ea1a4bdc6a4e43fed62b9edd43cd25245"
+    },
+    {
+      "bytes": 2849499,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM10/EMG_FLEX_WS/model.joblib",
+      "sha256": "94e6c2f0018141fe5a333c7043efe7fa99494e37edaf2d74dacc8532b0d91453"
+    },
+    {
+      "bytes": 3791,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM11/EMG_FLEX_WS/card.json",
+      "sha256": "8a2779824bf7bd2548ac0e37c64d95b968dff829e3e12d6a77c46a4a96a0d5b3"
+    },
+    {
+      "bytes": 2841302,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM11/EMG_FLEX_WS/model.joblib",
+      "sha256": "c034f2c556fd1c039b448433a5e051579759374f9b1b158988180ccf208ead4d"
+    },
+    {
+      "bytes": 3791,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM12/EMG_FLEX_WS/card.json",
+      "sha256": "bef02963251141985dd6b0fb7a19be82b6731503597ca916d8fd7d24bacd0ddf"
+    },
+    {
+      "bytes": 2848433,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM12/EMG_FLEX_WS/model.joblib",
+      "sha256": "98affeb2b46de9191af7e9d1d57d97d0bb1775e652825015a64bd1bf38b9ec83"
+    },
+    {
+      "bytes": 3791,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM13/EMG_FLEX_WS/card.json",
+      "sha256": "364a853c40c41efc67310345d34bd552cd66a1695601d7057c70b774260a7d1b"
+    },
+    {
+      "bytes": 2832508,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM13/EMG_FLEX_WS/model.joblib",
+      "sha256": "311360ad367d2f83b3e6dadcc79012dcb67463895fb1ed8aaad44c126ea1f331"
+    },
+    {
+      "bytes": 3791,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM14/EMG_FLEX_WS/card.json",
+      "sha256": "a6d0a52fb425ce6be1496c32e8bb2ce1ca03764ccb34601f9e997da2afc4d1fc"
+    },
+    {
+      "bytes": 2880303,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM14/EMG_FLEX_WS/model.joblib",
+      "sha256": "b246a2578729eb6d99e333400de454cde50bc22ecd0fa1d54fb69501a24f5d7b"
+    },
+    {
+      "bytes": 3791,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM15/EMG_FLEX_WS/card.json",
+      "sha256": "e49da95cd291734eae4979047e897d93c7ba83ba6fc793ddfa173b943252e19e"
+    },
+    {
+      "bytes": 2849415,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM15/EMG_FLEX_WS/model.joblib",
+      "sha256": "77784b5388492b76c09d77299c229b0007c2e76ab415752f7640fe4e8a2abdf3"
+    },
+    {
+      "bytes": 3791,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM16/EMG_FLEX_WS/card.json",
+      "sha256": "1d978c510ff7b61092068a2723a789ecd800251307677e7e9c72b8f6f3cb7938"
+    },
+    {
+      "bytes": 2767600,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM16/EMG_FLEX_WS/model.joblib",
+      "sha256": "93faa4c32f15f8b8ed7491798a809c9170530d7c875aaea227b5598dc8805c08"
+    },
+    {
+      "bytes": 3791,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM17/EMG_FLEX_WS/card.json",
+      "sha256": "526437362550705783e02af972a86713a21156c434bb314fd226a46fa4963772"
+    },
+    {
+      "bytes": 2822586,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM17/EMG_FLEX_WS/model.joblib",
+      "sha256": "ff46c7796ea4243f8b6590538cf30050835af238b9d6ea8e224ac0c11efaeca2"
+    },
+    {
+      "bytes": 3791,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM18/EMG_FLEX_WS/card.json",
+      "sha256": "f4b24991ec735402b885ebc677b75f97294d05ac615cc6c853238fabf3dbd84b"
+    },
+    {
+      "bytes": 2845287,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM18/EMG_FLEX_WS/model.joblib",
+      "sha256": "4263fddb114643f3137f22eebab0f85ea2bcd4c20659d98bf04781160f801ed1"
+    },
+    {
+      "bytes": 3791,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM19/EMG_FLEX_WS/card.json",
+      "sha256": "a76420aa5f100c7fdc7a04849e4720dfce7b6ce648b7ecc29a40d952b3e4ad28"
+    },
+    {
+      "bytes": 2840968,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM19/EMG_FLEX_WS/model.joblib",
+      "sha256": "98ea17a0d0c81dbfa1d5fb605c674e6ba45a9486472d0c33c9b5476b8fd8ee57"
+    },
+    {
+      "bytes": 3791,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM20/EMG_FLEX_WS/card.json",
+      "sha256": "dccc0110a1890f2bb3bf9f7a288362230c674bd34a7dc443f8002e4b69c2946b"
+    },
+    {
+      "bytes": 2864265,
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM20/EMG_FLEX_WS/model.joblib",
+      "sha256": "8dadf0ea88b305fe03e1856c743cd4ee74d29dc7f0b9af0c20d0dd91faa3d8a2"
+    },
+    {
+      "bytes": 27915,
+      "path": "models/A10/deployment_backup/2.0.0/manifest.json",
+      "sha256": "4f72d7b3ca99cb8e2b6648fc28b0c70de7914d1ed4853385f569521386bb2323"
+    },
+    {
+      "bytes": 8861,
+      "path": "models/A10/end_side_input_contract.v1.json",
+      "sha256": "679a4be10aa0eddcd25cf84ee27662c9837bf87f12fe34cce0dc580a57cd97b5"
+    },
+    {
+      "bytes": 6055,
+      "path": "models/A10/manifest.v2.json",
+      "sha256": "6b736bdd4672867507a80a45c8b3a615447577fed8f1e96c92aadb7f1aa93bd7"
+    }
+  ],
+  "end_side_input_contract": {
+    "path": "models/A10/end_side_input_contract.v1.json",
+    "sha256": "679a4be10aa0eddcd25cf84ee27662c9837bf87f12fe34cce0dc580a57cd97b5"
+  },
+  "family_manifest": {
+    "model_count": 21,
+    "path": "models/A10/deployment_backup/2.0.0/manifest.json",
+    "sha256": "4f72d7b3ca99cb8e2b6648fc28b0c70de7914d1ed4853385f569521386bb2323"
+  },
+  "freeze_id": "A10-FREEZE-B5-R1",
+  "frozen_at_utc": "2026-12-20T23:03:58.123644+00:00",
+  "module_version": "A10-B5-R1",
+  "not_frozen_here": [
+    "end-side JavaScript implementation",
+    "A17 bundle export",
+    "A18 independent acceptance",
+    "real device measurement"
+  ],
+  "root_manifest": {
+    "path": "models/A10/manifest.v2.json",
+    "sha256": "6b736bdd4672867507a80a45c8b3a615447577fed8f1e96c92aadb7f1aa93bd7"
+  },
+  "schema_version": "a10.freeze_manifest.v1",
+  "status": "FROZEN",
+  "training_audit": {
+    "path": "experiments/A10/batch5/training_audit.json",
+    "sha256": "1ac96cfabe9e707b3e57dc278e8ed8cf3e6a92f089bc0d672cc18233c25ca22c"
+  },
+  "verification": {
+    "a06_override_applied": 0,
+    "feature_profile": "welch_v04",
+    "feature_scope": "whole_session",
+    "fresh_retrain": true,
+    "loso_folds": 20,
+    "new_model_count": 21,
+    "old_model_count_preserved": 105,
+    "old_new_weight_hash_overlap": 0,
+    "old_weights_reused": false
+  }
+}

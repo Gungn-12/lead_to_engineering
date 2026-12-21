@@ -1,0 +1,55 @@
+{
+  "schema": "a06.review_gain_report.v1",
+  "evidence_level": "historical_saved_prediction_loso_gravity_reference_only",
+  "note": "Same LOSO fold (held-out subject), same A10 saved auto-segments. A06 features come from the accelerometer gravity-reference path only (VQF package not installed); no mount calibration exists historically. Threshold rule family: peak_tilt_deg >= T -> shoulder_press else bench, T chosen on the 19 training subjects only. Truth labels are used for scoring only.",
+  "config_version": "A06-CFG-B5-R1",
+  "algorithm_version": "A06-B5-R1",
+  "sources": {
+    "predictions_csv": "experiments/A10/historical_auto_predictions.csv",
+    "predictions_sha256": "3c5643b6344c1e0da680086188811cfdc2b7b1be5df700ea32b25492eb5ae19d",
+    "imu_root": "/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_时序与标签",
+    "n_imu_files": 40,
+    "detector": "三路加FLEX拆分"
+  },
+  "n_segments_total": 3139,
+  "n_reviewable_by_initial_class": 1239,
+  "n_feature_usable": 1239,
+  "feature_mode": "gravity_reference",
+  "base_a10": {
+    "correct": 1184,
+    "errors": 55,
+    "accuracy": 0.9556093623890234
+  },
+  "rule_family": "tilt_threshold_on_peak_tilt_deg",
+  "threshold_grid_percentiles": [
+    5.0,
+    95.0,
+    181
+  ],
+  "folds_total": 20,
+  "folds_with_training_positive_gain": 0,
+  "gate_rule": "override only if training-fold net gain (corrected - new_wrong) > 0",
+  "gated_policy_result": {
+    "override_enabled": false,
+    "n_reviewable": 1239,
+    "corrected": 0,
+    "new_wrong": 0,
+    "net_gain": 0,
+    "switched": 0,
+    "coverage": 0.0,
+    "decision": "keep_initial_no_frozen_rule"
+  },
+  "ungated_candidate_rule_counterfactual": {
+    "n_reviewable": 1239,
+    "corrected": 28,
+    "new_wrong": 400,
+    "net_gain": -372,
+    "switched": 428,
+    "coverage": 0.3454398708635997,
+    "note": "what the selected thresholds would have done if forced on; NOT enabled"
+  },
+  "truth_fields_used_for_routing": false,
+  "same_fold": true,
+  "same_segments": true,
+  "runtime_s": 16.656
+}
