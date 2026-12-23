@@ -1,0 +1,902 @@
+{
+ "schema_version": "a18.acceptance.batch7_7a.by_id.v1",
+ "acceptance_version": "A18-B7A-R1",
+ "summary": {
+  "total": 10,
+  "pass": 10,
+  "fail": 0,
+  "blocked": 0,
+  "not_run": 0,
+  "not_applicable": 0
+ },
+ "by_id": {
+  "7A-01": {
+   "id": "7A-01",
+   "title": "7A-01 模型清单：8 真（A10 full 1 + A08 7）/2 fixture，A05 不导出",
+   "owner": "A17",
+   "requirement": "A17 第七批 7A（A18 7A 细分编号；官方 A17-01..04 见 a17_checklist）",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "7A-01_independent_probe",
+     "status": "pass",
+     "expected": {
+      "bundle_count": 8,
+      "fixture_count": 2,
+      "exported_rows": 10,
+      "real_ids": [
+       "a08_causal_streaming_emg",
+       "a08_causal_streaming_emg_flex",
+       "a08_causal_streaming_emg_imu",
+       "a08_causal_streaming_emg_imu_flex",
+       "a08_causal_streaming_flex",
+       "a08_causal_streaming_imu",
+       "a08_causal_streaming_imu_flex",
+       "a10_emg_flex_ws_full"
+      ],
+      "fixture_ids": [
+       "a17_fixed_tree_fixture_v1",
+       "a17_tie_fixture_v1"
+      ],
+      "a05_exportable_for_end_side": false,
+      "a05_no_bundle_written": true,
+      "a05_reason_code": "no_deployable_frozen_model",
+      "not_exported_reason_codes": [
+       "loso_evaluation_fold_not_deployment",
+       "no_deployable_frozen_model",
+       "offline_lookahead_model_permanently_banned_from_t1",
+       "offline_research_history_bin256_not_deployable"
+      ],
+      "not_exported_count": 5,
+      "source_model_total_entries": 546,
+      "source_weights_checked": 546,
+      "source_cards_checked": 546,
+      "source_weight_hash_mismatches": 0,
+      "source_card_hash_mismatches": 0,
+      "source_missing_files": 0
+     },
+     "actual": {
+      "bundle_count": 8,
+      "fixture_count": 2,
+      "exported_rows": 10,
+      "real_ids": [
+       "a08_causal_streaming_emg",
+       "a08_causal_streaming_emg_flex",
+       "a08_causal_streaming_emg_imu",
+       "a08_causal_streaming_emg_imu_flex",
+       "a08_causal_streaming_flex",
+       "a08_causal_streaming_imu",
+       "a08_causal_streaming_imu_flex",
+       "a10_emg_flex_ws_full"
+      ],
+      "fixture_ids": [
+       "a17_fixed_tree_fixture_v1",
+       "a17_tie_fixture_v1"
+      ],
+      "a05_exportable_for_end_side": false,
+      "a05_no_bundle_written": true,
+      "a05_reason_code": "no_deployable_frozen_model",
+      "not_exported_reason_codes": [
+       "loso_evaluation_fold_not_deployment",
+       "no_deployable_frozen_model",
+       "offline_lookahead_model_permanently_banned_from_t1",
+       "offline_research_history_bin256_not_deployable"
+      ],
+      "not_exported_count": 5,
+      "source_model_total_entries": 546,
+      "source_weights_checked": 546,
+      "source_cards_checked": 546,
+      "source_weight_hash_mismatches": 0,
+      "source_card_hash_mismatches": 0,
+      "source_missing_files": 0
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A17/7a/source_audit_7a.json",
+     "sha256": "57c25bef3915c9165e9dc62bb1e95bbb158461d3c240720f8ef40992137538d0"
+    },
+    {
+     "path": "experiments/A17/7a/final_verification_7a.json",
+     "sha256": "da4521b5b4862a9fb2e6bb60112aaf0728f80e94a86f55afbef9b44f6c241101"
+    },
+    {
+     "path": "docs/modules/A17.md",
+     "sha256": "d7224969ac384e9a500c7afe122b81f0a6783bacebcb9e7ec9b4a0c17be10a8b"
+    },
+    {
+     "path": "reports/handoff/A17_交接报告.md",
+     "sha256": "26ff5cdae8f91f3a9e9e28c491bd476aea54564bda7ec21f04c5ff65addc5c94"
+    },
+    {
+     "path": "models/bundles/bundle_index.json",
+     "sha256": "eda6dac6e57774ef41b713cbb37bf03df925a08e29e4753995249cfa0b85c736"
+    },
+    {
+     "path": "experiments/A00/batch7_prepare/frozen_source_models.v1.json",
+     "sha256": "1e0401317d8758f8d996904e9de6d703cf1eab9072ac5d4080834de2d3ed4575"
+    }
+   ],
+   "first_deviation": null
+  },
+  "7A-02": {
+   "id": "7A-02",
+   "title": "7A-02 bundle 完整：manifest/forest/source/leaf 和/hash 全过 + export --check 16/16",
+   "owner": "A17",
+   "requirement": "A17 第七批 7A（A18 7A 细分编号；官方 A17-01..04 见 a17_checklist）",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "7A-02_independent_probe",
+     "status": "pass",
+     "expected": {
+      "manifest_hash_matches_index": true,
+      "forest_hash_matches_index": true,
+      "manifest_sha256_sidecar_matches": true,
+      "forest_size_matches": true,
+      "source_weights_hashes_match": true,
+      "source_card_hashes_match": true,
+      "source_weights_index_consistent": true,
+      "forest_counts_match": true,
+      "leaf_probability_sums_within_1e-12": true,
+      "export_check_checked": 16,
+      "export_check_problems": 0,
+      "a17_file_manifest_entries": 75,
+      "a17_file_manifest_all_ok": true
+     },
+     "actual": {
+      "manifest_hash_matches_index": true,
+      "forest_hash_matches_index": true,
+      "manifest_sha256_sidecar_matches": true,
+      "forest_size_matches": true,
+      "source_weights_hashes_match": true,
+      "source_card_hashes_match": true,
+      "source_weights_index_consistent": true,
+      "forest_counts_match": true,
+      "leaf_probability_sums_within_1e-12": true,
+      "export_check_checked": 16,
+      "export_check_problems": 0,
+      "a17_file_manifest_entries": 75,
+      "a17_file_manifest_all_ok": true
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A17/7a/source_audit_7a.json",
+     "sha256": "57c25bef3915c9165e9dc62bb1e95bbb158461d3c240720f8ef40992137538d0"
+    },
+    {
+     "path": "experiments/A17/7a/final_verification_7a.json",
+     "sha256": "da4521b5b4862a9fb2e6bb60112aaf0728f80e94a86f55afbef9b44f6c241101"
+    },
+    {
+     "path": "docs/modules/A17.md",
+     "sha256": "d7224969ac384e9a500c7afe122b81f0a6783bacebcb9e7ec9b4a0c17be10a8b"
+    },
+    {
+     "path": "reports/handoff/A17_交接报告.md",
+     "sha256": "26ff5cdae8f91f3a9e9e28c491bd476aea54564bda7ec21f04c5ff65addc5c94"
+    },
+    {
+     "path": "models/bundles/a10_emg_flex_ws_full/manifest.json",
+     "sha256": "c454db03322459f1d2a50dfb615b0730d61e49eb229754b858d1326e15dbc329"
+    }
+   ],
+   "first_deviation": null
+  },
+  "7A-03": {
+   "id": "7A-03",
+   "title": "7A-03 列序/单位/维度/类别顺序（A10 14维；A08 7 mode）与 Python spec 全等",
+   "owner": "A17",
+   "requirement": "A17 第七批 7A（A18 7A 细分编号；官方 A17-01..04 见 a17_checklist）",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "7A-03_independent_probe",
+     "status": "pass",
+     "expected": {
+      "a10_dimension": 14,
+      "a10_feature_names_equal_python": true,
+      "a10_feature_units_equal_python": true,
+      "a10_class_order": [
+       "bench",
+       "curl",
+       "fly",
+       "lateral_raise",
+       "shoulder_press"
+      ],
+      "a10_n_estimators": 100,
+      "a10_streaming_eligible": false,
+      "a08_dims": {
+       "emg": 10,
+       "imu": 35,
+       "flex": 10,
+       "emg_imu": 45,
+       "emg_flex": 20,
+       "imu_flex": 45,
+       "emg_imu_flex": 55
+      },
+      "a08_feature_names_units_equal_python": true,
+      "a08_offsets": [
+       -8,
+       -6,
+       -4,
+       -2,
+       0
+      ],
+      "a08_offsets_equal_python": true,
+      "a08_any_positive_offset": false,
+      "a08_class_order_same_all": true,
+      "a08_all_streaming_eligible": true,
+      "a08_feature_dimension_matches_forest": true,
+      "a10_feature_dimension_matches_forest": true
+     },
+     "actual": {
+      "a10_dimension": 14,
+      "a10_feature_names_equal_python": true,
+      "a10_feature_units_equal_python": true,
+      "a10_class_order": [
+       "bench",
+       "curl",
+       "fly",
+       "lateral_raise",
+       "shoulder_press"
+      ],
+      "a10_n_estimators": 100,
+      "a10_streaming_eligible": false,
+      "a08_dims": {
+       "emg": 10,
+       "imu": 35,
+       "flex": 10,
+       "emg_imu": 45,
+       "emg_flex": 20,
+       "imu_flex": 45,
+       "emg_imu_flex": 55
+      },
+      "a08_feature_names_units_equal_python": true,
+      "a08_offsets": [
+       -8,
+       -6,
+       -4,
+       -2,
+       0
+      ],
+      "a08_offsets_equal_python": true,
+      "a08_any_positive_offset": false,
+      "a08_class_order_same_all": true,
+      "a08_all_streaming_eligible": true,
+      "a08_feature_dimension_matches_forest": true,
+      "a10_feature_dimension_matches_forest": true
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A17/7a/source_audit_7a.json",
+     "sha256": "57c25bef3915c9165e9dc62bb1e95bbb158461d3c240720f8ef40992137538d0"
+    },
+    {
+     "path": "experiments/A17/7a/final_verification_7a.json",
+     "sha256": "da4521b5b4862a9fb2e6bb60112aaf0728f80e94a86f55afbef9b44f6c241101"
+    },
+    {
+     "path": "docs/modules/A17.md",
+     "sha256": "d7224969ac384e9a500c7afe122b81f0a6783bacebcb9e7ec9b4a0c17be10a8b"
+    },
+    {
+     "path": "reports/handoff/A17_交接报告.md",
+     "sha256": "26ff5cdae8f91f3a9e9e28c491bd476aea54564bda7ec21f04c5ff65addc5c94"
+    },
+    {
+     "path": "models/bundles/a08_causal_streaming_emg_imu_flex/manifest.json",
+     "sha256": "386d9fc6efb90a682df597a06efc408c4e832697a442ffa035b1e62d0b9af9f8"
+    }
+   ],
+   "first_deviation": null
+  },
+  "7A-04": {
+   "id": "7A-04",
+   "title": "7A-04 MDF: A10 welch_v04/whole_session；故意错配 MDF 拒绝加载",
+   "owner": "A17",
+   "requirement": "A17 第七批 7A（A18 7A 细分编号；官方 A17-01..04 见 a17_checklist）",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "7A-04_independent_probe",
+     "status": "pass",
+     "expected": {
+      "a10_mdf_profile": "welch_v04",
+      "a10_feature_scope": "whole_session",
+      "a10_feature_version": "2.0.0+welch-v04",
+      "a10_algorithm_version": "welch_v04",
+      "a08_mdf_profiles_all_none": true,
+      "mismatch_rejected": true,
+      "mismatch_code": "model_compatibility_mismatch",
+      "mismatch_issue_field": "feature_spec.mdf_profile",
+      "mismatch_issue_expected": "history_bin256",
+      "mismatch_issue_actual": "welch_v04"
+     },
+     "actual": {
+      "a10_mdf_profile": "welch_v04",
+      "a10_feature_scope": "whole_session",
+      "a10_feature_version": "2.0.0+welch-v04",
+      "a10_algorithm_version": "welch_v04",
+      "a08_mdf_profiles_all_none": true,
+      "mismatch_rejected": true,
+      "mismatch_code": "model_compatibility_mismatch",
+      "mismatch_issue_field": "feature_spec.mdf_profile",
+      "mismatch_issue_expected": "history_bin256",
+      "mismatch_issue_actual": "welch_v04"
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A17/7a/source_audit_7a.json",
+     "sha256": "57c25bef3915c9165e9dc62bb1e95bbb158461d3c240720f8ef40992137538d0"
+    },
+    {
+     "path": "experiments/A17/7a/final_verification_7a.json",
+     "sha256": "da4521b5b4862a9fb2e6bb60112aaf0728f80e94a86f55afbef9b44f6c241101"
+    },
+    {
+     "path": "docs/modules/A17.md",
+     "sha256": "d7224969ac384e9a500c7afe122b81f0a6783bacebcb9e7ec9b4a0c17be10a8b"
+    },
+    {
+     "path": "reports/handoff/A17_交接报告.md",
+     "sha256": "26ff5cdae8f91f3a9e9e28c491bd476aea54564bda7ec21f04c5ff65addc5c94"
+    },
+    {
+     "path": "experiments/A18/batch7_7a/node_facts_7a.json",
+     "sha256": "43f22548463a37889d01666bc70132d300200b6ff48be0715b189f1a208ca75b"
+    }
+   ],
+   "first_deviation": null
+  },
+  "7A-05": {
+   "id": "7A-05",
+   "title": "7A-05 阈值等号 <= 左支/相邻 float32；真实 A10/A08 阈值 9 数值对照",
+   "owner": "A17",
+   "requirement": "A17 第七批 7A（A18 7A 细分编号；官方 A17-01..04 见 a17_checklist）",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "7A-05_independent_probe",
+     "status": "pass",
+     "expected": {
+      "equality_predicted_class": "alpha",
+      "equality_probabilities": [
+       0.5,
+       0.16666666666666666,
+       0.3333333333333333
+      ],
+      "equality_tie": false,
+      "equality_top_gap": 0.16666666666666669,
+      "next_float32_up_class": "gamma",
+      "next_float32_up_probabilities": [
+       0.08333333333333333,
+       0.4166666666666667,
+       0.5
+      ],
+      "next_float32_down_class": "alpha",
+      "next_float32_down_same_as_equal": true,
+      "float64_next_same_as_equal": true,
+      "beta_eq_predicted_class": "beta",
+      "beta_eq_probability": 0.5833333333333334,
+      "y_next_up_class": "gamma",
+      "y_next_up_changed": true,
+      "real_case_count": 2,
+      "real_thresholds": [
+       218086.0,
+       0.0005119999987073243
+      ],
+      "real_all_threshold_float32_exact": true,
+      "a10_max_abs_probability_diff_vs_python": 1.1102230246251565e-16,
+      "a08_max_abs_probability_diff_vs_python": 0.0,
+      "real_equal_equals_down": true,
+      "real_up_changed": true,
+      "a10_predicted_classes_match_python": true
+     },
+     "actual": {
+      "equality_predicted_class": "alpha",
+      "equality_probabilities": [
+       0.5,
+       0.16666666666666666,
+       0.3333333333333333
+      ],
+      "equality_tie": false,
+      "equality_top_gap": 0.16666666666666669,
+      "next_float32_up_class": "gamma",
+      "next_float32_up_probabilities": [
+       0.08333333333333333,
+       0.4166666666666667,
+       0.5
+      ],
+      "next_float32_down_class": "alpha",
+      "next_float32_down_same_as_equal": true,
+      "float64_next_same_as_equal": true,
+      "beta_eq_predicted_class": "beta",
+      "beta_eq_probability": 0.5833333333333334,
+      "y_next_up_class": "gamma",
+      "y_next_up_changed": true,
+      "real_case_count": 2,
+      "real_thresholds": [
+       218086,
+       0.0005119999987073243
+      ],
+      "real_all_threshold_float32_exact": true,
+      "a10_max_abs_probability_diff_vs_python": 1.1102230246251565e-16,
+      "a08_max_abs_probability_diff_vs_python": 0,
+      "real_equal_equals_down": true,
+      "real_up_changed": true,
+      "a10_predicted_classes_match_python": true
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A17/7a/source_audit_7a.json",
+     "sha256": "57c25bef3915c9165e9dc62bb1e95bbb158461d3c240720f8ef40992137538d0"
+    },
+    {
+     "path": "experiments/A17/7a/final_verification_7a.json",
+     "sha256": "da4521b5b4862a9fb2e6bb60112aaf0728f80e94a86f55afbef9b44f6c241101"
+    },
+    {
+     "path": "docs/modules/A17.md",
+     "sha256": "d7224969ac384e9a500c7afe122b81f0a6783bacebcb9e7ec9b4a0c17be10a8b"
+    },
+    {
+     "path": "reports/handoff/A17_交接报告.md",
+     "sha256": "26ff5cdae8f91f3a9e9e28c491bd476aea54564bda7ec21f04c5ff65addc5c94"
+    },
+    {
+     "path": "experiments/A18/batch7_7a/node_facts_7a.json",
+     "sha256": "43f22548463a37889d01666bc70132d300200b6ff48be0715b189f1a208ca75b"
+    },
+    {
+     "path": "experiments/A17/7a/real_threshold_cases_7a.json",
+     "sha256": "a2cd9ec3fdf5b1bac43f2a2a073b9a032c095e032b60bcffeb344c96a6abbea4"
+    }
+   ],
+   "first_deviation": null
+  },
+  "7A-06": {
+   "id": "7A-06",
+   "title": "7A-06 类别平票：精确 [0.5,0.5]→class_order 首类 alpha/tie true；1e-12 边界",
+   "owner": "A17",
+   "requirement": "A17 第七批 7A（A18 7A 细分编号；官方 A17-01..04 见 a17_checklist）",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "7A-06_independent_probe",
+     "status": "pass",
+     "expected": {
+      "x_eq_1_predicted": "alpha",
+      "x_eq_1_index": 0,
+      "x_eq_1_probabilities": [
+       0.5,
+       0.5
+      ],
+      "x_eq_1_tie": true,
+      "x_eq_1_top_gap": 0.0,
+      "x_eq_2_predicted": "alpha",
+      "x_eq_2_probabilities": [
+       1.0,
+       0.0
+      ],
+      "x_eq_2_tie": false,
+      "argmax_gap_exact_tie_true": true,
+      "argmax_gap_2e12_true": false,
+      "argmax_equal_first_class": "a",
+      "class_tie_epsilon": 1e-12
+     },
+     "actual": {
+      "x_eq_1_predicted": "alpha",
+      "x_eq_1_index": 0,
+      "x_eq_1_probabilities": [
+       0.5,
+       0.5
+      ],
+      "x_eq_1_tie": true,
+      "x_eq_1_top_gap": 0,
+      "x_eq_2_predicted": "alpha",
+      "x_eq_2_probabilities": [
+       1,
+       0
+      ],
+      "x_eq_2_tie": false,
+      "argmax_gap_exact_tie_true": true,
+      "argmax_gap_2e12_true": false,
+      "argmax_equal_first_class": "a",
+      "class_tie_epsilon": 1e-12
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A17/7a/source_audit_7a.json",
+     "sha256": "57c25bef3915c9165e9dc62bb1e95bbb158461d3c240720f8ef40992137538d0"
+    },
+    {
+     "path": "experiments/A17/7a/final_verification_7a.json",
+     "sha256": "da4521b5b4862a9fb2e6bb60112aaf0728f80e94a86f55afbef9b44f6c241101"
+    },
+    {
+     "path": "docs/modules/A17.md",
+     "sha256": "d7224969ac384e9a500c7afe122b81f0a6783bacebcb9e7ec9b4a0c17be10a8b"
+    },
+    {
+     "path": "reports/handoff/A17_交接报告.md",
+     "sha256": "26ff5cdae8f91f3a9e9e28c491bd476aea54564bda7ec21f04c5ff65addc5c94"
+    },
+    {
+     "path": "experiments/A18/batch7_7a/node_facts_7a.json",
+     "sha256": "43f22548463a37889d01666bc70132d300200b6ff48be0715b189f1a208ca75b"
+    }
+   ],
+   "first_deviation": null
+  },
+  "7A-07": {
+   "id": "7A-07",
+   "title": "7A-07 Python↔JS 固定向量 86/86；离散全等，浮点最大 1.776e-15",
+   "owner": "A17",
+   "requirement": "A17 第七批 7A（A18 7A 细分编号；官方 A17-01..04 见 a17_checklist）",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "7A-07_independent_probe",
+     "status": "pass",
+     "expected": {
+      "checks_total": 86,
+      "passed": 86,
+      "failed": 0,
+      "ok": true,
+      "first_divergence": null,
+      "max_abs_diff_any_float": 1.7763568394002505e-15,
+      "check_kinds": {
+       "discrete": 69,
+       "float_array": 16,
+       "float_scalar": 1
+      },
+      "a10_feature_max_abs_diff": 1.7763568394002505e-15,
+      "a10_probability_max_abs_diff": 1.1102230246251565e-16,
+      "a10_confidence_max_abs_diff": 1.1102230246251565e-16,
+      "a08_float_max_abs_diff": 0.0,
+      "python_feature_max_abs_diff_vs_gold": 0.0,
+      "python_probability_max_abs_diff_vs_gold": 1.3877787807814457e-17,
+      "node_vs_python_feature_max_abs_diff": 1.7763568394002505e-15,
+      "node_vs_python_probability_max_abs_diff": 1.1102230246251565e-16,
+      "node_a10_predicted_class": "lateral_raise",
+      "node_a10_confidence": 0.5746001341702143,
+      "node_a10_path": "emg_flex_whole_session",
+      "node_a10_n_windows": 2,
+      "node_a10_window_start_ms": [
+       1000,
+       1256
+      ],
+      "node_a10_class_order": [
+       "bench",
+       "curl",
+       "fly",
+       "lateral_raise",
+       "shoulder_press"
+      ],
+      "fixed_replay_input_sha256": "2de1a327644a59836459bd6934f0e543a1f1c4e23e4a3f040cfa6370842589d1",
+      "python_expected_outputs_sha256": "0bb338be86c135896443c362e0d786538b386458c44a85913f78988add410a11",
+      "a10_sample_sha256": "24ad147c13bcc01d38c544229bdef3bc112c1aa2b5246822fb4dea15ba28d863",
+      "node_parity_equals_a17_saved": true
+     },
+     "actual": {
+      "checks_total": 86,
+      "passed": 86,
+      "failed": 0,
+      "ok": true,
+      "first_divergence": null,
+      "max_abs_diff_any_float": 1.7763568394002505e-15,
+      "check_kinds": {
+       "float_array": 16,
+       "discrete": 69,
+       "float_scalar": 1
+      },
+      "a10_feature_max_abs_diff": 1.7763568394002505e-15,
+      "a10_probability_max_abs_diff": 1.1102230246251565e-16,
+      "a10_confidence_max_abs_diff": 1.1102230246251565e-16,
+      "a08_float_max_abs_diff": 0.0,
+      "python_feature_max_abs_diff_vs_gold": 0.0,
+      "python_probability_max_abs_diff_vs_gold": 1.1102230246251565e-16,
+      "node_vs_python_feature_max_abs_diff": 1.7763568394002505e-15,
+      "node_vs_python_probability_max_abs_diff": 5.551115123125783e-17,
+      "node_a10_predicted_class": "lateral_raise",
+      "node_a10_confidence": 0.5746001341702143,
+      "node_a10_path": "emg_flex_whole_session",
+      "node_a10_n_windows": 2,
+      "node_a10_window_start_ms": [
+       1000,
+       1256
+      ],
+      "node_a10_class_order": [
+       "bench",
+       "curl",
+       "fly",
+       "lateral_raise",
+       "shoulder_press"
+      ],
+      "fixed_replay_input_sha256": "2de1a327644a59836459bd6934f0e543a1f1c4e23e4a3f040cfa6370842589d1",
+      "python_expected_outputs_sha256": "0bb338be86c135896443c362e0d786538b386458c44a85913f78988add410a11",
+      "a10_sample_sha256": "24ad147c13bcc01d38c544229bdef3bc112c1aa2b5246822fb4dea15ba28d863",
+      "node_parity_equals_a17_saved": true
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A17/7a/source_audit_7a.json",
+     "sha256": "57c25bef3915c9165e9dc62bb1e95bbb158461d3c240720f8ef40992137538d0"
+    },
+    {
+     "path": "experiments/A17/7a/final_verification_7a.json",
+     "sha256": "da4521b5b4862a9fb2e6bb60112aaf0728f80e94a86f55afbef9b44f6c241101"
+    },
+    {
+     "path": "docs/modules/A17.md",
+     "sha256": "d7224969ac384e9a500c7afe122b81f0a6783bacebcb9e7ec9b4a0c17be10a8b"
+    },
+    {
+     "path": "reports/handoff/A17_交接报告.md",
+     "sha256": "26ff5cdae8f91f3a9e9e28c491bd476aea54564bda7ec21f04c5ff65addc5c94"
+    },
+    {
+     "path": "experiments/A18/batch7_7a/node_parity_7a_result.json",
+     "sha256": "2116790ff40ad47f82c104e76a5d3519f21d2390821db3b49f45e08fbeebab6a"
+    },
+    {
+     "path": "experiments/A00/batch7_prepare/python_expected_outputs.v1.json",
+     "sha256": "0bb338be86c135896443c362e0d786538b386458c44a85913f78988add410a11"
+    }
+   ],
+   "first_deviation": null
+  },
+  "7A-08": {
+   "id": "7A-08",
+   "title": "7A-08 失败拒绝与 7B/7C guard：14 类错误码/缺通道/截断；processBlock 未实现",
+   "owner": "A17",
+   "requirement": "A17 第七批 7A（A18 7A 细分编号；官方 A17-01..04 见 a17_checklist）",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "7A-08_independent_probe",
+     "status": "pass",
+     "expected": {
+      "fixture_default_rejected_code": "bundle_not_deployable",
+      "process_block_code": "A17_7B_NOT_IMPLEMENTED",
+      "finalize_set_code": "A17_7B_NOT_IMPLEMENTED",
+      "failure_input_case_count": 14,
+      "failure_input_unique_codes": [
+       "bundle_not_deployable",
+       "feature_dimension_mismatch",
+       "feature_order_mismatch",
+       "feature_spec_inconsistent",
+       "forest_digest_mismatch",
+       "forest_truncated",
+       "missing_modality",
+       "model_compatibility_mismatch",
+       "wrong_model_kind"
+      ]
+     },
+     "actual": {
+      "fixture_default_rejected_code": "bundle_not_deployable",
+      "process_block_code": "A17_7B_NOT_IMPLEMENTED",
+      "finalize_set_code": "A17_7B_NOT_IMPLEMENTED",
+      "failure_input_case_count": 14,
+      "failure_input_unique_codes": [
+       "bundle_not_deployable",
+       "feature_dimension_mismatch",
+       "feature_order_mismatch",
+       "feature_spec_inconsistent",
+       "forest_digest_mismatch",
+       "forest_truncated",
+       "missing_modality",
+       "model_compatibility_mismatch",
+       "wrong_model_kind"
+      ]
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A17/7a/source_audit_7a.json",
+     "sha256": "57c25bef3915c9165e9dc62bb1e95bbb158461d3c240720f8ef40992137538d0"
+    },
+    {
+     "path": "experiments/A17/7a/final_verification_7a.json",
+     "sha256": "da4521b5b4862a9fb2e6bb60112aaf0728f80e94a86f55afbef9b44f6c241101"
+    },
+    {
+     "path": "docs/modules/A17.md",
+     "sha256": "d7224969ac384e9a500c7afe122b81f0a6783bacebcb9e7ec9b4a0c17be10a8b"
+    },
+    {
+     "path": "reports/handoff/A17_交接报告.md",
+     "sha256": "26ff5cdae8f91f3a9e9e28c491bd476aea54564bda7ec21f04c5ff65addc5c94"
+    },
+    {
+     "path": "experiments/A17/7a/failure_inputs_7a.json",
+     "sha256": "3bd5aaf4767a5f8af3c6bdff81a1ac2f2f149a26d6a40e404f464347801e9dce"
+    },
+    {
+     "path": "experiments/A18/batch7_7a/node_facts_7a.json",
+     "sha256": "43f22548463a37889d01666bc70132d300200b6ff48be0715b189f1a208ca75b"
+    }
+   ],
+   "first_deviation": null
+  },
+  "7A-09": {
+   "id": "7A-09",
+   "title": "7A-09 Node 版本/命令/日志重跑：v24.15.0；copy test 31/31；A17 log 31/11",
+   "owner": "A17",
+   "requirement": "A17 第七批 7A（A18 7A 细分编号；官方 A17-01..04 见 a17_checklist）",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "7A-09_independent_probe",
+     "status": "pass",
+     "expected": {
+      "node_version": "v24.15.0",
+      "node_platform": "darwin-arm64",
+      "node_test_copy_pass": 31,
+      "node_test_copy_fail": 0,
+      "node_test_copy_skipped": 0,
+      "a17_node_log_pass": 31,
+      "a17_node_log_fail": 0,
+      "a17_pytest_log_passed": 11,
+      "a17_final_all_exit_zero": true,
+      "a17_final_step_count": 6,
+      "export_check_checked": 16,
+      "export_check_problems": 0,
+      "node_parity_exit_code": 0,
+      "node_test_copy_exit_code": 0
+     },
+     "actual": {
+      "node_version": "v24.15.0",
+      "node_platform": "darwin-arm64",
+      "node_test_copy_pass": 31,
+      "node_test_copy_fail": 0,
+      "node_test_copy_skipped": 0,
+      "a17_node_log_pass": 31,
+      "a17_node_log_fail": 0,
+      "a17_pytest_log_passed": 11,
+      "a17_final_all_exit_zero": true,
+      "a17_final_step_count": 6,
+      "export_check_checked": 16,
+      "export_check_problems": 0,
+      "node_parity_exit_code": 0,
+      "node_test_copy_exit_code": 0
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A17/7a/source_audit_7a.json",
+     "sha256": "57c25bef3915c9165e9dc62bb1e95bbb158461d3c240720f8ef40992137538d0"
+    },
+    {
+     "path": "experiments/A17/7a/final_verification_7a.json",
+     "sha256": "da4521b5b4862a9fb2e6bb60112aaf0728f80e94a86f55afbef9b44f6c241101"
+    },
+    {
+     "path": "docs/modules/A17.md",
+     "sha256": "d7224969ac384e9a500c7afe122b81f0a6783bacebcb9e7ec9b4a0c17be10a8b"
+    },
+    {
+     "path": "reports/handoff/A17_交接报告.md",
+     "sha256": "26ff5cdae8f91f3a9e9e28c491bd476aea54564bda7ec21f04c5ff65addc5c94"
+    },
+    {
+     "path": "experiments/A18/batch7_7a/node_test_copied_tree.log",
+     "sha256": "d419ffe0acf3a81a69b2d7e1b567b8c2ae3c25aea4f034061582af9cfa270357"
+    },
+    {
+     "path": "experiments/A18/batch7_7a/node_parity_7a_run.log",
+     "sha256": "68a4569ac776d7015a035d41b75c5005b269bd066ba80c7b55f1d00200a385e0"
+    },
+    {
+     "path": "experiments/A18/batch7_7a/node_version.txt",
+     "sha256": "688cc02805b4a4987812d6b8c1380cf519edf3a11e2dd73356837231cfccee20"
+    },
+    {
+     "path": "experiments/A17/7a/node_test_7a.log",
+     "sha256": "6552a479b83e43b1e8aacf0b2adeeb1d221ee08d0ac8d97b2cec470fb7d094e4"
+    }
+   ],
+   "first_deviation": null
+  },
+  "7A-10": {
+   "id": "7A-10",
+   "title": "7A-10 W 源文件只读复核：5 个 hash 与 A17 source audit 相同",
+   "owner": "A17",
+   "requirement": "A17 第七批 7A（A18 7A 细分编号；官方 A17-01..04 见 a17_checklist）",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "7A-10_independent_probe",
+     "status": "pass",
+     "expected": {
+      "w_files_checked": 5,
+      "w_hashes_match_audit": true,
+      "w_filter_objs_available": true,
+      "w_filter_band_equal": true,
+      "w_filter_notch50_equal": true,
+      "w_filter_notch60_equal": true,
+      "w_index_src_sha_matches": true
+     },
+     "actual": {
+      "w_files_checked": 5,
+      "w_hashes_match_audit": true,
+      "w_filter_objs_available": true,
+      "w_filter_band_equal": true,
+      "w_filter_notch50_equal": true,
+      "w_filter_notch60_equal": true,
+      "w_index_src_sha_matches": true
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A17/7a/source_audit_7a.json",
+     "sha256": "57c25bef3915c9165e9dc62bb1e95bbb158461d3c240720f8ef40992137538d0"
+    },
+    {
+     "path": "experiments/A17/7a/final_verification_7a.json",
+     "sha256": "da4521b5b4862a9fb2e6bb60112aaf0728f80e94a86f55afbef9b44f6c241101"
+    },
+    {
+     "path": "docs/modules/A17.md",
+     "sha256": "d7224969ac384e9a500c7afe122b81f0a6783bacebcb9e7ec9b4a0c17be10a8b"
+    },
+    {
+     "path": "reports/handoff/A17_交接报告.md",
+     "sha256": "26ff5cdae8f91f3a9e9e28c491bd476aea54564bda7ec21f04c5ff65addc5c94"
+    },
+    {
+     "path": "experiments/A17/7a/source_audit_7a.json",
+     "sha256": "57c25bef3915c9165e9dc62bb1e95bbb158461d3c240720f8ef40992137538d0"
+    }
+   ],
+   "first_deviation": null
+  }
+ }
+}

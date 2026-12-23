@@ -1,0 +1,7 @@
+window_counts [0, 1, 2]
+welch_v04 {'status': 'available', 'mdf_hz': 79.98652, 'band_ratios': {'20_60': 0.0, '60_120': 1.0, '120_210': 0.0}}
+phase {'status': 'available', 'n_windows': 2.0, 'mdf_hz': 79.9865, 'rms_uv': 14.1342, 'n_envelope': 86.0, 'envelope_time0_ms': 325.0, 'cog_pct': 50.0009}
+a10_provider {'scope': 'whole_session', 'mdf_profile': 'welch_v04', 'branch': 'raw', 'dim': 14, 'emg_rms_uV': 14.1421, 'emg_mdf_Hz': 79.9865}
+trend {'n_used': 3, 'mdf_slope': -2.0, 'low_band_slope': 0.009999999999999995}
+contract_records {'evidence_valid': True, 'metric_count': 21}
+ok

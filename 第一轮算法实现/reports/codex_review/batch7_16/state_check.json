@@ -1,0 +1,1227 @@
+{
+  "total": 64,
+  "passed": 64,
+  "kinds": {
+    "reject": 40,
+    "withdraw": 20,
+    "replay": 4
+  },
+  "rows": [
+    {
+      "case": "right_revision",
+      "api": "replan",
+      "reverse": false,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:stale_pairing_snapshot_unpaired_member_revision_mismatch"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "right_revision",
+      "api": "replan",
+      "reverse": true,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:stale_pairing_snapshot_unpaired_member_revision_mismatch"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "right_revision",
+      "api": "replace",
+      "reverse": false,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:stale_pairing_snapshot_unpaired_member_revision_mismatch"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "right_revision",
+      "api": "replace",
+      "reverse": true,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:stale_pairing_snapshot_unpaired_member_revision_mismatch"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "legacy_stale",
+      "api": "replan",
+      "reverse": false,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:stale_pairing_snapshot_unpaired_member_revision_mismatch"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "legacy_stale",
+      "api": "replan",
+      "reverse": true,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:stale_pairing_snapshot_unpaired_member_revision_mismatch"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "legacy_stale",
+      "api": "replace",
+      "reverse": false,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:stale_pairing_snapshot_unpaired_member_revision_mismatch"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "legacy_stale",
+      "api": "replace",
+      "reverse": true,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:stale_pairing_snapshot_unpaired_member_revision_mismatch"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "roles_conflict",
+      "api": "replan",
+      "reverse": false,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_member_roles_mismatch"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "roles_conflict",
+      "api": "replan",
+      "reverse": true,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_member_roles_mismatch"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "roles_conflict",
+      "api": "replace",
+      "reverse": false,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_member_roles_mismatch"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "roles_conflict",
+      "api": "replace",
+      "reverse": true,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_member_roles_mismatch"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "no_side_revision",
+      "api": "replan",
+      "reverse": false,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_missing_side_revision"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "no_side_revision",
+      "api": "replan",
+      "reverse": true,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_missing_side_revision"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "no_side_revision",
+      "api": "replace",
+      "reverse": false,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_missing_side_revision"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "no_side_revision",
+      "api": "replace",
+      "reverse": true,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_missing_side_revision"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "bool_revision",
+      "api": "replan",
+      "reverse": false,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_side_revision_type"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "bool_revision",
+      "api": "replan",
+      "reverse": true,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_side_revision_type"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "bool_revision",
+      "api": "replace",
+      "reverse": false,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_side_revision_type"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "bool_revision",
+      "api": "replace",
+      "reverse": true,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_side_revision_type"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "stale_plus_fresh",
+      "api": "replan",
+      "reverse": false,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:stale_pairing_snapshot_unpaired_member_revision_mismatch"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "stale_plus_fresh",
+      "api": "replan",
+      "reverse": true,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:stale_pairing_snapshot_unpaired_member_revision_mismatch"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "stale_plus_fresh",
+      "api": "replace",
+      "reverse": false,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:stale_pairing_snapshot_unpaired_member_revision_mismatch"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "stale_plus_fresh",
+      "api": "replace",
+      "reverse": true,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:stale_pairing_snapshot_unpaired_member_revision_mismatch"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "valid_unpaired",
+      "api": "replan",
+      "reverse": false,
+      "expected": "withdraw",
+      "ok": true,
+      "changed_attributes": [
+        "_evidence",
+        "_receipt_results",
+        "_superseded_receipt_ids"
+      ],
+      "state_same": false,
+      "public_same": false,
+      "units": 2,
+      "changed": false,
+      "accepted": [
+        "ev-a15-bil-9caff7dbf86b983ede66484f",
+        "ev-a15-bil-d0d03223cda80e1fad154d27"
+      ],
+      "notes": [],
+      "new_notices": 0
+    },
+    {
+      "case": "valid_unpaired",
+      "api": "replan",
+      "reverse": true,
+      "expected": "withdraw",
+      "ok": true,
+      "changed_attributes": [
+        "_evidence",
+        "_receipt_results",
+        "_superseded_receipt_ids"
+      ],
+      "state_same": false,
+      "public_same": false,
+      "units": 2,
+      "changed": false,
+      "accepted": [
+        "ev-a15-bil-d0d03223cda80e1fad154d27",
+        "ev-a15-bil-9caff7dbf86b983ede66484f"
+      ],
+      "notes": [],
+      "new_notices": 0
+    },
+    {
+      "case": "valid_unpaired",
+      "api": "replace",
+      "reverse": false,
+      "expected": "withdraw",
+      "ok": true,
+      "changed_attributes": [
+        "_evidence",
+        "_receipt_results",
+        "_superseded_receipt_ids"
+      ],
+      "state_same": false,
+      "public_same": false,
+      "units": 2,
+      "changed": false,
+      "accepted": [
+        "ev-a15-bil-9caff7dbf86b983ede66484f",
+        "ev-a15-bil-d0d03223cda80e1fad154d27"
+      ],
+      "notes": [],
+      "new_notices": 0
+    },
+    {
+      "case": "valid_unpaired",
+      "api": "replace",
+      "reverse": true,
+      "expected": "withdraw",
+      "ok": true,
+      "changed_attributes": [
+        "_evidence",
+        "_receipt_results",
+        "_superseded_receipt_ids"
+      ],
+      "state_same": false,
+      "public_same": false,
+      "units": 2,
+      "changed": false,
+      "accepted": [
+        "ev-a15-bil-d0d03223cda80e1fad154d27",
+        "ev-a15-bil-9caff7dbf86b983ede66484f"
+      ],
+      "notes": [],
+      "new_notices": 0
+    },
+    {
+      "case": "empty_withdraw",
+      "api": "replan",
+      "reverse": false,
+      "expected": "withdraw",
+      "ok": true,
+      "changed_attributes": [
+        "_groups",
+        "_notices",
+        "_receipt_results",
+        "_set_revision_counter",
+        "_superseded_groups",
+        "_superseded_receipt_ids"
+      ],
+      "state_same": false,
+      "public_same": false,
+      "units": 2,
+      "changed": true,
+      "accepted": [],
+      "notes": [],
+      "new_notices": 1
+    },
+    {
+      "case": "empty_withdraw",
+      "api": "replan",
+      "reverse": true,
+      "expected": "withdraw",
+      "ok": true,
+      "changed_attributes": [
+        "_groups",
+        "_notices",
+        "_receipt_results",
+        "_set_revision_counter",
+        "_superseded_groups",
+        "_superseded_receipt_ids"
+      ],
+      "state_same": false,
+      "public_same": false,
+      "units": 2,
+      "changed": true,
+      "accepted": [],
+      "notes": [],
+      "new_notices": 1
+    },
+    {
+      "case": "empty_withdraw",
+      "api": "replace",
+      "reverse": false,
+      "expected": "withdraw",
+      "ok": true,
+      "changed_attributes": [
+        "_groups",
+        "_notices",
+        "_receipt_results",
+        "_set_revision_counter",
+        "_superseded_groups",
+        "_superseded_receipt_ids"
+      ],
+      "state_same": false,
+      "public_same": false,
+      "units": 2,
+      "changed": true,
+      "accepted": [],
+      "notes": [],
+      "new_notices": 1
+    },
+    {
+      "case": "empty_withdraw",
+      "api": "replace",
+      "reverse": true,
+      "expected": "withdraw",
+      "ok": true,
+      "changed_attributes": [
+        "_groups",
+        "_notices",
+        "_receipt_results",
+        "_set_revision_counter",
+        "_superseded_groups",
+        "_superseded_receipt_ids"
+      ],
+      "state_same": false,
+      "public_same": false,
+      "units": 2,
+      "changed": true,
+      "accepted": [],
+      "notes": [],
+      "new_notices": 1
+    },
+    {
+      "case": "empty_memberless",
+      "api": "replan",
+      "reverse": false,
+      "expected": "withdraw",
+      "ok": true,
+      "changed_attributes": [
+        "_evidence",
+        "_groups",
+        "_notices",
+        "_receipt_results",
+        "_set_revision_counter",
+        "_superseded_groups",
+        "_superseded_receipt_ids"
+      ],
+      "state_same": false,
+      "public_same": false,
+      "units": 2,
+      "changed": true,
+      "accepted": [
+        "ev-a15-bil-fdca7025b6ac12e28b482778"
+      ],
+      "notes": [],
+      "new_notices": 1
+    },
+    {
+      "case": "empty_memberless",
+      "api": "replan",
+      "reverse": true,
+      "expected": "withdraw",
+      "ok": true,
+      "changed_attributes": [
+        "_evidence",
+        "_groups",
+        "_notices",
+        "_receipt_results",
+        "_set_revision_counter",
+        "_superseded_groups",
+        "_superseded_receipt_ids"
+      ],
+      "state_same": false,
+      "public_same": false,
+      "units": 2,
+      "changed": true,
+      "accepted": [
+        "ev-a15-bil-fdca7025b6ac12e28b482778"
+      ],
+      "notes": [],
+      "new_notices": 1
+    },
+    {
+      "case": "empty_memberless",
+      "api": "replace",
+      "reverse": false,
+      "expected": "withdraw",
+      "ok": true,
+      "changed_attributes": [
+        "_evidence",
+        "_groups",
+        "_notices",
+        "_receipt_results",
+        "_set_revision_counter",
+        "_superseded_groups",
+        "_superseded_receipt_ids"
+      ],
+      "state_same": false,
+      "public_same": false,
+      "units": 2,
+      "changed": true,
+      "accepted": [
+        "ev-a15-bil-fdca7025b6ac12e28b482778"
+      ],
+      "notes": [],
+      "new_notices": 1
+    },
+    {
+      "case": "empty_memberless",
+      "api": "replace",
+      "reverse": true,
+      "expected": "withdraw",
+      "ok": true,
+      "changed_attributes": [
+        "_evidence",
+        "_groups",
+        "_notices",
+        "_receipt_results",
+        "_set_revision_counter",
+        "_superseded_groups",
+        "_superseded_receipt_ids"
+      ],
+      "state_same": false,
+      "public_same": false,
+      "units": 2,
+      "changed": true,
+      "accepted": [
+        "ev-a15-bil-fdca7025b6ac12e28b482778"
+      ],
+      "notes": [],
+      "new_notices": 1
+    },
+    {
+      "case": "replay",
+      "api": "replan",
+      "reverse": false,
+      "expected": "replay",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [],
+      "new_notices": 0
+    },
+    {
+      "case": "replay",
+      "api": "replan",
+      "reverse": true,
+      "expected": "replay",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [],
+      "new_notices": 0
+    },
+    {
+      "case": "replay",
+      "api": "replace",
+      "reverse": false,
+      "expected": "replay",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [],
+      "new_notices": 0
+    },
+    {
+      "case": "replay",
+      "api": "replace",
+      "reverse": true,
+      "expected": "replay",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [],
+      "new_notices": 0
+    },
+    {
+      "case": "legit_empty_trace",
+      "api": "replan",
+      "reverse": false,
+      "expected": "withdraw",
+      "ok": true,
+      "changed_attributes": [
+        "_evidence",
+        "_groups",
+        "_notices",
+        "_receipt_results",
+        "_set_revision_counter",
+        "_superseded_groups",
+        "_superseded_receipt_ids"
+      ],
+      "state_same": false,
+      "public_same": false,
+      "units": 2,
+      "changed": true,
+      "accepted": [
+        "ev-review-cleared-members"
+      ],
+      "notes": [],
+      "new_notices": 1
+    },
+    {
+      "case": "legit_empty_trace",
+      "api": "replan",
+      "reverse": true,
+      "expected": "withdraw",
+      "ok": true,
+      "changed_attributes": [
+        "_evidence",
+        "_groups",
+        "_notices",
+        "_receipt_results",
+        "_set_revision_counter",
+        "_superseded_groups",
+        "_superseded_receipt_ids"
+      ],
+      "state_same": false,
+      "public_same": false,
+      "units": 2,
+      "changed": true,
+      "accepted": [
+        "ev-review-cleared-members"
+      ],
+      "notes": [],
+      "new_notices": 1
+    },
+    {
+      "case": "legit_empty_trace",
+      "api": "replace",
+      "reverse": false,
+      "expected": "withdraw",
+      "ok": true,
+      "changed_attributes": [
+        "_evidence",
+        "_groups",
+        "_notices",
+        "_receipt_results",
+        "_set_revision_counter",
+        "_superseded_groups",
+        "_superseded_receipt_ids"
+      ],
+      "state_same": false,
+      "public_same": false,
+      "units": 2,
+      "changed": true,
+      "accepted": [
+        "ev-review-cleared-members"
+      ],
+      "notes": [],
+      "new_notices": 1
+    },
+    {
+      "case": "legit_empty_trace",
+      "api": "replace",
+      "reverse": true,
+      "expected": "withdraw",
+      "ok": true,
+      "changed_attributes": [
+        "_evidence",
+        "_groups",
+        "_notices",
+        "_receipt_results",
+        "_set_revision_counter",
+        "_superseded_groups",
+        "_superseded_receipt_ids"
+      ],
+      "state_same": false,
+      "public_same": false,
+      "units": 2,
+      "changed": true,
+      "accepted": [
+        "ev-review-cleared-members"
+      ],
+      "notes": [],
+      "new_notices": 1
+    },
+    {
+      "case": "current_unpaired",
+      "api": "replan",
+      "reverse": false,
+      "expected": "withdraw",
+      "ok": true,
+      "changed_attributes": [
+        "_evidence",
+        "_groups",
+        "_notices",
+        "_receipt_results",
+        "_set_revision_counter",
+        "_superseded_groups",
+        "_superseded_receipt_ids"
+      ],
+      "state_same": false,
+      "public_same": false,
+      "units": 2,
+      "changed": true,
+      "accepted": [
+        "ev-a15-bil-7ce2ceab2d949ba541b51d62"
+      ],
+      "notes": [],
+      "new_notices": 1
+    },
+    {
+      "case": "current_unpaired",
+      "api": "replan",
+      "reverse": true,
+      "expected": "withdraw",
+      "ok": true,
+      "changed_attributes": [
+        "_evidence",
+        "_groups",
+        "_notices",
+        "_receipt_results",
+        "_set_revision_counter",
+        "_superseded_groups",
+        "_superseded_receipt_ids"
+      ],
+      "state_same": false,
+      "public_same": false,
+      "units": 2,
+      "changed": true,
+      "accepted": [
+        "ev-a15-bil-7ce2ceab2d949ba541b51d62"
+      ],
+      "notes": [],
+      "new_notices": 1
+    },
+    {
+      "case": "current_unpaired",
+      "api": "replace",
+      "reverse": false,
+      "expected": "withdraw",
+      "ok": true,
+      "changed_attributes": [
+        "_evidence",
+        "_groups",
+        "_notices",
+        "_receipt_results",
+        "_set_revision_counter",
+        "_superseded_groups",
+        "_superseded_receipt_ids"
+      ],
+      "state_same": false,
+      "public_same": false,
+      "units": 2,
+      "changed": true,
+      "accepted": [
+        "ev-a15-bil-7ce2ceab2d949ba541b51d62"
+      ],
+      "notes": [],
+      "new_notices": 1
+    },
+    {
+      "case": "current_unpaired",
+      "api": "replace",
+      "reverse": true,
+      "expected": "withdraw",
+      "ok": true,
+      "changed_attributes": [
+        "_evidence",
+        "_groups",
+        "_notices",
+        "_receipt_results",
+        "_set_revision_counter",
+        "_superseded_groups",
+        "_superseded_receipt_ids"
+      ],
+      "state_same": false,
+      "public_same": false,
+      "units": 2,
+      "changed": true,
+      "accepted": [
+        "ev-a15-bil-7ce2ceab2d949ba541b51d62"
+      ],
+      "notes": [],
+      "new_notices": 1
+    },
+    {
+      "case": "clear_roles_only",
+      "api": "replan",
+      "reverse": false,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_member_roles_mismatch"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "clear_roles_only",
+      "api": "replan",
+      "reverse": true,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_member_roles_mismatch"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "clear_roles_only",
+      "api": "replace",
+      "reverse": false,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_member_roles_mismatch"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "clear_roles_only",
+      "api": "replace",
+      "reverse": true,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_member_roles_mismatch"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "clear_member_ids",
+      "api": "replan",
+      "reverse": false,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "clear_member_ids",
+      "api": "replan",
+      "reverse": true,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "clear_member_ids",
+      "api": "replace",
+      "reverse": false,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "clear_member_ids",
+      "api": "replace",
+      "reverse": true,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "clear_member_ids_fresh_id",
+      "api": "replan",
+      "reverse": false,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "clear_member_ids_fresh_id",
+      "api": "replan",
+      "reverse": true,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "clear_member_ids_fresh_id",
+      "api": "replace",
+      "reverse": false,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "clear_member_ids_fresh_id",
+      "api": "replace",
+      "reverse": true,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "paired_plus_unpaired",
+      "api": "replan",
+      "reverse": false,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "paired_plus_unpaired",
+      "api": "replan",
+      "reverse": true,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "paired_plus_unpaired",
+      "api": "replace",
+      "reverse": false,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "new_notices": 0
+    },
+    {
+      "case": "paired_plus_unpaired",
+      "api": "replace",
+      "reverse": true,
+      "expected": "reject",
+      "ok": true,
+      "changed_attributes": [],
+      "state_same": true,
+      "public_same": true,
+      "units": 1,
+      "changed": false,
+      "accepted": [],
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "new_notices": 0
+    }
+  ]
+}

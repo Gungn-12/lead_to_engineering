@@ -1,0 +1,71 @@
+{
+  "sampled": {
+    "09": {
+      "all_check_values_true": true,
+      "check_count": 15,
+      "checks_true": 15,
+      "equals_old_after_json": true,
+      "exit": 0,
+      "expected_check_count": 15,
+      "failed": [],
+      "synthetic_A00_rejected": {
+        "half_chunks": true,
+        "half_offline": true,
+        "nonfinite_chunks": true,
+        "nonfinite_offline": true,
+        "right_nan_chunks": true,
+        "right_nan_offline": true
+      },
+      "synthetic_exact_match": true,
+      "synthetic_expected_keys": [
+        "half_chunks",
+        "half_offline",
+        "nonfinite_chunks",
+        "nonfinite_offline",
+        "right_nan_chunks",
+        "right_nan_offline"
+      ]
+    },
+    "10": {
+      "A00.channel_named": true,
+      "advisories": {
+        "A00.channel_named": true
+      },
+      "all_check_values_true": true,
+      "check_count": 17,
+      "checks_true": 17,
+      "equals_old_after_json": true,
+      "exit": 0,
+      "expected_check_count": 17,
+      "failed": []
+    },
+    "11": {
+      "all_check_values_true": true,
+      "check_count": 17,
+      "checks_true": 17,
+      "equals_old_after_json": true,
+      "exit": 0,
+      "expected_check_count": 17,
+      "failed": []
+    },
+    "12": {
+      "all_check_values_true": true,
+      "check_count": 7,
+      "checks_true": 7,
+      "equals_old_after_json": true,
+      "exit": 0,
+      "expected_check_count": 7,
+      "failed": []
+    },
+    "13": {
+      "all_check_values_true": true,
+      "check_count": 7,
+      "checks_true": 7,
+      "equals_reviewer_new_json": true,
+      "exit": 0,
+      "expected_check_count": 7,
+      "failed": []
+    }
+  },
+  "schema_version": "a00.batch7_13.current_verify_recheck.v1"
+}

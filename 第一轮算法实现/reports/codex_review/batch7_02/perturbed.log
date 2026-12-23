@@ -1,0 +1,20 @@
+1 {
+  "summary": {
+    "total_checks": 18,
+    "passed": 15,
+    "failed": 3,
+    "ok": false,
+    "first_divergence": {
+      "check_id": "a09.rev2",
+      "path": "a09.rev2.revision",
+      "expected": 2,
+      "actual": 3
+    }
+  },
+  "candidate": "a08:emg_imu:a17-7b-demo:c1",
+  "predicted": "lateral_raise",
+  "turn_time": 5520,
+  "feedback": "issued",
+  "selected": "rom_short"
+}
+ 

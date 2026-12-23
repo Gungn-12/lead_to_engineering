@@ -1,0 +1,110 @@
+{
+  "feature_version": "2.0.0+welch-v04",
+  "fresh_retrain": true,
+  "model_version": "2.0.0",
+  "module_version": "A10-B5-R1",
+  "new_model_count": 21,
+  "new_weights": [
+    {
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM01/EMG_FLEX_WS/model.joblib",
+      "sha256": "d3442e334ea1f7c7a06ab3cde8b1af8ef5e3e328165535be5f92f565b7f5d099"
+    },
+    {
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM02/EMG_FLEX_WS/model.joblib",
+      "sha256": "2bc11f6e41fcf31cef30468c22b3ab0f1f97ad2db63b6eec2f21af46a1572720"
+    },
+    {
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM03/EMG_FLEX_WS/model.joblib",
+      "sha256": "25e41fd9c2c1f407b54ee9b599316ad0524e278c28da3047730b5383acea3ef0"
+    },
+    {
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM04/EMG_FLEX_WS/model.joblib",
+      "sha256": "c198a40923b8d034ec8e3a242d1de9af53fec14b140cfe86bb67f37b3a0c2a7b"
+    },
+    {
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM05/EMG_FLEX_WS/model.joblib",
+      "sha256": "9e67883b106cd477ecd7a2a22c2d1d5d97025de5c774f97d40116d97e93f13c3"
+    },
+    {
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM06/EMG_FLEX_WS/model.joblib",
+      "sha256": "b934fb8fa85f0044fdcf4191a828c647de98cc0b87ed12231fd8e7864d62f98e"
+    },
+    {
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM07/EMG_FLEX_WS/model.joblib",
+      "sha256": "a4ee0f32ef890418455980a97c9fc54221a86a1c2d9c818202f535f1138f4ba2"
+    },
+    {
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM08/EMG_FLEX_WS/model.joblib",
+      "sha256": "1f0ec0da0aebc04f950b37d5b3631651dec320ee10594f651aefa2f0581a248f"
+    },
+    {
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM09/EMG_FLEX_WS/model.joblib",
+      "sha256": "570f91abad97b123595a4b7e9af71587d79feb7e0730ac0e47ae67c284f89f7d"
+    },
+    {
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM10/EMG_FLEX_WS/model.joblib",
+      "sha256": "94e6c2f0018141fe5a333c7043efe7fa99494e37edaf2d74dacc8532b0d91453"
+    },
+    {
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM11/EMG_FLEX_WS/model.joblib",
+      "sha256": "c034f2c556fd1c039b448433a5e051579759374f9b1b158988180ccf208ead4d"
+    },
+    {
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM12/EMG_FLEX_WS/model.joblib",
+      "sha256": "98affeb2b46de9191af7e9d1d57d97d0bb1775e652825015a64bd1bf38b9ec83"
+    },
+    {
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM13/EMG_FLEX_WS/model.joblib",
+      "sha256": "311360ad367d2f83b3e6dadcc79012dcb67463895fb1ed8aaad44c126ea1f331"
+    },
+    {
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM14/EMG_FLEX_WS/model.joblib",
+      "sha256": "b246a2578729eb6d99e333400de454cde50bc22ecd0fa1d54fb69501a24f5d7b"
+    },
+    {
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM15/EMG_FLEX_WS/model.joblib",
+      "sha256": "77784b5388492b76c09d77299c229b0007c2e76ab415752f7640fe4e8a2abdf3"
+    },
+    {
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM16/EMG_FLEX_WS/model.joblib",
+      "sha256": "93faa4c32f15f8b8ed7491798a809c9170530d7c875aaea227b5598dc8805c08"
+    },
+    {
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM17/EMG_FLEX_WS/model.joblib",
+      "sha256": "ff46c7796ea4243f8b6590538cf30050835af238b9d6ea8e224ac0c11efaeca2"
+    },
+    {
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM18/EMG_FLEX_WS/model.joblib",
+      "sha256": "4263fddb114643f3137f22eebab0f85ea2bcd4c20659d98bf04781160f801ed1"
+    },
+    {
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM19/EMG_FLEX_WS/model.joblib",
+      "sha256": "98ea17a0d0c81dbfa1d5fb605c674e6ba45a9486472d0c33c9b5476b8fd8ee57"
+    },
+    {
+      "path": "models/A10/deployment_backup/2.0.0/loso/fold-SIM20/EMG_FLEX_WS/model.joblib",
+      "sha256": "8dadf0ea88b305fe03e1856c743cd4ee74d29dc7f0b9af0c20d0dd91faa3d8a2"
+    },
+    {
+      "path": "models/A10/deployment_backup/2.0.0/full/EMG_FLEX_WS/model.joblib",
+      "sha256": "8ba92140e5c8f61f50afbbe81397954c817c91a9c5a33a216796e60ecc25b75d"
+    }
+  ],
+  "new_weights_unique": true,
+  "old_historical_given_models_untouched": true,
+  "old_new_weight_hash_overlap": [],
+  "old_weight_reused": false,
+  "old_weights_in_batch4_snapshot": 105,
+  "old_weights_still_match_batch4_hashes": true,
+  "rf_parameters": {
+    "class_weight": "balanced_subsample",
+    "max_features": "sqrt",
+    "min_samples_leaf": 2,
+    "n_estimators": 100,
+    "n_jobs": 4,
+    "random_state": 20261130
+  },
+  "schema_version": "a10.batch5.training_audit.v1",
+  "training_data": "A07 whole_session_features on A09-split no-IMU EMG+FLEX OOF predicted intervals (3125)",
+  "training_run_id": "A10-B5-EMGWS-OOF-20261221"
+}

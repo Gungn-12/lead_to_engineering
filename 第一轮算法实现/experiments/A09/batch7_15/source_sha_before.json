@@ -1,0 +1,98 @@
+{
+  "generated_at": "2026-12-23T08:04:10.228738+00:00",
+  "root": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+  "files": {
+    "smartmuscle/repetitions/__init__.py": {
+      "sha256": "dea88e56a4885f4bc34ed99e669e74ff42b3316048e7fa725257e09048cb7c70",
+      "size": 4765
+    },
+    "smartmuscle/repetitions/config.py": {
+      "sha256": "90010ee34943cdf8001c211f49d45c2a2dc0eae5c95ff6c6d545b8866b8d6d86",
+      "size": 4243
+    },
+    "smartmuscle/repetitions/errors.py": {
+      "sha256": "994d13b133638db30000916e81046c4e60559ba18b10e63a66f62e8bb8d2fa40",
+      "size": 1528
+    },
+    "smartmuscle/repetitions/evidence.py": {
+      "sha256": "d9981ac0174650b2e215fa5a2b320992690226267f0374f83fd5e7b47d4e63f5",
+      "size": 8497
+    },
+    "smartmuscle/repetitions/grouping.py": {
+      "sha256": "5bee30b8ffd71bba62ad6a3197d1c68c424b52ebe76b9e8a26922fdb7ecf219a",
+      "size": 16761
+    },
+    "smartmuscle/repetitions/historical.py": {
+      "sha256": "6fee3232fbd35ea425e1760df2131516ee0905d43c33702346825e0c24985a20",
+      "size": 5666
+    },
+    "smartmuscle/repetitions/ledger.py": {
+      "sha256": "1ba1593289faa02775118121c7cbffb6b887d19626048d95cbfe320b2b825325",
+      "size": 101419
+    },
+    "smartmuscle/repetitions/models.py": {
+      "sha256": "0eaf609195b2bd04ec605ad253995fbd04fe1f2513c85393a9ebfd6e6e103df0",
+      "size": 19614
+    },
+    "smartmuscle/repetitions/splitting.py": {
+      "sha256": "b1af3aae251ab974ec0d0385eb897b451fb310c71af2343162cdb93cf809061c",
+      "size": 8310
+    },
+    "smartmuscle/coordination/__init__.py": {
+      "sha256": "e95e9eeb91d0bb2baabe92f9e815d52ebc50e2e71abf157dc24e96505c6ae0cd",
+      "size": 1883
+    },
+    "smartmuscle/coordination/pairing.py": {
+      "sha256": "f70edd7125f06b477f884cd163b6dd8ef9851b0208e779d1d0033244f2a8b555",
+      "size": 38043
+    },
+    "smartmuscle/coordination/state.py": {
+      "sha256": "9e88a93136fe2be71426132852955deb1c266cdda163e0def36ff31eadb5bd35",
+      "size": 24606
+    },
+    "smartmuscle/coordination/models.py": {
+      "sha256": "aa987ae08af368c8aee5351eaefbae235e61097f2b2b3521a818cd14bccaa4a0",
+      "size": 11899
+    },
+    "tests/unit/A09/test_pairing_revision.py": {
+      "sha256": "0f25abbaac63cfac8ceb8e12dd903f3f6f3ec35387f7b2047bb116f68b32d0c8",
+      "size": 41416
+    },
+    "tests/unit/A09/test_a15_pairing_integration.py": {
+      "sha256": "a6a7ee01f432d773c264be71ce5b1ddcc65bb03b04a8e35eca13d72c55d3fc77",
+      "size": 11239
+    },
+    "tests/unit/A09/test_bilateral_receipt.py": {
+      "sha256": "dbaf72c814573c137eb430892bd7cbddb13954dede15c819a9a0bc58d9fd4f72",
+      "size": 7496
+    },
+    "tests/unit/A15/test_a09_receipts.py": {
+      "sha256": "e224767895b759eab696f4e6dddb3558040b7fa685a6782c74b16f5d385a2014",
+      "size": 8862
+    },
+    "docs/modules/A09.md": {
+      "sha256": "64fd34565c3f5fe473ddcb203aa7987d734e1a4885970fa3d8d15ca3832ebf3c",
+      "size": 63942
+    },
+    "reports/codex_review/batch7_15/extra.py": {
+      "sha256": "01a484d3683970f25199c1ea72859901302a95b0d5302593606c76919892ac95",
+      "size": 5365
+    },
+    "reports/codex_review/batch7_15/verify.py": {
+      "sha256": "3f603428c026670f119e6e6a0c1ae36aa7056b27fe54d2b2d92fc667be5086f5",
+      "size": 1138
+    },
+    "reports/codex_review/batch7_15/verify.json": {
+      "sha256": "4454bb2c61474f0f5faf548723811aeea5d609e12167754ddf5729fa47d8a758",
+      "size": 1190
+    },
+    "reports/codex_review/batch7_15/extra.json": {
+      "sha256": "fd041df6440d2aaf0f07d3c199efbc2195268bf8e51ebb1437b8f025b3a6e43c",
+      "size": 104249
+    },
+    "reports/codex_review/batch7_15/A09与A15补修验收.md": {
+      "sha256": "7da5cb911125b58fbb07407e8a2e9b5108480dd2fa6fa4d97a434ea4f98f015e",
+      "size": 5179
+    }
+  }
+}

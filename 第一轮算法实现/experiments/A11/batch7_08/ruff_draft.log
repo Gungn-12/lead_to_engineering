@@ -1,0 +1,15 @@
+tests/unit/A11/test_a11_batch7_08_ledger_next.py:149:5: F841 Local variable `first` is assigned to but never used
+    |
+147 |     _, rev1 = _ingest_next(a09, helpers, 1, 7500)
+148 |     ledger = PhaseLedger()
+149 |     first = _observe(ledger, rep, candidates, rev1, "m0", 7600.0)
+    |     ^^^^^ F841
+150 |     _, rev2 = _ingest_next(a09, helpers, 2, 8500)
+151 |     second = _observe(ledger, rep, candidates, rev2, "m1", 8600.0)
+    |
+    = help: Remove assignment to unused variable `first`
+
+Found 1 error.
+No fixes available (1 hidden fix can be enabled with the `--unsafe-fixes` option).
+
+[exit code: 1]

@@ -1,0 +1,22 @@
+{
+  "predicted_class": "lateral_raise",
+  "confidence": 0.5746001341702144,
+  "status": "available",
+  "path": "emg_flex_whole_session",
+  "conflict": false,
+  "conflict_flags": [],
+  "reason": null,
+  "class_order": [
+    "bench",
+    "curl",
+    "fly",
+    "lateral_raise",
+    "shoulder_press"
+  ],
+  "feature_version": "2.0.0+welch-v04",
+  "model_version": "2.0.0",
+  "primary_predicted_class": "lateral_raise",
+  "review_applied": false
+}
+a06_conflict_flags ['a06_review_conflict']
+wrote experiments/A10/batch5/minimal_example_output.json

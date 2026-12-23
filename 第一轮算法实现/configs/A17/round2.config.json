@@ -1,0 +1,74 @@
+{
+ "schema_version": "a17.round2.config.v1",
+ "role": "A17",
+ "round": "第七批返修第二轮（补齐或明确缩小端侧范围）",
+ "delivery_version": "A17-B7-ROUND2-R1",
+ "date": "2026-12-21",
+ "parent_delivery": "A17-B7C-REPAIR1",
+ "upstream_versions": {
+  "contract": "1.0.0",
+  "a00_preparation": "A00-B7-RETRY1-PREP-1（候选装配，未注册真实 ModuleBinding，未最终冻结）",
+  "a09": "A09-B7-R1",
+  "a11": "A11-B5-R1",
+  "a16": "A16-B7FIX-R1",
+  "a16_config": "A16-CFG-B7FIX-R1",
+  "a13": "A13-B5-R1"
+ },
+ "qualified_takeover_paths": [],
+ "production_takeover_enabled": false,
+ "port_scope": {
+  "a09": "narrow RepetitionLedger: main/vision leaf ingest, event id/ordinal, rev1 duplicate, revision2 replacement, order/conflict errors, counts event_units/completed_roundtrip. NOT ported: clustering/split branches/T3-T4 pending/bilateral groups/alternating/pairing receipts/T4 replan/out-of-order and watermark full semantics.",
+  "a11": "historical single-turn baseline only for complete imu(3:6 gyro)+flex arrays on native grids; turnCandidates + resolvePhases; resolves preferred axis_plus_flex. NOT ported: extended strategy, A13 vision elbow resolution, PhaseLedger, incomplete/missing modality breadth.",
+  "a16": "pure-mode getReference (one query, standard profile, up to 3 median observations), updateReference (pure-mode validation only), reviewResponse same-set 2+2 with P2/P3 hardening (conditions, subject/session/set, event vs available time, event_version/revision, deg unit, MDC), decideFeedback recheck. NOT ported: CoachingLedger snapshot families/revision replay, next-set branch, full stateful update.",
+  "a13_visual": "Python A13-B5-R1 generated candidates/evidence from synthetic curl_series; JS A09 ledger receives them and counts them. NOT ported: A13 JS/video, W wiring."
+ },
+ "checks": {
+  "round2_parity": "33/33",
+  "first_divergence": null,
+  "node_tests": "82/82",
+  "pytest": "26 passed",
+  "7a": "86/86",
+  "7b": "29/29",
+  "7c": "23/23",
+  "mode": "30/30",
+  "export": "16/16",
+  "visual_chain": {
+   "short_400ms": {
+    "duration_ms": 400,
+    "rom_deg": 120,
+    "assess_rom_status": "achieved",
+    "reachable": true
+   },
+   "low_15deg": {
+    "duration_ms": 1200,
+    "rom_deg": 15,
+    "assess_rom_status": "below_target",
+    "reachable": true
+   },
+   "peak_130_not_145": {
+    "duration_ms": 1200,
+    "rom_deg": 70,
+    "max_elbow_deg": 130,
+    "assess_rom_status": "achieved",
+    "reachable": true
+   }
+  }
+ },
+ "evidence": {
+  "root": "experiments/A17/round2",
+  "inputs": "round2_inputs.v1.json",
+  "python_reference": "python_reference_round2.v1.json",
+  "js_result": "node_round2_result.json",
+  "parity": "parity_round2_result.json",
+  "final": "final_verification_round2.json",
+  "manifest": "file_manifest_round2.sha256"
+ },
+ "still_not_qualified": [
+  "full single fixed-vector chain through A09->A11->A16 is not claimed",
+  "no A18 independent re-acceptance",
+  "no W wiring / original App unmodified",
+  "no real video or end-to-end A13 JS",
+  "production takeover disabled; qualifiedPaths=[]"
+ ],
+ "notes": "A17-01/A17-03 narrowed and locally evidenced; do not treat JS module parity as production qualification."
+}

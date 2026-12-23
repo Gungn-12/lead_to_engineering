@@ -1,0 +1,3 @@
+{"message_id": "m1", "session_in": "A", "active": [["rep-r", "A"]], "session_out": "A", "reason": null, "changed": true, "accepted": true, "epoch": 0, "watermark": 8000.0}
+{"message_id": "m2", "session_in": "B", "active": [["rep-r", "B"]], "session_out": "B", "reason": "session_switch", "changed": true, "accepted": true, "epoch": 1, "watermark": 8000.0}
+{"message_id": "m1", "session_in": "A", "active": [], "session_out": "A", "reason": "session_switch", "changed": false, "accepted": false, "epoch": 2, "watermark": null}

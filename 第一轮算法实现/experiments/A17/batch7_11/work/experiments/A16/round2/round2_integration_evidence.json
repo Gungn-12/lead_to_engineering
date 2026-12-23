@@ -1,0 +1,772 @@
+{
+  "bilateral_a15": {
+    "a15_interval": [
+      80.0,
+      160.0
+    ],
+    "a15_onset_claim": "left_started_later",
+    "a15_onset_difference_ms": 120.0,
+    "decision": {
+      "candidates": [
+        {
+          "code": "rom_short",
+          "eligible": false,
+          "evidence_ids": [],
+          "suppression_reason": "amplitude_evidence_missing"
+        },
+        {
+          "code": "compensation_obvious",
+          "eligible": false,
+          "evidence_ids": [],
+          "suppression_reason": "compensation_evidence_missing"
+        },
+        {
+          "code": "lowering_fast",
+          "eligible": false,
+          "evidence_ids": [],
+          "suppression_reason": "tempo_evidence_missing"
+        },
+        {
+          "code": "bilateral_onset_lag",
+          "eligible": true,
+          "evidence_ids": [
+            "a16ev-onset-98a03d5f445792"
+          ],
+          "suppression_reason": null
+        },
+        {
+          "code": "emg_local_clue",
+          "eligible": false,
+          "evidence_ids": [],
+          "suppression_reason": "emg_evidence_missing"
+        }
+      ],
+      "dedupe_key": "sess-1|set-1|rep-current|r1|a16.start_together.v1",
+      "feedback": {
+        "available_at_ms": 3500.0,
+        "basis_evidence_ids": [
+          "a16ev-onset-98a03d5f445792"
+        ],
+        "channel": "app",
+        "event_time_ms": 3500.0,
+        "feedback_key": "a16.start_together.v1",
+        "id": "a16fb-00aa90004e5dd807be45",
+        "message": "下一次左右两侧同时起动，保持两侧同步。",
+        "priority": 35,
+        "reason": "bilateral_onset_lag",
+        "record_type": "feedback",
+        "reference_snapshot_id": null,
+        "rep_id": "rep-current",
+        "revision": 1,
+        "revision_time_ms": 3500.0,
+        "schema_version": "1.0.0",
+        "source_ids": [
+          "a16ev-onset-98a03d5f445792"
+        ],
+        "status": "issued"
+      },
+      "reason": null,
+      "selected": "bilateral_onset_lag",
+      "status": "issued"
+    },
+    "evidence": {
+      "available_at_ms": 3000.0,
+      "event_time_ms": 3000.0,
+      "evidence_id": "a16ev-onset-98a03d5f445792",
+      "kind": "bilateral_onset_lag",
+      "payload": {
+        "absolute_difference_ms": 120.0,
+        "amplitude_comparable": true,
+        "claim": "left_started_later",
+        "evidence_reason": null,
+        "group_event_id": "bg-a15-delay-example",
+        "interpretation_boundary": "Left-minus-right timing, duration and ROM differences are kinematic associations only. They do not identify a physiological root cause, muscle force, fatigue percentage or individual muscle contribution.",
+        "interval": [
+          80.0,
+          160.0
+        ],
+        "lagging_side": "left",
+        "left_id": "rep-L9",
+        "onset_difference_ms": 120.0,
+        "pairing_version": "A15-B6-R1:synthetic-delay-example",
+        "right_id": "rep-R9",
+        "uncertainty_ms": 40.0,
+        "view_qualified": true
+      },
+      "quality": 0.9,
+      "status": "available"
+    },
+    "no_uncertainty_bound": {
+      "a15_claim": null,
+      "a16_evidence_status": "unavailable",
+      "a16_reason": "bilateral_onset_claim_missing"
+    },
+    "view_not_qualified": {
+      "candidate_suppression": "bilateral_view_not_qualified"
+    }
+  },
+  "compensation_a13": {
+    "hip_occluded": {
+      "decision_selected": null,
+      "decision_status": "no_actionable_candidate",
+      "evidence_reason": "hip_landmark_occluded",
+      "evidence_status": "unavailable",
+      "hip_visible": false
+    },
+    "lean_20deg": {
+      "decision": {
+        "candidates": [
+          {
+            "code": "rom_short",
+            "eligible": false,
+            "evidence_ids": [],
+            "suppression_reason": "amplitude_evidence_missing"
+          },
+          {
+            "code": "compensation_obvious",
+            "eligible": true,
+            "evidence_ids": [
+              "a16ev-pose-c1ce6ebe14870f"
+            ],
+            "suppression_reason": null
+          },
+          {
+            "code": "lowering_fast",
+            "eligible": false,
+            "evidence_ids": [],
+            "suppression_reason": "tempo_evidence_missing"
+          },
+          {
+            "code": "bilateral_onset_lag",
+            "eligible": false,
+            "evidence_ids": [],
+            "suppression_reason": "bilateral_onset_evidence_missing"
+          },
+          {
+            "code": "emg_local_clue",
+            "eligible": false,
+            "evidence_ids": [],
+            "suppression_reason": "emg_evidence_missing"
+          }
+        ],
+        "dedupe_key": "sess-1|set-1|rep-current|r1|a16.arm_by_side.v1",
+        "feedback": {
+          "available_at_ms": 2000.0,
+          "basis_evidence_ids": [
+            "a16ev-pose-c1ce6ebe14870f"
+          ],
+          "channel": "app",
+          "event_time_ms": 2000.0,
+          "feedback_key": "a16.arm_by_side.v1",
+          "id": "a16fb-84dc8349edaeea367e3c",
+          "message": "下一次让上臂留在身侧，保持躯干稳定。",
+          "priority": 20,
+          "reason": "compensation_obvious",
+          "record_type": "feedback",
+          "reference_snapshot_id": null,
+          "rep_id": "rep-current",
+          "revision": 1,
+          "revision_time_ms": 2000.0,
+          "schema_version": "1.0.0",
+          "source_ids": [
+            "a16ev-pose-c1ce6ebe14870f"
+          ],
+          "status": "issued"
+        },
+        "reason": null,
+        "selected": "compensation_obvious",
+        "status": "issued"
+      },
+      "evidence_status": "available",
+      "hip_visible": true,
+      "trunk_lean_back_deg": 19.999999999999993,
+      "upper_arm_forward_deg": 14.270422048691783
+    }
+  },
+  "cycle_order_a14": {
+    "a14_reference_revision": 1,
+    "a14_velocity_loss_pct": 19.999999999999996,
+    "calls": [
+      "get_reference",
+      "decide_feedback",
+      "update_reference"
+    ],
+    "decision": {
+      "candidates": [
+        {
+          "code": "rom_short",
+          "eligible": true,
+          "evidence_ids": [
+            "a16ev-rom-0bce6e02022c48"
+          ],
+          "suppression_reason": null
+        },
+        {
+          "code": "compensation_obvious",
+          "eligible": false,
+          "evidence_ids": [],
+          "suppression_reason": "compensation_evidence_missing"
+        },
+        {
+          "code": "lowering_fast",
+          "eligible": true,
+          "evidence_ids": [
+            "a16ev-tempo-c2afaed6d472c3"
+          ],
+          "suppression_reason": "lower_priority_than_selected"
+        },
+        {
+          "code": "bilateral_onset_lag",
+          "eligible": false,
+          "evidence_ids": [],
+          "suppression_reason": "bilateral_onset_evidence_missing"
+        },
+        {
+          "code": "emg_local_clue",
+          "eligible": false,
+          "evidence_ids": [],
+          "suppression_reason": "emg_evidence_missing"
+        }
+      ],
+      "dedupe_key": "sess-1|set-1|rep-current|r1|a16.rom_restore.v1",
+      "feedback": {
+        "available_at_ms": 6000.0,
+        "basis_evidence_ids": [
+          "a16ev-rom-0bce6e02022c48"
+        ],
+        "channel": "app",
+        "event_time_ms": 6000.0,
+        "feedback_key": "a16.rom_restore.v1",
+        "id": "a16fb-ffeff2c82db95f4e81d8",
+        "message": "下一次动作恢复目标幅度，把动作做完整。",
+        "priority": 10,
+        "reason": "rom_short",
+        "record_type": "feedback",
+        "reference_snapshot_id": "a16ref-31b5ca1b721049320df7",
+        "rep_id": "rep-current",
+        "revision": 1,
+        "revision_time_ms": 6000.0,
+        "schema_version": "1.0.0",
+        "source_ids": [
+          "a16ev-rom-0bce6e02022c48",
+          "a16ref-31b5ca1b721049320df7"
+        ],
+        "status": "issued"
+      },
+      "reason": null,
+      "selected": "rom_short",
+      "status": "issued"
+    },
+    "decision_snapshot_matches_frozen_snapshot": true,
+    "eligible_candidates": [
+      "rom_short",
+      "lowering_fast"
+    ],
+    "feedback_count": 1,
+    "feedback_log_unchanged_after_read_and_review": true,
+    "old_snapshot_unchanged": true,
+    "order": [
+      "get_reference",
+      "decide_feedback",
+      "update_reference"
+    ],
+    "reference_update": {
+      "accepted": true,
+      "accepted_observations": [
+        "a14-rep-current-concentric_mean_velocity_mps-r1"
+      ],
+      "epoch": 0,
+      "reason": null,
+      "rejected_observations": [],
+      "rep_id": "rep-current",
+      "session_id": "sess-1",
+      "status": "accepted",
+      "superseded_observations": [],
+      "watermark_ms": 5500.0
+    },
+    "snapshot_after": {
+      "n_valid": 4,
+      "revision": 2,
+      "snapshot_id": "a16ref-31b5ca1b721049320df7",
+      "value_mps": 0.5
+    },
+    "snapshot_before": {
+      "n_valid": 3,
+      "revision": 1,
+      "snapshot_id": "a16ref-31b5ca1b721049320df7",
+      "value_mps": 0.5
+    }
+  },
+  "evidence_kind": "synthetic fixed vectors + real local A14/A13/A15/A16 modules; not measured subject data",
+  "frozen_suspected_merge": {
+    "decision_reason": "suspected_merge_frozen",
+    "decision_status": "frozen_suspected_merge",
+    "feedback_count": 0,
+    "n_observations": 0,
+    "order": [
+      "get_reference",
+      "decide_feedback",
+      "update_reference_skipped"
+    ],
+    "skipped_update_reason": "suspected_merge_frozen"
+  },
+  "review_vision_a13": {
+    "hip_occlusion": {
+      "improved": null,
+      "reasons": [
+        "target_metric_evidence_unavailable",
+        "target_metric:hip_landmark_occluded"
+      ],
+      "status": "pending"
+    },
+    "next_set_prompted": {
+      "reasons": [
+        "next_set_had_prompt"
+      ],
+      "status": "not_eligible_next_set_prompted"
+    },
+    "next_set_unprompted": {
+      "changes": {
+        "elbow_rom_delta_deg": -5.684341886080802e-14,
+        "target_deviation_delta": 5.999999999999947,
+        "target_metric": "upper_arm_trunk_deg",
+        "trunk_lean_back_delta_deg": 0.0,
+        "unit": "deg"
+      },
+      "reasons": [],
+      "scope": "next_set_unprompted",
+      "source_set_ids": [
+        "set-1",
+        "set-2"
+      ],
+      "status": "next_set_maintenance_observed"
+    },
+    "post_metrics": {
+      "elbow_rom_deg": {
+        "quality": 0.95,
+        "status": "available",
+        "value": 119.99999999999994
+      },
+      "trunk_lean_back_deg": {
+        "quality": 0.95,
+        "status": "available",
+        "value": 0.0
+      },
+      "upper_arm_trunk_deg": {
+        "quality": 0.95,
+        "status": "available",
+        "value": 7.54084409738355
+      }
+    },
+    "pre_metrics": {
+      "elbow_rom_deg": {
+        "quality": 0.95,
+        "status": "available",
+        "value": 120.0
+      },
+      "trunk_lean_back_deg": {
+        "quality": 0.95,
+        "status": "available",
+        "value": 0.0
+      },
+      "upper_arm_trunk_deg": {
+        "quality": 0.95,
+        "status": "available",
+        "value": 13.540844097383497
+      }
+    },
+    "rom_shrink_fake_improvement": {
+      "changes": {
+        "elbow_rom_delta_deg": -30.000000000000043,
+        "target_deviation_delta": 5.999999999999947,
+        "target_metric": "upper_arm_trunk_deg",
+        "trunk_lean_back_delta_deg": 0.0,
+        "unit": "deg"
+      },
+      "reasons": [
+        "rom_shrunk"
+      ],
+      "status": "not_confirmed"
+    },
+    "short_term_improvement": {
+      "causal_claim": false,
+      "changes": {
+        "elbow_rom_delta_deg": -5.684341886080802e-14,
+        "target_deviation_delta": 5.999999999999947,
+        "target_metric": "upper_arm_trunk_deg",
+        "trunk_lean_back_delta_deg": 0.0,
+        "unit": "deg"
+      },
+      "mdc_valid": true,
+      "post_window": {
+        "aggregate": {
+          "elbow_rom": 119.99999999999994,
+          "lean_back": 0.0,
+          "target": 7.54084409738355
+        },
+        "aggregation": "mean",
+        "available_at_ms": [
+          12700.0,
+          14700.0
+        ],
+        "event_time_ms": [
+          12200.0,
+          14200.0
+        ],
+        "event_versions": [
+          "rep-post-1@1",
+          "rep-post-2@1"
+        ],
+        "evidence_ids": {
+          "elbow_rom": [
+            "a13rom-rep-post-1",
+            "a13rom-rep-post-2"
+          ],
+          "lean_back": [
+            "a13-traj-r-c22daaa1f2-trunk",
+            "a13-traj-r-12dbaf549e-trunk"
+          ],
+          "target": [
+            "a13-traj-r-c22daaa1f2-arm",
+            "a13-traj-r-12dbaf549e-arm"
+          ]
+        },
+        "n_valid": 2,
+        "rep_ids": [
+          "rep-post-1",
+          "rep-post-2"
+        ],
+        "session_ids": [
+          "sess-1",
+          "sess-1"
+        ],
+        "set_ids": [
+          "set-1",
+          "set-1"
+        ],
+        "subject_ids": [
+          "subject-1",
+          "subject-1"
+        ],
+        "values": {
+          "elbow_rom": [
+            119.99999999999994,
+            119.99999999999994
+          ],
+          "lean_back": [
+            0.0,
+            0.0
+          ],
+          "target": [
+            7.54084409738355,
+            7.54084409738355
+          ]
+        }
+      },
+      "pre_window": {
+        "aggregate": {
+          "elbow_rom": 120.0,
+          "lean_back": 0.0,
+          "target": 13.540844097383497
+        },
+        "aggregation": "mean",
+        "available_at_ms": [
+          6700.0,
+          8700.0
+        ],
+        "event_time_ms": [
+          6200.0,
+          8200.0
+        ],
+        "event_versions": [
+          "rep-pre-1@1",
+          "rep-pre-2@1"
+        ],
+        "evidence_ids": {
+          "elbow_rom": [
+            "a13rom-rep-pre-1",
+            "a13rom-rep-pre-2"
+          ],
+          "lean_back": [
+            "a13-traj-r-e73c8d1ec0-trunk",
+            "a13-traj-r-4b5a06ed32-trunk"
+          ],
+          "target": [
+            "a13-traj-r-e73c8d1ec0-arm",
+            "a13-traj-r-4b5a06ed32-arm"
+          ]
+        },
+        "n_valid": 2,
+        "rep_ids": [
+          "rep-pre-1",
+          "rep-pre-2"
+        ],
+        "session_ids": [
+          "sess-1",
+          "sess-1"
+        ],
+        "set_ids": [
+          "set-1",
+          "set-1"
+        ],
+        "subject_ids": [
+          "subject-1",
+          "subject-1"
+        ],
+        "values": {
+          "elbow_rom": [
+            120.0,
+            120.0
+          ],
+          "lean_back": [
+            0.0,
+            0.0
+          ],
+          "target": [
+            13.540844097383497,
+            13.540844097383497
+          ]
+        }
+      },
+      "reasons": [],
+      "status": "short_term_improvement_observed"
+    }
+  },
+  "rom_a13": {
+    "achieved": {
+      "a13_rom_deg": 119.99999999999997,
+      "a13_status": "achieved",
+      "decision_selected": null,
+      "evidence_status": "available"
+    },
+    "below_target": {
+      "a13_rom_deg": 89.99999999999999,
+      "a13_status": "below_target",
+      "decision": {
+        "candidates": [
+          {
+            "code": "rom_short",
+            "eligible": true,
+            "evidence_ids": [
+              "a16ev-rom-0bce6e02022c48"
+            ],
+            "suppression_reason": null
+          },
+          {
+            "code": "compensation_obvious",
+            "eligible": false,
+            "evidence_ids": [],
+            "suppression_reason": "compensation_evidence_missing"
+          },
+          {
+            "code": "lowering_fast",
+            "eligible": false,
+            "evidence_ids": [],
+            "suppression_reason": "tempo_evidence_missing"
+          },
+          {
+            "code": "bilateral_onset_lag",
+            "eligible": false,
+            "evidence_ids": [],
+            "suppression_reason": "bilateral_onset_evidence_missing"
+          },
+          {
+            "code": "emg_local_clue",
+            "eligible": false,
+            "evidence_ids": [],
+            "suppression_reason": "emg_evidence_missing"
+          }
+        ],
+        "dedupe_key": "sess-1|set-1|rep-current|r1|a16.rom_restore.v1",
+        "feedback": {
+          "available_at_ms": 2000.0,
+          "basis_evidence_ids": [
+            "a16ev-rom-0bce6e02022c48"
+          ],
+          "channel": "app",
+          "event_time_ms": 2000.0,
+          "feedback_key": "a16.rom_restore.v1",
+          "id": "a16fb-ffeff2c82db95f4e81d8",
+          "message": "下一次动作恢复目标幅度，把动作做完整。",
+          "priority": 10,
+          "reason": "rom_short",
+          "record_type": "feedback",
+          "reference_snapshot_id": null,
+          "rep_id": "rep-current",
+          "revision": 1,
+          "revision_time_ms": 2000.0,
+          "schema_version": "1.0.0",
+          "source_ids": [
+            "a16ev-rom-0bce6e02022c48"
+          ],
+          "status": "issued"
+        },
+        "reason": null,
+        "selected": "rom_short",
+        "status": "issued"
+      },
+      "evidence": {
+        "available_at_ms": 1500.0,
+        "event_time_ms": 1200.0,
+        "evidence_id": "a16ev-rom-0bce6e02022c48",
+        "kind": "rom_assessment",
+        "payload": {
+          "checks": [
+            {
+              "comparator": "range",
+              "high": 138.0,
+              "low": 102.0,
+              "measured": 89.99999999999999,
+              "name": "rom",
+              "nominal_high": 135.0,
+              "nominal_low": 105.0,
+              "pass": false,
+              "tolerance": 3.0
+            },
+            {
+              "high": 178.0,
+              "low": 152.0,
+              "measured": 165.0,
+              "name": "start",
+              "nominal_high": 175.0,
+              "nominal_low": 155.0,
+              "pass": true,
+              "tolerance": 3.0
+            },
+            {
+              "high": 58.0,
+              "low": 37.0,
+              "measured": 75.00000000000001,
+              "name": "end",
+              "nominal_high": 55.0,
+              "nominal_low": 40.0,
+              "pass": false,
+              "tolerance": 3.0
+            }
+          ],
+          "classification_scope": "amplitude_only",
+          "coverage": 1.0,
+          "measured": {
+            "elbow_max_deg": 165.0,
+            "elbow_min_deg": 75.00000000000001,
+            "end_value": 75.00000000000001,
+            "excursion": 89.99999999999999,
+            "peak": 165.0,
+            "peak_time_ms": 0.0,
+            "start_value": 165.0,
+            "trough": 75.00000000000001,
+            "trough_time_ms": 600.0
+          },
+          "n_frames": 36,
+          "n_visible": 36,
+          "reason": "rom_below_target",
+          "rom": 89.99999999999999,
+          "rom_class": "below_target",
+          "source_ids": [
+            "video-cam-1"
+          ],
+          "target_id": "tgt-curl-full-right-v1",
+          "unit": "deg",
+          "version": "A13-B5-R1"
+        },
+        "quality": 0.95,
+        "rep_id": "rep-current",
+        "status": "available"
+      }
+    },
+    "occluded_unknown": {
+      "a13_reason": "visual_occluded",
+      "a13_status": "unknown",
+      "decision_selected": null,
+      "evidence_status": "pending"
+    }
+  },
+  "tempo_a14": {
+    "fast_eccentric_1500_of_target_3000": {
+      "a14_eccentric_pct": -50.0,
+      "a14_status": "available",
+      "a16_quality": 0.775,
+      "a16_tempo_ratio": 0.5,
+      "decision": {
+        "candidates": [
+          {
+            "code": "rom_short",
+            "eligible": false,
+            "evidence_ids": [],
+            "suppression_reason": "amplitude_evidence_missing"
+          },
+          {
+            "code": "compensation_obvious",
+            "eligible": false,
+            "evidence_ids": [],
+            "suppression_reason": "compensation_evidence_missing"
+          },
+          {
+            "code": "lowering_fast",
+            "eligible": true,
+            "evidence_ids": [
+              "a16ev-tempo-c2afaed6d472c3"
+            ],
+            "suppression_reason": null
+          },
+          {
+            "code": "bilateral_onset_lag",
+            "eligible": false,
+            "evidence_ids": [],
+            "suppression_reason": "bilateral_onset_evidence_missing"
+          },
+          {
+            "code": "emg_local_clue",
+            "eligible": false,
+            "evidence_ids": [],
+            "suppression_reason": "emg_evidence_missing"
+          }
+        ],
+        "dedupe_key": "sess-1|set-1|rep-current|r1|a16.slower_lowering.v1",
+        "feedback": {
+          "available_at_ms": 6500.0,
+          "basis_evidence_ids": [
+            "a16ev-tempo-c2afaed6d472c3"
+          ],
+          "channel": "app",
+          "event_time_ms": 6500.0,
+          "feedback_key": "a16.slower_lowering.v1",
+          "id": "a16fb-c7da7180059b7eedd110",
+          "message": "下一次下放放慢一些，保持动作受控。",
+          "priority": 30,
+          "reason": "lowering_fast",
+          "record_type": "feedback",
+          "reference_snapshot_id": null,
+          "rep_id": "rep-current",
+          "revision": 1,
+          "revision_time_ms": 6500.0,
+          "schema_version": "1.0.0",
+          "source_ids": [
+            "a16ev-tempo-c2afaed6d472c3"
+          ],
+          "status": "issued"
+        },
+        "reason": null,
+        "selected": "lowering_fast",
+        "status": "issued"
+      }
+    },
+    "missing_eccentric": {
+      "a14_status": "partial",
+      "a16_status": "unavailable",
+      "a16_tempo_ratio": null
+    },
+    "normal_eccentric_3000_of_3000": {
+      "a14_status": "available",
+      "a16_tempo_ratio": 1.0,
+      "decision_selected": null,
+      "suppression_reason": "lowering_not_fast"
+    }
+  },
+  "versions": {
+    "algorithm": "A16-B7FIX-R5",
+    "config": "A16-CFG-B7FIX-R5",
+    "contract": "1.0.0",
+    "module": "A16-B7FIX-R5"
+  }
+}

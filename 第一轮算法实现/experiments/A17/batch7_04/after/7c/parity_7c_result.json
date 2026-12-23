@@ -1,0 +1,158 @@
+{
+  "schema_version": "a17.7c.prompt_parity.v1",
+  "delivery_version": "A17-B7C-R1",
+  "node_version": "v24.15.0",
+  "source_reference": "experiments/A17/7c/python_reference_7c.v1.json",
+  "tolerance": {
+    "rtol": 1e-9,
+    "atol": 1e-12
+  },
+  "checks": [
+    {
+      "id": "decision.priority_select_rom",
+      "kind": "deep",
+      "ok": true,
+      "first_divergence": null
+    },
+    {
+      "id": "decision.duplicate_dedupe_key",
+      "kind": "deep",
+      "ok": true,
+      "first_divergence": null
+    },
+    {
+      "id": "decision.suppressed_cooldown_only_rom",
+      "kind": "deep",
+      "ok": true,
+      "first_divergence": null
+    },
+    {
+      "id": "decision.cooldown_fallback_to_lowering_fast",
+      "kind": "deep",
+      "ok": true,
+      "first_divergence": null
+    },
+    {
+      "id": "decision.after_cooldown_issued_rom",
+      "kind": "deep",
+      "ok": true,
+      "first_divergence": null
+    },
+    {
+      "id": "decision.frozen_suspected_merge",
+      "kind": "deep",
+      "ok": true,
+      "first_divergence": null
+    },
+    {
+      "id": "decision.pending_confirmation",
+      "kind": "deep",
+      "ok": true,
+      "first_divergence": null
+    },
+    {
+      "id": "decision.invalid_rep",
+      "kind": "deep",
+      "ok": true,
+      "first_divergence": null
+    },
+    {
+      "id": "decision.tempo_only_lowering_fast",
+      "kind": "deep",
+      "ok": true,
+      "first_divergence": null
+    },
+    {
+      "id": "decision.no_evidence_missing_amplitude",
+      "kind": "deep",
+      "ok": true,
+      "first_divergence": null
+    },
+    {
+      "id": "decision.message_id_first",
+      "kind": "deep",
+      "ok": true,
+      "first_divergence": null
+    },
+    {
+      "id": "decision.duplicate_message_id",
+      "kind": "deep",
+      "ok": true,
+      "first_divergence": null
+    },
+    {
+      "id": "decision.quality_below_threshold",
+      "kind": "deep",
+      "ok": true,
+      "first_divergence": null
+    },
+    {
+      "id": "decision.evidence_forward_copy_dedupe",
+      "kind": "deep",
+      "ok": true,
+      "first_divergence": null
+    },
+    {
+      "id": "ledger_flow",
+      "kind": "deep",
+      "ok": true,
+      "first_divergence": null
+    },
+    {
+      "id": "history_archive_survives_session_switch",
+      "kind": "deep",
+      "ok": true,
+      "first_divergence": null
+    },
+    {
+      "id": "history_read_is_deep_copy",
+      "kind": "deep",
+      "ok": true,
+      "first_divergence": null
+    },
+    {
+      "id": "read_history_old_session_after_switch",
+      "kind": "deep",
+      "ok": true,
+      "first_divergence": null
+    },
+    {
+      "id": "audio_first_issue_spoken",
+      "kind": "deep",
+      "ok": true,
+      "first_divergence": null
+    },
+    {
+      "id": "audio_duplicate_same_feedback_suppressed",
+      "kind": "deep",
+      "ok": true,
+      "first_divergence": null
+    },
+    {
+      "id": "audio_different_feedback_key_spoken",
+      "kind": "deep",
+      "ok": true,
+      "first_divergence": null
+    },
+    {
+      "id": "audio_non_issued_decision_not_spoken",
+      "kind": "deep",
+      "ok": true,
+      "first_divergence": null
+    },
+    {
+      "id": "audio_spoken_ids_unique",
+      "kind": "deep",
+      "ok": true,
+      "first_divergence": null
+    }
+  ],
+  "summary": {
+    "total_checks": 23,
+    "passed": 23,
+    "failed": 0,
+    "ok": true,
+    "first_divergence": null
+  },
+  "scope_note": "prompt suppression / history / audio dedupe only; no takeover is enabled by this parity run"
+}

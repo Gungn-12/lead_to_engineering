@@ -101,6 +101,25 @@ def _sha1(value: Any) -> str:
     return hashlib.sha1(_canonical(value).encode("utf-8")).hexdigest()
 
 
+def _bilateral_group_key(group_event_id: str) -> str:
+    """Canonical BilateralGroup.id used identically by precheck and rebuild."""
+
+    return f"bil-{sanitize_id_token(group_event_id)}"
+
+
+def _group_identity_aliases(group_event_id: str) -> frozenset[str]:
+    """All names under which one pairing group identity can be stored.
+
+    Synchronous groups are stored under ``bil-<sanitized token>`` and keep
+    their raw ``group_event_id``; alternating relations are stored under the
+    raw ``group_event_id``.  Prechecking these aliases catches raw equality,
+    sanitize collisions and a raw key equal to the other type's storage key.
+    """
+
+    token = sanitize_id_token(group_event_id)
+    return frozenset((group_event_id, token, f"bil-{token}"))
+
+
 def _content_key(event: RepetitionEvent) -> tuple[Any, ...]:
     """Fields that define a version's content (timestamps/revision excluded)."""
 
@@ -125,7 +144,6 @@ def _content_key(event: RepetitionEvent) -> tuple[Any, ...]:
         event.split_decision,
         event.flags,
         event.handoff,
-        event.ordinal,
     )
 
 
@@ -173,6 +191,9 @@ class RepetitionLedger:
         self._leaf_latest: dict[str, RepetitionEvent] = {}
         self._groups: dict[str, BilateralGroup] = {}
         self._alternating_relations: dict[str, AlternatingRelation] = {}
+        self._superseded_receipt_ids: set[str] = set()
+        self._superseded_groups: list[BilateralGroup] = []
+        self._superseded_alternating: list[AlternatingRelation] = []
         self._replacements: list[ReplacementRecord] = []
         self._replacement_ids: set[str] = set()
         self._notices: list[RecomputeNotice] = []
@@ -345,15 +366,408 @@ class RepetitionLedger:
         )
 
     def ingest_pairing_receipts(
-        self, receipts: Iterable[Mapping[str, Any]] | Mapping[str, Any] = ()
+        self,
+        receipts: Iterable[Mapping[str, Any]] | Mapping[str, Any] = (),
+        *,
+        replace_existing: bool = False,
     ) -> LedgerResult:
-        """Reserved sixth-batch entry: replay A15 bilateral receipts.
+        """A15 bilateral receipts: append/idempotent replay, or T4 full replan.
 
-        Equivalent to ``ingest_candidates(evidence=receipts)``: a receipt is a
-        contract ``evidence`` record of kind ``bilateral_relation_receipt``.
+        ``replace_existing=False`` (default) is the sixth-batch append path:
+        identical as ``ingest_candidates(evidence=receipts)``.  With
+        ``replace_existing=True`` the call is the atomic T4 pairing replan:
+        ``receipts`` is the complete current finalized receipt snapshot and
+        old active receipts not in it are superseded (see
+        ``replan_pairing_receipts``).
         """
 
+        if replace_existing:
+            return self.replan_pairing_receipts(receipts)
         return self.ingest_candidates(evidence=receipts)
+
+    def _invalid_snapshot_reason(
+        self, prepared: Sequence[tuple[NormalizedEvidence, str]]
+    ) -> str | None:
+        """Why an incoming full snapshot is stale/inconsistent (None = valid).
+
+        Paired receipts in a COMPLETE snapshot must reference the current
+        active countable leaves, matching sides and declared revisions.  A
+        snapshot built from an older leaf revision is stale and must not
+        retire the current valid pair.  Member-bearing unpaired receipts are
+        validated against the same current leaf identity, side and declared
+        revision; memberless withdrawal/empty-pair traces still pass.
+        """
+
+        active_leaves = {
+            event_id: event
+            for event_id, event in self._leaf_latest.items()
+            if event.status in ("confirmed", "provisional")
+        }
+        seen_members: set[str] = set()
+        unpaired_members: set[str] = set()
+        seen_receipt_ids: set[str] = set()
+        for normalized, _digest in prepared:
+            if normalized.evidence_id in seen_receipt_ids:
+                continue  # identical receipt repeated in the snapshot is benign
+            seen_receipt_ids.add(normalized.evidence_id)
+            payload = _receipt_payload(normalized)
+            member_ids_raw = payload.get("member_ids")
+            if not isinstance(member_ids_raw, (list, tuple)):
+                return "invalid_pairing_snapshot_member_ids"
+            member_ids = [str(item) for item in member_ids_raw]
+            declared = (
+                payload.get("pairing_status") or payload.get("status") or payload.get("result")
+            )
+            if declared in ("unpaired", "empty", "empty_pair"):
+                reason = self._invalid_unpaired_snapshot_reason(
+                    payload, member_ids, active_leaves
+                )
+                if reason is not None:
+                    return reason
+                unpaired_members.update(member_ids)
+                continue
+            if len(member_ids) < 2:
+                if declared == "paired":
+                    # A receipt declared paired but carrying one member is an
+                    # invalid full snapshot: reject it atomically, not as an
+                    # unpaired withdrawal.
+                    return "invalid_pairing_snapshot_paired_requires_two_members"
+                # Legacy unpaired receipt without pairing_status: if it names
+                # a member (including the single-member A15 shape), it must
+                # still pass the same current-leaf identity/side/revision
+                # validation instead of skipping as a withdrawal trace.
+                reason = self._invalid_unpaired_snapshot_reason(
+                    payload, member_ids, active_leaves
+                )
+                if reason is not None:
+                    return reason
+                unpaired_members.update(member_ids)
+                continue
+            if len(member_ids) != 2 or len(set(member_ids)) != 2:
+                return "invalid_pairing_snapshot_member_ids"
+            group_event_id = payload.get("group_event_id")
+            if not isinstance(group_event_id, str) or not group_event_id:
+                return "invalid_pairing_snapshot_missing_group_event_id"
+            role = payload.get("role", "bilateral_parent")
+            if role != "bilateral_parent":
+                return "invalid_pairing_snapshot_role"
+            roles = payload.get("member_roles")
+            if (
+                not isinstance(roles, Mapping)
+                or set(str(key) for key in roles) != set(member_ids)
+                or sorted(str(value) for value in roles.values()) != ["left", "right"]
+            ):
+                return "invalid_pairing_snapshot_member_roles"
+            for member_id in member_ids:
+                leaf = active_leaves.get(member_id)
+                if leaf is None:
+                    return "stale_pairing_snapshot_member_not_active_leaf"
+                if not leaf.countable:
+                    return "stale_pairing_snapshot_member_not_countable_leaf"
+                if leaf.side != str(roles[member_id]):
+                    return "stale_pairing_snapshot_member_side_mismatch"
+            for side_id_key, side_rev_key in (
+                ("left_id", "left_revision"),
+                ("right_id", "right_revision"),
+            ):
+                member_id = payload.get(side_id_key)
+                declared_rev = payload.get(side_rev_key)
+                if side_id_key not in payload and side_rev_key not in payload:
+                    continue  # legacy synthetic fixture: id-only validation retained
+                if not isinstance(member_id, str) or member_id not in active_leaves:
+                    return "invalid_pairing_snapshot_member_identity"
+                if isinstance(declared_rev, bool) or not isinstance(declared_rev, int):
+                    return "invalid_pairing_snapshot_member_revision_type"
+                if active_leaves[member_id].revision != declared_rev:
+                    return "stale_pairing_snapshot_member_revision_mismatch"
+            if seen_members & set(member_ids):
+                return "invalid_pairing_snapshot_member_reused"
+            seen_members.update(member_ids)
+        if seen_members & unpaired_members:
+            # One member cannot simultaneously be paired/grouped and
+            # independently unpaired in the same complete snapshot.  The check
+            # is after collection, so traversal/evidence-id order is irrelevant.
+            return "invalid_pairing_snapshot_member_paired_unpaired_conflict"
+        return None
+
+    def _invalid_unpaired_snapshot_reason(
+        self,
+        payload: Mapping[str, Any],
+        member_ids: Sequence[str],
+        active_leaves: Mapping[str, RepetitionEvent],
+    ) -> str | None:
+        """Validate a member-bearing unpaired receipt against current leaves.
+
+        A full replacement snapshot must not let a stale unpaired receipt
+        (for example an old snapshot that remembers L1's rev1) withdraw a
+        currently valid group.  Empty/memberless withdrawal traces stay legal;
+        a receipt with a member must match the active leaf identity, its
+        declared side/roles and its integer revision.  Missing or non-contract
+        types are rejected, never coerced (bool is not an int revision).
+        """
+
+        if not member_ids:
+            # A truly memberless withdrawal/empty trace is legal only when no
+            # OTHER member-declaration field still points to a member.  An empty
+            # member_ids list must not erase a still-present member_roles entry,
+            # side or side_revision (source_ids is provenance, not a claim).
+            roles = payload.get("member_roles")
+            if roles is not None and not isinstance(roles, Mapping):
+                return "invalid_pairing_snapshot_unpaired_member_roles_type"
+            if roles:
+                return "invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+            for declaration_key in (
+                "side",
+                "side_revision",
+                "left_id",
+                "left_revision",
+                "right_id",
+                "right_revision",
+            ):
+                if payload.get(declaration_key) is not None:
+                    return "invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+            return None
+        if len(member_ids) != 1:
+            return "invalid_pairing_snapshot_unpaired_declaration_conflict"
+        member_id = member_ids[0]
+        leaf = active_leaves.get(member_id)
+        if leaf is None:
+            return "invalid_pairing_snapshot_unpaired_member_not_active_leaf"
+        if not leaf.countable:
+            return "invalid_pairing_snapshot_unpaired_member_not_countable_leaf"
+        if "side" not in payload:
+            return "invalid_pairing_snapshot_unpaired_missing_side"
+        side = payload.get("side")
+        if not isinstance(side, str):
+            return "invalid_pairing_snapshot_unpaired_side_type"
+        if side != leaf.side:
+            return "invalid_pairing_snapshot_unpaired_member_side_mismatch"
+        roles = payload.get("member_roles")
+        if not isinstance(roles, Mapping):
+            return "invalid_pairing_snapshot_unpaired_missing_member_roles"
+        if set(str(key) for key in roles) != {member_id}:
+            return "invalid_pairing_snapshot_unpaired_member_roles_mismatch"
+        role = roles.get(member_id)
+        if not isinstance(role, str) or role != side:
+            return "invalid_pairing_snapshot_unpaired_member_roles_mismatch"
+        if "side_revision" not in payload:
+            return "invalid_pairing_snapshot_unpaired_missing_side_revision"
+        side_revision = payload.get("side_revision")
+        if isinstance(side_revision, bool) or not isinstance(side_revision, int):
+            return "invalid_pairing_snapshot_unpaired_side_revision_type"
+        if side_revision != leaf.revision:
+            return "stale_pairing_snapshot_unpaired_member_revision_mismatch"
+        return None
+
+    def _snapshot_group_conflict_reason(
+        self, prepared: Sequence[tuple[NormalizedEvidence, str]]
+    ) -> str | None:
+        """Precheck one snapshot's cross-mode group identity before any write.
+
+        Runs after ``_invalid_snapshot_reason`` and before any evidence/state
+        mutation.  Group identity is unified across synchronous bilateral
+        groups and alternating relations: raw ``group_event_id`` equality,
+        ``sanitize_id_token`` collisions and the actual storage aliases
+        (``bil-<sanitized token>`` vs raw alternating key) all count as the
+        same group identity.  A cross-mode identity reuse is always a
+        conflict (no "first by evidence_id wins").  Same-mode exact duplicates
+        keep their previous idempotent-duplicate semantics.
+        """
+
+        unique: dict[str, NormalizedEvidence] = {}
+        for normalized, _digest in prepared:
+            unique.setdefault(normalized.evidence_id, normalized)
+        accepted: list[dict[str, Any]] = []
+        used_aliases: set[str] = set()
+        members_seen: set[str] = set()
+        for evidence_id in sorted(unique):
+            payload = _receipt_payload(unique[evidence_id])
+            member_ids = [str(item) for item in payload["member_ids"]]
+            declared = (
+                payload.get("pairing_status") or payload.get("status") or payload.get("result")
+            )
+            if len(member_ids) < 2 or declared in ("unpaired", "empty", "empty_pair"):
+                continue
+            roles = {str(key): str(value) for key, value in payload["member_roles"].items()}
+            ordered_members = tuple(
+                sorted(member_ids, key=lambda member_id: (roles[member_id] != "left", member_id))
+            )
+            ordered_roles = tuple((member_id, roles[member_id]) for member_id in ordered_members)
+            pairing_version = payload.get("pairing_version")
+            if not isinstance(pairing_version, str):
+                pairing_version = None
+            mode_raw = payload.get("mode")
+            mode = mode_raw.lower() if isinstance(mode_raw, str) and mode_raw else "synchronous"
+            suggestion = payload.get("summary_suggestion")
+            keep_side_counts = isinstance(suggestion, str) and "keep_side_counts" in suggestion
+            group_event_id = payload["group_event_id"]
+            mode_class = "alternating" if (mode == "alternating" or keep_side_counts) else "synchronous"
+            if mode_class == "alternating":
+                identity = group_event_id
+                signature: tuple[Any, ...] = (
+                    "alternating",
+                    ordered_members,
+                    ordered_roles,
+                    pairing_version,
+                )
+            else:
+                identity = _bilateral_group_key(group_event_id)
+                signature = ("synchronous", ordered_members, ordered_roles)
+
+            same_identity = [
+                record
+                for record in accepted
+                if record["mode"] == mode_class and record["identity"] == identity
+            ]
+            if same_identity:
+                if same_identity[0]["signature"] == signature:
+                    continue  # idempotent same-mode duplicate
+                return "group_event_id_conflict"
+
+            aliases = _group_identity_aliases(group_event_id)
+            if used_aliases.intersection(aliases):
+                # Raw equality, sanitize collision or storage-key alias across
+                # sync/alternate (or any other different rebuilt identity).
+                return "group_event_id_conflict"
+            if mode_class == "synchronous":
+                if any(member_id in members_seen for member_id in member_ids):
+                    return "member_already_grouped"
+                members_seen.update(member_ids)
+            accepted.append({"mode": mode_class, "identity": identity, "signature": signature})
+            used_aliases.update(aliases)
+        return None
+
+    def replan_pairing_receipts(
+        self, receipts: Iterable[Mapping[str, Any]] | Mapping[str, Any] = ()
+    ) -> LedgerResult:
+        """T4: atomically replace the current A15 pairing receipt snapshot.
+
+        A15's ``CoordinationLedger.snapshot().finalized_receipts`` is the
+        complete current receipt set after a revision.  Passing that snapshot
+        here (after the revised member leaf itself has been delivered through
+        ``ingest_candidates``) does all-or-nothing:
+
+        * validates every incoming receipt (and evidence-id conflicts) before
+          touching state;
+        * retires all previously-active pairing receipts not in the snapshot
+          (the old evidence records stay in the store for audit);
+        * rebuilds groups/alternating relations from the new active set;
+        * appends superseded ``BilateralGroup`` versions to history;
+        * emits one ``RecomputeNotice(reason="pairing_replan")`` whose
+          ``earliest_affected_ms`` and ``affected_ids`` cover old and new
+          relation members (when the relation set actually changed).
+
+        Passing the same snapshot repeatedly is idempotent (no new group, no
+        new notice).  An empty snapshot clears active pairing without touching
+        leaf counts (all leaves then count independently).
+        """
+
+        items = _as_items(receipts)
+
+        # ---- phase 1: validate everything BEFORE any mutation (atomic) ----
+        prepared: list[tuple[NormalizedEvidence, str]] = []
+        local_digests: dict[str, str] = {}
+        for raw in items:
+            if not isinstance(raw, Mapping):
+                raise CandidateInputError("pairing receipt must be a mapping")
+            raw_session = raw.get("session_id")
+            if raw_session is None and isinstance(raw.get("evidence"), Mapping):
+                raw_session = raw["evidence"].get("session_id")
+            self._check_session(raw_session, "evidence")
+            normalized = normalize_evidence(raw)
+            if normalized.kind != "bilateral_relation_receipt":
+                raise CandidateInputError(
+                    "replan_pairing_receipts accepts only bilateral_relation_receipt evidence"
+                )
+            digest = _sha1(raw)
+            previous_digest = local_digests.get(normalized.evidence_id)
+            if previous_digest is not None and previous_digest != digest:
+                raise EvidenceConflictError(
+                    f"evidence id {normalized.evidence_id!r} appears twice with different content"
+                )
+            local_digests[normalized.evidence_id] = digest
+            existing = self._evidence.get(normalized.evidence_id)
+            if existing is not None and existing.digest != digest:
+                raise EvidenceConflictError(
+                    f"evidence id {normalized.evidence_id!r} was replayed with different content"
+                )
+            prepared.append((normalized, digest))
+
+        # ---- phase 1b: stale/invalid full-snapshot guard -------------------
+        # The snapshot is authoritative only if it was built from the *current*
+        # leaves.  Reject an old snapshot ATOMICALLY (no store mutation, no
+        # retiring current pairs, no history/notice) instead of letting it
+        # withdraw a newer valid pairing.
+        incoming_versions = {
+            pairing_version
+            for normalized, _digest in prepared
+            for pairing_version in [_receipt_payload(normalized).get("pairing_version")]
+            if isinstance(pairing_version, str) and pairing_version
+        }
+        known_versions: set[str] = set()
+        for stored_evidence in self._evidence.values():
+            if stored_evidence.evidence.kind != "bilateral_relation_receipt":
+                continue
+            pairing_version = _receipt_payload(stored_evidence.evidence).get("pairing_version")
+            if isinstance(pairing_version, str) and pairing_version:
+                known_versions.add(pairing_version)
+        current_versions = {
+            group.pairing_version
+            for group in self._groups.values()
+            if isinstance(group.pairing_version, str) and group.pairing_version
+        } | {
+            relation.pairing_version
+            for relation in self._alternating_relations.values()
+            if isinstance(relation.pairing_version, str) and relation.pairing_version
+        }
+        stale_reason: str | None = None
+        if current_versions and (incoming_versions & known_versions) - current_versions:
+            stale_reason = "stale_pairing_snapshot_version"
+        if stale_reason is None:
+            stale_reason = self._invalid_snapshot_reason(prepared)
+        if stale_reason is None:
+            stale_reason = self._snapshot_group_conflict_reason(prepared)
+        if stale_reason is not None:
+            rejected_change = _Change(
+                changed=False,
+                notes=(f"stale_pairing_snapshot_rejected:{stale_reason}",),
+            )
+            return self._result("replan_pairing_receipts", rejected_change)
+
+        # ---- phase 2: no validation remains; mutate then rebuild once ------
+        accepted: list[str] = []
+        duplicates: list[str] = []
+        new_ids: set[str] = set()
+        for normalized, digest in prepared:
+            new_ids.add(normalized.evidence_id)
+            if normalized.evidence_id in self._evidence:
+                duplicates.append(normalized.evidence_id)
+                continue
+            self._evidence[normalized.evidence_id] = _StoredEvidence(normalized, digest)
+            accepted.append(normalized.evidence_id)
+            self._clock_ms = max(
+                self._clock_ms, normalized.available_at_ms, normalized.event_time_ms
+            )
+
+        active_receipt_ids = {
+            evidence_id
+            for evidence_id, stored in self._evidence.items()
+            if stored.evidence.kind == "bilateral_relation_receipt"
+            and evidence_id not in self._superseded_receipt_ids
+        }
+        self._superseded_receipt_ids |= active_receipt_ids - new_ids
+        self._superseded_receipt_ids -= new_ids
+
+        # _rebuild performs one atomic re-derivation, records superseded
+        # relation history and emits a RecomputeNotice covering old+new members.
+        change = self._rebuild("pairing_replan")
+
+        return self._result(
+            "replan_pairing_receipts",
+            change,
+            accepted_evidence_ids=tuple(accepted),
+            duplicate_evidence_ids=tuple(duplicates),
+        )
 
     def ingest_visual_candidates(
         self, candidates: Iterable[Mapping[str, Any]] | Mapping[str, Any] = (),
@@ -442,6 +856,11 @@ class RepetitionLedger:
             (event for event in self._leaf_latest.values() if event.status in ("confirmed", "provisional")),
             key=lambda event: (event.start_ms, event.id),
         )
+        # Ordinal is a view-order attribute, not event content: an unrelated
+        # boundary change may reorder the set.  Rewriting ordinal here avoids
+        # bumping unlrelated leaves' revisions (which would invalidate A15
+        # member_revision references in receipts during a T4 re-pair).
+        leaves = [replace(event, ordinal=index + 1) for index, event in enumerate(leaves)]
         refused = sorted(
             (event for event in self._leaf_latest.values() if event.status == "retracted"),
             key=lambda event: (event.start_ms, event.id),
@@ -466,6 +885,8 @@ class RepetitionLedger:
                 )
             ),
             receipt_results=tuple(self._receipt_results.values()),
+            superseded_bilateral_groups=tuple(self._superseded_groups),
+            superseded_pairing_receipt_ids=tuple(sorted(self._superseded_receipt_ids)),
         )
 
     def counts(self) -> CountSummary:
@@ -613,6 +1034,7 @@ class RepetitionLedger:
             handoffs=view.handoffs,
             alternating_relations=view.alternating_relations,
             new_alternating_ids=change.new_alternating_ids,
+            superseded_group_ids=change.superseded_group_ids,
         )
 
     # ------------------------------------------------------------------ plans
@@ -1261,7 +1683,70 @@ class RepetitionLedger:
             )
 
         # -------------------------------------------------------------- groups
+        previous_groups = dict(self._groups)
+        previous_alternating = dict(self._alternating_relations)
+        previous_relation_members = {
+            member for group in previous_groups.values() for member in group.member_ids
+        } | {
+            member
+            for relation in previous_alternating.values()
+            for member in relation.member_ids
+        }
         new_group_ids, new_alternating_ids = self._rebuild_groups()
+
+        # ---------------------------------------------------- relation history
+        def _group_key(group: BilateralGroup) -> tuple[Any, ...]:
+            return (
+                group.member_ids,
+                group.member_roles,
+                group.pairing_version,
+                group.evidence_ids,
+                group.start_ms,
+                group.end_ms,
+                group.status,
+                group.counts_as_single_event,
+            )
+
+        def _alternating_key(relation: AlternatingRelation) -> tuple[Any, ...]:
+            return (
+                relation.member_ids,
+                relation.member_roles,
+                relation.pairing_version,
+                relation.evidence_ids,
+                relation.start_ms,
+                relation.end_ms,
+                relation.mode,
+            )
+
+        relation_changed = (
+            {gid: _group_key(g) for gid, g in previous_groups.items()}
+            != {gid: _group_key(g) for gid, g in self._groups.items()}
+            or {aid: _alternating_key(a) for aid, a in previous_alternating.items()}
+            != {aid: _alternating_key(a) for aid, a in self._alternating_relations.items()}
+        )
+        superseded_group_ids: list[str] = []
+        if relation_changed:
+            for group_id, old_group in previous_groups.items():
+                current = self._groups.get(group_id)
+                if current is None or _group_key(current) != _group_key(old_group):
+                    self._superseded_groups.append(
+                        replace(old_group, revision=old_group.revision + 1, status="superseded")
+                    )
+                    superseded_group_ids.append(group_id)
+            for relation_id, old_relation in previous_alternating.items():
+                current_alt = self._alternating_relations.get(relation_id)
+                if current_alt is None or _alternating_key(current_alt) != _alternating_key(old_relation):
+                    self._superseded_alternating.append(old_relation)
+            new_relation_members = {
+                member for group in self._groups.values() for member in group.member_ids
+            } | {
+                member
+                for relation in self._alternating_relations.values()
+                for member in relation.member_ids
+            }
+            changed_ids.update(
+                (previous_relation_members | new_relation_members) & set(self._versions)
+            )
 
         # ------------------------------------------------------------- notices
         new_notices: list[RecomputeNotice] = []
@@ -1269,13 +1754,19 @@ class RepetitionLedger:
             new_notices = self._emit_notice(previous_active, previous_leaf_ids, reason, changed_ids)
         return _Change(
             changed=bool(
-                new_events or new_replacements or new_notices or new_group_ids or new_alternating_ids
+                new_events
+                or new_replacements
+                or new_notices
+                or new_group_ids
+                or new_alternating_ids
+                or superseded_group_ids
             ),
             new_events=tuple(new_events),
             new_replacements=tuple(new_replacements),
             new_notices=tuple(new_notices),
             new_group_ids=tuple(new_group_ids),
             new_alternating_ids=tuple(new_alternating_ids),
+            superseded_group_ids=tuple(superseded_group_ids),
         )
 
     def _rebuild_indexes(self) -> None:
@@ -1388,7 +1879,12 @@ class RepetitionLedger:
             if event.status in ("confirmed", "provisional")
         }
         receipts = sorted(
-            (stored.evidence for stored in self._evidence.values() if stored.evidence.kind == "bilateral_relation_receipt"),
+            (
+                stored.evidence
+                for stored in self._evidence.values()
+                if stored.evidence.kind == "bilateral_relation_receipt"
+                and stored.evidence.evidence_id not in self._superseded_receipt_ids
+            ),
             key=lambda item: item.evidence_id,
         )
         groups: dict[str, BilateralGroup] = {}
@@ -1480,6 +1976,41 @@ class RepetitionLedger:
                     "member_ids": member_ids,
                 }
                 continue
+            # A15 paired receipts carry the member revisions they paired
+            # (left_revision/right_revision beside left_id/right_id).  A stale
+            # receipt must not keep a group alive after the member leaf was
+            # revised (T4).  Receipts without those fields (legacy synthetic
+            # fixtures) keep the old id-only validation.
+            revision_mismatch: list[dict[str, Any]] = []
+            for side_id_key, side_rev_key in (
+                ("left_id", "left_revision"),
+                ("right_id", "right_revision"),
+            ):
+                member_id = payload.get(side_id_key)
+                declared_rev = payload.get(side_rev_key)
+                if (
+                    isinstance(member_id, str)
+                    and member_id in active_leaves
+                    and isinstance(declared_rev, int)
+                    and not isinstance(declared_rev, bool)
+                    and active_leaves[member_id].revision != declared_rev
+                ):
+                    revision_mismatch.append(
+                        {
+                            "member_id": member_id,
+                            "receipt_revision": declared_rev,
+                            "leaf_revision": active_leaves[member_id].revision,
+                        }
+                    )
+            if revision_mismatch:
+                results[result_id] = {
+                    "receipt_id": evidence.evidence_id,
+                    "status": "rejected",
+                    "reason": "member_revision_mismatch",
+                    "member_ids": member_ids,
+                    "revision_mismatch": revision_mismatch,
+                }
+                continue
             side_mismatch = [
                 member_id
                 for member_id in member_ids
@@ -1545,7 +2076,7 @@ class RepetitionLedger:
                 }
                 continue
 
-            group_id = f"bil-{sanitize_id_token(group_event_id)}"
+            group_id = _bilateral_group_key(group_event_id)
             existing = groups.get(group_id)
             if existing is not None:
                 same = (
@@ -1644,6 +2175,7 @@ class _Change:
     new_group_ids: tuple[str, ...] = ()
     notes: tuple[str, ...] = ()
     new_alternating_ids: tuple[str, ...] = ()
+    superseded_group_ids: tuple[str, ...] = ()
 
 
 # --------------------------------------------------------------------------
@@ -1746,10 +2278,22 @@ def ingest_visual_candidates(
 
 def ingest_pairing_receipts(
     receipts: Iterable[Mapping[str, Any]] | Mapping[str, Any] = (),
+    *,
+    replace_existing: bool = False,
 ) -> LedgerResult:
-    """Sixth-batch reserved module-level entry for A15 pairing receipts."""
+    """Sixth-batch module-level entry for A15 pairing receipts."""
 
-    return get_default_ledger().ingest_pairing_receipts(receipts)
+    return get_default_ledger().ingest_pairing_receipts(
+        receipts, replace_existing=replace_existing
+    )
+
+
+def replan_pairing_receipts(
+    receipts: Iterable[Mapping[str, Any]] | Mapping[str, Any] = (),
+) -> LedgerResult:
+    """Batch-7 module-level T4 entry: atomic pairing snapshot replace."""
+
+    return get_default_ledger().replan_pairing_receipts(receipts)
 
 
 __all__ = [
@@ -1761,4 +2305,5 @@ __all__ = [
     "active_reps",
     "ingest_visual_candidates",
     "ingest_pairing_receipts",
+    "replan_pairing_receipts",
 ]

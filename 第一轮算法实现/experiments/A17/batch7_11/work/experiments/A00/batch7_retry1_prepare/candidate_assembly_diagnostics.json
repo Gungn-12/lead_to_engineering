@@ -1,0 +1,722 @@
+{
+  "a19_included": false,
+  "candidate_id": "a00-no-scale-candidate-b7-retry1",
+  "candidate_only": true,
+  "candidate_version": "0.1.0-candidate",
+  "config_path": "configs/runtime/no_scale_candidate.v1.json",
+  "degradation_path_count": 8,
+  "dispatch_enabled": false,
+  "empty_config_preserved": true,
+  "final_freeze": false,
+  "handoff_count": 25,
+  "missing_by_owner": {
+    "A00": [
+      "A00.revision_replay"
+    ],
+    "A02": [
+      "A02.input"
+    ],
+    "A04": [
+      "A04.calibration"
+    ],
+    "A05": [
+      "A05.quality"
+    ],
+    "A06": [
+      "A06.orientation"
+    ],
+    "A07": [
+      "A07.emg_features"
+    ],
+    "A08": [
+      "A08.detection"
+    ],
+    "A09": [
+      "A09.repetitions"
+    ],
+    "A10": [
+      "A10.classification"
+    ],
+    "A11": [
+      "A11.phase"
+    ],
+    "A12": [
+      "A12.alignment"
+    ],
+    "A13": [
+      "A13.vision"
+    ],
+    "A14": [
+      "A14.performance"
+    ],
+    "A15": [
+      "A15.coordination"
+    ],
+    "A16": [
+      "A16.coaching"
+    ],
+    "A17": [
+      "A17.edge_shadow"
+    ]
+  },
+  "node_count": 16,
+  "nodes": [
+    {
+      "bindings": [
+        "smartmuscle.acquisition.load_session",
+        "smartmuscle.acquisition.decode_block"
+      ],
+      "degradation": [
+        "缺少连续采样网格则覆盖未知/切段，不把末样本或到达时刻当覆盖右界"
+      ],
+      "evidence_source": [
+        "A02-B2-R1",
+        "A00-B7-I1"
+      ],
+      "inputs": [
+        "session_source",
+        "smb1_line"
+      ],
+      "missing": [
+        "A00 runtime handler 将 LoadedSession/block 结果转成已冻结 envelope",
+        "真实原始来源和到达时刻由 A02/A00 确认"
+      ],
+      "node_id": "A02.input",
+      "outputs": [
+        "native_streams",
+        "coverage",
+        "gaps",
+        "clock_segments"
+      ],
+      "owner": "A02",
+      "source_paths": [
+        "smartmuscle/acquisition/__init__.py"
+      ],
+      "stage": "input",
+      "status": "declared_no_adapter",
+      "time_scales": [
+        "offline",
+        "T1"
+      ]
+    },
+    {
+      "bindings": [
+        "smartmuscle.calibration.calibrate",
+        "smartmuscle.calibration.rest_from_streams",
+        "smartmuscle.calibration.analyze_flex"
+      ],
+      "degradation": [
+        "无有效标定：FLEX gate 关闭，受限 FLEX 路径不可用；不填零、不冒充已标定"
+      ],
+      "evidence_source": [
+        "A04-B3-R1",
+        "A00-B7-I1"
+      ],
+      "inputs": [
+        "rest_streams",
+        "three_trials",
+        "binding"
+      ],
+      "missing": [
+        "A00 将 Calibration/FlexEvidence 接到对应事件/信号的 adapter",
+        "真实重戴/安装参考未到位"
+      ],
+      "node_id": "A04.calibration",
+      "outputs": [
+        "calibration",
+        "flex_gate",
+        "flex_evidence"
+      ],
+      "owner": "A04",
+      "source_paths": [
+        "smartmuscle/calibration/__init__.py"
+      ],
+      "stage": "calibration",
+      "status": "declared_no_adapter",
+      "time_scales": [
+        "offline",
+        "T1"
+      ]
+    },
+    {
+      "bindings": [
+        "smartmuscle.emg_quality.screen_stream",
+        "smartmuscle.emg_quality.assess_rep"
+      ],
+      "degradation": [
+        "质量不可用→标记缺测；只暂停相关肌电解释，不回写检测/计数/独立速度指标"
+      ],
+      "evidence_source": [
+        "A05-B4-R1",
+        "A00-B7-I1"
+      ],
+      "inputs": [
+        "raw_emg",
+        "rep_window",
+        "quality_model"
+      ],
+      "missing": [
+        "A00 的 EmgChunk/RepWindow 适配器及各模型选择",
+        "真实质量证据/阈值标定"
+      ],
+      "node_id": "A05.quality",
+      "outputs": [
+        "quality",
+        "affected_metrics"
+      ],
+      "owner": "A05",
+      "source_paths": [
+        "smartmuscle/emg_quality/__init__.py"
+      ],
+      "stage": "emg_quality",
+      "status": "declared_no_adapter",
+      "time_scales": [
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "bindings": [
+        "smartmuscle.orientation.update_imu",
+        "smartmuscle.orientation.describe_orientation",
+        "smartmuscle.orientation.review_class"
+      ],
+      "degradation": [
+        "VQF unavailable：只输出 gravity_reference 可用范围，不报四元数/动态姿态或完整旋转轨迹"
+      ],
+      "evidence_source": [
+        "A06-B5-R1",
+        "A00-B7-I1"
+      ],
+      "inputs": [
+        "imu_sample",
+        "calibration"
+      ],
+      "missing": [
+        "官方 vqf 未安装；仅 gravity_reference 可用",
+        "真实安装参考/A04 标定对象接入"
+      ],
+      "node_id": "A06.orientation",
+      "outputs": [
+        "orientation",
+        "orientation_features"
+      ],
+      "owner": "A06",
+      "source_paths": [
+        "smartmuscle/orientation/__init__.py"
+      ],
+      "stage": "orientation",
+      "status": "declared_no_adapter",
+      "time_scales": [
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "bindings": [
+        "smartmuscle.emg_features.process_emg",
+        "smartmuscle.emg_features.phase_features",
+        "smartmuscle.emg_features.whole_session_features"
+      ],
+      "degradation": [
+        "phase 不可用或窗不足→对应指标 unavailable/window_too_short；不把整次特征当阶段特征"
+      ],
+      "evidence_source": [
+        "A07-B5-R1",
+        "A00-B7-I1"
+      ],
+      "inputs": [
+        "emg_raw",
+        "phase",
+        "quality"
+      ],
+      "missing": [
+        "A00 阶段/质量对象到 phase_features 的真实调用",
+        "真实阶段 EMG 与阈值标定"
+      ],
+      "node_id": "A07.emg_features",
+      "outputs": [
+        "emg_features",
+        "emg_envelope",
+        "emg_trend"
+      ],
+      "owner": "A07",
+      "source_paths": [
+        "smartmuscle/emg_features/__init__.py"
+      ],
+      "stage": "emg_features",
+      "status": "declared_no_adapter",
+      "time_scales": [
+        "T1",
+        "T2",
+        "T4"
+      ]
+    },
+    {
+      "bindings": [
+        "smartmuscle.detection.push_samples",
+        "smartmuscle.detection.flush"
+      ],
+      "degradation": [
+        "无标定选可用非 FLEX 模型；缺模态不以零填充；缺口/回退必须切段，不能跨缺口继续水位"
+      ],
+      "evidence_source": [
+        "A08-B3-R1",
+        "A00-B7-I1",
+        "batch7 Codex S3/S4 references"
+      ],
+      "inputs": [
+        "bin_streams",
+        "detector_model",
+        "calibration_gate"
+      ],
+      "missing": [
+        "A00 消费 A08 state/candidate 的流式 adapter",
+        "校准路由/极性与缺口语义按 S3/S4 返修确认"
+      ],
+      "node_id": "A08.detection",
+      "outputs": [
+        "detector_candidates"
+      ],
+      "owner": "A08",
+      "source_paths": [
+        "smartmuscle/detection/__init__.py"
+      ],
+      "stage": "detection",
+      "status": "declared_no_adapter",
+      "time_scales": [
+        "T1"
+      ]
+    },
+    {
+      "bindings": [
+        "smartmuscle.vision.extract_trajectory",
+        "smartmuscle.vision.visual_candidates",
+        "smartmuscle.vision.assess_rom"
+      ],
+      "degradation": [
+        "无帧/无关键点→unavailable；不生成假候选；不可见 ROM 不计达标/不反馈"
+      ],
+      "evidence_source": [
+        "A13-B5-R1",
+        "A00-B7-I1"
+      ],
+      "inputs": [
+        "video_frames",
+        "view",
+        "side",
+        "target"
+      ],
+      "missing": [
+        "真实相机/关键点/目标",
+        "A00 将 Trajectory/VisualCandidate 送入 A09 的 adapter"
+      ],
+      "node_id": "A13.vision",
+      "outputs": [
+        "trajectory",
+        "visual_candidates",
+        "rom_result"
+      ],
+      "owner": "A13",
+      "source_paths": [
+        "smartmuscle/vision/__init__.py"
+      ],
+      "stage": "vision",
+      "status": "declared_no_adapter",
+      "time_scales": [
+        "offline",
+        "T2"
+      ]
+    },
+    {
+      "bindings": [
+        "smartmuscle.repetitions.RepetitionLedger.ingest_candidates",
+        "smartmuscle.repetitions.RepetitionLedger.resolve_pending",
+        "smartmuscle.repetitions.RepetitionLedger.active_reps"
+      ],
+      "degradation": [
+        "缺候选→pending，不补计数；重复/乱序不做重复计次；P4 未确认前不宣称 T4 改配闭环完成"
+      ],
+      "evidence_source": [
+        "A09-B6-R1",
+        "A00-B7-I1",
+        "batch7 Codex P4/GAP-01/GAP-02"
+      ],
+      "inputs": [
+        "main_candidates",
+        "flex_candidates",
+        "visual_candidates",
+        "evidence"
+      ],
+      "missing": [
+        "P4/GAP-01：receipt 改配/撤回的原子撤回替换或已验证等价重建尚未通过统一确认",
+        "GAP-02：A09 leaf 缺 body_site/calibration_id/calibration_version/reference_id/clock_group_id 上下文包装"
+      ],
+      "node_id": "A09.repetitions",
+      "outputs": [
+        "events",
+        "revision_notice",
+        "active_reps"
+      ],
+      "owner": "A09",
+      "source_paths": [
+        "smartmuscle/repetitions/__init__.py"
+      ],
+      "stage": "events_revisions",
+      "status": "pending_repair_confirmation",
+      "time_scales": [
+        "T3",
+        "T4"
+      ]
+    },
+    {
+      "bindings": [
+        "smartmuscle.classification.classify_rep",
+        "smartmuscle.classification.classify_for_a11"
+      ],
+      "degradation": [
+        "无可用类别/模型→unavailable；不得把历史真值或计划类别注入预测"
+      ],
+      "evidence_source": [
+        "A10-B5-R1",
+        "A00-B7-I1"
+      ],
+      "inputs": [
+        "event",
+        "native_signals",
+        "availability",
+        "classification_model"
+      ],
+      "missing": [
+        "A00 event/signals 适配到 classify_rep",
+        "真实部署路径（A10 full 仅离线 Python 候选；无 IMU 备用无 A17 bundle）"
+      ],
+      "node_id": "A10.classification",
+      "outputs": [
+        "predicted_class",
+        "class_probabilities"
+      ],
+      "owner": "A10",
+      "source_paths": [
+        "smartmuscle/classification/__init__.py"
+      ],
+      "stage": "classification",
+      "status": "declared_no_adapter",
+      "time_scales": [
+        "T2"
+      ]
+    },
+    {
+      "bindings": [
+        "smartmuscle.phase.turn_candidates",
+        "smartmuscle.phase.resolve_phases"
+      ],
+      "degradation": [
+        "轴退化且无视觉→axis_degenerate，不强制分相；有视觉只在完整 Trajectory/break metadata 下用"
+      ],
+      "evidence_source": [
+        "A11-B5-R1",
+        "A00-B7-I1",
+        "batch7 Codex P6"
+      ],
+      "inputs": [
+        "event",
+        "predicted_class",
+        "native_signals",
+        "optional_vision_trajectory"
+      ],
+      "missing": [
+        "A11 P6 修订/隔离测试与 A09 实际事件路由报告待统一确认",
+        "A00 的 TurnCandidates/PhaseResolution 对象交接",
+        "完整四阶段无独立标签"
+      ],
+      "node_id": "A11.phase",
+      "outputs": [
+        "phases"
+      ],
+      "owner": "A11",
+      "source_paths": [
+        "smartmuscle/phase/__init__.py"
+      ],
+      "stage": "phase",
+      "status": "pending_repair_confirmation",
+      "time_scales": [
+        "T2",
+        "T4"
+      ]
+    },
+    {
+      "bindings": [
+        "smartmuscle.alignment.estimate_onsets",
+        "smartmuscle.alignment.fit_progress",
+        "smartmuscle.alignment.project_features"
+      ],
+      "degradation": [
+        "窗不足/不单调→unavailable；仅副本加 progress，不改原时间、值或 MDF"
+      ],
+      "evidence_source": [
+        "A12-B5-R1",
+        "A00-B7-I1"
+      ],
+      "inputs": [
+        "native_streams",
+        "valid_repetitions",
+        "emg_features"
+      ],
+      "missing": [
+        "A00 的 onset/progress 对象衔接",
+        "真实变速/独立时移与阈值标定"
+      ],
+      "node_id": "A12.alignment",
+      "outputs": [
+        "onsets",
+        "progress_mapping"
+      ],
+      "owner": "A12",
+      "source_paths": [
+        "smartmuscle/alignment/__init__.py"
+      ],
+      "stage": "alignment",
+      "status": "declared_no_adapter",
+      "time_scales": [
+        "T2",
+        "T4"
+      ]
+    },
+    {
+      "bindings": [
+        "smartmuscle.performance.assess_tempo",
+        "smartmuscle.performance.estimate_velocity_loss",
+        "smartmuscle.performance.review_moment"
+      ],
+      "degradation": [
+        "无参考→unavailable/pending；仅有角度不报 m/s；未标定只报相对位置，不报 N·m"
+      ],
+      "evidence_source": [
+        "A14-B6-R1",
+        "A00-B7-I1"
+      ],
+      "inputs": [
+        "event",
+        "goal",
+        "reference_snapshot",
+        "phases",
+        "trajectory"
+      ],
+      "missing": [
+        "A16 as-of ReferenceSnapshot 到 A14 的适配",
+        "真实编码器/负重/尺度/质量"
+      ],
+      "node_id": "A14.performance",
+      "outputs": [
+        "tempo_result",
+        "velocity_loss",
+        "moment_result"
+      ],
+      "owner": "A14",
+      "source_paths": [
+        "smartmuscle/performance/__init__.py"
+      ],
+      "stage": "performance",
+      "status": "declared_no_adapter",
+      "time_scales": [
+        "T2",
+        "T4"
+      ]
+    },
+    {
+      "bindings": [
+        "smartmuscle.coordination.shoulder_arm_metrics",
+        "smartmuscle.coordination.pair_bilateral",
+        "smartmuscle.coordination.decompose_delays"
+      ],
+      "degradation": [
+        "单侧/缺上下文→partial/unpaired 留痕，不猜对侧；alternating 保持分侧，不折为汇总事件"
+      ],
+      "evidence_source": [
+        "A15-B6-R1",
+        "A00-B7-I1",
+        "batch7 Codex P4"
+      ],
+      "inputs": [
+        "left_events",
+        "right_events",
+        "calibration_context"
+      ],
+      "missing": [
+        "真实左/右标定、测点、参考、clock 上下文包装（GAP-02）",
+        "与 A09 的 P4 修订/重建协议统一确认"
+      ],
+      "node_id": "A15.coordination",
+      "outputs": [
+        "pairing_receipt",
+        "delay_decomposition"
+      ],
+      "owner": "A15",
+      "source_paths": [
+        "smartmuscle/coordination/__init__.py"
+      ],
+      "stage": "coordination",
+      "status": "declared_no_adapter",
+      "time_scales": [
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    {
+      "bindings": [
+        "smartmuscle.coaching.get_reference",
+        "smartmuscle.coaching.decide_feedback",
+        "smartmuscle.coaching.update_reference",
+        "smartmuscle.coaching.review_response"
+      ],
+      "degradation": [
+        "缺证据/髋遮挡→pending，不给改善结论；suspected_merge 冻结参考更新；缺少不可用字段不补值"
+      ],
+      "evidence_source": [
+        "A16-B6-R2",
+        "A00-B7-I1",
+        "batch7 Codex P2/P3"
+      ],
+      "inputs": [
+        "context",
+        "as_of_ms",
+        "rep",
+        "evidence",
+        "history",
+        "subsequent_reps"
+      ],
+      "missing": [
+        "A16 P2/P3 修订（前后窗条件/身份/时序、角度单位）待统一确认",
+        "A00 的 evidence builder/adapter 与只追加 prompt log 接线",
+        "真实 MDC/计划约束"
+      ],
+      "node_id": "A16.coaching",
+      "outputs": [
+        "reference_snapshot",
+        "feedback_decision",
+        "review_result"
+      ],
+      "owner": "A16",
+      "source_paths": [
+        "smartmuscle/coaching/__init__.py"
+      ],
+      "stage": "reference_feedback",
+      "status": "pending_repair_confirmation",
+      "time_scales": [
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    {
+      "bindings": [
+        "deployment/src/shadow_session.mjs#runShadowReplay",
+        "deployment/src/runtime_mode.mjs#RuntimeModeController"
+      ],
+      "degradation": [
+        "候选模式只读；生产 takeover fail-closed qualifiedPaths=[]；不写入计数/提示/音频，不宣称生产资格"
+      ],
+      "evidence_source": [
+        "A17-B7C-R1",
+        "A18-B7-ALL-R1",
+        "batch7 Codex S1-S4"
+      ],
+      "inputs": [
+        "candidate_stream",
+        "model_bundle",
+        "mode"
+      ],
+      "missing": [
+        "S1-S4 返修与 A17-01/A17-03 确认",
+        "JS A09/A11/A16 未移植，无完整端到端 outlet"
+      ],
+      "node_id": "A17.edge_shadow",
+      "outputs": [
+        "shadow_candidate"
+      ],
+      "owner": "A17",
+      "source_paths": [
+        "deployment/src/shadow_session.mjs",
+        "deployment/src/runtime_mode.mjs"
+      ],
+      "stage": "edge_shadow",
+      "status": "pending_repair_confirmation",
+      "time_scales": [
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "bindings": [
+        "smartmuscle.pipeline.Pipeline.apply_revision",
+        "smartmuscle.pipeline.Pipeline.recompute_repetition"
+      ],
+      "degradation": [
+        "修订未应用/过期→不重算；不得改写只追加提示日志；重放依赖失效后从干净快照重跑"
+      ],
+      "evidence_source": [
+        "A00-B7-CLOSE-1",
+        "batch7 Codex P1/P4"
+      ],
+      "inputs": [
+        "revision_notice",
+        "derived_cache"
+      ],
+      "missing": [
+        "真实各阶段 derived key / cache ownership 的装配约定",
+        "A09 P4 新修订通知格式与幂等约定",
+        "逐阶段重放顺序与同源快照记录"
+      ],
+      "node_id": "A00.revision_replay",
+      "outputs": [
+        "revision_result",
+        "replay_plan"
+      ],
+      "owner": "A00",
+      "source_paths": [
+        "smartmuscle/pipeline/pipeline.py"
+      ],
+      "stage": "orchestration",
+      "status": "declared_no_adapter",
+      "time_scales": [
+        "T3",
+        "T4"
+      ]
+    }
+  ],
+  "notes": [
+    "候选装配地图；不注册真实 ModuleBinding，不启用生产接管，不改既有无秤快照。",
+    "A09/A11/A16/A17 返修结果待统一确认后才可正式接线；空配置 bootstrap 仍默认。",
+    "只描述 A00 调度/数据交接，不重写各角色阈值或业务算法。"
+  ],
+  "pending_repair_confirmation": [
+    "A09",
+    "A11",
+    "A16",
+    "A17"
+  ],
+  "production_takeover": false,
+  "ready": false,
+  "schema_version": "a00.candidate_assembly_diagnostics.v1",
+  "status": "prepared_not_integrated",
+  "unattached_nodes": [
+    "A02.input",
+    "A04.calibration",
+    "A05.quality",
+    "A06.orientation",
+    "A07.emg_features",
+    "A08.detection",
+    "A13.vision",
+    "A09.repetitions",
+    "A10.classification",
+    "A11.phase",
+    "A12.alignment",
+    "A14.performance",
+    "A15.coordination",
+    "A16.coaching",
+    "A17.edge_shadow",
+    "A00.revision_replay"
+  ]
+}

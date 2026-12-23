@@ -1,0 +1,20 @@
+{
+  "predicted_class": "curl",
+  "confidence": 1.0,
+  "status": "available",
+  "path": "imu9_bp",
+  "conflict": false,
+  "conflict_flags": [],
+  "reason": null,
+  "class_order": [
+    "bench",
+    "curl",
+    "fly",
+    "lateral_raise",
+    "shoulder_press"
+  ],
+  "feature_version": "1.0.0+imu-bp",
+  "model_version": "1.0.0"
+}
+reserved_no_imu: {"predicted_class": null, "confidence": null, "status": "unavailable", "path": "emg_flex_whole_session", "conflict": false, "conflict_flags": [], "reason": "deployment_backup_model_unavailable", "class_order": [], "feature_version": null, "model_version": null}
+wrote experiments/A10/minimal_example_output.json

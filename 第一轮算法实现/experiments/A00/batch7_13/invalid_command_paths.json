@@ -1,0 +1,85 @@
+{
+  "count": 6,
+  "rows": [
+    {
+      "correct_path": "reports/codex_review/batch7_09/verify.py",
+      "correct_path_exists_now": true,
+      "historical_verifiability": "archival BEFORE output only; recorded command path invalid, cannot reproduce pre-fix from it; do not present current rerun as pre-fix",
+      "name": "verify09_before",
+      "old_exit": 0,
+      "old_stdout_exists": true,
+      "old_stdout_file": "experiments/A00/batch7_12/verify09_before.json",
+      "recorded_command": "/opt/anaconda3/bin/python3 -B reports/codex_review/verify09/verify.py",
+      "recorded_path": "reports/codex_review/verify09/verify.py",
+      "recorded_path_exists_now": false,
+      "same_as_correct_rerun_json": null
+    },
+    {
+      "correct_path": "reports/codex_review/batch7_10/verify.py",
+      "correct_path_exists_now": true,
+      "historical_verifiability": "archival BEFORE output only; recorded command path invalid, cannot reproduce pre-fix from it; do not present current rerun as pre-fix",
+      "name": "verify10_before",
+      "old_exit": 0,
+      "old_stdout_exists": true,
+      "old_stdout_file": "experiments/A00/batch7_12/verify10_before.json",
+      "recorded_command": "/opt/anaconda3/bin/python3 -B reports/codex_review/verify10/verify.py",
+      "recorded_path": "reports/codex_review/verify10/verify.py",
+      "recorded_path_exists_now": false,
+      "same_as_correct_rerun_json": null
+    },
+    {
+      "correct_path": "reports/codex_review/batch7_11/verify.py",
+      "correct_path_exists_now": true,
+      "historical_verifiability": "archival BEFORE output only; recorded command path invalid, cannot reproduce pre-fix from it; do not present current rerun as pre-fix",
+      "name": "verify11_before",
+      "old_exit": 0,
+      "old_stdout_exists": true,
+      "old_stdout_file": "experiments/A00/batch7_12/verify11_before.json",
+      "recorded_command": "/opt/anaconda3/bin/python3 -B reports/codex_review/verify11/verify.py",
+      "recorded_path": "reports/codex_review/verify11/verify.py",
+      "recorded_path_exists_now": false,
+      "same_as_correct_rerun_json": null
+    },
+    {
+      "correct_path": "reports/codex_review/batch7_09/verify.py",
+      "correct_path_exists_now": true,
+      "historical_verifiability": "old AFTER JSON exactly equals current rerun through the corrected path; content reproducible, command path in record must be corrected",
+      "name": "verify09_after",
+      "old_exit": 0,
+      "old_stdout_exists": true,
+      "old_stdout_file": "experiments/A00/batch7_12/verify09_after.json",
+      "recorded_command": "/opt/anaconda3/bin/python3 -B reports/codex_review/verify09/verify.py",
+      "recorded_path": "reports/codex_review/verify09/verify.py",
+      "recorded_path_exists_now": false,
+      "same_as_correct_rerun_json": true
+    },
+    {
+      "correct_path": "reports/codex_review/batch7_10/verify.py",
+      "correct_path_exists_now": true,
+      "historical_verifiability": "old AFTER JSON exactly equals current rerun through the corrected path; content reproducible, command path in record must be corrected",
+      "name": "verify10_after",
+      "old_exit": 0,
+      "old_stdout_exists": true,
+      "old_stdout_file": "experiments/A00/batch7_12/verify10_after.json",
+      "recorded_command": "/opt/anaconda3/bin/python3 -B reports/codex_review/verify10/verify.py",
+      "recorded_path": "reports/codex_review/verify10/verify.py",
+      "recorded_path_exists_now": false,
+      "same_as_correct_rerun_json": true
+    },
+    {
+      "correct_path": "reports/codex_review/batch7_11/verify.py",
+      "correct_path_exists_now": true,
+      "historical_verifiability": "old AFTER JSON exactly equals current rerun through the corrected path; content reproducible, command path in record must be corrected",
+      "name": "verify11_after",
+      "old_exit": 0,
+      "old_stdout_exists": true,
+      "old_stdout_file": "experiments/A00/batch7_12/verify11_after.json",
+      "recorded_command": "/opt/anaconda3/bin/python3 -B reports/codex_review/verify11/verify.py",
+      "recorded_path": "reports/codex_review/verify11/verify.py",
+      "recorded_path_exists_now": false,
+      "same_as_correct_rerun_json": true
+    }
+  ],
+  "schema_version": "a00.batch7_13.invalid_command_paths.v1",
+  "source": "experiments/A00/batch7_12/command_records.json"
+}

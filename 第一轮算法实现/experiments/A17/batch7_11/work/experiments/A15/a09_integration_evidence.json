@@ -1,0 +1,436 @@
+{
+  "evidence_grade": "synthetic_records_with_real_A09_B5_code_no_independent_measurement",
+  "a09_version": "A09-B5-R1",
+  "a15_version": "A15-B6-R1",
+  "required_ten_right_left_missing_fifth": {
+    "before": {
+      "completed_roundtrip": 19,
+      "event_units": 19,
+      "attempts": 0,
+      "non_target": 0,
+      "pending": 0,
+      "refused": 0,
+      "bilateral_groups": 0,
+      "by_side": {
+        "left": {
+          "completed_roundtrip": 9,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "right": {
+          "completed_roundtrip": 10,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "midline": {
+          "completed_roundtrip": 0,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "unknown": {
+          "completed_roundtrip": 0,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "not_applicable": {
+          "completed_roundtrip": 0,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        }
+      }
+    },
+    "expected": {
+      "matches": 9,
+      "unpaired": [
+        "rep-R5"
+      ],
+      "receipt_count": 10
+    },
+    "a15": {
+      "status": "partial",
+      "match_count": 9,
+      "paired_ids": [
+        [
+          "rep-L1",
+          "rep-R1"
+        ],
+        [
+          "rep-L2",
+          "rep-R2"
+        ],
+        [
+          "rep-L3",
+          "rep-R3"
+        ],
+        [
+          "rep-L4",
+          "rep-R4"
+        ],
+        [
+          "rep-L6",
+          "rep-R6"
+        ],
+        [
+          "rep-L7",
+          "rep-R7"
+        ],
+        [
+          "rep-L8",
+          "rep-R8"
+        ],
+        [
+          "rep-L9",
+          "rep-R9"
+        ],
+        [
+          "rep-L10",
+          "rep-R10"
+        ]
+      ],
+      "unpaired": [
+        [
+          "rep-R5",
+          "right",
+          "no_compatible_counterpart_within_limits"
+        ]
+      ],
+      "receipt_count": 10,
+      "pairing_version": "A15-B6-R1:ad2a942f2b3ac0289b275647",
+      "all_receipts_schema_valid_set_level": true
+    },
+    "a09_after": {
+      "completed_roundtrip": 19,
+      "event_units": 10,
+      "attempts": 0,
+      "non_target": 0,
+      "pending": 0,
+      "refused": 0,
+      "bilateral_groups": 9,
+      "by_side": {
+        "left": {
+          "completed_roundtrip": 9,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "right": {
+          "completed_roundtrip": 10,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "midline": {
+          "completed_roundtrip": 0,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "unknown": {
+          "completed_roundtrip": 0,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "not_applicable": {
+          "completed_roundtrip": 0,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        }
+      }
+    },
+    "a09_receipt_status_counts": {
+      "grouped": 9,
+      "unpaired": 1
+    },
+    "a09_unpaired_receipt": {
+      "receipt_id": "ev-a15-bil-05c2c5aac1002ece64f2cf57",
+      "status": "unpaired",
+      "reason": "no_compatible_counterpart_within_limits",
+      "member_ids": [
+        "rep-R5"
+      ]
+    },
+    "a09_groups": [
+      {
+        "group_event_id": "bg-a15-1473d31a8a1e0dd4bcc8b5d4",
+        "member_ids": [
+          "rep-L1",
+          "rep-R1"
+        ],
+        "member_roles": {
+          "rep-L1": "left",
+          "rep-R1": "right"
+        },
+        "start_ms": 12000.0,
+        "end_ms": 13220.0,
+        "counts_as_single_event": true
+      },
+      {
+        "group_event_id": "bg-a15-4d72424c55f946db5bd75173",
+        "member_ids": [
+          "rep-L2",
+          "rep-R2"
+        ],
+        "member_roles": {
+          "rep-L2": "left",
+          "rep-R2": "right"
+        },
+        "start_ms": 14000.0,
+        "end_ms": 15220.0,
+        "counts_as_single_event": true
+      },
+      {
+        "group_event_id": "bg-a15-a2c9b025a688c62f03b43957",
+        "member_ids": [
+          "rep-L3",
+          "rep-R3"
+        ],
+        "member_roles": {
+          "rep-L3": "left",
+          "rep-R3": "right"
+        },
+        "start_ms": 16000.0,
+        "end_ms": 17220.0,
+        "counts_as_single_event": true
+      },
+      {
+        "group_event_id": "bg-a15-34a08b52153e84d9ee3a315f",
+        "member_ids": [
+          "rep-L4",
+          "rep-R4"
+        ],
+        "member_roles": {
+          "rep-L4": "left",
+          "rep-R4": "right"
+        },
+        "start_ms": 18000.0,
+        "end_ms": 19220.0,
+        "counts_as_single_event": true
+      },
+      {
+        "group_event_id": "bg-a15-be8e7c4a33cb783f3d54b806",
+        "member_ids": [
+          "rep-L6",
+          "rep-R6"
+        ],
+        "member_roles": {
+          "rep-L6": "left",
+          "rep-R6": "right"
+        },
+        "start_ms": 22000.0,
+        "end_ms": 23220.0,
+        "counts_as_single_event": true
+      },
+      {
+        "group_event_id": "bg-a15-5938e0906d6e857b94098bbc",
+        "member_ids": [
+          "rep-L7",
+          "rep-R7"
+        ],
+        "member_roles": {
+          "rep-L7": "left",
+          "rep-R7": "right"
+        },
+        "start_ms": 24000.0,
+        "end_ms": 25220.0,
+        "counts_as_single_event": true
+      },
+      {
+        "group_event_id": "bg-a15-8cdd5cc93c6eafefe6322efc",
+        "member_ids": [
+          "rep-L8",
+          "rep-R8"
+        ],
+        "member_roles": {
+          "rep-L8": "left",
+          "rep-R8": "right"
+        },
+        "start_ms": 26000.0,
+        "end_ms": 27220.0,
+        "counts_as_single_event": true
+      },
+      {
+        "group_event_id": "bg-a15-01e58ac33a25fa54b0be43a6",
+        "member_ids": [
+          "rep-L9",
+          "rep-R9"
+        ],
+        "member_roles": {
+          "rep-L9": "left",
+          "rep-R9": "right"
+        },
+        "start_ms": 28000.0,
+        "end_ms": 29220.0,
+        "counts_as_single_event": true
+      },
+      {
+        "group_event_id": "bg-a15-f84e365053cc6c7106472a0e",
+        "member_ids": [
+          "rep-L10",
+          "rep-R10"
+        ],
+        "member_roles": {
+          "rep-L10": "left",
+          "rep-R10": "right"
+        },
+        "start_ms": 30000.0,
+        "end_ms": 31220.0,
+        "counts_as_single_event": true
+      }
+    ],
+    "member_boundaries_preserved": true,
+    "member_count_still_19": true,
+    "replacement_records_empty": true,
+    "replay": {
+      "changed": false,
+      "duplicate_evidence_count": 10,
+      "counts": {
+        "completed_roundtrip": 19,
+        "event_units": 10,
+        "attempts": 0,
+        "non_target": 0,
+        "pending": 0,
+        "refused": 0,
+        "bilateral_groups": 9,
+        "by_side": {
+          "left": {
+            "completed_roundtrip": 9,
+            "attempts": 0,
+            "non_target": 0,
+            "pending": 0,
+            "refused": 0
+          },
+          "right": {
+            "completed_roundtrip": 10,
+            "attempts": 0,
+            "non_target": 0,
+            "pending": 0,
+            "refused": 0
+          },
+          "midline": {
+            "completed_roundtrip": 0,
+            "attempts": 0,
+            "non_target": 0,
+            "pending": 0,
+            "refused": 0
+          },
+          "unknown": {
+            "completed_roundtrip": 0,
+            "attempts": 0,
+            "non_target": 0,
+            "pending": 0,
+            "refused": 0
+          },
+          "not_applicable": {
+            "completed_roundtrip": 0,
+            "attempts": 0,
+            "non_target": 0,
+            "pending": 0,
+            "refused": 0
+          }
+        }
+      },
+      "new_group_ids": []
+    },
+    "counting_statement": "A09 alone wrote 9 groups; its unified event_units is 10 (9 bilateral parents + the unpaired right leaf), while completed_roundtrip stays 19 side leaves."
+  },
+  "near_tied_ambiguity_never_grouped": {
+    "a15_status": "ambiguous",
+    "a15_matches": 0,
+    "a15_cost_gap": 0.0,
+    "a15_receipt_statuses": [
+      "pending",
+      "pending",
+      "pending"
+    ],
+    "a09_after": {
+      "completed_roundtrip": 3,
+      "event_units": 3,
+      "attempts": 0,
+      "non_target": 0,
+      "pending": 0,
+      "refused": 0,
+      "bilateral_groups": 0,
+      "by_side": {
+        "left": {
+          "completed_roundtrip": 2,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "right": {
+          "completed_roundtrip": 1,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "midline": {
+          "completed_roundtrip": 0,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "unknown": {
+          "completed_roundtrip": 0,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "not_applicable": {
+          "completed_roundtrip": 0,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        }
+      }
+    },
+    "a09_receipt_results": [
+      {
+        "receipt_id": "ev-a15-bil-96f5775b43631fcfe6e7efe6",
+        "status": "unpaired",
+        "reason": "ambiguous_pairing_near_tie",
+        "member_ids": [
+          "rep-R9"
+        ]
+      },
+      {
+        "receipt_id": "ev-a15-bil-af13b15f417a67a739876417",
+        "status": "unpaired",
+        "reason": "ambiguous_pairing_near_tie",
+        "member_ids": [
+          "rep-L1"
+        ]
+      },
+      {
+        "receipt_id": "ev-a15-bil-ea9e2377ee3a935e45fc758e",
+        "status": "unpaired",
+        "reason": "ambiguous_pairing_near_tie",
+        "member_ids": [
+          "rep-L2"
+        ]
+      }
+    ],
+    "a09_replay_changed": false
+  }
+}

@@ -2,7 +2,7 @@
  "sample_id": "A09-B4-SAMPLE-14",
  "title": "预留第六批：A15 配对回执重放两次 → 仍只一个汇总事件",
  "purpose": "重复回执幂等；成员边界与 by_side 保持。",
- "module_version": "A09-B6-R1",
+ "module_version": "A09-B7-R5",
  "contract_version": "1.0.0",
  "evidence_level": "synthetic_interface_sample",
  "branch": "deployment",
@@ -972,11 +972,28 @@
        }
       ],
       "revision_time_ms": 19700.0
+     },
+     {
+      "notice_id": "a09-notice-set-a09-sample-0001",
+      "session_id": "sess-a09-sample",
+      "set_id": "set-a09-sample",
+      "set_revision": 1,
+      "reason": "ingest",
+      "earliest_affected_ms": 18000.0,
+      "affected_ids": [
+       "rep-L",
+       "rep-R"
+      ],
+      "replaces": [],
+      "creates": [],
+      "revision_time_ms": 19700.0
      }
     ],
     "new_event_keys": [],
     "new_replacement_ids": [],
-    "new_notice_set_revisions": [],
+    "new_notice_set_revisions": [
+     1
+    ],
     "new_group_ids": [
      "bil-bg-1"
     ],
@@ -1317,11 +1334,28 @@
        }
       ],
       "revision_time_ms": 19700.0
+     },
+     {
+      "notice_id": "a09-notice-set-a09-sample-0001",
+      "session_id": "sess-a09-sample",
+      "set_id": "set-a09-sample",
+      "set_revision": 1,
+      "reason": "ingest",
+      "earliest_affected_ms": 18000.0,
+      "affected_ids": [
+       "rep-L",
+       "rep-R"
+      ],
+      "replaces": [],
+      "creates": [],
+      "revision_time_ms": 19700.0
      }
     ],
     "new_event_keys": [],
     "new_replacement_ids": [],
-    "new_notice_set_revisions": [],
+    "new_notice_set_revisions": [
+     1
+    ],
     "new_group_ids": [
      "bil-bg-1"
     ],
@@ -1698,6 +1732,21 @@
        }
       ],
       "revision_time_ms": 19700.0
+     },
+     {
+      "notice_id": "a09-notice-set-a09-sample-0001",
+      "session_id": "sess-a09-sample",
+      "set_id": "set-a09-sample",
+      "set_revision": 1,
+      "reason": "ingest",
+      "earliest_affected_ms": 18000.0,
+      "affected_ids": [
+       "rep-L",
+       "rep-R"
+      ],
+      "replaces": [],
+      "creates": [],
+      "revision_time_ms": 19700.0
      }
     ],
     "new_event_keys": [],
@@ -2040,6 +2089,21 @@
         "session_id": "sess-a09-sample"
        }
       ],
+      "revision_time_ms": 19700.0
+     },
+     {
+      "notice_id": "a09-notice-set-a09-sample-0001",
+      "session_id": "sess-a09-sample",
+      "set_id": "set-a09-sample",
+      "set_revision": 1,
+      "reason": "ingest",
+      "earliest_affected_ms": 18000.0,
+      "affected_ids": [
+       "rep-L",
+       "rep-R"
+      ],
+      "replaces": [],
+      "creates": [],
       "revision_time_ms": 19700.0
      }
     ],

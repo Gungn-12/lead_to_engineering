@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:smartmuscle:contract:v1:record:runtime-envelope",
+  "title": "SmartMuscle runtime envelope v1.0.0",
+  "description": "Formal replacement for A00's provisional runtime envelope. `set_revision` (>=0) is a set/replay generation; it is not the 1-based record revision. `available_at_ms` is the visibility boundary; it is not a coverage watermark.",
+  "type": "object",
+  "properties": {
+    "envelope_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "message_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "type": "string",
+      "minLength": 1
+    },
+    "time_scale": {
+      "type": "string",
+      "enum": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "session_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+    },
+    "set_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+    },
+    "rep_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+    },
+    "set_revision": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "event_time_ms": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "available_at_ms": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+      },
+      "uniqueItems": true
+    },
+    "dedupe_key": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "payload": {
+      "type": "object"
+    },
+    "reference_snapshot": {
+      "type": [
+        "object",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "envelope_version",
+    "kind",
+    "time_scale",
+    "session_id",
+    "set_revision",
+    "event_time_ms",
+    "available_at_ms",
+    "source_ids",
+    "dedupe_key",
+    "payload"
+  ],
+  "additionalProperties": false
+}

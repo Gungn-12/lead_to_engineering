@@ -1,0 +1,136 @@
+✖ S3a switchNegative after block0: indices/time grid restart correctly; 75 boxes, 7500ms, no out_of_order (8.502167ms)
+✖ S3a switchSame re-selection after block0 also processes remaining 74 packets (75 boxes) (3.405667ms)
+✖ S3b switchPath to FLEX gate without any polarity must reject like constructor; state unchanged (2.16475ms)
+✖ S4a queued pending block released later must apply the same clock-jump check as direct ordered arrival (0.344958ms)
+✖ S4b finalizeSet consumes pending ingest blocks, confirms gaps and reports true coverage (0 + 2) (1.858042ms)
+✖ S4c nonzero-offset stream: gap record uses session time [1100,1200) while keeping sample indices (0.206416ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 0
+ℹ fail 6
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 58.882959
+
+✖ failing tests:
+
+test at deployment/tests/12_batch7_02_edge.test.mjs:28:1
+✖ S3a switchNegative after block0: indices/time grid restart correctly; 75 boxes, 7500ms, no out_of_order (8.502167ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  1 !== 75
+  
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/12_batch7_02_edge.test.mjs:34:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.start (node:internal/test_runner/test:1096:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:385:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 75,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at deployment/tests/12_batch7_02_edge.test.mjs:42:1
+✖ S3a switchSame re-selection after block0 also processes remaining 74 packets (75 boxes) (3.405667ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  1 !== 75
+  
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/12_batch7_02_edge.test.mjs:45:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:385:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 75,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at deployment/tests/12_batch7_02_edge.test.mjs:51:1
+✖ S3b switchPath to FLEX gate without any polarity must reject like constructor; state unchanged (2.16475ms)
+  AssertionError [ERR_ASSERTION]: Missing expected exception.
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/12_batch7_02_edge.test.mjs:56:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    operator: 'throws',
+    diff: 'simple'
+  }
+
+test at deployment/tests/12_batch7_02_edge.test.mjs:71:1
+✖ S4a queued pending block released later must apply the same clock-jump check as direct ordered arrival (0.344958ms)
+  AssertionError [ERR_ASSERTION]: queued block release must run the clock-jump check
+  
+  true !== false
+  
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/12_batch7_02_edge.test.mjs:88:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: true,
+    expected: false,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at deployment/tests/12_batch7_02_edge.test.mjs:93:1
+✖ S4b finalizeSet consumes pending ingest blocks, confirms gaps and reports true coverage (0 + 2) (1.858042ms)
+  AssertionError [ERR_ASSERTION]: pending block2 accepted after the confirmed gap
+  
+  100 !== 300
+  
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/12_batch7_02_edge.test.mjs:101:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 100,
+    expected: 300,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at deployment/tests/12_batch7_02_edge.test.mjs:110:1
+✖ S4c nonzero-offset stream: gap record uses session time [1100,1200) while keeping sample indices (0.206416ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  100 !== 1100
+  
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/12_batch7_02_edge.test.mjs:121:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 100,
+    expected: 1100,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

@@ -1,0 +1,193 @@
+{
+  "all_refs_ok": false,
+  "batch": "batch7_13",
+  "checked_at": "2026-12-23T09:19:11+08:00",
+  "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+  "digest": "experiments/A00/batch7_integration/batch8_baseline_digest.v1.json",
+  "digest_sha256": "1f96240e93dfbfd3643e86613a13ad9b8c0ea198a5036b4f23c59f7dff76168e",
+  "matched_count": 20,
+  "mismatched": [
+    {
+      "actual": "12821412e8601a95d99b6ba54be8ab0ed3ccd258bd30e664273c9f5bbf534d18",
+      "expected": "a01aa629761d8fecb34d3b9541e4e1529cae78ed63954e91bb2686156c02773a",
+      "path": "configs/A16/coaching.v1.json",
+      "pointer": "parameters.A16_threshold_source"
+    }
+  ],
+  "mismatched_count": 1,
+  "missing": [],
+  "missing_count": 0,
+  "reference_count": 21,
+  "role": "A16",
+  "rows": [
+    {
+      "actual_sha256": "18fd648ff0419a0260d2ccb133a6951da377b71edd861421f1f4de94a6cd5358",
+      "exists": true,
+      "expected_sha256": "18fd648ff0419a0260d2ccb133a6951da377b71edd861421f1f4de94a6cd5358",
+      "match": true,
+      "path": "experiments/A00/batch7_prepare/contract_dependency_status.v1.json",
+      "pointer": "inputs.contract_dependency_status"
+    },
+    {
+      "actual_sha256": "2de1a327644a59836459bd6934f0e543a1f1c4e23e4a3f040cfa6370842589d1",
+      "exists": true,
+      "expected_sha256": "2de1a327644a59836459bd6934f0e543a1f1c4e23e4a3f040cfa6370842589d1",
+      "match": true,
+      "path": "experiments/A00/batch7_prepare/fixed_replay_input.v1.json",
+      "pointer": "inputs.fixed_replay"
+    },
+    {
+      "actual_sha256": "1e0401317d8758f8d996904e9de6d703cf1eab9072ac5d4080834de2d3ed4575",
+      "exists": true,
+      "expected_sha256": "1e0401317d8758f8d996904e9de6d703cf1eab9072ac5d4080834de2d3ed4575",
+      "match": true,
+      "path": "experiments/A00/batch7_prepare/frozen_source_models.v1.json",
+      "pointer": "inputs.frozen_source_models"
+    },
+    {
+      "actual_sha256": "0bb338be86c135896443c362e0d786538b386458c44a85913f78988add410a11",
+      "exists": true,
+      "expected_sha256": "0bb338be86c135896443c362e0d786538b386458c44a85913f78988add410a11",
+      "match": true,
+      "path": "experiments/A00/batch7_prepare/python_expected_outputs.v1.json",
+      "pointer": "inputs.python_expected_outputs"
+    },
+    {
+      "actual_sha256": "eda6dac6e57774ef41b713cbb37bf03df925a08e29e4753995249cfa0b85c736",
+      "exists": true,
+      "expected_sha256": "eda6dac6e57774ef41b713cbb37bf03df925a08e29e4753995249cfa0b85c736",
+      "match": true,
+      "path": "models/bundles/bundle_index.json",
+      "pointer": "models.bundle_index"
+    },
+    {
+      "actual_sha256": "2116790ff40ad47f82c104e76a5d3519f21d2390821db3b49f45e08fbeebab6a",
+      "exists": true,
+      "expected_sha256": "2116790ff40ad47f82c104e76a5d3519f21d2390821db3b49f45e08fbeebab6a",
+      "match": true,
+      "path": "experiments/A00/batch7_integration/rerun_7a_parity.json",
+      "pointer": "outputs.7a_parity"
+    },
+    {
+      "actual_sha256": "9a0df138caa99b8228675520fad5240fab8a89a27509f4b3b7a1f8ce33439336",
+      "exists": true,
+      "expected_sha256": "9a0df138caa99b8228675520fad5240fab8a89a27509f4b3b7a1f8ce33439336",
+      "match": true,
+      "path": "experiments/A00/batch7_integration/rerun_7b_parity.json",
+      "pointer": "outputs.7b_parity"
+    },
+    {
+      "actual_sha256": "77356b62c91beb7f9a22baaae24112eac9fd31b7e7c20ee6ad89118e6b07c742",
+      "exists": true,
+      "expected_sha256": "77356b62c91beb7f9a22baaae24112eac9fd31b7e7c20ee6ad89118e6b07c742",
+      "match": true,
+      "path": "experiments/A00/batch7_integration/rerun_7c_mode.json",
+      "pointer": "outputs.7c_mode"
+    },
+    {
+      "actual_sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0",
+      "exists": true,
+      "expected_sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0",
+      "match": true,
+      "path": "experiments/A00/batch7_integration/rerun_7c_parity.json",
+      "pointer": "outputs.7c_parity"
+    },
+    {
+      "actual_sha256": "9b36d1a321ce6f2dfee0f219de3f0815a198a68fa5053e79faf1819c25d504fc",
+      "exists": true,
+      "expected_sha256": "9b36d1a321ce6f2dfee0f219de3f0815a198a68fa5053e79faf1819c25d504fc",
+      "match": true,
+      "path": "experiments/A17/7c/file_manifest_7c.sha256",
+      "pointer": "outputs.A17_file_manifest_7c"
+    },
+    {
+      "actual_sha256": "dee641fea796f2d23017b7eeb5720af67ed6e43b5579aaf56ebeeaa3523b582a",
+      "exists": true,
+      "expected_sha256": "dee641fea796f2d23017b7eeb5720af67ed6e43b5579aaf56ebeeaa3523b582a",
+      "match": true,
+      "path": "experiments/A17/7c/w_unchanged_7c.json",
+      "pointer": "outputs.A17_w_unchanged_7c"
+    },
+    {
+      "actual_sha256": "d68b2521e03dffe28bb508a2ae523b5afb32626e8c0917087fb5b77dd3a60104",
+      "exists": true,
+      "expected_sha256": "d68b2521e03dffe28bb508a2ae523b5afb32626e8c0917087fb5b77dd3a60104",
+      "match": true,
+      "path": "experiments/A00/batch7_integration/integration_audit.json",
+      "pointer": "outputs.integration_audit"
+    },
+    {
+      "actual_sha256": "804236e7d3925ccc119bd754417c1f705334f77d354b137c281dad2e400274ed",
+      "exists": true,
+      "expected_sha256": "804236e7d3925ccc119bd754417c1f705334f77d354b137c281dad2e400274ed",
+      "match": true,
+      "path": "experiments/A00/batch7_integration/no_scale_chain_audit.json",
+      "pointer": "outputs.no_scale_chain_audit"
+    },
+    {
+      "actual_sha256": "fac040e81e2ab4356e372ecdaf846b74c4695745d01fe7409558922192a81db4",
+      "exists": true,
+      "expected_sha256": "fac040e81e2ab4356e372ecdaf846b74c4695745d01fe7409558922192a81db4",
+      "match": true,
+      "path": "experiments/A00/batch7_integration/node_tests.log",
+      "pointer": "outputs.node_tests"
+    },
+    {
+      "actual_sha256": "95c7fbce41c2f395bb14bfe7eefcabfa2468f780f80aaa8c32cacfc15cf377af",
+      "exists": true,
+      "expected_sha256": "95c7fbce41c2f395bb14bfe7eefcabfa2468f780f80aaa8c32cacfc15cf377af",
+      "match": true,
+      "path": "experiments/A00/batch7_integration/pytest_a17.log",
+      "pointer": "outputs.python_a17"
+    },
+    {
+      "actual_sha256": "fc55e8295aa8cb48c444b207eb7f01a5d37342a5112a3c480f4384a885007aab",
+      "exists": true,
+      "expected_sha256": "fc55e8295aa8cb48c444b207eb7f01a5d37342a5112a3c480f4384a885007aab",
+      "match": true,
+      "path": "experiments/A00/batch7_integration/pytest_all.log",
+      "pointer": "outputs.python_all"
+    },
+    {
+      "actual_sha256": "94f9f4e5da8ab0dbb802d7a07a8fa4e7ef781a7d964bac430de5118b3e600947",
+      "exists": true,
+      "expected_sha256": "94f9f4e5da8ab0dbb802d7a07a8fa4e7ef781a7d964bac430de5118b3e600947",
+      "match": true,
+      "path": "experiments/A00/batch7_integration/pytest_all_excluding_a11_stale.log",
+      "pointer": "outputs.python_excluding_stale"
+    },
+    {
+      "actual_sha256": "12821412e8601a95d99b6ba54be8ab0ed3ccd258bd30e664273c9f5bbf534d18",
+      "exists": true,
+      "expected_sha256": "a01aa629761d8fecb34d3b9541e4e1529cae78ed63954e91bb2686156c02773a",
+      "match": false,
+      "path": "configs/A16/coaching.v1.json",
+      "pointer": "parameters.A16_threshold_source"
+    },
+    {
+      "actual_sha256": "269ab24205e9965641ece90efd32e77af83cd85994a094e057507cd7d7dbe110",
+      "exists": true,
+      "expected_sha256": "269ab24205e9965641ece90efd32e77af83cd85994a094e057507cd7d7dbe110",
+      "match": true,
+      "path": "configs/A17/7a.config.json",
+      "pointer": "parameters.A17_7a"
+    },
+    {
+      "actual_sha256": "fac7275d47cdab39d738557249a827d92835a6326b099b2232328c22443a9903",
+      "exists": true,
+      "expected_sha256": "fac7275d47cdab39d738557249a827d92835a6326b099b2232328c22443a9903",
+      "match": true,
+      "path": "configs/A17/7b.config.json",
+      "pointer": "parameters.A17_7b"
+    },
+    {
+      "actual_sha256": "57f05cf353ab16ffcdaee4f445a1605751b5a572c4c85aaf1252d74f20abb7cc",
+      "exists": true,
+      "expected_sha256": "57f05cf353ab16ffcdaee4f445a1605751b5a572c4c85aaf1252d74f20abb7cc",
+      "match": true,
+      "path": "configs/A17/7c.config.json",
+      "pointer": "parameters.A17_7c"
+    }
+  ],
+  "schema_version": "a16.batch7_13.baseline_refs_recheck.v1"
+}

@@ -1,0 +1,92 @@
+{
+  "A11_refused_True": {
+    "error": "PhaseInputError",
+    "reason": "next_rep_inactive: next_rep status 'retracted' is not an active confirmed leaf"
+  },
+  "A11_refused_False": {
+    "next_record_valid": true,
+    "nxt": {
+      "id": "rep-x",
+      "status": "confirmed",
+      "countable": true,
+      "available_at_ms": 7600.0,
+      "session_id": null,
+      "set_id": "set-1"
+    },
+    "resolution": "available",
+    "rest": [
+      {
+        "start_ms": 3630.0,
+        "end_ms": 4500.0,
+        "available_at_ms": 7600.0,
+        "before_rep_id": "rep-x",
+        "status": "pending",
+        "valid": true
+      }
+    ]
+  },
+  "A00_grid": {
+    "error": "OfflineInputError",
+    "reason": "imu: irregular grid step 1.0 ms at index 3; short step rejected"
+  },
+  "A00_custom_config": {
+    "error": "OfflineAssemblyError",
+    "reason": "offline assembly config requires single_session_only=true"
+  },
+  "A00_normal": {
+    "source": "SIM02:curl",
+    "business": "sess-0bde220270e5f598",
+    "n": 29,
+    "classes": {
+      "imu9_bp": 29
+    },
+    "statuses": {
+      "available": 29
+    },
+    "crossing": [
+      {
+        "id": "rep-a08-causal-emg_imu-0000",
+        "start_ms": 36000.0,
+        "end_ms": 38800.0,
+        "status": "confirmed",
+        "countable": true,
+        "session_id": "sess-0bde220270e5f598"
+      }
+    ],
+    "clock": "continuous"
+  },
+  "A00_swap": {
+    "error": "OfflineInputError",
+    "reason": "A03 manifest binding mismatch: subject, emg_file, imu_file, flex_file, raw_emg, raw_imu, raw_flex, device_reencoded, replay; refusing before A02/A08/A09 state"
+  },
+  "A00_undeclared": {
+    "error": "OfflineInputError",
+    "reason": "emg: positive jump 1002.0 ms lacks an explicit verification marker"
+  },
+  "A00_gap": {
+    "error": "OfflineInputError",
+    "reason": "positive jump validated but segmented replay is not supported; refusing before A08/A09 (no cross-gap counting/window)"
+  },
+  "A00_zero_mag": {
+    "source": "SIM02:curl",
+    "business": "sess-0bde220270e5f598",
+    "n": 29,
+    "classes": {
+      "imu6_sp": 29
+    },
+    "statuses": {
+      "available": 29
+    },
+    "crossing": [
+      {
+        "id": "rep-a08-causal-emg_imu-0000",
+        "start_ms": 36000.0,
+        "end_ms": 38800.0,
+        "status": "confirmed",
+        "countable": true,
+        "session_id": "sess-0bde220270e5f598"
+      }
+    ],
+    "clock": "continuous"
+  }
+}

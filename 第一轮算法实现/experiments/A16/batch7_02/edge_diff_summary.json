@@ -1,0 +1,174 @@
+{
+  "after_kind": "A16 re-run of edge.py after fixes (edge_after.json)",
+  "before_kind": "reviewer-supplied edge.json (pre-fix)",
+  "cases": {
+    "conflict_first": {
+      "after": {
+        "delta": null,
+        "improved": null,
+        "mdc_valid": false,
+        "reasons": [
+          "conflicting_same_version_records_in_post_window",
+          "conflicting_same_version_records"
+        ],
+        "review_id": "a16rv-d28675c028edeea5a0ac",
+        "scope": "same_set_short_term",
+        "status": "not_comparable"
+      },
+      "before": {
+        "delta": 6.0,
+        "improved": true,
+        "mdc_valid": true,
+        "reasons": [],
+        "review_id": "a16rv-6a0d7a550e46ca672401",
+        "scope": "same_set_short_term",
+        "status": "short_term_improvement_observed"
+      }
+    },
+    "conflict_last": {
+      "after": {
+        "delta": null,
+        "improved": null,
+        "mdc_valid": false,
+        "reasons": [
+          "conflicting_same_version_records_in_post_window",
+          "conflicting_same_version_records"
+        ],
+        "review_id": "a16rv-a6ddf465720464a45a85",
+        "scope": "same_set_short_term",
+        "status": "not_comparable"
+      },
+      "before": {
+        "delta": -2.5,
+        "improved": false,
+        "mdc_valid": true,
+        "reasons": [
+          "delta_not_above_mdc"
+        ],
+        "review_id": "a16rv-6a0d7a550e46ca672401",
+        "scope": "same_set_short_term",
+        "status": "not_confirmed"
+      }
+    },
+    "load99_key_and_mdc8": {
+      "after": {
+        "delta": 6.0,
+        "improved": null,
+        "mdc_valid": false,
+        "reasons": [
+          "mdc_invalid",
+          "mdc_condition_mismatch",
+          "prompt_condition_key_mismatch"
+        ],
+        "review_id": "a16rv-de495320c6bd2838ae77",
+        "scope": "same_set_short_term",
+        "status": "observed_change_only"
+      },
+      "before": {
+        "delta": 6.0,
+        "improved": true,
+        "mdc_valid": true,
+        "reasons": [],
+        "review_id": "a16rv-6a0d7a550e46ca672401",
+        "scope": "same_set_short_term",
+        "status": "short_term_improvement_observed"
+      }
+    },
+    "positive": {
+      "after": {
+        "delta": 6.0,
+        "improved": true,
+        "mdc_valid": true,
+        "reasons": [],
+        "review_id": "a16rv-142a208c3b3c8897ccdf",
+        "scope": "same_set_short_term",
+        "status": "short_term_improvement_observed"
+      },
+      "before": {
+        "delta": 6.0,
+        "improved": true,
+        "mdc_valid": true,
+        "reasons": [],
+        "review_id": "a16rv-6a0d7a550e46ca672401",
+        "scope": "same_set_short_term",
+        "status": "short_term_improvement_observed"
+      }
+    },
+    "prompted_cross_set": {
+      "after": {
+        "delta": null,
+        "improved": null,
+        "mdc_valid": false,
+        "reasons": [
+          "next_set_had_prompt"
+        ],
+        "review_id": "a16rv-027fcef98876f079e507",
+        "scope": "next_set_unprompted",
+        "status": "not_eligible_next_set_prompted"
+      },
+      "before": {
+        "delta": null,
+        "improved": null,
+        "mdc_valid": false,
+        "reasons": [
+          "next_set_had_prompt"
+        ],
+        "review_id": "a16rv-c4d1ff11cc2e6ba9d21a",
+        "scope": "next_set_unprompted",
+        "status": "not_eligible_next_set_prompted"
+      }
+    },
+    "prompted_cross_set_no_prompt_set_id": {
+      "after": {
+        "delta": null,
+        "improved": null,
+        "mdc_valid": false,
+        "reasons": [
+          "prompt_set_missing",
+          "review_window_evidence_missing"
+        ],
+        "review_id": "a16rv-ab7b8ac319c915813f11",
+        "scope": "same_set_short_term",
+        "status": "pending"
+      },
+      "before": {
+        "delta": 6.0,
+        "improved": true,
+        "mdc_valid": true,
+        "reasons": [],
+        "review_id": "a16rv-6a0d7a550e46ca672401",
+        "scope": "same_set_short_term",
+        "status": "short_term_improvement_observed"
+      }
+    },
+    "same_evidence_twice": {
+      "after": {
+        "delta": null,
+        "improved": null,
+        "mdc_valid": false,
+        "reasons": [
+          "duplicate_evidence_id_in_post_window"
+        ],
+        "review_id": "a16rv-1f77744fec5489da9bc0",
+        "scope": "same_set_short_term",
+        "status": "not_comparable"
+      },
+      "before": {
+        "delta": 6.0,
+        "improved": true,
+        "mdc_valid": true,
+        "reasons": [],
+        "review_id": "a16rv-6a0d7a550e46ca672401",
+        "scope": "same_set_short_term",
+        "status": "short_term_improvement_observed"
+      }
+    }
+  },
+  "conflict_ids_different": true,
+  "p2a_closed": true,
+  "p2b_conflicts_closed": true,
+  "p2b_evidence_closed": true,
+  "p2c_closed": true,
+  "positive_preserved": true,
+  "source": "reports/codex_review/batch7_02/edge.py (read-only); before from reviewer edge.json; after from edge_after.json"
+}

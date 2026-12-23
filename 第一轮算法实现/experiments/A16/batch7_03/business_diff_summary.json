@@ -1,0 +1,339 @@
+{
+  "after_checks": {
+    "A16.1": true,
+    "A16.2": true,
+    "A16.3": true,
+    "A16.4": true,
+    "control.cross_set": true,
+    "control.flat_positive": true,
+    "control.mdc": true,
+    "control.real_revision": true
+  },
+  "before_checks": {
+    "A16.1": false,
+    "A16.2": false,
+    "A16.3": false,
+    "A16.4": false,
+    "control.cross_set": true,
+    "control.flat_positive": true,
+    "control.mdc": true,
+    "control.real_revision": true
+  },
+  "cases": {
+    "copy_flat_False": {
+      "after": {
+        "delta": null,
+        "improved": null,
+        "mdc_valid": false,
+        "reasons": [
+          "duplicate_evidence_id_in_post_window"
+        ],
+        "review_id": "a16rv-1f77744fec5489da9bc0",
+        "scope": "same_set_short_term",
+        "status": "not_comparable"
+      },
+      "before": {
+        "delta": null,
+        "improved": null,
+        "mdc_valid": false,
+        "reasons": [
+          "duplicate_evidence_id_in_post_window"
+        ],
+        "review_id": "a16rv-1f77744fec5489da9bc0",
+        "scope": "same_set_short_term",
+        "status": "not_comparable"
+      }
+    },
+    "copy_flat_True": {
+      "after": {
+        "delta": null,
+        "improved": null,
+        "mdc_valid": false,
+        "reasons": [
+          "duplicate_evidence_id_in_post_window"
+        ],
+        "review_id": "a16rv-19f1cc0b3cbdcec70e2f",
+        "scope": "same_set_short_term",
+        "status": "not_comparable"
+      },
+      "before": {
+        "delta": 6.0,
+        "improved": true,
+        "mdc_valid": true,
+        "reasons": [],
+        "review_id": "a16rv-8657eaedde7a9cefcb4b",
+        "scope": "same_set_short_term",
+        "status": "short_term_improvement_observed"
+      }
+    },
+    "mdc_load_8": {
+      "after": {
+        "delta": 6.0,
+        "improved": true,
+        "mdc_valid": true,
+        "reasons": [],
+        "review_id": "a16rv-247894774db901122e0a",
+        "scope": "same_set_short_term",
+        "status": "short_term_improvement_observed"
+      },
+      "before": {
+        "delta": 6.0,
+        "improved": true,
+        "mdc_valid": true,
+        "reasons": [],
+        "review_id": "a16rv-247894774db901122e0a",
+        "scope": "same_set_short_term",
+        "status": "short_term_improvement_observed"
+      }
+    },
+    "mdc_load_99": {
+      "after": {
+        "delta": 6.0,
+        "improved": null,
+        "mdc_valid": false,
+        "reasons": [
+          "mdc_invalid",
+          "mdc_condition_mismatch"
+        ],
+        "review_id": "a16rv-c221187e21bbb3c364e2",
+        "scope": "same_set_short_term",
+        "status": "observed_change_only"
+      },
+      "before": {
+        "delta": 6.0,
+        "improved": true,
+        "mdc_valid": true,
+        "reasons": [],
+        "review_id": "a16rv-ca72f95365b006fffa7e",
+        "scope": "same_set_short_term",
+        "status": "short_term_improvement_observed"
+      }
+    },
+    "new_first_revision_False": {
+      "after": {
+        "delta": null,
+        "improved": null,
+        "mdc_valid": false,
+        "reasons": [
+          "ambiguous_rep_version_order"
+        ],
+        "review_id": "a16rv-44d3374f12c05ad2c0a1",
+        "scope": "same_set_short_term",
+        "status": "not_comparable"
+      },
+      "before": {
+        "delta": 6.0,
+        "improved": true,
+        "mdc_valid": true,
+        "reasons": [],
+        "review_id": "a16rv-d97a911c451095120e63",
+        "scope": "same_set_short_term",
+        "status": "short_term_improvement_observed"
+      }
+    },
+    "new_first_revision_True": {
+      "after": {
+        "delta": -2.5,
+        "improved": false,
+        "mdc_valid": true,
+        "reasons": [
+          "delta_not_above_mdc"
+        ],
+        "review_id": "a16rv-b585e00b7dc50d298da3",
+        "scope": "same_set_short_term",
+        "status": "not_confirmed"
+      },
+      "before": {
+        "delta": -2.5,
+        "improved": false,
+        "mdc_valid": true,
+        "reasons": [
+          "delta_not_above_mdc"
+        ],
+        "review_id": "a16rv-b585e00b7dc50d298da3",
+        "scope": "same_set_short_term",
+        "status": "not_confirmed"
+      }
+    },
+    "new_last_revision_False": {
+      "after": {
+        "delta": null,
+        "improved": null,
+        "mdc_valid": false,
+        "reasons": [
+          "ambiguous_rep_version_order"
+        ],
+        "review_id": "a16rv-67b13112f5bb23acd0ac",
+        "scope": "same_set_short_term",
+        "status": "not_comparable"
+      },
+      "before": {
+        "delta": -2.5,
+        "improved": false,
+        "mdc_valid": true,
+        "reasons": [
+          "delta_not_above_mdc"
+        ],
+        "review_id": "a16rv-b0f409acf51c14a1e1a0",
+        "scope": "same_set_short_term",
+        "status": "not_confirmed"
+      }
+    },
+    "new_last_revision_True": {
+      "after": {
+        "delta": -2.5,
+        "improved": false,
+        "mdc_valid": true,
+        "reasons": [
+          "delta_not_above_mdc"
+        ],
+        "review_id": "a16rv-d8be1f492a6ca686f967",
+        "scope": "same_set_short_term",
+        "status": "not_confirmed"
+      },
+      "before": {
+        "delta": -2.5,
+        "improved": false,
+        "mdc_valid": true,
+        "reasons": [
+          "delta_not_above_mdc"
+        ],
+        "review_id": "a16rv-d8be1f492a6ca686f967",
+        "scope": "same_set_short_term",
+        "status": "not_confirmed"
+      }
+    },
+    "next_set_missing": {
+      "after": {
+        "delta": null,
+        "improved": null,
+        "mdc_valid": false,
+        "reasons": [
+          "next_set_prompt_status_unknown"
+        ],
+        "review_id": "a16rv-0a81d9a4308a670b885d",
+        "scope": "next_set_unprompted",
+        "status": "pending"
+      },
+      "before": {
+        "delta": null,
+        "improved": null,
+        "mdc_valid": false,
+        "reasons": [
+          "next_set_prompt_status_unknown"
+        ],
+        "review_id": "a16rv-0a81d9a4308a670b885d",
+        "scope": "next_set_unprompted",
+        "status": "pending"
+      }
+    },
+    "next_set_no": {
+      "after": {
+        "delta": 6.0,
+        "improved": true,
+        "mdc_valid": true,
+        "reasons": [],
+        "review_id": "a16rv-e933103e56743cf7ddac",
+        "scope": "next_set_unprompted",
+        "status": "next_set_maintenance_observed"
+      },
+      "before": {
+        "delta": 6.0,
+        "improved": true,
+        "mdc_valid": true,
+        "reasons": [],
+        "review_id": "a16rv-e933103e56743cf7ddac",
+        "scope": "next_set_unprompted",
+        "status": "next_set_maintenance_observed"
+      }
+    },
+    "next_set_text": {
+      "after": {
+        "delta": null,
+        "improved": null,
+        "mdc_valid": false,
+        "reasons": [
+          "next_set_prompt_status_invalid",
+          "next_set_prompt_status_not_boolean"
+        ],
+        "review_id": "a16rv-c5e0e6ea4aaf06821500",
+        "scope": "next_set_unprompted",
+        "status": "pending"
+      },
+      "before": {
+        "delta": 6.0,
+        "improved": true,
+        "mdc_valid": true,
+        "reasons": [],
+        "review_id": "a16rv-881e38f0077e2ded701f",
+        "scope": "next_set_unprompted",
+        "status": "next_set_maintenance_observed"
+      }
+    },
+    "next_set_yes": {
+      "after": {
+        "delta": null,
+        "improved": null,
+        "mdc_valid": false,
+        "reasons": [
+          "next_set_had_prompt"
+        ],
+        "review_id": "a16rv-027fcef98876f079e507",
+        "scope": "next_set_unprompted",
+        "status": "not_eligible_next_set_prompted"
+      },
+      "before": {
+        "delta": null,
+        "improved": null,
+        "mdc_valid": false,
+        "reasons": [
+          "next_set_had_prompt"
+        ],
+        "review_id": "a16rv-027fcef98876f079e507",
+        "scope": "next_set_unprompted",
+        "status": "not_eligible_next_set_prompted"
+      }
+    },
+    "positive_flat_False": {
+      "after": {
+        "delta": 6.0,
+        "improved": true,
+        "mdc_valid": true,
+        "reasons": [],
+        "review_id": "a16rv-142a208c3b3c8897ccdf",
+        "scope": "same_set_short_term",
+        "status": "short_term_improvement_observed"
+      },
+      "before": {
+        "delta": 6.0,
+        "improved": true,
+        "mdc_valid": true,
+        "reasons": [],
+        "review_id": "a16rv-142a208c3b3c8897ccdf",
+        "scope": "same_set_short_term",
+        "status": "short_term_improvement_observed"
+      }
+    },
+    "positive_flat_True": {
+      "after": {
+        "delta": 6.0,
+        "improved": true,
+        "mdc_valid": true,
+        "reasons": [],
+        "review_id": "a16rv-2e453891a1a87f6b0acd",
+        "scope": "same_set_short_term",
+        "status": "short_term_improvement_observed"
+      },
+      "before": {
+        "delta": 6.0,
+        "improved": true,
+        "mdc_valid": true,
+        "reasons": [],
+        "review_id": "a16rv-2e453891a1a87f6b0acd",
+        "scope": "same_set_short_term",
+        "status": "short_term_improvement_observed"
+      }
+    }
+  },
+  "source": "reports/codex_review/batch7_03/business.py; before=reviewer business.json; after=business_after.json"
+}

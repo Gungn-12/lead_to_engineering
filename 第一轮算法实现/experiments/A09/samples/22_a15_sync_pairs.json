@@ -2,7 +2,7 @@
  "sample_id": "A09-B6-SAMPLE-22",
  "title": "第六批回接：A15 真实同步配对回执 → 2 个汇总事件，成员边界/计数分离；重放不重计",
  "purpose": "真实 pair_bilateral(left,right,'synchronous') 的 A01 bilateral_relation_receipt；A09 唯一写组与计数。",
- "module_version": "A09-B6-R1",
+ "module_version": "A09-B7-R5",
  "contract_version": "1.0.0",
  "evidence_level": "synthetic_interface_sample",
  "branch": "deployment",
@@ -1709,11 +1709,30 @@
        }
       ],
       "revision_time_ms": 4320.0
+     },
+     {
+      "notice_id": "a09-notice-set-a09-sample-0001",
+      "session_id": "sess-a09-sample",
+      "set_id": "set-a09-sample",
+      "set_revision": 1,
+      "reason": "ingest",
+      "earliest_affected_ms": 1000.0,
+      "affected_ids": [
+       "rep-L1",
+       "rep-L2",
+       "rep-R1",
+       "rep-R2"
+      ],
+      "replaces": [],
+      "creates": [],
+      "revision_time_ms": 4320.0
      }
     ],
     "new_event_keys": [],
     "new_replacement_ids": [],
-    "new_notice_set_revisions": [],
+    "new_notice_set_revisions": [
+     1
+    ],
     "new_group_ids": [
      "bil-bg-a15-5668e00e861f319dce0c5ee5",
      "bil-bg-a15-61444c92f4584d5326ef05f1"
@@ -2303,11 +2322,30 @@
        }
       ],
       "revision_time_ms": 4320.0
+     },
+     {
+      "notice_id": "a09-notice-set-a09-sample-0001",
+      "session_id": "sess-a09-sample",
+      "set_id": "set-a09-sample",
+      "set_revision": 1,
+      "reason": "ingest",
+      "earliest_affected_ms": 1000.0,
+      "affected_ids": [
+       "rep-L1",
+       "rep-L2",
+       "rep-R1",
+       "rep-R2"
+      ],
+      "replaces": [],
+      "creates": [],
+      "revision_time_ms": 4320.0
      }
     ],
     "new_event_keys": [],
     "new_replacement_ids": [],
-    "new_notice_set_revisions": [],
+    "new_notice_set_revisions": [
+     1
+    ],
     "new_group_ids": [
      "bil-bg-a15-5668e00e861f319dce0c5ee5",
      "bil-bg-a15-61444c92f4584d5326ef05f1"
@@ -2997,6 +3035,23 @@
        }
       ],
       "revision_time_ms": 4320.0
+     },
+     {
+      "notice_id": "a09-notice-set-a09-sample-0001",
+      "session_id": "sess-a09-sample",
+      "set_id": "set-a09-sample",
+      "set_revision": 1,
+      "reason": "ingest",
+      "earliest_affected_ms": 1000.0,
+      "affected_ids": [
+       "rep-L1",
+       "rep-L2",
+       "rep-R1",
+       "rep-R2"
+      ],
+      "replaces": [],
+      "creates": [],
+      "revision_time_ms": 4320.0
      }
     ],
     "new_event_keys": [],
@@ -3587,6 +3642,23 @@
         "session_id": "sess-a09-sample"
        }
       ],
+      "revision_time_ms": 4320.0
+     },
+     {
+      "notice_id": "a09-notice-set-a09-sample-0001",
+      "session_id": "sess-a09-sample",
+      "set_id": "set-a09-sample",
+      "set_revision": 1,
+      "reason": "ingest",
+      "earliest_affected_ms": 1000.0,
+      "affected_ids": [
+       "rep-L1",
+       "rep-L2",
+       "rep-R1",
+       "rep-R2"
+      ],
+      "replaces": [],
+      "creates": [],
       "revision_time_ms": 4320.0
      }
     ],

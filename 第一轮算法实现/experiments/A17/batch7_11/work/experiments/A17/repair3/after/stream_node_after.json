@@ -1,0 +1,1425 @@
+{
+  "normal": {
+    "mode": "emg_imu",
+    "stats": {
+      "blocksDecoded": 75,
+      "decodeErrors": 0,
+      "acceptedSteps": 75,
+      "duplicateSteps": 0,
+      "sessionMismatchSteps": 0,
+      "boxes": 75,
+      "candidates": 1,
+      "ledgerWrites": 0,
+      "countWrites": 0,
+      "promptWrites": 0,
+      "audioCalls": 0
+    },
+    "deliveredCandidates": [
+      {
+        "candidate_id": "a08:emg_imu:shadow-session:c1",
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming",
+        "source_path": "a08:causal_streaming:emg_imu",
+        "start_ms": 5000,
+        "end_ms": 5700,
+        "score": 0.6856902356902358,
+        "status": "closed",
+        "complete": true,
+        "reason": "hysteresis_exit_confirmed",
+        "event_time_ms": 5000,
+        "available_at_ms": 5800,
+        "onset_available_at_ms": 5100,
+        "n_bins": 7,
+        "segment_id": 0,
+        "session_id": "shadow-session",
+        "source_ids": [],
+        "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+      }
+    ],
+    "deliveredBoxes": 75,
+    "repeatedBoxes": [],
+    "nearJump": [
+      {
+        "box_index": 50,
+        "start_ms": 5000,
+        "end_ms": 5100,
+        "probability": 0.6856902356902358,
+        "state": "active",
+        "status": "closed",
+        "reason": "enter_confirmed",
+        "available_at_ms": 5100,
+        "watermark_ms": 5100,
+        "segment_id": 0,
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming"
+      },
+      {
+        "box_index": 51,
+        "start_ms": 5100,
+        "end_ms": 5200,
+        "probability": 0.6187369729036395,
+        "state": "active",
+        "status": "closed",
+        "reason": null,
+        "available_at_ms": 5200,
+        "watermark_ms": 5200,
+        "segment_id": 0,
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming"
+      },
+      {
+        "box_index": 61,
+        "start_ms": 6100,
+        "end_ms": 6200,
+        "probability": 0.12665940093034317,
+        "state": "rest",
+        "status": "closed",
+        "reason": null,
+        "available_at_ms": 6200,
+        "watermark_ms": 6200,
+        "segment_id": 0,
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming"
+      },
+      {
+        "box_index": 62,
+        "start_ms": 6200,
+        "end_ms": 6300,
+        "probability": 0.128974215745158,
+        "state": "rest",
+        "status": "closed",
+        "reason": null,
+        "available_at_ms": 6300,
+        "watermark_ms": 6300,
+        "segment_id": 0,
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming"
+      }
+    ],
+    "switchLog": [],
+    "final": {
+      "complete": true,
+      "coverage_complete": true,
+      "watermark_ms": 7500,
+      "gaps": [],
+      "pending": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "diagnostics": []
+    },
+    "repeat": {
+      "status": "duplicate",
+      "candidates": [],
+      "complete": true,
+      "coverage_complete": true,
+      "state": "rest",
+      "watermark_ms": 7500,
+      "available_at_ms": 7500,
+      "pending": null,
+      "diagnostics": [],
+      "ingest_pending_before": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "ingest_pending_resolved": 0,
+      "ingest_pending_remaining": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "ingest_gaps": [],
+      "has_gaps": false,
+      "gap_count": 0,
+      "has_partial_bins": false,
+      "has_unresolved_pending": false
+    }
+  },
+  "ordered": {
+    "mode": "emg_imu",
+    "stats": {
+      "blocksDecoded": 52,
+      "decodeErrors": 0,
+      "acceptedSteps": 52,
+      "duplicateSteps": 0,
+      "sessionMismatchSteps": 0,
+      "boxes": 52,
+      "candidates": 1,
+      "ledgerWrites": 0,
+      "countWrites": 0,
+      "promptWrites": 0,
+      "audioCalls": 0
+    },
+    "deliveredCandidates": [
+      {
+        "candidate_id": "a08:emg_imu:shadow-session:c1",
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming",
+        "source_path": "a08:causal_streaming:emg_imu",
+        "start_ms": 5000,
+        "end_ms": 5100,
+        "score": 0.6856902356902358,
+        "status": "interrupted",
+        "complete": false,
+        "reason": "continuity_changed:emg;continuity_changed:imu",
+        "event_time_ms": 5000,
+        "available_at_ms": 6100,
+        "onset_available_at_ms": 6100,
+        "n_bins": 1,
+        "segment_id": 0,
+        "session_id": "shadow-session",
+        "source_ids": [],
+        "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+      }
+    ],
+    "deliveredBoxes": 52,
+    "repeatedBoxes": [],
+    "nearJump": [
+      {
+        "box_index": 50,
+        "start_ms": 5000,
+        "end_ms": 5100,
+        "probability": 0.6856902356902358,
+        "state": "active",
+        "status": "closed",
+        "reason": "enter_confirmed",
+        "available_at_ms": 6100,
+        "watermark_ms": 5100,
+        "segment_id": 0,
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming"
+      },
+      {
+        "box_index": 61,
+        "start_ms": 6100,
+        "end_ms": 6200,
+        "probability": null,
+        "state": "warmup",
+        "status": "warmup",
+        "reason": "rest_reference_learning",
+        "available_at_ms": 6200,
+        "watermark_ms": 6200,
+        "segment_id": 1,
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming"
+      }
+    ],
+    "switchLog": [],
+    "final": {
+      "complete": true,
+      "coverage_complete": true,
+      "watermark_ms": 6200,
+      "gaps": [],
+      "pending": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "diagnostics": []
+    },
+    "repeat": {
+      "status": "duplicate",
+      "candidates": [],
+      "complete": true,
+      "coverage_complete": true,
+      "state": "prep",
+      "watermark_ms": 6200,
+      "available_at_ms": 6200,
+      "pending": null,
+      "diagnostics": [],
+      "ingest_pending_before": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "ingest_pending_resolved": 0,
+      "ingest_pending_remaining": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "ingest_gaps": [],
+      "has_gaps": false,
+      "gap_count": 0,
+      "has_partial_bins": false,
+      "has_unresolved_pending": false
+    }
+  },
+  "reordered": {
+    "mode": "emg_imu",
+    "stats": {
+      "blocksDecoded": 52,
+      "decodeErrors": 0,
+      "acceptedSteps": 51,
+      "duplicateSteps": 0,
+      "sessionMismatchSteps": 0,
+      "boxes": 52,
+      "candidates": 1,
+      "ledgerWrites": 0,
+      "countWrites": 0,
+      "promptWrites": 0,
+      "audioCalls": 0
+    },
+    "deliveredCandidates": [
+      {
+        "candidate_id": "a08:emg_imu:shadow-session:c1",
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming",
+        "source_path": "a08:causal_streaming:emg_imu",
+        "start_ms": 5000,
+        "end_ms": 5100,
+        "score": 0.6856902356902358,
+        "status": "interrupted",
+        "complete": false,
+        "reason": "continuity_changed:emg;continuity_changed:imu",
+        "event_time_ms": 5000,
+        "available_at_ms": 6200,
+        "onset_available_at_ms": 6200,
+        "n_bins": 1,
+        "segment_id": 0,
+        "session_id": "shadow-session",
+        "source_ids": [],
+        "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+      }
+    ],
+    "deliveredBoxes": 52,
+    "repeatedBoxes": [],
+    "nearJump": [
+      {
+        "box_index": 50,
+        "start_ms": 5000,
+        "end_ms": 5100,
+        "probability": 0.6856902356902358,
+        "state": "active",
+        "status": "closed",
+        "reason": "enter_confirmed",
+        "available_at_ms": 6200,
+        "watermark_ms": 5100,
+        "segment_id": 0,
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming"
+      },
+      {
+        "box_index": 61,
+        "start_ms": 6100,
+        "end_ms": 6200,
+        "probability": null,
+        "state": "warmup",
+        "status": "warmup",
+        "reason": "rest_reference_learning",
+        "available_at_ms": 6200,
+        "watermark_ms": 6200,
+        "segment_id": 1,
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming"
+      }
+    ],
+    "switchLog": [],
+    "final": {
+      "complete": true,
+      "coverage_complete": true,
+      "watermark_ms": 6200,
+      "gaps": [],
+      "pending": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "diagnostics": []
+    },
+    "repeat": {
+      "status": "duplicate",
+      "candidates": [],
+      "complete": true,
+      "coverage_complete": true,
+      "state": "prep",
+      "watermark_ms": 6200,
+      "available_at_ms": 6200,
+      "pending": null,
+      "diagnostics": [],
+      "ingest_pending_before": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "ingest_pending_resolved": 0,
+      "ingest_pending_remaining": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "ingest_gaps": [],
+      "has_gaps": false,
+      "gap_count": 0,
+      "has_partial_bins": false,
+      "has_unresolved_pending": false
+    }
+  },
+  "flex50": {
+    "mode": "emg_imu",
+    "stats": {
+      "blocksDecoded": 75,
+      "decodeErrors": 0,
+      "acceptedSteps": 75,
+      "duplicateSteps": 0,
+      "sessionMismatchSteps": 0,
+      "boxes": 75,
+      "candidates": 1,
+      "ledgerWrites": 0,
+      "countWrites": 0,
+      "promptWrites": 0,
+      "audioCalls": 0
+    },
+    "deliveredCandidates": [
+      {
+        "candidate_id": "a08:emg_imu:shadow-session:c1",
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming",
+        "source_path": "a08:causal_streaming:emg_imu",
+        "start_ms": 5000,
+        "end_ms": 5700,
+        "score": 0.6856902356902358,
+        "status": "closed",
+        "complete": true,
+        "reason": "hysteresis_exit_confirmed",
+        "event_time_ms": 5000,
+        "available_at_ms": 5800,
+        "onset_available_at_ms": 5100,
+        "n_bins": 7,
+        "segment_id": 0,
+        "session_id": "shadow-session",
+        "source_ids": [],
+        "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+      }
+    ],
+    "deliveredBoxes": 75,
+    "repeatedBoxes": [],
+    "nearJump": [
+      {
+        "box_index": 50,
+        "start_ms": 5000,
+        "end_ms": 5100,
+        "probability": 0.6856902356902358,
+        "state": "active",
+        "status": "closed",
+        "reason": "enter_confirmed",
+        "available_at_ms": 5100,
+        "watermark_ms": 5100,
+        "segment_id": 0,
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming"
+      },
+      {
+        "box_index": 51,
+        "start_ms": 5100,
+        "end_ms": 5200,
+        "probability": 0.6187369729036395,
+        "state": "active",
+        "status": "closed",
+        "reason": null,
+        "available_at_ms": 5200,
+        "watermark_ms": 5200,
+        "segment_id": 0,
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming"
+      },
+      {
+        "box_index": 61,
+        "start_ms": 6100,
+        "end_ms": 6200,
+        "probability": 0.12665940093034317,
+        "state": "rest",
+        "status": "closed",
+        "reason": null,
+        "available_at_ms": 6200,
+        "watermark_ms": 6200,
+        "segment_id": 0,
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming"
+      },
+      {
+        "box_index": 62,
+        "start_ms": 6200,
+        "end_ms": 6300,
+        "probability": 0.128974215745158,
+        "state": "rest",
+        "status": "closed",
+        "reason": null,
+        "available_at_ms": 6300,
+        "watermark_ms": 6300,
+        "segment_id": 0,
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming"
+      }
+    ],
+    "switchLog": [],
+    "final": {
+      "complete": true,
+      "coverage_complete": true,
+      "watermark_ms": 7500,
+      "gaps": [],
+      "pending": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "diagnostics": []
+    },
+    "repeat": {
+      "status": "duplicate",
+      "candidates": [],
+      "complete": true,
+      "coverage_complete": true,
+      "state": "rest",
+      "watermark_ms": 7500,
+      "available_at_ms": 7500,
+      "pending": null,
+      "diagnostics": [],
+      "ingest_pending_before": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "ingest_pending_resolved": 0,
+      "ingest_pending_remaining": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "ingest_gaps": [],
+      "has_gaps": true,
+      "gap_count": 1,
+      "has_partial_bins": false,
+      "has_unresolved_pending": false
+    }
+  },
+  "flex72": {
+    "mode": "emg_imu",
+    "stats": {
+      "blocksDecoded": 75,
+      "decodeErrors": 0,
+      "acceptedSteps": 76,
+      "duplicateSteps": 0,
+      "sessionMismatchSteps": 0,
+      "boxes": 75,
+      "candidates": 1,
+      "ledgerWrites": 0,
+      "countWrites": 0,
+      "promptWrites": 0,
+      "audioCalls": 0
+    },
+    "deliveredCandidates": [
+      {
+        "candidate_id": "a08:emg_imu:shadow-session:c1",
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming",
+        "source_path": "a08:causal_streaming:emg_imu",
+        "start_ms": 5000,
+        "end_ms": 5700,
+        "score": 0.6856902356902358,
+        "status": "closed",
+        "complete": true,
+        "reason": "hysteresis_exit_confirmed",
+        "event_time_ms": 5000,
+        "available_at_ms": 5800,
+        "onset_available_at_ms": 5100,
+        "n_bins": 7,
+        "segment_id": 0,
+        "session_id": "shadow-session",
+        "source_ids": [],
+        "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+      }
+    ],
+    "deliveredBoxes": 75,
+    "repeatedBoxes": [],
+    "nearJump": [
+      {
+        "box_index": 50,
+        "start_ms": 5000,
+        "end_ms": 5100,
+        "probability": 0.6856902356902358,
+        "state": "active",
+        "status": "closed",
+        "reason": "enter_confirmed",
+        "available_at_ms": 5100,
+        "watermark_ms": 5100,
+        "segment_id": 0,
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming"
+      },
+      {
+        "box_index": 51,
+        "start_ms": 5100,
+        "end_ms": 5200,
+        "probability": 0.6187369729036395,
+        "state": "active",
+        "status": "closed",
+        "reason": null,
+        "available_at_ms": 5200,
+        "watermark_ms": 5200,
+        "segment_id": 0,
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming"
+      },
+      {
+        "box_index": 61,
+        "start_ms": 6100,
+        "end_ms": 6200,
+        "probability": 0.12665940093034317,
+        "state": "rest",
+        "status": "closed",
+        "reason": null,
+        "available_at_ms": 6200,
+        "watermark_ms": 6200,
+        "segment_id": 0,
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming"
+      },
+      {
+        "box_index": 62,
+        "start_ms": 6200,
+        "end_ms": 6300,
+        "probability": 0.128974215745158,
+        "state": "rest",
+        "status": "closed",
+        "reason": null,
+        "available_at_ms": 6300,
+        "watermark_ms": 6300,
+        "segment_id": 0,
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming"
+      }
+    ],
+    "switchLog": [],
+    "final": {
+      "complete": true,
+      "coverage_complete": true,
+      "watermark_ms": 7500,
+      "gaps": [
+        {
+          "channel": "flex",
+          "stream_id": "shadow-session:flex:s1",
+          "clock_segment_id": "shadow-session:clock:0",
+          "continuity_id": "shadow-session:flex:c1",
+          "next_continuity_id": "shadow-session:flex:c2",
+          "start_ms": 7200,
+          "end_ms": 7300,
+          "start_sample_index": 360,
+          "end_sample_index": 365,
+          "reason": "packet_loss",
+          "confirmed": true
+        }
+      ],
+      "pending": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "diagnostics": []
+    },
+    "repeat": {
+      "status": "duplicate",
+      "candidates": [],
+      "complete": true,
+      "coverage_complete": true,
+      "state": "rest",
+      "watermark_ms": 7500,
+      "available_at_ms": 7500,
+      "pending": null,
+      "diagnostics": [],
+      "ingest_pending_before": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 2
+      },
+      "ingest_pending_resolved": 2,
+      "ingest_pending_remaining": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "ingest_gaps": [
+        {
+          "channel": "flex",
+          "stream_id": "shadow-session:flex:s1",
+          "clock_segment_id": "shadow-session:clock:0",
+          "continuity_id": "shadow-session:flex:c1",
+          "next_continuity_id": "shadow-session:flex:c2",
+          "start_ms": 7200,
+          "end_ms": 7300,
+          "start_sample_index": 360,
+          "end_sample_index": 365,
+          "reason": "packet_loss",
+          "confirmed": true
+        }
+      ],
+      "has_gaps": true,
+      "gap_count": 1,
+      "has_partial_bins": false,
+      "has_unresolved_pending": false
+    }
+  },
+  "lost54": {
+    "mode": "emg_imu",
+    "stats": {
+      "blocksDecoded": 55,
+      "decodeErrors": 0,
+      "acceptedSteps": 55,
+      "duplicateSteps": 0,
+      "sessionMismatchSteps": 0,
+      "boxes": 55,
+      "candidates": 1,
+      "ledgerWrites": 0,
+      "countWrites": 0,
+      "promptWrites": 0,
+      "audioCalls": 0
+    },
+    "deliveredCandidates": [
+      {
+        "candidate_id": "a08:emg_imu:shadow-session:c1",
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming",
+        "source_path": "a08:causal_streaming:emg_imu",
+        "start_ms": 5000,
+        "end_ms": 5400,
+        "score": 0.6856902356902358,
+        "status": "interrupted",
+        "complete": false,
+        "reason": "continuity_changed:emg;continuity_changed:imu",
+        "event_time_ms": 5000,
+        "available_at_ms": 5400,
+        "onset_available_at_ms": 5100,
+        "n_bins": 4,
+        "segment_id": 0,
+        "session_id": "shadow-session",
+        "source_ids": [],
+        "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+      }
+    ],
+    "deliveredBoxes": 54,
+    "repeatedBoxes": [],
+    "nearJump": [
+      {
+        "box_index": 50,
+        "start_ms": 5000,
+        "end_ms": 5100,
+        "probability": 0.6856902356902358,
+        "state": "active",
+        "status": "closed",
+        "reason": "enter_confirmed",
+        "available_at_ms": 5100,
+        "watermark_ms": 5100,
+        "segment_id": 0,
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming"
+      },
+      {
+        "box_index": 51,
+        "start_ms": 5100,
+        "end_ms": 5200,
+        "probability": 0.6187369729036395,
+        "state": "active",
+        "status": "closed",
+        "reason": null,
+        "available_at_ms": 5200,
+        "watermark_ms": 5200,
+        "segment_id": 0,
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming"
+      }
+    ],
+    "switchLog": [],
+    "final": {
+      "complete": true,
+      "coverage_complete": true,
+      "watermark_ms": 5600,
+      "gaps": [
+        {
+          "channel": "emg",
+          "stream_id": "shadow-session:emg:s1",
+          "clock_segment_id": "shadow-session:clock:0",
+          "continuity_id": "shadow-session:emg:c1",
+          "next_continuity_id": "shadow-session:emg:c2",
+          "start_ms": 5400,
+          "end_ms": 5500,
+          "start_sample_index": 2700,
+          "end_sample_index": 2750,
+          "reason": "packet_loss",
+          "confirmed": true
+        },
+        {
+          "channel": "imu",
+          "stream_id": "shadow-session:imu:s1",
+          "clock_segment_id": "shadow-session:clock:0",
+          "continuity_id": "shadow-session:imu:c1",
+          "next_continuity_id": "shadow-session:imu:c2",
+          "start_ms": 5400,
+          "end_ms": 5500,
+          "start_sample_index": 540,
+          "end_sample_index": 550,
+          "reason": "packet_loss",
+          "confirmed": true
+        },
+        {
+          "channel": "flex",
+          "stream_id": "shadow-session:flex:s1",
+          "clock_segment_id": "shadow-session:clock:0",
+          "continuity_id": "shadow-session:flex:c1",
+          "next_continuity_id": "shadow-session:flex:c2",
+          "start_ms": 5400,
+          "end_ms": 5500,
+          "start_sample_index": 270,
+          "end_sample_index": 275,
+          "reason": "packet_loss",
+          "confirmed": true
+        }
+      ],
+      "pending": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "diagnostics": []
+    },
+    "repeat": {
+      "status": "duplicate",
+      "candidates": [],
+      "complete": true,
+      "coverage_complete": true,
+      "state": "prep",
+      "watermark_ms": 5600,
+      "available_at_ms": 5600,
+      "pending": null,
+      "diagnostics": [],
+      "ingest_pending_before": {
+        "emg": 1,
+        "imu": 1,
+        "flex": 1
+      },
+      "ingest_pending_resolved": 3,
+      "ingest_pending_remaining": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "ingest_gaps": [
+        {
+          "channel": "emg",
+          "stream_id": "shadow-session:emg:s1",
+          "clock_segment_id": "shadow-session:clock:0",
+          "continuity_id": "shadow-session:emg:c1",
+          "next_continuity_id": "shadow-session:emg:c2",
+          "start_ms": 5400,
+          "end_ms": 5500,
+          "start_sample_index": 2700,
+          "end_sample_index": 2750,
+          "reason": "packet_loss",
+          "confirmed": true
+        },
+        {
+          "channel": "imu",
+          "stream_id": "shadow-session:imu:s1",
+          "clock_segment_id": "shadow-session:clock:0",
+          "continuity_id": "shadow-session:imu:c1",
+          "next_continuity_id": "shadow-session:imu:c2",
+          "start_ms": 5400,
+          "end_ms": 5500,
+          "start_sample_index": 540,
+          "end_sample_index": 550,
+          "reason": "packet_loss",
+          "confirmed": true
+        },
+        {
+          "channel": "flex",
+          "stream_id": "shadow-session:flex:s1",
+          "clock_segment_id": "shadow-session:clock:0",
+          "continuity_id": "shadow-session:flex:c1",
+          "next_continuity_id": "shadow-session:flex:c2",
+          "start_ms": 5400,
+          "end_ms": 5500,
+          "start_sample_index": 270,
+          "end_sample_index": 275,
+          "reason": "packet_loss",
+          "confirmed": true
+        }
+      ],
+      "has_gaps": true,
+      "gap_count": 3,
+      "has_partial_bins": false,
+      "has_unresolved_pending": false
+    }
+  },
+  "lost1": {
+    "mode": "emg_imu",
+    "stats": {
+      "blocksDecoded": 2,
+      "decodeErrors": 0,
+      "acceptedSteps": 2,
+      "duplicateSteps": 0,
+      "sessionMismatchSteps": 0,
+      "boxes": 2,
+      "candidates": 0,
+      "ledgerWrites": 0,
+      "countWrites": 0,
+      "promptWrites": 0,
+      "audioCalls": 0
+    },
+    "deliveredCandidates": [],
+    "deliveredBoxes": 1,
+    "repeatedBoxes": [],
+    "nearJump": [],
+    "switchLog": [],
+    "final": {
+      "complete": true,
+      "coverage_complete": true,
+      "watermark_ms": 300,
+      "gaps": [
+        {
+          "channel": "emg",
+          "stream_id": "shadow-session:emg:s1",
+          "clock_segment_id": "shadow-session:clock:0",
+          "continuity_id": "shadow-session:emg:c1",
+          "next_continuity_id": "shadow-session:emg:c2",
+          "start_ms": 100,
+          "end_ms": 200,
+          "start_sample_index": 50,
+          "end_sample_index": 100,
+          "reason": "packet_loss",
+          "confirmed": true
+        },
+        {
+          "channel": "imu",
+          "stream_id": "shadow-session:imu:s1",
+          "clock_segment_id": "shadow-session:clock:0",
+          "continuity_id": "shadow-session:imu:c1",
+          "next_continuity_id": "shadow-session:imu:c2",
+          "start_ms": 100,
+          "end_ms": 200,
+          "start_sample_index": 10,
+          "end_sample_index": 20,
+          "reason": "packet_loss",
+          "confirmed": true
+        },
+        {
+          "channel": "flex",
+          "stream_id": "shadow-session:flex:s1",
+          "clock_segment_id": "shadow-session:clock:0",
+          "continuity_id": "shadow-session:flex:c1",
+          "next_continuity_id": "shadow-session:flex:c2",
+          "start_ms": 100,
+          "end_ms": 200,
+          "start_sample_index": 5,
+          "end_sample_index": 10,
+          "reason": "packet_loss",
+          "confirmed": true
+        }
+      ],
+      "pending": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "diagnostics": []
+    },
+    "repeat": {
+      "status": "duplicate",
+      "candidates": [],
+      "complete": true,
+      "coverage_complete": true,
+      "state": "prep",
+      "watermark_ms": 300,
+      "available_at_ms": 300,
+      "pending": null,
+      "diagnostics": [],
+      "ingest_pending_before": {
+        "emg": 1,
+        "imu": 1,
+        "flex": 1
+      },
+      "ingest_pending_resolved": 3,
+      "ingest_pending_remaining": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "ingest_gaps": [
+        {
+          "channel": "emg",
+          "stream_id": "shadow-session:emg:s1",
+          "clock_segment_id": "shadow-session:clock:0",
+          "continuity_id": "shadow-session:emg:c1",
+          "next_continuity_id": "shadow-session:emg:c2",
+          "start_ms": 100,
+          "end_ms": 200,
+          "start_sample_index": 50,
+          "end_sample_index": 100,
+          "reason": "packet_loss",
+          "confirmed": true
+        },
+        {
+          "channel": "imu",
+          "stream_id": "shadow-session:imu:s1",
+          "clock_segment_id": "shadow-session:clock:0",
+          "continuity_id": "shadow-session:imu:c1",
+          "next_continuity_id": "shadow-session:imu:c2",
+          "start_ms": 100,
+          "end_ms": 200,
+          "start_sample_index": 10,
+          "end_sample_index": 20,
+          "reason": "packet_loss",
+          "confirmed": true
+        },
+        {
+          "channel": "flex",
+          "stream_id": "shadow-session:flex:s1",
+          "clock_segment_id": "shadow-session:clock:0",
+          "continuity_id": "shadow-session:flex:c1",
+          "next_continuity_id": "shadow-session:flex:c2",
+          "start_ms": 100,
+          "end_ms": 200,
+          "start_sample_index": 5,
+          "end_sample_index": 10,
+          "reason": "packet_loss",
+          "confirmed": true
+        }
+      ],
+      "has_gaps": true,
+      "gap_count": 3,
+      "has_partial_bins": false,
+      "has_unresolved_pending": false
+    }
+  },
+  "activeEnd": {
+    "mode": "emg_imu",
+    "stats": {
+      "blocksDecoded": 54,
+      "decodeErrors": 0,
+      "acceptedSteps": 54,
+      "duplicateSteps": 0,
+      "sessionMismatchSteps": 0,
+      "boxes": 54,
+      "candidates": 1,
+      "ledgerWrites": 0,
+      "countWrites": 0,
+      "promptWrites": 0,
+      "audioCalls": 0
+    },
+    "deliveredCandidates": [
+      {
+        "candidate_id": "a08:emg_imu:shadow-session:c1",
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming",
+        "source_path": "a08:causal_streaming:emg_imu",
+        "start_ms": 5000,
+        "end_ms": 5400,
+        "score": 0.6856902356902358,
+        "status": "flushed",
+        "complete": false,
+        "reason": "stream_flushed_before_exit_confirmation",
+        "event_time_ms": 5000,
+        "available_at_ms": 5400,
+        "onset_available_at_ms": 5100,
+        "n_bins": 4,
+        "segment_id": 0,
+        "session_id": "shadow-session",
+        "source_ids": [],
+        "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+      }
+    ],
+    "deliveredBoxes": 54,
+    "repeatedBoxes": [],
+    "nearJump": [
+      {
+        "box_index": 50,
+        "start_ms": 5000,
+        "end_ms": 5100,
+        "probability": 0.6856902356902358,
+        "state": "active",
+        "status": "closed",
+        "reason": "enter_confirmed",
+        "available_at_ms": 5100,
+        "watermark_ms": 5100,
+        "segment_id": 0,
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming"
+      },
+      {
+        "box_index": 51,
+        "start_ms": 5100,
+        "end_ms": 5200,
+        "probability": 0.6187369729036395,
+        "state": "active",
+        "status": "closed",
+        "reason": null,
+        "available_at_ms": 5200,
+        "watermark_ms": 5200,
+        "segment_id": 0,
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming"
+      }
+    ],
+    "switchLog": [],
+    "final": {
+      "complete": false,
+      "coverage_complete": true,
+      "watermark_ms": 5400,
+      "gaps": [],
+      "pending": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "diagnostics": []
+    },
+    "repeat": {
+      "status": "duplicate",
+      "candidates": [],
+      "complete": false,
+      "coverage_complete": true,
+      "state": "active",
+      "watermark_ms": 5400,
+      "available_at_ms": 5400,
+      "pending": null,
+      "diagnostics": [],
+      "ingest_pending_before": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "ingest_pending_resolved": 0,
+      "ingest_pending_remaining": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "ingest_gaps": [],
+      "has_gaps": false,
+      "gap_count": 0,
+      "has_partial_bins": false,
+      "has_unresolved_pending": false
+    }
+  },
+  "sameActive": {
+    "mode": "emg_imu",
+    "stats": {
+      "blocksDecoded": 75,
+      "decodeErrors": 0,
+      "acceptedSteps": 75,
+      "duplicateSteps": 0,
+      "sessionMismatchSteps": 0,
+      "boxes": 75,
+      "candidates": 0,
+      "ledgerWrites": 0,
+      "countWrites": 0,
+      "promptWrites": 0,
+      "audioCalls": 0
+    },
+    "deliveredCandidates": [],
+    "deliveredBoxes": 75,
+    "repeatedBoxes": [],
+    "nearJump": [
+      {
+        "box_index": 50,
+        "start_ms": 5000,
+        "end_ms": 5100,
+        "probability": 0.6856902356902358,
+        "state": "active",
+        "status": "closed",
+        "reason": "enter_confirmed",
+        "available_at_ms": 5100,
+        "watermark_ms": 5100,
+        "segment_id": 0,
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming"
+      },
+      {
+        "box_index": 51,
+        "start_ms": 5100,
+        "end_ms": 5200,
+        "probability": 0.6187369729036395,
+        "state": "active",
+        "status": "closed",
+        "reason": null,
+        "available_at_ms": 5200,
+        "watermark_ms": 5200,
+        "segment_id": 0,
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming"
+      },
+      {
+        "box_index": 61,
+        "start_ms": 6100,
+        "end_ms": 6200,
+        "probability": 0.12665940093034317,
+        "state": "prep",
+        "status": "closed",
+        "reason": null,
+        "available_at_ms": 6200,
+        "watermark_ms": 6200,
+        "segment_id": 0,
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming"
+      },
+      {
+        "box_index": 62,
+        "start_ms": 6200,
+        "end_ms": 6300,
+        "probability": 0.128974215745158,
+        "state": "prep",
+        "status": "closed",
+        "reason": null,
+        "available_at_ms": 6300,
+        "watermark_ms": 6300,
+        "segment_id": 0,
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming"
+      }
+    ],
+    "switchLog": [
+      {
+        "from_mode": "emg_imu",
+        "to_mode": "emg_imu",
+        "model_source": "provided",
+        "flex_polarity": 1,
+        "route": {
+          "allowed_modes": [
+            "imu",
+            "emg_imu"
+          ],
+          "disabled_reasons": {
+            "emg_imu_flex": "flex_gate_closed:calibration_missing",
+            "flex": "flex_gate_closed:calibration_missing",
+            "emg_flex": "flex_gate_closed:calibration_missing"
+          },
+          "flex_gate": {
+            "use_flex": false,
+            "reason": "calibration_missing"
+          },
+          "primary": "emg_imu",
+          "independent_flex": null,
+          "flex_fallback_modes": [],
+          "available_modalities": [
+            "emg",
+            "flex",
+            "imu"
+          ]
+        },
+        "interrupted_candidates": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5400,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "path_switch",
+            "event_time_ms": 5000,
+            "available_at_ms": 5400,
+            "onset_available_at_ms": 5100,
+            "n_bins": 4,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      }
+    ],
+    "final": {
+      "complete": true,
+      "coverage_complete": true,
+      "watermark_ms": 7500,
+      "gaps": [],
+      "pending": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "diagnostics": []
+    },
+    "repeat": {
+      "status": "duplicate",
+      "candidates": [],
+      "complete": true,
+      "coverage_complete": true,
+      "state": "prep",
+      "watermark_ms": 7500,
+      "available_at_ms": 7500,
+      "pending": null,
+      "diagnostics": [],
+      "ingest_pending_before": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "ingest_pending_resolved": 0,
+      "ingest_pending_remaining": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "ingest_gaps": [],
+      "has_gaps": false,
+      "gap_count": 0,
+      "has_partial_bins": false,
+      "has_unresolved_pending": false
+    }
+  },
+  "falseBoolean": {
+    "mode": "emg_imu",
+    "stats": {
+      "blocksDecoded": 1,
+      "decodeErrors": 0,
+      "acceptedSteps": 1,
+      "duplicateSteps": 0,
+      "sessionMismatchSteps": 0,
+      "boxes": 1,
+      "candidates": 0,
+      "ledgerWrites": 0,
+      "countWrites": 0,
+      "promptWrites": 0,
+      "audioCalls": 0
+    },
+    "deliveredCandidates": [],
+    "deliveredBoxes": 1,
+    "repeatedBoxes": [],
+    "nearJump": [],
+    "switchLog": [],
+    "final": {
+      "complete": true,
+      "coverage_complete": true,
+      "watermark_ms": 100,
+      "gaps": [],
+      "pending": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "diagnostics": []
+    },
+    "repeat": {
+      "status": "duplicate",
+      "candidates": [],
+      "complete": true,
+      "coverage_complete": true,
+      "state": "prep",
+      "watermark_ms": 100,
+      "available_at_ms": 100,
+      "pending": null,
+      "diagnostics": [],
+      "ingest_pending_before": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "ingest_pending_resolved": 0,
+      "ingest_pending_remaining": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "ingest_gaps": [],
+      "has_gaps": false,
+      "gap_count": 0,
+      "has_partial_bins": false,
+      "has_unresolved_pending": false
+    }
+  },
+  "falseString": {
+    "mode": "emg_imu",
+    "stats": {
+      "blocksDecoded": 1,
+      "decodeErrors": 0,
+      "acceptedSteps": 1,
+      "duplicateSteps": 0,
+      "sessionMismatchSteps": 0,
+      "boxes": 1,
+      "candidates": 0,
+      "ledgerWrites": 0,
+      "countWrites": 0,
+      "promptWrites": 0,
+      "audioCalls": 0
+    },
+    "deliveredCandidates": [],
+    "deliveredBoxes": 1,
+    "repeatedBoxes": [],
+    "nearJump": [],
+    "switchLog": [],
+    "final": {
+      "complete": true,
+      "coverage_complete": true,
+      "watermark_ms": 100,
+      "gaps": [],
+      "pending": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "diagnostics": []
+    },
+    "repeat": {
+      "status": "duplicate",
+      "candidates": [],
+      "complete": true,
+      "coverage_complete": true,
+      "state": "prep",
+      "watermark_ms": 100,
+      "available_at_ms": 100,
+      "pending": null,
+      "diagnostics": [],
+      "ingest_pending_before": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "ingest_pending_resolved": 0,
+      "ingest_pending_remaining": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      },
+      "ingest_gaps": [],
+      "has_gaps": false,
+      "gap_count": 0,
+      "has_partial_bins": false,
+      "has_unresolved_pending": false
+    }
+  }
+}

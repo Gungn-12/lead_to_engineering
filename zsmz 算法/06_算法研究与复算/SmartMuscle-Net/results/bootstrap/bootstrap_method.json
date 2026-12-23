@@ -1,0 +1,111 @@
+{
+  "n_boot": 10000,
+  "seed": 20261223,
+  "n_subjects": 20,
+  "halftime_for_penalized_errors_ms": 500.0,
+  "counts_recomputed": {
+    "EMG": {
+      "FN": 148,
+      "FP": 11,
+      "TP": 3025
+    },
+    "IMU": {
+      "FN": 101,
+      "FP": 74,
+      "TP": 3072
+    },
+    "FLEX": {
+      "FN": 81,
+      "FP": 0,
+      "TP": 3092
+    },
+    "EMG+IMU": {
+      "FN": 124,
+      "FP": 5,
+      "TP": 3049
+    },
+    "EMG+FLEX": {
+      "FN": 88,
+      "FP": 0,
+      "TP": 3085
+    },
+    "IMU+FLEX": {
+      "FN": 98,
+      "FP": 0,
+      "TP": 3075
+    },
+    "EMG+IMU+FLEX": {
+      "FN": 94,
+      "FP": 0,
+      "TP": 3079
+    }
+  },
+  "source": "05_训练数据与评估\\五动作成品数据与评估\\评估\\事件匹配明细.csv",
+  "hypothesis_EMG_IMU_to_three_modal": {
+    "dual_boundary_penalized_mae_ms": {
+      "value_EMG_IMU": 58.94547746612039,
+      "value_three_modal": 52.17270721714466,
+      "relative_change_pct": -11.48988953880042,
+      "delta_ci": [
+        -20.783039862278827,
+        2.126350738071113
+      ],
+      "support_improvement": false,
+      "meets_15pct_reduction": false
+    },
+    "onset_penalized_mae_ms": {
+      "value_EMG_IMU": 49.61739678537661,
+      "value_three_modal": 43.48061771194453,
+      "relative_change_pct": -12.368200411595819,
+      "delta_ci": [
+        -18.229528112482143,
+        1.2824575910348217
+      ],
+      "support_improvement": false,
+      "meets_15pct_reduction": false
+    },
+    "offset_penalized_mae_ms": {
+      "value_EMG_IMU": 68.27355814686416,
+      "value_three_modal": 60.864796722344785,
+      "relative_change_pct": -10.851582407031271,
+      "delta_ci": [
+        -23.314513925541352,
+        3.1100112263753803
+      ],
+      "support_improvement": false,
+      "meets_15pct_reduction": false
+    },
+    "event_f1": {
+      "value_EMG_IMU": 0.979283764252449,
+      "value_three_modal": 0.9849648112603967,
+      "relative_change_pct": 0.5801226585518249,
+      "delta_ci": [
+        -0.0025752174439955893,
+        0.020134221350010462
+      ],
+      "support_improvement": false,
+      "meets_15pct_reduction": null
+    },
+    "dual_boundary_f1": {
+      "value_EMG_IMU": 0.9506985707403244,
+      "value_three_modal": 0.9580934101087651,
+      "relative_change_pct": 0.7778321747851459,
+      "delta_ci": [
+        -0.007203828407081503,
+        0.02949085221931363
+      ],
+      "support_improvement": false,
+      "meets_15pct_reduction": null
+    }
+  },
+  "definition_notes": {
+    "event_f1": "packaged event matching: TP=start error<=500 ms; counts FP/FN",
+    "dual_boundary_f1": "start and end both within 500 ms; a TP whose end is outside 500 ms is counted as one FP and one FN",
+    "onset_mae_tp_ms": "mean |start error| conditional on matched TP only (coverage-sensitive)",
+    "offset_mae_tp_ms": "mean |end error| conditional on matched TP only (coverage-sensitive)",
+    "onset_penalized_mae_ms": "over all reference events, abs start error for TP, 500 ms penalty for FN",
+    "offset_penalized_mae_ms": "over all reference events, min(abs end error,500) for TP, 500 ms penalty for FN; false alarms are handled by F1/dual F1 not by MAE",
+    "dual_boundary_penalized_mae_ms": "average of onset_penalized_mae_ms and offset_penalized_mae_ms",
+    "bootstrap": "percentile paired subject-cluster bootstrap; same sampled subjects for both modes in each replicate"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "chunks": {
+    "byte_equal_previous": true,
+    "byte_equal_reviewer": false,
+    "json_equal_previous": true,
+    "reviewer_normalized_to_project_root_equal": true
+  },
+  "classes_current_vs_previous": {
+    "diff_fields": {
+      "confidence": 84
+    },
+    "max_abs_confidence_delta": 2.220446049250313e-16,
+    "n": 3165
+  },
+  "classes_current_vs_reviewer": {
+    "diff_fields": {
+      "confidence": 101
+    },
+    "max_abs_confidence_delta": 2.220446049250313e-16,
+    "n": 3165
+  },
+  "classes_reviewer_vs_previous": {
+    "diff_fields": {
+      "confidence": 97
+    },
+    "max_abs_confidence_delta": 2.220446049250313e-16,
+    "n": 3165
+  },
+  "event_snapshot_previous_equal": true,
+  "event_snapshot_reviewer_equal": true,
+  "prompt_previous_equal": true,
+  "prompt_reviewer_equal": true,
+  "reviewer_compare_summary": {
+    "diff_fields": {
+      "confidence": 97
+    },
+    "max_abs_confidence_delta": 2.220446049250313e-16,
+    "n": 3165
+  },
+  "rows_changed_sha_current_vs_previous": 36,
+  "rows_changed_sha_current_vs_reviewer": 35,
+  "run_summary_previous_bytes_equal": true,
+  "run_summary_reviewer_bytes_equal": true,
+  "single": {
+    "byte_equal_previous": true,
+    "byte_equal_reviewer": false,
+    "json_equal_previous": true,
+    "reviewer_normalized_to_project_root_equal": true
+  }
+}

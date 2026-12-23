@@ -1,0 +1,8 @@
+
+Observed versions before fix:
+contract 1.0.0
+A11 A11-B5-R1
+A09 A09-B6-R1
+A10 A10-B5-R1
+A13 A13-B5-R1
+A09 ingest_visual_candidates (self, candidates: 'Iterable[Mapping[str, Any]] | Mapping[str, Any]' = (), evidence: 'Iterable[Mapping[str, Any]] | Mapping[str, Any]' = ()) -> 'LedgerResult'

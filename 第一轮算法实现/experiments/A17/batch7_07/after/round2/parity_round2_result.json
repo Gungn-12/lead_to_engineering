@@ -1,0 +1,351 @@
+{
+  "schema_version": "a17.round2.parity_result.v1",
+  "delivery_version": "A17-B7-ROUND2-R1",
+  "node_version": "v24.15.0",
+  "tolerance": {
+    "rtol": 1e-9,
+    "atol": 1e-12
+  },
+  "comparison_mode": "contract-field projection; not a claim of full A09/A16 object equality",
+  "checks": [
+    {
+      "id": "a09.ingest_rev1",
+      "ok": true
+    },
+    {
+      "id": "a09.duplicate_rev1",
+      "ok": true
+    },
+    {
+      "id": "a09.ingest_rev2",
+      "ok": true
+    },
+    {
+      "id": "a09.duplicate_rev2",
+      "ok": true
+    },
+    {
+      "id": "a09.old_rev1_after_rev2",
+      "ok": true
+    },
+    {
+      "id": "a09.conflicting_rev2",
+      "ok": true
+    },
+    {
+      "id": "a11.turn_candidates.historical",
+      "ok": true
+    },
+    {
+      "id": "a11.resolve_phases.historical",
+      "ok": true
+    },
+    {
+      "id": "a16.get_reference.contract_projection",
+      "ok": true,
+      "note": "projection excludes per-metric checks details / visible_history / record / context_view"
+    },
+    {
+      "id": "a16.update_reference.pure_mode",
+      "ok": true
+    },
+    {
+      "id": "a16.review.control.fields",
+      "ok": true
+    },
+    {
+      "id": "a16.review.control.improved",
+      "ok": true
+    },
+    {
+      "id": "a16.review.load.fields",
+      "ok": true
+    },
+    {
+      "id": "a16.review.load.improved",
+      "ok": true
+    },
+    {
+      "id": "a16.review.time.fields",
+      "ok": true
+    },
+    {
+      "id": "a16.review.time.improved",
+      "ok": true
+    },
+    {
+      "id": "a16.review.unit.fields",
+      "ok": true
+    },
+    {
+      "id": "a16.review.unit.improved",
+      "ok": true
+    },
+    {
+      "id": "a16.review.duplicate.fields",
+      "ok": true
+    },
+    {
+      "id": "a16.review.duplicate.improved",
+      "ok": true
+    },
+    {
+      "id": "a16_feedback.decide_feedback.latest",
+      "ok": true
+    },
+    {
+      "id": "visual.short_400ms.first",
+      "ok": true
+    },
+    {
+      "id": "visual.short_400ms.replay",
+      "ok": true
+    },
+    {
+      "id": "visual.short_400ms.shape_criteria",
+      "ok": true,
+      "metrics": {
+        "duration_ms": 400,
+        "rom_deg": 119.99999999999997,
+        "min_elbow_deg": 45.00000000000003,
+        "max_elbow_deg": 165,
+        "a11_elbow_qualified": true
+      },
+      "a13": {
+        "visual_status": "available",
+        "candidate_count": 1,
+        "assess_rom_status": "achieved",
+        "assess_rom_reason": "ok",
+        "assess_rom_rom": 119.99999999999997
+      },
+      "note": "duration 400ms < old W 800ms gate"
+    },
+    {
+      "id": "visual.short_400ms.reaches_new_js_a09_ledger",
+      "ok": true,
+      "counts": {
+        "completed_roundtrip": 1,
+        "event_units": 1,
+        "attempts": 0,
+        "non_target": 0,
+        "pending": 0,
+        "refused": 0
+      },
+      "active": [
+        {
+          "id": "rep-vc-r-elb-0-400000-017eda32",
+          "revision": 1,
+          "start_ms": 0,
+          "end_ms": 400,
+          "side": "right",
+          "status": "confirmed",
+          "countable": true,
+          "count_class": "completed_roundtrip"
+        }
+      ]
+    },
+    {
+      "id": "visual.low_15deg.first",
+      "ok": true
+    },
+    {
+      "id": "visual.low_15deg.replay",
+      "ok": true
+    },
+    {
+      "id": "visual.low_15deg.shape_criteria",
+      "ok": true,
+      "metrics": {
+        "duration_ms": 1200,
+        "rom_deg": 15,
+        "min_elbow_deg": 150,
+        "max_elbow_deg": 165,
+        "a11_elbow_qualified": true
+      },
+      "a13": {
+        "visual_status": "available",
+        "candidate_count": 1,
+        "assess_rom_status": "below_target",
+        "assess_rom_reason": "rom_below_target",
+        "assess_rom_rom": 15
+      },
+      "note": "elbow ROM 15deg < old W minRom 20deg"
+    },
+    {
+      "id": "visual.low_15deg.reaches_new_js_a09_ledger",
+      "ok": true,
+      "counts": {
+        "completed_roundtrip": 1,
+        "event_units": 1,
+        "attempts": 0,
+        "non_target": 0,
+        "pending": 0,
+        "refused": 0
+      },
+      "active": [
+        {
+          "id": "rep-vc-r-elb-0-1200000-9b9ea5e4",
+          "revision": 1,
+          "start_ms": 0,
+          "end_ms": 1200,
+          "side": "right",
+          "status": "confirmed",
+          "countable": true,
+          "count_class": "completed_roundtrip"
+        }
+      ]
+    },
+    {
+      "id": "visual.peak_130_not_145.first",
+      "ok": true
+    },
+    {
+      "id": "visual.peak_130_not_145.replay",
+      "ok": true
+    },
+    {
+      "id": "visual.peak_130_not_145.shape_criteria",
+      "ok": true,
+      "metrics": {
+        "duration_ms": 1200,
+        "rom_deg": 70,
+        "min_elbow_deg": 60.00000000000001,
+        "max_elbow_deg": 130,
+        "a11_elbow_qualified": true
+      },
+      "a13": {
+        "visual_status": "available",
+        "candidate_count": 1,
+        "assess_rom_status": "achieved",
+        "assess_rom_reason": "ok",
+        "assess_rom_rom": 70
+      },
+      "note": "peak 130deg < old camera 145deg start/return gate"
+    },
+    {
+      "id": "visual.peak_130_not_145.reaches_new_js_a09_ledger",
+      "ok": true,
+      "counts": {
+        "completed_roundtrip": 1,
+        "event_units": 1,
+        "attempts": 0,
+        "non_target": 0,
+        "pending": 0,
+        "refused": 0
+      },
+      "active": [
+        {
+          "id": "rep-vc-r-elb-0-1200000-9b9ea5e4",
+          "revision": 1,
+          "start_ms": 0,
+          "end_ms": 1200,
+          "side": "right",
+          "status": "confirmed",
+          "countable": true,
+          "count_class": "completed_roundtrip"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "total_checks": 33,
+    "passed": 33,
+    "failed": 0,
+    "ok": true,
+    "first_divergence": null
+  },
+  "review_checks": {
+    "control": {
+      "status": "short_term_improvement_observed",
+      "improved": true,
+      "reasons": []
+    },
+    "load": {
+      "status": "not_comparable",
+      "improved": null,
+      "reasons": [
+        "condition_mismatch",
+        "pre_window_condition_check_failed"
+      ]
+    },
+    "time": {
+      "status": "not_comparable",
+      "improved": null,
+      "reasons": [
+        "post_available_before_event_time",
+        "post_available_before_prompt"
+      ]
+    },
+    "unit": {
+      "status": "pending",
+      "improved": null,
+      "reasons": [
+        "compensation_evidence_unavailable",
+        "compensation:metric_unit_mismatch"
+      ]
+    },
+    "duplicate": {
+      "status": "pending",
+      "improved": null,
+      "reasons": [
+        "insufficient_followup_valid_reps"
+      ]
+    }
+  },
+  "visual_chain": [
+    {
+      "id": "short_400ms",
+      "metrics": {
+        "duration_ms": 400,
+        "rom_deg": 119.99999999999997,
+        "min_elbow_deg": 45.00000000000003,
+        "max_elbow_deg": 165,
+        "a11_elbow_qualified": true
+      },
+      "a13": {
+        "visual_status": "available",
+        "candidate_count": 1,
+        "assess_rom_status": "achieved",
+        "assess_rom_reason": "ok",
+        "assess_rom_rom": 119.99999999999997
+      },
+      "reachable": true
+    },
+    {
+      "id": "low_15deg",
+      "metrics": {
+        "duration_ms": 1200,
+        "rom_deg": 15,
+        "min_elbow_deg": 150,
+        "max_elbow_deg": 165,
+        "a11_elbow_qualified": true
+      },
+      "a13": {
+        "visual_status": "available",
+        "candidate_count": 1,
+        "assess_rom_status": "below_target",
+        "assess_rom_reason": "rom_below_target",
+        "assess_rom_rom": 15
+      },
+      "reachable": true
+    },
+    {
+      "id": "peak_130_not_145",
+      "metrics": {
+        "duration_ms": 1200,
+        "rom_deg": 70,
+        "min_elbow_deg": 60.00000000000001,
+        "max_elbow_deg": 130,
+        "a11_elbow_qualified": true
+      },
+      "a13": {
+        "visual_status": "available",
+        "candidate_count": 1,
+        "assess_rom_status": "achieved",
+        "assess_rom_reason": "ok",
+        "assess_rom_rom": 70
+      },
+      "reachable": true
+    }
+  ]
+}

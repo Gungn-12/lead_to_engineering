@@ -1,0 +1,15 @@
+A18 independent acceptance A18-B2-R1 · rule A18-RULES-B2-R1
+  contracts    通过 (pass): total=10 pass=10 fail=0 blocked=0 not_run=0 na=0
+  baseline     通过 (pass): total=12 pass=12 fail=0 blocked=0 not_run=0 na=0
+  causal       未运行 (not_run): total=11 pass=0 fail=0 blocked=0 not_run=11 na=0
+  integration  未运行 (not_run): total=14 pass=0 fail=0 blocked=0 not_run=14 na=0
+  parity       未运行 (not_run): total=7 pass=0 fail=0 blocked=0 not_run=7 na=0
+  support      未运行 (not_run): total=12 pass=0 fail=0 blocked=0 not_run=12 na=0
+  TOTAL checks=66 pass=22 fail=0 blocked=0 not_run=44 not_applicable=0 defects=0 exit_code=0
+  not_run[causal]: A08 多路径活动检测与因果状态机（push_samples/flush）；A08 活动状态机；A09 统一计次；A09 连做拆分与统一计次；A16 个人参考与反馈仲裁；A16 参考与反馈
+  not_run[integration]: A04 佩戴校准与柔性形变；A05 肌电质量与接触伪迹；A06 IMU 姿态与重力轨迹；A07 分阶段肌电频谱；A08 多路径活动检测与因果状态机；A08 活动检测状态机；A09 统一计次；A10 五动作分类与备用；A11 换向点与四阶段分相；A12 启动时差与对齐；A13 视觉运动学；A14 速度损失与力矩；A15 同侧协同与双侧配对；A16 参考与反馈；A17 App 独立适配
+  not_run[parity]: A17 模型导出与 App 独立适配（models/bundles/、deployment/tests/*.test.mjs）
+  not_run[support]: A19 体重秤与平衡支撑分析（A19 入口未交付；须在无秤主线冻结后才接入）
+  wrote reports/acceptance/A18_batch2_round1/acceptance_result.json
+  wrote reports/acceptance/A18_batch2_round1/acceptance_summary.md
+  wrote reports/acceptance/A18_batch2_round1/defects.json

@@ -1,0 +1,195 @@
+{
+  "probe": "A09 batch7_02 P4a after-fix replay",
+  "status": "pass",
+  "sequence": [
+    "current(new)",
+    "repeat(new)",
+    "old_after_new(old)",
+    "restore(new)"
+  ],
+  "steps": {
+    "current": {
+      "changed": true,
+      "units": 2,
+      "completed": 3,
+      "groups": [
+        [
+          "rep-L1",
+          "rep-R2"
+        ]
+      ],
+      "receipts": [
+        {
+          "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+          "status": "unpaired",
+          "reason": "no_compatible_counterpart_within_limits",
+          "member_ids": [
+            "rep-R1"
+          ]
+        },
+        {
+          "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+          "status": "grouped",
+          "reason": null,
+          "member_ids": [
+            "rep-L1",
+            "rep-R2"
+          ]
+        }
+      ],
+      "notes": [],
+      "history_count": 1,
+      "notice_count": 4
+    },
+    "repeat": {
+      "changed": false,
+      "units": 2,
+      "completed": 3,
+      "groups": [
+        [
+          "rep-L1",
+          "rep-R2"
+        ]
+      ],
+      "receipts": [
+        {
+          "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+          "status": "unpaired",
+          "reason": "no_compatible_counterpart_within_limits",
+          "member_ids": [
+            "rep-R1"
+          ]
+        },
+        {
+          "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+          "status": "grouped",
+          "reason": null,
+          "member_ids": [
+            "rep-L1",
+            "rep-R2"
+          ]
+        }
+      ],
+      "notes": [],
+      "history_count": 1,
+      "notice_count": 4
+    },
+    "old_after_new": {
+      "changed": false,
+      "units": 2,
+      "completed": 3,
+      "groups": [
+        [
+          "rep-L1",
+          "rep-R2"
+        ]
+      ],
+      "receipts": [
+        {
+          "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+          "status": "unpaired",
+          "reason": "no_compatible_counterpart_within_limits",
+          "member_ids": [
+            "rep-R1"
+          ]
+        },
+        {
+          "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+          "status": "grouped",
+          "reason": null,
+          "member_ids": [
+            "rep-L1",
+            "rep-R2"
+          ]
+        }
+      ],
+      "notes": [
+        "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+      ],
+      "history_count": 1,
+      "notice_count": 4
+    },
+    "restore": {
+      "changed": false,
+      "units": 2,
+      "completed": 3,
+      "groups": [
+        [
+          "rep-L1",
+          "rep-R2"
+        ]
+      ],
+      "receipts": [
+        {
+          "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+          "status": "unpaired",
+          "reason": "no_compatible_counterpart_within_limits",
+          "member_ids": [
+            "rep-R1"
+          ]
+        },
+        {
+          "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+          "status": "grouped",
+          "reason": null,
+          "member_ids": [
+            "rep-L1",
+            "rep-R2"
+          ]
+        }
+      ],
+      "notes": [],
+      "history_count": 1,
+      "notice_count": 4
+    }
+  },
+  "both_api_second_check": {
+    "changed": false,
+    "units": 2,
+    "completed": 3,
+    "groups": [
+      [
+        "rep-L1",
+        "rep-R2"
+      ]
+    ],
+    "receipts": [
+      {
+        "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+        "status": "unpaired",
+        "reason": "no_compatible_counterpart_within_limits",
+        "member_ids": [
+          "rep-R1"
+        ]
+      },
+      {
+        "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+        "status": "grouped",
+        "reason": null,
+        "member_ids": [
+          "rep-L1",
+          "rep-R2"
+        ]
+      }
+    ],
+    "notes": [
+      "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+    ],
+    "history_count": 1,
+    "notice_count": 4
+  },
+  "checks": {
+    "current_units_2": true,
+    "repeat_no_change": true,
+    "old_after_new_no_change": true,
+    "old_after_new_units_still_2": true,
+    "old_after_new_group_preserved": true,
+    "old_after_new_no_spurious_history": true,
+    "old_after_new_no_spurious_notice": true,
+    "stale_rejection_noted": true,
+    "restore_no_change": true,
+    "both_apis_reject_stale": true
+  },
+  "checks_passed": 10,
+  "checks_total": 10
+}

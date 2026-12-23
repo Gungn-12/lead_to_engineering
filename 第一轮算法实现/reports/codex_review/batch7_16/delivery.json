@@ -1,0 +1,36 @@
+{
+  "entries": 65,
+  "mismatch": [],
+  "not_listed": [],
+  "added_external": [],
+  "changed": [
+    "docs/modules/A09.md",
+    "reports/handoff/A09_交接报告.md",
+    "smartmuscle/repetitions/ledger.py",
+    "tests/unit/A09/test_pairing_revision.py"
+  ],
+  "removed": [],
+  "prior_changed": [
+    "reports/handoff/A09_交接报告.md",
+    "smartmuscle/repetitions/ledger.py",
+    "tests/unit/A09/test_pairing_revision.py"
+  ],
+  "prior_count": 598,
+  "reviewed": 598,
+  "prefix": {
+    "docs/modules/A09.md": false,
+    "reports/handoff/A09_交接报告.md": true,
+    "smartmuscle/repetitions/ledger.py": false,
+    "tests/unit/A09/test_pairing_revision.py": true
+  },
+  "ledger": "1ab5e20b90669ace058fd1193832f60e60c832bdbcadb9bf60ee69741bf43244",
+  "state": "9e88a93136fe2be71426132852955deb1c266cdda163e0def36ff31eadb5bd35",
+  "before": {
+    "n": 23,
+    "mismatch": []
+  },
+  "after": {
+    "n": 23,
+    "mismatch": []
+  }
+}

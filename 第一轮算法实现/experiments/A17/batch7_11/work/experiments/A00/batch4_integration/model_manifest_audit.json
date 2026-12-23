@@ -1,0 +1,137 @@
+{
+  "a05": {
+    "manifests": {
+      "auto": {
+        "applicable_path": {
+          "boundary_source": null,
+          "production_deployed": false,
+          "streaming_eligible": false
+        },
+        "boundary_source": "a09_auto",
+        "card_boundary_counts": {
+          "a09_auto": 63
+        },
+        "card_sha_mismatches": [],
+        "delivery_version": "A05-B4-R1",
+        "feature_version": "a05_given_segment.v1.0.0",
+        "loso_fold_artifacts": 60,
+        "manifest": "models/A05/auto_segment/1.0.0/manifest.json",
+        "model_sha_mismatches": [],
+        "model_version": "1.0.0",
+        "module_version": "A05-B3-R1",
+        "ok": true,
+        "research_full_artifacts": 3
+      },
+      "given": {
+        "applicable_path": {
+          "boundary_source": null,
+          "production_deployed": null,
+          "streaming_eligible": false
+        },
+        "boundary_source": null,
+        "card_boundary_counts": {
+          "given": 63
+        },
+        "card_sha_mismatches": [],
+        "delivery_version": null,
+        "feature_version": "a05_given_segment.v1.0.0",
+        "loso_fold_artifacts": 60,
+        "manifest": "models/A05/given_segment/1.0.0/manifest.json",
+        "model_sha_mismatches": [],
+        "model_version": "1.0.0",
+        "module_version": "A05-B3-R1",
+        "ok": true,
+        "research_full_artifacts": 3
+      }
+    },
+    "ok": true
+  },
+  "a10": {
+    "deployment_backup": {
+      "available": false,
+      "key": "EMG_FLEX_WS",
+      "reason": "batch 4 reserves the A07 whole-session injection point; retrain and freeze only after batch-5 A07 features arrive"
+    },
+    "families": {
+      "auto_segment_imu": {
+        "a01_model_manifest_cards": 0,
+        "a01_model_manifest_valid": 0,
+        "card_link_mismatches": [],
+        "feature_version_mismatches": [],
+        "feature_versions": [
+          "1.0.0+imu-b",
+          "1.0.0+imu-bp",
+          "1.0.0+imu-sp"
+        ],
+        "manifest": "models/A10/auto_segment/1.0.0/manifest.json",
+        "manifest_sha256_matches_root": true,
+        "models": 63,
+        "modes": [
+          "B",
+          "BP",
+          "SP"
+        ],
+        "ok": true,
+        "roles": {
+          "full": 3,
+          "loso": 60
+        },
+        "weight_sha_mismatches": []
+      },
+      "given_segment_historical": {
+        "a01_model_manifest_cards": 42,
+        "a01_model_manifest_valid": 42,
+        "card_link_mismatches": [],
+        "feature_version_mismatches": [],
+        "feature_versions": [
+          "1.0.0+history-bin256"
+        ],
+        "manifest": "models/A10/given_segment/1.0.0/manifest.json",
+        "manifest_sha256_matches_root": true,
+        "models": 42,
+        "modes": [
+          "L",
+          "LR"
+        ],
+        "ok": true,
+        "roles": {
+          "full": 2,
+          "loso": 40
+        },
+        "weight_sha_mismatches": []
+      }
+    },
+    "ok": true,
+    "root_config": {
+      "config_version": "A10-CFG-B4-R1",
+      "path": "configs/A10/classification.v1.json",
+      "sha256": "007d3474472dd7c246eae23747a54f745cd9c28e6e20ae57235ed204daa519d8"
+    },
+    "root_config_sha_matches": true,
+    "root_manifest": "models/A10/manifest.json",
+    "root_model_count": 105
+  },
+  "all_ok": true,
+  "audit": "A00-B4-I1 model/file manifest audit",
+  "file_manifests": {
+    "A05_batch4": {
+      "files": 152,
+      "log": "experiments/A00/batch4_integration/batch4_manifest_check.log",
+      "ok": true
+    },
+    "A09": {
+      "file_manifest_present": false,
+      "note": "A09 did not provide a top-level delivery file manifest; A00 snapshot covers it."
+    },
+    "A10": {
+      "files": 262,
+      "log": "experiments/A00/batch4_integration/A10_manifest_check.log",
+      "ok": true
+    },
+    "A11": {
+      "files": 40,
+      "log": "experiments/A00/batch4_integration/A11_manifest_check.log",
+      "ok": true
+    }
+  }
+}

@@ -2,7 +2,7 @@
  "sample_id": "A09-B4-SAMPLE-07",
  "title": "部署决策 FLEX 未标定：拒拆，保留原单段一个 completed_roundtrip",
  "purpose": "标定/极性门关闭时不采纳 FLEX 间隙，也不把它当 pending；主段计一次并记拒拆原因。",
- "module_version": "A09-B6-R1",
+ "module_version": "A09-B7-R5",
  "contract_version": "1.0.0",
  "evidence_level": "synthetic_interface_sample",
  "branch": "deployment",

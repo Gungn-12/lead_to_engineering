@@ -1,0 +1,41 @@
+{
+  "affected_ids": [
+    "rep-m"
+  ],
+  "creates": [],
+  "notice_kind": "same_id_content_revision",
+  "replaces": [],
+  "resolution": "A00 consumes RecomputeNotice.to_dict(); A09 should document or add affected_ids to to_a00_notice.",
+  "schema_version": "a00.a09_interface_probe.v1",
+  "set_revision": 1,
+  "to_a00_notice_apply_error": {
+    "message": "revision notice has no creates, replaces or affected_ids",
+    "type": "RevisionError"
+  },
+  "to_a00_notice_carries_affected_ids": false,
+  "to_a00_notice_keys": [
+    "creates",
+    "earliest_affected_ms",
+    "notice_id",
+    "replaces",
+    "revision",
+    "session_id",
+    "set_id"
+  ],
+  "to_dict_apply_affected": [
+    "rep-m"
+  ],
+  "to_dict_apply_status": "applied",
+  "to_dict_keys": [
+    "affected_ids",
+    "creates",
+    "earliest_affected_ms",
+    "notice_id",
+    "reason",
+    "replaces",
+    "revision_time_ms",
+    "session_id",
+    "set_id",
+    "set_revision"
+  ]
+}

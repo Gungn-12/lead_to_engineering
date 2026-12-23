@@ -1,0 +1,1068 @@
+{
+  "module": "A15",
+  "version": "A15-B6-R1",
+  "config_version": "A15-CFG-B6-R1",
+  "contract_schema_version": "1.0.0",
+  "evidence_grade": "synthetic_constructed_only_not_independent_measured",
+  "case_count": 15,
+  "passed": 15,
+  "failed": 0,
+  "cases": [
+    {
+      "id": "A15-REQ-01-MISSING-FIFTH",
+      "title": "right 10, left lacks #5, 2000 ms spacing; 600 ms proposal tolerance < half period",
+      "input": {
+        "right_count": 10,
+        "left_indices": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "right_starts_ms": [
+          12000.0,
+          14000.0,
+          16000.0,
+          18000.0,
+          20000.0,
+          22000.0,
+          24000.0,
+          26000.0,
+          28000.0,
+          30000.0
+        ],
+        "left_starts_ms": [
+          12020.0,
+          14020.0,
+          16020.0,
+          18020.0,
+          22020.0,
+          24020.0,
+          26020.0,
+          28020.0,
+          30020.0
+        ],
+        "limits": {
+          "algorithm_version": "A15-B6-R1",
+          "config_version": "A15-CFG-B6-R1",
+          "max_time_diff_ms": 600.0,
+          "min_overlap_iou": 0.15,
+          "time_cost_weight": 0.7,
+          "overlap_cost_weight": 0.3,
+          "max_match_cost": 0.9,
+          "skip_left_cost": 1.0,
+          "skip_right_cost": 1.0,
+          "ambiguity_margin": 0.01,
+          "t3_wait_ms": 3000.0,
+          "alternating_max_overlap_ms": 0.0,
+          "session_id": null,
+          "set_id": null,
+          "clock_group_id": null
+        },
+        "evidence_grade": "synthetic"
+      },
+      "expected": {
+        "match_count": 9,
+        "unpaired": [
+          {
+            "id": "R5",
+            "side": "right"
+          }
+        ],
+        "pairs": [
+          [
+            "L1",
+            "R1"
+          ],
+          [
+            "L2",
+            "R2"
+          ],
+          [
+            "L3",
+            "R3"
+          ],
+          [
+            "L4",
+            "R4"
+          ],
+          [
+            "L6",
+            "R6"
+          ],
+          [
+            "L7",
+            "R7"
+          ],
+          [
+            "L8",
+            "R8"
+          ],
+          [
+            "L9",
+            "R9"
+          ],
+          [
+            "L10",
+            "R10"
+          ]
+        ],
+        "after_gap_has_L6_R6": true
+      },
+      "actual": {
+        "status": "partial",
+        "match_count": 9,
+        "pairs": [
+          [
+            "L1",
+            "R1"
+          ],
+          [
+            "L2",
+            "R2"
+          ],
+          [
+            "L3",
+            "R3"
+          ],
+          [
+            "L4",
+            "R4"
+          ],
+          [
+            "L6",
+            "R6"
+          ],
+          [
+            "L7",
+            "R7"
+          ],
+          [
+            "L8",
+            "R8"
+          ],
+          [
+            "L9",
+            "R9"
+          ],
+          [
+            "L10",
+            "R10"
+          ]
+        ],
+        "unpaired": [
+          {
+            "id": "R5",
+            "side": "right",
+            "reason": "no_compatible_counterpart_within_limits"
+          }
+        ],
+        "receipt_count": 10
+      },
+      "checks": {
+        "status_partial": true,
+        "nine_pairs": true,
+        "only_R5_empty": true,
+        "pairs_match": true,
+        "after_gap_no_shift": true,
+        "receipts_10": true
+      },
+      "tolerance_or_discrete_assertion": "discrete ids/counts; lag tolerance 1e-9 ms",
+      "passed": true
+    },
+    {
+      "id": "A15-REQ-01-NEAR-TIE",
+      "title": "two equal-cost symmetric matches for one right event",
+      "input": {
+        "events": [
+          {
+            "id": "L1",
+            "revision": 1,
+            "side": "left",
+            "body_site": "upper_arm",
+            "start_ms": 1600.0,
+            "end_ms": 3600.0,
+            "countable": true,
+            "status": "confirmed",
+            "session_id": "sess-a15-synth",
+            "set_id": "set-a15-synth",
+            "clock_group_id": "clock-group-a15-synth",
+            "calibration_id": "cal-left-upper-arm",
+            "calibration_version": "cal-synth-v1",
+            "reference_id": "ref-left-upper-arm"
+          },
+          {
+            "id": "L2",
+            "revision": 1,
+            "side": "left",
+            "body_site": "upper_arm",
+            "start_ms": 2400.0,
+            "end_ms": 4400.0,
+            "countable": true,
+            "status": "confirmed",
+            "session_id": "sess-a15-synth",
+            "set_id": "set-a15-synth",
+            "clock_group_id": "clock-group-a15-synth",
+            "calibration_id": "cal-left-upper-arm",
+            "calibration_version": "cal-synth-v1",
+            "reference_id": "ref-left-upper-arm"
+          },
+          {
+            "id": "R9",
+            "revision": 1,
+            "side": "right",
+            "body_site": "upper_arm",
+            "start_ms": 2000.0,
+            "end_ms": 4000.0,
+            "countable": true,
+            "status": "confirmed",
+            "session_id": "sess-a15-synth",
+            "set_id": "set-a15-synth",
+            "clock_group_id": "clock-group-a15-synth",
+            "calibration_id": "cal-right-upper-arm",
+            "calibration_version": "cal-synth-v1",
+            "reference_id": "ref-right-upper-arm"
+          }
+        ],
+        "mode": "synchronous"
+      },
+      "expected": {
+        "status": "ambiguous",
+        "accepted_matches": 0,
+        "cost_gap": 0.0,
+        "single_member_pending_receipts": 3
+      },
+      "actual": {
+        "status": "ambiguous",
+        "accepted_matches": 0,
+        "ambiguity": {
+          "reason": "near_tied_optimal_alignments",
+          "best_cost": 1.5666666666666667,
+          "runner_up_cost": 1.5666666666666667,
+          "cost_gap": 0.0,
+          "ambiguity_margin": 0.01,
+          "best_alignment": [
+            {
+              "left_id": "L1",
+              "right_id": "R9"
+            }
+          ],
+          "runner_up_alignment": [
+            {
+              "left_id": "L2",
+              "right_id": "R9"
+            }
+          ]
+        },
+        "unpaired": [
+          "ambiguous_pairing_near_tie",
+          "ambiguous_pairing_near_tie",
+          "ambiguous_pairing_near_tie"
+        ],
+        "receipt_statuses": [
+          "pending",
+          "pending",
+          "pending"
+        ],
+        "receipt_member_counts": [
+          1,
+          1,
+          1
+        ]
+      },
+      "checks": {
+        "status_ambiguous": true,
+        "no_match_accepted": true,
+        "cost_gap_zero": true,
+        "distinct_alternatives": true,
+        "only_single_member_pending": true
+      },
+      "tolerance_or_discrete_assertion": "cost gap tolerance 1e-12; discrete refusal",
+      "passed": true
+    },
+    {
+      "id": "A15-REQ-02-DELAY-GATE",
+      "title": "start difference +120±40, top-entry difference +150, up-duration difference +30±60",
+      "input": {
+        "pair": {
+          "group_event_id": "bg-a15-delay",
+          "pairing_version": "A15-B6-R1:synthetic-delay",
+          "left": {
+            "id": "rep-L9",
+            "side": "left",
+            "start_ms": 1120.0,
+            "onset_ms": 1120.0,
+            "top_entry_ms": 1650.0,
+            "top_exit_ms": 1750.0,
+            "end_ms": 2700.0
+          },
+          "right": {
+            "id": "rep-R9",
+            "side": "right",
+            "start_ms": 1000.0,
+            "onset_ms": 1000.0,
+            "top_entry_ms": 1500.0,
+            "top_exit_ms": 1600.0,
+            "end_ms": 2500.0
+          }
+        },
+        "uncertainty": {
+          "onset_diff_ms": 40.0,
+          "up_diff_ms": 60.0
+        },
+        "convention": "left_minus_right"
+      },
+      "expected": {
+        "onset_ms": 120.0,
+        "onset_interval_ms": [
+          80.0,
+          160.0
+        ],
+        "up_ms": 30.0,
+        "up_interval_ms": [
+          -30.0,
+          90.0
+        ],
+        "confirmed_claims": [
+          "left_started_later"
+        ],
+        "top_entry_relation": "undetermined_no_supplied_bound"
+      },
+      "actual": {
+        "onset_ms": 120.0,
+        "onset_interval_ms": [
+          80.0,
+          160.0
+        ],
+        "top_entry_ms": 150.0,
+        "top_entry_relation": "undetermined",
+        "up_ms": 30.0,
+        "up_interval_ms": [
+          -30.0,
+          90.0
+        ],
+        "up_relation": "uncertain",
+        "confirmed_claims": [
+          "left_started_later"
+        ]
+      },
+      "checks": {
+        "onset_value": true,
+        "onset_interval": true,
+        "top_entry_value": true,
+        "top_entry_not_claimed": true,
+        "up_value": true,
+        "up_interval_crosses_zero": true,
+        "only_start_claim": true
+      },
+      "tolerance_or_discrete_assertion": "ms absolute tolerance 1e-9; closed interval includes zero",
+      "passed": true
+    },
+    {
+      "id": "A15-REQ-02-SWAP",
+      "title": "exchange left and right; A15 uses one fixed left-minus-right convention",
+      "input": {
+        "pair": {
+          "group_event_id": "bg-a15-delay",
+          "pairing_version": "A15-B6-R1:synthetic-delay",
+          "left": {
+            "id": "rep-L9",
+            "side": "left",
+            "start_ms": 1000.0,
+            "onset_ms": 1000.0,
+            "top_entry_ms": 1500.0,
+            "top_exit_ms": 1600.0,
+            "end_ms": 2500.0
+          },
+          "right": {
+            "id": "rep-R9",
+            "side": "right",
+            "start_ms": 1120.0,
+            "onset_ms": 1120.0,
+            "top_entry_ms": 1650.0,
+            "top_exit_ms": 1750.0,
+            "end_ms": 2700.0
+          }
+        },
+        "uncertainty": {
+          "onset_diff_ms": 40.0,
+          "up_diff_ms": 60.0
+        }
+      },
+      "expected": {
+        "onset_ms": -120.0,
+        "up_ms": -30.0,
+        "confirmed_claims": [
+          "right_started_later"
+        ]
+      },
+      "actual": {
+        "onset_ms": -120.0,
+        "up_ms": -30.0,
+        "up_interval_ms": [
+          -90.0,
+          30.0
+        ],
+        "confirmed_claims": [
+          "right_started_later"
+        ]
+      },
+      "checks": {
+        "onset_negated": true,
+        "top_negated": true,
+        "up_negated": true,
+        "only_right_start_claim": true,
+        "up_still_crosses": true
+      },
+      "tolerance_or_discrete_assertion": "ms absolute tolerance 1e-9; discrete flips",
+      "passed": true
+    },
+    {
+      "id": "A15-REQ-03-IOU",
+      "title": "shoulder activity [0,100), arm [50,150), both same left side",
+      "input": {
+        "pair": {
+          "shoulder": {
+            "id": "node-shoulder",
+            "revision": 1,
+            "side": "left",
+            "body_site": "shoulder",
+            "calibration_id": "cal-shoulder",
+            "calibration_version": "v1",
+            "reference_id": "ref-shoulder",
+            "activity_intervals_ms": [
+              [
+                0,
+                100
+              ]
+            ]
+          },
+          "arm": {
+            "id": "node-upper_arm",
+            "revision": 1,
+            "side": "left",
+            "body_site": "upper_arm",
+            "calibration_id": "cal-upper_arm",
+            "calibration_version": "v1",
+            "reference_id": "ref-upper_arm",
+            "activity_intervals_ms": [
+              [
+                50,
+                150
+              ]
+            ]
+          }
+        },
+        "interval_convention": "half_open_session_ms"
+      },
+      "expected": {
+        "iou": 0.3333333333333333,
+        "intersection_ms": 50.0,
+        "union_ms": 150.0,
+        "coverage_shoulder": 0.6666666666666666,
+        "coverage_arm": 0.6666666666666666
+      },
+      "actual": {
+        "iou": 0.3333333333333333,
+        "intersection_ms": 50.0,
+        "union_ms": 150.0,
+        "coverage": {
+          "shoulder": 0.6666666666666666,
+          "arm": 0.6666666666666666
+        }
+      },
+      "checks": {
+        "coupling": true,
+        "intersection": true,
+        "union": true,
+        "coverage_kept_separate": true
+      },
+      "tolerance_or_discrete_assertion": "float abs tolerance 1e-12",
+      "passed": true
+    },
+    {
+      "id": "A15-REQ-03-EMPTY-UNION",
+      "title": "both active lists empty inside explicit [0,150) valid window",
+      "input": {
+        "pair": {
+          "shoulder": {
+            "id": "node-shoulder",
+            "revision": 1,
+            "side": "left",
+            "body_site": "shoulder",
+            "calibration_id": "cal-shoulder",
+            "calibration_version": "v1",
+            "reference_id": "ref-shoulder",
+            "activity_intervals_ms": []
+          },
+          "arm": {
+            "id": "node-upper_arm",
+            "revision": 1,
+            "side": "left",
+            "body_site": "upper_arm",
+            "calibration_id": "cal-upper_arm",
+            "calibration_version": "v1",
+            "reference_id": "ref-upper_arm",
+            "activity_intervals_ms": []
+          },
+          "valid_interval_ms": [
+            0,
+            150
+          ]
+        }
+      },
+      "expected": {
+        "iou": null,
+        "union_ms": 0.0,
+        "empty_union": true,
+        "active_disjoint": false
+      },
+      "actual": {
+        "iou": null,
+        "union_ms": 0.0,
+        "empty_union": true,
+        "active_disjoint": false,
+        "iou_reason": "no_active_overlap"
+      },
+      "checks": {
+        "iou_null": true,
+        "union_zero": true,
+        "empty_union_flag": true,
+        "not_classified_as_disjoint_activity": true
+      },
+      "tolerance_or_discrete_assertion": "discrete null/boolean",
+      "passed": true
+    },
+    {
+      "id": "A15-REQ-03-DISJOINT",
+      "title": "two valid nonempty activity intervals touch only at the half-open boundary",
+      "input": {
+        "pair": {
+          "shoulder": {
+            "id": "node-shoulder",
+            "revision": 1,
+            "side": "left",
+            "body_site": "shoulder",
+            "calibration_id": "cal-shoulder",
+            "calibration_version": "v1",
+            "reference_id": "ref-shoulder",
+            "activity_intervals_ms": [
+              [
+                0,
+                50
+              ]
+            ]
+          },
+          "arm": {
+            "id": "node-upper_arm",
+            "revision": 1,
+            "side": "left",
+            "body_site": "upper_arm",
+            "calibration_id": "cal-upper_arm",
+            "calibration_version": "v1",
+            "reference_id": "ref-upper_arm",
+            "activity_intervals_ms": [
+              [
+                50,
+                150
+              ]
+            ]
+          },
+          "valid_interval_ms": [
+            0,
+            150
+          ]
+        }
+      },
+      "expected": {
+        "iou": 0.0,
+        "union_ms": 150.0,
+        "empty_union": false,
+        "active_disjoint": true
+      },
+      "actual": {
+        "iou": 0.0,
+        "union_ms": 150.0,
+        "empty_union": false,
+        "active_disjoint": true
+      },
+      "checks": {
+        "iou_zero_not_null": true,
+        "union_nonzero": true,
+        "nonempty_union": true,
+        "disjoint": true
+      },
+      "tolerance_or_discrete_assertion": "discrete 0.0 versus None and union boolean",
+      "passed": true
+    },
+    {
+      "id": "A15-REQ-03-TWO-ARMS-ISOLATION",
+      "title": "two same-side upper-arm records must not trigger shoulder-arm or bilateral comparison",
+      "input": {
+        "pair": {
+          "shoulder": {
+            "id": "node-upper_arm",
+            "revision": 1,
+            "side": "left",
+            "body_site": "upper_arm",
+            "calibration_id": "cal-upper_arm",
+            "calibration_version": "v1",
+            "reference_id": "ref-upper_arm",
+            "activity_intervals_ms": [
+              [
+                0,
+                100
+              ]
+            ]
+          },
+          "arm": {
+            "id": "node-upper_arm",
+            "revision": 1,
+            "side": "left",
+            "body_site": "upper_arm",
+            "calibration_id": "cal-upper_arm",
+            "calibration_version": "v1",
+            "reference_id": "ref-upper_arm",
+            "activity_intervals_ms": [
+              [
+                50,
+                150
+              ]
+            ]
+          }
+        }
+      },
+      "expected": {
+        "status": "unavailable",
+        "reason": "not_shoulder_arm_pair",
+        "iou": null
+      },
+      "actual": {
+        "status": "unavailable",
+        "reason": "not_shoulder_arm_pair",
+        "iou": null,
+        "onset_order": "unavailable"
+      },
+      "checks": {
+        "refused": true,
+        "no_metric": true
+      },
+      "tolerance_or_discrete_assertion": "discrete refusal",
+      "passed": true
+    },
+    {
+      "id": "A15-STATE-DUPLICATE",
+      "title": "duplicate message replay and same message id with changed payload",
+      "input": {
+        "event": {
+          "id": "R1",
+          "revision": 1,
+          "side": "right",
+          "body_site": "upper_arm",
+          "start_ms": 1000.0,
+          "end_ms": 2200.0,
+          "countable": true,
+          "status": "confirmed",
+          "session_id": "sess-a15-synth",
+          "set_id": "set-a15-synth",
+          "clock_group_id": "clock-group-a15-synth",
+          "calibration_id": "cal-right-upper-arm",
+          "calibration_version": "cal-synth-v1",
+          "reference_id": "ref-right-upper-arm"
+        },
+        "message_id": "m1",
+        "seq": 1,
+        "replayed_event": {
+          "id": "R1",
+          "revision": 1,
+          "side": "right",
+          "body_site": "upper_arm",
+          "start_ms": 1000.0,
+          "end_ms": 2200.0,
+          "countable": true,
+          "status": "confirmed",
+          "session_id": "sess-a15-synth",
+          "set_id": "set-a15-synth",
+          "clock_group_id": "clock-group-a15-synth",
+          "calibration_id": "cal-right-upper-arm",
+          "calibration_version": "cal-synth-v1",
+          "reference_id": "ref-right-upper-arm"
+        },
+        "conflicting_event_start_ms": 1100.0
+      },
+      "expected": {
+        "first_action": "accepted",
+        "replay_action": "duplicate_message",
+        "replay_changed": false,
+        "event_count": 1,
+        "conflict_code": "message_id_conflict"
+      },
+      "actual": {
+        "first_action": "accepted",
+        "replay_action": "duplicate_message",
+        "replay_changed": false,
+        "event_count": 1,
+        "conflict_code": "message_id_conflict"
+      },
+      "checks": {
+        "first": true,
+        "replay": true,
+        "one_event": true,
+        "conflict": true
+      },
+      "tolerance_or_discrete_assertion": "discrete duplicate/conflict",
+      "passed": true
+    },
+    {
+      "id": "A15-STATE-T3-AND-WATERMARK",
+      "title": "T3 wait bounded at end_ms+500 ms; repeated watermark/rewind behavior",
+      "input": {
+        "event": {
+          "id": "R1",
+          "revision": 1,
+          "side": "right",
+          "body_site": "upper_arm",
+          "start_ms": 1000.0,
+          "end_ms": 2200.0,
+          "countable": true,
+          "status": "confirmed",
+          "session_id": "sess-a15-synth",
+          "set_id": "set-a15-synth",
+          "clock_group_id": "clock-group-a15-synth",
+          "calibration_id": "cal-right-upper-arm",
+          "calibration_version": "cal-synth-v1",
+          "reference_id": "ref-right-upper-arm"
+        },
+        "watermarks_ms": [
+          2699.0,
+          2700.0,
+          2700.0,
+          2699.0
+        ],
+        "t3_wait_ms": 500.0
+      },
+      "expected": {
+        "before_pending": [
+          "R1"
+        ],
+        "before_receipts": 0,
+        "at_deadline_receipts": 1,
+        "at_deadline_status": "unpaired",
+        "repeat_new_receipts": 0,
+        "rewind_code": "watermark_error"
+      },
+      "actual": {
+        "before_pending": [
+          "R1"
+        ],
+        "before_receipts": 0,
+        "at_deadline_receipts": 1,
+        "at_deadline_status": "unpaired",
+        "repeat_new_receipts": 0,
+        "rewind_code": "watermark_error"
+      },
+      "checks": {
+        "bounded_before": true,
+        "at_deadline": true,
+        "repeat_idempotent": true,
+        "rewind_rejected": true
+      },
+      "tolerance_or_discrete_assertion": "discrete wait/deadline/replay",
+      "passed": true
+    },
+    {
+      "id": "A15-STATE-OUT-OF-ORDER",
+      "title": "late opposite-side event with lower seq/start is accepted and matched by recomputation",
+      "input": {
+        "right": {
+          "id": "R1",
+          "revision": 1,
+          "side": "right",
+          "body_site": "upper_arm",
+          "start_ms": 1000.0,
+          "end_ms": 2200.0,
+          "countable": true,
+          "status": "confirmed",
+          "session_id": "sess-a15-synth",
+          "set_id": "set-a15-synth",
+          "clock_group_id": "clock-group-a15-synth",
+          "calibration_id": "cal-right-upper-arm",
+          "calibration_version": "cal-synth-v1",
+          "reference_id": "ref-right-upper-arm"
+        },
+        "right_seq": 10,
+        "left": {
+          "id": "L1",
+          "revision": 1,
+          "side": "left",
+          "body_site": "upper_arm",
+          "start_ms": 1020.0,
+          "end_ms": 2220.0,
+          "countable": true,
+          "status": "confirmed",
+          "session_id": "sess-a15-synth",
+          "set_id": "set-a15-synth",
+          "clock_group_id": "clock-group-a15-synth",
+          "calibration_id": "cal-left-upper-arm",
+          "calibration_version": "cal-synth-v1",
+          "reference_id": "ref-left-upper-arm"
+        },
+        "left_seq": 3,
+        "watermarks_ms": [
+          2700.0,
+          2720.0
+        ]
+      },
+      "expected": {
+        "action": "accepted",
+        "out_of_order": true,
+        "draft_pair": [
+          "L1",
+          "R1"
+        ],
+        "new_final_receipt_status": "paired"
+      },
+      "actual": {
+        "action": "accepted",
+        "out_of_order": true,
+        "draft_pairs": [
+          [
+            "L1",
+            "R1"
+          ]
+        ],
+        "new_final_receipt_status": "paired"
+      },
+      "checks": {
+        "accepted_flagged": true,
+        "recomputed_draft_match": true,
+        "final_match": true
+      },
+      "tolerance_or_discrete_assertion": "discrete order flags and ids",
+      "passed": true
+    },
+    {
+      "id": "A15-STATE-SESSION-SWITCH",
+      "title": "start_session clears events/dedupe/watermark and rejects old-session message",
+      "input": {
+        "initial_event": {
+          "id": "R1",
+          "revision": 1,
+          "side": "right",
+          "body_site": "upper_arm",
+          "start_ms": 1000.0,
+          "end_ms": 2200.0,
+          "countable": true,
+          "status": "confirmed",
+          "session_id": "sess-a15-synth",
+          "set_id": "set-a15-synth",
+          "clock_group_id": "clock-group-a15-synth",
+          "calibration_id": "cal-right-upper-arm",
+          "calibration_version": "cal-synth-v1",
+          "reference_id": "ref-right-upper-arm"
+        },
+        "new_session": "session-two",
+        "new_set": "set-two"
+      },
+      "expected": {
+        "generation": 1,
+        "clear_events": 0,
+        "old_session_code": "session_mismatch",
+        "new_pairing_status": "empty"
+      },
+      "actual": {
+        "generation": 1,
+        "clear_events": 0,
+        "old_session_code": "session_mismatch",
+        "new_pairing_status": "empty"
+      },
+      "checks": {
+        "incremented_generation": true,
+        "cleared": true,
+        "old_rejected": true
+      },
+      "tolerance_or_discrete_assertion": "discrete reset",
+      "passed": true
+    },
+    {
+      "id": "A15-STATE-STREAM-RESET",
+      "title": "reset_stream clears watermark but retains complete history and message dedupe",
+      "input": {
+        "right": {
+          "id": "R1",
+          "revision": 1,
+          "side": "right",
+          "body_site": "upper_arm",
+          "start_ms": 1000.0,
+          "end_ms": 2200.0,
+          "countable": true,
+          "status": "confirmed",
+          "session_id": "sess-a15-synth",
+          "set_id": "set-a15-synth",
+          "clock_group_id": "clock-group-a15-synth",
+          "calibration_id": "cal-right-upper-arm",
+          "calibration_version": "cal-synth-v1",
+          "reference_id": "ref-right-upper-arm"
+        },
+        "left": {
+          "id": "L1",
+          "revision": 1,
+          "side": "left",
+          "body_site": "upper_arm",
+          "start_ms": 1020.0,
+          "end_ms": 2220.0,
+          "countable": true,
+          "status": "confirmed",
+          "session_id": "sess-a15-synth",
+          "set_id": "set-a15-synth",
+          "clock_group_id": "clock-group-a15-synth",
+          "calibration_id": "cal-left-upper-arm",
+          "calibration_version": "cal-synth-v1",
+          "reference_id": "ref-left-upper-arm"
+        },
+        "watermark_ms": 3000.0,
+        "reason": "left_link_lost"
+      },
+      "expected": {
+        "before_receipts": 1,
+        "generation": 1,
+        "watermark_ms": null,
+        "events_retained": 2,
+        "replay_action": "duplicate_message"
+      },
+      "actual": {
+        "before_receipts": 1,
+        "generation": 1,
+        "watermark_ms": null,
+        "events_retained": 2,
+        "replay_action": "duplicate_message",
+        "notes": [
+          "stream_reset:left_link_lost:left-arm",
+          "retained complete event history; no ordinal pairing after interruption",
+          "prior emitted receipts remain; full replay needed if rematching changes membership"
+        ]
+      },
+      "checks": {
+        "generation_and_boundary": true,
+        "history_retained": true,
+        "dedupe_retained": true,
+        "no_ordinal_reset_note": true
+      },
+      "tolerance_or_discrete_assertion": "discrete reset/dedupe",
+      "passed": true
+    },
+    {
+      "id": "A15-STATE-T4-REVISION",
+      "title": "new side-event revision changes the unique pairing and marks replay required",
+      "input": {
+        "initial_right": [
+          [
+            1000.0,
+            2200.0
+          ],
+          [
+            3000.0,
+            4200.0
+          ]
+        ],
+        "left_revision_1": [
+          1020.0,
+          2220.0
+        ],
+        "left_revision_2": [
+          3020.0,
+          4220.0
+        ]
+      },
+      "expected": {
+        "old_pair": [
+          [
+            "L1",
+            1,
+            "R1",
+            1
+          ]
+        ],
+        "new_pair": [
+          [
+            "L1",
+            2,
+            "R2",
+            1
+          ]
+        ],
+        "note": "requires_replay: prior matched receipt membership changed"
+      },
+      "actual": {
+        "old_pair": [
+          [
+            "L1",
+            1,
+            "R1",
+            1
+          ]
+        ],
+        "new_pair": [
+          [
+            "L1",
+            2,
+            "R2",
+            1
+          ]
+        ],
+        "action": "revision_updated",
+        "notes": [
+          "newer revision replaced older event; full history re-evaluated",
+          "requires_replay: prior matched receipt membership changed",
+          "new_finalized_receipts_available"
+        ],
+        "new_receipts": 2
+      },
+      "checks": {
+        "revision_updated": true,
+        "rematched": true,
+        "replay_note": true
+      },
+      "tolerance_or_discrete_assertion": "discrete revision/id/membership",
+      "passed": true
+    },
+    {
+      "id": "A15-ALT-NO-ORDINAL-HARD-PAIR",
+      "title": "alternating mode: a missing side event breaks strict adjacency and is refused",
+      "input": {
+        "left_starts_ms": [
+          2000.0,
+          4000.0,
+          6000.0
+        ],
+        "right_starts_ms": [
+          1000.0,
+          4000.0
+        ],
+        "mode": "alternating"
+      },
+      "expected": {
+        "status": "ambiguous",
+        "accepted_matches": 0,
+        "reason": "alternating_sequence_break_not_safely_pairable"
+      },
+      "actual": {
+        "status": "ambiguous",
+        "accepted_matches": 0,
+        "ambiguity_reason": "alternating_sequence_break_not_safely_pairable",
+        "unpaired_count": 5
+      },
+      "checks": {
+        "refused": true,
+        "all_single_side": true
+      },
+      "tolerance_or_discrete_assertion": "discrete refusal; no sync lag/IoU thresholds used",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "R_compare_failed_same": true,
+  "a16_prepare": 1,
+  "a18_historical": 7,
+  "count": 8,
+  "new_this_round_count": 0,
+  "note": "No golden or old assertion was altered. Details are observations from rerunning run_batch6_acceptance/run_batch7_7c_acceptance/run_batch7_overall_acceptance and from R logs; versioned acceptance decisions remain A18/A16/A09/A11.",
+  "rows": [
+    {
+      "actual": "all_checks_ok=False; current round2_versions A16-B7FIX-R5 / A16-CFG-B7FIX-R5 / A16-B7FIX-R5 and evidence sha256 00f5df8bcf23f5a854f5b5abd5826f68b9be48f287a1c2c6a266452ecbc2c606 (4 fields differ only)",
+      "expected": "all_checks_ok=True; downstream anchor expects round2_versions A16-B6-R2 / A16-CFG-B6-R2 / A16-B6-R2 and source_round2_evidence_sha256 8c98f55bf91ca948cf62f21df25e0297b6f5732eec4bae8629f0a62fae9a6fca",
+      "family": "A16 prepare vector (1)",
+      "id": "H-1",
+      "impact": "A00 historical prepare-vector anchor only; not present offline pipeline output or a new logic failure",
+      "new_this_round": false,
+      "next_owner": "A00/A16",
+      "pending": "confirm whether to create a new versioned golden; do not change historical expectation",
+      "test": "tests/pipeline/test_batch7_prepare.py::test_python_expected_nodes_reproduce_on_this_machine",
+      "version_basis": "old experiment planned in experiments/A00/batch7_prepare/python_expected_outputs.v1.json when A16 was B6-R2; current A16 is B7FIX-R5 (R/anchor.log)"
+    },
+    {
+      "actual": "defects statuses [\"open\",\"not_reproduced\",\"open\"]; A15-B6-GAP-01 now not_reproduced (current GAP-01 probe: rejected_reasons [member_revision_mismatch], a15_new_match [[rep-L1,2,rep-R2,1]])",
+      "expected": "defects statuses [\"open\",\"open\",\"open\"] (summary still total10 pass10)",
+      "family": "A18 historical assertion (1/7)",
+      "id": "H-2",
+      "impact": "A18 batch6 historical assertion only; improvement likely, not a new regression",
+      "new_this_round": false,
+      "next_owner": "A18 (confirm with A09/A15)",
+      "pending": "A18 versioned acceptance baseline / confirm GAP-01 closure",
+      "test": "tests/unit/A18/test_batch6_acceptance.py::test_batch6_summary_10_pass_no_checklist_fail",
+      "version_basis": "old batch6 expectation recorded when A15-B6-GAP-01 was open; later A09 replan/revision-valid fixes changed behavior (current A09-B7-R5); historical expectation not refreshed"
+    },
+    {
+      "actual": "A18-B6-D01 actual == \"A09-B7-R5\"; expected_by_test remains A09-B5-R1; defect owner A11/status open",
+      "expected": "A18-B6-D01 actual == \"A09-B6-R1\" (expected_by_test A09-B5-R1)",
+      "family": "A18 historical assertion (2/7)",
+      "id": "H-3",
+      "impact": "A18 historical defect metadata only; stale upstream version pin, not algorithm failure",
+      "new_this_round": false,
+      "next_owner": "A18/A11",
+      "pending": "refresh versioned expected pin against accepted A09-B7-R5",
+      "test": "tests/unit/A18/test_batch6_acceptance.py::test_batch6_known_defects_and_minimal_examples",
+      "version_basis": "A09 has since advanced to A09-B7-R5 (current smartmuscle/repetitions); old A18 acceptance fixture hard-codes B6-R1 as actual pin"
+    },
+    {
+      "actual": "7C summary total11 pass7 fail1 blocked1 not_run2; 7C-01 fails",
+      "expected": "7C summary total11 pass8 fail0 blocked1 not_run2; all 8 pass",
+      "family": "A18 historical assertion (3/7)",
+      "id": "H-4",
+      "impact": "same root as H-5; historical 7C acceptance fixture not refreshed",
+      "new_this_round": false,
+      "next_owner": "A18/A16 (A00 integration notify)",
+      "pending": "versioned 7C baseline versus current A16",
+      "test": "tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_summary_scope_and_no_false_end_to_end",
+      "version_basis": "7C-01 compares A16 config/version: expected A16-CFG-B6-R2 / A16-B6-R2 but current A16-CFG-B7FIX-R5 / A16-B7FIX-R5; first deviation config sha a01aa629... -> 12821412..."
+    },
+    {
+      "actual": "a16_config_version A16-CFG-B7FIX-R5 and a16_algorithm_version A16-B7FIX-R5 (sha 12821412...); thresholds_equal_a16 True; parity counts 23/30; qualified takeover paths []",
+      "expected": "a16_config_version A16-CFG-B6-R2 and a16_algorithm_version A16-B6-R2 (plus a16_config_sha256 a01aa629...)",
+      "family": "A18 historical assertion (4/7)",
+      "id": "H-5",
+      "impact": "7C-01 fail and summary fail=1; no new algorithm difference",
+      "new_this_round": false,
+      "next_owner": "A18/A16",
+      "pending": "establish current A16 version config baseline without editing old expectation",
+      "test": "tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_versions_thresholds_and_config",
+      "version_basis": "A16 was repaired and is B7FIX-R5; old 7C expected B6-R2; only 7C-01 first deviation is a16_config_sha256"
+    },
+    {
+      "actual": "summary.fail == 2 (one from genuine stale 7C-01 + one tampered 7C-02)",
+      "expected": "after tampering expected 7C-02 decision_deep_equal_count, summary.fail == 1",
+      "family": "A18 historical assertion (5/7)",
+      "id": "H-6",
+      "impact": "test tamper detection still catches added issue but exact count assert assumes baseline 0",
+      "new_this_round": false,
+      "next_owner": "A18",
+      "pending": "update count relative to current baseline after fixing historical expected",
+      "test": "tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_tampered_expected_detected",
+      "version_basis": "cascade of H-5: baseline already has fail1; tamper adds fail1"
+    },
+    {
+      "actual": "total11 pass7 fail1 blocked1 not_run2 (same as H-4)",
+      "expected": "overall.round_summaries[\"7C\"].summary total11 pass8 fail0 blocked1 not_run2",
+      "family": "A18 historical assertion (6/7)",
+      "id": "H-7",
+      "impact": "historical overall rollup only; same root as H-4/H-5",
+      "new_this_round": false,
+      "next_owner": "A18/A16",
+      "pending": "recompute after historical 7C expectation versioned",
+      "test": "tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_round_summaries",
+      "version_basis": "same current A16-B7FIX-R5 config causes 7C-01 fail"
+    },
+    {
+      "actual": "validated_path_refs=21, all_refs_ok False; mismatched [\"configs/A16/coaching.v1.json\"]; all other 20 match; versions.A16_threshold_source recorded A16-CFG-B6-R2",
+      "expected": "batch8 baseline validated_path_refs=21 and all_refs_ok True",
+      "family": "A18 historical assertion (7/7)",
+      "id": "H-8",
+      "impact": "A18 historical baseline digest only; no live A00 path impact",
+      "new_this_round": false,
+      "next_owner": "A18/A00/A16",
+      "pending": "versioned new baseline (do not overwrite old); confirm accepted A16 config",
+      "test": "tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_baseline_digest_verified",
+      "version_basis": "historical batch8 baseline references old A16-B6-R2 coaching.v1.json; current A16-CFG-B7FIX-R5 changed its config. Old baseline not updated."
+    }
+  ],
+  "schema_version": "a00.batch7_12.historical_failures.v1",
+  "source": [
+    "R/pytest.log",
+    "R/anchor.log",
+    "R/compare.json",
+    "tests/unit/A18/test_batch6_acceptance.py",
+    "tests/unit/A18/test_batch7_7c_acceptance.py",
+    "tests/unit/A18/test_batch7_overall_acceptance.py"
+  ]
+}

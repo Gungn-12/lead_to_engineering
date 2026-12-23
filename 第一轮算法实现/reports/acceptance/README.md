@@ -4,6 +4,9 @@
 |---|---|---|---|
 | 第 7 批 7A（2026-12-21） | `A18-B7A-R1`, rule `A18-RULES-B7A-R1`, contract `1.0.0`, A17 `A17-B7A-R1` | A18 7A 细分 **10/10 通过**；8 真 bundle+2 fixture、A05 不导出；列序/MDF/阈值等号/平票/86项 Python↔JS parity全部过；7B/7C not_run；全库 **1272 tests=1271 pass/1 fail**（A11 stale pin 前批未修） | [A18_batch7_7a_round1/summary.md](A18_batch7_7a_round1/summary.md) · [results_by_id.json](A18_batch7_7a_round1/results_by_id.json) · [a17_checklist.json](A18_batch7_7a_round1/a17_checklist.json) |
 | 第 7 批 7B（2026-12-21） | `A18-B7B-R1`, rule `A18-RULES-B7B-R1`, 被验 A17-B7B-R1 | **shadow candidate 主链通过**：7B-01…10 pass；独立重跑 29/29、无最早差异、零重复计数/发声；**7B-11 not_run**（JS A09/A11 仅 Python local injection，7C 未做）；全库（排除A17目录）1273=1272/1已知A11 | [summary.md](A18_batch7_7b_round1/summary.md) · [results_by_id.json](A18_batch7_7b_round1/results_by_id.json) · [difference_audit.json](A18_batch7_7b_round1/difference_audit.json) |
+| 第 7 批 7C（2026-12-21） | `A18-B7C-R1`, rule `A18-RULES-B7C-R1`, 被验 A17-B7C-R1 | **7C prompt 层通过**：8 pass /0 fail /1 blocked /2 not_run；14 decision deep-equal、23/23 parity、30/30 mode；生产 takeover qualifiedPaths=[] fail-closed，仅 testOnly 回退状态机；JS A09/A11/A16 未移植 | [summary.md](A18_batch7_7c_round1/summary.md) · [results_by_id.json](A18_batch7_7c_round1/results_by_id.json) |
+| 第 7 批整体（2026-12-21） | `A18-B7-ALL-R1`, rule `A18-RULES-B7-ALL-R1` | 官方 A17-01…04 **2 pass /2 blocked**：A17-01、A17-03 blocked；整体 `blocked_not_all_passed`；18/18 算法入口，无秤 1316 tests=1315 pass/1 fail（A11旧pin）；A00 baseline 21 refs 校验全过 | [summary.md](A18_batch7_overall_round1/summary.md) · [batch7_overall_result.json](A18_batch7_overall_round1/batch7_overall_result.json) · [batch8_baseline_reference.v1.json](A18_batch7_overall_round1/batch8_baseline_reference.v1.json) |
+| 第 7 批返修后复验（2026-12-21） | `A18-B7-RETRY1-R1`, rule `A18-RULES-B7-RETRY1-R1` | **动态复验**：14 编号=11 pass/0 fail/3 blocked；S1–S4/P2/P3 旧树全失败→当前全修复；官方 A17-01 blocked、A17-02 pass、A17-03 blocked、A17-04 pass；A00-04 blocked、A16-02/A11-P6/A09-P4 pass。R1 保留只读；全库隔离1362 pass/10 stale failures | [summary.md](A18_batch7_retry1_round1/summary.md) · [results_by_id.json](A18_batch7_retry1_round1/results_by_id.json) · [counterexamples.json](A18_batch7_retry1_round1/counterexamples.json) |
 | 第 6 批（2026-12-21） | `A18-B6-R1`, rule `A18-RULES-B6-R1`, contract `1.0.0`, A00 `A00-B6-I1` | 清单 10 项 **10 通过 /0 失败**；写入顺序 pass；场景 A/B **not_run**；算法01–18清单18/18；**全库1245 tests=1244 pass/1 fail**（A11 stale pin A18-B6-D01）；GAP-01/02 open | [A18_batch6_round1/summary.md](A18_batch6_round1/summary.md) · [results_by_id.json](A18_batch6_round1/results_by_id.json) · [algorithm_inventory.json](A18_batch6_round1/algorithm_inventory.json) · [scenario_audit.json](A18_batch6_round1/scenario_audit.json) · [write_order.json](A18_batch6_round1/write_order.json) |
 | 第 5 批（2026-12-21） | `A18-B5-R1`, rule `A18-RULES-B5-R1`, contract `1.0.0`, A00 `A00-B5-I1` | 第5批新编号 A06/A07/A12/A13 **13/13 通过**；加 A09-04/A10-04/A11-B5/A11-03 回接 **17项=16通过/0失败/1阻塞**（A09-04 A15 回执）；三种 MDF、时间轴隔离、ROM 统计通过；全库 **971 passed**；A18-B4-D01 已关闭 | [A18_batch5_round1/summary.md](A18_batch5_round1/summary.md) · [results_by_id.json](A18_batch5_round1/results_by_id.json) · [special_checks.json](A18_batch5_round1/special_checks.json) · [blockers.json](A18_batch5_round1/blockers.json) |
 | 第 4 批（2026-12-21） | `A18-B4-R1`, contract `1.0.0`, A00 `A00-B4-I1` | 13 项：**11 通过 / 0 失败 / 2 阻塞**（A09-04 真实 A13/A15、A10-04 A07 重训）；H01–H07 **7/7 通过**；SIM06:curl 单场链通过；确认 1 个 A09 接口缺陷 A18-B4-D01 | [A18_batch4_round1/summary.md](A18_batch4_round1/summary.md) · [results_by_id.json](A18_batch4_round1/results_by_id.json) · [blockers.json](A18_batch4_round1/blockers.json) · [minimal_failure_examples.json](A18_batch4_round1/minimal_failure_examples.json) |
@@ -107,3 +110,34 @@
   （既有 A11 stale pin A18-B6-D01）。
 - 7A 历史 manifest 追记：7B 合法改动 8 个原 7A manifest 文件；A18 7A 测试改用 7A 当时的
   75/75 成功 check log 保持 point-in-time，未改旧结论。
+
+
+## 第 7 批 7C 与整体（A18-B7C-R1 / A18-B7-ALL-R1）说明
+
+- `A18_batch7_7c_round1/summary.md`：7C-01…08 pass；**7C-09 blocked**（生产 takeover fail-closed），
+  **7C-10 not_run**（JS A09/A11/A16 未移植），**7C-11 not_run**（真实设备/audio）。14 个 A16 decision
+  Python↔JS 全字段 deep-equal、7C parity 23/23、mode 30/30（只有 testOnly 显式接管、rollback 到 shadow/
+  closed；qualified_takeover_paths=[]；不把夹具当生产资格）。
+- `A18_batch7_overall_round1/summary.md`：官方 A17-01 blocked、A17-02 pass（分层）、A17-03 blocked、A17-04 pass
+  → **整体未通过** `overall_pass=false`。JS A09 修订/A11 分相/A16 reference-review-update 仍缺；
+  短<800ms/低<20°/145°候选链未实现未测；production takeover 未开放。
+- 回归：A18 7C 新 11 tests、A18 全部 126 tests 通过；非 A17 原目录 1294 tests=1293 pass/1 fail；
+  A17 镜像 22 passed，合并覆盖 1316 tests=1315 pass/1 fail；唯一失败 A11旧pin A18-B6-D01。未在原目录
+  重跑 A17（避免写其证据）。A00 integration记录/清单已被读取并复核。
+- 第八批基线：`experiments/A00/batch7_integration/batch8_baseline_digest.v1.json` SHA
+  `1f96240e…168e`；A18 21 个路径 SHA 重算 0 失配；在
+  `A18_batch7_overall_round1/batch8_baseline_reference.v1.json` 保留完整摘要（输入/输出/模型/参数）。
+
+
+## 第 7 批返修后动态复验（A18-B7-RETRY1-R1）
+
+- R1 报告保留只读；本轮新建 `A18_batch7_retry1_round1/`。读取 Codex 第七批准核全文后，先以 `git archive HEAD`
+  (70ed439) 隔离旧树运行 probes，确认 S1–S4/P2/P3 全部失败（与 reviewer probes 文件相同）；当前树同 probes 全修复。
+- 本轮动态 `by_id`：S1–S4 pass、P2/P3 pass；A17-01 **blocked**（7A86/7B29/7C23/round2 33 局部全过，窄 JS A09/A11/A16 已有，
+  但不是 single full chain，A00 candidate ready=false）；A17-02 **pass**；A17-03 **blocked**（400ms/15°/peak130<145
+  三条合成边界候选 reachable true、W未变，但无 JS A13/video/完整链）；A17-04 **pass**。
+- 关联：A16-02 **pass**（139 tests，P2/P3）；A11-P6 **pass**（69 tests、P6 specific1、旧 pin已删；A09 已 B7 但
+  A11 snapshot 仍写 B6 → 4 文件 hash 不符、需 A11 刷新 snapshot）；A09-P4 **pass**（99 tests、pairing5、event_units2/groups1）；
+  **A00-04 blocked**：candidate only ready=false/dispatch=false/no process_stream；GAP-02 仍开。
+- 全库隔离复跑 **1362 passed /10 failed**：1 A00 old anchor +9 A18 R1 stale snapshot assertions（未改 R1 结果）。
+  `test_summary.json` 详细列 nodeids；不报全绿。分级矩阵：synthetic / local-only / raw input replay / complete chain blocked / real device not_run。

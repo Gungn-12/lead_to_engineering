@@ -1,0 +1,94 @@
+............F........................................................... [  4%]
+........................................................................ [  9%]
+........................................................................ [ 13%]
+........................................................................ [ 18%]
+........................................................................ [ 22%]
+........................................................................ [ 27%]
+........................................................................ [ 32%]
+........................................................................ [ 36%]
+........................................................................ [ 41%]
+........................................................................ [ 45%]
+........................................................................ [ 50%]
+........................................................................ [ 55%]
+........................................................................ [ 59%]
+........................................................................ [ 64%]
+........................................................................ [ 68%]
+........................................................................ [ 73%]
+........................................................................ [ 78%]
+........................................................................ [ 82%]
+........................................................................ [ 87%]
+........................................................................ [ 91%]
+................F......F..........................FF.......F..F......F.. [ 96%]
+.......................................................                  [100%]
+=================================== FAILURES ===================================
+_____________ test_python_expected_nodes_reproduce_on_this_machine _____________
+tests/pipeline/test_batch7_prepare.py:91: in test_python_expected_nodes_reproduce_on_this_machine
+    assert result["all_checks_ok"] is True, result
+E   AssertionError: {'a08_modes': 7, 'all_checks_ok': False, 'checks': {'a07_filter_matches_current_python': True, 'a08_7_modes_match_curr...sification_match': True, ...}, 'input_sha256': '2de1a327644a59836459bd6934f0e543a1f1c4e23e4a3f040cfa6370842589d1', ...}
+E   assert False is True
+________________ test_batch6_summary_10_pass_no_checklist_fail _________________
+tests/unit/A18/test_batch6_acceptance.py:31: in test_batch6_summary_10_pass_no_checklist_fail
+    assert [d["status"] for d in result["defects"]] == ["open", "open", "open"]
+E   AssertionError: assert ['open', 'not...uced', 'open'] == ['open', 'open', 'open']
+E     
+E     At index 1 diff: 'not_reproduced' != 'open'
+E     Use -v to get more diff
+________________ test_batch6_known_defects_and_minimal_examples ________________
+tests/unit/A18/test_batch6_acceptance.py:172: in test_batch6_known_defects_and_minimal_examples
+    assert d[0]["expected_by_test"] == "A09-B5-R1" and d[0]["actual"] == "A09-B6-R1"
+E   AssertionError: assert ('A09-B5-R1' == 'A09-B5-R1'
+E     
+E       A09-B5-R1 and 'A09-B7-R5' == 'A09-B6-R1'
+E     
+E     - A09-B6-R1
+E     ?      ^  ^
+E     + A09-B7-R5
+E     ?      ^  ^)
+______________ test_batch7c_summary_scope_and_no_false_end_to_end ______________
+tests/unit/A18/test_batch7_7c_acceptance.py:22: in test_batch7c_summary_scope_and_no_false_end_to_end
+    assert result["summary"] == {"total": 11, "pass": 8, "fail": 0, "blocked": 1, "not_run": 2, "not_applicable": 0}
+E   AssertionError: assert {'blocked': 1..._run': 2, ...} == {'blocked': 1..._run': 2, ...}
+E     
+E     Omitting 4 identical items, use -vv to show
+E     Differing items:
+E     {'fail': 1} != {'fail': 0}
+E     {'pass': 7} != {'pass': 8}
+E     Use -v to get more diff
+_________________ test_batch7c_versions_thresholds_and_config __________________
+tests/unit/A18/test_batch7_7c_acceptance.py:38: in test_batch7c_versions_thresholds_and_config
+    assert a["a16_config_version"] == "A16-CFG-B6-R2" and a["a16_algorithm_version"] == "A16-B6-R2"
+E   AssertionError: assert ('A16-CFG-B7FIX-R5' == 'A16-CFG-B6-R2'
+E     
+E     - A16-CFG-B6-R2
+E     ?          ^  ^
+E     + A16-CFG-B7FIX-R5
+E     ?          ^^^^  ^)
+___________________ test_batch7c_tampered_expected_detected ____________________
+tests/unit/A18/test_batch7_7c_acceptance.py:168: in test_batch7c_tampered_expected_detected
+    assert r["summary"]["fail"] == 1
+E   assert 2 == 1
+_____________________ test_batch7_overall_round_summaries ______________________
+tests/unit/A18/test_batch7_overall_acceptance.py:33: in test_batch7_overall_round_summaries
+    assert result["round_summaries"]["7C"]["summary"] == {"total": 11, "pass": 8, "fail": 0, "blocked": 1, "not_run": 2, "not_applicable": 0}
+E   AssertionError: assert {'blocked': 1..._run': 2, ...} == {'blocked': 1..._run': 2, ...}
+E     
+E     Omitting 4 identical items, use -vv to show
+E     Differing items:
+E     {'fail': 1} != {'fail': 0}
+E     {'pass': 7} != {'pass': 8}
+E     Use -v to get more diff
+_________________ test_batch7_overall_baseline_digest_verified _________________
+tests/unit/A18/test_batch7_overall_acceptance.py:106: in test_batch7_overall_baseline_digest_verified
+    assert b["validated_path_refs"] == 21 and b["all_refs_ok"] is True
+E   assert (21 == 21 and False is True)
+- generated xml file: /Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_10/full.xml -
+=========================== short test summary info ============================
+FAILED tests/pipeline/test_batch7_prepare.py::test_python_expected_nodes_reproduce_on_this_machine
+FAILED tests/unit/A18/test_batch6_acceptance.py::test_batch6_summary_10_pass_no_checklist_fail
+FAILED tests/unit/A18/test_batch6_acceptance.py::test_batch6_known_defects_and_minimal_examples
+FAILED tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_summary_scope_and_no_false_end_to_end
+FAILED tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_versions_thresholds_and_config
+FAILED tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_tampered_expected_detected
+FAILED tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_round_summaries
+FAILED tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_baseline_digest_verified
+8 failed, 1559 passed in 70.66s (0:01:10)

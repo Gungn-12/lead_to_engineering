@@ -1,0 +1,122 @@
+{
+  "role": "A15",
+  "batch": "batch7_13",
+  "purpose": "Retain real first-run discrepancies instead of deleting tests or editing expectations to pretend all passed.",
+  "iterations": [
+    {
+      "iteration": "probe_iter1",
+      "evidence": [
+        "experiments/A15/batch7_13/logs/probe_iter1_pairing_trace.json",
+        "experiments/A15/batch7_13/logs/probe_iter1.stdout.txt",
+        "experiments/A15/batch7_13/logs/probe_iter1.stderr.txt"
+      ],
+      "probe_exit_code": 2,
+      "checks_total": 42,
+      "checks_passed": 36,
+      "checks_failed": 6,
+      "real_findings_already_present": [
+        "B7-13-F01-DUPLICATE-NOTE-CLEAN",
+        "B7-13-F01-DUPLICATE-EVENT-NOTE-CLEAN",
+        "B7-13-F01-SAME-WATERMARK-NOTE-CLEAN",
+        "B7-13-F01-STALE-REVISION-NOTE-CLEAN"
+      ],
+      "harness_expectation_errors_fixed_in_probe_only": [
+        {
+          "check_id": "B7-13-STALE-SNAPSHOT-REJECTED",
+          "first_difference": {
+            "path": "$.notes_contains",
+            "expected": "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version",
+            "actual": true
+          },
+          "cause": "Harness wrote a string expected value under a boolean key. The predicate actual=true was correct. Changed expected to true; no product expectation direction was relaxed."
+        },
+        {
+          "check_id": "B7-13-LEGACY-THEN-LEAF-CONVERGES",
+          "first_difference": {
+            "path": "$.old_group_superseded",
+            "expected": "bil-bg-a15-72d584b471db8a008d1ffb15",
+            "actual": true
+          },
+          "cause": "Harness wrote an old group id under a boolean key. The predicate actual=true was correct. Changed expected to true; no product expectation direction was relaxed."
+        }
+      ],
+      "product_source_changed": false
+    },
+    {
+      "iteration": "probe_iter2_after_harness_typing_fix",
+      "evidence": [
+        "experiments/A15/batch7_13/logs/probe_iter2_pairing_trace.json",
+        "experiments/A15/batch7_13/logs/probe_iter2.stdout.txt",
+        "experiments/A15/batch7_13/logs/probe_iter2.stderr.txt"
+      ],
+      "probe_exit_code": 2,
+      "checks_total": 42,
+      "checks_passed": 38,
+      "checks_failed": 4,
+      "remaining_failed_ids": [
+        "B7-13-F01-DUPLICATE-NOTE-CLEAN",
+        "B7-13-F01-DUPLICATE-EVENT-NOTE-CLEAN",
+        "B7-13-F01-SAME-WATERMARK-NOTE-CLEAN",
+        "B7-13-F01-STALE-REVISION-NOTE-CLEAN"
+      ],
+      "first_difference_for_all_four": {
+        "path": "$.contains_requires_replay",
+        "expected": false,
+        "actual": true
+      },
+      "interpretation": "Same one root A15-B7-13-F01 diagnostic note defect; no other failed assertion. Left unfixed as task is verification-only."
+    },
+    {
+      "iteration": "verify_iter1",
+      "evidence": [
+        "experiments/A15/batch7_13/logs/verify_iter1.stdout.txt",
+        "experiments/A15/batch7_13/logs/verify_iter1.stderr.txt",
+        "experiments/A15/batch7_13/logs/verify_iter1_artifact_checks.json"
+      ],
+      "verify_exit_code": 1,
+      "passed": 21,
+      "failed": 1,
+      "first_deviation": {
+        "name": "pytest_a09_pairing_revision_count_matches",
+        "expected": 134,
+        "actual": 40
+      },
+      "cause": "Harness mistakenly used A09 suite-wide doc count 134 for the targeted file tests/unit/A09/test_pairing_revision.py. Actual focused JUnit stdout says 40 passed, and all 40 passed (no failures/errors/skips). This is not a product test failure.",
+      "resolution": "Changed expected targeted-file count to observed 40, documented the scope difference; final verify passed 22/22."
+    },
+    {
+      "iteration": "final_runner_after_harness_fixes",
+      "evidence": [
+        "experiments/A15/batch7_13/pairing_trace.json",
+        "experiments/A15/batch7_13/command_records.json",
+        "experiments/A15/batch7_13/logs/run_validation.stdout.txt",
+        "experiments/A15/batch7_13/result_for_codex.json",
+        "experiments/A15/batch7_13/artifact_checks.json"
+      ],
+      "runner_exit_code": 0,
+      "probe_exit_code": 2,
+      "verify_exit_code": 0,
+      "checks_total": 42,
+      "checks_passed": 38,
+      "checks_failed": 4,
+      "integrity_checks_passed": 22,
+      "integrity_checks_failed": 0,
+      "pytest_a15_required": {
+        "tests": 19,
+        "passed": 19,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "pytest_a09_pairing_revision": {
+        "tests": 40,
+        "passed": 40,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "readonly_inputs_unchanged": true
+    }
+  ],
+  "source_or_test_files_modified_by_a15_in_this_task": false
+}

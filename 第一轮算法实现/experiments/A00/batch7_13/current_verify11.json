@@ -1,0 +1,42 @@
+{
+  "checks": {
+    "control.setup.latest": true,
+    "A11.latest": true,
+    "control.setup.original_id": true,
+    "A11.original_id": true,
+    "control.setup.fresh": true,
+    "control.fresh": true,
+    "control.setup.old_content_new_id": true,
+    "A11.old_content_new_id": true,
+    "control.setup.original_time": true,
+    "A11.original_time": true,
+    "control.gap_wrap": true,
+    "control.time_matrix": true,
+    "control.no_jump": true,
+    "control.interrupts": true,
+    "A17.absent": true,
+    "A17.regular": true,
+    "A17.variable": true
+  },
+  "failed": [],
+  "timing": {
+    "absent": {
+      "n": 20,
+      "before_event": 0,
+      "before_onset": 0,
+      "before_end": 0
+    },
+    "regular": {
+      "n": 20,
+      "before_event": 0,
+      "before_onset": 0,
+      "before_end": 0
+    },
+    "variable": {
+      "n": 20,
+      "before_event": 0,
+      "before_onset": 0,
+      "before_end": 0
+    }
+  }
+}

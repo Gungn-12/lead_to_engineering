@@ -1,0 +1,913 @@
+{
+ "schema_version": "a18.acceptance.batch7_overall.result.v1",
+ "acceptance_version": "A18-B7-ALL-R1",
+ "rule_version": "A18-RULES-B7-ALL-R1",
+ "contract_version": "1.0.0",
+ "round": "7-overall",
+ "root": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+ "upstream_versions": {
+  "A17": "A17-B7C-R1",
+  "A16": "A16-B6-R2",
+  "A16_config": "A16-CFG-B6-R2",
+  "A09": "A09-B6-R1",
+  "A08": "A08-B3-R1",
+  "A10": "A10-B5-R1",
+  "A07": "A07-B5-R1"
+ },
+ "round_summaries": {
+  "7A": {
+   "acceptance_version": "A18-B7A-R1",
+   "summary": {
+    "total": 10,
+    "pass": 10,
+    "fail": 0,
+    "blocked": 0,
+    "not_run": 0,
+    "not_applicable": 0
+   }
+  },
+  "7B": {
+   "acceptance_version": "A18-B7B-R1",
+   "summary": {
+    "total": 11,
+    "pass": 10,
+    "fail": 0,
+    "blocked": 0,
+    "not_run": 1,
+    "not_applicable": 0
+   }
+  },
+  "7C": {
+   "acceptance_version": "A18-B7C-R1",
+   "summary": {
+    "total": 11,
+    "pass": 8,
+    "fail": 0,
+    "blocked": 1,
+    "not_run": 2,
+    "not_applicable": 0
+   }
+  }
+ },
+ "official_checklist": {
+  "A17-01": {
+   "id": "A17-01",
+   "title": "同一固定向量逐步 Python↔JS：解码/特征/概率/类别/事件边界/修订/提示",
+   "owner": "A17",
+   "requirement": "A17-01：离散全等、浮点容差、报告第一分歧",
+   "status": "blocked",
+   "subchecks": [
+    {
+     "name": "A17_01_round_parity_subsets",
+     "status": "pass",
+     "expected": {
+      "7A": 86,
+      "7B": 29,
+      "7C": 23,
+      "all_first_divergence_null": true
+     },
+     "actual": {
+      "7A": 86,
+      "7B": 29,
+      "7C": 23,
+      "all_first_divergence_null": true
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    },
+    {
+     "name": "A17_01_full_single_vector_chain",
+     "status": "blocked",
+     "expected": "same fixed vector stepwise decode→features→probability→class→event boundary→revision→prompt in JS",
+     "actual": {
+      "js_a09_repetition_ledger": false,
+      "js_a11_phase": false,
+      "js_a16_reference_review_update": false,
+      "7B_11": "not_run",
+      "7C_10": "not_run"
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null,
+     "reason": "A09 revision / A11 phases / A16 reference-review-update are not ported to JS; fixed vectors cover round subsets, not one end-to-end chain.",
+     "missing_upstream": [
+      "JS A09 RepetitionLedger",
+      "JS A11 phase",
+      "JS A16 reference/review/update"
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A18/batch7_7a/node_parity_7a_result.json",
+     "sha256": "2116790ff40ad47f82c104e76a5d3519f21d2390821db3b49f45e08fbeebab6a"
+    },
+    {
+     "path": "experiments/A18/batch7_7b/parity_7b_result_from_A18_mirror.json",
+     "sha256": "21bb7d304e8bdb94cb05bbe511957ee338947e0139a41eae7b253cbef0ce5a44"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/parity_7c_result_from_A18_mirror.json",
+     "sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0"
+    },
+    {
+     "path": "docs/modules/A17.md",
+     "sha256": "3d638b08ea62365468e1666fca2d34d6f760c76834cd16e268b9d56d0349bc38"
+    },
+    {
+     "path": "reports/handoff/A17_交接报告.md",
+     "sha256": "dbb46a9d82af17ad157e03b279ad4553e3433bc53d43c9a8ba1e58f83d821c54"
+    }
+   ],
+   "first_deviation": null
+  },
+  "A17-02": {
+   "id": "A17-02",
+   "title": "阈值等号/相邻浮点/平票/缺通道/错列序/截断；失败回退、无重复提示",
+   "owner": "A17",
+   "requirement": "A17-02：构造边界并验证拒绝、可回退与无重复提示",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "A17_02_threshold_tie_rejection_dedupe_rollback",
+     "status": "pass",
+     "expected": {
+      "7A-05": "pass",
+      "7A-06": "pass",
+      "7A-08": "pass",
+      "7C-05": "pass",
+      "7C-06": "pass"
+     },
+     "actual": {
+      "7A-05": "pass",
+      "7A-06": "pass",
+      "7A-08": "pass",
+      "7C-05": "pass",
+      "7C-06": "pass"
+     },
+     "tolerance": null,
+     "detail": "阈值相等/相邻 float32/平票/缺通道/错列序/截断装载；prompt duplicate 与 audio speak-once；testOnly 显式接管→rollback。",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A18/batch7_7a/node_facts_7a.json",
+     "sha256": "43f22548463a37889d01666bc70132d300200b6ff48be0715b189f1a208ca75b"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/independent_7c_probe.json",
+     "sha256": "3e38cf226685655b31c98e7b7f732f8bcf6fe24b0991d5935ccfa8d0271f92bc"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/node_7c_prompt_result_from_A18_mirror.json",
+     "sha256": "59fb812379c3b6a11ffe3957b5aafc976df8fdc3f42dbbfd4d758c9f254ee95f"
+    },
+    {
+     "path": "experiments/A17/7a/failure_inputs_7a.json",
+     "sha256": "3bd5aaf4767a5f8af3c6bdff81a1ac2f2f149a26d6a40e404f464347801e9dce"
+    }
+   ],
+   "first_deviation": null,
+   "notes": "pass 限 7A 拒绝/阈值与 7C 状态机分层证据；production takeover 仍关闭，不等同端到端。"
+  },
+  "A17-03": {
+   "id": "A17-03",
+   "title": "短于 800ms/低于20°候选抵达新链；145°视觉候选；W 前后不变",
+   "owner": "A17",
+   "requirement": "A17-03：候选过滤边界与 W 只读未改",
+   "status": "blocked",
+   "subchecks": [
+    {
+     "name": "A17_03_w_unchanged",
+     "status": "pass",
+     "expected": {
+      "W_files_match_7a": true
+     },
+     "actual": {
+      "W_files_match_7a": true
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    },
+    {
+     "name": "A17_03_short_low_angle_visual_candidate_chain",
+     "status": "blocked",
+     "expected": "short <800ms or <20deg candidate still reaches new detector; not-returned-145deg visual candidate is not dropped; W unchanged",
+     "actual": {
+      "short_800ms_candidate_test": false,
+      "low_20deg_candidate_test": false,
+      "not_returned_145deg_visual_test": false,
+      "W_wired": false,
+      "W_hashes_unchanged": true
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null,
+     "reason": "No A17 round contains tests or wiring for these candidate/gate conditions; W only audited read-only and patches are unapplied; A17-03 cannot pass.",
+     "missing_upstream": [
+      "A17 short/low angle candidate test",
+      "145deg visual candidate test",
+      "W wiring"
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A17/7a/source_audit_7a.json",
+     "sha256": "57c25bef3915c9165e9dc62bb1e95bbb158461d3c240720f8ef40992137538d0"
+    },
+    {
+     "path": "experiments/A17/7a/source_audit_7a.json",
+     "sha256": "57c25bef3915c9165e9dc62bb1e95bbb158461d3c240720f8ef40992137538d0"
+    },
+    {
+     "path": "experiments/A17/7c/w_unchanged_7c.json",
+     "sha256": "dee641fea796f2d23017b7eeb5720af67ed6e43b5579aaf56ebeeaa3523b582a"
+    },
+    {
+     "path": "docs/modules/A17.md",
+     "sha256": "3d638b08ea62365468e1666fca2d34d6f760c76834cd16e268b9d56d0349bc38"
+    }
+   ],
+   "first_deviation": null
+  },
+  "A17-04": {
+   "id": "A17-04",
+   "title": "7A/7B/7C 各附 Node 版本命令输出；错配 MDF 拒绝；局部注入不能启用完整接管",
+   "owner": "A17",
+   "requirement": "A17-04：三份 Node 证据、MDF 拒绝、接管边界",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "A17_04_three_rounds_node_outputs",
+     "status": "pass",
+     "expected": {
+      "7A": 86,
+      "7B": 29,
+      "7C": 23,
+      "node": "v24.15.0"
+     },
+     "actual": {
+      "7A": 86,
+      "7B": 29,
+      "7C": 23,
+      "node": "v24.15.0"
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    },
+    {
+     "name": "A17_04_wrong_mdf_rejected",
+     "status": "pass",
+     "expected": "history_bin256 expectation rejected against welch_v04",
+     "actual": {
+      "7A-04": "pass",
+      "wrong_mdf_code": "model_compatibility_mismatch"
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    },
+    {
+     "name": "A17_04_no_takeover_from_local_injection",
+     "status": "pass",
+     "expected": {
+      "production_qualified_paths": [],
+      "production_request_blocked": true
+     },
+     "actual": {
+      "production_qualified_paths": [],
+      "production_request_blocked": true
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A18/batch7_7a/summary.md",
+     "sha256": null,
+     "missing": true
+    },
+    {
+     "path": "experiments/A18/batch7_7b/node_test_7b_mirror.log",
+     "sha256": "a9f4ca4107d140f7cbac32ea1e8deef0a5a4e3d7083f7d49ce76eb6b8704e3b6"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/pytest_A18_all.log",
+     "sha256": "ba717e4c76bef1906f50a39880cf645ac92cf708ffc1720e2571186283113379"
+    },
+    {
+     "path": "docs/modules/A17.md",
+     "sha256": "3d638b08ea62365468e1666fca2d34d6f760c76834cd16e268b9d56d0349bc38"
+    }
+   ],
+   "first_deviation": null
+  }
+ },
+ "summary": {
+  "total": 4,
+  "pass": 2,
+  "fail": 0,
+  "blocked": 2,
+  "not_run": 0,
+  "not_applicable": 0
+ },
+ "overall_decision": "blocked_not_all_passed",
+ "overall_pass": false,
+ "full_no_scale_chain_complete": false,
+ "round_parities": {
+  "7A": {
+   "total_checks": 86,
+   "passed": 86,
+   "failed": 0,
+   "ok": true,
+   "max_abs_diff_any_float": 1.7763568394002505e-15
+  },
+  "7B": {
+   "total_checks": 29,
+   "passed": 29,
+   "failed": 0,
+   "ok": true,
+   "first_divergence": null,
+   "max_abs_diff_any_float": 0
+  },
+  "7C": {
+   "total_checks": 23,
+   "passed": 23,
+   "failed": 0,
+   "ok": true,
+   "first_divergence": null
+  },
+  "all_first_divergence_null": true
+ },
+ "no_scale": {
+  "smartmuscle_submodules": [
+   "acquisition",
+   "alignment",
+   "calibration",
+   "classification",
+   "coaching",
+   "coordination",
+   "core",
+   "detection",
+   "emg_features",
+   "emg_quality",
+   "orientation",
+   "performance",
+   "phase",
+   "pipeline",
+   "repetitions",
+   "vision"
+  ],
+  "smartmuscle_submodule_count": 16,
+  "scale_or_a19_named_files_in_smartmuscle": [],
+  "smartmuscle_scale_module_spec": false,
+  "smartmuscle_support_module_spec": false,
+  "a19_included": false,
+  "scale_input_present": false,
+  "a00_full_no_scale_chain_complete": false,
+  "a00_no_scale_file_sha256": "804236e7d3925ccc119bd754417c1f705334f77d354b137c281dad2e400274ed"
+ },
+ "algorithm_inventory": {
+  "algorithm_count": 18,
+  "algorithm_ids": [
+   "01",
+   "02",
+   "03",
+   "04",
+   "05",
+   "06",
+   "07",
+   "08",
+   "09",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16",
+   "17",
+   "18"
+  ],
+  "entry_symbol_count": 51,
+  "callable_entry_count": 51,
+  "entry_failures": [],
+  "all_entry_points_resolve": true,
+  "test_dir_count": 19,
+  "missing_test_dirs": [],
+  "all_test_dirs_exist": true
+ },
+ "tests": {
+  "A18_7c_new_tests": {
+   "tests": 11,
+   "failures": 0,
+   "log": "experiments/A18/batch7_7c/pytest_A18_batch7c.log"
+  },
+  "A18_all_tests": {
+   "tests": 126,
+   "failures": 0,
+   "log": "experiments/A18/batch7_7c/pytest_A18_all.log"
+  },
+  "A17_mirror_pytest": {
+   "tests": 22,
+   "passed": 22,
+   "failures": 0,
+   "log": "experiments/A18/batch7_7c/pytest_A17_mirror.log"
+  },
+  "node_tests_mirror": {
+   "tests": 65,
+   "pass": 65,
+   "fail": 0,
+   "log": "experiments/A18/batch7_7c/node_tests_7c_mirror.log"
+  },
+  "node_7c_parity": {
+   "checks": 23,
+   "passed": 23,
+   "failed": 0,
+   "log": "experiments/A18/batch7_7c/run_7c_parity_mirror.log"
+  },
+  "node_7c_mode": {
+   "checks": 30,
+   "passed": 30,
+   "failed": 0,
+   "log": "experiments/A18/batch7_7c/run_7c_mode_mirror.log"
+  },
+  "node_7a_parity": {
+   "checks": 86,
+   "passed": 86,
+   "failed": 0,
+   "log": "experiments/A18/batch7_7c/run_7a_parity_mirror.log"
+  },
+  "node_7b_parity": {
+   "checks": 29,
+   "passed": 29,
+   "failed": 0,
+   "log": "experiments/A18/batch7_7c/run_7b_parity_mirror.log"
+  },
+  "local_injection_7b": {
+   "checks": 18,
+   "passed": 18,
+   "failed": 0,
+   "not_end_to_end": true,
+   "log": "experiments/A18/batch7_7c/local_injection_7b_mirror.log"
+  },
+  "all_excluding_A17": {
+   "tests": 1294,
+   "failures": 1,
+   "errors": 0,
+   "skipped": 0,
+   "failures_known": "A18-B6-D01 A11 stale A09-B5-R1 pin",
+   "log": "experiments/A18/batch7_7c/pytest_all_excluding_A17.log",
+   "junit": "experiments/A18/batch7_7c/pytest_all_excluding_A17.xml",
+   "note": "A17 tests excluded because they write A17 evidence; A17 mirror 22 passed."
+  },
+  "all_excluding_A17_and_stale_A11": {
+   "tests": 1293,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "deselected": 1,
+   "log": "experiments/A18/batch7_7c/pytest_all_excluding_A17_and_a11_stale.log",
+   "junit": "experiments/A18/batch7_7c/pytest_all_excluding_A17_and_a11_stale.xml"
+  },
+  "combined_coverage": {
+   "tests": 1316,
+   "passed": 1315,
+   "failed": 1,
+   "note": "1293 passed non-A17 + 22 passed A17 mirror; 1 failed A11 stale pin. Not one single pytest command; partition run."
+  },
+  "full_suite_with_A17_original": "not rerun in place to avoid writing A17 evidence"
+ },
+ "batch8_baseline": {
+  "path": "experiments/A00/batch7_integration/batch8_baseline_digest.v1.json",
+  "sha256": "1f96240e93dfbfd3643e86613a13ad9b8c0ea198a5036b4f23c59f7dff76168e",
+  "validated_path_refs": 21,
+  "missing": [],
+  "mismatched": [],
+  "all_refs_ok": true,
+  "digest": {
+   "contract": {
+    "contract_tree": {
+     "files": 7,
+     "root": "contracts/v1",
+     "sha256_of_sorted_path_sha256_list": "6e89f8caef4c9c7bfa3bd86386f1699cb5faa08db6f10a26368d6743448de2c3"
+    },
+    "freeze_tag": "A00-FREEZE-B1-R2",
+    "key_files": {
+     "contracts/v1/INTERFACES.md": "cb114e0f801e0cdbc5b241fb6568e0f03cae5d51fb9e75dedf412103f3134246",
+     "contracts/v1/OBJECT_DICTIONARY.md": "70e7e2c00eb708b19c7d0a8022bdaeb6fb9adb6d1aee69f26d3e0294f57d55f0",
+     "contracts/v1/VERSIONING.md": "6eebacf1c0aa0fe587fcdd710fc421c0ac3a2b70150a9707b8fbbb61cfe51e9a",
+     "contracts/v1/mdf_profiles.json": "9299ade24c20f0b9581e20611191fe190412fd565b679a02de8c1c27342f7d71",
+     "contracts/v1/schema/contract.schema.json": "7b1a0193db840fbb661ebdd15c849718cf2275054509f1c03fc8acb943b4d9cc",
+     "contracts/v1/schema/runtime_envelope.schema.json": "57e818e344553e067045013fac1ad97b8a0b52ee50a62b9c3b4a09a3fb780166"
+    },
+    "version": "1.0.0"
+   },
+   "created_on": "2026-12-21",
+   "inputs": {
+    "contract_dependency_status": {
+     "bytes": 3697,
+     "path": "experiments/A00/batch7_prepare/contract_dependency_status.v1.json",
+     "sha256": "18fd648ff0419a0260d2ccb133a6951da377b71edd861421f1f4de94a6cd5358"
+    },
+    "fixed_replay": {
+     "bytes": 198462,
+     "path": "experiments/A00/batch7_prepare/fixed_replay_input.v1.json",
+     "sha256": "2de1a327644a59836459bd6934f0e543a1f1c4e23e4a3f040cfa6370842589d1"
+    },
+    "fixed_replay_input_sha256_in_expected_pointer": true,
+    "frozen_source_models": {
+     "bytes": 450327,
+     "path": "experiments/A00/batch7_prepare/frozen_source_models.v1.json",
+     "sha256": "1e0401317d8758f8d996904e9de6d703cf1eab9072ac5d4080834de2d3ed4575"
+    },
+    "python_expected_outputs": {
+     "bytes": 54496,
+     "path": "experiments/A00/batch7_prepare/python_expected_outputs.v1.json",
+     "sha256": "0bb338be86c135896443c362e0d786538b386458c44a85913f78988add410a11"
+    }
+   },
+   "integration_id": "A00-B7-I1",
+   "models": {
+    "a05_unavailable": {
+     "auto_segment_applicable_path": {
+      "allowed": "offline A05 quality recheck on A09 saved-prediction automatic segments with separately fitted auto models",
+      "name": "a09_auto_segment_historical_backtest_only",
+      "note": "Trained on A09 historical saved-prediction automatic boundaries, not on a live A09 stream and not end-side. Not a given-segment T1/T2 model. The 33 boundary-tail A09 segments were excluded from training and primary scoring.",
+      "production_deployed": false,
+      "streaming_eligible": false
+     },
+     "auto_segment_boundary_source": "a09_auto",
+     "auto_segment_feature_version": null,
+     "auto_segment_manifest": "models/A05/auto_segment/1.0.0/manifest.json",
+     "auto_segment_manifest_sha256": "5729ac36049e830b5c937b24c05f7ad092b76cc14100982fa9ab18eb85edbe46",
+     "banned_paths": [
+      "A05 given_segment research/full/LOSO models (offline given-segment only)",
+      "A05 auto_segment historical saved-boundary backtest models (not streaming)"
+     ],
+     "counts": {
+      "auto_segment": 63,
+      "given_segment": 63
+     },
+     "exportable_for_end_side": false,
+     "family": "A05",
+     "future_work": "A05 would need an explicitly frozen causal/streaming quality model with a versioned feature profile before an A17 bundle can exist; no such model is on disk in this round.",
+     "given_segment_applicable_path": {
+      "auto_segment_eligible_without_refit": false,
+      "name": "offline_given_segment_research_only",
+      "note": "Historical whole-segment demeaning and global low-frequency peak are not causal. These are research/offline models, not T1 or end-side deployment models.",
+      "streaming_eligible": false
+     },
+     "given_segment_feature_version": "a05_given_segment.v1.0.0",
+     "given_segment_manifest": "models/A05/given_segment/1.0.0/manifest.json",
+     "given_segment_manifest_sha256": "78df05ac5242b90c5be5288e0d2350b5430c201ee682179ab26beadef3372f78",
+     "no_bundle_written": true,
+     "reason": "A05 has no frozen deployment model: given_segment models use full-segment demean + global peak window (streaming_eligible=false, research_full_fit_not_deploy); auto_segment models are historical A09 saved-boundary backtests (streaming_eligible=false, production_deployed=false, boundary_source=a09_auto). Their feature profile is not a deployable MDF profile in contracts/v1/mdf_profiles.json.",
+     "reason_code": "no_deployable_frozen_model"
+    },
+    "bundle_count": 8,
+    "bundle_index": {
+     "bytes": 11388,
+     "path": "models/bundles/bundle_index.json",
+     "sha256": "eda6dac6e57774ef41b713cbb37bf03df925a08e29e4753995249cfa0b85c736"
+    },
+    "exported_bundles": [
+     {
+      "bundle_id": "a10_emg_flex_ws_full",
+      "deployable": true,
+      "evidence_level": "real_frozen_deployment_backup_model",
+      "forest_sha256": "0e274fb63f99d89f0d05eb56da6d6249e764f63b148081644b4df78fb5b6d964",
+      "manifest_path": "a10_emg_flex_ws_full/manifest.json",
+      "manifest_sha256": "c454db03322459f1d2a50dfb615b0730d61e49eb229754b858d1326e15dbc329"
+     },
+     {
+      "bundle_id": "a08_causal_streaming_emg",
+      "deployable": true,
+      "evidence_level": "real_causal_streaming_deployment_full_model",
+      "forest_sha256": "ae763ee1a82a7ae87369c187e84513c0646f30059f29ebb1742ad8e94e216501",
+      "manifest_path": "a08_causal_streaming_emg/manifest.json",
+      "manifest_sha256": "710a515e3cb7f9b2defcedb660d975510a706674d57996e6edd4685a22799850"
+     },
+     {
+      "bundle_id": "a08_causal_streaming_imu",
+      "deployable": true,
+      "evidence_level": "real_causal_streaming_deployment_full_model",
+      "forest_sha256": "35f3c154e8d2547eeded8a995eb5aafe80cbb22ee17d60f07836485ad7ffaeed",
+      "manifest_path": "a08_causal_streaming_imu/manifest.json",
+      "manifest_sha256": "0cba2c6ae35d9b564fb17a964ce6b0cbd7e9b58b4b6b6863bdc43da98d9882ef"
+     },
+     {
+      "bundle_id": "a08_causal_streaming_flex",
+      "deployable": true,
+      "evidence_level": "real_causal_streaming_deployment_full_model",
+      "forest_sha256": "8c7d3b89da09de0af3a16447aeb1302f9c756c96a51b3b9c1f38e97f54c8ab1c",
+      "manifest_path": "a08_causal_streaming_flex/manifest.json",
+      "manifest_sha256": "c56a665a3f117da5fd61b92b763f1b034365c2efd6b271a80e4a638fca8f6a80"
+     },
+     {
+      "bundle_id": "a08_causal_streaming_emg_imu",
+      "deployable": true,
+      "evidence_level": "real_causal_streaming_deployment_full_model",
+      "forest_sha256": "7c688018c6a881b2315ec0408775a884f167f14a733c6617377c07616d6fa43c",
+      "manifest_path": "a08_causal_streaming_emg_imu/manifest.json",
+      "manifest_sha256": "8e8307610601a7f010ced0fd35a7aae567aa2e8853a9e40c28b2863712bd3795"
+     },
+     {
+      "bundle_id": "a08_causal_streaming_emg_flex",
+      "deployable": true,
+      "evidence_level": "real_causal_streaming_deployment_full_model",
+      "forest_sha256": "9b21c841b2f59c51d422fc5e240969cb3d11a2d95137fc1137f592a49181fc3d",
+      "manifest_path": "a08_causal_streaming_emg_flex/manifest.json",
+      "manifest_sha256": "3a41089dca41b274d94d0e405dbd84d72ff1365f7389c82d7480e5a1fe0b444d"
+     },
+     {
+      "bundle_id": "a08_causal_streaming_imu_flex",
+      "deployable": true,
+      "evidence_level": "real_causal_streaming_deployment_full_model",
+      "forest_sha256": "184644c3ba6d49d727d24ad9f884951344e95daeb5b37cffc80cd302b1fd935c",
+      "manifest_path": "a08_causal_streaming_imu_flex/manifest.json",
+      "manifest_sha256": "f243eb757a7d41d8d0c9b838065efcfe495c1b0c901eb79cb18fa99bbcf807d4"
+     },
+     {
+      "bundle_id": "a08_causal_streaming_emg_imu_flex",
+      "deployable": true,
+      "evidence_level": "real_causal_streaming_deployment_full_model",
+      "forest_sha256": "52cdf33aa4d2b6524b384309ca8a492d37116e550beb66d3086c9752b757fb50",
+      "manifest_path": "a08_causal_streaming_emg_imu_flex/manifest.json",
+      "manifest_sha256": "386d9fc6efb90a682df597a06efc408c4e832697a442ffa035b1e62d0b9af9f8"
+     },
+     {
+      "bundle_id": "a17_fixed_tree_fixture_v1",
+      "deployable": false,
+      "evidence_level": "synthetic_fixture_not_a_source_model",
+      "forest_sha256": "89b647744cf84bf54bcbf050d4744ec458706ec87efbbd0b82b6c1f79b76747b",
+      "manifest_path": "fixtures/a17_fixed_tree_fixture_v1/manifest.json",
+      "manifest_sha256": "22cec6b439cd46e8d7394bc9b1555efc738a2b33750f660b40723d01bce9b575"
+     },
+     {
+      "bundle_id": "a17_tie_fixture_v1",
+      "deployable": false,
+      "evidence_level": "synthetic_fixture_not_a_source_model",
+      "forest_sha256": "5118ae8df6b4396c40fe6051986163b67d3fb6564f8c1c29364c416c48a05a47",
+      "manifest_path": "fixtures/a17_tie_fixture_v1/manifest.json",
+      "manifest_sha256": "53837d63df23a3451748cb80ae3de4eaa25b481756d4d483da5622087ea59167"
+     }
+    ],
+    "fixture_count": 2,
+    "offline_lookahead_banned_from_t1": true,
+    "source_inventory_classification": {
+     "offline_lookahead_model": 147,
+     "offline_research_model": 231,
+     "real_causal_streaming_model": 147,
+     "real_frozen_deployment_backup_model": 21
+    },
+    "source_inventory_verification": {
+     "all_card_hashes_match": true,
+     "all_refs_found": true,
+     "all_weight_hashes_match": true,
+     "card_sha256_mismatches": [],
+     "cards_checked": 546,
+     "families": 7,
+     "missing_files": [],
+     "total_model_entries": 546,
+     "weight_sha256_mismatches": [],
+     "weights_checked": 546
+    }
+   },
+   "outputs": {
+    "7a_parity": {
+     "bytes": 61387,
+     "path": "experiments/A00/batch7_integration/rerun_7a_parity.json",
+     "sha256": "2116790ff40ad47f82c104e76a5d3519f21d2390821db3b49f45e08fbeebab6a"
+    },
+    "7b_parity": {
+     "bytes": 6153,
+     "path": "experiments/A00/batch7_integration/rerun_7b_parity.json",
+     "sha256": "9a0df138caa99b8228675520fad5240fab8a89a27509f4b3b7a1f8ce33439336"
+    },
+    "7c_mode": {
+     "bytes": 5587,
+     "path": "experiments/A00/batch7_integration/rerun_7c_mode.json",
+     "sha256": "77356b62c91beb7f9a22baaae24112eac9fd31b7e7c20ee6ad89118e6b07c742"
+    },
+    "7c_parity": {
+     "bytes": 3514,
+     "path": "experiments/A00/batch7_integration/rerun_7c_parity.json",
+     "sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0"
+    },
+    "A17_file_manifest_7c": {
+     "bytes": 14778,
+     "path": "experiments/A17/7c/file_manifest_7c.sha256",
+     "sha256": "9b36d1a321ce6f2dfee0f219de3f0815a198a68fa5053e79faf1819c25d504fc"
+    },
+    "A17_w_unchanged_7c": {
+     "bytes": 2468,
+     "path": "experiments/A17/7c/w_unchanged_7c.json",
+     "sha256": "dee641fea796f2d23017b7eeb5720af67ed6e43b5579aaf56ebeeaa3523b582a"
+    },
+    "integration_audit": {
+     "bytes": 8482,
+     "path": "experiments/A00/batch7_integration/integration_audit.json",
+     "sha256": "d68b2521e03dffe28bb508a2ae523b5afb32626e8c0917087fb5b77dd3a60104"
+    },
+    "no_scale_chain_audit": {
+     "bytes": 4066,
+     "path": "experiments/A00/batch7_integration/no_scale_chain_audit.json",
+     "sha256": "804236e7d3925ccc119bd754417c1f705334f77d354b137c281dad2e400274ed"
+    },
+    "node_tests": {
+     "bytes": 6330,
+     "path": "experiments/A00/batch7_integration/node_tests.log",
+     "sha256": "fac040e81e2ab4356e372ecdaf846b74c4695745d01fe7409558922192a81db4"
+    },
+    "python_a17": {
+     "bytes": 247,
+     "path": "experiments/A00/batch7_integration/pytest_a17.log",
+     "sha256": "95c7fbce41c2f395bb14bfe7eefcabfa2468f780f80aaa8c32cacfc15cf377af"
+    },
+    "python_all": {
+     "bytes": 2426,
+     "path": "experiments/A00/batch7_integration/pytest_all.log",
+     "sha256": "fc55e8295aa8cb48c444b207eb7f01a5d37342a5112a3c480f4384a885007aab"
+    },
+    "python_excluding_stale": {
+     "bytes": 1644,
+     "path": "experiments/A00/batch7_integration/pytest_all_excluding_a11_stale.log",
+     "sha256": "94f9f4e5da8ab0dbb802d7a07a8fa4e7ef781a7d964bac430de5118b3e600947"
+    }
+   },
+   "owner": "A00",
+   "parameters": {
+    "A16_threshold_source": {
+     "bytes": 5555,
+     "path": "configs/A16/coaching.v1.json",
+     "sha256": "a01aa629761d8fecb34d3b9541e4e1529cae78ed63954e91bb2686156c02773a"
+    },
+    "A17_7a": {
+     "bytes": 3750,
+     "path": "configs/A17/7a.config.json",
+     "sha256": "269ab24205e9965641ece90efd32e77af83cd85994a094e057507cd7d7dbe110"
+    },
+    "A17_7b": {
+     "bytes": 3463,
+     "path": "configs/A17/7b.config.json",
+     "sha256": "fac7275d47cdab39d738557249a827d92835a6326b099b2232328c22443a9903"
+    },
+    "A17_7c": {
+     "bytes": 3698,
+     "path": "configs/A17/7c.config.json",
+     "sha256": "57f05cf353ab16ffcdaee4f445a1605751b5a572c4c85aaf1252d74f20abb7cc"
+    },
+    "configs_A17_tree": {
+     "files": 3,
+     "root": "configs/A17",
+     "sha256_of_sorted_path_sha256_list": "be9010503142be6de0747bec1af9a9c461290d99d47bc25df89651b6fca421d0"
+    }
+   },
+   "purpose": "Digest-only baseline for batch-8 comparison; no new performance claim and no A19/scale input.",
+   "schema_version": "a00.batch7.batch8_baseline_digest.v1",
+   "scope_note": "Batch 7 is the no-scale baseline. Batch 8 must compare to these digests; A19 is not included and must not alter mainline results when disabled.",
+   "versions": {
+    "A16_threshold_source": "A16-CFG-B6-R2",
+    "A17_7a": "A17-B7A-R1",
+    "A17_7b": "A17-B7B-R1",
+    "A17_final": "A17-B7C-R1",
+    "a19_included": false,
+    "contract": "1.0.0",
+    "node": "v24.15.0",
+    "python": "3.13.9",
+    "scale_input_present": false
+   }
+  },
+  "inputs_sha256": {
+   "contract_dependency_status": "18fd648ff0419a0260d2ccb133a6951da377b71edd861421f1f4de94a6cd5358",
+   "fixed_replay": "2de1a327644a59836459bd6934f0e543a1f1c4e23e4a3f040cfa6370842589d1",
+   "frozen_source_models": "1e0401317d8758f8d996904e9de6d703cf1eab9072ac5d4080834de2d3ed4575",
+   "python_expected_outputs": "0bb338be86c135896443c362e0d786538b386458c44a85913f78988add410a11"
+  },
+  "parameters_sha256": {
+   "A16_threshold_source": "a01aa629761d8fecb34d3b9541e4e1529cae78ed63954e91bb2686156c02773a",
+   "A17_7a": "269ab24205e9965641ece90efd32e77af83cd85994a094e057507cd7d7dbe110",
+   "A17_7b": "fac7275d47cdab39d738557249a827d92835a6326b099b2232328c22443a9903",
+   "A17_7c": "57f05cf353ab16ffcdaee4f445a1605751b5a572c4c85aaf1252d74f20abb7cc"
+  },
+  "outputs_sha256": {
+   "7a_parity": "2116790ff40ad47f82c104e76a5d3519f21d2390821db3b49f45e08fbeebab6a",
+   "7b_parity": "9a0df138caa99b8228675520fad5240fab8a89a27509f4b3b7a1f8ce33439336",
+   "7c_mode": "77356b62c91beb7f9a22baaae24112eac9fd31b7e7c20ee6ad89118e6b07c742",
+   "7c_parity": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0",
+   "A17_file_manifest_7c": "9b36d1a321ce6f2dfee0f219de3f0815a198a68fa5053e79faf1819c25d504fc",
+   "A17_w_unchanged_7c": "dee641fea796f2d23017b7eeb5720af67ed6e43b5579aaf56ebeeaa3523b582a",
+   "integration_audit": "d68b2521e03dffe28bb508a2ae523b5afb32626e8c0917087fb5b77dd3a60104",
+   "no_scale_chain_audit": "804236e7d3925ccc119bd754417c1f705334f77d354b137c281dad2e400274ed",
+   "node_tests": "fac040e81e2ab4356e372ecdaf846b74c4695745d01fe7409558922192a81db4",
+   "python_a17": "95c7fbce41c2f395bb14bfe7eefcabfa2468f780f80aaa8c32cacfc15cf377af",
+   "python_all": "fc55e8295aa8cb48c444b207eb7f01a5d37342a5112a3c480f4384a885007aab",
+   "python_excluding_stale": "94f9f4e5da8ab0dbb802d7a07a8fa4e7ef781a7d964bac430de5118b3e600947"
+  },
+  "versions": {
+   "A16_threshold_source": "A16-CFG-B6-R2",
+   "A17_7a": "A17-B7A-R1",
+   "A17_7b": "A17-B7B-R1",
+   "A17_final": "A17-B7C-R1",
+   "a19_included": false,
+   "contract": "1.0.0",
+   "node": "v24.15.0",
+   "python": "3.13.9",
+   "scale_input_present": false
+  },
+  "bundle_count": 8,
+  "fixture_count": 2,
+  "bundle_index_sha256": "eda6dac6e57774ef41b713cbb37bf03df925a08e29e4753995249cfa0b85c736"
+ },
+ "batch8_digest_digest_sha": "1f96240e93dfbfd3643e86613a13ad9b8c0ea198a5036b4f23c59f7dff76168e",
+ "w_unchanged": {
+  "w_files_checked": 5,
+  "w_hashes_match_7a": true,
+  "w_record_all_unchanged": true,
+  "patch_shadow_dryrun_exit": 0,
+  "patch_prompt_dryrun_exit": 0
+ },
+ "blockers": [
+  {
+   "id": "OVERALL-B7-JS-FULL-CHAIN",
+   "owner": "A17",
+   "severity": "blocking-A17-01",
+   "text": "JS A09 RepetitionLedger/revision + A11 phases + A16 reference/review/update missing; 7A/7B/7C are round-level/shadow/testOnly, not one end-to-end chain."
+  },
+  {
+   "id": "OVERALL-B7-A17-03",
+   "owner": "A17",
+   "severity": "blocking-A17-03",
+   "text": "Short <800ms / low <20deg / 145deg visual candidate gate has no implementation/test evidence; W only read-only."
+  },
+  {
+   "id": "OVERALL-B7-PRODUCTION-TAKEOVER",
+   "owner": "A17",
+   "severity": "blocking-production",
+   "text": "production qualified_takeover_paths=[]; only testOnly harness can enter takeover; cannot be production qualification."
+  },
+  {
+   "id": "A18-B6-D01",
+   "owner": "A11",
+   "severity": "high",
+   "text": "stale A09-B5-R1 pin: full Python suite still 1 failed; not a 7C/7A function defect."
+  },
+  {
+   "id": "OVERALL-B7-REAL-DEVICE",
+   "owner": "all",
+   "severity": "medium",
+   "text": "no real device/browser/real audio/video/arrival timing/latency memory thermal; synthetic fixed vectors only."
+  },
+  {
+   "id": "CARRYOVER-7",
+   "owner": "A05/A06/A15/etc",
+   "severity": "medium",
+   "text": "A05 no deployable streaming model; A06 vqf absent; A15-B6-GAP-01/02; A16 real MDC; A00 runtime ModuleBinding; A19 not included."
+  }
+ ],
+ "defects": [],
+ "minimal_failure_examples": [
+  {
+   "id": "A18-B6-D01",
+   "owner": "A11",
+   "nodeid": "tests/unit/A11/test_a11_batch5_integration.py::test_real_a09_b5_events_a10_b5_class_and_a13_minimum_drive_a11_curl_route",
+   "location": "tests/unit/A11/test_a11_batch5_integration.py:83-84",
+   "expected": "A09-B5-R1",
+   "actual": "A09-B6-R1",
+   "classification": "stale_version_pin_not_business_regression",
+   "next_action": "A11 refreshes pin / capability assertion"
+  }
+ ],
+ "known_carryover": {
+  "id": "CARRYOVER-7",
+  "owner": "A05/A06/A15/etc",
+  "severity": "medium",
+  "text": "A05 no deployable streaming model; A06 vqf absent; A15-B6-GAP-01/02; A16 real MDC; A00 runtime ModuleBinding; A19 not included."
+ },
+ "not_claims": {
+  "full_batch7_pass": false,
+  "full_end_to_end": false,
+  "production_takeover": false,
+  "real_device": false,
+  "full_js_a09_a11_a16": false,
+  "a19_included": false
+ },
+ "source_versions": {
+  "A00_integration_file": "855c2317f371c87851e9976cbbf048b46b297d291176a4679173d96a1c15e7d1",
+  "A00_integration_audit": "d68b2521e03dffe28bb508a2ae523b5afb32626e8c0917087fb5b77dd3a60104",
+  "checklist": "221a7eeb6c88f68eb8568ca063187f519c7fd07d3d6932cd4a9b03e35de14401",
+  "inventory": "2f6a6593b9d6bcf13fb3c4db92f92218e059c5b756da2c34a08632797dcbc8c3"
+ },
+ "first_divergence": null,
+ "evidence_level": "A18 independent validation of A17 three-round artifacts + full no-scale regression + A00 baseline digest; synthetic fixed data, not real-device testing",
+ "elapsed_seconds": 2.59,
+ "generated_at_utc": "2026-12-21T11:36:35+00:00"
+}

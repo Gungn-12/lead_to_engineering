@@ -1,0 +1,13 @@
+{
+  "v04.json matches mirror": true,
+  "clock.json matches mirror": true,
+  "extra.json matches mirror": true,
+  "replay100_matches_previous": true,
+  "same_failed_names": true,
+  "new_files": [
+    "configs/A17/repair4.config.json",
+    "deployment/tests/14_batch7_04_mixed_stream.test.mjs",
+    "tests/unit/A16/test_a16_batch7_04_review_repair.py",
+    "tests/unit/A17/test_a17_batch7_04.py"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "actual": {
+    "assessment_affected_scope": "none",
+    "assessment_probability": 0.425,
+    "assessment_status": "clean",
+    "auto_entry_reason": "model_boundary_source_mismatch",
+    "auto_entry_status": "unavailable",
+    "given_feature_status": "available",
+    "given_feature_values": [
+      49.901336421413575,
+      35.35533905932737,
+      1.0,
+      0.9999923255002369,
+      0.9999923255002369,
+      0.0,
+      0.25,
+      2.0,
+      18.0
+    ],
+    "model_status": "ready",
+    "t1_contaminated_sites": [
+      "biceps"
+    ],
+    "t1_last_status": "suspected",
+    "t1_rest_statuses": [
+      "unavailable",
+      "unavailable",
+      "unavailable",
+      "unavailable",
+      "unavailable",
+      "unavailable",
+      "unavailable",
+      "clean",
+      "clean",
+      "clean",
+      "clean",
+      "clean",
+      "clean",
+      "clean"
+    ],
+    "t1_restricted_metric_keys": [
+      "emg.local.*",
+      "emg.cross_modal.*"
+    ],
+    "t1_risk": 0.9999994800141719,
+    "t1_window": {
+      "end_ms": 1600.0,
+      "start_ms": 1400.0
+    }
+  },
+  "actual_checks": {
+    "assessment_probability_finite": true,
+    "auto_entry_refuses_given_model": true,
+    "features_available": true,
+    "model_ready": true,
+    "rest_last_is_clean": true,
+    "result_json_roundtrip": true,
+    "t1_has_site_window": true,
+    "t1_restricts_only_emg_families": true,
+    "t1_two_artifact_chunks_end_suspected": true
+  },
+  "expected": {
+    "assessment_probability_finite": true,
+    "auto_entry_refuses_given_model": true,
+    "features_available": true,
+    "model_ready": true,
+    "rest_last_is_clean": true,
+    "result_json_roundtrip": true,
+    "t1_has_site_window": true,
+    "t1_restricts_only_emg_families": true,
+    "t1_two_artifact_chunks_end_suspected": true
+  },
+  "schema_version": "a05.minimal_example.v1"
+}

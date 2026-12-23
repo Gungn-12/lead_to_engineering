@@ -1,0 +1,63 @@
+{
+  "H1": {
+    "a00_builder": "experiments/A00/batch7_prepare/build_batch7_prepare.py anchor_summaries() reads experiments/A16/round2/round2_integration_evidence.json (line 341)",
+    "a00_builder_sha256": "a5e791dc2010eb095e88832ccab6c03f939f0d6552c86d3ec6aac7c86345c389",
+    "a00_expected_anchor_path": "nodes.downstream_anchors.a16_prompt_reference_write_order",
+    "a00_expected_fixture": "experiments/A00/batch7_prepare/python_expected_outputs.v1.json",
+    "a00_expected_fixture_sha256": "0bb338be86c135896443c362e0d786538b386458c44a85913f78988add410a11",
+    "a00_test": "tests/pipeline/test_batch7_prepare.py::test_python_expected_nodes_reproduce_on_this_machine",
+    "a16_parallel_evidence": "experiments/A16/batch7_13/anchor_recheck.json",
+    "a18_next": "A18 to accept/reject versioned new vector after A16 evidence.",
+    "current_evidence_file": "experiments/A16/round2/round2_integration_evidence.json",
+    "current_evidence_sha256": "00f5df8bcf23f5a854f5b5abd5826f68b9be48f287a1c2c6a266452ecbc2c606",
+    "current_round2_versions": {
+      "algorithm": "A16-B7FIX-R5",
+      "config": "A16-CFG-B7FIX-R5",
+      "contract": "1.0.0",
+      "module": "A16-B7FIX-R5"
+    },
+    "diff_fields": [
+      "round2_versions.algorithm",
+      "round2_versions.config",
+      "round2_versions.module",
+      "source_round2_evidence_sha256"
+    ],
+    "expected_round2_evidence_sha256": "8c98f55bf91ca948cf62f21df25e0297b6f5732eec4bae8629f0a62fae9a6fca",
+    "expected_round2_versions": {
+      "algorithm": "A16-B6-R2",
+      "config": "A16-CFG-B6-R2",
+      "contract": "1.0.0",
+      "module": "A16-B6-R2"
+    },
+    "historical_record": "experiments/A00/batch7_12/historical_failures.json H-1",
+    "only_four_fields_differ": true,
+    "owner": "A00 owns the historical fixture; A16 owns current evidence/version; A18 independently reconciles versioned baseline. Do not edit old expectation."
+  },
+  "H8": {
+    "a00_digest_file": "experiments/A00/batch7_integration/batch8_baseline_digest.v1.json",
+    "a00_digest_sha256": "1f96240e93dfbfd3643e86613a13ad9b8c0ea198a5036b4f23c59f7dff76168e",
+    "a16_parallel_evidence": "experiments/A16/batch7_13/baseline_refs_recheck.json",
+    "a18_next": "A18 to reconcile versioned baseline and record accepted A16 config evidence.",
+    "all_refs_ok": false,
+    "current_config_versions": {
+      "algorithm_version": "A16-B7FIX-R5",
+      "config_version": "A16-CFG-B7FIX-R5",
+      "contract_version": "1.0.0"
+    },
+    "current_sha256": "12821412e8601a95d99b6ba54be8ab0ed3ccd258bd30e664273c9f5bbf534d18",
+    "expected_sha256": "a01aa629761d8fecb34d3b9541e4e1529cae78ed63954e91bb2686156c02773a",
+    "historical_record": "experiments/A00/batch7_12/historical_failures.json H-8",
+    "matching_refs": 20,
+    "mismatch_count": 1,
+    "missing": [],
+    "owner": "A00 owns digest file, A16 owns config, A18 owns independent baseline assertion. Do not overwrite old baseline; use versioned new baseline after A16/A18 confirmation.",
+    "pointer": "parameters.A16_threshold_source",
+    "referenced_path": "configs/A16/coaching.v1.json",
+    "validated_path_refs": 21
+  },
+  "basis": "read-only confirmation from prior A00 records and current A16 files; no file modified",
+  "batch": "batch7_13",
+  "read_only": "confirmed from disk; no files changed",
+  "role": "A00",
+  "schema_version": "a00.batch7_13.h1_h8_handoff.v1"
+}

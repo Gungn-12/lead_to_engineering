@@ -1,0 +1,258 @@
+{
+  "a06_review_bridge": {
+    "base_a10_correct": 1184,
+    "base_a10_errors": 55,
+    "conflict_flags": [
+      "a06_review_conflict"
+    ],
+    "final_predicted_class": "bench",
+    "folds_positive_gain": 0,
+    "n_candidate_conflict_flags": 428,
+    "n_override_applied": 0,
+    "n_reviewable": 1239,
+    "net_gain": 0,
+    "ok": true,
+    "primary_predicted_class": "bench",
+    "review_applied": false,
+    "review_reason": "no_positive_net_gain",
+    "review_status": "advisory",
+    "source": "experiments/A10/batch5/minimal_example_output.json + a06_review_integration_metrics.json"
+  },
+  "a07_a10_default_provider": {
+    "classify_without_explicit_provider": {
+      "confidence": 0.5746001341702143,
+      "feature_version": "2.0.0+welch-v04",
+      "model_version": "2.0.0",
+      "path": "emg_flex_whole_session",
+      "predicted_class": "lateral_raise",
+      "review_applied": false,
+      "status": "available"
+    },
+    "default_provider_diagnostic": "smartmuscle.emg_features.whole_session_features",
+    "default_provider_selected": true,
+    "ok": true,
+    "provider_equals_official_sample": true,
+    "provider_feature_version": "2.0.0+welch-v04",
+    "provider_mdf_profile": "welch_v04",
+    "provider_scope": "whole_session",
+    "sample": "experiments/A07/samples/a10_whole_session_feature_sample.v1.json",
+    "values": [
+      14.142135623730946,
+      79.98651575314055,
+      -2.281143732427559,
+      -1.5883081483896966,
+      0.08955507300210369,
+      0.4650335994690531,
+      0.9972334612295979,
+      1.0002579557887281,
+      0.9997205464219608,
+      1.002997082194347,
+      -0.009782871878623962,
+      -0.8190188165833894,
+      -1.4391356949640222,
+      -1.6301409198546468
+    ]
+  },
+  "a09_to_a00_notice_fixed": {
+    "affected_ids": [
+      "rep-m"
+    ],
+    "applied_statuses": [
+      "applied",
+      "applied"
+    ],
+    "fix": "A09-B5-R1 now carries affected_ids/set_revision; A00 adapter accepts both aliases",
+    "keys": [
+      "affected_ids",
+      "creates",
+      "earliest_affected_ms",
+      "notice_id",
+      "reason",
+      "replaces",
+      "revision",
+      "revision_time_ms",
+      "session_id",
+      "set_id",
+      "set_revision"
+    ],
+    "ok": true
+  },
+  "a13_a09_a10_a11_chain": {
+    "a09": {
+      "counts": {
+        "attempts": 0,
+        "bilateral_groups": 0,
+        "by_side": {
+          "left": {
+            "attempts": 0,
+            "completed_roundtrip": 0,
+            "non_target": 0,
+            "pending": 0,
+            "refused": 0
+          },
+          "midline": {
+            "attempts": 0,
+            "completed_roundtrip": 0,
+            "non_target": 0,
+            "pending": 0,
+            "refused": 0
+          },
+          "not_applicable": {
+            "attempts": 0,
+            "completed_roundtrip": 0,
+            "non_target": 0,
+            "pending": 0,
+            "refused": 0
+          },
+          "right": {
+            "attempts": 0,
+            "completed_roundtrip": 1,
+            "non_target": 0,
+            "pending": 0,
+            "refused": 0
+          },
+          "unknown": {
+            "attempts": 0,
+            "completed_roundtrip": 0,
+            "non_target": 0,
+            "pending": 0,
+            "refused": 0
+          }
+        },
+        "completed_roundtrip": 1,
+        "event_units": 1,
+        "non_target": 0,
+        "pending": 0,
+        "refused": 0
+      },
+      "event_candidate_ids": [
+        "a00-b5-main",
+        "vc-r-elb-0-1200000-9b9ea5e4"
+      ],
+      "event_id": "rep-a00-b5-main",
+      "event_interval_ms": [
+        0.0,
+        1200.0
+      ],
+      "event_source_ids": [
+        "arm-ring",
+        "video-cam-1"
+      ],
+      "first_ingest_after_main": 1,
+      "ok": true,
+      "replay_changed": false
+    },
+    "a10": {
+      "confidence": 0.8932320055899408,
+      "note": "saved A10-B5 LOSO prediction; only predicted_class was passed to A11",
+      "predicted_class": "curl",
+      "row_id": "SIM01|curl|35000|37500|0",
+      "saved_boundary_ms": [
+        35000.0,
+        37500.0
+      ],
+      "source": "experiments/A10/batch5/deployment_backup_loso_predictions.csv",
+      "subject": "SIM01"
+    },
+    "a11": {
+      "a01_phase_records_valid": [
+        true,
+        true
+      ],
+      "candidate_status": "axis_degenerate",
+      "four_stage_complete": false,
+      "method": "a13_elbow_angle_minimum",
+      "ok": true,
+      "phase_intervals": [
+        [
+          "concentric",
+          0.0,
+          600.0
+        ],
+        [
+          "eccentric",
+          600.0,
+          1200.0
+        ]
+      ],
+      "preferred": null,
+      "quality": 0.95,
+      "reasons": [
+        "next_onset_not_observed",
+        "axis_degenerate",
+        "vision_turn_requires_independent_bottom_closure",
+        "vision_replacement_coarse_only_bottom_unclosed",
+        "vision_elbow_minimum_uncalibrated",
+        "vision_replacement_for_axis_degenerate"
+      ],
+      "resolution_status": "pending",
+      "source_ids": [
+        "arm-ring",
+        "video-cam-1"
+      ],
+      "turn_candidate": "vision_elbow_minimum",
+      "turn_time_ms": 600.0,
+      "vision": {
+        "break_count": 0,
+        "break_metadata_present": true,
+        "candidate": {
+          "available": true,
+          "confidence": 0.95,
+          "cost": null,
+          "method": "a13_elbow_angle_minimum",
+          "name": "vision_elbow_minimum",
+          "phase": 0.5,
+          "reason": null,
+          "search_high_phase": 1.0,
+          "search_low_phase": 0.0,
+          "time_ms": 600.0
+        },
+        "coverage": 1.0,
+        "median_confidence": 0.95,
+        "prominence_deg": 119.08846518073244,
+        "qualified": true,
+        "reason": null,
+        "side": "right",
+        "source_ids": [
+          "video-cam-1"
+        ],
+        "status": "available",
+        "trajectory_count": 37,
+        "trajectory_id": "traj-r-35d1b2a22d",
+        "version": "A13-B5-R1",
+        "view": "side",
+        "visible_count": 37
+      },
+      "vision_used": true
+    },
+    "a13": {
+      "a11_elbow_has_break_metadata": false,
+      "candidate_count": 1,
+      "candidate_countable": false,
+      "candidate_interval_ms": [
+        0.0,
+        1200.0
+      ],
+      "candidate_status": "tentative",
+      "frames": 37,
+      "native_time_equal_to_frames": true,
+      "ok": true,
+      "t_ms_first_last": [
+        0.0,
+        1200.0
+      ],
+      "turn_confidence": 0.95,
+      "turn_ms": 600.0
+    },
+    "ok": true
+  },
+  "all_ok": true,
+  "audit": "A00-B5-I1 real-upstream chain audit",
+  "evidence_class": "real_modules_with_deterministic_synthetic_keypoints",
+  "not_claims": {
+    "independent_measurement": false,
+    "online_causal": false,
+    "real_device": false,
+    "real_video": false
+  }
+}

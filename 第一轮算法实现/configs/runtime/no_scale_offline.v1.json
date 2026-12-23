@@ -1,0 +1,111 @@
+{
+  "schema_version": "a00.offline_assembly_config.v1",
+  "profile": "no_scale_offline_single_session",
+  "status": "explicit_offline_entry_partial_chain",
+  "contract_version": "1.0.0",
+  "offline_only": true,
+  "production_dispatch": false,
+  "production_takeover": false,
+  "external_prompt_delivery": false,
+  "audio_output": false,
+  "app_write": false,
+  "a19_included": false,
+  "single_session_only": true,
+  "pairing_mode": "single_side_only",
+  "side": "right",
+  "clock": {
+    "allow_continuous": true,
+    "allow_verified_positive_jump": true,
+    "reject_backward": true,
+    "reject_overlap": true
+  },
+  "detector": {
+    "mode": "emg_imu",
+    "profile": "causal_streaming",
+    "warmup_bins": 50,
+    "model_dir": "models/A08/causal_streaming/1.0.0/deployment_full/emg_imu"
+  },
+  "classification": {
+    "manifest": "models/A10/auto_segment/1.0.0/manifest.json",
+    "fold_prefix": "LOSO-",
+    "modes": [
+      "BP",
+      "SP"
+    ]
+  },
+  "phase": {
+    "strategy": "historical"
+  },
+  "not_enabled": [
+    "production dispatch",
+    "JS takeover through the Python offline entry",
+    "external prompt delivery",
+    "audio output",
+    "original-App write",
+    "A19 / scale"
+  ],
+  "blocked_nodes": [
+    {
+      "node": "A04.calibration",
+      "status": "blocked",
+      "reason": "no authoritative calibration or binding context in the saved session input; FLEX-gated route is not enabled"
+    },
+    {
+      "node": "A05.quality",
+      "status": "blocked",
+      "reason": "no authoritative quality-model selection for this offline input in the minimal path; no quality claim"
+    },
+    {
+      "node": "A06.orientation",
+      "status": "blocked",
+      "reason": "vqf is unavailable; gravity-only orientation cannot feed the validated nine-axis path"
+    },
+    {
+      "node": "A13.vision",
+      "status": "blocked",
+      "reason": "no real video/keypoints or calibrated target for this offline session"
+    },
+    {
+      "node": "A14.performance",
+      "status": "blocked",
+      "reason": "no authoritative user goal, load, scale or as-of reference for this input"
+    },
+    {
+      "node": "A15.coordination",
+      "status": "blocked",
+      "reason": "single-side path only; no paired second side or versioned calibration/clock context"
+    },
+    {
+      "node": "A16.feedback",
+      "status": "blocked",
+      "reason": "no authoritative conditions, goal, as-of reference or independent evidence; no prompt/update is issued"
+    },
+    {
+      "node": "A17.edge",
+      "status": "blocked",
+      "reason": "JS/App path is out of this Python offline entry; production takeover remains closed"
+    }
+  ],
+  "runtime_tasks": {
+    "schema_version": "runtime.v1",
+    "profile": "no_scale_offline_single_session",
+    "tasks": [
+      {
+        "name": "offline.single_session",
+        "routes": [
+          {
+            "route_id": "partial_real_no_scale",
+            "requires": [
+              "offline.input",
+              "offline.candidates",
+              "offline.events",
+              "offline.classification",
+              "offline.phases"
+            ],
+            "optional": []
+          }
+        ]
+      }
+    ]
+  }
+}

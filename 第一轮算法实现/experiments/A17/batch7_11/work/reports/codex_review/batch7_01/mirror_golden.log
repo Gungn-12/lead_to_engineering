@@ -1,0 +1,9 @@
+OK tests/fixtures/acceptance/expected/coverage_cases.v1.json
+OK tests/fixtures/acceptance/expected/box_closure_cases.v1.json
+OK tests/fixtures/acceptance/expected/watermark_ledger_sequence.v1.json
+DIFF tests/fixtures/acceptance/expected/baseline_golden.v1.json
+OK tests/fixtures/acceptance/expected/support_golden.v1.json
+OK tests/fixtures/acceptance/expected/mdf_expected.v1.json
+OK tests/fixtures/acceptance/expected/matcher_cases.v1.json
+OK tests/fixtures/acceptance/counterexamples/causal/future_tamper_case.v1.json
+OK tests/fixtures/acceptance/counterexamples/causal/label_shuffle_case.v1.json

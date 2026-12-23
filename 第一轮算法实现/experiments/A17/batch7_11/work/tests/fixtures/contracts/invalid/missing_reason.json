@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0.0",
+  "record_type": "metric",
+  "id": "metric-missing-reason",
+  "revision": 1,
+  "source_ids": [
+    "stream-emg-1"
+  ],
+  "event_time_ms": 4500.0,
+  "available_at_ms": 4700.0,
+  "revision_time_ms": 4800.0,
+  "metric_key": "mdf_hz",
+  "value": null,
+  "unit": "Hz",
+  "quality": 0.0,
+  "status": "unavailable",
+  "scope": {
+    "session_id": "sess-demo",
+    "set_id": "set-demo-1",
+    "rep_id": "rep-1"
+  },
+  "version": "welch_v04"
+}

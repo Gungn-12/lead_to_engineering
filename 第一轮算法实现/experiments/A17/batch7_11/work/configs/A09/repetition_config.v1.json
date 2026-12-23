@@ -1,0 +1,32 @@
+{
+  "config_version": "A09-CFG-B4-R1",
+  "module_version": "A09-B4-R1",
+  "contract_version": "1.0.0",
+  "note": "A09 连做拆分与统一计次的版本化参数。仅 min_subsegment_ms 有历史脚本来源并由保存预测复核；pending_window_ms 与 evidence_interval_tolerance_ms 是未冻结示例值，不能作为已验证性能参数引用。",
+  "parameters": {
+    "branch": {
+      "value": "deployment",
+      "unit": "enum{deployment,historical}",
+      "source": "任务书第 2 节：部署分支需标定/极性、底部释放、方向往返；historical 仅供离线复算",
+      "validation_status": "deployment_required_for_online; historical_offline_only"
+    },
+    "min_subsegment_ms": {
+      "value": 500.0,
+      "unit": "ms",
+      "source": "06_算法研究与复算/复算长段拆分.py: a+500 <= t < u <= b-500",
+      "validation_status": "historical_rule_reproduced_from_saved_predictions"
+    },
+    "pending_window_ms": {
+      "value": 3000.0,
+      "unit": "ms",
+      "source": "设计稿 T3 秒级/跨次，无冻结数值；本角色示例默认",
+      "validation_status": "example_not_frozen"
+    },
+    "evidence_interval_tolerance_ms": {
+      "value": 50.0,
+      "unit": "ms",
+      "source": "本角色示例：A04 FlexEvidence.interval 与 FLEX 间隙的区间匹配容差",
+      "validation_status": "example_not_frozen"
+    }
+  }
+}

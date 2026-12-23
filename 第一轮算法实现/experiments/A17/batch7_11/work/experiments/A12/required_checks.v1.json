@@ -1,0 +1,192 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "actual": {
+        "difference_ms": 30.0,
+        "emg_corrected_ms": 100.0,
+        "emg_delay_ms": 4.0,
+        "emg_observed_ms": 104.0,
+        "imu_corrected_ms": 130.0,
+        "imu_delay_ms": 5.0,
+        "imu_observed_ms": 135.0,
+        "includes_zero": true,
+        "interval_lower_ms": -5.0,
+        "interval_upper_ms": 65.0,
+        "order": "uncertain",
+        "uncertainty_ms": 35.0
+      },
+      "companion_narrow_bound": {
+        "combined_uncertainty_ms": 10.0,
+        "difference_ms": 30.0,
+        "expect": {
+          "difference_ms": 30.0,
+          "includes_zero": false,
+          "order": "imu_later"
+        },
+        "includes_zero": false,
+        "order": "imu_later",
+        "passed": true
+      },
+      "expected": {
+        "difference_ms": 30.0,
+        "emg_corrected_ms": 100.0,
+        "imu_corrected_ms": 130.0,
+        "includes_zero": true,
+        "interval_lower_ms": -5.0,
+        "interval_upper_ms": 65.0,
+        "order": "uncertain",
+        "uncertainty_ms": 35.0
+      },
+      "id": "C1",
+      "input": {
+        "delays": {
+          "combined_uncertainty_ms": 35.0,
+          "emg": {
+            "delay_ms": 4.0,
+            "sync_uncertainty_ms": 5.0
+          },
+          "imu": {
+            "delay_ms": 5.0,
+            "sync_uncertainty_ms": 5.0
+          }
+        },
+        "emg_envelope_window_ms": 2.0,
+        "emg_samples_start_ms": 0.0,
+        "emg_sampling_rate_hz": 500.0,
+        "emg_step_time_ms": 104.0,
+        "imu_sampling_rate_hz": 100.0,
+        "imu_start_ms": 5.0,
+        "imu_step_time_ms": 135.0,
+        "quality": {
+          "emg": "clean",
+          "imu": "clean"
+        },
+        "rep_end_ms": 2000.0,
+        "rep_start_ms": 80.0,
+        "search_end_ms": 500.0,
+        "search_start_ms": 0.0
+      },
+      "passed": true,
+      "requirement": "EMG observed 104 ms delay 4; IMU observed 135 ms delay 5 -> +30 ms; if error +/-35 ms the order is uncertain",
+      "tolerance": "abs 1e-9 ms (exact sample times on the constructed grid)"
+    },
+    {
+      "actual": {
+        "envelope_peak_progress_rep_2s_pct": 12.5,
+        "envelope_peak_progress_rep_4s_pct": 12.5,
+        "inverse_time_of_12_5_pct_ms": 250.0,
+        "mapping_digest": "635dd2035c298be535c3d007f43a905c30b9fd96779e47678a165e84cc45a114",
+        "mapping_digest_after_emg_change": "635dd2035c298be535c3d007f43a905c30b9fd96779e47678a165e84cc45a114",
+        "rep_2s_peak_progress_pct": 12.5,
+        "rep_2s_peak_time_ms": 250.0,
+        "rep_4s_peak_progress_pct": 12.5,
+        "rep_4s_peak_time_ms": 500.0
+      },
+      "expected": {
+        "inverse_time_of_12_5_pct_ms": 250.0,
+        "rep_2s_peak_progress_pct": 12.5,
+        "rep_4s_peak_progress_pct": 12.5
+      },
+      "id": "C2",
+      "input": {
+        "peak_times_ms": {
+          "rep-2s": 250.0,
+          "rep-4s": 500.0
+        },
+        "phase": "concentric",
+        "template_reps": [
+          "rep-2s",
+          "rep-4s",
+          "rep-3s"
+        ]
+      },
+      "passed": true,
+      "requirement": "2 s and 4 s same-shape corresponding peaks map to the same progress; changing EMG leaves the mechanical mapping identical; inverse restores the original time",
+      "tolerance": "abs 1e-9 % / ms"
+    },
+    {
+      "actual": {
+        "contaminated_excluded": [
+          {
+            "reasons": [
+              "contaminated_window"
+            ],
+            "rep_id": "rep-4s"
+          }
+        ],
+        "contaminated_template_ids": [
+          "rep-2s",
+          "rep-3s",
+          "rep-5s"
+        ],
+        "missing_sync_excluded": [
+          {
+            "reasons": [
+              "sync_missing"
+            ],
+            "rep_id": "rep-4s"
+          }
+        ],
+        "missing_sync_status": "unavailable",
+        "non_monotonic_detail": {
+          "anchor_after": "concentric_peak",
+          "anchor_before": "concentric_to_eccentric",
+          "rep_id": "rep-4s",
+          "time_after_ms": 500.0,
+          "time_before_ms": 2000.0
+        },
+        "non_monotonic_reason": "non_monotonic_anchors",
+        "non_monotonic_status": "unavailable",
+        "two_valid_reps_reason": "insufficient_qualified_reps",
+        "two_valid_reps_status": "unavailable",
+        "two_valid_reps_template_established": false,
+        "unfrozen_parameter_count": 19,
+        "unfrozen_parameters": [
+          "emg_envelope_window_ms",
+          "emg_threshold_uv",
+          "emg_baseline_k_sigma",
+          "emg_sustain_ms",
+          "imu_threshold_rad_s",
+          "imu_baseline_k_sigma",
+          "imu_sustain_ms",
+          "flex_slope_threshold_adc_per_s",
+          "flex_baseline_k_sigma",
+          "flex_sustain_ms",
+          "rest_context_ms",
+          "min_rest_context_ms",
+          "garch_omega_uv2",
+          "garch_alpha",
+          "garch_beta",
+          "garch_variance_floor_uv2",
+          "garch_warmup_samples",
+          "garch_lch_threshold",
+          "garch_sustain_samples"
+        ]
+      },
+      "expected": {
+        "non_monotonic_reason": "non_monotonic_anchors",
+        "two_valid_reps_reason": "insufficient_qualified_reps",
+        "two_valid_reps_status": "unavailable",
+        "two_valid_reps_template_established": false,
+        "unfrozen_parameter_count_positive": true
+      },
+      "id": "C3",
+      "input": {
+        "contaminated_rep": "rep-4s",
+        "missing_sync_rep": "rep-4s",
+        "monotonic_anchor_time_ms": 1200.0,
+        "two_reps": [
+          "rep-2s",
+          "rep-4s"
+        ]
+      },
+      "passed": true,
+      "requirement": "two valid reps cannot establish a three-rep template; contaminated window, missing sync, monotonicity violation and unfrozen parameters are diagnosable",
+      "tolerance": "discrete status/reason assertions"
+    }
+  ],
+  "evidence_level": "deterministic synthetic checks (not real-device validation)",
+  "producer": "A12-B5-R1",
+  "schema_version": "a12.required_checks.v1"
+}

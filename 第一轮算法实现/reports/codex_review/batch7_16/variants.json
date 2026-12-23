@@ -1,0 +1,8422 @@
+{
+  "invalid": 192,
+  "valid": 26,
+  "failed": 0,
+  "failures": [],
+  "rows": [
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": false,
+      "side": "left",
+      "case": "clear_solo",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": false,
+      "side": "left",
+      "case": "clear_roles_alone",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": false,
+      "side": "left",
+      "case": "clear_legacy",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": false,
+      "side": "left",
+      "case": "clear_empty",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": false,
+      "side": "left",
+      "case": "clear_wrapped",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_current",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_legacy",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_status",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_result",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_wrapped",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_new_ids",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_duplicate",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": false,
+      "side": "right",
+      "case": "clear_solo",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": false,
+      "side": "right",
+      "case": "clear_roles_alone",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": false,
+      "side": "right",
+      "case": "clear_legacy",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": false,
+      "side": "right",
+      "case": "clear_empty",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": false,
+      "side": "right",
+      "case": "clear_wrapped",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_current",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_legacy",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_status",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_result",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_wrapped",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_new_ids",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_duplicate",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": true,
+      "side": "left",
+      "case": "clear_solo",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": true,
+      "side": "left",
+      "case": "clear_roles_alone",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": true,
+      "side": "left",
+      "case": "clear_legacy",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": true,
+      "side": "left",
+      "case": "clear_empty",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": true,
+      "side": "left",
+      "case": "clear_wrapped",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_current",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_legacy",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_status",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_result",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_wrapped",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_new_ids",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_duplicate",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": true,
+      "side": "right",
+      "case": "clear_solo",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": true,
+      "side": "right",
+      "case": "clear_roles_alone",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": true,
+      "side": "right",
+      "case": "clear_legacy",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": true,
+      "side": "right",
+      "case": "clear_empty",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": true,
+      "side": "right",
+      "case": "clear_wrapped",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_current",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_legacy",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_status",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_result",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_wrapped",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_new_ids",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_duplicate",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": false,
+      "side": "left",
+      "case": "clear_solo",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": false,
+      "side": "left",
+      "case": "clear_roles_alone",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": false,
+      "side": "left",
+      "case": "clear_legacy",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": false,
+      "side": "left",
+      "case": "clear_empty",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": false,
+      "side": "left",
+      "case": "clear_wrapped",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_current",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_legacy",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_status",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_result",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_wrapped",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_new_ids",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_duplicate",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": false,
+      "side": "right",
+      "case": "clear_solo",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": false,
+      "side": "right",
+      "case": "clear_roles_alone",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": false,
+      "side": "right",
+      "case": "clear_legacy",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": false,
+      "side": "right",
+      "case": "clear_empty",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": false,
+      "side": "right",
+      "case": "clear_wrapped",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_current",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_legacy",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_status",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_result",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_wrapped",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_new_ids",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_duplicate",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": true,
+      "side": "left",
+      "case": "clear_solo",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": true,
+      "side": "left",
+      "case": "clear_roles_alone",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": true,
+      "side": "left",
+      "case": "clear_legacy",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": true,
+      "side": "left",
+      "case": "clear_empty",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": true,
+      "side": "left",
+      "case": "clear_wrapped",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_current",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_legacy",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_status",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_result",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_wrapped",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_new_ids",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_duplicate",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": true,
+      "side": "right",
+      "case": "clear_solo",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": true,
+      "side": "right",
+      "case": "clear_roles_alone",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": true,
+      "side": "right",
+      "case": "clear_legacy",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": true,
+      "side": "right",
+      "case": "clear_empty",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": true,
+      "side": "right",
+      "case": "clear_wrapped",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_current",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_legacy",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_status",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_result",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_wrapped",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_new_ids",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_duplicate",
+      "before": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": false,
+      "side": "left",
+      "case": "clear_solo",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": false,
+      "side": "left",
+      "case": "clear_roles_alone",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": false,
+      "side": "left",
+      "case": "clear_legacy",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": false,
+      "side": "left",
+      "case": "clear_empty",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": false,
+      "side": "left",
+      "case": "clear_wrapped",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_current",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_legacy",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_status",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_result",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_wrapped",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_new_ids",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_duplicate",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": false,
+      "side": "right",
+      "case": "clear_solo",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": false,
+      "side": "right",
+      "case": "clear_roles_alone",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": false,
+      "side": "right",
+      "case": "clear_legacy",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": false,
+      "side": "right",
+      "case": "clear_empty",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": false,
+      "side": "right",
+      "case": "clear_wrapped",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_current",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_legacy",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_status",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_result",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_wrapped",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_new_ids",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_duplicate",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": true,
+      "side": "left",
+      "case": "clear_solo",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": true,
+      "side": "left",
+      "case": "clear_roles_alone",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": true,
+      "side": "left",
+      "case": "clear_legacy",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": true,
+      "side": "left",
+      "case": "clear_empty",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": true,
+      "side": "left",
+      "case": "clear_wrapped",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_current",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_legacy",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_status",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_result",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_wrapped",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_new_ids",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_duplicate",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": true,
+      "side": "right",
+      "case": "clear_solo",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": true,
+      "side": "right",
+      "case": "clear_roles_alone",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": true,
+      "side": "right",
+      "case": "clear_legacy",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": true,
+      "side": "right",
+      "case": "clear_empty",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": true,
+      "side": "right",
+      "case": "clear_wrapped",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_current",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_legacy",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_status",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_result",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_wrapped",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_new_ids",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_duplicate",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": false,
+      "side": "left",
+      "case": "clear_solo",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": false,
+      "side": "left",
+      "case": "clear_roles_alone",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": false,
+      "side": "left",
+      "case": "clear_legacy",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": false,
+      "side": "left",
+      "case": "clear_empty",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": false,
+      "side": "left",
+      "case": "clear_wrapped",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_current",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_legacy",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_status",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_result",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_wrapped",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_new_ids",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": false,
+      "side": "left",
+      "case": "paired_duplicate",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": false,
+      "side": "right",
+      "case": "clear_solo",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": false,
+      "side": "right",
+      "case": "clear_roles_alone",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": false,
+      "side": "right",
+      "case": "clear_legacy",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": false,
+      "side": "right",
+      "case": "clear_empty",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": false,
+      "side": "right",
+      "case": "clear_wrapped",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_current",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_legacy",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_status",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_result",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_wrapped",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_new_ids",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": false,
+      "side": "right",
+      "case": "paired_duplicate",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": true,
+      "side": "left",
+      "case": "clear_solo",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": true,
+      "side": "left",
+      "case": "clear_roles_alone",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": true,
+      "side": "left",
+      "case": "clear_legacy",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": true,
+      "side": "left",
+      "case": "clear_empty",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": true,
+      "side": "left",
+      "case": "clear_wrapped",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_current",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_legacy",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_status",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_result",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_wrapped",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_new_ids",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": true,
+      "side": "left",
+      "case": "paired_duplicate",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": true,
+      "side": "right",
+      "case": "clear_solo",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": true,
+      "side": "right",
+      "case": "clear_roles_alone",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": true,
+      "side": "right",
+      "case": "clear_legacy",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": true,
+      "side": "right",
+      "case": "clear_empty",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": true,
+      "side": "right",
+      "case": "clear_wrapped",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_current",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_legacy",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_status",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_result",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_wrapped",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_new_ids",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "reverse": true,
+      "side": "right",
+      "case": "paired_duplicate",
+      "before": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "diff": [],
+      "accepted": [],
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "case": "withdraw",
+      "start": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "middle": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 1,
+        "notices": 4,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "notes": [],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "case": "trace",
+      "start": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "middle": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 0,
+        "evidence": 2,
+        "retired": 1,
+        "notices": 4,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 2,
+        "retired": 1,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "notes": [],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "case": "one",
+      "start": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "middle": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 0,
+        "evidence": 2,
+        "retired": 1,
+        "notices": 4,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 2,
+        "retired": 1,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "notes": [],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "case": "two",
+      "start": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "middle": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 0,
+        "evidence": 3,
+        "retired": 1,
+        "notices": 4,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 3,
+        "retired": 2,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "notes": [],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "case": "replay",
+      "start": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "middle": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "notes": [],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "case": "single_duplicate",
+      "start": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "middle": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 0,
+        "evidence": 2,
+        "retired": 1,
+        "notices": 4,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 2,
+        "retired": 1,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "notes": [],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replan",
+      "case": "append",
+      "start": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "middle": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "notes": [],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "case": "withdraw",
+      "start": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "middle": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 1,
+        "notices": 4,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "notes": [],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "case": "trace",
+      "start": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "middle": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 0,
+        "evidence": 2,
+        "retired": 1,
+        "notices": 4,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 2,
+        "retired": 1,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "notes": [],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "case": "one",
+      "start": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "middle": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 0,
+        "evidence": 2,
+        "retired": 1,
+        "notices": 4,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 2,
+        "retired": 1,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "notes": [],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "case": "two",
+      "start": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "middle": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 0,
+        "evidence": 3,
+        "retired": 1,
+        "notices": 4,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 3,
+        "retired": 2,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "notes": [],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "case": "replay",
+      "start": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "middle": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "notes": [],
+      "ok": true
+    },
+    {
+      "mode": "synchronous",
+      "api": "replace",
+      "case": "single_duplicate",
+      "start": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "middle": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 0,
+        "evidence": 2,
+        "retired": 1,
+        "notices": 4,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "units": 1,
+        "groups": 1,
+        "alternating": 0,
+        "evidence": 2,
+        "retired": 1,
+        "notices": 5,
+        "histories": [
+          1,
+          0
+        ]
+      },
+      "notes": [],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "case": "withdraw",
+      "start": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "middle": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 1,
+        "notices": 4,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "notes": [],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "case": "trace",
+      "start": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "middle": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 0,
+        "evidence": 2,
+        "retired": 1,
+        "notices": 4,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 2,
+        "retired": 1,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "notes": [],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "case": "one",
+      "start": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "middle": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 0,
+        "evidence": 2,
+        "retired": 1,
+        "notices": 4,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 2,
+        "retired": 1,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "notes": [],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "case": "two",
+      "start": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "middle": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 0,
+        "evidence": 3,
+        "retired": 1,
+        "notices": 4,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 3,
+        "retired": 2,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "notes": [],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "case": "replay",
+      "start": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "middle": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "notes": [],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "case": "single_duplicate",
+      "start": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "middle": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 0,
+        "evidence": 2,
+        "retired": 1,
+        "notices": 4,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 2,
+        "retired": 1,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "notes": [],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replan",
+      "case": "append",
+      "start": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "middle": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "notes": [],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "case": "withdraw",
+      "start": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "middle": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 0,
+        "evidence": 1,
+        "retired": 1,
+        "notices": 4,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "notes": [],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "case": "trace",
+      "start": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "middle": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 0,
+        "evidence": 2,
+        "retired": 1,
+        "notices": 4,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 2,
+        "retired": 1,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "notes": [],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "case": "one",
+      "start": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "middle": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 0,
+        "evidence": 2,
+        "retired": 1,
+        "notices": 4,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 2,
+        "retired": 1,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "notes": [],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "case": "two",
+      "start": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "middle": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 0,
+        "evidence": 3,
+        "retired": 1,
+        "notices": 4,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 3,
+        "retired": 2,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "notes": [],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "case": "replay",
+      "start": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "middle": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "notes": [],
+      "ok": true
+    },
+    {
+      "mode": "alternating",
+      "api": "replace",
+      "case": "single_duplicate",
+      "start": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 1,
+        "retired": 0,
+        "notices": 3,
+        "histories": [
+          0,
+          0
+        ]
+      },
+      "middle": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 0,
+        "evidence": 2,
+        "retired": 1,
+        "notices": 4,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": 0,
+        "alternating": 1,
+        "evidence": 2,
+        "retired": 1,
+        "notices": 5,
+        "histories": [
+          0,
+          1
+        ]
+      },
+      "notes": [],
+      "ok": true
+    }
+  ]
+}

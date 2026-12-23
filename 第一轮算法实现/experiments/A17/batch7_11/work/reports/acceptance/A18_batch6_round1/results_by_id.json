@@ -1,0 +1,925 @@
+{
+ "schema_version": "a18.acceptance.batch6.by_id.v1",
+ "acceptance_version": "A18-B6-R1",
+ "summary": {
+  "total": 10,
+  "pass": 10,
+  "fail": 0,
+  "blocked": 0,
+  "not_run": 0,
+  "not_applicable": 0
+ },
+ "by_id": {
+  "A14-01": {
+   "id": "A14-01",
+   "title": "A14-01 三次速度0.4/0.5/0.6→VL +20/−20%；近零参考 invalid_ref_velocity",
+   "owner": "A14",
+   "requirement": "02_验收清单.md A14-01",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "A14-01_independent_probe",
+     "status": "pass",
+     "expected": {
+      "reference_median_mps": 0.5,
+      "reference_contributor_count": 3,
+      "vl_at_0_4_pct": 20.0,
+      "vl_at_0_6_pct": -20.0,
+      "signed_delta_at_0_4": -0.1,
+      "signed_delta_at_0_6": 0.1,
+      "near_zero_status": "unavailable",
+      "near_zero_reason": "invalid_ref_velocity",
+      "near_zero_vl": null,
+      "near_zero_ref": 0.001
+     },
+     "actual": {
+      "reference_median_mps": 0.5,
+      "reference_contributor_count": 3,
+      "vl_at_0_4_pct": 20.0,
+      "vl_at_0_6_pct": -20.0,
+      "signed_delta_at_0_4": -0.1,
+      "signed_delta_at_0_6": 0.1,
+      "near_zero_status": "unavailable",
+      "near_zero_reason": "invalid_ref_velocity",
+      "near_zero_vl": null,
+      "near_zero_ref": 0.001
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A14/acceptance_map.json",
+     "sha256": "0f405e47539b85066259bef357b5a068dbb6801b03262d66c2a5627973f8a237"
+    },
+    {
+     "path": "experiments/A14/minimal_example_output.json",
+     "sha256": "52bf4a2161d6ab7fc631bfd620da151fd36212f01a919a4d370048ea7abcd6b6"
+    },
+    {
+     "path": "docs/modules/A14.md",
+     "sha256": "9ecdcb458cdfab175b38466145bb66a07c4b34f218285e8e095f163cc56f87d2"
+    },
+    {
+     "path": "reports/handoff/A14_交接报告.md",
+     "sha256": "00f41ea99063c7c825cd334d418b07d5b7d7aa4f9fb472c5eed4f39c97b4cc74"
+    }
+   ],
+   "first_deviation": null
+  },
+  "A14-02": {
+   "id": "A14-02",
+   "title": "A14-02 10kg×0.3m→29.41995 N·m；未标定/仅腕点/无负重不输出绝对力矩",
+   "owner": "A14",
+   "requirement": "02_验收清单.md A14-02",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "A14-02_independent_probe",
+     "status": "pass",
+     "expected": {
+      "max_moment_nm": 29.41995,
+      "absolute_status": "available",
+      "gravity_m_s2": 9.80665,
+      "uncalibrated_status": "unavailable",
+      "uncalibrated_reason": "uncalibrated_scale",
+      "uncalibrated_basis": "relative_lever",
+      "uncalibrated_max_moment_nm": null,
+      "wrist_only_status": "unavailable",
+      "wrist_only_reason": "com_unavailable_wrist_not_com",
+      "no_load_status": "unavailable",
+      "no_load_reason": "load_missing"
+     },
+     "actual": {
+      "max_moment_nm": 29.41995,
+      "absolute_status": "available",
+      "gravity_m_s2": 9.80665,
+      "uncalibrated_status": "unavailable",
+      "uncalibrated_reason": "uncalibrated_scale",
+      "uncalibrated_basis": "relative_lever",
+      "uncalibrated_max_moment_nm": null,
+      "wrist_only_status": "unavailable",
+      "wrist_only_reason": "com_unavailable_wrist_not_com",
+      "no_load_status": "unavailable",
+      "no_load_reason": "load_missing"
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A14/acceptance_map.json",
+     "sha256": "0f405e47539b85066259bef357b5a068dbb6801b03262d66c2a5627973f8a237"
+    },
+    {
+     "path": "experiments/A14/minimal_example_output.json",
+     "sha256": "52bf4a2161d6ab7fc631bfd620da151fd36212f01a919a4d370048ea7abcd6b6"
+    },
+    {
+     "path": "docs/modules/A14.md",
+     "sha256": "9ecdcb458cdfab175b38466145bb66a07c4b34f218285e8e095f163cc56f87d2"
+    },
+    {
+     "path": "reports/handoff/A14_交接报告.md",
+     "sha256": "00f41ea99063c7c825cd334d418b07d5b7d7aa4f9fb472c5eed4f39c97b4cc74"
+    }
+   ],
+   "first_deviation": null
+  },
+  "A14-03": {
+   "id": "A14-03",
+   "title": "A14-03 主动慢放不凭周期判疲劳；伪迹保速度；三峰各自位置保留",
+   "owner": "A14",
+   "requirement": "02_验收清单.md A14-03",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "A14-03_independent_probe",
+     "status": "pass",
+     "expected": {
+      "slow_cycle_active_slowdown": true,
+      "slow_cycle_total_deviation_ms": 4000.0,
+      "slow_cycle_velocity_loss_pct": 0.0,
+      "slow_cycle_candidate_status": "evidence_conflict",
+      "slow_cycle_candidate_reason": "mdf_decline_without_velocity_loss",
+      "artifact_velocity_status": "available",
+      "artifact_velocity_loss_pct": 20.0,
+      "moment_high_peak_times": [
+       300.0
+      ],
+      "deceleration_peak_times": [
+       500.0
+      ],
+      "emg_peak_times": [
+       700.0
+      ],
+      "peak_separation_ms": [
+       [
+        "moment_high",
+        "deceleration",
+        200.0
+       ],
+       [
+        "moment_high",
+        "emg_activity",
+        400.0
+       ],
+       [
+        "deceleration",
+        "emg_activity",
+        200.0
+       ]
+      ]
+     },
+     "actual": {
+      "slow_cycle_active_slowdown": true,
+      "slow_cycle_total_deviation_ms": 4000.0,
+      "slow_cycle_velocity_loss_pct": 0.0,
+      "slow_cycle_candidate_status": "evidence_conflict",
+      "slow_cycle_candidate_reason": "mdf_decline_without_velocity_loss",
+      "artifact_velocity_status": "available",
+      "artifact_velocity_loss_pct": 20.0,
+      "moment_high_peak_times": [
+       300.0
+      ],
+      "deceleration_peak_times": [
+       500.0
+      ],
+      "emg_peak_times": [
+       700.0
+      ],
+      "peak_separation_ms": [
+       [
+        "moment_high",
+        "deceleration",
+        200.0
+       ],
+       [
+        "moment_high",
+        "emg_activity",
+        400.0
+       ],
+       [
+        "deceleration",
+        "emg_activity",
+        200.0
+       ]
+      ]
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A14/acceptance_map.json",
+     "sha256": "0f405e47539b85066259bef357b5a068dbb6801b03262d66c2a5627973f8a237"
+    },
+    {
+     "path": "experiments/A14/minimal_example_output.json",
+     "sha256": "52bf4a2161d6ab7fc631bfd620da151fd36212f01a919a4d370048ea7abcd6b6"
+    },
+    {
+     "path": "docs/modules/A14.md",
+     "sha256": "9ecdcb458cdfab175b38466145bb66a07c4b34f218285e8e095f163cc56f87d2"
+    },
+    {
+     "path": "reports/handoff/A14_交接报告.md",
+     "sha256": "00f41ea99063c7c825cd334d418b07d5b7d7aa4f9fb472c5eed4f39c97b4cc74"
+    }
+   ],
+   "first_deviation": null
+  },
+  "A15-01": {
+   "id": "A15-01",
+   "title": "A15-01 右10/左缺5→9对1空配，不串位；near-tie 歧义拒配",
+   "owner": "A15",
+   "requirement": "02_验收清单.md A15-01",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "A15-01_independent_probe",
+     "status": "pass",
+     "expected": {
+      "missing_fifth_status": "partial",
+      "missing_fifth_match_count": 9,
+      "missing_fifth_pairs": [
+       [
+        "L1",
+        "R1"
+       ],
+       [
+        "L2",
+        "R2"
+       ],
+       [
+        "L3",
+        "R3"
+       ],
+       [
+        "L4",
+        "R4"
+       ],
+       [
+        "L6",
+        "R6"
+       ],
+       [
+        "L7",
+        "R7"
+       ],
+       [
+        "L8",
+        "R8"
+       ],
+       [
+        "L9",
+        "R9"
+       ],
+       [
+        "L10",
+        "R10"
+       ]
+      ],
+      "missing_fifth_unpaired": [
+       {
+        "id": "R5",
+        "side": "right",
+        "reason": "no_compatible_counterpart_within_limits"
+       }
+      ],
+      "tie_status": "ambiguous",
+      "tie_match_count": 0,
+      "tie_unpaired_count": 3,
+      "tie_unpaired_reasons": [
+       "ambiguous_pairing_near_tie"
+      ],
+      "tie_cost_gap": 0.0,
+      "tie_best_alignment": [
+       [
+        "L1",
+        "R9"
+       ]
+      ],
+      "tie_runner_up_alignment": [
+       [
+        "L2",
+        "R9"
+       ]
+      ]
+     },
+     "actual": {
+      "missing_fifth_status": "partial",
+      "missing_fifth_match_count": 9,
+      "missing_fifth_pairs": [
+       [
+        "L1",
+        "R1"
+       ],
+       [
+        "L2",
+        "R2"
+       ],
+       [
+        "L3",
+        "R3"
+       ],
+       [
+        "L4",
+        "R4"
+       ],
+       [
+        "L6",
+        "R6"
+       ],
+       [
+        "L7",
+        "R7"
+       ],
+       [
+        "L8",
+        "R8"
+       ],
+       [
+        "L9",
+        "R9"
+       ],
+       [
+        "L10",
+        "R10"
+       ]
+      ],
+      "missing_fifth_unpaired": [
+       {
+        "id": "R5",
+        "side": "right",
+        "reason": "no_compatible_counterpart_within_limits"
+       }
+      ],
+      "tie_status": "ambiguous",
+      "tie_match_count": 0,
+      "tie_unpaired_count": 3,
+      "tie_unpaired_reasons": [
+       "ambiguous_pairing_near_tie"
+      ],
+      "tie_cost_gap": 0.0,
+      "tie_best_alignment": [
+       [
+        "L1",
+        "R9"
+       ]
+      ],
+      "tie_runner_up_alignment": [
+       [
+        "L2",
+        "R9"
+       ]
+      ]
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A15/required_checks.json",
+     "sha256": "89b4762ceaa5f71d4364a939cabdc2069f6659969c214bc077ab4b19bf18fb33"
+    },
+    {
+     "path": "experiments/A15/minimal_example_output.json",
+     "sha256": "e3f70a94961ddb296f0eee4e255972c2ca26a4fbe236f35f28d8f15c7f548329"
+    },
+    {
+     "path": "docs/modules/A15.md",
+     "sha256": "a9c8bcaeaf8316c3275da6dbe16c5321ecf42f12ac422ef82f18b4fe0d1f7500"
+    },
+    {
+     "path": "reports/handoff/A15_交接报告.md",
+     "sha256": "3ccb8eb17da8724719d874d288d0ece90a26b825b38cb95e7466c3710a222287"
+    }
+   ],
+   "first_deviation": null
+  },
+  "A15-02": {
+   "id": "A15-02",
+   "title": "A15-02 启动差+120±40→仅左晚；到顶差+150不确定；举起差+30±60 跨零；交换反号",
+   "owner": "A15",
+   "requirement": "02_验收清单.md A15-02",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "A15-02_independent_probe",
+     "status": "pass",
+     "expected": {
+      "onset_value": 120.0,
+      "onset_uncertainty": 40.0,
+      "onset_lower": 80.0,
+      "onset_upper": 160.0,
+      "onset_includes_zero": false,
+      "onset_relation": "left_later",
+      "onset_claim": "left_started_later",
+      "top_entry_value": 150.0,
+      "top_entry_status": "undetermined",
+      "top_entry_claim": null,
+      "up_duration_value": 30.0,
+      "up_duration_uncertainty": 60.0,
+      "up_duration_lower": -30.0,
+      "up_duration_upper": 90.0,
+      "up_duration_includes_zero": true,
+      "up_duration_relation": "uncertain",
+      "up_duration_claim": null,
+      "confirmed_claims": [
+       "left_started_later"
+      ],
+      "swapped_onset_value": -120.0,
+      "swapped_onset_lower": -160.0,
+      "swapped_onset_upper": -80.0,
+      "swapped_onset_claim": "right_started_later",
+      "swapped_up_value": -30.0,
+      "swapped_up_lower": -90.0,
+      "swapped_up_upper": 30.0,
+      "swapped_confirmed_claims": [
+       "right_started_later"
+      ]
+     },
+     "actual": {
+      "onset_value": 120.0,
+      "onset_uncertainty": 40.0,
+      "onset_lower": 80.0,
+      "onset_upper": 160.0,
+      "onset_includes_zero": false,
+      "onset_relation": "left_later",
+      "onset_claim": "left_started_later",
+      "top_entry_value": 150.0,
+      "top_entry_status": "undetermined",
+      "top_entry_claim": null,
+      "up_duration_value": 30.0,
+      "up_duration_uncertainty": 60.0,
+      "up_duration_lower": -30.0,
+      "up_duration_upper": 90.0,
+      "up_duration_includes_zero": true,
+      "up_duration_relation": "uncertain",
+      "up_duration_claim": null,
+      "confirmed_claims": [
+       "left_started_later"
+      ],
+      "swapped_onset_value": -120.0,
+      "swapped_onset_lower": -160.0,
+      "swapped_onset_upper": -80.0,
+      "swapped_onset_claim": "right_started_later",
+      "swapped_up_value": -30.0,
+      "swapped_up_lower": -90.0,
+      "swapped_up_upper": 30.0,
+      "swapped_confirmed_claims": [
+       "right_started_later"
+      ]
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A15/required_checks.json",
+     "sha256": "89b4762ceaa5f71d4364a939cabdc2069f6659969c214bc077ab4b19bf18fb33"
+    },
+    {
+     "path": "experiments/A15/minimal_example_output.json",
+     "sha256": "e3f70a94961ddb296f0eee4e255972c2ca26a4fbe236f35f28d8f15c7f548329"
+    },
+    {
+     "path": "docs/modules/A15.md",
+     "sha256": "a9c8bcaeaf8316c3275da6dbe16c5321ecf42f12ac422ef82f18b4fe0d1f7500"
+    },
+    {
+     "path": "reports/handoff/A15_交接报告.md",
+     "sha256": "3ccb8eb17da8724719d874d288d0ece90a26b825b38cb95e7466c3710a222287"
+    }
+   ],
+   "first_deviation": null
+  },
+  "A15-03": {
+   "id": "A15-03",
+   "title": "A15-03 同侧肩/上臂 IoU=1/3；空并集 null；不相交0；两个上臂不触发",
+   "owner": "A15",
+   "requirement": "02_验收清单.md A15-03",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "A15-03_independent_probe",
+     "status": "pass",
+     "expected": {
+      "iou": 0.3333333333333333,
+      "intersection_ms": 50.0,
+      "union_ms": 150.0,
+      "coverage_shoulder": 0.6666666666666666,
+      "coverage_arm": 0.6666666666666666,
+      "empty_iou": null,
+      "empty_iou_reason": "no_active_overlap",
+      "empty_union": true,
+      "empty_union_ms": 0.0,
+      "disjoint_iou": 0.0,
+      "disjoint_union_ms": 150.0,
+      "disjoint_active_disjoint": true,
+      "two_arms_status": "unavailable",
+      "two_arms_reason": "not_shoulder_arm_pair",
+      "two_arms_iou": null
+     },
+     "actual": {
+      "iou": 0.3333333333333333,
+      "intersection_ms": 50.0,
+      "union_ms": 150.0,
+      "coverage_shoulder": 0.6666666666666666,
+      "coverage_arm": 0.6666666666666666,
+      "empty_iou": null,
+      "empty_iou_reason": "no_active_overlap",
+      "empty_union": true,
+      "empty_union_ms": 0.0,
+      "disjoint_iou": 0.0,
+      "disjoint_union_ms": 150.0,
+      "disjoint_active_disjoint": true,
+      "two_arms_status": "unavailable",
+      "two_arms_reason": "not_shoulder_arm_pair",
+      "two_arms_iou": null
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A15/required_checks.json",
+     "sha256": "89b4762ceaa5f71d4364a939cabdc2069f6659969c214bc077ab4b19bf18fb33"
+    },
+    {
+     "path": "experiments/A15/minimal_example_output.json",
+     "sha256": "e3f70a94961ddb296f0eee4e255972c2ca26a4fbe236f35f28d8f15c7f548329"
+    },
+    {
+     "path": "docs/modules/A15.md",
+     "sha256": "a9c8bcaeaf8316c3275da6dbe16c5321ecf42f12ac422ef82f18b4fe0d1f7500"
+    },
+    {
+     "path": "reports/handoff/A15_交接报告.md",
+     "sha256": "3ccb8eb17da8724719d874d288d0ece90a26b825b38cb95e7466c3710a222287"
+    }
+   ],
+   "first_deviation": null
+  },
+  "A16-01": {
+   "id": "A16-01",
+   "title": "A16-01 同时多证据只提示最高优先级幅度；缺幅度证据不判缩程",
+   "owner": "A16",
+   "requirement": "02_验收清单.md A16-01",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "A16-01_independent_probe",
+     "status": "pass",
+     "expected": {
+      "selected": "rom_short",
+      "feedback_message": "下一次动作恢复目标幅度，把动作做完整。",
+      "feedback_priority": 10,
+      "feedback_count": 1,
+      "compensation_eligible": true,
+      "lowering_eligible": true,
+      "compensation_suppression": "lower_priority_than_selected",
+      "lowering_suppression": "lower_priority_than_selected",
+      "missing_amp_selected": "compensation_obvious",
+      "missing_amp_rom_eligible": false,
+      "missing_amp_rom_reason": "amplitude_evidence_missing",
+      "unknown_amp_selected": "compensation_obvious",
+      "unknown_amp_rom_eligible": false,
+      "unknown_amp_rom_reason": "amplitude_evidence_missing"
+     },
+     "actual": {
+      "selected": "rom_short",
+      "feedback_message": "下一次动作恢复目标幅度，把动作做完整。",
+      "feedback_priority": 10,
+      "feedback_count": 1,
+      "compensation_eligible": true,
+      "lowering_eligible": true,
+      "compensation_suppression": "lower_priority_than_selected",
+      "lowering_suppression": "lower_priority_than_selected",
+      "missing_amp_selected": "compensation_obvious",
+      "missing_amp_rom_eligible": false,
+      "missing_amp_rom_reason": "amplitude_evidence_missing",
+      "unknown_amp_selected": "compensation_obvious",
+      "unknown_amp_rom_eligible": false,
+      "unknown_amp_rom_reason": "amplitude_evidence_missing"
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A16/round2/round2_integration_evidence.json",
+     "sha256": "8c98f55bf91ca948cf62f21df25e0297b6f5732eec4bae8629f0a62fae9a6fca"
+    },
+    {
+     "path": "tests/unit/A16/test_a16_acceptance.py",
+     "sha256": "9c685e625c6236408de7c35096a87b4dd22015a1c8b1f41e6ff09e1e172f277e"
+    },
+    {
+     "path": "docs/modules/A16.md",
+     "sha256": "df8e25542bd25fae9fa38bf9c5db60ac466e50919584b7a466f5902d16f3401a"
+    },
+    {
+     "path": "reports/handoff/A16_交接报告.md",
+     "sha256": "f75c6c0c62e4bd87dd2d7d736da807c2aa58842894e868a6eaa725b4a3952d22"
+    }
+   ],
+   "first_deviation": null
+  },
+  "A16-02": {
+   "id": "A16-02",
+   "title": "A16-02 前摆降6°>MDC4 无新增后仰/缩程→短期改善；后仰/缩程/等于MDC不通过",
+   "owner": "A16",
+   "requirement": "02_验收清单.md A16-02",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "A16-02_independent_probe",
+     "status": "pass",
+     "expected": {
+      "good_status": "short_term_improvement_observed",
+      "good_improved": true,
+      "good_delta_forward": 6.0,
+      "good_delta_lean": 0.0,
+      "good_delta_rom": 0.0,
+      "good_reasons": [],
+      "good_mdc": 4.0,
+      "lean_status": "not_confirmed",
+      "lean_reasons": [
+       "lean_back_increased"
+      ],
+      "shrink_status": "not_confirmed",
+      "shrink_reasons": [
+       "rom_shrunk"
+      ],
+      "equal_status": "not_confirmed",
+      "equal_reasons": [
+       "delta_not_above_mdc"
+      ],
+      "equal_delta_forward": 4.0
+     },
+     "actual": {
+      "good_status": "short_term_improvement_observed",
+      "good_improved": true,
+      "good_delta_forward": 6.0,
+      "good_delta_lean": 0.0,
+      "good_delta_rom": 0.0,
+      "good_reasons": [],
+      "good_mdc": 4.0,
+      "lean_status": "not_confirmed",
+      "lean_reasons": [
+       "lean_back_increased"
+      ],
+      "shrink_status": "not_confirmed",
+      "shrink_reasons": [
+       "rom_shrunk"
+      ],
+      "equal_status": "not_confirmed",
+      "equal_reasons": [
+       "delta_not_above_mdc"
+      ],
+      "equal_delta_forward": 4.0
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A16/round2/round2_integration_evidence.json",
+     "sha256": "8c98f55bf91ca948cf62f21df25e0297b6f5732eec4bae8629f0a62fae9a6fca"
+    },
+    {
+     "path": "tests/unit/A16/test_a16_acceptance.py",
+     "sha256": "9c685e625c6236408de7c35096a87b4dd22015a1c8b1f41e6ff09e1e172f277e"
+    },
+    {
+     "path": "docs/modules/A16.md",
+     "sha256": "df8e25542bd25fae9fa38bf9c5db60ac466e50919584b7a466f5902d16f3401a"
+    },
+    {
+     "path": "reports/handoff/A16_交接报告.md",
+     "sha256": "f75c6c0c62e4bd87dd2d7d736da807c2aa58842894e868a6eaa725b4a3952d22"
+    }
+   ],
+   "first_deviation": null
+  },
+  "A16-03": {
+   "id": "A16-03",
+   "title": "A16-03 提示后仅1有效重复 pending；髋遮挡不能排代偿；拆分/补传不改历史提示",
+   "owner": "A16",
+   "requirement": "02_验收清单.md A16-03",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "A16-03_independent_probe",
+     "status": "pass",
+     "expected": {
+      "one_post_status": "pending",
+      "one_post_improved": null,
+      "one_post_reasons": [
+       "insufficient_followup_valid_reps"
+      ],
+      "hip_status": "pending",
+      "hip_improved": null,
+      "hip_reasons": [
+       "compensation_evidence_unavailable",
+       "compensation:hip_landmark_occluded"
+      ],
+      "prompt_count_before": 1,
+      "prompt_count_after": 1,
+      "prompt_content_unchanged": true,
+      "prompt_time_unchanged": true,
+      "prompt_id_unchanged": true,
+      "prompt_time_ms": 9000.0,
+      "children_statuses": [
+       "suppressed_cooldown",
+       "suppressed_cooldown"
+      ],
+      "reupload_duplicate": true
+     },
+     "actual": {
+      "one_post_status": "pending",
+      "one_post_improved": null,
+      "one_post_reasons": [
+       "insufficient_followup_valid_reps"
+      ],
+      "hip_status": "pending",
+      "hip_improved": null,
+      "hip_reasons": [
+       "compensation_evidence_unavailable",
+       "compensation:hip_landmark_occluded"
+      ],
+      "prompt_count_before": 1,
+      "prompt_count_after": 1,
+      "prompt_content_unchanged": true,
+      "prompt_time_unchanged": true,
+      "prompt_id_unchanged": true,
+      "prompt_time_ms": 9000.0,
+      "children_statuses": [
+       "suppressed_cooldown",
+       "suppressed_cooldown"
+      ],
+      "reupload_duplicate": true
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A16/round2/round2_integration_evidence.json",
+     "sha256": "8c98f55bf91ca948cf62f21df25e0297b6f5732eec4bae8629f0a62fae9a6fca"
+    },
+    {
+     "path": "tests/unit/A16/test_a16_acceptance.py",
+     "sha256": "9c685e625c6236408de7c35096a87b4dd22015a1c8b1f41e6ff09e1e172f277e"
+    },
+    {
+     "path": "docs/modules/A16.md",
+     "sha256": "df8e25542bd25fae9fa38bf9c5db60ac466e50919584b7a466f5902d16f3401a"
+    },
+    {
+     "path": "reports/handoff/A16_交接报告.md",
+     "sha256": "f75c6c0c62e4bd87dd2d7d736da807c2aa58842894e868a6eaa725b4a3952d22"
+    }
+   ],
+   "first_deviation": null
+  },
+  "A09-04": {
+   "id": "A09-04",
+   "title": "A09-04 真实 A15 同步回执重放两次/分侧边界；同步只计一个汇总；交替按侧不折",
+   "owner": "A09/A15",
+   "requirement": "02_验收清单.md A09-04",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "A09_04_real_A15_sync_receipts_replay_and_alternating",
+     "status": "pass",
+     "expected": {
+      "before_event_units": 19,
+      "before_completed_roundtrip": 19,
+      "a15_pairing_status": "partial",
+      "a15_match_count": 9,
+      "a15_unpaired_count": 1,
+      "a15_unpaired_id": "rep-R5",
+      "a15_unpaired_reason": "no_compatible_counterpart_within_limits",
+      "a15_receipt_count": 10,
+      "a15_all_receipts_valid": true,
+      "after_changed": true,
+      "after_completed_roundtrip": 19,
+      "after_event_units": 10,
+      "after_bilateral_groups": 9,
+      "after_by_side_left": 9,
+      "after_by_side_right": 10,
+      "after_alternating_relations": 0,
+      "receipt_grouped_count": 9,
+      "receipt_unpaired_count": 1,
+      "boundaries_preserved": true,
+      "replacement_records_count": 0,
+      "members_all_countable": true,
+      "all_groups_valid": true,
+      "group_members_match_pairs": true,
+      "replay_changed": false,
+      "reversed_replay_changed": false,
+      "replay_duplicate_evidence_count": 10,
+      "replay_new_group_ids": 0,
+      "persisted_unpaired_count": 1,
+      "alternating_pairing_status": "matched",
+      "alternating_match_count": 2,
+      "alternating_after_event_units": 4,
+      "alternating_after_completed_roundtrip": 4,
+      "alternating_groups": 0,
+      "alternating_relations": 2,
+      "alternating_by_side_left": 2,
+      "alternating_by_side_right": 2,
+      "alternating_replay_changed": false
+     },
+     "actual": {
+      "before_event_units": 19,
+      "before_completed_roundtrip": 19,
+      "a15_pairing_status": "partial",
+      "a15_match_count": 9,
+      "a15_unpaired_count": 1,
+      "a15_unpaired_id": "rep-R5",
+      "a15_unpaired_reason": "no_compatible_counterpart_within_limits",
+      "a15_receipt_count": 10,
+      "a15_all_receipts_valid": true,
+      "after_changed": true,
+      "after_completed_roundtrip": 19,
+      "after_event_units": 10,
+      "after_bilateral_groups": 9,
+      "after_by_side_left": 9,
+      "after_by_side_right": 10,
+      "after_alternating_relations": 0,
+      "receipt_grouped_count": 9,
+      "receipt_unpaired_count": 1,
+      "boundaries_preserved": true,
+      "replacement_records_count": 0,
+      "members_all_countable": true,
+      "all_groups_valid": true,
+      "group_members_match_pairs": true,
+      "replay_changed": false,
+      "reversed_replay_changed": false,
+      "replay_duplicate_evidence_count": 10,
+      "replay_new_group_ids": 0,
+      "persisted_unpaired_count": 1,
+      "alternating_pairing_status": "matched",
+      "alternating_match_count": 2,
+      "alternating_after_event_units": 4,
+      "alternating_after_completed_roundtrip": 4,
+      "alternating_groups": 0,
+      "alternating_relations": 2,
+      "alternating_by_side_left": 2,
+      "alternating_by_side_right": 2,
+      "alternating_replay_changed": false
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A09/batch6_a15_integration_check.json",
+     "sha256": "df66f2bcbed94d5753457d06e21f83e72110b88068265bdb3b65d081fbde4621"
+    },
+    {
+     "path": "experiments/A15/required_checks.json",
+     "sha256": "89b4762ceaa5f71d4364a939cabdc2069f6659969c214bc077ab4b19bf18fb33"
+    },
+    {
+     "path": "tests/unit/A09/test_a15_pairing_integration.py",
+     "sha256": "a6a7ee01f432d773c264be71ce5b1ddcc65bb03b04a8e35eca13d72c55d3fc77"
+    },
+    {
+     "path": "tests/unit/A15/test_a09_receipts.py",
+     "sha256": "e224767895b759eab696f4e6dddb3558040b7fa685a6782c74b16f5d385a2014"
+    },
+    {
+     "path": "docs/modules/A09.md",
+     "sha256": "9e94467d59b10e2e41d5357190b27285dfac7dd1ce845c3f1f1df33fbe7dbbb2"
+    }
+   ],
+   "first_deviation": null,
+   "notes": "前批 A09-04 因 A15 未交付 blocked；本轮已真实 A15-B6-R1 pair_bilateral→A09-B6-R1 receipts 复测通过。GAP-01/GAP-02 仍是未修的边界限制（见 defects/blockers）。"
+  }
+ }
+}

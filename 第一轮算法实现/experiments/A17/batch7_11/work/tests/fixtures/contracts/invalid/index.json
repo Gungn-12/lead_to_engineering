@@ -1,0 +1,70 @@
+{
+  "cases": [
+    {
+      "file": "negative_duration.json",
+      "mode": "single",
+      "expected_code": "INVALID_INTERVAL",
+      "description": "half-open phase interval with end_ms < start_ms"
+    },
+    {
+      "file": "quality_out_of_range.json",
+      "mode": "single",
+      "expected_code": "SCHEMA_MAXIMUM",
+      "description": "quality=1.2 is outside [0,1]"
+    },
+    {
+      "file": "nonfinite_number.json",
+      "mode": "single",
+      "expected_code": "NON_FINITE_NUMBER",
+      "description": "deliberately non-standard NaN token; a strict parser must reject it"
+    },
+    {
+      "file": "illegal_unit.json",
+      "mode": "single",
+      "expected_code": "SCHEMA_ENUM",
+      "description": "unit token outside the v1 Unit enum"
+    },
+    {
+      "file": "missing_reason.json",
+      "mode": "single",
+      "expected_code": "MISSING_REASON",
+      "description": "null metric with status=unavailable and no reason"
+    },
+    {
+      "file": "reference_cycle.json",
+      "mode": "append_base",
+      "expected_code": "LINEAGE_CYCLE",
+      "description": "two candidates supersede/replace each other symmetrically; a lineage cycle"
+    },
+    {
+      "file": "cross_clock_stitch.json",
+      "mode": "append_base",
+      "expected_code": "CROSS_CLOCK_STITCH",
+      "description": "a slice binds clock-emg-2 to the old clock-emg-1 stream; cannot stitch clocks"
+    },
+    {
+      "file": "missing_reference.json",
+      "mode": "append_base",
+      "expected_code": "REFERENCE_NOT_FOUND",
+      "description": "metric scope points to a repetition absent from the collection"
+    },
+    {
+      "file": "watermark_not_min.json",
+      "mode": "append_base",
+      "expected_code": "WATERMARK_VALUE_MISMATCH",
+      "description": "watermark_ms is not the minimum of the required coverage right bounds"
+    },
+    {
+      "file": "coverage_wrong_right.json",
+      "mode": "append_base",
+      "expected_code": "COVERAGE_RIGHT_MISMATCH",
+      "description": "249 samples at 500 Hz cannot claim a 500 ms coverage right bound"
+    },
+    {
+      "file": "binding_overlap.json",
+      "mode": "append_base",
+      "expected_code": "BINDING_INTERVAL_OVERLAP",
+      "description": "new binding on the same device overlaps the still-open existing binding"
+    }
+  ]
+}

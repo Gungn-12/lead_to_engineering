@@ -1,0 +1,63 @@
+{
+  "example": "A08 minimal causal streaming + predict_offline (synthetic fixed input)",
+  "module_version": "A08-B3-R1",
+  "model_id": "a08.causal_streaming.emg_imu_flex.deployment_full.v1.0.0",
+  "model_version": "1.0.0",
+  "profile": "causal_streaming",
+  "mode": "emg_imu_flex",
+  "feature_version": "a08.causal_trailing5.v1.0.0",
+  "input": {
+    "n_bins": 55,
+    "bin_ms": 100.0,
+    "samples_per_bin": {
+      "emg": 50,
+      "imu": 10,
+      "flex": 5
+    },
+    "rng_seed": 20261220
+  },
+  "rest_reference": {
+    "emg_rms_median_uv": 60.73738166506154,
+    "imu_accel_median_m_s2": [
+      -0.05738066307003449,
+      -0.01309369463160657,
+      0.0003963851712580238
+    ],
+    "flex_median_adc": 1001.8235614293449,
+    "emg_bins": 50,
+    "imu_bins": 50,
+    "flex_raw_points": 250
+  },
+  "base_feature_shapes": {
+    "emg": [
+      55,
+      2
+    ],
+    "imu": [
+      55,
+      7
+    ],
+    "flex": [
+      55,
+      2
+    ]
+  },
+  "output": {
+    "n_boxes": 55,
+    "box_index_range": [
+      0,
+      54
+    ],
+    "warmup_box_count": 50,
+    "first_probability_box": 50,
+    "probability_bins": 5,
+    "state_vs_offline_probabilities_exactly_equal": true,
+    "offline_n_candidates": 0,
+    "stream_n_candidates": 0,
+    "stream_candidates": [],
+    "flush": {
+      "complete": true,
+      "coverage_complete": true
+    }
+  }
+}

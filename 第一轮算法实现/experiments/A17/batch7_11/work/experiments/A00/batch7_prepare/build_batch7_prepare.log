@@ -1,0 +1,22 @@
+{
+ "input_sha256": "2de1a327644a59836459bd6934f0e543a1f1c4e23e4a3f040cfa6370842589d1",
+ "source_models_weights_checked": 546,
+ "source_models_cards_checked": 546,
+ "weight_mismatches": 0,
+ "card_mismatches": 0,
+ "missing": 0,
+ "a10_critical_checked": 54,
+ "a10_critical_mismatches": 0,
+ "a08_modes": [
+  "emg",
+  "imu",
+  "flex",
+  "emg_imu",
+  "emg_flex",
+  "imu_flex",
+  "emg_imu_flex"
+ ],
+ "node_a10_class": "lateral_raise",
+ "node_a10_conf": 0.5746001341702144,
+ "input_size": 198462
+}

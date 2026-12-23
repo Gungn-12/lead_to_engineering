@@ -1,9 +1,9 @@
 {
-  "module_version": "A09-B6-R1",
+  "module_version": "A09-B7-R5",
   "contract_version": "1.0.0",
   "failures": [],
   "first_deviation": null,
-  "note": "B6: tests/unit/A09 全通过 (94)，没有发现失败输入。boundary_counterexamples 是刻意验证的预期拒绝/边界反例（它们通过，不是失败）。全库唯一失败是 A11 batch5 集成测试固定断言 A09 MODULE_VERSION==A09-B5-R1；A09-B6-R1 正常升版后需 A11 刷新版本 pin。",
+  "note": "Batch7_06 Spec3: mixed-mode (synchronous + alternating) same/colliding group identity rejected atomically in complete replacement snapshots before mutation. A09 tests 134 pass. Shared directory full-suite not run this round per instruction; official batch7_06 verify A09 checks true, remaining failures are parallel A17/A16.",
   "boundary_counterexamples": [
     {
       "id": "A09-01-499ms-left",
@@ -51,13 +51,13 @@
   "test_run": {
     "command": "PYTHONDONTWRITEBYTECODE=1 python3 -B -m pytest -p no:cacheprovider tests/unit/A09/ -q --junitxml=experiments/A09/pytest_results.xml",
     "exit_code": 0,
-    "passed": 94,
+    "passed": 134,
     "failed": 0,
     "skipped": 0,
     "errors": 0,
     "log": "experiments/A09/pytest.log",
     "junit": "experiments/A09/pytest_results.xml",
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "environment": "Python 3.13.9, pytest 8.4.2, jsonschema 4.25.0",
     "a13_integration_check": {
       "command": "PYTHONDONTWRITEBYTECODE=1 python3 -B experiments/A09/run_a13_integration_check.py",
@@ -70,25 +70,50 @@
       "checks_passed": 26,
       "checks_total": 26,
       "evidence": "experiments/A09/batch6_a15_integration_check.json"
+    },
+    "p4_reproduction": {
+      "before_fix": "experiments/A09/batch7_01/p4_reproduction_before_fix.json",
+      "after_fix": "experiments/A09/batch7_01/p4_after_fix.json",
+      "script_after": "experiments/A09/batch7_01/run_p4_after_fix.py",
+      "status": "fixed: leaf revision mismatch removes stale group; replan snapshot creates L1-R2 group, event_units 2, history+notice; replay unchanged; fresh rebuild equivalent"
+    },
+    "p4a_stale_snapshot": {
+      "before_fix": "experiments/A09/batch7_02/p4a_before_fix.json",
+      "after_fix": "experiments/A09/batch7_02/p4a_after_fix.json",
+      "official_edge_a09": "experiments/A09/batch7_02/edge_py_a09_after_fix.json",
+      "script": "experiments/A09/batch7_02/run_p4a_after_fix.py",
+      "status": "fixed: stale full snapshot rejected atomically with changed=False, units=2, pair preserved, no history/notice"
+    },
+    "a09_1_followup": {
+      "before_fix": "experiments/A09/batch7_03/a09_1_before_fix.json",
+      "after_fix": "experiments/A09/batch7_03/a09_1_after_fix.json",
+      "official_business_a09": "experiments/A09/batch7_03/business_a09_after_fix.json",
+      "script": "experiments/A09/batch7_03/run_a09_1_after_fix.py",
+      "status": "fixed: missing group_event_id / paired-one-member snapshot rejected atomically both APIs; units stay 2, no evidence/history/notice change"
+    },
+    "batch7_04_group_conflict": {
+      "before_fix": "experiments/A09/batch7_04/a09_conflict_before_fix.json",
+      "after_fix": "experiments/A09/batch7_04/a09_conflict_after_fix.json",
+      "verify_batch7_04_after": "experiments/A09/batch7_04/verify_batch7_04_after.json",
+      "script": "experiments/A09/batch7_04/run_a09_conflict_after_fix.py",
+      "status": "fixed: canonical group-key conflict prechecked before any mutation; changed=False, all observable state unchanged"
+    },
+    "batch7_06_mixed_mode": {
+      "before_fix": "experiments/A09/batch7_06/a09_mixed_before_fix.json",
+      "after_fix": "experiments/A09/batch7_06/a09_mixed_after_fix.json",
+      "verify_batch7_06_after": "experiments/A09/batch7_06/verify_batch7_06_after.json",
+      "script": "experiments/A09/batch7_06/run_a09_mixed_after_fix.py",
+      "status": "fixed: unified cross-mode group identity aliases prechecked before any mutation; conflict changed=False and all observable state unchanged"
     }
   },
   "full_repo_regression": {
-    "command": "PYTHONDONTWRITEBYTECODE=1 python3 -B -m pytest -p no:cacheprovider -q",
+    "command": "PYTHONDONTWRITEBYTECODE=1 /opt/anaconda3/bin/python3 -B -m pytest -p no:cacheprovider -q",
     "exit_code": 1,
-    "passed": 1226,
-    "failed": 1,
+    "passed": 1432,
+    "failed": 8,
     "skipped": 0,
-    "log": "experiments/A09/full_repo_pytest_b6.log",
-    "known_failure": {
-      "test": "tests/unit/A11/test_a11_batch5_integration.py::test_real_a09_b5_events_a10_b5_class_and_a13_minimum_drive_a11_curl_route",
-      "why": "A11 batch5 integration test pins A09 MODULE_VERSION == A09-B5-R1. A09-B6-R1 legitimately bumped the module version for the sixth-batch A15 receipt integration; A11 should refresh the version pin. Not an A09 logic failure. (A18 previous stale defect test was already updated by A18.)"
-    },
-    "excluding_stale_a11": {
-      "command": "PYTHONDONTWRITEBYTECODE=1 python3 -B -m pytest -p no:cacheprovider -q -k \"not test_real_a09_b5_events_a10_b5_class_and_a13_minimum_drive_a11_curl_route\"",
-      "exit_code": 0,
-      "passed": 1226,
-      "deselected": 1,
-      "log": "experiments/A09/full_repo_pytest_b6_excluding_stale_a11.log"
-    }
+    "log": "experiments/A09/batch7_04/full_repo_pytest_b7_04.log",
+    "note": "Historical B7-R4 record (1432 passed/8 failed). Per batch7_06 instruction the shared-directory full suite was not rerun; Codex runs it in an isolated copy.",
+    "version": "A09-B7-R4"
   }
 }

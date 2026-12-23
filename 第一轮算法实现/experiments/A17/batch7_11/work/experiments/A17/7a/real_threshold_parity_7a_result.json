@@ -1,0 +1,97 @@
+{
+  "schema_version": "a17.7a.real_threshold_parity.v1",
+  "delivery_version": "A17-B7A-R1",
+  "node_version": "v24.15.0",
+  "source_cases": "experiments/A17/7a/real_threshold_cases_7a.json",
+  "tolerance": {
+    "rtol": 1e-9,
+    "atol": 1e-12
+  },
+  "checks": [
+    {
+      "id": "real_threshold.a10_emg_flex_ws_full.tree0.root_feature5.equal.probabilities",
+      "kind": "float_array",
+      "ok": true,
+      "compared": 5,
+      "max_abs_diff": 0,
+      "max_rel_diff": 0,
+      "first_divergence": null
+    },
+    {
+      "id": "real_threshold.a10_emg_flex_ws_full.tree0.root_feature5.equal.predicted_class",
+      "kind": "discrete",
+      "ok": true,
+      "compared": 1,
+      "first_divergence": null
+    },
+    {
+      "id": "real_threshold.a10_emg_flex_ws_full.tree0.root_feature5.next_float32_up.probabilities",
+      "kind": "float_array",
+      "ok": true,
+      "compared": 5,
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_rel_diff": 2.464232515987962e-16,
+      "first_divergence": null
+    },
+    {
+      "id": "real_threshold.a10_emg_flex_ws_full.tree0.root_feature5.next_float32_up.predicted_class",
+      "kind": "discrete",
+      "ok": true,
+      "compared": 1,
+      "first_divergence": null
+    },
+    {
+      "id": "real_threshold.a10_emg_flex_ws_full.tree0.root_feature5.next_float32_down.probabilities",
+      "kind": "float_array",
+      "ok": true,
+      "compared": 5,
+      "max_abs_diff": 0,
+      "max_rel_diff": 0,
+      "first_divergence": null
+    },
+    {
+      "id": "real_threshold.a10_emg_flex_ws_full.tree0.root_feature5.next_float32_down.predicted_class",
+      "kind": "discrete",
+      "ok": true,
+      "compared": 1,
+      "first_divergence": null
+    },
+    {
+      "id": "real_threshold.a08_causal_streaming_emg_imu.tree0.node3_feature18.equal.positive_probability",
+      "kind": "float_scalar",
+      "ok": true,
+      "compared": 1,
+      "max_abs_diff": 0,
+      "first_divergence": null
+    },
+    {
+      "id": "real_threshold.a08_causal_streaming_emg_imu.tree0.node3_feature18.next_float32_up.positive_probability",
+      "kind": "float_scalar",
+      "ok": true,
+      "compared": 1,
+      "max_abs_diff": 0,
+      "first_divergence": null
+    },
+    {
+      "id": "real_threshold.a08_causal_streaming_emg_imu.tree0.node3_feature18.next_float32_down.positive_probability",
+      "kind": "float_scalar",
+      "ok": true,
+      "compared": 1,
+      "max_abs_diff": 0,
+      "first_divergence": null
+    }
+  ],
+  "summary": {
+    "total_checks": 9,
+    "passed": 9,
+    "failed": 0,
+    "ok": true,
+    "max_abs_diff": 1.1102230246251565e-16
+  },
+  "first_divergence": null,
+  "semantic_assertion": {
+    "a10_equal_branch_same_as_next_down": true,
+    "a10_next_up_changes_probability": true,
+    "a08_next_up_changes_positive_probability": true
+  }
+}

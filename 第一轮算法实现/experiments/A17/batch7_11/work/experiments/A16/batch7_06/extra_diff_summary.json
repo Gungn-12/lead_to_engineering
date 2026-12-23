@@ -1,0 +1,257 @@
+{
+  "after_checks": {
+    "A16.cancelled": true,
+    "A16.missing_session": true,
+    "A16.other_session.False": true,
+    "A16.other_session.True": true,
+    "A16.withdrawn": true,
+    "control.prompted": true,
+    "control.retracted": true,
+    "control.session_none.False": true,
+    "control.session_none.True": true,
+    "control.session_same.False": true,
+    "control.session_same.True": true
+  },
+  "after_source": "experiments/A16/batch7_06/extra_after.json",
+  "before_checks": {
+    "A16.cancelled": false,
+    "A16.missing_session": false,
+    "A16.other_session.False": false,
+    "A16.other_session.True": false,
+    "A16.withdrawn": false,
+    "control.prompted": true,
+    "control.retracted": true,
+    "control.session_none.False": true,
+    "control.session_none.True": true,
+    "control.session_same.False": true,
+    "control.session_same.True": true
+  },
+  "before_source": "reports/codex_review/batch7_06/extra.json (reviewer baseline)",
+  "cases": {
+    "missing_session_False": {
+      "after": {
+        "improved": null,
+        "post": [],
+        "reasons": [
+          "next_set_had_prompt"
+        ],
+        "status": "not_eligible_next_set_prompted"
+      },
+      "before": {
+        "improved": null,
+        "post": [],
+        "reasons": [
+          "next_set_had_prompt"
+        ],
+        "status": "not_eligible_next_set_prompted"
+      }
+    },
+    "missing_session_True": {
+      "after": {
+        "improved": null,
+        "post": [],
+        "reasons": [
+          "source_session_missing"
+        ],
+        "status": "pending"
+      },
+      "before": {
+        "improved": true,
+        "post": [
+          "rep-22",
+          "rep-23"
+        ],
+        "reasons": [],
+        "status": "next_set_maintenance_observed"
+      }
+    },
+    "session_none_False": {
+      "after": {
+        "improved": null,
+        "post": [],
+        "reasons": [
+          "next_set_had_prompt"
+        ],
+        "status": "not_eligible_next_set_prompted"
+      },
+      "before": {
+        "improved": null,
+        "post": [],
+        "reasons": [
+          "next_set_had_prompt"
+        ],
+        "status": "not_eligible_next_set_prompted"
+      }
+    },
+    "session_none_True": {
+      "after": {
+        "improved": null,
+        "post": [],
+        "reasons": [
+          "next_set_had_prompt"
+        ],
+        "status": "not_eligible_next_set_prompted"
+      },
+      "before": {
+        "improved": null,
+        "post": [],
+        "reasons": [
+          "next_set_had_prompt"
+        ],
+        "status": "not_eligible_next_set_prompted"
+      }
+    },
+    "session_other_False": {
+      "after": {
+        "improved": null,
+        "post": [],
+        "reasons": [
+          "next_set_had_prompt"
+        ],
+        "status": "not_eligible_next_set_prompted"
+      },
+      "before": {
+        "improved": true,
+        "post": [
+          "rep-22",
+          "rep-23"
+        ],
+        "reasons": [],
+        "status": "next_set_maintenance_observed"
+      }
+    },
+    "session_other_True": {
+      "after": {
+        "improved": null,
+        "post": [],
+        "reasons": [
+          "next_set_had_prompt"
+        ],
+        "status": "not_eligible_next_set_prompted"
+      },
+      "before": {
+        "improved": true,
+        "post": [
+          "rep-22",
+          "rep-23"
+        ],
+        "reasons": [],
+        "status": "next_set_maintenance_observed"
+      }
+    },
+    "session_same_False": {
+      "after": {
+        "improved": true,
+        "post": [
+          "rep-22",
+          "rep-23"
+        ],
+        "reasons": [],
+        "status": "next_set_maintenance_observed"
+      },
+      "before": {
+        "improved": true,
+        "post": [
+          "rep-22",
+          "rep-23"
+        ],
+        "reasons": [],
+        "status": "next_set_maintenance_observed"
+      }
+    },
+    "session_same_True": {
+      "after": {
+        "improved": true,
+        "post": [
+          "rep-22",
+          "rep-23"
+        ],
+        "reasons": [],
+        "status": "next_set_maintenance_observed"
+      },
+      "before": {
+        "improved": true,
+        "post": [
+          "rep-22",
+          "rep-23"
+        ],
+        "reasons": [],
+        "status": "next_set_maintenance_observed"
+      }
+    },
+    "status_cancelled": {
+      "after": {
+        "improved": null,
+        "post": [],
+        "reasons": [
+          "insufficient_followup_valid_reps"
+        ],
+        "status": "pending"
+      },
+      "before": {
+        "improved": true,
+        "post": [
+          "rep-21",
+          "rep-22"
+        ],
+        "reasons": [],
+        "status": "next_set_maintenance_observed"
+      }
+    },
+    "status_confirmed": {
+      "after": {
+        "improved": null,
+        "post": [],
+        "reasons": [
+          "next_set_had_prompt"
+        ],
+        "status": "not_eligible_next_set_prompted"
+      },
+      "before": {
+        "improved": null,
+        "post": [],
+        "reasons": [
+          "next_set_had_prompt"
+        ],
+        "status": "not_eligible_next_set_prompted"
+      }
+    },
+    "status_retracted": {
+      "after": {
+        "improved": null,
+        "post": [],
+        "reasons": [
+          "insufficient_followup_valid_reps"
+        ],
+        "status": "pending"
+      },
+      "before": {
+        "improved": null,
+        "post": [],
+        "reasons": [
+          "insufficient_followup_valid_reps"
+        ],
+        "status": "pending"
+      }
+    },
+    "status_withdrawn": {
+      "after": {
+        "improved": null,
+        "post": [],
+        "reasons": [
+          "insufficient_followup_valid_reps"
+        ],
+        "status": "pending"
+      },
+      "before": {
+        "improved": true,
+        "post": [
+          "rep-21",
+          "rep-22"
+        ],
+        "reasons": [],
+        "status": "next_set_maintenance_observed"
+      }
+    }
+  }
+}

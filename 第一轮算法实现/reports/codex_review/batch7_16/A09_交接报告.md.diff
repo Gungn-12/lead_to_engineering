@@ -1,0 +1,112 @@
+--- /Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_16/tmp/initial/reports/handoff/A09_交接报告.md	2026-12-23 16:03:50
++++ reports/handoff/A09_交接报告.md	2026-12-23 16:08:34
+@@ -1345,3 +1345,109 @@
+   A18 正式验收/D2/冻结/生产接管/A19。
+ - 建议下一 owner：A00/A15/A09 解决 ordering/watermark 观察项；A00/A04/A15
+   补 GAP-02；A18/A00 处理 8 项历史基线（保留旧断言、不写回旧期望）。
++
++---
++
++# 第 7 批补修 15 追加记录 · 矛盾成员声明的完整快照（batch7_15，A09-B7-R5，2026-12-23）
++
++> 依据 `reports/repair15/a09.md`、`reports/codex_review/batch7_15/A09与A15补修验收.md`、
++> `extra.py`/`verify.py`/`verify.json`、A09 任务书及本交接。只修三个矛盾声明缺口；
++> 只写 `smartmuscle/repetitions/ledger.py`、`tests/unit/A09/test_pairing_revision.py`、
++> `docs/modules/A09.md`、`experiments/A09/batch7_15/` 与本交接追加。未改
++> A15/A00/其他模块、公共契约、配置、旧测试断言/期望或旧证据。未跑全库、
++> `run.sh`、`mirror.py`、正式验收、D2、A18 复核、冻结、生产接管、真机或 A19；
++> 未联网、未安装/登录/外发/VM、未提交 Git、未启动代理。**版本仍 A09-B7-R5**
++> （本轮未 bump；配置 A09-CFG-B4-R1，contract 1.0.0）。开始 UTC
++> `2026-12-23T08:04:03.917911+00:00`；cwd=E、TMPDIR=E/experiments/A09/batch7_15/tmp、
++> PYTHONDONTWRITEBYTECODE=1、`/opt/anaconda3/bin/python3 -B`。
++
++## 44. 复核范围 / 开工摘要 / 修前复现
++
++- `source_sha_before.json`→`source_sha_after.json`：23 个源码/测试/评审文件
++  摘要在开工和收尾记录；`source_sha_compare.json` 变化 3 项（本轮 A09）：
++  `smartmuscle/repetitions/ledger.py` `1ba1593289fa…`→
++  `1ab5e20b90669ace058fd1193832f60e60c832bdbcadb9bf60ee69741bf43244`；
++  `tests/unit/A09/test_pairing_revision.py` `0f25abbaac63…`→`00c43b1516f1…`；
++  `docs/modules/A09.md` `64fd34565c3f…`→`1a2f0a587046…`。其余 20 项（含
++  A15 state.py 本轮）未变。
++- 从 E 实跑官方 `extra.py` exit0、`verify.py` **exit1**：
++  verify 19 组中 3 组 false：`A09.clear_member_ids`、`A09.clear_member_ids_fresh_id`、
++  `A09.paired_plus_unpaired`；其余 16（prior_15、A15.chain、A15.reset 等）true。
++  `extra` 16 A09 case×4 行；三组均 0/4 ok。
++- 复现：X7 左 v1 [3000,4200]、Y8 右 v1 [1000,2200]，A15 `advance_watermark(9000)`
++  出两张 unpaired；Y8 v2 [3020,4220] 同步叶后 fresh 完整快照形成 X7/Y8、units1。
++  - `clear_member_ids`：旧右 unpaired 只清 `payload.member_ids=[]`，仍
++    `member_roles={'rep-Y8':'right'}`、`side='right'`、`side_revision=1`；
++    旧代码 `if not member_ids: return None` 放行，带上旧左送出会撤组：
++    4 例 `changed=True、units 1→2、unchanged=False、accepted 非空`。
++  - `clear_member_ids_fresh_id`：该矛盾右回执换新 evidence id 单独送，4 例
++    仍被放行（units1→2）。
++  - `paired_plus_unpaired`：fresh 的 paired 回执 + 旧左 unpaired（X7 rev1）
++    混合；旧实现保留组 units1 却同时接受 unpaired 结果
++    (`receipt_results=['grouped','unpaired']`)、`accepted` 非空、unchanged=False；4 例。
++- 新增回归先写、修前跑：`new_regression_before_fix.*` **24 failed / 0 passed**
++  （24 = 8 clear_member_ids×两个 revision variant + 12 fresh-id/换侧/改名 + 4
++  paired_plus_unpaired，覆盖两 API 与正反序）。
++
++## 45. 最小修复（仅 `smartmuscle/repetitions/ledger.py`）
++
++- `_invalid_unpaired_snapshot_reason` 的空 `member_ids` 分支不再早退：
++  - `member_roles` 非空 → `invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict`；
++    显式非 Mapping → `..._member_roles_type`；
++  - 仍有 `side/side_revision/left_id/left_revision/right_id/right_revision`
++    任一非 None → 同一 empty-member-declaration conflict；
++  - `source_ids` 是溯源，不用作 emptiness 判断（`legit_empty_trace` 的 source_ids
++    可为非空；`empty_memberless` 的 source_ids 仍指旧成员也合法，只要无成员声明）。
++    真正无成员（member_roles 空/缺、无身份字段）的 empty trace 与 `[]` 主动撤配仍合法。
++- `_invalid_snapshot_reason` 收集 `unpaired_members` 与 `seen_members`（所有
++  paired，含 sync/alternating）；循环结束若交集非空 →
++  `invalid_pairing_snapshot_member_paired_unpaired_conflict`。循环后判定不依赖
++  遍历/evidence-id 排序；同成员不能在同一完整快照中同时 grouped 与 unpaired。
++- 所有检查仍在 phase1（evidence 写入、active receipts 退休、history/notice 之前）：
++  失败 `changed=False`、`accepted_evidence_ids=()`、notes 为
++  `stale_pairing_snapshot_rejected:<reason>`；active groups、leaves、counts、
++  evidence digest/content、retired receipts、history、notices、clock/counter 不变。
++- 未改 `_rebuild_groups`/默认增量 append 路径、公共接口或 A15；保留 sync/alternating
++  既有约定、精确重复幂等与 prior_15 全部拒绝原因。
++
++## 46. 修后验证
++
++- `extra_after.stdout.json` exit0：16 case×4=64 行全 ok；三组各4/4 ok，
++  均 changed=False、accepted=[]、unchanged=True、units=1：
++  - clear_member_ids / clear_member_ids_fresh_id notes
++    `stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict`
++  - paired_plus_unpaired notes
++    `stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict`
++- `verify_after.stdout.json`：**exit0，19/19 true，failed=[]**；prior_15、
++  A15.chain、A15.reset 均 true；`watermark_observation_only` 仍 [2,3] unseen /
++  [2,2] seen（保留原样，不在本轮修复）。
++- `new_regression_after_fix.*` 24 passed；`pytest_a09_after.*` **184 passed**；
++  要求的组合命令 `pytest_after.*`（`--tb=short tests/unit/A09
++  tests/unit/A15/test_a09_receipts.py`）**187 passed in 0.63s**；A15 receipts 3 passed；
++  `ruff check --no-cache` All checks passed。`before/`、`after/` 分目录保存原始
++  stdout/stderr/exitcode；`before_after_contrast.json` 有 16 case 前后 ok 数及
++  三组逐行 before/after、verify 各 check 前后值。
++- 正例保留：empty_withdraw、empty_memberless、legit_empty_trace、current_unpaired、
++  valid_unpaired、replay、clear_roles_only、right_revision、bool_revision、
++  no_side_revision、roles_conflict、stale_plus_fresh、legacy_stale（全在
++  `extra_after` 中 4/4 ok）与 prior_15 原有 stale/revision/role/type 拒绝。
++
++## 47. 版本 / 未覆盖 / 限制 / 下一 owner
++
++- **版本 A09-B7-R5**，配置 A09-CFG-B4-R1（未改），contract 1.0.0；
++  改文件：`smartmuscle/repetitions/ledger.py`、`tests/unit/A09/test_pairing_revision.py`
++  （新增 24 条 batch7_15 参数化回归）、`docs/modules/A09.md`、
++  `experiments/A09/batch7_15/*`（README、source_sha_before/after/compare、
++  extra/verify before/after 原始 stdout/stderr/exitcode、before/after 子目录、
++  new_regression_before/after、pytest_after、pytest_a09_after、before_after_contrast、
++  commands.json、result_for_codex.json、file_manifest.sha256）、本交接追加。
++- **未覆盖**：`watermark_observation_only`（5000ms 快照后迟到 2700ms 成熟子集
++  unseen 2→3/seen2→2）本轮不改排序/重置，交 A00/A09/A15 集成；GAP-02 context
++  未接（A00/A04/A15）；历史 8 个失败保留（`reports/codex_review/batch7_15/pytest.log`
++  的 1641 pass/8 fail 背景），本轮按指令未跑全库；无 D2、A18 正式验收、冻结、
++  生产接管、真机或 A19。
++- 建议 next owner：Codex 独立验收 batch7_15；A00/A09/A15 处理 watermark ordering；
++  A00/A04/A15 补 GAP-02；A18/A00 处理 8 项历史基线（保留旧断言）。
++- 全部输出路径见 `experiments/A09/batch7_15/file_manifest.sha256`（相对 E，
++  排除清单自身和 tmp）；机器可读结论 `result_for_codex.json`；原始前后读法
++  `before_after_contrast.json` 与 README.md。

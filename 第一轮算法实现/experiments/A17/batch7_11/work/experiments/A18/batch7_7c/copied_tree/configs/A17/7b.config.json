@@ -1,0 +1,95 @@
+{
+  "schema_version": "a17.7b.config.v1",
+  "role": "A17",
+  "round": "7B",
+  "delivery_version": "A17-B7B-R1",
+  "contract_version": "1.0.0",
+  "owner": "A17",
+  "purpose": "7B SMB1 -> ingest watermark -> causal streaming detector -> read-only shadow replay (no takeover).",
+  "stream": {
+    "path": "experiments/A17/7b/fixed_smb1_stream_7b.v1.json",
+    "session_id": "a17-7b-demo",
+    "set_id": "set-1",
+    "device_id": "device:0",
+    "source_ids": ["arm-ring-1"],
+    "mode": "emg_imu",
+    "n_bins": 75,
+    "bin_ms": 100.0,
+    "samples_per_bin": {"emg": 50, "imu": 10, "flex": 5},
+    "rest_seed": 2026122101,
+    "n_extra_rest_bins": 20,
+    "arrival_rule": "(i+1)*100 ms for block i",
+    "synthetic": true
+  },
+  "python_reference": "experiments/A17/7b/python_reference_7b.v1.json",
+  "expected_candidate": {
+    "candidate_id": "a08:emg_imu:a17-7b-demo:c1",
+    "start_ms": 5000.0,
+    "end_ms": 5700.0,
+    "status": "closed",
+    "complete": true,
+    "reason": "hysteresis_exit_confirmed",
+    "available_at_ms": 5800.0,
+    "onset_available_at_ms": 5100.0,
+    "n_bins": 7
+  },
+  "expected_event": {
+    "id": "rep-a08:emg_imu:a17-7b-demo:c1",
+    "revision": 1,
+    "countable": true,
+    "count_class": "completed_roundtrip"
+  },
+  "expected_phase": {
+    "turn_time_ms": 5560.0,
+    "phases": [["concentric", 5000.0, 5560.0], ["eccentric", 5560.0, 5700.0]],
+    "status": "pending",
+    "four_stage_complete": false
+  },
+  "tolerance": {"rtol": 1e-9, "atol": 1e-12},
+  "parity_check_count": 29,
+  "local_injection_check_count": 18,
+  "shadow_only": true,
+  "takeover_allowed": false,
+  "modes": {
+    "closed": "unconfigured processBlock/finalizeSet throw A17_SHADOW_NOT_CONFIGURED",
+    "shadow": "configureShadowRuntime(...) -> read-only ShadowSession; zero ledger/count/prompt/audio writes",
+    "takeover": "NOT IMPLEMENTED - 7C"
+  },
+  "not_ported_to_js": [
+    "A09 RepetitionLedger full clustering/splitting/revision",
+    "A11 turn_candidates + resolve_phases",
+    "A16 feedback prompt/suppression/dedupe/history",
+    "A02 ClockFit (identity clock only in 7B shadow)",
+    "arbitrary mapping-chunk DetectorState inputs / message_id dedupe"
+  ],
+  "capability_classification": {
+    "device_capable_node_tested": [
+      "SMB1 decodeLine (strict)",
+      "IngestState coverage/path watermark/box closure + duplicate/out-of-order/gap/reset/session mismatch",
+      "A08 causal streaming detector (emg_imu verified end-to-end on raw stream) + forest positive probability",
+      "ShadowSession / runShadowReplay read-only shadow replay",
+      "routePaths FLEX gate conditional routing",
+      "A10 whole_session classifyWholeSession (7A; rep-end only, not T1)"
+    ],
+    "offline_only_python": [
+      "A09 RepetitionLedger ingest/duplicate/revision/recompute",
+      "A11 turn_candidates + resolve_phases",
+      "A02 ClockFit/real clock sync",
+      "A16 feedback prompt/reference"
+    ],
+    "not_implemented": [
+      "7C prompt suppression / audio dedupe / history read / explicit takeover / rollback",
+      "A16 prompt issuing in JS",
+      "App (W) wiring (proposed patch only, not applied)",
+      "JS A09 ledger / JS A11 phases",
+      "non-identity clock fit"
+    ],
+    "needs_real_device_measurement": [
+      "browser/WebView execution",
+      "real SMB1 serial/WebSocket arrival timing",
+      "real sensor data / calibration",
+      "device latency/memory/thermal",
+      "A18 independent 7B acceptance"
+    ]
+  }
+}

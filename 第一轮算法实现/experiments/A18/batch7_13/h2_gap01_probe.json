@@ -1,0 +1,816 @@
+{
+ "schema_version": "a18.batch7_13.h2_gap01_probe.v1",
+ "current_defect_probe": [
+  {
+   "id": "A18-B6-D01",
+   "status": "open",
+   "source_lines": [],
+   "rejected_reasons": null,
+   "missing_leaf_fields": null,
+   "first_deviation": "assert 'A09-B7-R5' == 'A09-B5-R1'",
+   "expected_by_test": "A09-B5-R1",
+   "actual": "A09-B7-R5"
+  },
+  {
+   "id": "A15-B6-GAP-01",
+   "status": "not_reproduced",
+   "source_lines": null,
+   "rejected_reasons": [
+    "member_revision_mismatch"
+   ],
+   "missing_leaf_fields": null,
+   "first_deviation": "old rep-L1(rev1)+rep-R1 group remains after the A15 T4 revision; new rep-L1(rev2)+rep-R2 receipt is rejected 'member_already_grouped'.",
+   "expected_by_test": null,
+   "actual": null
+  },
+  {
+   "id": "A15-B6-GAP-02",
+   "status": "open",
+   "source_lines": null,
+   "rejected_reasons": null,
+   "missing_leaf_fields": [
+    "body_site",
+    "calibration_id",
+    "calibration_version",
+    "reference_id",
+    "clock_group_id"
+   ],
+   "first_deviation": "A15 requires body_site/calibration_id/calibration_version/reference_id/clock_group_id; A09 leaf to_dict() does not carry these; caller must attach an enrichment copy.",
+   "expected_by_test": null,
+   "actual": null
+  }
+ ],
+ "old_probe_missing_leaf": {
+  "revised_a15_action": "revision_updated",
+  "revised_a15_matches": [
+   [
+    "rep-L1",
+    2,
+    "rep-R2",
+    1
+   ]
+  ],
+  "revised_new_receipt_ids": [
+   "ev-a15-bil-6f9e99a2c5161e175cac5cbd",
+   "ev-a15-bil-23e3aea52dd91d26a701c074"
+  ],
+  "a09_leaves_before_receipt": [
+   {
+    "id": "rep-R1",
+    "revision": 1,
+    "side": "right",
+    "start_ms": 1000.0,
+    "end_ms": 2200.0
+   },
+   {
+    "id": "rep-L1",
+    "revision": 1,
+    "side": "left",
+    "start_ms": 1020.0,
+    "end_ms": 2220.0
+   },
+   {
+    "id": "rep-R2",
+    "revision": 1,
+    "side": "right",
+    "start_ms": 3000.0,
+    "end_ms": 4200.0
+   }
+  ],
+  "a09_leaves_after_receipt": [
+   {
+    "id": "rep-R1",
+    "revision": 1,
+    "side": "right",
+    "start_ms": 1000.0,
+    "end_ms": 2200.0
+   },
+   {
+    "id": "rep-L1",
+    "revision": 1,
+    "side": "left",
+    "start_ms": 1020.0,
+    "end_ms": 2220.0
+   },
+   {
+    "id": "rep-R2",
+    "revision": 1,
+    "side": "right",
+    "start_ms": 3000.0,
+    "end_ms": 4200.0
+   }
+  ],
+  "counts_after": {
+   "completed_roundtrip": 3,
+   "event_units": 2,
+   "attempts": 0,
+   "non_target": 0,
+   "pending": 0,
+   "refused": 0,
+   "bilateral_groups": 1,
+   "by_side": {
+    "left": {
+     "completed_roundtrip": 1,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0
+    },
+    "right": {
+     "completed_roundtrip": 2,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0
+    },
+    "midline": {
+     "completed_roundtrip": 0,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0
+    },
+    "unknown": {
+     "completed_roundtrip": 0,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0
+    },
+    "not_applicable": {
+     "completed_roundtrip": 0,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0
+    }
+   },
+   "alternating_relations": 0
+  },
+  "rejected_reasons": [
+   "member_revision_mismatch"
+  ],
+  "receipt_results": [
+   {
+    "receipt_id": "ev-a15-bil-23e3aea52dd91d26a701c074",
+    "status": "unpaired",
+    "reason": "no_compatible_counterpart_within_limits",
+    "member_ids": [
+     "rep-R1"
+    ]
+   },
+   {
+    "receipt_id": "ev-a15-bil-6f9e99a2c5161e175cac5cbd",
+    "status": "rejected",
+    "reason": "member_revision_mismatch",
+    "member_ids": [
+     "rep-L1",
+     "rep-R2"
+    ],
+    "revision_mismatch": [
+     {
+      "member_id": "rep-L1",
+      "receipt_revision": 2,
+      "leaf_revision": 1
+     }
+    ]
+   },
+   {
+    "receipt_id": "ev-a15-bil-72d584b471db8a008d1ffb15",
+    "status": "grouped",
+    "group_id": "bil-bg-a15-72d584b471db8a008d1ffb15",
+    "group_event_id": "bg-a15-72d584b471db8a008d1ffb15",
+    "member_ids": [
+     "rep-L1",
+     "rep-R1"
+    ]
+   },
+   {
+    "receipt_id": "ev-a15-bil-a4b3168c5527ac371f4e4660",
+    "status": "unpaired",
+    "reason": "no_compatible_counterpart_within_limits",
+    "member_ids": [
+     "rep-R2"
+    ]
+   }
+  ],
+  "trigger_not_reproduced": true,
+  "root_cause": "old probe never delivered revised leaf L1 rev2 to A09; therefore its receipt is correctly rejected member_revision_mismatch. not_reproduced was produced by the changed reason string, not by proof of fix."
+ },
+ "corrected_incremental": {
+  "candidate_delivered": {
+   "id": "L1",
+   "revision": 2,
+   "side": "left",
+   "kind": "activity",
+   "start_ms": 3020.0,
+   "end_ms": 4220.0,
+   "event_time_ms": 4220.0,
+   "available_at_ms": 4320.0,
+   "source_path": "arm-ring",
+   "source_ids": [
+    "stream-left-arm"
+   ],
+   "score": 1.0
+  },
+  "delivery_counts": {
+   "completed_roundtrip": 3,
+   "event_units": 3,
+   "attempts": 0,
+   "non_target": 0,
+   "pending": 0,
+   "refused": 0,
+   "bilateral_groups": 0,
+   "by_side": {
+    "left": {
+     "completed_roundtrip": 1,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0
+    },
+    "right": {
+     "completed_roundtrip": 2,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0
+    },
+    "midline": {
+     "completed_roundtrip": 0,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0
+    },
+    "unknown": {
+     "completed_roundtrip": 0,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0
+    },
+    "not_applicable": {
+     "completed_roundtrip": 0,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0
+    }
+   },
+   "alternating_relations": 0
+  },
+  "delivery_superseded_group_ids": [
+   "bil-bg-a15-72d584b471db8a008d1ffb15"
+  ],
+  "after_delivery": {
+   "counts": {
+    "completed_roundtrip": 3,
+    "event_units": 3,
+    "attempts": 0,
+    "non_target": 0,
+    "pending": 0,
+    "refused": 0,
+    "bilateral_groups": 0,
+    "by_side": {
+     "left": {
+      "completed_roundtrip": 1,
+      "attempts": 0,
+      "non_target": 0,
+      "pending": 0,
+      "refused": 0
+     },
+     "right": {
+      "completed_roundtrip": 2,
+      "attempts": 0,
+      "non_target": 0,
+      "pending": 0,
+      "refused": 0
+     },
+     "midline": {
+      "completed_roundtrip": 0,
+      "attempts": 0,
+      "non_target": 0,
+      "pending": 0,
+      "refused": 0
+     },
+     "unknown": {
+      "completed_roundtrip": 0,
+      "attempts": 0,
+      "non_target": 0,
+      "pending": 0,
+      "refused": 0
+     },
+     "not_applicable": {
+      "completed_roundtrip": 0,
+      "attempts": 0,
+      "non_target": 0,
+      "pending": 0,
+      "refused": 0
+     }
+    },
+    "alternating_relations": 0
+   },
+   "side_leaves": [
+    {
+     "id": "rep-R1",
+     "revision": 1,
+     "side": "right",
+     "start_ms": 1000.0,
+     "end_ms": 2200.0
+    },
+    {
+     "id": "rep-R2",
+     "revision": 1,
+     "side": "right",
+     "start_ms": 3000.0,
+     "end_ms": 4200.0
+    },
+    {
+     "id": "rep-L1",
+     "revision": 2,
+     "side": "left",
+     "start_ms": 3020.0,
+     "end_ms": 4220.0
+    }
+   ],
+   "bilateral_groups": []
+  },
+  "incremental_counts": {
+   "completed_roundtrip": 3,
+   "event_units": 2,
+   "attempts": 0,
+   "non_target": 0,
+   "pending": 0,
+   "refused": 0,
+   "bilateral_groups": 1,
+   "by_side": {
+    "left": {
+     "completed_roundtrip": 1,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0
+    },
+    "right": {
+     "completed_roundtrip": 2,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0
+    },
+    "midline": {
+     "completed_roundtrip": 0,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0
+    },
+    "unknown": {
+     "completed_roundtrip": 0,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0
+    },
+    "not_applicable": {
+     "completed_roundtrip": 0,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0
+    }
+   },
+   "alternating_relations": 0
+  },
+  "incremental_receipt_results": [
+   {
+    "receipt_id": "ev-a15-bil-23e3aea52dd91d26a701c074",
+    "status": "unpaired",
+    "reason": "no_compatible_counterpart_within_limits",
+    "member_ids": [
+     "rep-R1"
+    ]
+   },
+   {
+    "receipt_id": "ev-a15-bil-6f9e99a2c5161e175cac5cbd",
+    "status": "grouped",
+    "group_id": "bil-bg-a15-6f9e99a2c5161e175cac5cbd",
+    "group_event_id": "bg-a15-6f9e99a2c5161e175cac5cbd",
+    "member_ids": [
+     "rep-L1",
+     "rep-R2"
+    ]
+   },
+   {
+    "receipt_id": "ev-a15-bil-72d584b471db8a008d1ffb15",
+    "status": "rejected",
+    "reason": "member_revision_mismatch",
+    "member_ids": [
+     "rep-L1",
+     "rep-R1"
+    ],
+    "revision_mismatch": [
+     {
+      "member_id": "rep-L1",
+      "receipt_revision": 1,
+      "leaf_revision": 2
+     }
+    ]
+   },
+   {
+    "receipt_id": "ev-a15-bil-a4b3168c5527ac371f4e4660",
+    "status": "unpaired",
+    "reason": "no_compatible_counterpart_within_limits",
+    "member_ids": [
+     "rep-R2"
+    ]
+   }
+  ],
+  "incremental_new_group_ids": [
+   "bil-bg-a15-6f9e99a2c5161e175cac5cbd"
+  ],
+  "after_incremental": {
+   "counts": {
+    "completed_roundtrip": 3,
+    "event_units": 2,
+    "attempts": 0,
+    "non_target": 0,
+    "pending": 0,
+    "refused": 0,
+    "bilateral_groups": 1,
+    "by_side": {
+     "left": {
+      "completed_roundtrip": 1,
+      "attempts": 0,
+      "non_target": 0,
+      "pending": 0,
+      "refused": 0
+     },
+     "right": {
+      "completed_roundtrip": 2,
+      "attempts": 0,
+      "non_target": 0,
+      "pending": 0,
+      "refused": 0
+     },
+     "midline": {
+      "completed_roundtrip": 0,
+      "attempts": 0,
+      "non_target": 0,
+      "pending": 0,
+      "refused": 0
+     },
+     "unknown": {
+      "completed_roundtrip": 0,
+      "attempts": 0,
+      "non_target": 0,
+      "pending": 0,
+      "refused": 0
+     },
+     "not_applicable": {
+      "completed_roundtrip": 0,
+      "attempts": 0,
+      "non_target": 0,
+      "pending": 0,
+      "refused": 0
+     }
+    },
+    "alternating_relations": 0
+   },
+   "side_leaves": [
+    {
+     "id": "rep-R1",
+     "revision": 1,
+     "side": "right",
+     "start_ms": 1000.0,
+     "end_ms": 2200.0
+    },
+    {
+     "id": "rep-R2",
+     "revision": 1,
+     "side": "right",
+     "start_ms": 3000.0,
+     "end_ms": 4200.0
+    },
+    {
+     "id": "rep-L1",
+     "revision": 2,
+     "side": "left",
+     "start_ms": 3020.0,
+     "end_ms": 4220.0
+    }
+   ],
+   "bilateral_groups": [
+    {
+     "id": "bil-bg-a15-6f9e99a2c5161e175cac5cbd",
+     "revision": 1,
+     "member_ids": [
+      "rep-L1",
+      "rep-R2"
+     ],
+     "status": "confirmed"
+    }
+   ]
+  },
+  "old_group_removed_from_active": true,
+  "new_group_active": true,
+  "ok": true
+ },
+ "stale_old_receipt_after_valid": {
+  "counts_after": {
+   "completed_roundtrip": 3,
+   "event_units": 2,
+   "attempts": 0,
+   "non_target": 0,
+   "pending": 0,
+   "refused": 0,
+   "bilateral_groups": 1,
+   "by_side": {
+    "left": {
+     "completed_roundtrip": 1,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0
+    },
+    "right": {
+     "completed_roundtrip": 2,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0
+    },
+    "midline": {
+     "completed_roundtrip": 0,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0
+    },
+    "unknown": {
+     "completed_roundtrip": 0,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0
+    },
+    "not_applicable": {
+     "completed_roundtrip": 0,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0
+    }
+   },
+   "alternating_relations": 0
+  },
+  "active_groups_after": [
+   {
+    "id": "bil-bg-a15-6f9e99a2c5161e175cac5cbd",
+    "revision": 1,
+    "member_ids": [
+     "rep-L1",
+     "rep-R2"
+    ],
+    "status": "confirmed"
+   }
+  ],
+  "receipt_results": [
+   {
+    "receipt_id": "ev-a15-bil-23e3aea52dd91d26a701c074",
+    "status": "unpaired",
+    "reason": "no_compatible_counterpart_within_limits",
+    "member_ids": [
+     "rep-R1"
+    ]
+   },
+   {
+    "receipt_id": "ev-a15-bil-6f9e99a2c5161e175cac5cbd",
+    "status": "grouped",
+    "group_id": "bil-bg-a15-6f9e99a2c5161e175cac5cbd",
+    "group_event_id": "bg-a15-6f9e99a2c5161e175cac5cbd",
+    "member_ids": [
+     "rep-L1",
+     "rep-R2"
+    ]
+   },
+   {
+    "receipt_id": "ev-a15-bil-72d584b471db8a008d1ffb15",
+    "status": "rejected",
+    "reason": "member_revision_mismatch",
+    "member_ids": [
+     "rep-L1",
+     "rep-R1"
+    ],
+    "revision_mismatch": [
+     {
+      "member_id": "rep-L1",
+      "receipt_revision": 1,
+      "leaf_revision": 2
+     }
+    ]
+   },
+   {
+    "receipt_id": "ev-a15-bil-a4b3168c5527ac371f4e4660",
+    "status": "unpaired",
+    "reason": "no_compatible_counterpart_within_limits",
+    "member_ids": [
+     "rep-R2"
+    ]
+   }
+  ],
+  "state_changed": false,
+  "still_new_group": true,
+  "rejection_reasons": [
+   "member_revision_mismatch"
+  ]
+ },
+ "corrected_full_snapshot": {
+  "snapshot_finalized_receipts_count": 2,
+  "snapshot_receipts": [
+   {
+    "id": "ev-a15-bil-6f9e99a2c5161e175cac5cbd",
+    "revision": 1,
+    "member_ids": [
+     "rep-L1",
+     "rep-R2"
+    ],
+    "pairing_status": "paired",
+    "pairing_version": "A15-B6-R1:8ef0558f55f2bbe43851e9cb",
+    "left_id": "rep-L1",
+    "left_revision": 2,
+    "right_id": "rep-R2",
+    "right_revision": 1,
+    "group_event_id": "bg-a15-6f9e99a2c5161e175cac5cbd"
+   },
+   {
+    "id": "ev-a15-bil-23e3aea52dd91d26a701c074",
+    "revision": 1,
+    "member_ids": [
+     "rep-R1"
+    ],
+    "pairing_status": "unpaired",
+    "pairing_version": "A15-B6-R1:8ef0558f55f2bbe43851e9cb",
+    "left_id": null,
+    "left_revision": null,
+    "right_id": null,
+    "right_revision": null,
+    "group_event_id": null
+   }
+  ],
+  "full_replan_counts": {
+   "completed_roundtrip": 3,
+   "event_units": 2,
+   "attempts": 0,
+   "non_target": 0,
+   "pending": 0,
+   "refused": 0,
+   "bilateral_groups": 1,
+   "by_side": {
+    "left": {
+     "completed_roundtrip": 1,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0
+    },
+    "right": {
+     "completed_roundtrip": 2,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0
+    },
+    "midline": {
+     "completed_roundtrip": 0,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0
+    },
+    "unknown": {
+     "completed_roundtrip": 0,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0
+    },
+    "not_applicable": {
+     "completed_roundtrip": 0,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0
+    }
+   },
+   "alternating_relations": 0
+  },
+  "full_receipt_results": [
+   {
+    "receipt_id": "ev-a15-bil-23e3aea52dd91d26a701c074",
+    "status": "unpaired",
+    "reason": "no_compatible_counterpart_within_limits",
+    "member_ids": [
+     "rep-R1"
+    ]
+   },
+   {
+    "receipt_id": "ev-a15-bil-6f9e99a2c5161e175cac5cbd",
+    "status": "grouped",
+    "group_id": "bil-bg-a15-6f9e99a2c5161e175cac5cbd",
+    "group_event_id": "bg-a15-6f9e99a2c5161e175cac5cbd",
+    "member_ids": [
+     "rep-L1",
+     "rep-R2"
+    ]
+   }
+  ],
+  "after_full_replan": {
+   "counts": {
+    "completed_roundtrip": 3,
+    "event_units": 2,
+    "attempts": 0,
+    "non_target": 0,
+    "pending": 0,
+    "refused": 0,
+    "bilateral_groups": 1,
+    "by_side": {
+     "left": {
+      "completed_roundtrip": 1,
+      "attempts": 0,
+      "non_target": 0,
+      "pending": 0,
+      "refused": 0
+     },
+     "right": {
+      "completed_roundtrip": 2,
+      "attempts": 0,
+      "non_target": 0,
+      "pending": 0,
+      "refused": 0
+     },
+     "midline": {
+      "completed_roundtrip": 0,
+      "attempts": 0,
+      "non_target": 0,
+      "pending": 0,
+      "refused": 0
+     },
+     "unknown": {
+      "completed_roundtrip": 0,
+      "attempts": 0,
+      "non_target": 0,
+      "pending": 0,
+      "refused": 0
+     },
+     "not_applicable": {
+      "completed_roundtrip": 0,
+      "attempts": 0,
+      "non_target": 0,
+      "pending": 0,
+      "refused": 0
+     }
+    },
+    "alternating_relations": 0
+   },
+   "side_leaves": [
+    {
+     "id": "rep-R1",
+     "revision": 1,
+     "side": "right",
+     "start_ms": 1000.0,
+     "end_ms": 2200.0
+    },
+    {
+     "id": "rep-R2",
+     "revision": 1,
+     "side": "right",
+     "start_ms": 3000.0,
+     "end_ms": 4200.0
+    },
+    {
+     "id": "rep-L1",
+     "revision": 2,
+     "side": "left",
+     "start_ms": 3020.0,
+     "end_ms": 4220.0
+    }
+   ],
+   "bilateral_groups": [
+    {
+     "id": "bil-bg-a15-6f9e99a2c5161e175cac5cbd",
+     "revision": 1,
+     "member_ids": [
+      "rep-L1",
+      "rep-R2"
+     ],
+     "status": "confirmed"
+    }
+   ]
+  },
+  "full_ok": true
+ },
+ "verdict": "H-2 not closed. The old probe triggers not_reproduced only because it did not deliver the revised leaf and the observed rejected reason changed to member_revision_mismatch. When the revised leaf is actually delivered, both incremental new receipts and full-snapshot replan yield event_units=2, bilateral_groups=1, group=(rep-L1 rev2, rep-R2 rev1); old group is superseded. Needs A09/A15 confirmation and proper baseline review; cannot call original probe fixed/closed.",
+ "fixed_probe_candidate": true
+}

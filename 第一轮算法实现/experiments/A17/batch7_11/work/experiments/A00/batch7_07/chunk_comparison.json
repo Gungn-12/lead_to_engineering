@@ -1,0 +1,25 @@
+{
+  "classification": "A08 offline and streaming APIs differ in candidate_id namespace (and therefore A09 event id / A11 rep_id); interval/time/score/class/status match after ordinal normalization.",
+  "first_field_divergence": {
+    "chunks": "rep-a08:emg_imu:sess-0bde220270e5f598:c1",
+    "offline": "rep-a08-causal-emg_imu-0000",
+    "path": "events.snapshot[ordinal=1].id"
+  },
+  "first_semantic_divergence": null,
+  "normalized": {
+    "classification_equal": false,
+    "classification_equal_after_ordinal_id": true,
+    "classification_label_status_equal": true,
+    "events_equal_after_ordinal_id": true,
+    "phase_equal_after_ordinal_id": true
+  },
+  "note": "No semantic value divergence found for this fixed input; do not silently rewrite candidate ids in A09/A00. Raw ids are preserved and this naming difference is recorded.",
+  "raw": {
+    "candidate_sha_equal": false,
+    "classification_equal": false,
+    "event_snapshot_equal": false,
+    "max_abs_confidence_delta": 0.0,
+    "phase_summary_equal": false
+  },
+  "schema_version": "a00.batch7_07.chunk_offline_comparison.v1"
+}

@@ -1,0 +1,14 @@
+✔ A17.4.1 control (no EMG loss) ordered/reversed stay equal (1900ms, warmup last3 6/17/18) (0.465ms)
+✔ A17.4.1 missing EMG at packet1 then clock jump: ordered and reversed must have identical boxes/watermark/warmups (0.065209ms)
+✔ A17.4.1 the other required channel (IMU) breaking first also gives ordered==reversed (6.087667ms)
+✔ A17.4.1 EMG loss also equalizes with the direct ordered run and preserves arrival-based available times (3.191583ms)
+✔ A17.4.2 optional FLEX t0 rollback: detector snapshot flex becomes current segment 100ms; EMG+IMU 300ms unchanged (0.05275ms)
+✔ A17.4.2 independent diagnostic flag: fixture coverage matches (0.028041ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 87.777125

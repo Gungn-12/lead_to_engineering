@@ -1,0 +1,26 @@
+{
+  "chunks": {
+    "classification_count": 29,
+    "classification_rep_ids_equal_events": true,
+    "classification_source_ids_nonempty": true,
+    "event_count": 29,
+    "phase_count": 29,
+    "phase_rep_ids_equal_events": true,
+    "phase_source_ids_nonempty": true
+  },
+  "normalized_no_id_equal": {
+    "classification": true,
+    "events": true,
+    "phase": true
+  },
+  "offline": {
+    "classification_count": 29,
+    "classification_rep_ids_equal_events": true,
+    "classification_source_ids_nonempty": true,
+    "event_count": 29,
+    "phase_count": 29,
+    "phase_rep_ids_equal_events": true,
+    "phase_source_ids_nonempty": true
+  },
+  "schema_version": "a00.batch7_12.reference_consistency.v1"
+}

@@ -1,0 +1,70 @@
+{
+  "A18_independent_revalidation_of_round3": false,
+  "A18_latest": "reports/acceptance/A18_batch7_retry1_round1/summary.md",
+  "A18_latest_sha256": "6a3ac5ca8f3a6a9e05190926f60ea6cb40bc8d93958a53be094fe917ae8424cb",
+  "A18_unchanged_since_freeze": true,
+  "checked_at_local": "2026-12-21T22:24:30+08:00",
+  "codex_review": "reports/codex_review/batch7_01/第七批独立核验.md",
+  "codex_review_sha256": "a702530fa6f91ab93f506e8cabc67708816c619aa880b2880f69a297749bec7a",
+  "freeze_set_changed": false,
+  "new_upstream": {
+    "config_sha256": "807081cb87e6577b8a412b2ea9f042a26f0e2652c26bc24f71ae831299995396",
+    "config_version": "a17.round3.config.v1",
+    "evidence": [
+      {
+        "path": "experiments/A17/round3/chain_parity_round3_result.json",
+        "sha256": "01bbb0aead49cba06822b174a4e7e6b309ecadd162fbc4ad883aafa85d4ef5b2"
+      },
+      {
+        "path": "experiments/A17/round3/final_verification_round3.json",
+        "sha256": "84e061ee1debca7eee9cdbd8a7726acb2f49922f1f76f841516f44cabe199d7e"
+      },
+      {
+        "path": "experiments/A17/round3/file_manifest_round3.sha256",
+        "sha256": "0cc97caa2ef36e7813d6ed55856bb15078c3ff76b0d4879c33189408a9620abe"
+      }
+    ],
+    "version": "A17-B7-ROUND3-R1"
+  },
+  "reason_not_frozen": "最新 A18 独立复验仍为 A18-B7-RETRY1-R1，未复核 A17-B7-ROUND3-R1 的新单链；只能登记为待复验新上游，不能凭 A17 自述纳入冻结。",
+  "record_id": "A00-B7-RETRY1-FREEZE-1-ADDENDUM-1",
+  "schema_version": "a00.batch7_retry1_freeze.source_update.v1",
+  "self_reported": {
+    "node_tests": "86/86",
+    "production_takeover_enabled": false,
+    "pytest": "29 passed",
+    "qualified_takeover_paths": [],
+    "root": [
+      "7A 86/86",
+      "7B 29/29",
+      "7C 23/23",
+      "mode 30/30",
+      "export 16/16"
+    ],
+    "single_chain_parity": "18/18 first_divergence=null",
+    "still_not_qualified": [
+      "no A18 re-acceptance after round3",
+      "A00 real ModuleBinding absent",
+      "no W wiring or real video",
+      "A09/A11/A16 narrow ports"
+    ]
+  },
+  "unchanged_blocked_ids": [
+    "A17-01",
+    "A17-03",
+    "A00-04"
+  ],
+  "unchanged_frozen_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "P2",
+    "P3",
+    "A17-02",
+    "A17-04",
+    "A16-02",
+    "A11-P6",
+    "A09-P4"
+  ]
+}

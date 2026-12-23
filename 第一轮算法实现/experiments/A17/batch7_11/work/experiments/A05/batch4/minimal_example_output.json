@@ -1,0 +1,35 @@
+{
+  "actual": {
+    "auto_entry_affected_scope": "none",
+    "auto_entry_boundary_source": "a09_auto",
+    "auto_entry_probability": 0.0,
+    "auto_entry_reason": "contact_artifact_probability_below_threshold",
+    "auto_entry_restricted_metric_keys": [],
+    "auto_entry_status": "clean",
+    "auto_id": "a09auto:sess-19dfe165fd5508e1:0000",
+    "end_ms": 37400.0,
+    "given_model_refusal_reason": "model_boundary_source_mismatch",
+    "given_model_refusal_status": "unavailable",
+    "saved_oof_probability": 0.0,
+    "start_ms": 35000.0
+  },
+  "actual_checks": {
+    "auto_entry_returns_probability": true,
+    "auto_entry_scope_is_rep": true,
+    "auto_model_boundary_source_is_a09_auto": true,
+    "auto_model_ready": true,
+    "auto_probability_matches_saved_oof_row": true,
+    "given_model_refused_for_auto_segment": true,
+    "result_json_roundtrip": true
+  },
+  "expected": {
+    "auto_entry_returns_probability": true,
+    "auto_entry_scope_is_rep": true,
+    "auto_model_boundary_source_is_a09_auto": true,
+    "auto_model_ready": true,
+    "auto_probability_matches_saved_oof_row": true,
+    "given_model_refused_for_auto_segment": true,
+    "result_json_roundtrip": true
+  },
+  "schema_version": "a05.batch4_minimal_example.v1"
+}

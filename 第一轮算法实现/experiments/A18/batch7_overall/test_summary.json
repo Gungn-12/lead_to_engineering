@@ -1,0 +1,81 @@
+{
+ "A18_7c_new_tests": {
+  "tests": 11,
+  "failures": 0,
+  "log": "experiments/A18/batch7_7c/pytest_A18_batch7c.log"
+ },
+ "A18_all_tests": {
+  "tests": 126,
+  "failures": 0,
+  "log": "experiments/A18/batch7_7c/pytest_A18_all.log"
+ },
+ "A17_mirror_pytest": {
+  "tests": 22,
+  "passed": 22,
+  "failures": 0,
+  "log": "experiments/A18/batch7_7c/pytest_A17_mirror.log"
+ },
+ "node_tests_mirror": {
+  "tests": 65,
+  "pass": 65,
+  "fail": 0,
+  "log": "experiments/A18/batch7_7c/node_tests_7c_mirror.log"
+ },
+ "node_7c_parity": {
+  "checks": 23,
+  "passed": 23,
+  "failed": 0,
+  "log": "experiments/A18/batch7_7c/run_7c_parity_mirror.log"
+ },
+ "node_7c_mode": {
+  "checks": 30,
+  "passed": 30,
+  "failed": 0,
+  "log": "experiments/A18/batch7_7c/run_7c_mode_mirror.log"
+ },
+ "node_7a_parity": {
+  "checks": 86,
+  "passed": 86,
+  "failed": 0,
+  "log": "experiments/A18/batch7_7c/run_7a_parity_mirror.log"
+ },
+ "node_7b_parity": {
+  "checks": 29,
+  "passed": 29,
+  "failed": 0,
+  "log": "experiments/A18/batch7_7c/run_7b_parity_mirror.log"
+ },
+ "local_injection_7b": {
+  "checks": 18,
+  "passed": 18,
+  "failed": 0,
+  "not_end_to_end": true,
+  "log": "experiments/A18/batch7_7c/local_injection_7b_mirror.log"
+ },
+ "all_excluding_A17": {
+  "tests": 1294,
+  "failures": 1,
+  "errors": 0,
+  "skipped": 0,
+  "failures_known": "A18-B6-D01 A11 stale A09-B5-R1 pin",
+  "log": "experiments/A18/batch7_7c/pytest_all_excluding_A17.log",
+  "junit": "experiments/A18/batch7_7c/pytest_all_excluding_A17.xml",
+  "note": "A17 tests excluded because they write A17 evidence; A17 mirror 22 passed."
+ },
+ "all_excluding_A17_and_stale_A11": {
+  "tests": 1293,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "deselected": 1,
+  "log": "experiments/A18/batch7_7c/pytest_all_excluding_A17_and_a11_stale.log",
+  "junit": "experiments/A18/batch7_7c/pytest_all_excluding_A17_and_a11_stale.xml"
+ },
+ "combined_coverage": {
+  "tests": 1316,
+  "passed": 1315,
+  "failed": 1,
+  "note": "1293 passed non-A17 + 22 passed A17 mirror; 1 failed A11 stale pin. Not one single pytest command; partition run."
+ },
+ "full_suite_with_A17_original": "not rerun in place to avoid writing A17 evidence"
+}

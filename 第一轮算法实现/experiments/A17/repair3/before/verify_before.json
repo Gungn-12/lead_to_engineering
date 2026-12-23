@@ -1,0 +1,33 @@
+{
+  "checks": {
+    "control.normal": true,
+    "control.real_revision": true,
+    "control.flat_positive": true,
+    "control.cross_set": true,
+    "control.mdc": true,
+    "control.stale": true,
+    "control.withdraw_restore": true,
+    "A17.1": false,
+    "A17.2": false,
+    "A17.3a": false,
+    "A17.3b": false,
+    "A17.4": false,
+    "A09.1a": true,
+    "A09.1b": true,
+    "A16.1": false,
+    "A16.2": false,
+    "A16.3": false,
+    "A16.4": false
+  },
+  "failed": [
+    "A17.1",
+    "A17.2",
+    "A17.3a",
+    "A17.3b",
+    "A17.4",
+    "A16.1",
+    "A16.2",
+    "A16.3",
+    "A16.4"
+  ]
+}

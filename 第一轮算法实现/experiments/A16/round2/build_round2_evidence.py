@@ -94,11 +94,14 @@ def _lean_trajectory(lean_deg: float):
     return extract_trajectory(mutated, "side", "right")
 
 
-def _rotated_arm_trajectory(phi_deg: float, amplitude: tuple[float, float]):
+def _rotated_arm_trajectory(
+    phi_deg: float, amplitude: tuple[float, float], *, time_shift_ms: float = 0.0
+):
     delta = math.radians(phi_deg) - PHI
     rotated = []
     for frame in curl_series([amplitude]):
         copy = dict(frame)
+        copy["t_ms"] = float(frame["t_ms"]) + time_shift_ms
         copy["keypoints"] = {key: dict(value) for key, value in frame["keypoints"].items()}
         width, height = frame["width"], frame["height"]
         shoulder = frame["keypoints"]["right_shoulder"]
@@ -119,8 +122,10 @@ def _rotated_arm_trajectory(phi_deg: float, amplitude: tuple[float, float]):
     return extract_trajectory(rotated, "side", "right")
 
 
-def _a13_rom(trajectory, rep_id: str):
-    return assess_rom(a13_rep(rep_id, 0.0, 1200.0), full_target(), trajectory)
+def _a13_rom(trajectory, rep_id: str, *, start_ms: float = 0.0):
+    return assess_rom(
+        a13_rep(rep_id, start_ms, start_ms + 1200.0), full_target(), trajectory
+    )
 
 
 def _decision_summary(decision) -> dict:
@@ -301,20 +306,22 @@ def build_vision_review() -> dict:
 
     def vision_pair(phi: float, amplitude: tuple[float, float], prefix: str,
                     set_id: str, prompted: bool = False):
-        trajectory = _rotated_arm_trajectory(phi, amplitude)
+        base_shift = {"pre": 5000.0, "post": 11000.0}.get(prefix, 20000.0)
         reps = []
         for number in (1, 2):
             rep_id = f"rep-{prefix}-{number}"
+            shift = base_shift + (number - 1) * 2000.0
+            trajectory = _rotated_arm_trajectory(phi, amplitude, time_shift_ms=shift)
             reps.append(
                 review_rep_from_vision(
                     rep_id,
                     trajectory,
-                    rom_result=_a13_rom(trajectory, rep_id),
+                    rom_result=_a13_rom(trajectory, rep_id, start_ms=shift),
                     set_id=set_id,
+                    session_id="sess-1",
+                    subject_id="subject-1",
                     conditions=conditions,
-                    available_at_ms=float(
-                        9000 + 100 * number if prefix == "pre" else 12000 + 100 * number
-                    ),
+                    available_at_ms=float(shift + 1700.0),
                     prompted=prompted,
                 )
             )
@@ -341,20 +348,25 @@ def build_vision_review() -> dict:
     prompted = vision_pair(19.0, (45.0, 165.0), "prompted", "set-2", prompted=True)
     not_eligible = review_response(prompt, prompted)
 
-    occluded_traj = extract_trajectory(
-        curl_series([(45.0, 165.0)], hip_confidence=0.1), "side", "right"
-    )
-    occluded_post = [
-        review_rep_from_vision(
-            f"rep-occ-{number}",
-            occluded_traj,
-            rom_result=_a13_rom(occluded_traj, f"rep-occ-{number}"),
-            set_id="set-1",
-            conditions=conditions,
-            available_at_ms=12000.0,
+    occluded_post = []
+    for number in (1, 2):
+        shift = 11000.0 + (number - 1) * 2000.0
+        occluded_frames = curl_series([(45.0, 165.0)], hip_confidence=0.1)
+        for frame in occluded_frames:
+            frame["t_ms"] = float(frame["t_ms"]) + shift
+        occluded_traj = extract_trajectory(occluded_frames, "side", "right")
+        occluded_post.append(
+            review_rep_from_vision(
+                f"rep-occ-{number}",
+                occluded_traj,
+                rom_result=_a13_rom(occluded_traj, f"rep-occ-{number}", start_ms=shift),
+                set_id="set-1",
+                session_id="sess-1",
+                subject_id="subject-1",
+                conditions=conditions,
+                available_at_ms=float(shift + 1700.0),
+            )
         )
-        for number in (1, 2)
-    ]
     pending = review_response(prompt, occluded_post)
 
     return {

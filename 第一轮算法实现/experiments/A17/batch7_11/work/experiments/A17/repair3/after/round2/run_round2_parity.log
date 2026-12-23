@@ -1,0 +1,65 @@
+{
+  "summary": {
+    "total_checks": 33,
+    "passed": 33,
+    "failed": 0,
+    "ok": true,
+    "first_divergence": null
+  },
+  "visual_chain": [
+    {
+      "id": "short_400ms",
+      "metrics": {
+        "duration_ms": 400,
+        "rom_deg": 119.99999999999997,
+        "min_elbow_deg": 45.00000000000003,
+        "max_elbow_deg": 165,
+        "a11_elbow_qualified": true
+      },
+      "a13": {
+        "visual_status": "available",
+        "candidate_count": 1,
+        "assess_rom_status": "achieved",
+        "assess_rom_reason": "ok",
+        "assess_rom_rom": 119.99999999999997
+      },
+      "reachable": true
+    },
+    {
+      "id": "low_15deg",
+      "metrics": {
+        "duration_ms": 1200,
+        "rom_deg": 15,
+        "min_elbow_deg": 150,
+        "max_elbow_deg": 165,
+        "a11_elbow_qualified": true
+      },
+      "a13": {
+        "visual_status": "available",
+        "candidate_count": 1,
+        "assess_rom_status": "below_target",
+        "assess_rom_reason": "rom_below_target",
+        "assess_rom_rom": 15
+      },
+      "reachable": true
+    },
+    {
+      "id": "peak_130_not_145",
+      "metrics": {
+        "duration_ms": 1200,
+        "rom_deg": 70,
+        "min_elbow_deg": 60.00000000000001,
+        "max_elbow_deg": 130,
+        "a11_elbow_qualified": true
+      },
+      "a13": {
+        "visual_status": "available",
+        "candidate_count": 1,
+        "assess_rom_status": "achieved",
+        "assess_rom_reason": "ok",
+        "assess_rom_rom": 70
+      },
+      "reachable": true
+    }
+  ]
+}

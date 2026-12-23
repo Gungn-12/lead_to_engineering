@@ -1,0 +1,12 @@
+[
+ {
+  "id": "A18-B6-D01",
+  "owner": "A11",
+  "nodeid": "tests/unit/A11/test_a11_batch5_integration.py::test_real_a09_b5_events_a10_b5_class_and_a13_minimum_drive_a11_curl_route",
+  "location": "tests/unit/A11/test_a11_batch5_integration.py:83-84",
+  "expected": "A09-B5-R1",
+  "actual": "A09-B6-R1",
+  "classification": "stale_version_pin_not_business_regression",
+  "next_action": "A11 refreshes pin / capability assertion"
+ }
+]

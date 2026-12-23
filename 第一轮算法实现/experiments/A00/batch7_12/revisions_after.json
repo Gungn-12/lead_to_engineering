@@ -1,0 +1,512 @@
+{
+  "passed": 48,
+  "total": 48,
+  "explicit": [
+    [
+      1,
+      "stale_revision",
+      false,
+      1,
+      "B",
+      true
+    ],
+    [
+      2,
+      "revision_conflict",
+      false,
+      1,
+      "B",
+      true
+    ],
+    [
+      5,
+      "session_switch",
+      true,
+      5,
+      "A",
+      false
+    ]
+  ],
+  "rows": [
+    {
+      "initial_record": false,
+      "reset": false,
+      "mid": "new",
+      "replayed_turn": null,
+      "arrival": 8000,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": false,
+      "reset": false,
+      "mid": "new",
+      "replayed_turn": null,
+      "arrival": 8600,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": false,
+      "reset": false,
+      "mid": "new",
+      "replayed_turn": 800.0,
+      "arrival": 8000,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": false,
+      "reset": false,
+      "mid": "new",
+      "replayed_turn": 800.0,
+      "arrival": 8600,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": false,
+      "reset": false,
+      "mid": "new",
+      "replayed_turn": 750.0,
+      "arrival": 8000,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": false,
+      "reset": false,
+      "mid": "new",
+      "replayed_turn": 750.0,
+      "arrival": 8600,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": false,
+      "reset": false,
+      "mid": null,
+      "replayed_turn": null,
+      "arrival": 8000,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": false,
+      "reset": false,
+      "mid": null,
+      "replayed_turn": null,
+      "arrival": 8600,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": false,
+      "reset": false,
+      "mid": null,
+      "replayed_turn": 800.0,
+      "arrival": 8000,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": false,
+      "reset": false,
+      "mid": null,
+      "replayed_turn": 800.0,
+      "arrival": 8600,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": false,
+      "reset": false,
+      "mid": null,
+      "replayed_turn": 750.0,
+      "arrival": 8000,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": false,
+      "reset": false,
+      "mid": null,
+      "replayed_turn": 750.0,
+      "arrival": 8600,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": false,
+      "reset": true,
+      "mid": "new",
+      "replayed_turn": null,
+      "arrival": 8000,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": false,
+      "reset": true,
+      "mid": "new",
+      "replayed_turn": null,
+      "arrival": 8600,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": false,
+      "reset": true,
+      "mid": "new",
+      "replayed_turn": 800.0,
+      "arrival": 8000,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": false,
+      "reset": true,
+      "mid": "new",
+      "replayed_turn": 800.0,
+      "arrival": 8600,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": false,
+      "reset": true,
+      "mid": "new",
+      "replayed_turn": 750.0,
+      "arrival": 8000,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": false,
+      "reset": true,
+      "mid": "new",
+      "replayed_turn": 750.0,
+      "arrival": 8600,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": false,
+      "reset": true,
+      "mid": null,
+      "replayed_turn": null,
+      "arrival": 8000,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": false,
+      "reset": true,
+      "mid": null,
+      "replayed_turn": null,
+      "arrival": 8600,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": false,
+      "reset": true,
+      "mid": null,
+      "replayed_turn": 800.0,
+      "arrival": 8000,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": false,
+      "reset": true,
+      "mid": null,
+      "replayed_turn": 800.0,
+      "arrival": 8600,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": false,
+      "reset": true,
+      "mid": null,
+      "replayed_turn": 750.0,
+      "arrival": 8000,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": false,
+      "reset": true,
+      "mid": null,
+      "replayed_turn": 750.0,
+      "arrival": 8600,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": true,
+      "reset": false,
+      "mid": "new",
+      "replayed_turn": null,
+      "arrival": 8000,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": true,
+      "reset": false,
+      "mid": "new",
+      "replayed_turn": null,
+      "arrival": 8600,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": true,
+      "reset": false,
+      "mid": "new",
+      "replayed_turn": 800.0,
+      "arrival": 8000,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": true,
+      "reset": false,
+      "mid": "new",
+      "replayed_turn": 800.0,
+      "arrival": 8600,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": true,
+      "reset": false,
+      "mid": "new",
+      "replayed_turn": 750.0,
+      "arrival": 8000,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": true,
+      "reset": false,
+      "mid": "new",
+      "replayed_turn": 750.0,
+      "arrival": 8600,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": true,
+      "reset": false,
+      "mid": null,
+      "replayed_turn": null,
+      "arrival": 8000,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": true,
+      "reset": false,
+      "mid": null,
+      "replayed_turn": null,
+      "arrival": 8600,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": true,
+      "reset": false,
+      "mid": null,
+      "replayed_turn": 800.0,
+      "arrival": 8000,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": true,
+      "reset": false,
+      "mid": null,
+      "replayed_turn": 800.0,
+      "arrival": 8600,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": true,
+      "reset": false,
+      "mid": null,
+      "replayed_turn": 750.0,
+      "arrival": 8000,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": true,
+      "reset": false,
+      "mid": null,
+      "replayed_turn": 750.0,
+      "arrival": 8600,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": true,
+      "reset": true,
+      "mid": "new",
+      "replayed_turn": null,
+      "arrival": 8000,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": true,
+      "reset": true,
+      "mid": "new",
+      "replayed_turn": null,
+      "arrival": 8600,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": true,
+      "reset": true,
+      "mid": "new",
+      "replayed_turn": 800.0,
+      "arrival": 8000,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": true,
+      "reset": true,
+      "mid": "new",
+      "replayed_turn": 800.0,
+      "arrival": 8600,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": true,
+      "reset": true,
+      "mid": "new",
+      "replayed_turn": 750.0,
+      "arrival": 8000,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": true,
+      "reset": true,
+      "mid": "new",
+      "replayed_turn": 750.0,
+      "arrival": 8600,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": true,
+      "reset": true,
+      "mid": null,
+      "replayed_turn": null,
+      "arrival": 8000,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": true,
+      "reset": true,
+      "mid": null,
+      "replayed_turn": null,
+      "arrival": 8600,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": true,
+      "reset": true,
+      "mid": null,
+      "replayed_turn": 800.0,
+      "arrival": 8000,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": true,
+      "reset": true,
+      "mid": null,
+      "replayed_turn": 800.0,
+      "arrival": 8600,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": true,
+      "reset": true,
+      "mid": null,
+      "replayed_turn": 750.0,
+      "arrival": 8000,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    },
+    {
+      "initial_record": true,
+      "reset": true,
+      "mid": null,
+      "replayed_turn": 750.0,
+      "arrival": 8600,
+      "reason": "duplicate_content",
+      "unchanged": true,
+      "reuse_fresh": true
+    }
+  ]
+}

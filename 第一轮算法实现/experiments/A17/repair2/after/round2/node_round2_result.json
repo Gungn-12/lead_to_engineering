@@ -1,0 +1,982 @@
+{
+  "schema_version": "a17.round2.node_result.v1",
+  "delivery_version": "A17-B7-ROUND2-R1",
+  "node_version": "v24.15.0",
+  "a09_trace": [
+    {
+      "name": "ingest_rev1",
+      "result": {
+        "changed": true,
+        "counts": {
+          "completed_roundtrip": 1,
+          "event_units": 1,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "accepted": [
+          "a08:emg_imu:a17-7b-demo:c1"
+        ],
+        "duplicates": [],
+        "new_events": 1,
+        "active": [
+          {
+            "id": "rep-a08:emg_imu:a17-7b-demo:c1",
+            "revision": 1,
+            "start_ms": 5000,
+            "end_ms": 5700,
+            "side": "right",
+            "status": "confirmed",
+            "countable": true,
+            "count_class": "completed_roundtrip"
+          }
+        ],
+        "history_revisions": [
+          1
+        ],
+        "notice_count": 1,
+        "new_notice_count": 1
+      }
+    },
+    {
+      "name": "duplicate_rev1",
+      "result": {
+        "changed": false,
+        "counts": {
+          "completed_roundtrip": 1,
+          "event_units": 1,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "accepted": [],
+        "duplicates": [
+          "a08:emg_imu:a17-7b-demo:c1"
+        ],
+        "new_events": 0,
+        "active": [
+          {
+            "id": "rep-a08:emg_imu:a17-7b-demo:c1",
+            "revision": 1,
+            "start_ms": 5000,
+            "end_ms": 5700,
+            "side": "right",
+            "status": "confirmed",
+            "countable": true,
+            "count_class": "completed_roundtrip"
+          }
+        ],
+        "history_revisions": [
+          1
+        ],
+        "notice_count": 1,
+        "new_notice_count": 0
+      }
+    },
+    {
+      "name": "ingest_rev2",
+      "result": {
+        "changed": true,
+        "counts": {
+          "completed_roundtrip": 1,
+          "event_units": 1,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "accepted": [
+          "a08:emg_imu:a17-7b-demo:c1"
+        ],
+        "duplicates": [],
+        "new_events": 1,
+        "active": [
+          {
+            "id": "rep-a08:emg_imu:a17-7b-demo:c1",
+            "revision": 2,
+            "start_ms": 5000,
+            "end_ms": 5650,
+            "side": "right",
+            "status": "confirmed",
+            "countable": true,
+            "count_class": "completed_roundtrip"
+          }
+        ],
+        "history_revisions": [
+          1,
+          2
+        ],
+        "notice_count": 2,
+        "new_notice_count": 1
+      }
+    },
+    {
+      "name": "duplicate_rev2",
+      "result": {
+        "changed": false,
+        "counts": {
+          "completed_roundtrip": 1,
+          "event_units": 1,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "accepted": [],
+        "duplicates": [
+          "a08:emg_imu:a17-7b-demo:c1"
+        ],
+        "new_events": 0,
+        "active": [
+          {
+            "id": "rep-a08:emg_imu:a17-7b-demo:c1",
+            "revision": 2,
+            "start_ms": 5000,
+            "end_ms": 5650,
+            "side": "right",
+            "status": "confirmed",
+            "countable": true,
+            "count_class": "completed_roundtrip"
+          }
+        ],
+        "history_revisions": [
+          1,
+          2
+        ],
+        "notice_count": 2,
+        "new_notice_count": 0
+      }
+    },
+    {
+      "name": "old_rev1_after_rev2",
+      "error": "CANDIDATE_REVISION_ORDER"
+    },
+    {
+      "name": "conflicting_rev2",
+      "error": "CANDIDATE_REVISION_CONFLICT"
+    }
+  ],
+  "a11": {
+    "turn_candidates": {
+      "strategy": "historical",
+      "rep_id": "example-rep-1",
+      "session_id": "example-session",
+      "set_id": "example-set",
+      "revision": 1,
+      "start_ms": 0,
+      "end_ms": 6000,
+      "grid": {
+        "rep_start_ms": 0,
+        "rep_end_ms": 6000,
+        "denominator_ms": 6000,
+        "sample_count": 600,
+        "first_t_ms": 0,
+        "last_t_ms": 5990,
+        "first_phase": 0,
+        "last_phase": 0.9983333333333333,
+        "imu_first_index": 0,
+        "imu_last_index": 599,
+        "imu_sample_count": 600,
+        "imu_status": "available",
+        "imu_reason": null,
+        "flex_anchor_first_ms": 0,
+        "flex_anchor_last_ms": 6000,
+        "flex_anchor_count": 301,
+        "flex_last_source_index": 300,
+        "flex_status": "available",
+        "flex_reason": null,
+        "flex_right_clamped_count": 0,
+        "flex_interrupts": 0,
+        "smoothing_window_samples": 7,
+        "normalization_floor": 1e-9,
+        "config_version": "A11-CFG-B5-R1"
+      },
+      "axis": {
+        "vector_rad_s": [
+          0.3999999999999989,
+          0,
+          0
+        ],
+        "norm_rad_s": 0.3999999999999989,
+        "epsilon_rad_s": 0.000001,
+        "early_sample_count": 120,
+        "late_sample_count": 120,
+        "status": "available",
+        "reason": null
+      },
+      "candidates": [
+        {
+          "name": "flex_only",
+          "method": "historical_flex_only",
+          "time_ms": 1200,
+          "phase": 0.2,
+          "cost": 0,
+          "confidence": 1,
+          "available": true,
+          "reason": null,
+          "search_low_phase": 0.2,
+          "search_high_phase": 0.8
+        },
+        {
+          "name": "magnitude",
+          "method": "historical_magnitude",
+          "time_ms": 1200,
+          "phase": 0.2,
+          "cost": 0,
+          "confidence": 1,
+          "available": true,
+          "reason": null,
+          "search_low_phase": 0.2,
+          "search_high_phase": 0.8
+        },
+        {
+          "name": "magnitude_plus_flex",
+          "method": "historical_magnitude_plus_flex",
+          "time_ms": 1200,
+          "phase": 0.2,
+          "cost": 0,
+          "confidence": 1,
+          "available": true,
+          "reason": null,
+          "search_low_phase": 0.2,
+          "search_high_phase": 0.8
+        },
+        {
+          "name": "axis",
+          "method": "historical_axis",
+          "time_ms": 1200,
+          "phase": 0.2,
+          "cost": 0,
+          "confidence": 1,
+          "available": true,
+          "reason": null,
+          "search_low_phase": 0.2,
+          "search_high_phase": 0.8
+        },
+        {
+          "name": "axis_plus_flex",
+          "method": "historical_axis_plus_flex",
+          "time_ms": 1200,
+          "phase": 0.2,
+          "cost": 0,
+          "confidence": 1,
+          "available": true,
+          "reason": null,
+          "search_low_phase": 0.2,
+          "search_high_phase": 0.8
+        }
+      ],
+      "preferred": "axis_plus_flex",
+      "status": "available",
+      "reason": null,
+      "reasons": [],
+      "search_low_phase": 0.2,
+      "search_high_phase": 0.8,
+      "extended": {},
+      "module_version": "A11-B5-R1",
+      "config_version": "A11-CFG-B5-R1"
+    },
+    "resolution": {
+      "strategy": "historical",
+      "rep_id": "example-rep-1",
+      "session_id": "example-session",
+      "set_id": "example-set",
+      "revision": 1,
+      "supersedes_revision": null,
+      "start_ms": 0,
+      "end_ms": 6000,
+      "status": "available",
+      "reason": null,
+      "reasons": [],
+      "method": "historical_axis_plus_flex",
+      "confidence": 1,
+      "turn_time_ms": 1200,
+      "turn_candidate": "axis_plus_flex",
+      "boundaries": [
+        {
+          "name": "turn",
+          "time_ms": 1200,
+          "status": "available",
+          "reason": null,
+          "error_ms": 35,
+          "confidence": 1,
+          "method": "historical_axis_plus_flex"
+        }
+      ],
+      "phases": [
+        {
+          "phase_type": "concentric",
+          "start_ms": 0,
+          "end_ms": 1200,
+          "start_error_ms": 35,
+          "end_error_ms": 35,
+          "status": "pending",
+          "reason": "historical_phase_awaiting_confirmation",
+          "start_boundary": "rep_start",
+          "end_boundary": "turn",
+          "confidence": 1,
+          "method": "historical_axis_plus_flex"
+        },
+        {
+          "phase_type": "eccentric",
+          "start_ms": 1200,
+          "end_ms": 6000,
+          "start_error_ms": 35,
+          "end_error_ms": 35,
+          "status": "pending",
+          "reason": "historical_phase_awaiting_confirmation",
+          "start_boundary": "turn",
+          "end_boundary": "rep_end",
+          "confidence": 1,
+          "method": "historical_axis_plus_flex"
+        }
+      ],
+      "rest_interval": null,
+      "four_stage_complete": false,
+      "diagnostics": {
+        "candidate_status": "available",
+        "candidate_reasons": [],
+        "selected_candidate": {
+          "name": "axis_plus_flex",
+          "method": "historical_axis_plus_flex",
+          "time_ms": 1200,
+          "phase": 0.2,
+          "cost": 0,
+          "confidence": 1,
+          "available": true,
+          "reason": null,
+          "search_low_phase": 0.2,
+          "search_high_phase": 0.8
+        },
+        "vision": null,
+        "vision_requested": false,
+        "vision_used": false,
+        "selected_turn_method": "historical_axis_plus_flex",
+        "revision": 1,
+        "supersedes_revision": null,
+        "source_ids": [
+          "example-synthetic-source"
+        ],
+        "quality": 1,
+        "mode": "historical_single_turn_offline_only"
+      },
+      "module_version": "A11-B5-R1",
+      "config_version": "A11-CFG-B5-R1",
+      "source_ids": [
+        "example-synthetic-source"
+      ],
+      "quality": 1
+    }
+  },
+  "a16": {
+    "reference_snapshot_projection": {
+      "snapshot_id": "a16refp-50318913741d35a6d57e",
+      "revision": 1,
+      "as_of_ms": 5000,
+      "statuses": {
+        "elbow_rom_deg": "available"
+      },
+      "values": {
+        "elbow_rom_deg": 100
+      },
+      "units": {
+        "elbow_rom_deg": "deg"
+      },
+      "reasons": {
+        "elbow_rom_deg": null
+      },
+      "comparability": {
+        "status": "comparable",
+        "comparable": true,
+        "missing_keys": [],
+        "mismatched_keys": [],
+        "matched_keys": [
+          "action_variant",
+          "load_kg",
+          "camera_position",
+          "side",
+          "wear_orientation",
+          "strap_tightness",
+          "calibration_version"
+        ],
+        "profile": "standard",
+        "required_keys": [
+          "action_variant",
+          "load_kg",
+          "camera_position",
+          "side",
+          "wear_orientation",
+          "strap_tightness",
+          "calibration_version"
+        ]
+      },
+      "metric": {
+        "value": 100,
+        "unit": "deg",
+        "quality": 0.9,
+        "status": "available",
+        "reason": null,
+        "n_required": 3,
+        "n_valid": 3,
+        "aggregation": "median",
+        "measurement_definition": "elbow_rom.v1",
+        "version": "elbow_rom.v1|median3|A16-B7FIX-R1",
+        "eligible_observation_ids": [
+          "obs-rep-1-rom-r1",
+          "obs-rep-2-rom-r1",
+          "obs-rep-3-rom-r1"
+        ]
+      },
+      "entries": [
+        {
+          "metric_key": "elbow_rom_deg",
+          "value": 100,
+          "unit": "deg",
+          "quality": 0.9,
+          "status": "available",
+          "source_ids": [
+            "obs-rep-1-rom-r1",
+            "obs-rep-2-rom-r1",
+            "obs-rep-3-rom-r1"
+          ],
+          "version": "elbow_rom.v1|median3|A16-B7FIX-R1"
+        }
+      ]
+    },
+    "update_reference": {
+      "accepted": true,
+      "status": "accepted",
+      "reason": null,
+      "session_id": null,
+      "rep_id": "rep-1",
+      "accepted_observations": [
+        "obs-rep-1-rom-r1",
+        "obs-rep-2-rom-r1",
+        "obs-rep-3-rom-r1"
+      ],
+      "superseded_observations": [],
+      "rejected_observations": [],
+      "watermark_ms": 3100,
+      "epoch": 0
+    },
+    "review": {
+      "control": {
+        "review_id": "a16rv-6a0d7a550e46ca672401",
+        "feedback_id": "a16fb-test",
+        "status": "short_term_improvement_observed",
+        "reasons": [],
+        "scope": "same_set_short_term",
+        "target_metric": "upper_arm_forward_deg",
+        "unit": "deg",
+        "aggregation": "mean",
+        "changes": {
+          "target_metric": "upper_arm_forward_deg",
+          "unit": "deg",
+          "target_deviation_delta": 6,
+          "trunk_lean_back_delta_deg": 0,
+          "elbow_rom_delta_deg": 0
+        },
+        "mdc_valid": true,
+        "mdc_issues": [],
+        "comparability": {
+          "comparable": false,
+          "status": "not_evaluated"
+        },
+        "improved": true,
+        "pre_window": null,
+        "post_window": null,
+        "causal_claim": false
+      },
+      "load": {
+        "review_id": "a16rv-bf957964d1e2c7390eca",
+        "feedback_id": "a16fb-test",
+        "status": "not_comparable",
+        "reasons": [
+          "condition_mismatch",
+          "pre_window_condition_check_failed"
+        ],
+        "scope": "same_set_short_term",
+        "target_metric": "upper_arm_forward_deg",
+        "unit": "deg",
+        "aggregation": "mean",
+        "changes": {
+          "target_metric": "upper_arm_forward_deg",
+          "unit": "deg",
+          "target_deviation_delta": null,
+          "trunk_lean_back_delta_deg": null,
+          "elbow_rom_delta_deg": null
+        },
+        "mdc_valid": false,
+        "mdc_issues": [],
+        "comparability": {
+          "comparable": false,
+          "status": "not_evaluated"
+        },
+        "improved": null,
+        "pre_window": null,
+        "post_window": null,
+        "causal_claim": false
+      },
+      "time": {
+        "review_id": "a16rv-bf957964d1e2c7390eca",
+        "feedback_id": "a16fb-test",
+        "status": "not_comparable",
+        "reasons": [
+          "post_available_before_event_time",
+          "post_available_before_prompt"
+        ],
+        "scope": "same_set_short_term",
+        "target_metric": "upper_arm_forward_deg",
+        "unit": "deg",
+        "aggregation": "mean",
+        "changes": {
+          "target_metric": "upper_arm_forward_deg",
+          "unit": "deg",
+          "target_deviation_delta": null,
+          "trunk_lean_back_delta_deg": null,
+          "elbow_rom_delta_deg": null
+        },
+        "mdc_valid": false,
+        "mdc_issues": [],
+        "comparability": {
+          "comparable": false,
+          "status": "not_evaluated"
+        },
+        "improved": null,
+        "pre_window": null,
+        "post_window": null,
+        "causal_claim": false
+      },
+      "unit": {
+        "review_id": "a16rv-bf957964d1e2c7390eca",
+        "feedback_id": "a16fb-test",
+        "status": "pending",
+        "reasons": [
+          "compensation_evidence_unavailable",
+          "compensation:metric_unit_mismatch"
+        ],
+        "scope": "same_set_short_term",
+        "target_metric": "upper_arm_forward_deg",
+        "unit": "deg",
+        "aggregation": "mean",
+        "changes": {
+          "target_metric": "upper_arm_forward_deg",
+          "unit": "deg",
+          "target_deviation_delta": null,
+          "trunk_lean_back_delta_deg": null,
+          "elbow_rom_delta_deg": null
+        },
+        "mdc_valid": false,
+        "mdc_issues": [],
+        "comparability": {
+          "comparable": false,
+          "status": "not_evaluated"
+        },
+        "improved": null,
+        "pre_window": null,
+        "post_window": null,
+        "causal_claim": false
+      },
+      "duplicate": {
+        "review_id": "a16rv-c940e5ec53110cdf2f0f",
+        "feedback_id": "a16fb-test",
+        "status": "pending",
+        "reasons": [
+          "insufficient_followup_valid_reps"
+        ],
+        "scope": "same_set_short_term",
+        "target_metric": "upper_arm_forward_deg",
+        "unit": "deg",
+        "aggregation": "mean",
+        "changes": {
+          "target_metric": "upper_arm_forward_deg",
+          "unit": "deg",
+          "target_deviation_delta": null,
+          "trunk_lean_back_delta_deg": null,
+          "elbow_rom_delta_deg": null
+        },
+        "mdc_valid": false,
+        "mdc_issues": [],
+        "comparability": {
+          "comparable": false,
+          "status": "not_evaluated"
+        },
+        "improved": null,
+        "pre_window": null,
+        "post_window": null,
+        "causal_claim": false
+      }
+    },
+    "feedback_decision": {
+      "status": "issued",
+      "reason": null,
+      "feedback": {
+        "schema_version": "1.0.0",
+        "record_type": "feedback",
+        "id": "a16fb-8fc2b348bad8a07f7823",
+        "revision": 1,
+        "source_ids": [
+          "ev-rom-1"
+        ],
+        "event_time_ms": 100000,
+        "available_at_ms": 100000,
+        "revision_time_ms": 100000,
+        "feedback_key": "a16.rom_restore.v1",
+        "message": "下一次动作恢复目标幅度，把动作做完整。",
+        "channel": "app",
+        "status": "issued",
+        "priority": 10,
+        "rep_id": "rep-1",
+        "reference_snapshot_id": null,
+        "basis_evidence_ids": [
+          "ev-rom-1"
+        ],
+        "reason": "rom_short"
+      },
+      "candidates": [
+        {
+          "code": "rom_short",
+          "feedback_key": "a16.rom_restore.v1",
+          "priority": 10,
+          "algorithm_refs": [
+            "16"
+          ],
+          "eligible": true,
+          "suppression_reason": null,
+          "evidence_ids": [
+            "ev-rom-1"
+          ],
+          "quality": 0.9,
+          "considered": [],
+          "selected": true
+        },
+        {
+          "code": "compensation_obvious",
+          "feedback_key": "a16.arm_by_side.v1",
+          "priority": 20,
+          "algorithm_refs": [
+            "17"
+          ],
+          "eligible": false,
+          "suppression_reason": "compensation_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "lowering_fast",
+          "feedback_key": "a16.slower_lowering.v1",
+          "priority": 30,
+          "algorithm_refs": [
+            "11",
+            "13",
+            "18"
+          ],
+          "eligible": true,
+          "suppression_reason": "lower_priority_than_selected",
+          "evidence_ids": [
+            "ev-tempo-1"
+          ],
+          "quality": 0.8,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "bilateral_onset_lag",
+          "feedback_key": "a16.start_together.v1",
+          "priority": 35,
+          "algorithm_refs": [
+            "18"
+          ],
+          "eligible": false,
+          "suppression_reason": "bilateral_onset_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "emg_local_clue",
+          "feedback_key": "a16.emg_cue.v1",
+          "priority": 40,
+          "algorithm_refs": [
+            "01",
+            "06",
+            "08",
+            "15"
+          ],
+          "eligible": false,
+          "suppression_reason": "emg_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        }
+      ],
+      "selected": "rom_short",
+      "selected_evidence_ids": [
+        "ev-rom-1"
+      ],
+      "cooldown": {
+        "config": {
+          "window_ms": 8000,
+          "min_rep_gap": 1
+        },
+        "active": false,
+        "hits": []
+      },
+      "evaluated_at_ms": 100000,
+      "dedupe_key": "s17|set-1|rep-1|r1|a16.rom_restore.v1",
+      "review_prompt": null,
+      "duplicate": false,
+      "snapshot_id": null,
+      "message_id": null,
+      "session_id": "s17",
+      "set_id": "set-1",
+      "rep_ordinal": 1,
+      "input_digest": "794917c45c7e97ece199"
+    }
+  },
+  "a13_visual_cases": [
+    {
+      "id": "short_400ms",
+      "note": "duration 400ms < old W 800ms gate",
+      "metrics": {
+        "duration_ms": 400,
+        "rom_deg": 119.99999999999997,
+        "min_elbow_deg": 45.00000000000003,
+        "max_elbow_deg": 165,
+        "a11_elbow_qualified": true
+      },
+      "a13": {
+        "visual_status": "available",
+        "candidate_count": 1,
+        "assess_rom_status": "achieved",
+        "assess_rom_reason": "ok",
+        "assess_rom_rom": 119.99999999999997
+      },
+      "reachable": true,
+      "first": {
+        "changed": true,
+        "counts": {
+          "completed_roundtrip": 1,
+          "event_units": 1,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "active": [
+          {
+            "id": "rep-vc-r-elb-0-400000-017eda32",
+            "revision": 1,
+            "start_ms": 0,
+            "end_ms": 400,
+            "side": "right",
+            "status": "confirmed",
+            "countable": true,
+            "count_class": "completed_roundtrip"
+          }
+        ],
+        "accepted": [
+          "vc-r-elb-0-400000-017eda32"
+        ],
+        "duplicates": [],
+        "evidence_ids": [
+          "vc-r-elb-0-400000-017eda32-ev"
+        ]
+      },
+      "replay": {
+        "changed": false,
+        "counts": {
+          "completed_roundtrip": 1,
+          "event_units": 1,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "active": [
+          {
+            "id": "rep-vc-r-elb-0-400000-017eda32",
+            "revision": 1,
+            "start_ms": 0,
+            "end_ms": 400,
+            "side": "right",
+            "status": "confirmed",
+            "countable": true,
+            "count_class": "completed_roundtrip"
+          }
+        ],
+        "accepted": [],
+        "duplicates": [
+          "vc-r-elb-0-400000-017eda32"
+        ],
+        "evidence_ids": [
+          "vc-r-elb-0-400000-017eda32-ev"
+        ]
+      }
+    },
+    {
+      "id": "low_15deg",
+      "note": "elbow ROM 15deg < old W minRom 20deg",
+      "metrics": {
+        "duration_ms": 1200,
+        "rom_deg": 15,
+        "min_elbow_deg": 150,
+        "max_elbow_deg": 165,
+        "a11_elbow_qualified": true
+      },
+      "a13": {
+        "visual_status": "available",
+        "candidate_count": 1,
+        "assess_rom_status": "below_target",
+        "assess_rom_reason": "rom_below_target",
+        "assess_rom_rom": 15
+      },
+      "reachable": true,
+      "first": {
+        "changed": true,
+        "counts": {
+          "completed_roundtrip": 1,
+          "event_units": 1,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "active": [
+          {
+            "id": "rep-vc-r-elb-0-1200000-9b9ea5e4",
+            "revision": 1,
+            "start_ms": 0,
+            "end_ms": 1200,
+            "side": "right",
+            "status": "confirmed",
+            "countable": true,
+            "count_class": "completed_roundtrip"
+          }
+        ],
+        "accepted": [
+          "vc-r-elb-0-1200000-9b9ea5e4"
+        ],
+        "duplicates": [],
+        "evidence_ids": [
+          "vc-r-elb-0-1200000-9b9ea5e4-ev"
+        ]
+      },
+      "replay": {
+        "changed": false,
+        "counts": {
+          "completed_roundtrip": 1,
+          "event_units": 1,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "active": [
+          {
+            "id": "rep-vc-r-elb-0-1200000-9b9ea5e4",
+            "revision": 1,
+            "start_ms": 0,
+            "end_ms": 1200,
+            "side": "right",
+            "status": "confirmed",
+            "countable": true,
+            "count_class": "completed_roundtrip"
+          }
+        ],
+        "accepted": [],
+        "duplicates": [
+          "vc-r-elb-0-1200000-9b9ea5e4"
+        ],
+        "evidence_ids": [
+          "vc-r-elb-0-1200000-9b9ea5e4-ev"
+        ]
+      }
+    },
+    {
+      "id": "peak_130_not_145",
+      "note": "peak 130deg < old camera 145deg start/return gate",
+      "metrics": {
+        "duration_ms": 1200,
+        "rom_deg": 70,
+        "min_elbow_deg": 60.00000000000001,
+        "max_elbow_deg": 130,
+        "a11_elbow_qualified": true
+      },
+      "a13": {
+        "visual_status": "available",
+        "candidate_count": 1,
+        "assess_rom_status": "achieved",
+        "assess_rom_reason": "ok",
+        "assess_rom_rom": 70
+      },
+      "reachable": true,
+      "first": {
+        "changed": true,
+        "counts": {
+          "completed_roundtrip": 1,
+          "event_units": 1,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "active": [
+          {
+            "id": "rep-vc-r-elb-0-1200000-9b9ea5e4",
+            "revision": 1,
+            "start_ms": 0,
+            "end_ms": 1200,
+            "side": "right",
+            "status": "confirmed",
+            "countable": true,
+            "count_class": "completed_roundtrip"
+          }
+        ],
+        "accepted": [
+          "vc-r-elb-0-1200000-9b9ea5e4"
+        ],
+        "duplicates": [],
+        "evidence_ids": [
+          "vc-r-elb-0-1200000-9b9ea5e4-ev"
+        ]
+      },
+      "replay": {
+        "changed": false,
+        "counts": {
+          "completed_roundtrip": 1,
+          "event_units": 1,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "active": [
+          {
+            "id": "rep-vc-r-elb-0-1200000-9b9ea5e4",
+            "revision": 1,
+            "start_ms": 0,
+            "end_ms": 1200,
+            "side": "right",
+            "status": "confirmed",
+            "countable": true,
+            "count_class": "completed_roundtrip"
+          }
+        ],
+        "accepted": [],
+        "duplicates": [
+          "vc-r-elb-0-1200000-9b9ea5e4"
+        ],
+        "evidence_ids": [
+          "vc-r-elb-0-1200000-9b9ea5e4-ev"
+        ]
+      }
+    }
+  ]
+}

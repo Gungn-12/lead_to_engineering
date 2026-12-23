@@ -1,0 +1,169 @@
+{
+  "module": "A11",
+  "config_version": "A11-CFG-B4-R1",
+  "algorithm_version": "A11-B4-R1",
+  "contract_version": "1.0.0",
+  "values": {
+    "baseline_low_phase": 0.2,
+    "baseline_high_phase": 0.8,
+    "early_low_phase": 0.1,
+    "early_high_phase": 0.3,
+    "late_low_phase": 0.7,
+    "late_high_phase": 0.9,
+    "smoothing_window_samples": 7,
+    "normalization_floor": 1e-09,
+    "imu_step_ms": 10.0,
+    "flex_step_ms": 20.0,
+    "axis_degenerate_rad_s": 1e-06,
+    "extended_default_low_phase": 0.05,
+    "extended_default_high_phase": 0.95,
+    "target_rhythm_margin_phase": 0.05,
+    "direction_epsilon_ratio": 0.05,
+    "direction_persistence_samples": 3,
+    "top_hold_min_ms": 250.0,
+    "flex_high_ratio": 0.8,
+    "elbow_min_prominence_deg": 5.0,
+    "elbow_hold_tolerance_deg": 5.0,
+    "boundary_error_ms": 35.0,
+    "vision_boundary_error_ms": 20.0
+  },
+  "parameter_registry": {
+    "baseline_low_phase": {
+      "value": 0.2,
+      "unit": "fraction_of_event_span",
+      "source": "R/复算举起下放分界.py and R/优先级评估/复算组合.py fixed candidate mask",
+      "validation_status": "historical_replication_fixed"
+    },
+    "baseline_high_phase": {
+      "value": 0.8,
+      "unit": "fraction_of_event_span",
+      "source": "R/复算举起下放分界.py and R/优先级评估/复算组合.py fixed candidate mask",
+      "validation_status": "historical_replication_fixed"
+    },
+    "early_low_phase": {
+      "value": 0.1,
+      "unit": "fraction_of_event_span",
+      "source": "historical axis window lower bound, inclusive",
+      "validation_status": "historical_replication_fixed"
+    },
+    "early_high_phase": {
+      "value": 0.3,
+      "unit": "fraction_of_event_span",
+      "source": "historical axis window upper bound, exclusive",
+      "validation_status": "historical_replication_fixed"
+    },
+    "late_low_phase": {
+      "value": 0.7,
+      "unit": "fraction_of_event_span",
+      "source": "historical axis window lower bound, inclusive",
+      "validation_status": "historical_replication_fixed"
+    },
+    "late_high_phase": {
+      "value": 0.9,
+      "unit": "fraction_of_event_span",
+      "source": "historical axis window upper bound, exclusive",
+      "validation_status": "historical_replication_fixed"
+    },
+    "smoothing_window_samples": {
+      "value": 7,
+      "unit": "samples",
+      "source": "historical centered moving average, 100 Hz -> 70 ms",
+      "validation_status": "historical_replication_fixed"
+    },
+    "normalization_floor": {
+      "value": 1e-09,
+      "unit": "signal_unit",
+      "source": "historical max(ptp(x),1e-9) denominator guard",
+      "validation_status": "historical_replication_fixed"
+    },
+    "imu_step_ms": {
+      "value": 10.0,
+      "unit": "ms",
+      "source": "native IMU sampling interval, 100 Hz",
+      "validation_status": "frozen_by_input_contract"
+    },
+    "flex_step_ms": {
+      "value": 20.0,
+      "unit": "ms",
+      "source": "native FLEX sampling interval, 50 Hz",
+      "validation_status": "frozen_by_input_contract"
+    },
+    "axis_degenerate_rad_s": {
+      "value": 1e-06,
+      "unit": "rad/s",
+      "source": "A11 proposed L2 norm gate; task specifies a gate but no frozen epsilon",
+      "validation_status": "example_not_frozen"
+    },
+    "extended_default_low_phase": {
+      "value": 0.05,
+      "unit": "fraction_of_event_span",
+      "source": "A11 extended route when no target rhythm is supplied",
+      "validation_status": "example_not_frozen"
+    },
+    "extended_default_high_phase": {
+      "value": 0.95,
+      "unit": "fraction_of_event_span",
+      "source": "A11 extended route when no target rhythm is supplied",
+      "validation_status": "example_not_frozen"
+    },
+    "target_rhythm_margin_phase": {
+      "value": 0.05,
+      "unit": "fraction_of_event_span",
+      "source": "A11 proposed half-width around target concentric fraction",
+      "validation_status": "example_not_frozen"
+    },
+    "direction_epsilon_ratio": {
+      "value": 0.05,
+      "unit": "ratio_of_max_abs_projection",
+      "source": "A11 proposed sustained-sign deadband",
+      "validation_status": "example_not_frozen"
+    },
+    "direction_persistence_samples": {
+      "value": 3,
+      "unit": "samples",
+      "source": "A11 proposed minimum same-sign run, 30 ms at 100 Hz",
+      "validation_status": "example_not_frozen"
+    },
+    "top_hold_min_ms": {
+      "value": 250.0,
+      "unit": "ms",
+      "source": "task book design example (>250 ms); not independently calibrated",
+      "validation_status": "design_example_not_independently_validated"
+    },
+    "flex_high_ratio": {
+      "value": 0.8,
+      "unit": "normalized_flex_range",
+      "source": "A11 proposed high-FLEX plateau threshold",
+      "validation_status": "example_not_frozen"
+    },
+    "elbow_min_prominence_deg": {
+      "value": 5.0,
+      "unit": "degree",
+      "source": "A11 proposed elbow trough prominence gate; not yet A13-validated",
+      "validation_status": "example_not_frozen"
+    },
+    "elbow_hold_tolerance_deg": {
+      "value": 5.0,
+      "unit": "degree",
+      "source": "reserved for future A13 elbow-hold shape; not used for a confirmed phase in batch 4",
+      "validation_status": "reserved_not_validated"
+    },
+    "boundary_error_ms": {
+      "value": 35.0,
+      "unit": "ms",
+      "source": "A11 conservative half 70 ms smoothing support, not a statistical CI",
+      "validation_status": "example_not_frozen"
+    },
+    "vision_boundary_error_ms": {
+      "value": 20.0,
+      "unit": "ms",
+      "source": "A11 proposed frame-sampling uncertainty budget, not a statistical CI",
+      "validation_status": "example_not_frozen"
+    }
+  },
+  "scope": {
+    "historical": "Offline single-turn reproduction only; do not treat it as a deployment-confirmed phase.",
+    "extended": "A11-proposed adaptive four-boundary route; no full four-stage labelled validation in batch 4.",
+    "rest_interval": "Separate from Phase per A01 1.0.0; never emitted as a phase_type."
+  }
+}

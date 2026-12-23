@@ -1,0 +1,168 @@
+✖ batch7_09 all 36 order pairs after fix: candidates equal and ordered baseline unchanged (0.546042ms)
+✔ batch7_09 controls: 28 ordinary pairs, decode warnings none, signal exactly matches (0.118708ms)
+✖ batch7_09 detailed all36: full box order, state, segment, warmup, candidate ends, watermark equal (84.187292ms)
+✖ batch7_09 zero delta stays flushed; all difficult delayed arrivals remain causally later (19.587583ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 1
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 474.981834
+
+✖ failing tests:
+
+test at deployment/tests/18_batch7_09_order.test.mjs:27:1
+✖ batch7_09 all 36 order pairs after fix: candidates equal and ordered baseline unchanged (0.546042ms)
+  AssertionError [ERR_ASSERTION]: all 36 equal candidates
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/18_batch7_09_order.test.mjs:28:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.start (node:internal/test_runner/test:1096:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:385:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at deployment/tests/18_batch7_09_order.test.mjs:72:1
+✖ batch7_09 detailed all36: full box order, state, segment, warmup, candidate ends, watermark equal (84.187292ms)
+  AssertionError [ERR_ASSERTION]: full boxes 10
+  + actual - expected
+  ... Skipped lines
+  
+    [
+      [
+        2,
+        'warmup',
+        1,
+  ...
+        52,
+  +     'unavailable',
+  +     2,
+  +     'unavailable'
+  -     'closed',
+  -     1,
+  -     'active'
+      ],
+      [
+        53,
+  +     'unavailable',
+  +     3,
+  +     'unavailable'
+  -     'warmup',
+  -     2,
+  -     'warmup'
+      ],
+      [
+        54,
+        'warmup',
+  +     3,
+  -     2,
+        'warmup'
+      ]
+    ]
+  
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/18_batch7_09_order.test.mjs:76:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: [
+      [ 2, 'warmup', 1, 'warmup' ],            [ 3, 'warmup', 1, 'warmup' ],
+      [ 4, 'warmup', 1, 'warmup' ],            [ 5, 'warmup', 1, 'warmup' ],
+      [ 6, 'warmup', 1, 'warmup' ],            [ 7, 'warmup', 1, 'warmup' ],
+      [ 8, 'warmup', 1, 'warmup' ],            [ 9, 'warmup', 1, 'warmup' ],
+      [ 10, 'warmup', 1, 'warmup' ],           [ 11, 'warmup', 1, 'warmup' ],
+      [ 12, 'warmup', 1, 'warmup' ],           [ 13, 'warmup', 1, 'warmup' ],
+      [ 14, 'warmup', 1, 'warmup' ],           [ 15, 'warmup', 1, 'warmup' ],
+      [ 16, 'warmup', 1, 'warmup' ],           [ 17, 'warmup', 1, 'warmup' ],
+      [ 18, 'warmup', 1, 'warmup' ],           [ 19, 'warmup', 1, 'warmup' ],
+      [ 20, 'warmup', 1, 'warmup' ],           [ 21, 'warmup', 1, 'warmup' ],
+      [ 22, 'warmup', 1, 'warmup' ],           [ 23, 'warmup', 1, 'warmup' ],
+      [ 24, 'warmup', 1, 'warmup' ],           [ 25, 'warmup', 1, 'warmup' ],
+      [ 26, 'warmup', 1, 'warmup' ],           [ 27, 'warmup', 1, 'warmup' ],
+      [ 28, 'warmup', 1, 'warmup' ],           [ 29, 'warmup', 1, 'warmup' ],
+      [ 30, 'warmup', 1, 'warmup' ],           [ 31, 'warmup', 1, 'warmup' ],
+      [ 32, 'warmup', 1, 'warmup' ],           [ 33, 'warmup', 1, 'warmup' ],
+      [ 34, 'warmup', 1, 'warmup' ],           [ 35, 'warmup', 1, 'warmup' ],
+      [ 36, 'warmup', 1, 'warmup' ],           [ 37, 'warmup', 1, 'warmup' ],
+      [ 38, 'warmup', 1, 'warmup' ],           [ 39, 'warmup', 1, 'warmup' ],
+      [ 40, 'warmup', 1, 'warmup' ],           [ 41, 'warmup', 1, 'warmup' ],
+      [ 42, 'warmup', 1, 'warmup' ],           [ 43, 'warmup', 1, 'warmup' ],
+      [ 44, 'warmup', 1, 'warmup' ],           [ 45, 'warmup', 1, 'warmup' ],
+      [ 46, 'warmup', 1, 'warmup' ],           [ 47, 'warmup', 1, 'warmup' ],
+      [ 48, 'warmup', 1, 'warmup' ],           [ 49, 'warmup', 1, 'warmup' ],
+      [ 50, 'warmup', 1, 'warmup' ],           [ 51, 'warmup', 1, 'warmup' ],
+      [ 52, 'unavailable', 2, 'unavailable' ], [ 53, 'unavailable', 3, 'unavailable' ],
+      [ 54, 'warmup', 3, 'warmup' ]
+    ],
+    expected: [
+      [ 2, 'warmup', 1, 'warmup' ],  [ 3, 'warmup', 1, 'warmup' ],
+      [ 4, 'warmup', 1, 'warmup' ],  [ 5, 'warmup', 1, 'warmup' ],
+      [ 6, 'warmup', 1, 'warmup' ],  [ 7, 'warmup', 1, 'warmup' ],
+      [ 8, 'warmup', 1, 'warmup' ],  [ 9, 'warmup', 1, 'warmup' ],
+      [ 10, 'warmup', 1, 'warmup' ], [ 11, 'warmup', 1, 'warmup' ],
+      [ 12, 'warmup', 1, 'warmup' ], [ 13, 'warmup', 1, 'warmup' ],
+      [ 14, 'warmup', 1, 'warmup' ], [ 15, 'warmup', 1, 'warmup' ],
+      [ 16, 'warmup', 1, 'warmup' ], [ 17, 'warmup', 1, 'warmup' ],
+      [ 18, 'warmup', 1, 'warmup' ], [ 19, 'warmup', 1, 'warmup' ],
+      [ 20, 'warmup', 1, 'warmup' ], [ 21, 'warmup', 1, 'warmup' ],
+      [ 22, 'warmup', 1, 'warmup' ], [ 23, 'warmup', 1, 'warmup' ],
+      [ 24, 'warmup', 1, 'warmup' ], [ 25, 'warmup', 1, 'warmup' ],
+      [ 26, 'warmup', 1, 'warmup' ], [ 27, 'warmup', 1, 'warmup' ],
+      [ 28, 'warmup', 1, 'warmup' ], [ 29, 'warmup', 1, 'warmup' ],
+      [ 30, 'warmup', 1, 'warmup' ], [ 31, 'warmup', 1, 'warmup' ],
+      [ 32, 'warmup', 1, 'warmup' ], [ 33, 'warmup', 1, 'warmup' ],
+      [ 34, 'warmup', 1, 'warmup' ], [ 35, 'warmup', 1, 'warmup' ],
+      [ 36, 'warmup', 1, 'warmup' ], [ 37, 'warmup', 1, 'warmup' ],
+      [ 38, 'warmup', 1, 'warmup' ], [ 39, 'warmup', 1, 'warmup' ],
+      [ 40, 'warmup', 1, 'warmup' ], [ 41, 'warmup', 1, 'warmup' ],
+      [ 42, 'warmup', 1, 'warmup' ], [ 43, 'warmup', 1, 'warmup' ],
+      [ 44, 'warmup', 1, 'warmup' ], [ 45, 'warmup', 1, 'warmup' ],
+      [ 46, 'warmup', 1, 'warmup' ], [ 47, 'warmup', 1, 'warmup' ],
+      [ 48, 'warmup', 1, 'warmup' ], [ 49, 'warmup', 1, 'warmup' ],
+      [ 50, 'warmup', 1, 'warmup' ], [ 51, 'warmup', 1, 'warmup' ],
+      [ 52, 'closed', 1, 'active' ], [ 53, 'warmup', 2, 'warmup' ],
+      [ 54, 'warmup', 2, 'warmup' ]
+    ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at deployment/tests/18_batch7_09_order.test.mjs:86:1
+✖ batch7_09 zero delta stays flushed; all difficult delayed arrivals remain causally later (19.587583ms)
+  AssertionError [ERR_ASSERTION]: zero delta event 52 100 false
+  + actual - expected
+  
+    [
+      [
+  +     5200,
+  -     5100,
+        5600,
+        'flushed'
+      ]
+    ]
+  
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/18_batch7_09_order.test.mjs:90:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: [ [ 5200, 5600, 'flushed' ] ],
+    expected: [ [ 5100, 5600, 'flushed' ] ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }

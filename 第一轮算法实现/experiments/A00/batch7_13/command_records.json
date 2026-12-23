@@ -1,0 +1,107 @@
+{
+  "commands": [
+    {
+      "command": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "reports/codex_review/batch7_09/verify.py"
+      ],
+      "cwd": "E",
+      "exit": 0,
+      "name": "current_verify09",
+      "stderr": "experiments/A00/batch7_13/current_verify09.err",
+      "stdout": "experiments/A00/batch7_13/current_verify09.json",
+      "timestamp_file": "experiments/A00/batch7_13/current_verify09.timestamp",
+      "verifier_sha256": "12defd580dc9cd874a384518cfca18e3255f113d00fb8310de8a089e3ca5ec63"
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "reports/codex_review/batch7_10/verify.py"
+      ],
+      "cwd": "E",
+      "exit": 0,
+      "name": "current_verify10",
+      "stderr": "experiments/A00/batch7_13/current_verify10.err",
+      "stdout": "experiments/A00/batch7_13/current_verify10.json",
+      "timestamp_file": "experiments/A00/batch7_13/current_verify10.timestamp",
+      "verifier_sha256": "650c68924e27f26d86cd1d92668768fbea3cca092637d2b88136dfc4584d0b72"
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "reports/codex_review/batch7_11/verify.py"
+      ],
+      "cwd": "E",
+      "exit": 0,
+      "name": "current_verify11",
+      "stderr": "experiments/A00/batch7_13/current_verify11.err",
+      "stdout": "experiments/A00/batch7_13/current_verify11.json",
+      "timestamp_file": "experiments/A00/batch7_13/current_verify11.timestamp",
+      "verifier_sha256": "cf5cd1405fe054449f757fa672d97d04a44dee662da358f9dd911dd1a63676fc"
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "reports/codex_review/batch7_12/verify.py"
+      ],
+      "cwd": "E",
+      "exit": 0,
+      "name": "current_verify12",
+      "stderr": "experiments/A00/batch7_13/current_verify12.err",
+      "stdout": "experiments/A00/batch7_13/current_verify12.json",
+      "timestamp_file": "experiments/A00/batch7_13/current_verify12.timestamp",
+      "verifier_sha256": "482f58710313cbe57fb6808157f6656353bda74db305985800e7bc9731aa9600"
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "reports/codex_review/batch7_13/verify.py"
+      ],
+      "cwd": "E",
+      "exit": 0,
+      "name": "current_verify13",
+      "stderr": "experiments/A00/batch7_13/current_verify13.err",
+      "stdout": "experiments/A00/batch7_13/current_verify13.json",
+      "timestamp_file": "experiments/A00/batch7_13/current_verify13.timestamp",
+      "verifier_sha256": "672391d21097405a222d1301710856d0055f7cfec9361846c7e2ba262c42f09a"
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "experiments/A00/batch7_13/sample_sources.py",
+        "start"
+      ],
+      "cwd": "E",
+      "exit": 0,
+      "name": "sample_sources_start",
+      "stderr": null,
+      "stdout": "experiments/A00/batch7_13/start_sampling.stdout"
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "experiments/A00/batch7_13/sample_sources.py",
+        "end"
+      ],
+      "cwd": "E",
+      "exit": 0,
+      "name": "sample_sources_end",
+      "stderr": null,
+      "stdout": "experiments/A00/batch7_13/end_sampling.stdout"
+    }
+  ],
+  "cwd": "E",
+  "env": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "TMPDIR": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A00/batch7_13/tmp"
+  },
+  "schema_version": "a00.batch7_13.command_records.v1",
+  "timestamp_note": "five verify timestamps were written immediately before each run in current_verifyNN.timestamp; start/end sampled_at are inside start.json/end.json from datetime.now().astimezone()."
+}

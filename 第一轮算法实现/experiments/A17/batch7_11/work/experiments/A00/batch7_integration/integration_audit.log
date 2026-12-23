@@ -1,0 +1,31 @@
+{
+  "all_ok": false,
+  "scope_checks_ok": true,
+  "full_suite_ok": false,
+  "checks": {
+    "batch7_prepare_revalidated": true,
+    "all_18_algorithm_entries_present": true,
+    "a17_python_tests_pass": true,
+    "node_tests_65_pass": true,
+    "parity_7a_86": true,
+    "parity_7b_29": true,
+    "parity_7c_23": true,
+    "mode_7c_30_pass": true,
+    "shadow_7b_zero_writes": true,
+    "production_takeover_closed": true,
+    "w_core_files_unchanged": true,
+    "a17_current_manifest_137_ok": true,
+    "a19_not_included": true,
+    "bundle_index_8_real_2_fixture": true,
+    "baseline_digest_written": true,
+    "no_scale_chain_audit_recorded": true,
+    "python_excluding_stale_1294": true,
+    "test_partition": true
+  },
+  "tests": {
+    "python_all": 1295,
+    "fail": 1,
+    "node": 65
+  },
+  "status": "BLOCKED_BY_A11_STALE_PIN_AND_7C_ACCEPTANCE_NOT_RUN"
+}

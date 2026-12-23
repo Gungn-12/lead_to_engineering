@@ -1,0 +1,273 @@
+{
+  "role": "A15",
+  "batch": "batch7_13",
+  "generated_at": "2026-12-23T09:23:20+08:00",
+  "purpose": "artifact integrity only; not a substitute for the probe's scientific checks or A18 acceptance",
+  "passed": 21,
+  "failed": 1,
+  "all_integrity_checks_passed": false,
+  "checks": [
+    {
+      "name": "required_fields_in_every_step",
+      "passed": true,
+      "detail": {
+        "missing_count": 0,
+        "first": []
+      }
+    },
+    {
+      "name": "required_cases_present",
+      "passed": true,
+      "detail": [
+        "legacy_append",
+        "leaf_then_snapshot",
+        "duplicate",
+        "stale",
+        "watermark_before_after",
+        "watermark_replan_churn",
+        "legacy_append_then_leaf_sync"
+      ]
+    },
+    {
+      "name": "case_names_unique",
+      "passed": true,
+      "detail": [
+        "legacy_append",
+        "leaf_then_snapshot",
+        "duplicate",
+        "stale",
+        "watermark_before_after",
+        "watermark_replan_churn",
+        "legacy_append_then_leaf_sync"
+      ]
+    },
+    {
+      "name": "observed_null_fields_have_reasons",
+      "passed": true,
+      "detail": {
+        "null_count": 401,
+        "unexplained": []
+      }
+    },
+    {
+      "name": "summary_counts_match_checks",
+      "passed": true,
+      "detail": {
+        "summary": 42,
+        "actual": 42
+      }
+    },
+    {
+      "name": "summary_passed_failed_sum_to_total",
+      "passed": true,
+      "detail": {
+        "passed": 38,
+        "failed": 4
+      }
+    },
+    {
+      "name": "checks_have_expected_actual_first_difference",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "failures_are_only_the_reported_F01_notes_checks",
+      "passed": true,
+      "detail": [
+        "B7-13-F01-DUPLICATE-NOTE-CLEAN",
+        "B7-13-F01-DUPLICATE-EVENT-NOTE-CLEAN",
+        "B7-13-F01-SAME-WATERMARK-NOTE-CLEAN",
+        "B7-13-F01-STALE-REVISION-NOTE-CLEAN"
+      ]
+    },
+    {
+      "name": "blocked_count_consistent",
+      "passed": true,
+      "detail": [
+        {
+          "id": "A15-B6-GAP-02",
+          "status": "blocked",
+          "scope": "A00/A04/A09/A15 context enrichment not production-wired",
+          "evidence": "All A15 events here are synthetic enriched copies. A09 RepetitionEvent.to_dict() has no body_site/calibration_id/calibration_version/reference_id/clock_group_id; no production binding adapter is exercised."
+        }
+      ]
+    },
+    {
+      "name": "uncovered_count_consistent",
+      "passed": true,
+      "detail": [
+        "real sensor/device/video/trajectory input",
+        "A00 runtime registration and live T1-T4 scheduling",
+        "A00/A04 binding+calibration+clock adapter for GAP-02",
+        "T4 replan inside an external durable DB/filesystem (all A09/A15 ledgers are in-memory)",
+        "independent acceptance by A18, D2, freeze, production takeover, A19; explicitly not run"
+      ]
+    },
+    {
+      "name": "leaf_then_snapshot_new_group_members_and_revisions",
+      "passed": true,
+      "detail": {
+        "changed": true,
+        "counts": {
+          "completed_roundtrip": 3,
+          "event_units": 2,
+          "bilateral_groups": 1
+        },
+        "members": [
+          "rep-L1",
+          "rep-R2"
+        ],
+        "member_revisions": {
+          "rep-L1": 2,
+          "rep-R2": 1
+        },
+        "pairing_version": "A15-B6-R1:8ef0558f55f2bbe43851e9cb",
+        "old_group_retired": true
+      }
+    },
+    {
+      "name": "leaf_then_snapshot_old_group_retired",
+      "passed": true,
+      "detail": [
+        "bil-bg-a15-72d584b471db8a008d1ffb15"
+      ]
+    },
+    {
+      "name": "leaf_then_snapshot_r1_not_active_group",
+      "passed": true,
+      "detail": [
+        {
+          "id": "bil-bg-a15-6f9e99a2c5161e175cac5cbd",
+          "revision": 1,
+          "group_event_id": "bg-a15-6f9e99a2c5161e175cac5cbd",
+          "member_ids": [
+            "rep-L1",
+            "rep-R2"
+          ],
+          "member_roles": {
+            "rep-L1": "left",
+            "rep-R2": "right"
+          },
+          "member_revisions_from_evidence": {
+            "rep-L1": 2,
+            "rep-R2": 1
+          },
+          "pairing_version": "A15-B6-R1:8ef0558f55f2bbe43851e9cb",
+          "status": "confirmed",
+          "counts_as_single_event": true,
+          "evidence_ids": [
+            "ev-a15-bil-6f9e99a2c5161e175cac5cbd"
+          ],
+          "source_ids": [
+            "rep-L1",
+            "rep-R2"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "stale_does_not_resurrect_old_relation",
+      "passed": true,
+      "detail": [
+        {
+          "id": "bil-bg-a15-6f9e99a2c5161e175cac5cbd",
+          "revision": 1,
+          "group_event_id": "bg-a15-6f9e99a2c5161e175cac5cbd",
+          "member_ids": [
+            "rep-L1",
+            "rep-R2"
+          ],
+          "member_roles": {
+            "rep-L1": "left",
+            "rep-R2": "right"
+          },
+          "member_revisions_from_evidence": {
+            "rep-L1": 2,
+            "rep-R2": 1
+          },
+          "pairing_version": "A15-B6-R1:8ef0558f55f2bbe43851e9cb",
+          "status": "confirmed",
+          "counts_as_single_event": true,
+          "evidence_ids": [
+            "ev-a15-bil-6f9e99a2c5161e175cac5cbd"
+          ],
+          "source_ids": [
+            "rep-L1",
+            "rep-R2"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pytest_a15_required_all_pass",
+      "passed": true,
+      "detail": {
+        "tests": 19,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "pytest_a15_required_count_matches",
+      "passed": true,
+      "detail": {
+        "expected": 19,
+        "actual": 19
+      }
+    },
+    {
+      "name": "pytest_a09_pairing_revision_all_pass",
+      "passed": true,
+      "detail": {
+        "tests": 40,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "pytest_a09_pairing_revision_count_matches",
+      "passed": false,
+      "detail": {
+        "expected": 134,
+        "actual": 40
+      }
+    },
+    {
+      "name": "readonly_inputs_unchanged_before_after",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "probe_had_expected_four_failed_checks_exit",
+      "passed": true,
+      "detail": {
+        "pytest_a15_required_three_files": 0,
+        "pytest_a09_pairing_revision_targeted": 0,
+        "a15_batch7_13_probe": 2
+      }
+    },
+    {
+      "name": "required_pytest_commands_exit_zero",
+      "passed": true,
+      "detail": {
+        "pytest_a15_required_three_files": 0,
+        "pytest_a09_pairing_revision_targeted": 0
+      }
+    },
+    {
+      "name": "result_counts_match_trace",
+      "passed": true,
+      "detail": {
+        "passed": 38,
+        "failed": 4,
+        "blocked": 1,
+        "uncovered": 5
+      }
+    }
+  ],
+  "failed_names": [
+    "pytest_a09_pairing_revision_count_matches"
+  ]
+}

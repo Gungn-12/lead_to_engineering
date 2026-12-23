@@ -1,0 +1,154 @@
+FFF.FF                                                                   [100%]
+=================================== FAILURES ===================================
+_ test_superseded_parent_replay_is_rejected_for_same_or_earlier_start[4500.0] __
+
+original_start = 4500.0
+
+    @pytest.mark.parametrize("original_start", [4500.0, 4200.0])
+    def test_superseded_parent_replay_is_rejected_for_same_or_earlier_start(original_start):
+        rep, candidates, old_parent, child = _split_case(original_start)
+        ledger = PhaseLedger()
+        first = ledger.observe(
+            rep, candidates, next_rep=old_parent, message_id="old-1", observed_at_ms=8000.0
+        )
+        assert first.changed and first.accepted and first.revision == 1
+        assert first.active[0].next_rep_ref["rep_id"] == "rep-x"
+        first_rest = _rest_record(first.active[0].to_a01_records(rep))
+        assert first_rest["end_ms"] == original_start and first_rest["before_rep_id"] == "rep-x"
+        split = ledger.observe(
+            rep, candidates, next_rep=child, message_id="split", observed_at_ms=8100.0
+        )
+        assert split.changed and split.accepted and split.revision == 2
+        assert split.resolution.supersedes_revision == 1
+        assert split.active[0].next_rep_ref["rep_id"] == "rep-x-s1"
+        baseline = ledger.snapshot()
+        history = [item.revision for item in ledger.revision_history(rep["id"])]
+    
+        replay = ledger.observe(
+            rep, candidates, next_rep=old_parent, message_id="old-replay", observed_at_ms=8200.0
+        )
+        assert replay.changed is False and replay.accepted is False
+>       assert replay.reason == "next_rep_superseded"
+E       AssertionError: assert 'next_association_conflict' == 'next_rep_superseded'
+E         
+E         - next_rep_superseded
+E         + next_association_conflict
+
+tests/unit/A11/test_a11_batch7_10_replay.py:63: AssertionError
+_ test_superseded_parent_replay_is_rejected_for_same_or_earlier_start[4200.0] __
+
+original_start = 4200.0
+
+    @pytest.mark.parametrize("original_start", [4500.0, 4200.0])
+    def test_superseded_parent_replay_is_rejected_for_same_or_earlier_start(original_start):
+        rep, candidates, old_parent, child = _split_case(original_start)
+        ledger = PhaseLedger()
+        first = ledger.observe(
+            rep, candidates, next_rep=old_parent, message_id="old-1", observed_at_ms=8000.0
+        )
+        assert first.changed and first.accepted and first.revision == 1
+        assert first.active[0].next_rep_ref["rep_id"] == "rep-x"
+        first_rest = _rest_record(first.active[0].to_a01_records(rep))
+        assert first_rest["end_ms"] == original_start and first_rest["before_rep_id"] == "rep-x"
+        split = ledger.observe(
+            rep, candidates, next_rep=child, message_id="split", observed_at_ms=8100.0
+        )
+        assert split.changed and split.accepted and split.revision == 2
+        assert split.resolution.supersedes_revision == 1
+        assert split.active[0].next_rep_ref["rep_id"] == "rep-x-s1"
+        baseline = ledger.snapshot()
+        history = [item.revision for item in ledger.revision_history(rep["id"])]
+    
+        replay = ledger.observe(
+            rep, candidates, next_rep=old_parent, message_id="old-replay", observed_at_ms=8200.0
+        )
+>       assert replay.changed is False and replay.accepted is False
+E       AssertionError: assert (True is False)
+E        +  where True = PhaseLedgerResult(operation='observe', changed=True, accepted=True, reason=None, session_switched=False, epoch=0, sess...inal': 1, 'event_time_ms': 7500.0, 'end_ms': 7500.0, 'start_uncertainty_ms': 0.0, 'supersedes': [], 'reason': None}),)).changed
+
+tests/unit/A11/test_a11_batch7_10_replay.py:62: AssertionError
+______ test_superseded_parent_stays_blocked_after_later_update_and_reset _______
+
+    def test_superseded_parent_stays_blocked_after_later_update_and_reset():
+        rep, candidates, old_parent, child = _split_case(4200.0)
+        ledger = PhaseLedger()
+        ledger.observe(
+            rep, candidates, next_rep=old_parent, message_id="old-1", observed_at_ms=8000.0
+        )
+        split = ledger.observe(
+            rep, candidates, next_rep=child, message_id="split", observed_at_ms=8100.0
+        )
+        assert split.accepted and split.revision == 2
+        later = ledger.observe(
+            rep,
+            candidates,
+            predicted_class="curl",
+            vision=elbow_trajectory(turn_ms=800.0, end_ms=3000.0),
+            next_rep=child,
+            message_id="later-current",
+            observed_at_ms=8200.0,
+        )
+        assert later.changed and later.accepted and later.revision == 3
+        baseline = ledger.snapshot()
+        old_after_change = ledger.observe(
+            rep, candidates, next_rep=old_parent, message_id="old-after-change", observed_at_ms=8300.0
+        )
+>       assert old_after_change.accepted is False
+E       AssertionError: assert True is False
+E        +  where True = PhaseLedgerResult(operation='observe', changed=True, accepted=True, reason=None, session_switched=False, epoch=0, sess...inal': 1, 'event_time_ms': 7500.0, 'end_ms': 7500.0, 'start_uncertainty_ms': 0.0, 'supersedes': [], 'reason': None}),)).accepted
+
+tests/unit/A11/test_a11_batch7_10_replay.py:111: AssertionError
+_ test_replaying_old_session_message_does_not_switch_or_mutate_current_session _
+
+    def test_replaying_old_session_message_does_not_switch_or_mutate_current_session():
+        ledger, a, b = _two_sessions()
+        baseline = ledger.snapshot()
+        index_before = dict(ledger._message_index)
+        replay = ledger.observe(a[0], a[1], next_rep=a[2], message_id="m1", observed_at_ms=8000.0)
+        assert replay.changed is False and replay.accepted is False
+>       assert replay.reason == "duplicate_message"
+E       AssertionError: assert 'session_switch' == 'duplicate_message'
+E         
+E         - duplicate_message
+E         + session_switch
+
+tests/unit/A11/test_a11_batch7_10_replay.py:223: AssertionError
+_ test_old_session_conflicts_and_same_content_replays_are_state_neutral_and_valid_switch_survives _
+
+    def test_old_session_conflicts_and_same_content_replays_are_state_neutral_and_valid_switch_survives():
+        ledger, a, b = _two_sessions()
+        baseline = ledger.snapshot()
+        index_before = dict(ledger._message_index)
+    
+        conflict = ledger.observe(
+            a[0],
+            a[1],
+            predicted_class="curl",
+            next_rep=a[2],
+            message_id="m1",
+            observed_at_ms=8100.0,
+        )
+        assert conflict.changed is False and conflict.accepted is False
+        assert conflict.reason == "duplicate_message_conflict"
+>       assert ledger.snapshot() == baseline
+E       AssertionError: assert {'active': []...1-B7-R1', ...} == {'active': [{...1-B7-R1', ...}
+E         
+E         Omitting 5 identical items, use -vv to show
+E         Differing items:
+E         {'reset_log': [{'epoch': 1, 'reason': 'session_switch', 'session_id': 'B'}, {'epoch': 2, 'reason': 'session_switch', 'session_id': 'A'}]} != {'reset_log': [{'epoch': 1, 'reason': 'session_switch', 'session_id': 'B'}]}
+E         {'active': []} != {'active': [{'available_at_ms': 7600.0, 'boundaries': [{'confidence': 1.0, 'error_ms': 35.0, 'method': 'a04_top_hold',...ethod': 'a09_next_rep_start', 'name': 'next_onset', ...}], 'confidence': 1.0, 'config_version': 'A11-CFG-B5-R1', ...}]}
+E         {'epoch': 2} != {'epoch': 1}
+E         {'watermark_ms': None} != {'watermark_ms': 8000.0}...
+E         
+E         ...Full output truncated (2 lines hidden), use '-vv' to show
+
+tests/unit/A11/test_a11_batch7_10_replay.py:251: AssertionError
+=========================== short test summary info ============================
+FAILED tests/unit/A11/test_a11_batch7_10_replay.py::test_superseded_parent_replay_is_rejected_for_same_or_earlier_start[4500.0]
+FAILED tests/unit/A11/test_a11_batch7_10_replay.py::test_superseded_parent_replay_is_rejected_for_same_or_earlier_start[4200.0]
+FAILED tests/unit/A11/test_a11_batch7_10_replay.py::test_superseded_parent_stays_blocked_after_later_update_and_reset
+FAILED tests/unit/A11/test_a11_batch7_10_replay.py::test_replaying_old_session_message_does_not_switch_or_mutate_current_session
+FAILED tests/unit/A11/test_a11_batch7_10_replay.py::test_old_session_conflicts_and_same_content_replays_are_state_neutral_and_valid_switch_survives
+5 failed, 1 passed in 0.14s
+
+[exit code: 1]

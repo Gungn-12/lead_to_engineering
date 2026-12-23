@@ -1,0 +1,223 @@
+{
+  "new": [
+    "configs/A17/repair6.config.json",
+    "configs/runtime/no_scale_offline.v1.json",
+    "deployment/tests/15_batch7_06_clock.test.mjs",
+    "smartmuscle/pipeline/offline_assembly.py",
+    "tests/pipeline/test_offline_assembly.py",
+    "tests/unit/A11/a11_batch7_06_helpers.py",
+    "tests/unit/A11/test_a11_batch7_06_upstream.py",
+    "tests/unit/A16/test_a16_batch7_06_review_repair.py",
+    "tests/unit/A17/test_a17_batch7_06.py"
+  ],
+  "deleted": [],
+  "changed": [
+    "configs/A09/README.md",
+    "configs/A16/README.md",
+    "configs/A16/coaching.v1.json",
+    "configs/runtime/README.md",
+    "deployment/README.md",
+    "deployment/src/detector_stream.mjs",
+    "reports/handoff/A00_交接报告.md",
+    "reports/handoff/A09_交接报告.md",
+    "reports/handoff/A11_交接报告.md",
+    "reports/handoff/A16_交接报告.md",
+    "reports/handoff/A17_交接报告.md",
+    "smartmuscle/coaching/config.py",
+    "smartmuscle/coaching/review.py",
+    "smartmuscle/phase/config.py",
+    "smartmuscle/phase/resolver.py",
+    "smartmuscle/phase/signals.py",
+    "smartmuscle/phase/state.py",
+    "smartmuscle/phase/types.py",
+    "smartmuscle/pipeline/__init__.py",
+    "smartmuscle/repetitions/config.py",
+    "smartmuscle/repetitions/ledger.py",
+    "tests/unit/A09/test_pairing_revision.py",
+    "tests/unit/A09/test_samples.py",
+    "tests/unit/A11/test_a11_state_contract.py",
+    "tests/unit/A16/test_a16_config_conditions.py",
+    "tests/unit/A17/test_a17_7a.py"
+  ],
+  "failed_same": true,
+  "failed": [
+    "FAILED tests/pipeline/test_batch7_prepare.py::test_python_expected_nodes_reproduce_on_this_machine",
+    "FAILED tests/unit/A18/test_batch6_acceptance.py::test_batch6_known_defects_and_minimal_examples",
+    "FAILED tests/unit/A18/test_batch6_acceptance.py::test_batch6_summary_10_pass_no_checklist_fail",
+    "FAILED tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_summary_scope_and_no_false_end_to_end",
+    "FAILED tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_tampered_expected_detected",
+    "FAILED tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_versions_thresholds_and_config",
+    "FAILED tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_baseline_digest_verified",
+    "FAILED tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_round_summaries"
+  ],
+  "shadow_same": true,
+  "mirror_verify": true,
+  "tests": {
+    "tests.integration.test_a18_acceptance_entry": 5,
+    "tests.performance.test_a18_baseline_scan_budget": 1,
+    "tests.pipeline.test_a09_notice_adapter": 3,
+    "tests.pipeline.test_batch7_prepare": 4,
+    "tests.pipeline.test_bootstrap": 12,
+    "tests.pipeline.test_candidate_assembly": 12,
+    "tests.pipeline.test_contract_integration": 10,
+    "tests.pipeline.test_diagnostics": 7,
+    "tests.pipeline.test_dispatch": 11,
+    "tests.pipeline.test_identity_and_order": 1,
+    "tests.pipeline.test_offline_assembly": 6,
+    "tests.pipeline.test_reference_snapshot": 2,
+    "tests.pipeline.test_revision_replay": 2,
+    "tests.regression.test_a18_acceptance_regression": 4,
+    "tests.unit.A01": 46,
+    "tests.unit.A02": 60,
+    "tests.unit.A03": 58,
+    "tests.unit.A04": 74,
+    "tests.unit.A05": 29,
+    "tests.unit.A06": 73,
+    "tests.unit.A07": 73,
+    "tests.unit.A08": 51,
+    "tests.unit.A09": 134,
+    "tests.unit.A10": 71,
+    "tests.unit.A11": 75,
+    "tests.unit.A12": 86,
+    "tests.unit.A13": 63,
+    "tests.unit.A14": 94,
+    "tests.unit.A15": 50,
+    "tests.unit.A16": 190,
+    "tests.unit.A17": 41,
+    "tests.unit.A18": 137
+  },
+  "A11": {
+    "A09": {
+      "n": 9,
+      "start_equal": true,
+      "mismatched": [],
+      "extra_py": []
+    },
+    "A10": {
+      "n": 7,
+      "start_equal": true,
+      "mismatched": [],
+      "extra_py": []
+    },
+    "A11": {
+      "n": 9,
+      "start_equal": null,
+      "mismatched": [],
+      "extra_py": []
+    },
+    "A13": {
+      "n": 9,
+      "start_equal": true,
+      "mismatched": [],
+      "extra_py": []
+    }
+  },
+  "A00": {
+    "hundred_sessions_summary.json": {
+      "bytes_equal": false,
+      "json_equal": false,
+      "aggregate_equal": true,
+      "apart_from_classification_digest": true,
+      "n_changed": 38,
+      "changed_ids": [
+        "sess-3c65dc096f480ffd",
+        "sess-a49912294e9baa86",
+        "sess-40a1cb77a53959fa",
+        "sess-8346472fef88e9d3",
+        "sess-690216d9f90abecd",
+        "sess-19252a38fee825d7",
+        "sess-e9e620f28e339b29",
+        "sess-37074fc8c3c0a4d4",
+        "sess-decbd0609fb432d4",
+        "sess-4b0e4e6c23c51125",
+        "sess-dbeb88e432ca1293",
+        "sess-06a18a9873d0f573",
+        "sess-05d12dc97cd62cdb",
+        "sess-34b1ff799159c3a7",
+        "sess-f8b9132eb0923f84",
+        "sess-85eff0dd613c9373",
+        "sess-72b3642efc312e15",
+        "sess-c84c9feb6e3a4781",
+        "sess-9be52a44d42a86ff",
+        "sess-9f501f64a99738b0",
+        "sess-a12160dab2878707",
+        "sess-0a23970644aa5295",
+        "sess-fd844404e4464793",
+        "sess-1927817dbcf557ac",
+        "sess-3ead8da50ae788a3",
+        "sess-4940087633b907aa",
+        "sess-96d1df0a90ccb29f",
+        "sess-f576a7e912ef247a",
+        "sess-1df49d31975b5d85",
+        "sess-ba75c7d6471a7ee5",
+        "sess-15902c6974fcaa05",
+        "sess-cb64494a538564c8",
+        "sess-4848355e5c2988de",
+        "sess-623a6d729fe16f56",
+        "sess-b40ac6e5f8364eee",
+        "sess-9a1fea6b96f1c032",
+        "sess-a922f47e040150e9",
+        "sess-d99e7b7c9c8e3626"
+      ]
+    },
+    "run_summary.json": {
+      "bytes_equal": true,
+      "json_equal": true
+    },
+    "hundred_sessions_prompts.json": {
+      "bytes_equal": true,
+      "json_equal": true
+    },
+    "chunks_session_result.json": {
+      "bytes_equal": false,
+      "json_equal": false,
+      "normalized_project_root_equal": true
+    },
+    "hundred_sessions_events_snapshot.json": {
+      "bytes_equal": true,
+      "json_equal": true
+    },
+    "single_session_result.json": {
+      "bytes_equal": false,
+      "json_equal": false,
+      "normalized_project_root_equal": true
+    }
+  },
+  "chunks": {
+    "classification": true,
+    "digest_same": false,
+    "candidate_times_both_exported": false,
+    "events": {
+      "same": false,
+      "apart_from_id": true,
+      "diff_ids": 29
+    },
+    "phase": {
+      "same": false,
+      "apart_from_id": true,
+      "diff_ids": 29
+    },
+    "offline_phase_links": true,
+    "chunks_phase_links": true
+  },
+  "confidence_sample": [
+    {
+      "index": 24,
+      "distinct_hashes": 4,
+      "apart_from_confidence": true,
+      "max_spread": 1.1102230246251565e-16
+    },
+    {
+      "index": 27,
+      "distinct_hashes": 2,
+      "apart_from_confidence": true,
+      "max_spread": 1.1102230246251565e-16
+    },
+    {
+      "index": 30,
+      "distinct_hashes": 4,
+      "apart_from_confidence": true,
+      "max_spread": 2.220446049250313e-16
+    }
+  ]
+}

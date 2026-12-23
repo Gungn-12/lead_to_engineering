@@ -1,0 +1,52 @@
+{
+ "schema_version": "a17.batch7_07.repair7.config.v1",
+ "role": "A17",
+ "delivery_version": "A17-B7C-REPAIR7-R1",
+ "date": "2026-12-22",
+ "scope": "batch7_07 Standards 1 only: first-packet one channel loss + clock jump + reorder; D2 deferred",
+ "review": "reports/codex_review/batch7_07/五角色并行验收.md",
+ "changed": [
+  "deployment/src/detector_stream.mjs"
+ ],
+ "fix": {
+  "Standards1": "chunkSourceOrderMs uses decoded source seq_start*1000/fs_hz, not sample_index_start (first-seen zero mismatch), not session-time overlap/:cN. Source-order cohorts consumed old segment then reset/warmup. Missing seq -> source_order_unresolvable."
+ },
+ "checks": {
+  "new_regressions": "3/3",
+  "node_tests": "112/112",
+  "pytest": "44 passed",
+  "start_equal": "45/45",
+  "clock_equal": "30/30",
+  "verify07_A17": true,
+  "verify06_failed": [],
+  "verify04_failed": [],
+  "verify03_failed": [],
+  "replay100": "100/100",
+  "rollback_mode": "30/30",
+  "round3": "18/18",
+  "round2": "33/33",
+  "7a": "86/86",
+  "7b": "29/29",
+  "7c": "23/23",
+  "export": "16/16",
+  "verify07_failed_first_capture": [
+   "A11.retracted",
+   "A11.visible",
+   "A00.gap",
+   "A00.grid",
+   "A00.session",
+   "A00.mag",
+   "A00.config"
+  ],
+  "verify07_failed_final": []
+ },
+ "evidence": "experiments/A17/batch7_07",
+ "qualified_takeover_paths": [],
+ "production_takeover_enabled": false,
+ "deferred": [
+  "D2 chain integration",
+  "A17-01 full chain",
+  "A18/A19",
+  "real device/video/audio"
+ ]
+}

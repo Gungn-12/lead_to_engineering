@@ -1,0 +1,93 @@
+{
+  "algorithm_version": "A06-B5-R1",
+  "config_version": "A06-CFG-B5-R1",
+  "contract_version": "1.0.0",
+  "step1_update_imu_default_backend": {
+    "gravity_reference": {
+      "high_dynamic": false,
+      "magnitude_m_s2": 9.80665,
+      "quality": 1.0,
+      "reason": null,
+      "up_sensor": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "valid": true,
+      "warmup": false
+    },
+    "quality": 0.0,
+    "quaternion_wxyz": null,
+    "reason": "vqf_backend_unavailable",
+    "status": "unavailable"
+  },
+  "step2_gravity_reference_features": {
+    "axis_reason": "requires_quaternion_orientation",
+    "gravity_change_deg": 0.0,
+    "mode": "gravity_reference",
+    "motion_level": "low",
+    "peak_tilt_deg": 0.0,
+    "reasons": [
+      "mount_reference_unavailable",
+      "low_motion_amplitude",
+      "quaternion_unavailable"
+    ],
+    "rotation_axis_world": null,
+    "start_up_sensor": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "status": "available"
+  },
+  "step3_known_90deg_quaternion_features": {
+    "axis_gravity_angle_deg": 90.0,
+    "end_tilt_deg": 89.99999999999999,
+    "long_axis_world_end": [
+      1.0,
+      0.0,
+      2.220446049250313e-16
+    ],
+    "mode": "quaternion",
+    "motion_level": "adequate",
+    "mount_used": true,
+    "rotation_angle_deg": 89.99999999999999,
+    "rotation_axis_world": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "start_tilt_deg": 0.0,
+    "status": "available"
+  },
+  "step4_review_default": {
+    "applied": false,
+    "class_conflict": false,
+    "eligible": true,
+    "initial_class": "bench",
+    "override_enabled": false,
+    "pose_class": null,
+    "reason": "review_rule_not_frozen",
+    "recommended_class": "bench",
+    "status": "advisory"
+  },
+  "step5_review_frozen_rule_negative_gain": {
+    "applied": false,
+    "class_conflict": true,
+    "eligible": true,
+    "initial_class": "bench",
+    "override_enabled": false,
+    "pose_class": "shoulder_press",
+    "reason": "no_positive_net_gain",
+    "recommended_class": "bench",
+    "status": "advisory"
+  },
+  "vqf_availability": {
+    "available": false,
+    "backend": "vqf_python",
+    "detail": "ModuleNotFoundError: No module named 'vqf'",
+    "paper": "Laidig & Seel, Information Fusion 2023, DOI 10.1016/j.inffus.2022.10.014",
+    "reason": "vqf_backend_unavailable",
+    "version": null
+  }
+}

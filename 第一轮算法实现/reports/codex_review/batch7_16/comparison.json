@@ -1,0 +1,367 @@
+{
+  "target.xml": {
+    "prior": 423,
+    "total": 447,
+    "status": {
+      "pass": 447
+    },
+    "groups": {
+      "A09": 184,
+      "A15": 65,
+      "A16": 190,
+      "A11": 8
+    },
+    "added": 24,
+    "added_cases": [
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_contradiction_rejected_atomically[matching_revision-False-replace]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_contradiction_rejected_atomically[matching_revision-False-replan]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_contradiction_rejected_atomically[matching_revision-True-replace]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_contradiction_rejected_atomically[matching_revision-True-replan]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_contradiction_rejected_atomically[stale_revision-False-replace]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_contradiction_rejected_atomically[stale_revision-False-replan]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_contradiction_rejected_atomically[stale_revision-True-replace]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_contradiction_rejected_atomically[stale_revision-True-replan]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[fresh_right_id-False-replace]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[fresh_right_id-False-replan]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[fresh_right_id-True-replace]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[fresh_right_id-True-replan]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[left_matching_rev-False-replace]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[left_matching_rev-False-replan]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[left_matching_rev-True-replace]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[left_matching_rev-True-replan]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[renamed_roles-False-replace]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[renamed_roles-False-replan]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[renamed_roles-True-replace]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[renamed_roles-True-replan]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_paired_plus_unpaired_member_mutex_rejected_atomically[False-replace]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_paired_plus_unpaired_member_mutex_rejected_atomically[False-replan]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_paired_plus_unpaired_member_mutex_rejected_atomically[True-replace]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_paired_plus_unpaired_member_mutex_rejected_atomically[True-replan]"
+    ],
+    "removed": [],
+    "changed_status": [],
+    "failure_trace_changed": [],
+    "new_nonpass": [],
+    "failures": {}
+  },
+  "full.xml": {
+    "prior": 1649,
+    "total": 1673,
+    "status": {
+      "pass": 1665,
+      "failure": 8
+    },
+    "groups": {
+      "A01": 46,
+      "A02": 60,
+      "A03": 58,
+      "A04": 74,
+      "A05": 29,
+      "A06": 73,
+      "A07": 73,
+      "A08": 51,
+      "A09": 184,
+      "A10": 71,
+      "A11": 130,
+      "A12": 86,
+      "A13": 63,
+      "A14": 94,
+      "A15": 65,
+      "A16": 190,
+      "A17": 57,
+      "A18": 137
+    },
+    "added": 24,
+    "added_cases": [
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_contradiction_rejected_atomically[matching_revision-False-replace]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_contradiction_rejected_atomically[matching_revision-False-replan]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_contradiction_rejected_atomically[matching_revision-True-replace]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_contradiction_rejected_atomically[matching_revision-True-replan]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_contradiction_rejected_atomically[stale_revision-False-replace]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_contradiction_rejected_atomically[stale_revision-False-replan]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_contradiction_rejected_atomically[stale_revision-True-replace]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_contradiction_rejected_atomically[stale_revision-True-replan]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[fresh_right_id-False-replace]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[fresh_right_id-False-replan]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[fresh_right_id-True-replace]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[fresh_right_id-True-replan]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[left_matching_rev-False-replace]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[left_matching_rev-False-replan]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[left_matching_rev-True-replace]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[left_matching_rev-True-replan]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[renamed_roles-False-replace]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[renamed_roles-False-replan]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[renamed_roles-True-replace]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[renamed_roles-True-replan]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_paired_plus_unpaired_member_mutex_rejected_atomically[False-replace]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_paired_plus_unpaired_member_mutex_rejected_atomically[False-replan]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_paired_plus_unpaired_member_mutex_rejected_atomically[True-replace]",
+      "tests.unit.A09.test_pairing_revision::test_batch7_15_paired_plus_unpaired_member_mutex_rejected_atomically[True-replan]"
+    ],
+    "removed": [],
+    "changed_status": [],
+    "failure_trace_changed": [],
+    "new_nonpass": [],
+    "failures": {
+      "tests.pipeline.test_batch7_prepare::test_python_expected_nodes_reproduce_on_this_machine": "AssertionError: {'a08_modes': 7, 'all_checks_ok': False, 'checks': {'a07_filter_matches_current_python': True, 'a08_7_modes_match_curr...sification_match': True, ...}, 'input_sha256': '2de1a327644a59836459bd6934f0e543a1f1c4e23e4a3f040cfa6370842589d1', ...}\nassert False is True",
+      "tests.unit.A18.test_batch6_acceptance::test_batch6_summary_10_pass_no_checklist_fail": "AssertionError: assert ['open', 'not...uced', 'open'] == ['open', 'open', 'open']\n  \n  At index 1 diff: 'not_reproduced' != 'open'\n  Use -v to get more diff",
+      "tests.unit.A18.test_batch6_acceptance::test_batch6_known_defects_and_minimal_examples": "AssertionError: assert ('A09-B5-R1' == 'A09-B5-R1'\n  \n    A09-B5-R1 and 'A09-B7-R5' == 'A09-B6-R1'\n  \n  - A09-B6-R1\n  ?      ^  ^\n  + A09-B7-R5\n  ?      ^  ^)",
+      "tests.unit.A18.test_batch7_7c_acceptance::test_batch7c_summary_scope_and_no_false_end_to_end": "AssertionError: assert {'blocked': 1..._run': 2, ...} == {'blocked': 1..._run': 2, ...}\n  \n  Omitting 4 identical items, use -vv to show\n  Differing items:\n  {'fail': 1} != {'fail': 0}\n  {'pass': 7} != {'pass': 8}\n  Use -v to get more diff",
+      "tests.unit.A18.test_batch7_7c_acceptance::test_batch7c_versions_thresholds_and_config": "AssertionError: assert ('A16-CFG-B7FIX-R5' == 'A16-CFG-B6-R2'\n  \n  - A16-CFG-B6-R2\n  ?          ^  ^\n  + A16-CFG-B7FIX-R5\n  ?          ^^^^  ^)",
+      "tests.unit.A18.test_batch7_7c_acceptance::test_batch7c_tampered_expected_detected": "assert 2 == 1",
+      "tests.unit.A18.test_batch7_overall_acceptance::test_batch7_overall_round_summaries": "AssertionError: assert {'blocked': 1..._run': 2, ...} == {'blocked': 1..._run': 2, ...}\n  \n  Omitting 4 identical items, use -vv to show\n  Differing items:\n  {'fail': 1} != {'fail': 0}\n  {'pass': 7} != {'pass': 8}\n  Use -v to get more diff",
+      "tests.unit.A18.test_batch7_overall_acceptance::test_batch7_overall_baseline_digest_verified": "assert (21 == 21 and False is True)"
+    }
+  },
+  "log_equal": {
+    "E ": true,
+    "FAILED ": true,
+    "tests/": true
+  },
+  "extra": {
+    "right_revision": {
+      "ok": 4,
+      "rejection_expected": true,
+      "notes": [
+        "stale_pairing_snapshot_rejected:stale_pairing_snapshot_unpaired_member_revision_mismatch"
+      ]
+    },
+    "legacy_stale": {
+      "ok": 4,
+      "rejection_expected": true,
+      "notes": [
+        "stale_pairing_snapshot_rejected:stale_pairing_snapshot_unpaired_member_revision_mismatch"
+      ]
+    },
+    "roles_conflict": {
+      "ok": 4,
+      "rejection_expected": true,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_member_roles_mismatch"
+      ]
+    },
+    "no_side_revision": {
+      "ok": 4,
+      "rejection_expected": true,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_missing_side_revision"
+      ]
+    },
+    "bool_revision": {
+      "ok": 4,
+      "rejection_expected": true,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_side_revision_type"
+      ]
+    },
+    "stale_plus_fresh": {
+      "ok": 4,
+      "rejection_expected": true,
+      "notes": [
+        "stale_pairing_snapshot_rejected:stale_pairing_snapshot_unpaired_member_revision_mismatch"
+      ]
+    },
+    "valid_unpaired": {
+      "ok": 4,
+      "rejection_expected": false,
+      "notes": []
+    },
+    "empty_withdraw": {
+      "ok": 4,
+      "rejection_expected": false,
+      "notes": []
+    },
+    "empty_memberless": {
+      "ok": 4,
+      "rejection_expected": false,
+      "notes": []
+    },
+    "replay": {
+      "ok": 4,
+      "rejection_expected": false,
+      "notes": []
+    },
+    "legit_empty_trace": {
+      "ok": 4,
+      "rejection_expected": false,
+      "notes": []
+    },
+    "current_unpaired": {
+      "ok": 4,
+      "rejection_expected": false,
+      "notes": []
+    },
+    "clear_roles_only": {
+      "ok": 4,
+      "rejection_expected": true,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_member_roles_mismatch"
+      ]
+    },
+    "clear_member_ids": {
+      "ok": 4,
+      "rejection_expected": true,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ]
+    },
+    "clear_member_ids_fresh_id": {
+      "ok": 4,
+      "rejection_expected": true,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ]
+    },
+    "paired_plus_unpaired": {
+      "ok": 4,
+      "rejection_expected": true,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+      ]
+    }
+  },
+  "checks": {
+    "checks": {
+      "prior_15": true,
+      "A09.bool_revision": true,
+      "A09.clear_member_ids": true,
+      "A09.clear_member_ids_fresh_id": true,
+      "A09.clear_roles_only": true,
+      "A09.current_unpaired": true,
+      "A09.empty_memberless": true,
+      "A09.empty_withdraw": true,
+      "A09.legacy_stale": true,
+      "A09.legit_empty_trace": true,
+      "A09.no_side_revision": true,
+      "A09.paired_plus_unpaired": true,
+      "A09.replay": true,
+      "A09.right_revision": true,
+      "A09.roles_conflict": true,
+      "A09.stale_plus_fresh": true,
+      "A09.valid_unpaired": true,
+      "A15.chain": true,
+      "A15.reset": true
+    },
+    "failed": [],
+    "watermark_observation_only": [
+      {
+        "api": "replan",
+        "seen": false,
+        "units": [
+          2,
+          3
+        ]
+      },
+      {
+        "api": "replan",
+        "seen": true,
+        "units": [
+          2,
+          2
+        ]
+      },
+      {
+        "api": "replace",
+        "seen": false,
+        "units": [
+          2,
+          3
+        ]
+      },
+      {
+        "api": "replace",
+        "seen": true,
+        "units": [
+          2,
+          2
+        ]
+      }
+    ]
+  },
+  "prior": {
+    "checks": {
+      "legacy.rejected": true,
+      "A09.normal": true,
+      "A15.revision_alert": true,
+      "A15.unchanged.duplicate_message": true,
+      "A15.no_repeat_alert.duplicate_message": true,
+      "A15.unchanged.duplicate_event": true,
+      "A15.no_repeat_alert.duplicate_event": true,
+      "A15.unchanged.same_watermark": true,
+      "A15.no_repeat_alert.same_watermark": true,
+      "A15.unchanged.stale_revision": true,
+      "A15.no_repeat_alert.stale_revision": true,
+      "A09.replace.known_unpaired": true,
+      "A09.replan.known_unpaired": true,
+      "A09.replace.unseen_unpaired": true,
+      "A09.replan.unseen_unpaired": true
+    },
+    "failed": [],
+    "watermark_observation_only": [
+      {
+        "api": "replan",
+        "seen": false,
+        "units": [
+          2,
+          3
+        ]
+      },
+      {
+        "api": "replan",
+        "seen": true,
+        "units": [
+          2,
+          2
+        ]
+      },
+      {
+        "api": "replace",
+        "seen": false,
+        "units": [
+          2,
+          3
+        ]
+      },
+      {
+        "api": "replace",
+        "seen": true,
+        "units": [
+          2,
+          2
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "extra_before.stdout.json": true,
+    "extra_after.stdout.json": true,
+    "verify_before.stdout.json": true,
+    "verify_after.stdout.json": true
+  },
+  "variants_before": {
+    "invalid": 192,
+    "valid": 26,
+    "failed": 192,
+    "failure_counts": {
+      "clear_solo": 16,
+      "clear_roles_alone": 16,
+      "clear_legacy": 16,
+      "clear_empty": 16,
+      "clear_wrapped": 16,
+      "paired_current": 16,
+      "paired_legacy": 16,
+      "paired_status": 16,
+      "paired_result": 16,
+      "paired_wrapped": 16,
+      "paired_new_ids": 16,
+      "paired_duplicate": 16
+    }
+  },
+  "variants": {
+    "invalid": 192,
+    "valid": 26,
+    "failed": 0,
+    "failure_counts": {}
+  },
+  "external_filter_unchanged": true
+}

@@ -1,0 +1,42 @@
+{
+  "added": [],
+  "changed": [
+    "smartmuscle/phase/nextrep.py",
+    "smartmuscle/phase/resolver.py",
+    "smartmuscle/phase/state.py",
+    "smartmuscle/phase/types.py"
+  ],
+  "delivery_source_hashes": {
+    "smartmuscle/phase/__init__.py": "b79e8878b4c6e8f01b5bcb8a4f6124a3d294ada98e276d4fb5fd5bac575bf959",
+    "smartmuscle/phase/config.py": "a858e719a84c9165309f875f4d648cd8a6b7f53044698256819aae6253f0e991",
+    "smartmuscle/phase/core.py": "aed18509174b2f8bf9a7ba44670a3af8d404dd8b746c12b8daace58809ae532b",
+    "smartmuscle/phase/errors.py": "39f4a86b791803cca25d51b4f8d4e557fbe6c83338ac3ef315f0aedb00dc6c8e",
+    "smartmuscle/phase/nextrep.py": "49ba43357880de3f73acf35133c0b9bb1f4b7c243d14ccb2fa6f3ef2c3552b55",
+    "smartmuscle/phase/resolver.py": "18486857f205feaa025be247168b3acda98b6f341f41d8b4d352d200531326ec",
+    "smartmuscle/phase/signals.py": "a1975da25b71d0613eeac5c6992fefccf32ad038bc282fa1d3030c7a204fdb68",
+    "smartmuscle/phase/state.py": "f9f60c948e6815bfd2ae7382b6595b4ac7cf74789e24d292fb4097b0f7ad730a",
+    "smartmuscle/phase/types.py": "e3da1f42979380db38348d4900f80e7fa5c9de1f7ccbc1897ca637ea33deb45e",
+    "smartmuscle/phase/vision.py": "fee57a00690ee841b274c346ff77a32cdbe42610fd797033fb559afa6a830bb0"
+  },
+  "delivery_tree_digest": "95d807acf478f26f5b52ebc1cab10839068db66310f9a2d2c75644bb8fe740bf",
+  "finalized_local": "2026-12-23T03:35:51.113603+08:00",
+  "finalized_matches_current": true,
+  "finalized_result_reference": "experiments/A11/batch7_09/result_for_a00.json",
+  "finalized_tree_digest": "95d807acf478f26f5b52ebc1cab10839068db66310f9a2d2c75644bb8fe740bf",
+  "note": "A11 parallel repair changed nextrep.py/resolver.py/state.py/types.py. After A11 finalized at 03:35:51 and its result_for_a00 hashes matched current, A00 reran final tests, verify09, guard, verify08 and single/chunks/100. Current A11 still A11-B7-R1/A11-CFG-B5-R1; A00 did not change A11.",
+  "removed": [],
+  "schema_version": "a00.batch7_09.a11_source_snapshot.v1",
+  "start_baseline": "reports/codex_review/batch7_09/reviewed.sha256",
+  "start_hashes": {
+    "smartmuscle/phase/__init__.py": "b79e8878b4c6e8f01b5bcb8a4f6124a3d294ada98e276d4fb5fd5bac575bf959",
+    "smartmuscle/phase/config.py": "a858e719a84c9165309f875f4d648cd8a6b7f53044698256819aae6253f0e991",
+    "smartmuscle/phase/core.py": "aed18509174b2f8bf9a7ba44670a3af8d404dd8b746c12b8daace58809ae532b",
+    "smartmuscle/phase/errors.py": "39f4a86b791803cca25d51b4f8d4e557fbe6c83338ac3ef315f0aedb00dc6c8e",
+    "smartmuscle/phase/nextrep.py": "9b7c527633934b7a84d3cfbbfa6bf1071a4c7fb52e88f235c1ab7f5fdf2e544a",
+    "smartmuscle/phase/resolver.py": "eca8ad6e2c315ab861742616de288007b3cc7e87515cb609c43fb3952dc3cd4d",
+    "smartmuscle/phase/signals.py": "a1975da25b71d0613eeac5c6992fefccf32ad038bc282fa1d3030c7a204fdb68",
+    "smartmuscle/phase/state.py": "3bfed30e4e95ac8b3019b6c1c8b922bb8520d8ebe50110188258b925c45b42e8",
+    "smartmuscle/phase/types.py": "7039f578a88d3be9c84b7b566afb34996b87bcb0ef5599b69d2c785a39c051db",
+    "smartmuscle/phase/vision.py": "fee57a00690ee841b274c346ff77a32cdbe42610fd797033fb559afa6a830bb0"
+  }
+}

@@ -1,0 +1,20 @@
+{
+ "first_any_difference": null,
+ "earliest_time_difference": null,
+ "earliest_feature_difference": null,
+ "earliest_event_difference": null,
+ "earliest_difference_time_ms": null,
+ "checked_time_points": 75,
+ "checked_boxes": 75,
+ "checked_candidates": 1,
+ "layers": {
+  "decode.summaries": null,
+  "decode.channel_hashes": null,
+  "ingest.steps": null,
+  "detector.steps": null,
+  "detector.final_snapshot": null
+ },
+ "max_abs_diff_any_float": 0.0,
+ "note": "A18 independent probe found no time, feature or event difference; first_divergence is null. Canonical candidate [5000,5700) available_at 5800, onset_available 5100.",
+ "comparator_negative_control": "unit test mutates detector.steps[57].boxes[0].probability by +1e-6 and first_difference returns that exact path; not an actual dataset difference."
+}

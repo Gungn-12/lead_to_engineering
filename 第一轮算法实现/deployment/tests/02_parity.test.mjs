@@ -7,12 +7,17 @@ import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
 const E = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
-const OUT_REL = "experiments/A17/7a/node_parity_7a_result.json";
+// Isolated test scratch: never overwrite the delivered 7A evidence JSON.
+const SCRATCH_DIR = path.join(E, "experiments/A17/repair1/test_scratch/node_02_parity");
+fs.mkdirSync(SCRATCH_DIR, { recursive: true });
+const OUT_REL = path.relative(E, path.join(SCRATCH_DIR, "node_parity_7a_result.json"));
 const outPath = path.join(E, OUT_REL);
+const EVIDENCE_ENV = { ...process.env, A17_EVIDENCE_DIR: path.relative(E, SCRATCH_DIR) };
 
 const run = spawnSync(process.execPath, ["deployment/cli/run_parity_7a.mjs", "--out", OUT_REL, "--quiet"], {
   cwd: E,
   encoding: "utf8",
+  env: EVIDENCE_ENV,
 });
 assert.equal(run.status, 0, `parity CLI failed: ${run.stderr}`);
 const result = JSON.parse(fs.readFileSync(outPath, "utf8"));

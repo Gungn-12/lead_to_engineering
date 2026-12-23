@@ -1,0 +1,53 @@
+smartmuscle/coordination/pairing.py:15:8: F401 [*] `math` imported but unused
+   |
+13 | import hashlib
+14 | import json
+15 | import math
+   |        ^^^^ F401
+16 | from dataclasses import replace
+17 | from typing import Any, Iterable, Mapping, Sequence
+   |
+   = help: Remove unused import: `math`
+
+smartmuscle/coordination/pairing.py:21:21: F401 [*] `.inputs.VALID_MODES` imported but unused
+   |
+19 | from .config import PairingLimits, resolve_limits
+20 | from .errors import CoordinationInputError
+21 | from .inputs import VALID_MODES, as_mapping, canonical_mode, normalize_side_event
+   |                     ^^^^^^^^^^^ F401
+22 | from .models import BilateralMatch, PairingResult, SideEvent, UnpairedEvent
+   |
+   = help: Remove unused import
+
+smartmuscle/coordination/pairing.py:21:34: F401 [*] `.inputs.as_mapping` imported but unused
+   |
+19 | from .config import PairingLimits, resolve_limits
+20 | from .errors import CoordinationInputError
+21 | from .inputs import VALID_MODES, as_mapping, canonical_mode, normalize_side_event
+   |                                  ^^^^^^^^^^ F401
+22 | from .models import BilateralMatch, PairingResult, SideEvent, UnpairedEvent
+   |
+   = help: Remove unused import
+
+smartmuscle/coordination/state.py:21:36: F401 [*] `dataclasses.fields` imported but unused
+   |
+19 | import json
+20 | import math
+21 | from dataclasses import dataclass, fields, replace
+   |                                    ^^^^^^ F401
+22 | from typing import Any, Mapping
+   |
+   = help: Remove unused import: `dataclasses.fields`
+
+smartmuscle/coordination/state.py:32:47: F401 [*] `.models.plain` imported but unused
+   |
+30 | )
+31 | from .inputs import as_mapping, canonical_mode, normalize_side_event, unwrap_event
+32 | from .models import PairingResult, SideEvent, plain
+   |                                               ^^^^^ F401
+33 | from .pairing import pair_bilateral
+   |
+   = help: Remove unused import: `.models.plain`
+
+Found 5 errors.
+[*] 5 fixable with the `--fix` option.

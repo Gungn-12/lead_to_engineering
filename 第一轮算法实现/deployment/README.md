@@ -196,3 +196,152 @@ ctl.requestTakeover({ path: "a17:candidate", explicit: true }); // throws A17_TA
 未应用补丁：`deployment/patches/w_prompt_takeover_wiring.proposed.patch`（advice.js 可选过滤钩子 +
 默认禁用 `a17-prompt-bridge.js`；不含 index 标签；不是 takeover 补丁）。
 完整细节见 `docs/modules/A17.md` §14–18 与 `reports/handoff/A17_交接报告.md` 7C 节。
+
+---
+
+# 第七批返修第一轮（A17-B7C-REPAIR1）
+
+按 `reports/codex_review/batch7_01` S1–S4 修复（先复现后修复；未执行 A17 第二轮）。
+
+- **S1/S2** `runtime_mode.mjs`：`qualifiedPaths` 为 #private Set，非 testOnly 的非空
+  可迭代资格输入一律 `A17_TEST_QUALIFICATION_OVERRIDE_FORBIDDEN`；公开 getter 是冻结副本；
+  takeover 中重复 `requestTakeover` 抛 `A17_TAKEOVER_ALREADY_ACTIVE`，不改 `previousMode`；
+  一次 rollback 后两个出口不再发送（outlet 调用 0）。
+- **S3** `shadow_session.mjs`：构造和新增 `switchPath()` 真实使用 `routePaths(calibration)`
+  标定门控、availableModalities、可用模型（models / provided / sibling）与 `flexPolarity`；
+  `-1` 传到 detector；FLEX 路缺 polarity 抛 `A17_FLEX_POLARITY_REQUIRED`；换路重置 detector。
+- **S4** `ingest_state.mjs`：恢复 continuity 起点用实收 block t0；每块重建 grid_origin，
+  coverage right = t0 + N*1e6/fs；时钟跳变后 right 由 200 → 1200；缺口前的 box 为
+  `residual_box` 而非 closed。
+- 测试隔离：CLI 支持 `A17_EVIDENCE_DIR`；Node/pytest 的 CLI 输出固定写
+  `experiments/A17/repair1/test_scratch/…`，不再覆盖旧 7A/B/C 结果。
+- 新增 `deployment/tests/09_repair1_regression.test.mjs`（9 条 S1–S4 回归），Node 总
+  **74/74**。详见 `docs/modules/A17.md` §19–22 与
+  `experiments/A17/repair1/README.md`；**生产 takeover 仍关闭**。
+
+---
+
+# 第七批返修第二轮（A17-B7-ROUND2-R1）· 窄 JS A09/A11/A16 端口
+
+新增 `deployment/src/repetition_ledger.mjs`（A09 单叶账本 + revision/duplicate/order/conflict）、
+`phase_stage.mjs`（A11 historical `turn_candidates`/`resolve_phases`）、
+`coaching_reference.mjs`（A16 pure-mode `get_reference`/`update_reference`/`review_response`）。
+`index.mjs` 同时导出 snake_case 别名（供 A18 export audit）。`prompt_governor.mjs` 的
+`A16_PROMPT_CONFIG.config_version` 更新为 `A16-CFG-B7FIX-R1`（阈值未变，14 固定 decision 仍全等）。
+
+`node deployment/cli/run_round2_parity.mjs` → **33/33**、`first_divergence=null`
+（合同投影；A11 两项为 to_dict 全量 deep-equal）。新增 `deployment/tests/10_round2_ports.test.mjs`
+（8 个），Node 总 **82/82**；pytest A17 **26**。
+
+三条 A13-Python 合成视觉候选（400ms<800、ROM15°<20、peak130°<145）均到达 JS A09 可计数
+（`experiments/A17/round2/parity_round2_result.json.visual_chain`）；**不是 A13 JS/视频**。
+未改 W，未应用补丁；**production takeover 仍关闭，qualified_takeover_paths=[]**；
+A09/A11/A16 仅窄端口，未移植部分见 `docs/modules/A17.md` §23–27 与
+`experiments/A17/round2/README.md`。
+
+---
+
+# 第七批返修第二轮续（A17-B7-ROUND3-R1）· 单一固定向量链
+
+`deployment/cli/run_round3_chain.mjs`：**同一条 7B 固定 SMB1 流**依次走
+decode → ShadowSession candidate → wholeSessionFeatures → classifyWholeSession(A10) →
+RepetitionLedger rev1→rev2 → turnCandidates/resolvePhases(A11 historical) → decideFeedback(A16) →
+PromptLedger → AudioPromptScheduler。`experiments/A17/round3/chain_parity_round3_result.json`
+**18/18，first_divergence=null**（分阶段 contract projection；A11 为全量 deep-equal）。
+
+顺带修复链中暴露的 A11 非零 rep 起点问题：FLEX 锚点用 `floor(start_ms/20)` 起切、
+IMU grid 索引按实际 t（`imu_first_index=500`, last=564, flex first=5000, count=33）。
+`deployment/tests/11_round3_chain.test.mjs` 4 个回归；Node **86/86**、pytest **29**。
+
+**仍不是 A00 真实装配/生产资格**：A00 仍 `A00-B7-RETRY1-PREP-1` 候选（ready=false,
+dispatch_enabled=false）；A17-01/A17-03 仍待 A18 独立复验；W 未改；takeover 仍关闭。
+
+---
+
+# batch7_02 第一相（A17-B7C-REPAIR2-R1）· S3a S3b S4a S4b S4c
+
+只修 S3a/S3b/S4a/S4b/S4c；**D2 chain integration 未做**。
+`shadow_session.switchPath` 复用 detector 并 soft-reset 索引/时间网格（same-mode同极性保留 warmup）；
+switchPath 与构造器共用 flexPolarity 校验；`IngestState._drainPending` 做 t0 jump 检查；
+`finalizeSet` 先 `expirePending`+`pushIngest` 再 flush 并返回 `ingest_pending_*`/`ingest_gaps`；
+`_gapAndContinue` gap 时间使用 expected_t0。新回归 `deployment/tests/12_batch7_02_edge.test.mjs` 6 条；
+Node 92/92、pytest 32；100场80ms replay 100/100。未开 takeover、未改 App。
+
+---
+
+# batch7_03 第一相（A17-B7C-REPAIR3-R1）· A17.1–A17.4
+
+- A17.1 `DetectorState.pushIngest`: accepted 按 continuity `:cN` 分组逐个消费；ordered/reordered
+  跳时后边界相同 [5000,5100) interrupted、boxes52。
+- A17.2 仅 `requiredChannels` 参与判定；非必需 FLEX 丢包不重置 EMG+IMU（`_applyOptionalCoverage`
+  只维持 snapshot coverage）；真实三路缺 FLEX 仍降级。
+- A17.3 finalize 汇总 pending-stage candidates 并只交付一次；重复 finalize 返回 duplicate +
+  首轮终态（complete/coverage/watermark/state 相同）、candidates []；新增 `has_gaps/gap_count/
+  has_partial_bins/has_unresolved_pending`。`coverage_complete` 无残箱≠无缺口。
+- A17.4 `flexGate` 只接受 boolean use_flex；非布尔降级关闭 (`flex_gate_non_boolean`)。
+新测 `deployment/tests/13_batch7_03_stream.test.mjs` 7；Node 99/99、pytest 35；
+100 场 80ms replay 100/100；verify.py failed=[]。**D2 未做；production takeover 仍关闭。**
+
+---
+
+# batch7_04 追加补修（A17-B7C-REPAIR4-R1）· Standards 1–2
+
+- `detector_stream.pushIngest` 不再按各通道局部 continuity 的 `:cN` 后缀跨通道分group；改为按
+  accepted chunks 的实际 `t_session_ms` 区间重叠成 time cohort、按采集时间升序逐段消费
+  （缺第1包 EMG + 第7包起 t0+1000 的两顺序均 wm1900、warmup6/17/18、boxes相同）。
+- `_applyOptionalCoverage` 按可选通道 continuity 边界刷新快照 coverage（FLEX t0回拨时
+  200→100）；EMG/IMU 300、watermark300 不变。
+- 新测 `deployment/tests/14_batch7_04_mixed_stream.test.mjs` 6；Node105/105；pytest38；
+  100场80ms replay 100/100；verify04 A17.required true + diagnostic true（failed 仅其他角色 A09 四项）。
+  **D2 未做；production takeover 仍关闭。**
+
+---
+
+# batch7_06 追加补修（A17-B7C-REPAIR6-R1）· Standards 1
+
+- `detector_stream.pushIngest` 不再用 session-time 区间重叠/时间排序分 cohort；改为按
+  `sample_index_start*1000/fs_hz` 源序列网格分组并升序消费（先旧段，再 continuity reset/预热新段）；
+  缺源序号抛 `source_order_unresolvable`。
+- 30/30 时钟顺序对照相等（−5/−100/归零/切点7、51/缺EMG或IMU），cut51 −5 both 52箱 +
+  [5000,5100) interrupted, wm5295；ordered 基线逐项不变；真实 available_at（box50 6100 vs6200）保留。
+- 新测 `deployment/tests/15_batch7_06_clock.test.mjs` 4；Node109/109、pytest41、replay100 100/100；
+  verify06 A17 全 true（failed 仅 A16 其他角色4项）；verify04/03 failed=[]。
+  **D2 未做；production takeover 仍关闭。**
+
+---
+
+# batch7_07 定向返修（A17-B7C-REPAIR7-R1）· Standards 1
+
+- `detector_stream.chunkSourceOrderMs` 用 decoded source `seq_start*1000/fs_hz`（不再
+  sample_index_start），修复首包缺EMG/IMU时各通道首见零点不同导致的源序 cohort 错位；按源序
+  升序消费，先旧段后 reset/warmup；缺源序号抛 `source_order_unresolvable`。
+- start 45/45 equal（前21）、clock30/30、cut52 emg−5 both 53箱 [5100,5200) interrupted；
+  45 ordered 基线不变；availability box51 6200 vs6300 preserved。
+- 新测16_... 3条; Node112/112、pytest44、replay100 100/100；verify07 A17两项/control全true
+  (failed 仅A11/A00其他角色7项)；verify06/04/03 failed=[]。**D2未做；takeover 关闭。**
+
+---
+
+# batch7_08 并行补修（A17-B7C-REPAIR8-R1）· Standards 1
+
+- `detector_stream`：每通道首见用 `anchor=round(t0_us*fs/1e6)` 标定 `origin=u32(seq_start-anchor)`，
+  后续 `sourceOrderMs=u32(seq_start-origin)*1000/fs`；按源序 cohort 先旧段再 reset/warmup；
+  缺校准抛 `source_order_unresolvable`。处理独立起点、首包缺路、共同偏移、EMG单独回绕与共同回绕。
+- seq 36/36 equal groups all0；delta0 flushed、其余 interrupted；full boxes/warmup/候选/水位同；
+  availability box50 6100 vs6200 retained；repeat finalize幂等；start45/clock30 still45/30。
+- Node117/117、pytest48、replay100 100/100；live copied verify最终 failed=[]；verify07/06/04/03 failed=[]。
+  **D2 未做；production takeover 仍关闭。**
+
+---
+
+# batch7_09 并行补修（A17-B7C-REPAIR9-R1）· Standards 1
+
+- IngestState 每 pushBlock 分配共享 `source_block_id`（WeakMap，pending 释放后保留）；
+  DetectorState 不再用首见 t0 反推 origin，改由包含全部必需通道的 source block 用该块
+  seq_start 标定每通道 u32 origin；按 `u32(seq-origin)*1000/fs` 源序先旧段再 reset/warmup。
+- 未标定且一次 accepted 跨多个 source_block 的批显式抛 `source_order_unresolvable` 并记诊断。
+- order 36/36（原28/36）；cut52 difficult both [5200,5300) interrupted wm5595；delta0 flushed；
+  full boxes/segment/state/warmup/candidate/watermark equal；availability causal retained；
+  missing IMU/wrap+missing extension pass；Node124/124、pytest51、replay100 100/100；
+  verify09 failed=[]；verify08 copied failed=[]；seq36/start45/clock30仍 pass。
+  **D2未做；takeover关闭。**

@@ -1,0 +1,8 @@
+case () valid True
+offline 29 [{'id': 'rep-a08-causal-emg_imu-0000', 'revision': 1, 'session_id': 'sess-0bde220270e5f598', 'set_id': 'offline-sess-0bde220270e5f598', 'ordinal': 1, 'start_ms': 36000.0, 'end_ms': 38800.0, 'side': 'right', 'status': 'confirmed', 'countable': True, 'event_time_ms': 38800.0, 'available_at_ms': 38900.0, 'revision_time_ms': 262200.0, 'source_ids': ['a08:causal_streaming:emg_imu']}] {'imu9_bp': 29}
+case ('imu',) valid True
+offline OfflineInputError [bin_count_mismatch] imu bins 1800 != 3600
+case ('emg', 'imu', 'flex') valid True
+offline 18 [{'id': 'rep-a08-causal-emg_imu-0000', 'revision': 1, 'session_id': 'sess-0bde220270e5f598', 'set_id': 'offline-sess-0bde220270e5f598', 'ordinal': 1, 'start_ms': 18000.0, 'end_ms': 20900.0, 'side': 'right', 'status': 'confirmed', 'countable': True, 'event_time_ms': 20900.0, 'available_at_ms': 21000.0, 'revision_time_ms': 131300.0, 'source_ids': ['a08:causal_streaming:emg_imu']}] {'imu6_sp': 18}
+case ('nan',) valid True
+offline 29 [{'id': 'rep-a08-causal-emg_imu-0000', 'revision': 1, 'session_id': 'sess-0bde220270e5f598', 'set_id': 'offline-sess-0bde220270e5f598', 'ordinal': 1, 'start_ms': 36000.0, 'end_ms': 38800.0, 'side': 'right', 'status': 'confirmed', 'countable': True, 'event_time_ms': 38800.0, 'available_at_ms': 38900.0, 'revision_time_ms': 262200.0, 'source_ids': ['a08:causal_streaming:emg_imu']}] {'imu9_bp': 29}

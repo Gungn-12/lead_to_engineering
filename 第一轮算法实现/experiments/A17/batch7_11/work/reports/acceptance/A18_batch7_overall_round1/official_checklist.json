@@ -1,0 +1,261 @@
+{
+ "A17-01": {
+  "id": "A17-01",
+  "title": "同一固定向量逐步 Python↔JS：解码/特征/概率/类别/事件边界/修订/提示",
+  "owner": "A17",
+  "requirement": "A17-01：离散全等、浮点容差、报告第一分歧",
+  "status": "blocked",
+  "subchecks": [
+   {
+    "name": "A17_01_round_parity_subsets",
+    "status": "pass",
+    "expected": {
+     "7A": 86,
+     "7B": 29,
+     "7C": 23,
+     "all_first_divergence_null": true
+    },
+    "actual": {
+     "7A": 86,
+     "7B": 29,
+     "7C": 23,
+     "all_first_divergence_null": true
+    },
+    "tolerance": null,
+    "detail": "",
+    "first_deviation": null
+   },
+   {
+    "name": "A17_01_full_single_vector_chain",
+    "status": "blocked",
+    "expected": "same fixed vector stepwise decode→features→probability→class→event boundary→revision→prompt in JS",
+    "actual": {
+     "js_a09_repetition_ledger": false,
+     "js_a11_phase": false,
+     "js_a16_reference_review_update": false,
+     "7B_11": "not_run",
+     "7C_10": "not_run"
+    },
+    "tolerance": null,
+    "detail": "",
+    "first_deviation": null,
+    "reason": "A09 revision / A11 phases / A16 reference-review-update are not ported to JS; fixed vectors cover round subsets, not one end-to-end chain.",
+    "missing_upstream": [
+     "JS A09 RepetitionLedger",
+     "JS A11 phase",
+     "JS A16 reference/review/update"
+    ]
+   }
+  ],
+  "evidence": [
+   {
+    "path": "experiments/A18/batch7_7a/node_parity_7a_result.json",
+    "sha256": "2116790ff40ad47f82c104e76a5d3519f21d2390821db3b49f45e08fbeebab6a"
+   },
+   {
+    "path": "experiments/A18/batch7_7b/parity_7b_result_from_A18_mirror.json",
+    "sha256": "21bb7d304e8bdb94cb05bbe511957ee338947e0139a41eae7b253cbef0ce5a44"
+   },
+   {
+    "path": "experiments/A18/batch7_7c/parity_7c_result_from_A18_mirror.json",
+    "sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0"
+   },
+   {
+    "path": "docs/modules/A17.md",
+    "sha256": "3d638b08ea62365468e1666fca2d34d6f760c76834cd16e268b9d56d0349bc38"
+   },
+   {
+    "path": "reports/handoff/A17_交接报告.md",
+    "sha256": "dbb46a9d82af17ad157e03b279ad4553e3433bc53d43c9a8ba1e58f83d821c54"
+   }
+  ],
+  "first_deviation": null
+ },
+ "A17-02": {
+  "id": "A17-02",
+  "title": "阈值等号/相邻浮点/平票/缺通道/错列序/截断；失败回退、无重复提示",
+  "owner": "A17",
+  "requirement": "A17-02：构造边界并验证拒绝、可回退与无重复提示",
+  "status": "pass",
+  "subchecks": [
+   {
+    "name": "A17_02_threshold_tie_rejection_dedupe_rollback",
+    "status": "pass",
+    "expected": {
+     "7A-05": "pass",
+     "7A-06": "pass",
+     "7A-08": "pass",
+     "7C-05": "pass",
+     "7C-06": "pass"
+    },
+    "actual": {
+     "7A-05": "pass",
+     "7A-06": "pass",
+     "7A-08": "pass",
+     "7C-05": "pass",
+     "7C-06": "pass"
+    },
+    "tolerance": null,
+    "detail": "阈值相等/相邻 float32/平票/缺通道/错列序/截断装载；prompt duplicate 与 audio speak-once；testOnly 显式接管→rollback。",
+    "first_deviation": null
+   }
+  ],
+  "evidence": [
+   {
+    "path": "experiments/A18/batch7_7a/node_facts_7a.json",
+    "sha256": "43f22548463a37889d01666bc70132d300200b6ff48be0715b189f1a208ca75b"
+   },
+   {
+    "path": "experiments/A18/batch7_7c/independent_7c_probe.json",
+    "sha256": "3e38cf226685655b31c98e7b7f732f8bcf6fe24b0991d5935ccfa8d0271f92bc"
+   },
+   {
+    "path": "experiments/A18/batch7_7c/node_7c_prompt_result_from_A18_mirror.json",
+    "sha256": "59fb812379c3b6a11ffe3957b5aafc976df8fdc3f42dbbfd4d758c9f254ee95f"
+   },
+   {
+    "path": "experiments/A17/7a/failure_inputs_7a.json",
+    "sha256": "3bd5aaf4767a5f8af3c6bdff81a1ac2f2f149a26d6a40e404f464347801e9dce"
+   }
+  ],
+  "first_deviation": null,
+  "notes": "pass 限 7A 拒绝/阈值与 7C 状态机分层证据；production takeover 仍关闭，不等同端到端。"
+ },
+ "A17-03": {
+  "id": "A17-03",
+  "title": "短于 800ms/低于20°候选抵达新链；145°视觉候选；W 前后不变",
+  "owner": "A17",
+  "requirement": "A17-03：候选过滤边界与 W 只读未改",
+  "status": "blocked",
+  "subchecks": [
+   {
+    "name": "A17_03_w_unchanged",
+    "status": "pass",
+    "expected": {
+     "W_files_match_7a": true
+    },
+    "actual": {
+     "W_files_match_7a": true
+    },
+    "tolerance": null,
+    "detail": "",
+    "first_deviation": null
+   },
+   {
+    "name": "A17_03_short_low_angle_visual_candidate_chain",
+    "status": "blocked",
+    "expected": "short <800ms or <20deg candidate still reaches new detector; not-returned-145deg visual candidate is not dropped; W unchanged",
+    "actual": {
+     "short_800ms_candidate_test": false,
+     "low_20deg_candidate_test": false,
+     "not_returned_145deg_visual_test": false,
+     "W_wired": false,
+     "W_hashes_unchanged": true
+    },
+    "tolerance": null,
+    "detail": "",
+    "first_deviation": null,
+    "reason": "No A17 round contains tests or wiring for these candidate/gate conditions; W only audited read-only and patches are unapplied; A17-03 cannot pass.",
+    "missing_upstream": [
+     "A17 short/low angle candidate test",
+     "145deg visual candidate test",
+     "W wiring"
+    ]
+   }
+  ],
+  "evidence": [
+   {
+    "path": "experiments/A17/7a/source_audit_7a.json",
+    "sha256": "57c25bef3915c9165e9dc62bb1e95bbb158461d3c240720f8ef40992137538d0"
+   },
+   {
+    "path": "experiments/A17/7a/source_audit_7a.json",
+    "sha256": "57c25bef3915c9165e9dc62bb1e95bbb158461d3c240720f8ef40992137538d0"
+   },
+   {
+    "path": "experiments/A17/7c/w_unchanged_7c.json",
+    "sha256": "dee641fea796f2d23017b7eeb5720af67ed6e43b5579aaf56ebeeaa3523b582a"
+   },
+   {
+    "path": "docs/modules/A17.md",
+    "sha256": "3d638b08ea62365468e1666fca2d34d6f760c76834cd16e268b9d56d0349bc38"
+   }
+  ],
+  "first_deviation": null
+ },
+ "A17-04": {
+  "id": "A17-04",
+  "title": "7A/7B/7C 各附 Node 版本命令输出；错配 MDF 拒绝；局部注入不能启用完整接管",
+  "owner": "A17",
+  "requirement": "A17-04：三份 Node 证据、MDF 拒绝、接管边界",
+  "status": "pass",
+  "subchecks": [
+   {
+    "name": "A17_04_three_rounds_node_outputs",
+    "status": "pass",
+    "expected": {
+     "7A": 86,
+     "7B": 29,
+     "7C": 23,
+     "node": "v24.15.0"
+    },
+    "actual": {
+     "7A": 86,
+     "7B": 29,
+     "7C": 23,
+     "node": "v24.15.0"
+    },
+    "tolerance": null,
+    "detail": "",
+    "first_deviation": null
+   },
+   {
+    "name": "A17_04_wrong_mdf_rejected",
+    "status": "pass",
+    "expected": "history_bin256 expectation rejected against welch_v04",
+    "actual": {
+     "7A-04": "pass",
+     "wrong_mdf_code": "model_compatibility_mismatch"
+    },
+    "tolerance": null,
+    "detail": "",
+    "first_deviation": null
+   },
+   {
+    "name": "A17_04_no_takeover_from_local_injection",
+    "status": "pass",
+    "expected": {
+     "production_qualified_paths": [],
+     "production_request_blocked": true
+    },
+    "actual": {
+     "production_qualified_paths": [],
+     "production_request_blocked": true
+    },
+    "tolerance": null,
+    "detail": "",
+    "first_deviation": null
+   }
+  ],
+  "evidence": [
+   {
+    "path": "experiments/A18/batch7_7a/summary.md",
+    "sha256": null,
+    "missing": true
+   },
+   {
+    "path": "experiments/A18/batch7_7b/node_test_7b_mirror.log",
+    "sha256": "a9f4ca4107d140f7cbac32ea1e8deef0a5a4e3d7083f7d49ce76eb6b8704e3b6"
+   },
+   {
+    "path": "experiments/A18/batch7_7c/pytest_A18_all.log",
+    "sha256": "ba717e4c76bef1906f50a39880cf645ac92cf708ffc1720e2571186283113379"
+   },
+   {
+    "path": "docs/modules/A17.md",
+    "sha256": "3d638b08ea62365468e1666fca2d34d6f760c76834cd16e268b9d56d0349bc38"
+   }
+  ],
+  "first_deviation": null
+ }
+}

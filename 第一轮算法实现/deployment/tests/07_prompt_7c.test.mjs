@@ -18,7 +18,7 @@ const ref = JSON.parse(fs.readFileSync(path.join(E, "experiments/A17/7c/python_r
 const caseById = Object.fromEntries(ref.cases.map((c) => [c.id, c]));
 
 test("7C prompt parity: all 14 fixed A16 decisions deep-equal the Python reference", () => {
-  assert.equal(A16_PROMPT_CONFIG.config_version, "A16-CFG-B6-R2");
+  assert.equal(A16_PROMPT_CONFIG.config_version, "A16-CFG-B7FIX-R1");
   for (const c of ref.cases) {
     const got = decideFeedback(c.rep, c.evidence, c.history);
     assert.deepEqual(got, c.expected, c.id);

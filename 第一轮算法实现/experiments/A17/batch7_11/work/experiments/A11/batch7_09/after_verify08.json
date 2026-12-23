@@ -1,0 +1,48 @@
+{
+  "checks": {
+    "control.normal": true,
+    "A00.source.offline": true,
+    "A00.magnetic.offline": true,
+    "A00.origin.offline": true,
+    "A00.source.chunks": true,
+    "A00.magnetic.chunks": true,
+    "A00.origin.chunks": true,
+    "control.duplicate": true,
+    "control.direct": true,
+    "A11.revision": true,
+    "control.seq_aligned": true,
+    "A17.emg": true,
+    "A17.imu": true,
+    "A17.wrap_emg": true,
+    "A17.wrap_common": true,
+    "control.no_loss": true
+  },
+  "failed": [],
+  "matrix": {
+    "control": {
+      "total": 12,
+      "different": 0,
+      "examples": []
+    },
+    "emg": {
+      "total": 6,
+      "different": 0,
+      "examples": []
+    },
+    "imu": {
+      "total": 6,
+      "different": 0,
+      "examples": []
+    },
+    "wrap_emg": {
+      "total": 6,
+      "different": 0,
+      "examples": []
+    },
+    "wrap_common": {
+      "total": 6,
+      "different": 0,
+      "examples": []
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "bicep": {
+    "train": 15372,
+    "test": 604,
+    "exact_overlap": 0,
+    "positive": "L",
+    "hashes": [
+      "12d56e9215045a56103f80a83e1952d70320a25c4cf0a33a898b38aade151e5b",
+      "81143724e6e6c7a7023746a7ef6a92b4d04983c7ad807fcc956624c7790009ad"
+    ],
+    "scores": {
+      "False": {
+        "precision": 1.0,
+        "recall": 0.9557522123893806,
+        "f1-score": 0.9773755656108597,
+        "support": 339.0
+      },
+      "True": {
+        "precision": 0.9464285714285714,
+        "recall": 1.0,
+        "f1-score": 0.9724770642201835,
+        "support": 265.0
+      },
+      "accuracy": 0.9751655629139073,
+      "macro avg": {
+        "precision": 0.9732142857142857,
+        "recall": 0.9778761061946903,
+        "f1-score": 0.9749263149155216,
+        "support": 604.0
+      },
+      "weighted avg": {
+        "precision": 0.9764959791863765,
+        "recall": 0.9751655629139073,
+        "f1-score": 0.9752263886762088,
+        "support": 604.0
+      }
+    },
+    "matrix": [
+      [
+        324,
+        15
+      ],
+      [
+        0,
+        265
+      ]
+    ]
+  },
+  "squat": {
+    "train": 4160,
+    "test": 853,
+    "exact_overlap": 0,
+    "positive": "down",
+    "hashes": [
+      "63d88d1c77d4b1bfbefe17e2d7652cfd7884b6c5f86eebeadb01e64e06915c97",
+      "2a53ff75b995056a781f53be5cfa7f38237c8c9d7a936ceed597a46345924aca"
+    ],
+    "scores": {
+      "False": {
+        "precision": 1.0,
+        "recall": 0.9810874704491725,
+        "f1-score": 0.9904534606205251,
+        "support": 423.0
+      },
+      "True": {
+        "precision": 0.9817351598173516,
+        "recall": 1.0,
+        "f1-score": 0.9907834101382489,
+        "support": 430.0
+      },
+      "accuracy": 0.9906213364595545,
+      "macro avg": {
+        "precision": 0.9908675799086758,
+        "recall": 0.9905437352245863,
+        "f1-score": 0.990618435379387,
+        "support": 853.0
+      },
+      "weighted avg": {
+        "precision": 0.9907926362502475,
+        "recall": 0.9906213364595545,
+        "f1-score": 0.9906197892167985,
+        "support": 853.0
+      }
+    },
+    "matrix": [
+      [
+        415,
+        8
+      ],
+      [
+        0,
+        430
+      ]
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+--- /Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_16/tmp/initial/tests/unit/A09/test_pairing_revision.py	2026-12-23 16:03:50
++++ tests/unit/A09/test_pairing_revision.py	2026-12-23 16:05:54
+@@ -915,3 +915,127 @@
+     assert after == before
+     assert any(expected_reason in note for note in rejected.notes)
+     assert after["view"]["counts"]["event_units"] == 2
++
++
++# ---------------------------------------------------------------- batch 7_15
++def _batch7_15_xy_flow():
++    """Real A15 X7/Y8 flow from reports/codex_review/batch7_15/extra.py."""
++
++    state = CoordinationLedger(
++        session_id=SESSION,
++        set_id=SET,
++        limits={"t3_wait_ms": 500.0, "clock_group_id": CLOCK},
++    )
++    state.ingest(event("left", 7, 3000.0, prefix="rep-X"), message_id="X")
++    state.ingest(event("right", 8, 1000.0, prefix="rep-Y"), message_id="Y")
++    ledger = RepetitionLedger(session_id=SESSION, set_id=SET)
++    ledger.ingest_candidates(
++        main=[
++            candidate("left", "X7", 3000.0, 4200.0),
++            candidate("right", "Y8", 1000.0, 2200.0),
++        ]
++    )
++    state.advance_watermark(9000.0)
++    old = copy.deepcopy(list(state.snapshot().finalized_receipts))
++    assert len(old) == 2 and all(r["payload"]["pairing_status"] == "unpaired" for r in old)
++    assert {tuple(r["payload"]["member_ids"]) for r in old} == {
++        ("rep-X7",),
++        ("rep-Y8",),
++    }
++
++    state.ingest(
++        event("right", 8, 3020.0, revision=2, prefix="rep-Y"), message_id="Y2"
++    )
++    ledger.ingest_candidates(
++        main=[candidate("right", "Y8", 3020.0, 4220.0, revision=2)]
++    )
++    fresh = copy.deepcopy(list(state.snapshot().finalized_receipts))
++    assert len(fresh) == 1 and fresh[0]["payload"]["pairing_status"] == "paired"
++    assert fresh[0]["payload"]["member_ids"] == ["rep-X7", "rep-Y8"]
++    return ledger, old, fresh
++
++
++def _batch7_15_apply_fresh(api):
++    ledger, old, fresh = _batch7_15_xy_flow()
++    result = _send_pairing_snapshot(ledger, api, fresh)
++    assert result.changed is True and result.counts.event_units == 1
++    assert [g.member_ids for g in result.bilateral_groups] == [("rep-X7", "rep-Y8")]
++    return ledger, old, fresh
++
++
++@pytest.mark.parametrize("api", ["replan", "replace"])
++@pytest.mark.parametrize("reverse", [False, True])
++@pytest.mark.parametrize("revision_variant", ["stale_revision", "matching_revision"])
++def test_batch7_15_clear_member_ids_contradiction_rejected_atomically(
++    api, reverse, revision_variant
++):
++    ledger, old, fresh = _batch7_15_apply_fresh(api)
++    bad = copy.deepcopy(old)
++    right = next(r for r in bad if r["payload"].get("side") == "right")
++    right["payload"]["member_ids"] = []
++    if revision_variant == "matching_revision":
++        right["payload"]["side_revision"] = 2  # coincidentally equals current Y8 rev2
++    before = _batch7_14_observable_state(ledger)
++    rejected = _send_pairing_snapshot(
++        ledger, api, list(reversed(bad)) if reverse else bad
++    )
++    after = _batch7_14_observable_state(ledger)
++    assert rejected.changed is False
++    assert rejected.accepted_evidence_ids == ()
++    assert after == before
++    assert any(
++        "empty_member" in note and "conflict" in note for note in rejected.notes
++    )
++    assert after["view"]["counts"]["event_units"] == 1
++    assert [g["member_ids"] for g in after["view"]["bilateral_groups"]] == [
++        ["rep-X7", "rep-Y8"]
++    ]
++
++
++@pytest.mark.parametrize("api", ["replan", "replace"])
++@pytest.mark.parametrize("reverse", [False, True])
++@pytest.mark.parametrize("variant", ["fresh_right_id", "left_matching_rev", "renamed_roles"])
++def test_batch7_15_clear_member_ids_fresh_id_rejected_atomically(api, reverse, variant):
++    ledger, old, fresh = _batch7_15_apply_fresh(api)
++    if variant == "left_matching_rev":
++        target = next(r for r in old if r["payload"].get("side") == "left")
++    else:
++        target = next(r for r in old if r["payload"].get("side") == "right")
++    one = copy.deepcopy(target)
++    one["id"] = "ev-b7-15-cleared-" + variant.replace("_", "-")
++    one["source_ids"] = ["rep-Y8"]  # provenance only; must not decide emptiness
++    one["payload"]["member_ids"] = []
++    if variant == "renamed_roles":
++        one["payload"]["member_roles"] = {"rep-Y8-other": "right"}
++    before = _batch7_14_observable_state(ledger)
++    rejected = _send_pairing_snapshot(ledger, api, [one])
++    after = _batch7_14_observable_state(ledger)
++    assert rejected.changed is False
++    assert rejected.accepted_evidence_ids == ()
++    assert after == before
++    assert any(
++        "empty_member" in note and "conflict" in note for note in rejected.notes
++    )
++    assert after["view"]["counts"]["event_units"] == 1
++
++
++@pytest.mark.parametrize("api", ["replan", "replace"])
++@pytest.mark.parametrize("reverse", [False, True])
++def test_batch7_15_paired_plus_unpaired_member_mutex_rejected_atomically(api, reverse):
++    ledger, old, fresh = _batch7_15_apply_fresh(api)
++    left_old = next(r for r in old if r["payload"].get("side") == "left")
++    mixed = list(fresh) + [copy.deepcopy(left_old)]
++    before = _batch7_14_observable_state(ledger)
++    rejected = _send_pairing_snapshot(
++        ledger, api, list(reversed(mixed)) if reverse else mixed
++    )
++    after = _batch7_14_observable_state(ledger)
++    assert rejected.changed is False
++    assert rejected.accepted_evidence_ids == ()
++    assert after == before
++    assert any(
++        "paired" in note and "unpaired" in note and "conflict" in note
++        for note in rejected.notes
++    )
++    assert after["view"]["counts"]["event_units"] == 1
++    assert len(after["view"]["receipt_results"]) == 1

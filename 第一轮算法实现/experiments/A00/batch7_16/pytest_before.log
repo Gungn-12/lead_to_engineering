@@ -1,0 +1,107 @@
+FFFFFFFFFFFFFFFF                                                         [100%]
+=================================== FAILURES ===================================
+________ test_contract_fields_are_current_and_waiting_does_not_withdraw ________
+tests/pipeline/test_pairing_order_16.py:90: in test_contract_fields_are_current_and_waiting_does_not_withdraw
+    assert s.snapshot_seq is None
+           ^^^^^^^^^^^^^^
+E   AttributeError: 'CoordinationSnapshot' object has no attribute 'snapshot_seq'
+_ test_unseen_late_watermark_subset_is_rejected_atomically[False-False-replan] _
+tests/pipeline/test_pairing_order_16.py:141: in test_unseen_late_watermark_subset_is_rejected_atomically
+    assert got.submitted and got.ledger_result.changed
+E   AssertionError: assert (False)
+E    +  where False = PairingSubmission(status='blocked_precondition', api='replan', order=None, ledger_result=None, reason='pairing_snapshot_unordered').submitted
+_ test_unseen_late_watermark_subset_is_rejected_atomically[False-False-replace] _
+tests/pipeline/test_pairing_order_16.py:141: in test_unseen_late_watermark_subset_is_rejected_atomically
+    assert got.submitted and got.ledger_result.changed
+E   AssertionError: assert (False)
+E    +  where False = PairingSubmission(status='blocked_precondition', api='replace', order=None, ledger_result=None, reason='pairing_snapshot_unordered').submitted
+_ test_unseen_late_watermark_subset_is_rejected_atomically[False-True-replan] __
+tests/pipeline/test_pairing_order_16.py:137: in test_unseen_late_watermark_subset_is_rejected_atomically
+    assert submit_pairing_snapshot(b, old, api=api).submitted
+E   AssertionError: assert False
+E    +  where False = PairingSubmission(status='blocked_precondition', api='replan', order=None, ledger_result=None, reason='pairing_snapshot_unordered').submitted
+E    +    where PairingSubmission(status='blocked_precondition', api='replan', order=None, ledger_result=None, reason='pairing_snapshot_unordered') = submit_pairing_snapshot(<smartmuscle.repetitions.ledger.RepetitionLedger object at 0x10ebd4b00>, CoordinationSnapshot(session_id='sess-a15-integration', set_id='set-a15-integration', mode='synchronous', generation=0..., 'member_roles': {'rep-R1': 'right'}, 'side': 'right', 'side_revision': 1}},), pending_event_ids=('rep-L1', 'rep-R2')), api='replan')
+_ test_unseen_late_watermark_subset_is_rejected_atomically[False-True-replace] _
+tests/pipeline/test_pairing_order_16.py:137: in test_unseen_late_watermark_subset_is_rejected_atomically
+    assert submit_pairing_snapshot(b, old, api=api).submitted
+E   AssertionError: assert False
+E    +  where False = PairingSubmission(status='blocked_precondition', api='replace', order=None, ledger_result=None, reason='pairing_snapshot_unordered').submitted
+E    +    where PairingSubmission(status='blocked_precondition', api='replace', order=None, ledger_result=None, reason='pairing_snapshot_unordered') = submit_pairing_snapshot(<smartmuscle.repetitions.ledger.RepetitionLedger object at 0x10eb7c9d0>, CoordinationSnapshot(session_id='sess-a15-integration', set_id='set-a15-integration', mode='synchronous', generation=0..., 'member_roles': {'rep-R1': 'right'}, 'side': 'right', 'side_revision': 1}},), pending_event_ids=('rep-L1', 'rep-R2')), api='replace')
+_ test_unseen_late_watermark_subset_is_rejected_atomically[True-False-replan] __
+tests/pipeline/test_pairing_order_16.py:141: in test_unseen_late_watermark_subset_is_rejected_atomically
+    assert got.submitted and got.ledger_result.changed
+E   AssertionError: assert (False)
+E    +  where False = PairingSubmission(status='blocked_precondition', api='replan', order=None, ledger_result=None, reason='pairing_snapshot_unordered').submitted
+_ test_unseen_late_watermark_subset_is_rejected_atomically[True-False-replace] _
+tests/pipeline/test_pairing_order_16.py:141: in test_unseen_late_watermark_subset_is_rejected_atomically
+    assert got.submitted and got.ledger_result.changed
+E   AssertionError: assert (False)
+E    +  where False = PairingSubmission(status='blocked_precondition', api='replace', order=None, ledger_result=None, reason='pairing_snapshot_unordered').submitted
+__ test_unseen_late_watermark_subset_is_rejected_atomically[True-True-replan] __
+tests/pipeline/test_pairing_order_16.py:137: in test_unseen_late_watermark_subset_is_rejected_atomically
+    assert submit_pairing_snapshot(b, old, api=api).submitted
+E   AssertionError: assert False
+E    +  where False = PairingSubmission(status='blocked_precondition', api='replan', order=None, ledger_result=None, reason='pairing_snapshot_unordered').submitted
+E    +    where PairingSubmission(status='blocked_precondition', api='replan', order=None, ledger_result=None, reason='pairing_snapshot_unordered') = submit_pairing_snapshot(<smartmuscle.repetitions.ledger.RepetitionLedger object at 0x10eb7f490>, CoordinationSnapshot(session_id='sess-a15-integration', set_id='set-a15-integration', mode='synchronous', generation=0..., 'member_roles': {'rep-R1': 'right'}, 'side': 'right', 'side_revision': 1}},), pending_event_ids=('rep-L1', 'rep-R2')), api='replan')
+_ test_unseen_late_watermark_subset_is_rejected_atomically[True-True-replace] __
+tests/pipeline/test_pairing_order_16.py:137: in test_unseen_late_watermark_subset_is_rejected_atomically
+    assert submit_pairing_snapshot(b, old, api=api).submitted
+E   AssertionError: assert False
+E    +  where False = PairingSubmission(status='blocked_precondition', api='replace', order=None, ledger_result=None, reason='pairing_snapshot_unordered').submitted
+E    +    where PairingSubmission(status='blocked_precondition', api='replace', order=None, ledger_result=None, reason='pairing_snapshot_unordered') = submit_pairing_snapshot(<smartmuscle.repetitions.ledger.RepetitionLedger object at 0x10eb7fce0>, CoordinationSnapshot(session_id='sess-a15-integration', set_id='set-a15-integration', mode='synchronous', generation=0..., 'member_roles': {'rep-R1': 'right'}, 'side': 'right', 'side_revision': 1}},), pending_event_ids=('rep-L1', 'rep-R2')), api='replace')
+___ test_same_watermark_revision_reject_before_leaf_sync_then_retry[replan] ____
+tests/pipeline/test_pairing_order_16.py:160: in test_same_watermark_revision_reject_before_leaf_sync_then_retry
+    assert initial.submitted and initial.ledger_result.changed
+E   AssertionError: assert (False)
+E    +  where False = PairingSubmission(status='blocked_precondition', api='replan', order=None, ledger_result=None, reason='pairing_snapshot_unordered').submitted
+___ test_same_watermark_revision_reject_before_leaf_sync_then_retry[replace] ___
+tests/pipeline/test_pairing_order_16.py:160: in test_same_watermark_revision_reject_before_leaf_sync_then_retry
+    assert initial.submitted and initial.ledger_result.changed
+E   AssertionError: assert (False)
+E    +  where False = PairingSubmission(status='blocked_precondition', api='replace', order=None, ledger_result=None, reason='pairing_snapshot_unordered').submitted
+___ test_reset_wait_low_watermark_new_generation_and_old_generation[replan] ____
+tests/pipeline/test_pairing_order_16.py:196: in test_reset_wait_low_watermark_new_generation_and_old_generation
+    assert submit_pairing_snapshot(b, old, api=api).submitted
+E   AssertionError: assert False
+E    +  where False = PairingSubmission(status='blocked_precondition', api='replan', order=None, ledger_result=None, reason='pairing_snapshot_unordered').submitted
+E    +    where PairingSubmission(status='blocked_precondition', api='replan', order=None, ledger_result=None, reason='pairing_snapshot_unordered') = submit_pairing_snapshot(<smartmuscle.repetitions.ledger.RepetitionLedger object at 0x10eb89ba0>, CoordinationSnapshot(session_id='sess-a15-integration', set_id='set-a15-integration', mode='synchronous', generation=0...er_ids': ['rep-R2'], 'member_roles': {'rep-R2': 'right'}, 'side': 'right', 'side_revision': 1}}), pending_event_ids=()), api='replan')
+___ test_reset_wait_low_watermark_new_generation_and_old_generation[replace] ___
+tests/pipeline/test_pairing_order_16.py:196: in test_reset_wait_low_watermark_new_generation_and_old_generation
+    assert submit_pairing_snapshot(b, old, api=api).submitted
+E   AssertionError: assert False
+E    +  where False = PairingSubmission(status='blocked_precondition', api='replace', order=None, ledger_result=None, reason='pairing_snapshot_unordered').submitted
+E    +    where PairingSubmission(status='blocked_precondition', api='replace', order=None, ledger_result=None, reason='pairing_snapshot_unordered') = submit_pairing_snapshot(<smartmuscle.repetitions.ledger.RepetitionLedger object at 0x10eb7fe10>, CoordinationSnapshot(session_id='sess-a15-integration', set_id='set-a15-integration', mode='synchronous', generation=0...er_ids': ['rep-R2'], 'member_roles': {'rep-R2': 'right'}, 'side': 'right', 'side_revision': 1}}), pending_event_ids=()), api='replace')
+____ test_scope_mismatch_is_blocked_before_ledger_and_sessions_are_isolated ____
+tests/pipeline/test_pairing_order_16.py:246: in test_scope_mismatch_is_blocked_before_ledger_and_sessions_are_isolated
+    assert got.submitted and got.ledger_result.changed
+E   AssertionError: assert (False)
+E    +  where False = PairingSubmission(status='blocked_precondition', api='replan', order=None, ledger_result=None, reason='pairing_snapshot_unordered').submitted
+_____ test_true_empty_withdrawal_restored_and_old_after_it_still_rejected ______
+tests/pipeline/test_pairing_order_16.py:254: in test_true_empty_withdrawal_restored_and_old_after_it_still_rejected
+    assert submit_pairing_snapshot(b, old).submitted
+E   AssertionError: assert False
+E    +  where False = PairingSubmission(status='blocked_precondition', api='replan', order=None, ledger_result=None, reason='pairing_snapshot_unordered').submitted
+E    +    where PairingSubmission(status='blocked_precondition', api='replan', order=None, ledger_result=None, reason='pairing_snapshot_unordered') = submit_pairing_snapshot(<smartmuscle.repetitions.ledger.RepetitionLedger object at 0x10eb7e650>, CoordinationSnapshot(session_id='sess-a15-integration', set_id='set-a15-integration', mode='synchronous', generation=0...er_ids': ['rep-R2'], 'member_roles': {'rep-R2': 'right'}, 'side': 'right', 'side_revision': 1}}), pending_event_ids=()))
+_________ test_order_metadata_is_not_part_of_evidence_identity_digest __________
+tests/pipeline/test_pairing_order_16.py:283: in test_order_metadata_is_not_part_of_evidence_identity_digest
+    order = receipt["payload"].pop("pairing_order")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   KeyError: 'pairing_order'
+=========================== short test summary info ============================
+FAILED tests/pipeline/test_pairing_order_16.py::test_contract_fields_are_current_and_waiting_does_not_withdraw
+FAILED tests/pipeline/test_pairing_order_16.py::test_unseen_late_watermark_subset_is_rejected_atomically[False-False-replan]
+FAILED tests/pipeline/test_pairing_order_16.py::test_unseen_late_watermark_subset_is_rejected_atomically[False-False-replace]
+FAILED tests/pipeline/test_pairing_order_16.py::test_unseen_late_watermark_subset_is_rejected_atomically[False-True-replan]
+FAILED tests/pipeline/test_pairing_order_16.py::test_unseen_late_watermark_subset_is_rejected_atomically[False-True-replace]
+FAILED tests/pipeline/test_pairing_order_16.py::test_unseen_late_watermark_subset_is_rejected_atomically[True-False-replan]
+FAILED tests/pipeline/test_pairing_order_16.py::test_unseen_late_watermark_subset_is_rejected_atomically[True-False-replace]
+FAILED tests/pipeline/test_pairing_order_16.py::test_unseen_late_watermark_subset_is_rejected_atomically[True-True-replan]
+FAILED tests/pipeline/test_pairing_order_16.py::test_unseen_late_watermark_subset_is_rejected_atomically[True-True-replace]
+FAILED tests/pipeline/test_pairing_order_16.py::test_same_watermark_revision_reject_before_leaf_sync_then_retry[replan]
+FAILED tests/pipeline/test_pairing_order_16.py::test_same_watermark_revision_reject_before_leaf_sync_then_retry[replace]
+FAILED tests/pipeline/test_pairing_order_16.py::test_reset_wait_low_watermark_new_generation_and_old_generation[replan]
+FAILED tests/pipeline/test_pairing_order_16.py::test_reset_wait_low_watermark_new_generation_and_old_generation[replace]
+FAILED tests/pipeline/test_pairing_order_16.py::test_scope_mismatch_is_blocked_before_ledger_and_sessions_are_isolated
+FAILED tests/pipeline/test_pairing_order_16.py::test_true_empty_withdrawal_restored_and_old_after_it_still_rejected
+FAILED tests/pipeline/test_pairing_order_16.py::test_order_metadata_is_not_part_of_evidence_identity_digest
+16 failed in 0.19s

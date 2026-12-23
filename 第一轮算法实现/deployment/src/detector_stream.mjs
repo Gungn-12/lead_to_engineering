@@ -89,6 +89,37 @@ function causalRowFromHistory(history, mode) {
   return out;
 }
 
+/** A17 batch7_09: each channel has an independent u32 seq origin and wraps at
+ * 2^32.  DetectorState._calibrateSourceOrigins only calibrates an origin when a
+ * source block containing every required channel is seen: origin[ch] is that
+ * block's seq_start (u32).  Later ordering uses the u32-unwrapped relative count
+ * (seq_start - origin) >>> 0, so missing first packets, independent starts,
+ * shared shifts and wraps share the source block identity.  It never uses t0
+ * anchors, uncalibrated seq/fs, sample_index_start (first-seen-relative), :cN,
+ * time sort or overlap. */
+function unwrapRelativeSeq(seq, origin) {
+  return ((Number(seq) >>> 0) - (Number(origin) >>> 0)) >>> 0;
+}
+
+function splitAcceptedBySourceOrder(accepted, sourceOrderMs) {
+  if (typeof sourceOrderMs !== "function") {
+    throw new DetectorStateError("source_order_unresolvable", "source-order calibration is required");
+  }
+  const groups = [];
+  const where = new Map();
+  for (const c of accepted) {
+    const key = sourceOrderMs(c);
+    if (key === null || key === undefined || !Number.isFinite(key)) {
+      throw new DetectorStateError("source_order_unresolvable", "accepted chunk lacks a calibrated source sequence for continuity ordering");
+    }
+    let i = where.get(key);
+    if (i === undefined) { i = groups.length; where.set(key, i); groups.push([]); }
+    groups[i].push(c);
+  }
+  groups.sort((a, b) => sourceOrderMs(a[0]) - sourceOrderMs(b[0]));
+  return groups;
+}
+
 export class DetectorState {
   constructor({
     mode = "emg_imu_flex",
@@ -188,6 +219,9 @@ export class DetectorState {
     this._coverage = { emg: null, imu: null, flex: null };
     this._coverageAvail = { emg: null, imu: null, flex: null };
     this._continuity = { emg: null, imu: null, flex: null };
+    this._sourceSeqOrigin = { emg: null, imu: null, flex: null };
+    this._sourceOriginCalibrated = false;
+    this._sourceOriginCalibratedFor = null;
     this._nextSampleIndex = { emg: 0, imu: 0, flex: 0 };
     this._lastT = { emg: null, imu: null, flex: null };
     this._binSamples = new Map();
@@ -214,9 +248,9 @@ export class DetectorState {
     this._clockSegmentId = null;
   }
 
-  _softResetPath(reason, newStartMs = null, resetRest = true) {
+  _softResetPath(reason, newStartMs = null, resetRest = true, interruptAvailableAtMs = null) {
     this._diagnostics.push(`reset:${reason}`);
-    this._finishActiveInterrupted(reason);
+    this._finishActiveInterrupted(reason, interruptAvailableAtMs);
     this._segmentId += 1;
     for (const ch of ["emg", "imu", "flex"]) {
       this._coverage[ch] = null;
@@ -291,22 +325,50 @@ export class DetectorState {
     this._active = null;
   }
 
-  _finishActiveInterrupted(reason) {
+  _finishActiveInterrupted(reason, availableAtMs = null) {
     if (this._active === null) return;
     const a = this._active;
+    // batch7_11: a rollback of the new segment's timestamps must never make
+    // the interrupted candidate visible before old-segment evidence, the
+    // enter confirmation, its event time or its physical end.  Take the
+    // maximum of all known lower bounds plus the actual trigger evidence.
+    let lower = Math.max(
+      Number(a.startBoxIndex) * BIN_MS,
+      (Number(a.lastActiveBoxIndex) + 1) * BIN_MS,
+      Number.isFinite(Number(a.enterConfirmAvailableAtMs)) ? Number(a.enterConfirmAvailableAtMs) : -Infinity,
+      this._lastAvailableAtMs !== null && Number.isFinite(Number(this._lastAvailableAtMs)) ? Number(this._lastAvailableAtMs) : -Infinity,
+      availableAtMs !== null && availableAtMs !== undefined && Number.isFinite(Number(availableAtMs)) ? Number(availableAtMs) : -Infinity,
+    );
+    if (!Number.isFinite(lower)) lower = null;
     this._finishActive({
       endIndex: a.lastActiveBoxIndex + 1,
       maxProbability: a.maxProbability,
       complete: false,
       status: "interrupted",
       reason,
-      availableAtMs: this._lastAvailableAtMs,
+      availableAtMs: lower,
     });
     this._machineState = "prep";
     this._lowCount = 0;
     this._highCount = 0;
     this._highStartBox = null;
     this._highMaxProb = 0.0;
+  }
+
+  /**
+   * Public switch-path helper: interrupt the active candidate with reason
+   * "path_switch" (complete=false) and return the emitted candidates.  The
+   * caller then discards this state and builds a fresh one for the new route.
+   */
+  interrupt(reason = "path_switch") {
+    this._currentBoxes = [];
+    this._currentCandidates = [];
+    this._diagnostics = [];
+    this._finishActiveInterrupted(reason);
+    const out = this._currentCandidates.slice();
+    this._currentCandidates = [];
+    this._currentBoxes = [];
+    return out;
   }
 
   _thresholds() {
@@ -399,6 +461,72 @@ export class DetectorState {
       const oldAvail = this._coverageAvail[ch];
       this._coverageAvail[ch] = oldAvail === null ? avail : Math.max(oldAvail, avail);
     }
+  }
+
+  _applyOptionalCoverage(acceptedAll) {
+    // Optional channels are not part of this detector path's pass/fail logic,
+    // but their last coverage is still part of the snapshot contract (7B
+    // final_snapshot.coverage.flex).  Track coverage only; do not feed bins.
+    const req = new Set(this.requiredChannels);
+    for (const c of acceptedAll) {
+      const ch = c.channel;
+      if (req.has(ch)) continue;
+      const cid = c.continuity_id;
+      // A17.2: on an optional-channel continuity boundary, refresh the
+      // snapshot to the new local segment's coverage instead of keeping the
+      // maximum from the previous segment (e.g. FLEX t0 rollback 200→100).
+      if (this._continuity[ch] !== null && cid !== null && cid !== undefined && cid !== this._continuity[ch]) {
+        this._coverage[ch] = null;
+        this._coverageAvail[ch] = null;
+      }
+      if (cid !== null && cid !== undefined) this._continuity[ch] = cid;
+      this._applyCoverage(ch, c.coverage_right_ms, c.available_at_ms);
+    }
+  }
+
+  _calibrateSourceOrigins(accepted) {
+    // A17 batch7_09: do not infer a channel's sequence origin from its first
+    // t0 (a time jump between first sightings makes same-packet channels get
+    // different keys).  A source_block_id is the common physical source block:
+    // once a block contains every required channel, subtract the seq_start of
+    // that one block from every required channel (u32 modular).  Earlier
+    // partial-channel blocks get only a provisional local baseline.
+    const req = this.requiredChannels;
+    const reqKey = req.join("|");
+    if (this._sourceOriginCalibratedFor !== reqKey) {
+      this._sourceOriginCalibratedFor = null;
+      this._sourceOriginCalibrated = false;
+    }
+    if (!this._sourceOriginCalibrated) {
+      const byBlock = new Map();
+      for (const c of accepted) {
+        if (!req.includes(c.channel)) continue;
+        const id = c.source_block_id;
+        if (id === null || id === undefined) continue;
+        let list = byBlock.get(id);
+        if (list === undefined) { list = []; byBlock.set(id, list); }
+        list.push(c);
+      }
+      for (const list of byBlock.values()) {
+        if (!req.every((ch) => list.some((c) => c.channel === ch))) continue;
+        for (const ch of req) {
+          const c = list.find((x) => x.channel === ch);
+          this._sourceSeqOrigin[ch] = c.seq_start >>> 0;
+        }
+        this._sourceOriginCalibrated = true;
+        this._sourceOriginCalibratedFor = reqKey;
+        break;
+      }
+    }
+  }
+
+  _sourceOrderMs(c) {
+    const fs = Number(c && c.fs_hz);
+    const seq = Number(c && c.seq_start);
+    if (!Number.isFinite(fs) || fs <= 0 || !Number.isFinite(seq)) return null;
+    const ch = c.channel;
+    if (!(ch in this._sourceSeqOrigin) || this._sourceSeqOrigin[ch] === null) return null;
+    return (unwrapRelativeSeq(seq, this._sourceSeqOrigin[ch]) * 1000) / fs;
   }
 
   _acceptChannelEntry(ch, entry) {
@@ -655,7 +783,11 @@ export class DetectorState {
     this._currentBoxes = [];
     this._currentCandidates = [];
     this._diagnostics = [];
-    const accepted = res && res.accepted ? res.accepted : [];
+    // A17.2: only the channels required by the current detector path take
+    // part.  An optional FLEX gap must not reset EMG+IMU in emg_imu mode.
+    const acceptedAll = res && res.accepted ? res.accepted : [];
+    const accepted = acceptedAll.filter((c) => this.requiredChannels.includes(c.channel));
+    this._applyOptionalCoverage(acceptedAll);
     if (accepted.length === 0) {
       return {
         accepted: false,
@@ -670,6 +802,51 @@ export class DetectorState {
         mode: this.mode,
         diagnostics: [],
         flushed: false,
+      };
+    }
+    const beforeSegment = this._segmentId;
+    // A17.1: one PushResult may contain accepted chunks from more than one
+    // ingest continuity (e.g. after a queued block closes a clock gap).
+    // Consume each continuity separately so the detector does not stitch
+    // incompatible time grids into one candidate.
+    this._calibrateSourceOrigins(accepted);
+    let groups = null;
+    if (this._sourceOriginCalibrated) {
+      groups = splitAcceptedBySourceOrder(accepted, (c) => this._sourceOrderMs(c));
+    } else {
+      // No block with the complete required-channel set has been seen yet.
+      // A single known source block needs no cross-block ordering; several
+      // blocks cannot be safely aligned without a common source block, so
+      // reject explicitly instead of comparing uncalibrated sequences.
+      const ids = new Set(accepted.map((c) => c.source_block_id));
+      if (ids.size === 1 && !ids.has(null) && !ids.has(undefined)) {
+        groups = [accepted];
+      } else {
+        this._diagnostics.push("source_order_unresolvable:uncalibrated_multiple_source_blocks");
+        throw new DetectorStateError(
+          "source_order_unresolvable",
+          "accepted chunks span multiple source blocks before a common required-channel block is available",
+        );
+      }
+    }
+    if (groups.length > 1) {
+      const boxes = [];
+      const candidates = [];
+      const diagnostics = [];
+      let reset = false;
+      for (const group of groups) {
+        const out = this.pushIngest({ accepted: group });
+        boxes.push(...out.boxes);
+        candidates.push(...out.candidates);
+        diagnostics.push(...out.diagnostics);
+        reset = reset || out.reset;
+      }
+      this._applyOptionalCoverage(acceptedAll);
+      return {
+        accepted: true, duplicate: false, reset, resetReason: null,
+        boxes, candidates, pending: this.pending, state: this._machineState,
+        watermarkMs: this.watermarkMs, availableAtMs: this.availableAtMs,
+        mode: this.mode, diagnostics, flushed: false,
       };
     }
     const perCh = { emg: [], imu: [], flex: [] };
@@ -711,7 +888,6 @@ export class DetectorState {
         continuityId: list[0].continuity_id,
       };
     }
-    const beforeSegment = this._segmentId;
     const reasons = [];
     for (const ch of Object.keys(entries)) {
       const cid = entries[ch].continuityId;
@@ -725,8 +901,16 @@ export class DetectorState {
       const starts = Object.values(entries).filter((e) => e.tMs.length > 0).map((e) => Number(e.tMs[0]));
       newStart = Math.min(...starts);
     }
+    // batch7_10 visibility: an interrupted candidate is only visible when the
+    // accepted evidence that proves the interruption is available (never the
+    // previous box's availability).  Use the latest required-channel evidence
+    // availability in this batch; no fixed offset is added.
+    const availabilityValues = Object.values(entries)
+      .map((e) => Number(e.availableAtMs))
+      .filter((v) => Number.isFinite(v));
+    const evidenceAvailableAtMs = availabilityValues.length ? Math.max(...availabilityValues) : null;
     if (reasons.length) {
-      this._softResetPath(reasons.join(";"), newStart);
+      this._softResetPath(reasons.join(";"), newStart, true, evidenceAvailableAtMs);
       for (const ch of Object.keys(entries)) {
         if (entries[ch].continuityId !== undefined && entries[ch].continuityId !== null) {
           this._continuity[ch] = entries[ch].continuityId;
@@ -746,7 +930,7 @@ export class DetectorState {
         }
       }
       if (jump) {
-        this._softResetPath("time_gap_or_regression", newStart);
+        this._softResetPath("time_gap_or_regression", newStart, true, evidenceAvailableAtMs);
         for (const ch of Object.keys(entries)) {
           if (entries[ch].continuityId !== undefined && entries[ch].continuityId !== null) {
             this._continuity[ch] = entries[ch].continuityId;
@@ -768,6 +952,7 @@ export class DetectorState {
       if (entries[ch]) this._acceptChannelEntry(ch, entries[ch]);
     }
     this._closeReadyBoxes();
+    this._applyOptionalCoverage(acceptedAll);
     return {
       accepted: true,
       duplicate: false,

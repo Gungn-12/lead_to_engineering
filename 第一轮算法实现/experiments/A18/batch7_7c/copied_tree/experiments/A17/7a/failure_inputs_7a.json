@@ -1,0 +1,171 @@
+{
+  "schema_version": "a17.7a.failure_inputs.v1",
+  "owner": "A17",
+  "purpose": "minimal failing inputs and expected stable error codes (7A loaders/features)",
+  "cases": [
+    {
+      "id": "dimension_mismatch_13_for_14",
+      "input": {
+        "bundle": "a10_emg_flex_ws_full",
+        "feature_vector_length": 13
+      },
+      "expected_code": "feature_dimension_mismatch",
+      "observed_in": "deployment/tests/01_bundle_loader.test.mjs"
+    },
+    {
+      "id": "feature_order_swapped_first_two",
+      "input": {
+        "bundle": "a08_causal_streaming_emg_imu",
+        "swapped_indices": [
+          0,
+          1
+        ]
+      },
+      "expected_code": "feature_order_mismatch",
+      "observed_in": "deployment/tests/01_bundle_loader.test.mjs"
+    },
+    {
+      "id": "missing_flex_channel",
+      "input": {
+        "signals": {
+          "emg": "5000 samples",
+          "flex": "absent"
+        },
+        "rep_ms": [
+          1000,
+          2000
+        ]
+      },
+      "expected": {
+        "status": "unavailable",
+        "reason": "flex_signal_unavailable",
+        "values": null
+      },
+      "observed_in": "deployment/tests/01_bundle_loader.test.mjs"
+    },
+    {
+      "id": "missing_imu_channel_for_base_features",
+      "input": {
+        "raw": {
+          "emg": "550 samples",
+          "flex": "55 samples",
+          "imu": "absent"
+        }
+      },
+      "expected_code": "missing_modality",
+      "observed_in": "deployment/tests/01_bundle_loader.test.mjs"
+    },
+    {
+      "id": "manifest_mdf_profile_tampered_history_bin256",
+      "input": {
+        "bundle": "a10_emg_flex_ws_full",
+        "mutate": "feature_spec.mdf_profile='history_bin256' + manifest.sha256 recomputed"
+      },
+      "expected_code": "feature_spec_inconsistent",
+      "observed_in": "deployment/tests/01_bundle_loader.test.mjs"
+    },
+    {
+      "id": "explicit_mdf_expectation_history_bin256",
+      "input": {
+        "bundle": "a10_emg_flex_ws_full",
+        "loadModel_expect": {
+          "mdf_profile": "history_bin256"
+        }
+      },
+      "expected_code": "model_compatibility_mismatch",
+      "observed_in": "deployment/tests/01_bundle_loader.test.mjs"
+    },
+    {
+      "id": "model_version_conflict",
+      "input": {
+        "bundle": "a08_causal_streaming_emg_imu",
+        "loadModel_expect": {
+          "model_version": "9.9.9"
+        }
+      },
+      "expected_code": "model_compatibility_mismatch",
+      "observed_in": "deployment/tests/01_bundle_loader.test.mjs"
+    },
+    {
+      "id": "truncated_forest_half",
+      "input": {
+        "bundle": "a08_causal_streaming_emg",
+        "forest_bytes": "half of manifest bytes"
+      },
+      "expected_code": "forest_truncated",
+      "observed_in": "deployment/tests/01_bundle_loader.test.mjs"
+    },
+    {
+      "id": "same_length_forest_byte_flip",
+      "input": {
+        "bundle": "fixtures/a17_fixed_tree_fixture_v1",
+        "mutate": "flip one byte of forest.json"
+      },
+      "expected_code": "forest_digest_mismatch",
+      "observed_in": "deployment/tests/01_bundle_loader.test.mjs"
+    },
+    {
+      "id": "fixture_loaded_as_deployable",
+      "input": {
+        "bundle": "fixtures/a17_fixed_tree_fixture_v1",
+        "allowFixture": false
+      },
+      "expected_code": "bundle_not_deployable",
+      "observed_in": "deployment/tests/01_bundle_loader.test.mjs"
+    },
+    {
+      "id": "exact_class_tie_fixture",
+      "input": {
+        "bundle": "fixtures/a17_tie_fixture_v1",
+        "x": 1.0
+      },
+      "expected": {
+        "probabilities": [
+          0.5,
+          0.5
+        ],
+        "predictedClass": "alpha",
+        "tie": true
+      },
+      "observed_in": "deployment/tests/01_bundle_loader.test.mjs"
+    },
+    {
+      "id": "threshold_equality_fixture",
+      "input": {
+        "bundle": "fixtures/a17_fixed_tree_fixture_v1",
+        "vector": [
+          1.0,
+          0.0
+        ]
+      },
+      "expected": {
+        "predictedClass": "alpha",
+        "note": "x == threshold goes LEFT (<=)"
+      },
+      "observed_in": "deployment/tests/01_bundle_loader.test.mjs"
+    },
+    {
+      "id": "threshold_next_float32_fixture",
+      "input": {
+        "bundle": "fixtures/a17_fixed_tree_fixture_v1",
+        "vector": [
+          1.0000001192092896,
+          0.0
+        ]
+      },
+      "expected": {
+        "predictedClass": "gamma"
+      },
+      "observed_in": "deployment/tests/01_bundle_loader.test.mjs"
+    },
+    {
+      "id": "wrong_model_kind_for_whole_session",
+      "input": {
+        "bundle": "a08_causal_streaming_emg_imu",
+        "call": "classifyWholeSession"
+      },
+      "expected_code": "wrong_model_kind",
+      "observed_in": "deployment/src/inference.mjs"
+    }
+  ]
+}

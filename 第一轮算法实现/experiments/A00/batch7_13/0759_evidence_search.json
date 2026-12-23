@@ -1,0 +1,48 @@
+{
+  "a11_version_audit_json_mtime": "2026-12-23T08:09:19+08:00",
+  "a11_version_audit_py_mtime": "2026-12-23T08:09:19+08:00",
+  "conclusion": "No independent 07:59 original start sample or durable artifact was found in authorized materials. The old start_aggregate value was assigned from the A11 receipt (a11_version_audit.py lines 11-12,27), not a separately recorded start measurement. Do not backfill; treat the 07:59 claim as unknown/unverified. New 09:17 sample is separate supplementary evidence.",
+  "dedicated_start_files": [],
+  "earliest_file_mtime": [
+    "2026-12-23T08:00:04+08:00",
+    "experiments/A00/batch7_12/guard_check_before.err"
+  ],
+  "files_mtime_window_0750_0800": [],
+  "files_top_level_mtime_first5": [
+    [
+      "2026-12-23T08:00:04+08:00",
+      "experiments/A00/batch7_12/guard_check_before.err"
+    ],
+    [
+      "2026-12-23T08:00:07+08:00",
+      "experiments/A00/batch7_12/guard_check_before.exit"
+    ],
+    [
+      "2026-12-23T08:00:07+08:00",
+      "experiments/A00/batch7_12/guard_check_before.out"
+    ],
+    [
+      "2026-12-23T08:00:10+08:00",
+      "experiments/A00/batch7_12/verify09_before.err"
+    ],
+    [
+      "2026-12-23T08:00:13+08:00",
+      "experiments/A00/batch7_12/verify09_before.exit"
+    ]
+  ],
+  "mentions": [
+    {
+      "line": 19,
+      "path": "docs/integration/batch7_12_a00_recheck.md",
+      "text": "开工（07:59，尚未改任何代码）与收尾独立重算结果相同；与 A00 上次交付"
+    },
+    {
+      "line": 1547,
+      "path": "reports/handoff/A00_交接报告.md",
+      "text": "开工（07:59）与收尾同值；相比 A00 上轮交付仅 `smartmuscle/phase/state.py` 改变"
+    }
+  ],
+  "method": "read-only scan of A00 batch7_12 D and its report plus handoff for textual 07:59 mentions; list file mtimes; looked for a dedicated start sample. Did not access shell history or credentials.",
+  "schema_version": "a00.batch7_13.0759_evidence_search.v1",
+  "scope_note": "earliest_file_mtime is top-level prior A00 D files only; tmp contains copied test files with arbitrary mtimes and was excluded."
+}

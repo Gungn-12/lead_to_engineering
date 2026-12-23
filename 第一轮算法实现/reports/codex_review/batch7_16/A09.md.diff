@@ -1,0 +1,78 @@
+--- /Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_16/tmp/initial/docs/modules/A09.md	2026-12-23 16:03:50
++++ docs/modules/A09.md	2026-12-23 16:06:50
+@@ -8,6 +8,7 @@
+ > 第 7 批第一阶段 followup / A09.1a/1b：paired receipt 缺 group_event_id、声明 paired 但只剩一个成员 → 同样在写入前整份原子拒绝；§14。
+ > 第 7 批第一阶段补修 04 / A09. Spec1：同一快照的组号冲突（含原始键规范化碰撞）在写入前按重建同一规范组键整份原子拒绝；§15。
+ > 第 7 批追加补修 06 / A09. Spec3：同一完整快照内同步组与交替关系共享/规范化碰撞组号 → 跨类型组号身份统一核查、写入前整份原子拒绝；§16。
++> 第 7 批补修 15 / batch7_15：空 member_ids 但保留成员声明、paired+unpaired 同一成员 → 完整快照成员互斥/矛盾声明原子拒绝；§18。
+ > 工程根 E：`/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现`
+ > 专属代码：`smartmuscle/repetitions/` · 配置：`configs/A09/`
+ > 测试：`tests/unit/A09/` · 证据：`experiments/A09/`
+@@ -904,3 +905,67 @@
+   **A09-B7-R5**（本轮未 bump，避免改旧实验/样本/生成器；补修标识 batch7_14）。
+   独立输入摘要 `source_sha_compare.json` 见 D；
+   并行 A15 `state.py` 同期变更（不是 A09）。
++
++
++---
++
++## 18. 第 7 批补修 15（A09-B7-R5 + batch7_15，2026-12-23）：矛盾成员声明的完整快照
++
++依据 `reports/codex_review/batch7_15/A09与A15补修验收.md` 与 `extra.py`。
++**上轮的 unpaired revision 校验保留**；本轮只补两个矛盾声明缺口。
++
++* **三组仍失败的输入**（修复前 `verify.py` exit1，19 组中 3 组 false；
++  每组两 API × 两种投递顺序均失败）：
++  1. `clear_member_ids`：A15 先出 X7 左 v1 [3000,4200]、Y8 右 v1 [1000,2200]
++     两张未配对快照并保留；Y8 v2 [3020,4220] 同步 A09 叶并提交新完整快照，
++     units=1。只把旧右回执 `payload.member_ids=[]`，但仍保留
++     `member_roles={"rep-Y8":"right"}`、`side="right"`、`side_revision=1`。
++     旧 `_invalid_unpaired_snapshot_reason` 的 `if not member_ids: return None`
++     放行；旧左回执与它一起送达时把有效组撤掉，**units 1→2**（4 例均
++     `changed=True、unchanged=False、accepted 非空`）。
++  2. `clear_member_ids_fresh_id`：把该矛盾右回执换成新证据 ID 单独提交
++     （不靠历史摘要、特定 ID、字段顺序或固定侧别）仍被放行并撤组；
++     4 例 units 1→2。
++  3. `paired_plus_unpaired`：把 fresh 的真实同步 paired 回执与旧左未配对
++     回执（X7 rev1，与当前叶修订相同）混合。旧代码保留 sync group（units=1）
++     却接受额外 unpaired evidence，`receipt_results` 同时出现 `grouped` 与
++     `unpaired`（`unchanged=False、accepted 非空`）；4 例失败。
++* **修复**（仅 `smartmuscle/repetitions/ledger.py`）：
++  - `_invalid_unpaired_snapshot_reason` 的空 `member_ids` 分支不再立即通过：
++    若 `member_roles` 非空、或 `side/side_revision/left_id/left_revision/
++    right_id/right_revision` 仍有非 None 声明 → `invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict`；
++    `member_roles` 显式非 Mapping → `..._member_roles_type`。`source_ids` 是溯源
++    不是成员声明，单独非空不拒绝；真正无成员（member_roles 空/缺、无上述身份
++    字段）的 empty trace 与 `[]` 主动撤配仍合法。
++  - `_invalid_snapshot_reason` 收集 `unpaired_members` 与 `seen_members`（所有
++    paired，含 sync/alternating）；循环结束后若交集非空 →
++    `invalid_pairing_snapshot_member_paired_unpaired_conflict`。循环后判定不依赖
++    遍历/evidence-id 排序；成员不能在同一完整快照中同时 grouped 与 unpaired。
++  - 仍在 phase 1（evidence 写入、receipt 退休、history、notice 之前）整批拒绝：
++    `changed=False`、`accepted_evidence_ids=()`、notes 为
++    `stale_pairing_snapshot_rejected:<reason>`；active groups、leaves、counts、
++    evidence content/digest、retired receipts、history、notices、clock/counter
++    全部不变。
++* **修前/修后**：`extra_before.stdout.json`（exit0）有 16 个 A09 case ×4=64
++  行；三组 `clear_member_ids` / `clear_member_ids_fresh_id` /
++  `paired_plus_unpaired` 均为 0/4 ok。`extra_after.stdout.json` 为 4/4×3；
++  `verify_before`（exit1）failed = 这 3 个；`verify_after`（exit0）
++  **19/19 true，failed=[]**（prior_15 与 A15.chain/A15.reset 均 true）。
++  `before_after_contrast.json` 有逐行前后对照和 verify check 前后真值。
++  修复前 `paired_plus_unpaired` 的 `receipt_results` 是 `['grouped','unpaired']`；
++  修后被拒且 `accepted=[]`；clear 两组的 units 修复前 2（撤组）→修复后 1。
++* **保留正例**：`empty_withdraw`（[] 主动撤配）、`empty_memberless`、
++  `legit_empty_trace`（含 source_ids=['trace'] 非空）、`current_unpaired`、
++  `valid_unpaired`、`replay`、`dup` 精确幂等，以及 prior_15 的 stale/revision/
++  role/type/side 拒绝、同/交替模式既有约定。**默认增量 append** 路径未改
++  （`_invalid_snapshot_reason` 只在完整 replan/replace_existing 前置）。
++* **测试**：`tests/unit/A09/test_pairing_revision.py` 追加 24 条 batch7_15
++  参数化回归（8 clear_member_ids×revision_variant；12 fresh-id/换侧/改名；
++  4 paired_plus_unpaired）。修前 **24 failed / 0 passed**；修后 **24 passed**。
++  `/opt/anaconda3/bin/python3 -B -m pytest -p no:cacheprovider -q --tb=short
++  tests/unit/A09 tests/unit/A15/test_a09_receipts.py` → **187 passed in 0.63s**
++  （A09 184 + A15 3）；A09 单独 184 passed；ruff All checks passed。
++* **未纳入 / 限制**：`watermark_observation_only` 仍是 unseen 2700ms 子集
++  2→3、seen 2→2；不在本轮排序/重置语义修复范围；GAP-02 与 8 个历史失败
++  另列。`MODULE_VERSION` 仍 A09-B7-R5；配置/A15/共享契约未改。未跑全库、
++  D2/A18 正式复验/冻结/生产接管/真机/A19；未启动其他代理。

@@ -1,0 +1,1245 @@
+{
+ "schema_version": "a18.acceptance.batch4.by_id.v1",
+ "acceptance_version": "A18-B4-R1",
+ "summary": {
+  "total": 13,
+  "pass": 11,
+  "fail": 0,
+  "blocked": 2,
+  "not_run": 0,
+  "not_applicable": 0
+ },
+ "by_id": {
+  "A09-01": {
+   "id": "A09-01",
+   "title": "A09-01 [0,3000) 两空隙得三段；左右恰 500ms 允许、499ms 不切",
+   "owner": "A09",
+   "requirement": "02_验收清单.md A09-01",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "A09_01_historical_split_boundaries_exact",
+     "status": "pass",
+     "expected": {
+      "main_segments": [
+       [
+        0.0,
+        600.0
+       ],
+       [
+        800.0,
+        1500.0
+       ],
+       [
+        1700.0,
+        3000.0
+       ]
+      ],
+      "exact_500_segments": [
+       [
+        0.0,
+        500.0
+       ],
+       [
+        1000.0,
+        1500.0
+       ]
+      ],
+      "left_499_segments": [
+       [
+        0.0,
+        1500.0
+       ]
+      ],
+      "right_499_segments": [
+       [
+        0.0,
+        1500.0
+       ]
+      ]
+     },
+     "actual": {
+      "main_segments": [
+       [
+        0.0,
+        600.0
+       ],
+       [
+        800.0,
+        1500.0
+       ],
+       [
+        1700.0,
+        3000.0
+       ]
+      ],
+      "exact_500_segments": [
+       [
+        0.0,
+        500.0
+       ],
+       [
+        1000.0,
+        1500.0
+       ]
+      ],
+      "left_499_segments": [
+       [
+        0.0,
+        1500.0
+       ]
+      ],
+      "right_499_segments": [
+       [
+        0.0,
+        1500.0
+       ]
+      ]
+     },
+     "tolerance": "discrete ms",
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A09/historical_split_check.json",
+     "sha256": "3710bde2f8be659fcd0fcf36f32ed7662c0066832209dda06867b8f07b1c2288"
+    },
+    {
+     "path": "docs/modules/A09.md",
+     "sha256": "05e39eef547c59300f22ae55f01d2a23136de29db620a718a516d402b9711aab"
+    },
+    {
+     "path": "experiments/A09/samples/index.json",
+     "sha256": "52b3a4f09582431a83e6cb88aaf001613f8248d3c68a7f8d9efd120804241a77"
+    }
+   ],
+   "first_deviation": null
+  },
+  "A09-02": {
+   "id": "A09-02",
+   "title": "A09-02 同一间隙 top_hold / bottom_release+往返 / FLEX未标定 三决策；重复不累计",
+   "owner": "A09",
+   "requirement": "02_验收清单.md A09-02",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "top_hold_same_gap_no_split_handoff_A11",
+     "status": "pass",
+     "expected": {
+      "completed_roundtrip": 1,
+      "event_units": 1,
+      "pending": 0,
+      "event_count": 1,
+      "split_decision": "top_hold_route_a11",
+      "handoff": "A11",
+      "handoff_count": 1
+     },
+     "actual": {
+      "completed_roundtrip": 1,
+      "event_units": 1,
+      "pending": 0,
+      "event_count": 1,
+      "split_decision": "top_hold_route_a11",
+      "handoff": "A11",
+      "handoff_count": 1
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    },
+    {
+     "name": "bottom_release_with_direction_roundtrip_splits_two",
+     "status": "pass",
+     "expected": {
+      "completed_roundtrip": 2,
+      "event_units": 2,
+      "pending": 0,
+      "event_count": 2,
+      "intervals": [
+       [
+        0.0,
+        600.0
+       ],
+       [
+        800.0,
+        3000.0
+       ]
+      ],
+      "split_decision": "deployment_bottom_release_roundtrip_split",
+      "split_branch": "deployment",
+      "replacement_count": 1
+     },
+     "actual": {
+      "completed_roundtrip": 2,
+      "event_units": 2,
+      "pending": 0,
+      "event_count": 2,
+      "intervals": [
+       [
+        0.0,
+        600.0
+       ],
+       [
+        800.0,
+        3000.0
+       ]
+      ],
+      "split_decision": "deployment_bottom_release_roundtrip_split",
+      "split_branch": "deployment",
+      "replacement_count": 1
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    },
+    {
+     "name": "repeated_replacement_message_no_accumulation",
+     "status": "pass",
+     "expected": {
+      "repeat_count": 2,
+      "changed": false,
+      "new_events": 0,
+      "new_notices": 0
+     },
+     "actual": {
+      "repeat_count": 2,
+      "changed": false,
+      "new_events": 0,
+      "new_notices": 0
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    },
+    {
+     "name": "uncalibrated_flex_refuses_split_keeps_single",
+     "status": "pass",
+     "expected": {
+      "completed_roundtrip": 1,
+      "event_units": 1,
+      "pending": 0,
+      "event_count": 1,
+      "split_decision": "no_split_uncalibrated",
+      "handoff_count": 0
+     },
+     "actual": {
+      "completed_roundtrip": 1,
+      "event_units": 1,
+      "pending": 0,
+      "event_count": 1,
+      "split_decision": "no_split_uncalibrated",
+      "handoff_count": 0
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A09/historical_split_check.json",
+     "sha256": "3710bde2f8be659fcd0fcf36f32ed7662c0066832209dda06867b8f07b1c2288"
+    },
+    {
+     "path": "docs/modules/A09.md",
+     "sha256": "05e39eef547c59300f22ae55f01d2a23136de29db620a718a516d402b9711aab"
+    },
+    {
+     "path": "experiments/A09/samples/index.json",
+     "sha256": "52b3a4f09582431a83e6cb88aaf001613f8248d3c68a7f8d9efd120804241a77"
+    }
+   ],
+   "first_deviation": null
+  },
+  "A09-03": {
+   "id": "A09-03",
+   "title": "A09-03 两相机+臂环同事件只计一次；左臂掉线保留右臂；3079→3139、3106 双边界",
+   "owner": "A09",
+   "requirement": "02_验收清单.md A09-03",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "two_cameras_plus_arm_ring_one_event",
+     "status": "pass",
+     "expected": {
+      "completed_roundtrip": 1,
+      "event_units": 1,
+      "candidate_count": 3,
+      "source_count": 3
+     },
+     "actual": {
+      "completed_roundtrip": 1,
+      "event_units": 1,
+      "candidate_count": 3,
+      "source_count": 3
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    },
+    {
+     "name": "left_arm_dropout_keeps_independent_right_arm_events",
+     "status": "pass",
+     "expected": {
+      "before": 2,
+      "after_reset_right_kept": 2,
+      "after_new_right": 3,
+      "right_side_leaves": 2,
+      "bilateral_groups": 0
+     },
+     "actual": {
+      "before": 2,
+      "after_reset_right_kept": 2,
+      "after_new_right": 3,
+      "right_side_leaves": 2,
+      "bilateral_groups": 0
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    },
+    {
+     "name": "historical_3079_to_3139_through_A09_split_and_A18_matcher",
+     "status": "pass",
+     "expected": {
+      "before_n_pred": 3079,
+      "after_n_pred": 3139,
+      "after_double_boundary_tp": 3106,
+      "after_tail": 33,
+      "after_start_fn": 34,
+      "intervals_equal_R_saved": true
+     },
+     "actual": {
+      "before_n_pred": 3079,
+      "after_n_pred": 3139,
+      "after_double_boundary_tp": 3106,
+      "after_tail": 33,
+      "after_start_fn": 34,
+      "intervals_equal_R_saved": true
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A09/historical_split_check.json",
+     "sha256": "3710bde2f8be659fcd0fcf36f32ed7662c0066832209dda06867b8f07b1c2288"
+    },
+    {
+     "path": "docs/modules/A09.md",
+     "sha256": "05e39eef547c59300f22ae55f01d2a23136de29db620a718a516d402b9711aab"
+    },
+    {
+     "path": "experiments/A09/samples/index.json",
+     "sha256": "52b3a4f09582431a83e6cb88aaf001613f8248d3c68a7f8d9efd120804241a77"
+    }
+   ],
+   "first_deviation": null
+  },
+  "A09-04": {
+   "id": "A09-04",
+   "title": "A09-04 第五批真实 A13 候选重测去重、第六批 A15 回执两次、同步训练计一个汇总事件",
+   "owner": "A09/A13/A15",
+   "requirement": "02_验收清单.md A09-04",
+   "status": "blocked",
+   "subchecks": [
+    {
+     "name": "real_A13_A15_retest",
+     "status": "blocked",
+     "expected": null,
+     "actual": null,
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null,
+     "reason": "A13、A15 尚未交付；本轮只有合成双测回执/视觉样例，不能冒充真实 A13/A15 重测",
+     "missing_upstream": [
+      "A13 视觉运动学与行程达标真实 ElbowTrajectory",
+      "A15 双侧配对真实回执"
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A09/historical_split_check.json",
+     "sha256": "3710bde2f8be659fcd0fcf36f32ed7662c0066832209dda06867b8f07b1c2288"
+    },
+    {
+     "path": "docs/modules/A09.md",
+     "sha256": "05e39eef547c59300f22ae55f01d2a23136de29db620a718a516d402b9711aab"
+    },
+    {
+     "path": "experiments/A09/samples/index.json",
+     "sha256": "52b3a4f09582431a83e6cb88aaf001613f8248d3c68a7f8d9efd120804241a77"
+    }
+   ],
+   "first_deviation": null
+  },
+  "A10-01": {
+   "id": "A10-01",
+   "title": "A10-01 非四整倍长度余数分配；交换前后段 B 不变/P 变；<4 点不能产 P",
+   "owner": "A10",
+   "requirement": "02_验收清单.md A10-01",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "A10_01_feature_remainders_order_sensitivity_minimum_points",
+     "status": "pass",
+     "expected": {
+      "quarters": {
+       "4": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "5": [
+        2,
+        1,
+        1,
+        1
+       ],
+       "6": [
+        2,
+        2,
+        1,
+        1
+       ],
+       "7": [
+        2,
+        2,
+        2,
+        1
+       ],
+       "10": [
+        3,
+        3,
+        2,
+        2
+       ]
+      },
+      "B_order_diff_max_abs": 0.0,
+      "P_order_diff_min_abs": 0.5,
+      "fewer_than_four_rows": {
+       "P_code": "too_few_imu_samples_for_quarters",
+       "B_dimension": 19
+      }
+     },
+     "actual": {
+      "quarters": {
+       "4": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "5": [
+        2,
+        1,
+        1,
+        1
+       ],
+       "6": [
+        2,
+        2,
+        1,
+        1
+       ],
+       "7": [
+        2,
+        2,
+        2,
+        1
+       ],
+       "10": [
+        3,
+        3,
+        2,
+        2
+       ]
+      },
+      "B_order_diff_max_abs": 1.1102230246251565e-16,
+      "P_order_diff_min_abs": 7.0,
+      "fewer_than_four_rows": {
+       "P_code": "too_few_imu_samples_for_quarters",
+       "B_dimension": 19
+      }
+     },
+     "tolerance": "B max diff<=1e-12; P diff>0.5",
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A10/historical_auto_predictions.csv",
+     "sha256": "3c5643b6344c1e0da680086188811cfdc2b7b1be5df700ea32b25492eb5ae19d"
+    },
+    {
+     "path": "experiments/A10/historical_auto_metrics.json",
+     "sha256": "52c1f8e39d9a9670669cc92c4a7200ff2eb37a272b69c92e0bbae7e34f2aee7b"
+    },
+    {
+     "path": "experiments/A10/historical_given_predictions.csv",
+     "sha256": "3c20987e727680449fb1988170b31f874e4a5423e430ed5b9685a50d2fe0ce88"
+    },
+    {
+     "path": "experiments/A10/historical_given_metrics.json",
+     "sha256": "f3782dbf3d8c853e14137caf244360f03d76b89b3ca26a589240294833ae2b66"
+    },
+    {
+     "path": "models/A10/manifest.json",
+     "sha256": "d904f2adad5c8b5c16765ff974c03ef5286c16e7db953640862d5631674b04b6"
+    },
+    {
+     "path": "docs/modules/A10.md",
+     "sha256": "a1e6d1d96dcdd3134fa6d6be34f5c62f81f8393212b66bfdc5d5843e3ba3b86e"
+    }
+   ],
+   "first_deviation": null
+  },
+  "A10-02": {
+   "id": "A10-02",
+   "title": "A10-02 9轴→6轴→无IMU路由、无IMU不回退历史LR、类别词典顺序",
+   "owner": "A10",
+   "requirement": "02_验收清单.md A10-02",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "A10_02_real_model_routing_nine_six_no_imu",
+     "status": "pass",
+     "expected": {
+      "paths": {
+       "nine_axis": "imu9_bp",
+       "six_axis": "imu6_sp",
+       "no_imu": "emg_flex_whole_session"
+      },
+      "no_imu_status": "unavailable",
+      "no_imu_predicted_class": null,
+      "no_imu_reason": "deployment_backup_model_unavailable",
+      "class_order": [
+       "bench",
+       "curl",
+       "fly",
+       "lateral_raise",
+       "shoulder_press"
+      ]
+     },
+     "actual": {
+      "paths": {
+       "nine_axis": "imu9_bp",
+       "six_axis": "imu6_sp",
+       "no_imu": "emg_flex_whole_session"
+      },
+      "no_imu_status": "unavailable",
+      "no_imu_predicted_class": null,
+      "no_imu_reason": "deployment_backup_model_unavailable",
+      "class_order": [
+       "bench",
+       "curl",
+       "fly",
+       "lateral_raise",
+       "shoulder_press"
+      ]
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    },
+    {
+     "name": "feature_order_missing_column_and_class_order_tests_rerun",
+     "status": "pass",
+     "expected": {
+      "pytest": "tests/unit/A10/test_a10_routing.py",
+      "exit_code": 0
+     },
+     "actual": {
+      "pytest": "61 passed for tests/unit/A10 (see experiments/A18/batch4/pytest_A10.log)"
+     },
+     "tolerance": null,
+     "detail": "错序/缺列拒绝与改类别词典顺序验证由 A10 上游测试重跑覆盖。",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A10/historical_auto_predictions.csv",
+     "sha256": "3c5643b6344c1e0da680086188811cfdc2b7b1be5df700ea32b25492eb5ae19d"
+    },
+    {
+     "path": "experiments/A10/historical_auto_metrics.json",
+     "sha256": "52c1f8e39d9a9670669cc92c4a7200ff2eb37a272b69c92e0bbae7e34f2aee7b"
+    },
+    {
+     "path": "experiments/A10/historical_given_predictions.csv",
+     "sha256": "3c20987e727680449fb1988170b31f874e4a5423e430ed5b9685a50d2fe0ce88"
+    },
+    {
+     "path": "experiments/A10/historical_given_metrics.json",
+     "sha256": "f3782dbf3d8c853e14137caf244360f03d76b89b3ca26a589240294833ae2b66"
+    },
+    {
+     "path": "models/A10/manifest.json",
+     "sha256": "d904f2adad5c8b5c16765ff974c03ef5286c16e7db953640862d5631674b04b6"
+    },
+    {
+     "path": "docs/modules/A10.md",
+     "sha256": "a1e6d1d96dcdd3134fa6d6be34f5c62f81f8393212b66bfdc5d5843e3ba3b86e"
+    }
+   ],
+   "first_deviation": null
+  },
+  "A10-03": {
+   "id": "A10-03",
+   "title": "A10-03 自动段 BP 联合 3052/3106；联合 F1 6104/6312；14 维 73.34% 备用对照",
+   "owner": "A10",
+   "requirement": "02_验收清单.md A10-03",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "A10_03_B_BP_SP_joint_and_denominator_from_saved_A10_predictions",
+     "status": "pass",
+     "expected": {
+      "B_joint_correct": 3041,
+      "BP_joint_correct": 3052,
+      "SP_joint_correct": 3036,
+      "BP_double_correct": 3106,
+      "n_ref": 3173,
+      "n_pred": 3139,
+      "denominator": 6312,
+      "BP_joint_f1": 0.9670468948035488
+     },
+     "actual": {
+      "B_joint_correct": 3041,
+      "BP_joint_correct": 3052,
+      "SP_joint_correct": 3036,
+      "BP_double_correct": 3106,
+      "n_ref": 3173,
+      "n_pred": 3139,
+      "denominator": 6312,
+      "BP_joint_f1": 0.9670468948035488
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A10/historical_auto_predictions.csv",
+     "sha256": "3c5643b6344c1e0da680086188811cfdc2b7b1be5df700ea32b25492eb5ae19d"
+    },
+    {
+     "path": "experiments/A10/historical_auto_metrics.json",
+     "sha256": "52c1f8e39d9a9670669cc92c4a7200ff2eb37a272b69c92e0bbae7e34f2aee7b"
+    },
+    {
+     "path": "experiments/A10/historical_given_predictions.csv",
+     "sha256": "3c20987e727680449fb1988170b31f874e4a5423e430ed5b9685a50d2fe0ce88"
+    },
+    {
+     "path": "experiments/A10/historical_given_metrics.json",
+     "sha256": "f3782dbf3d8c853e14137caf244360f03d76b89b3ca26a589240294833ae2b66"
+    },
+    {
+     "path": "models/A10/manifest.json",
+     "sha256": "d904f2adad5c8b5c16765ff974c03ef5286c16e7db953640862d5631674b04b6"
+    },
+    {
+     "path": "docs/modules/A10.md",
+     "sha256": "a1e6d1d96dcdd3134fa6d6be34f5c62f81f8393212b66bfdc5d5843e3ba3b86e"
+    }
+   ],
+   "first_deviation": null
+  },
+  "A10-04": {
+   "id": "A10-04",
+   "title": "A10-04 历史 14 维 LR 拒绝新版 welch_v04；第五批 A07 重训未运行",
+   "owner": "A10/A07",
+   "requirement": "02_验收清单.md A10-04",
+   "status": "blocked",
+   "subchecks": [
+    {
+     "name": "old_history_bin256_model_rejects_welch_v04_whole_session_vector",
+     "status": "pass",
+     "expected": {
+      "historical_profile": "history_bin256",
+      "historical_scope": "rep",
+      "new_profile": "welch_v04",
+      "new_scope": "whole_session",
+      "LR_dimension": 14,
+      "new_dimension": 14,
+      "error_code_prefix": "model_feature_contract_mismatch:mdf_profile",
+      "required_issue_fields": [
+       "mdf_profile",
+       "feature_scope",
+       "feature_version",
+       "algorithm_version"
+      ]
+     },
+     "actual": {
+      "historical_profile": "history_bin256",
+      "historical_scope": "rep",
+      "new_profile": "welch_v04",
+      "new_scope": "whole_session",
+      "LR_dimension": 14,
+      "new_dimension": 14,
+      "error_code_prefix": "model_feature_contract_mismatch:mdf_profile",
+      "a07_retrain_status": "blocked"
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    },
+    {
+     "name": "batch5_A07_whole_session_retrain_and_backup_coverage",
+     "status": "blocked",
+     "expected": null,
+     "actual": null,
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null,
+     "reason": "A07 整次 welch_v04 特征尚未交付，第五批重训/同折对照/备用覆盖率未运行",
+     "missing_upstream": [
+      "A07 分阶段肌电频谱与包络整次 welch_v04 特征与向量",
+      "A10 EMG_FLEX_WS 部署模型"
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A10/historical_auto_predictions.csv",
+     "sha256": "3c5643b6344c1e0da680086188811cfdc2b7b1be5df700ea32b25492eb5ae19d"
+    },
+    {
+     "path": "experiments/A10/historical_auto_metrics.json",
+     "sha256": "52c1f8e39d9a9670669cc92c4a7200ff2eb37a272b69c92e0bbae7e34f2aee7b"
+    },
+    {
+     "path": "experiments/A10/historical_given_predictions.csv",
+     "sha256": "3c20987e727680449fb1988170b31f874e4a5423e430ed5b9685a50d2fe0ce88"
+    },
+    {
+     "path": "experiments/A10/historical_given_metrics.json",
+     "sha256": "f3782dbf3d8c853e14137caf244360f03d76b89b3ca26a589240294833ae2b66"
+    },
+    {
+     "path": "models/A10/manifest.json",
+     "sha256": "d904f2adad5c8b5c16765ff974c03ef5286c16e7db953640862d5631674b04b6"
+    },
+    {
+     "path": "docs/modules/A10.md",
+     "sha256": "a1e6d1d96dcdd3134fa6d6be34f5c62f81f8393212b66bfdc5d5843e3ba3b86e"
+    }
+   ],
+   "first_deviation": null
+  },
+  "A11-01": {
+   "id": "A11-01",
+   "title": "A11-01 1s上举+5s下放：历史固定窗 1200ms，extended target 1020ms；顶端保持只一 phase",
+   "owner": "A11",
+   "requirement": "02_验收清单.md A11-01",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "synthetic_1s_up_5s_down_historical_fixed_vs_extended_target",
+     "status": "pass",
+     "expected": {
+      "baseline_turn_ms": 1200.0,
+      "extended_target_ms": 1020.0,
+      "extended_with_target_ms": 1020.0,
+      "extended_accept_abs_ms": 40.0,
+      "top_hold_phase_count": 1,
+      "top_hold_start_ms": 1030.0,
+      "top_hold_end_ms": 1570.0,
+      "top_hold_complete_with_a04": true
+     },
+     "actual": {
+      "baseline_turn_ms": 1200.0,
+      "extended_with_target_ms": 1020.0,
+      "extended_target_phase": 0.16666666666666666,
+      "extended_search_phase": [
+       0.11666666666666665,
+       0.21666666666666667
+      ],
+      "resolution_turn_time_ms": 1020.0,
+      "four_stage_complete": false,
+      "reasons": [
+       "next_onset_not_observed",
+       "bottom_not_closed"
+      ]
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    },
+    {
+     "name": "synthetic_top_hold_single_phase_no_duplicate_rep",
+     "status": "pass",
+     "expected": {
+      "baseline_turn_ms": 1200.0,
+      "extended_target_ms": 1020.0,
+      "extended_with_target_ms": 1020.0,
+      "extended_accept_abs_ms": 40.0,
+      "top_hold_phase_count": 1,
+      "top_hold_start_ms": 1030.0,
+      "top_hold_end_ms": 1570.0,
+      "top_hold_complete_with_a04": true
+     },
+     "actual": {
+      "top_hold_phase_count": 1,
+      "top_hold_start_ms": 1030.0,
+      "top_hold_end_ms": 1570.0,
+      "phase_types": [
+       "concentric",
+       "top_hold",
+       "eccentric"
+      ],
+      "four_stage_complete": true
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A11/historical_single_turn_predictions.csv",
+     "sha256": "e2373aff550fb03e9585fd8286477536270d685a453a3165769e26ca4269e1d2"
+    },
+    {
+     "path": "experiments/A11/historical_single_turn_metrics.json",
+     "sha256": "16ab0495daf0925245ef44a2d6816f35ddcc80ec9ea1f6cd172a3ddf60f3ef5a"
+    },
+    {
+     "path": "experiments/A11/synthetic_checks.json",
+     "sha256": "a339367dd3cf9d58b4245854cfc1b6a29d30298c1362461f56b6d92f3394daa3"
+    },
+    {
+     "path": "experiments/A11/minimal_example_output.json",
+     "sha256": "d9da6d9a468140c1d53c9b1e78c954123b04a862e0bdacecb468b5cf47062579"
+    },
+    {
+     "path": "docs/modules/A11.md",
+     "sha256": "05c0292dba89cc569745fe97f8cbd2606f27beea252f52e2f02d4779897621d1"
+    }
+   ],
+   "first_deviation": null
+  },
+  "A11-02": {
+   "id": "A11-02",
+   "title": "A11-02 缺 FLEX/主轴退化/视觉遮挡/底部未闭合不虚构阶段，半开无重叠",
+   "owner": "A11",
+   "requirement": "02_验收清单.md A11-02",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "axis_degenerate_no_fabricated_phase_direct",
+     "status": "pass",
+     "expected": {
+      "axis_degenerate_phases": 0,
+      "four_stage_complete": false
+     },
+     "actual": {
+      "axis_degenerate_phases": 0,
+      "axis_phases_empty": true,
+      "four_stage_complete": false,
+      "status": "axis_degenerate",
+      "reasons": [
+       "axis_degenerate"
+      ],
+      "candidate_status": "axis_degenerate"
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    },
+    {
+     "name": "missing_flex_occlusion_bottom_not_closed_upstream_tests_rerun",
+     "status": "pass",
+     "expected": {
+      "pytest": "tests/unit/A11",
+      "exit_code": 0
+     },
+     "actual": {
+      "tests": "57 passed in tests/unit/A11 (see experiments/A18/batch4/pytest_A11.log)"
+     },
+     "tolerance": null,
+     "detail": "缺 FLEX、遮挡、底部未闭合、半开边界等由 A11 上游 57 tests 重跑覆盖。",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A11/historical_single_turn_predictions.csv",
+     "sha256": "e2373aff550fb03e9585fd8286477536270d685a453a3165769e26ca4269e1d2"
+    },
+    {
+     "path": "experiments/A11/historical_single_turn_metrics.json",
+     "sha256": "16ab0495daf0925245ef44a2d6816f35ddcc80ec9ea1f6cd172a3ddf60f3ef5a"
+    },
+    {
+     "path": "experiments/A11/synthetic_checks.json",
+     "sha256": "a339367dd3cf9d58b4245854cfc1b6a29d30298c1362461f56b6d92f3394daa3"
+    },
+    {
+     "path": "experiments/A11/minimal_example_output.json",
+     "sha256": "d9da6d9a468140c1d53c9b1e78c954123b04a862e0bdacecb468b5cf47062579"
+    },
+    {
+     "path": "docs/modules/A11.md",
+     "sha256": "05c0292dba89cc569745fe97f8cbd2606f27beea252f52e2f02d4779897621d1"
+    }
+   ],
+   "first_deviation": null
+  },
+  "A11-03": {
+   "id": "A11-03",
+   "title": "A11-03 双边界匹配 3106 段换向 MAE 7.38/37.42/13.46 ms；四阶段未验证",
+   "owner": "A11",
+   "requirement": "02_验收清单.md A11-03",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "A11_03_historical_single_turn_mae_3106",
+     "status": "pass",
+     "expected": {
+      "n": 3106,
+      "overall_mae_ms": 13.457823567289118,
+      "curl_mae_ms": 37.42356687898089,
+      "noncurl_mae_ms": 7.3841807909604515,
+      "curl_n": 628,
+      "noncurl_n": 2478,
+      "over_100ms": 24,
+      "over_100ms_all_curl": true
+     },
+     "actual": {
+      "n": 3106,
+      "overall_mae_ms": 13.457823567289118,
+      "curl_mae_ms": 37.42356687898089,
+      "noncurl_mae_ms": 7.3841807909604515,
+      "curl_n": 628,
+      "noncurl_n": 2478,
+      "over_100ms": 24,
+      "over_100ms_all_curl": true
+     },
+     "tolerance": "abs<=1e-9 ms",
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A11/historical_single_turn_predictions.csv",
+     "sha256": "e2373aff550fb03e9585fd8286477536270d685a453a3165769e26ca4269e1d2"
+    },
+    {
+     "path": "experiments/A11/historical_single_turn_metrics.json",
+     "sha256": "16ab0495daf0925245ef44a2d6816f35ddcc80ec9ea1f6cd172a3ddf60f3ef5a"
+    },
+    {
+     "path": "experiments/A11/synthetic_checks.json",
+     "sha256": "a339367dd3cf9d58b4245854cfc1b6a29d30298c1362461f56b6d92f3394daa3"
+    },
+    {
+     "path": "experiments/A11/minimal_example_output.json",
+     "sha256": "d9da6d9a468140c1d53c9b1e78c954123b04a862e0bdacecb468b5cf47062579"
+    },
+    {
+     "path": "docs/modules/A11.md",
+     "sha256": "05c0292dba89cc569745fe97f8cbd2606f27beea252f52e2f02d4779897621d1"
+    }
+   ],
+   "first_deviation": null,
+   "notes": "未运行完整四阶段精度/覆盖率（无独立参考标签）。"
+  },
+  "A11-04": {
+   "id": "A11-04",
+   "title": "A11-04 a=37000,b=37452 → t末37450、phase 450/452、FLEX锚37440、37460不影响插值",
+   "owner": "A11",
+   "requirement": "02_验收清单.md A11-04",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "A11_04_phase_grid_denominator_flex_right_clamp_exact",
+     "status": "pass",
+     "expected": {
+      "denominator_ms": 452.0,
+      "first_t_ms": 37000.0,
+      "last_t_ms": 37450.0,
+      "sample_count": 46,
+      "last_phase": 0.995575221238938,
+      "flex_last_source_index": 1872,
+      "flex_last_anchor_ms": 37440.0,
+      "flex_right_clamped_count": 1,
+      "changed_37460_no_effect": true,
+      "missing_terminal_anchor_status": "incomplete",
+      "missing_terminal_anchor_reason": "flex_samples_missing"
+     },
+     "actual": {
+      "denominator_ms": 452.0,
+      "first_t_ms": 37000.0,
+      "last_t_ms": 37450.0,
+      "sample_count": 46,
+      "last_phase": 0.995575221238938,
+      "flex_last_source_index": 1872,
+      "flex_last_anchor_ms": 37440.0,
+      "flex_right_clamped_count": 1,
+      "changed_37460_no_effect": true,
+      "missing_terminal_anchor_status": "incomplete",
+      "missing_terminal_anchor_reason": "flex_samples_missing"
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A11/historical_single_turn_predictions.csv",
+     "sha256": "e2373aff550fb03e9585fd8286477536270d685a453a3165769e26ca4269e1d2"
+    },
+    {
+     "path": "experiments/A11/historical_single_turn_metrics.json",
+     "sha256": "16ab0495daf0925245ef44a2d6816f35ddcc80ec9ea1f6cd172a3ddf60f3ef5a"
+    },
+    {
+     "path": "experiments/A11/synthetic_checks.json",
+     "sha256": "a339367dd3cf9d58b4245854cfc1b6a29d30298c1362461f56b6d92f3394daa3"
+    },
+    {
+     "path": "experiments/A11/minimal_example_output.json",
+     "sha256": "d9da6d9a468140c1d53c9b1e78c954123b04a862e0bdacecb468b5cf47062579"
+    },
+    {
+     "path": "docs/modules/A11.md",
+     "sha256": "05c0292dba89cc569745fe97f8cbd2606f27beea252f52e2f02d4779897621d1"
+    }
+   ],
+   "first_deviation": null
+  },
+  "A05-03": {
+   "id": "A05-03",
+   "title": "A05-03 给定段 AP .923/.939；自动边界 A05-B4 覆盖率/误报；T1 前缀不变（复测 pass）",
+   "owner": "A05",
+   "requirement": "02_验收清单.md A05-03 + 第4批 A05-B4 自动段回测",
+   "status": "pass",
+   "subchecks": [
+    {
+     "name": "given_segment_AP_from_H06",
+     "status": "pass",
+     "expected": {
+      "6D": 0.9233640297276305,
+      "9D": 0.9387397842076101,
+      "n": 3173,
+      "positive": 57
+     },
+     "actual": {
+      "n": 3173,
+      "n_positive": 57,
+      "average_precision": {
+       "2": 0.47849542492273095,
+       "6": 0.9233640297276305,
+       "9": 0.9387397842076101
+      },
+      "detected": {
+       "2": 24,
+       "6": 52,
+       "9": 52
+      },
+      "false_positives": {
+       "2": 12,
+       "6": 4,
+       "9": 3
+      },
+      "missed": {
+       "2": 33,
+       "6": 5,
+       "9": 5
+      }
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    },
+    {
+     "name": "auto_boundary_coverage_false_positive_A05_B4",
+     "status": "pass",
+     "expected": {
+      "n_ref": 3173,
+      "n_auto": 3139,
+      "match_status": {
+       "tp": 3106,
+       "tail": 33
+      },
+      "primary": {
+       "n": 3106,
+       "positive": 56,
+       "negative": 3050,
+       "average_precision": {
+        "2": 0.5076208690827314,
+        "6": 0.8688773540092015,
+        "9": 0.8783966287217114
+       },
+       "detected": {
+        "2": 25,
+        "6": 44,
+        "9": 42
+       },
+       "false_positives": {
+        "2": 9,
+        "6": 10,
+        "9": 9
+       },
+       "missed": {
+        "2": 31,
+        "6": 12,
+        "9": 14
+       }
+      },
+      "sensitivity": {
+       "n": 3139,
+       "average_precision": {
+        "2": 0.5042423583445207,
+        "6": 0.8577775657571262,
+        "9": 0.8656143595422184
+       },
+       "detected": {
+        "2": 25,
+        "6": 44,
+        "9": 42
+       },
+       "false_positives": {
+        "2": 9,
+        "6": 12,
+        "9": 12
+       },
+       "missed": {
+        "2": 31,
+        "6": 12,
+        "9": 14
+       }
+      },
+      "coverage": {
+       "auto_start_link": 1.0,
+       "auto_strict_double_boundary": 0.9894870978018477,
+       "reference_start_link": 0.9892845887173022,
+       "reference_strict_double_boundary": 0.978884336589978
+      },
+      "reference_without_any_auto_prediction": 34,
+      "reference_positive_without_any_auto_prediction": 1,
+      "given_segment_ap_reused": false,
+      "features_available": 3139
+     },
+     "actual": {
+      "n_ref": 3173,
+      "n_auto": 3139,
+      "match_status": {
+       "tp": 3106,
+       "tail": 33
+      },
+      "primary": {
+       "n": 3106,
+       "positive": 56,
+       "negative": 3050,
+       "average_precision": {
+        "2": 0.5076208690827314,
+        "6": 0.8688773540092015,
+        "9": 0.8783966287217114
+       },
+       "detected": {
+        "2": 25,
+        "6": 44,
+        "9": 42
+       },
+       "false_positives": {
+        "2": 9,
+        "6": 10,
+        "9": 9
+       },
+       "missed": {
+        "2": 31,
+        "6": 12,
+        "9": 14
+       }
+      },
+      "sensitivity": {
+       "n": 3139,
+       "average_precision": {
+        "2": 0.5042423583445207,
+        "6": 0.8577775657571262,
+        "9": 0.8656143595422184
+       },
+       "detected": {
+        "2": 25,
+        "6": 44,
+        "9": 42
+       },
+       "false_positives": {
+        "2": 9,
+        "6": 12,
+        "9": 12
+       },
+       "missed": {
+        "2": 31,
+        "6": 12,
+        "9": 14
+       }
+      },
+      "coverage": {
+       "auto_start_link": 1.0,
+       "auto_strict_double_boundary": 0.9894870978018477,
+       "reference_start_link": 0.9892845887173022,
+       "reference_strict_double_boundary": 0.978884336589978
+      },
+      "reference_without_any_auto_prediction": 34,
+      "reference_positive_without_any_auto_prediction": 1,
+      "given_segment_ap_reused": false,
+      "features_available": 3139
+     },
+     "tolerance": null,
+     "detail": "",
+     "first_deviation": null
+    },
+    {
+     "name": "T1_prefix_snapshot_invariance_batch3_retested",
+     "status": "pass",
+     "expected": {
+      "snapshot_count": 14,
+      "unchanged_after_future_branches": true
+     },
+     "actual": {
+      "snapshot_count": 14,
+      "unchanged_after_future_branches": true
+     },
+     "tolerance": null,
+     "detail": "batch3 的 14 快照前缀验证仍通过；本批 A05 tests 29 passed 回归不变。",
+     "first_deviation": null
+    }
+   ],
+   "evidence": [
+    {
+     "path": "experiments/A05/batch4/auto_backtest_result.json",
+     "sha256": "17fb9220c7987c2fc92b003917e968c107aabf10c135ea2328d437cb397bce16"
+    },
+    {
+     "path": "experiments/A05/batch4/auto_loso_metrics.json",
+     "sha256": "3ecc00caba6eac07702ad3363de39e5eccf10e1de652c8f2cecdc3b3d1863d97"
+    },
+    {
+     "path": "experiments/A05/batch4/auto_loso_predictions.csv",
+     "sha256": "c9b067a0d7031118310e14b03c705e1ff3f9b6a65b831246ad0412c7ac214e80"
+    },
+    {
+     "path": "experiments/A05/batch3/loso_predictions.csv",
+     "sha256": "0fa4240b3d7c29ac4c6f4d33854f2e5a3716deb60fe0c62eab2b868dc9cfbd1a"
+    }
+   ],
+   "first_deviation": null,
+   "notes": "第3批该子项曾因缺 A09 自动段为 blocked；第4批 A05-B4 已交付 auto 段回测，故复测通过，旧 batch3 报告保留历史不覆盖。"
+  }
+ }
+}

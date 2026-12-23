@@ -1,12 +1,28 @@
 # SmartMuscle 第一轮算法实现
 
-状态：**第 6 批集成复核完成（A14/A15/A16 + A09 回接 A15），contract
-`1.0.0` 已冻结**（A00 包 `0.2.0.dev0`；集成记录 `A00-B6-I1`；2026-12-21）。
-**第 7 批 A00 准备材料已交付（`A00-B7-PREP-1`）**：固定回放输入、各关键节点
-Python 期望、已冻结源模型清单、契约/依赖状态；**A17 尚未交付、无 Python↔JS
-实测**；本次不接 A19。当前全库 **1249 tests: 1248 passed / 1 failed**，唯一
-失败是既有 A11-B5 测试仍 pin 旧 `A09-B5-R1`（A09-B6 正常升版，A18-B6-D01）；
-真实视频/设备/在线流、端侧与秤仍未接入。
+状态：**第 7 批返修第一轮有限冻结 `A00-B7-RETRY1-FREEZE-1`**（依据最新
+A18-B7-RETRY1-R1：14 编号 = 11 pass / 0 fail / 3 blocked；
+`overall_pass=false`）。只冻结 11 个有独立证据的限定项（S1–S4、P2/P3、
+A17-02/A17-04、A16-02、A11-P6、A09-P4）；**整体验收未通过，不把当前结果
+作为已通过的 A19 联合基线，生产 takeover 仍关闭**。A17-01/A17-03/A00-04
+blocked；旧 candidate 仍 `ready=false`/`dispatch=false`，旧快照保留未改。
+contract `1.0.0`；A00 包 `0.2.0.dev0`。
+**第 7 批第二阶段隔离装配 `A00-B7-06-OFFLINE-1`**：另增显式离线真实部分链
+`build_offline_assembly`（A02→A08→A09→A10→A11 五个 real ModuleBinding）；单场
+29 events、按块29、百场3165 events，0 prompt；A14/A16 等 blocked。**仍非完整
+A00-04/整体通过，未最终冻结、未生产 dispatch/takeover、A19 未接。**
+**第 7 批定向返修 `A00-B7-07-REPAIR-1`**：按并行验收修四类边界——跳时入口
+拒绝/逐 step 校验、A03 来源与配置 guard、磁证据路由、A10/A11 可见时间 unknown/
+来源；新测10、tests/pipeline 73 passed/1 历史 anchor、修后 verify 13/13 true。
+**仍是离线部分链，无完整反馈/生产/A18/A19/冻结；旧 38 场浮点完全同一未承诺。**
+见 [batch7_07_a00_boundary_repair.md](docs/integration/batch7_07_a00_boundary_repair.md)。
+**batch7_08 并行补修 `A00-B7-08-REPAIR-1`**：来源按实测解析路径绑定 canonical 并
+只用可信源加载；磁场按 A10 动作实际时间窗逐动作判定（局部零走六轴/其余 BP）；
+跨通道共同起点+覆盖对齐否则拒绝。新测14、修后 copied verify 16/16 true；仍仅
+离线部分链，旧 A16 anchor 保留，无完整反馈/生产/A18/A19/冻结。见
+[batch7_08_a00_boundary_repair2.md](docs/integration/batch7_08_a00_boundary_repair2.md)。
+**22:24 复核**：A18/Codex 文件未变；A17 自报的 `A17-B7-ROUND3-R1`
+（单 fixed 7B 流 JS 单链，自报 18/18）尚无 A18 独立复验，**不纳入冻结集**。
 
 工程根 E：`/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现`
 
@@ -35,6 +51,22 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B experiments/A00/batch6_integration/integrat
 
 # 第 7 批准备复核（固定回放输入→Python 期望节点；546 模型权重+卡 SHA 重算）
 PYTHONDONTWRITEBYTECODE=1 python3 -B experiments/A00/batch7_prepare/verify_batch7_prepare.py
+
+# 第 7 批最终集成审计（7A/7B/7C、Node parity、W 未改、无秤链；scope_checks_ok 看 JSON）
+PYTHONDONTWRITEBYTECODE=1 python3 -B experiments/A00/batch7_integration/integration_audit.py
+
+# 第 7 批 A18 复验后收尾审计（overall_pass=false；blocked_not_all_passed）
+PYTHONDONTWRITEBYTECODE=1 python3 -B experiments/A00/batch7_closeout/closeout_audit.py
+
+# 第 7 批返修第一轮 A00 候选装配准备（仅候选诊断，不是真实链）
+PYTHONDONTWRITEBYTECODE=1 python3 -B -m pytest -p no:cacheprovider \
+  tests/pipeline/test_candidate_assembly.py tests/pipeline/test_bootstrap.py -q
+
+# 第 7 批返修第一轮有限冻结清单（读 A18-B7-RETRY1-R1；不是整体通过）
+PYTHONDONTWRITEBYTECODE=1 python3 -B experiments/A00/batch7_retry1_freeze/build_freeze_manifest.py
+
+# 第 7 批第二阶段隔离装配：显式离线真实部分链（单场/按块/百场；非生产）
+PYTHONDONTWRITEBYTECODE=1 /opt/anaconda3/bin/python3 -B experiments/A00/batch7_06/run_offline_assembly.py
 
 # 正式 runtime envelope + 空配置：读诊断，投递 T1，输出 no_handlers
 PYTHONDONTWRITEBYTECODE=1 python3 -B experiments/A00/batch2/minimal_example.py
@@ -114,6 +146,23 @@ scikit-learn 1.7.2、joblib 1.5.2；运行依赖增加 `numpy>=2.0,<3`、
   入口/测试清单、A14/A15/A16+A09 回接与回归证据。
 - `experiments/A00/batch7_prepare/`：第 7 批准备（固定回放输入、各节点 Python
   期望、546 源模型 SHA 清单、契约/依赖状态、验证脚本/日志）；**不是** A17 导出。
+- `models/bundles/`、`deployment/`、`configs/A17/`：A17 三轮 **7A/7B/7C** 的实际
+  端侧交付：8 个真实 bundle（A10 full + A08 causal deployment_full 7）+2 fixture；
+  Node 推理/SMB1 影子流/7C PromptLedger 与 RuntimeModeController。**JS 只到
+  A08 candidate / 7C 单点提示；无 JS A09/A11/A16 reference；生产 takeover 关闭。**
+- `experiments/A00/batch7_integration/`：7C + 整体复核、Node parity 重跑结果、
+  W 未改/noscale 审计与 `batch8_baseline_digest.v1.json`（第8批摘要基线）。
+- `experiments/A00/batch7_closeout/`：A18-B7-ALL-R1 复验后的收尾审计
+  （1316 tests/1 failed A11 pin），以及快照路径/SHA 引用复核。
+- `experiments/A00/batch7_retry1_prepare/`：返修第一轮 A00 真实装配前期准备；
+  `candidate_assembly_diagnostics.json`、`empty_bootstrap_diagnostics.json` 与
+  保持未变的 baseline 检查。**候选 ready=false、未集成。**
+- `experiments/A00/batch7_retry1_freeze/`：最新 A18 复验后的有限冻结清单
+  `freeze_manifest.json`（11 个 pass 项冻结、3 blocked 不冻结；48 条 evidence
+  SHA 重算，无缺失/失配）。旧快照未改。
+- `experiments/A00/batch7_06/`：第二阶段隔离装配证据——真实离线
+  A02→A08→A09→A10→A11 的 `run_summary.json`、单场/按块/百场结果、
+  `chunk_comparison.json`（候选 ID 命名差异首差）、old A16 anchor 旁路对照。
 
 ## 公开入口（A01 已复核）
 
@@ -172,6 +221,11 @@ assert result.status == "no_handlers"  # 没有注册真实模块，不冒充算
 - [第 5 批集成记录（A06/A07/A12/A13 回接）](docs/integration/batch5_integration.md)
 - [第 6 批集成记录（A14/A15/A16 回接）](docs/integration/batch6_integration.md)
 - [第 7 批准备（固定回放输入/期望节点/源模型清单/契约依赖）](docs/integration/batch7_preparation.md)
+- [第 7 批集成记录（A17 7A/7B/7C + 整体验收复核）](docs/integration/batch7_integration.md)
+- [第 7 批收尾（A18 复验：blocked_not_all_passed，不得标记通过）](docs/integration/batch7_closeout.md)
+- [第 7 批返修第一轮 · A00 真实装配前期准备](docs/integration/batch7_retry1_a00_assembly_preparation.md)
+- [第 7 批返修第一轮有限冻结（只冻结独立通过项，非整体通过）](docs/integration/batch7_retry1_freeze.md)
+- [第 7 批第二阶段隔离装配 · A00 显式离线部分链](docs/integration/batch7_06_a00_offline_assembly.md)
 - [契约冻结登记](docs/integration/freeze.md)
 - [冻结契约：INTERFACES](contracts/v1/INTERFACES.md)
 - [A01 对接历史：bootstrap](docs/integration/bootstrap.md)

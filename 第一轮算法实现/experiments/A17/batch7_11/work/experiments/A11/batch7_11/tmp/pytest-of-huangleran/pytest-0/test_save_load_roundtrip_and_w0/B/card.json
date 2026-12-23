@@ -1,0 +1,93 @@
+{
+  "applicable_path": "unspecified",
+  "classes": [
+    "bench",
+    "curl",
+    "fly",
+    "lateral_raise",
+    "shoulder_press"
+  ],
+  "estimator": "sklearn.ensemble._forest.RandomForestClassifier",
+  "feature_spec": {
+    "algorithm_version": "a10.imu_features.v1.0.0",
+    "band_hz": null,
+    "branch": "raw",
+    "dimension": 19,
+    "feature_id": "a10_imu_b_19d",
+    "feature_scope": "rep",
+    "feature_version": "1.0.0+imu-b",
+    "mdf_profile": null,
+    "names": [
+      "imu_mean_ax_m_s2",
+      "imu_mean_ay_m_s2",
+      "imu_mean_az_m_s2",
+      "imu_mean_gx_rad_s",
+      "imu_mean_gy_rad_s",
+      "imu_mean_gz_rad_s",
+      "imu_mean_mx_uT",
+      "imu_mean_my_uT",
+      "imu_mean_mz_uT",
+      "imu_std_ax_m_s2",
+      "imu_std_ay_m_s2",
+      "imu_std_az_m_s2",
+      "imu_std_gx_rad_s",
+      "imu_std_gy_rad_s",
+      "imu_std_gz_rad_s",
+      "imu_std_mx_uT",
+      "imu_std_my_uT",
+      "imu_std_mz_uT",
+      "imu_gyro_norm_p95_deg_s"
+    ],
+    "overlap_samples": 0,
+    "profile": "B",
+    "sampling_rate_hz": 100.0,
+    "units": [
+      "m/s^2",
+      "m/s^2",
+      "m/s^2",
+      "rad/s",
+      "rad/s",
+      "rad/s",
+      "uT",
+      "uT",
+      "uT",
+      "m/s^2",
+      "m/s^2",
+      "m/s^2",
+      "rad/s",
+      "rad/s",
+      "rad/s",
+      "uT",
+      "uT",
+      "uT",
+      "deg/s"
+    ],
+    "window_samples": 0,
+    "window_type": "rep_index_ceil_10ms"
+  },
+  "mode": "B",
+  "model_id": "a10_b_custom",
+  "model_version": "1.0.0",
+  "module_version": "A10-B5-R1",
+  "runtime": "python_reference",
+  "schema_version": "a10.model_card.v1",
+  "training": {
+    "feature_profile": "B",
+    "fold_id": "custom",
+    "n_jobs_used": 1,
+    "random_forest": {
+      "class_weight": "balanced_subsample",
+      "max_features": "sqrt",
+      "min_samples_leaf": 2,
+      "n_estimators": 100,
+      "random_state": 20261130
+    },
+    "test_subject_ids": null,
+    "train_example_count": 10,
+    "train_subject_ids": [
+      "S1"
+    ]
+  },
+  "weights_file": "model.joblib",
+  "weights_sha256": "91b3f5ce6c1e5019e3385acb853188b6a528dde6f5b8f7f8da3920e4f0a31df0"
+}

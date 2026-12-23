@@ -1,0 +1,26 @@
+{
+  "schema_version": "a07.history_bin256_reproduction.v1",
+  "module_version": "A07-B5-R1",
+  "config_version": "A07-CFG-B5-R1",
+  "inputs": {
+    "table": "/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_分析结果/逐次动作指标.csv",
+    "table_sha256": "475199f88b20ed55954a2734634b15d571e8b67d90083b1b25ffd04ca4dd5958",
+    "raw_dir": "/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_时序与标签",
+    "n_sessions_loaded": 100
+  },
+  "n_rows": 3173,
+  "n_match_within_table_5dp_rounding": 3173,
+  "max_abs_diff_mdf_hz": 5.000000001587068e-06,
+  "max_abs_diff_rms_uV": 4.999592363219563e-06,
+  "tolerance": {
+    "abs": 5.1e-06,
+    "note": "historical table stores 5-decimal rounded values"
+  },
+  "mismatches": [],
+  "read_only_context_not_an_acceptance": {
+    "n_rows_welch_available": 3173,
+    "max_abs_welch_v04_minus_history_mdf_hz": 1.4123354666261747,
+    "note": "history_bin256 and welch_v04 are different definitions and are not required to agree"
+  },
+  "elapsed_s": 1.47
+}

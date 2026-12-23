@@ -1,0 +1,72 @@
+✔ bundle index: 8 real deployable bundles + 2 explicitly marked fixtures (0.700625ms)
+✔ all real bundle digests, counts, feature orders and source pins match disk (83.013417ms)
+✔ A10 bundle has the frozen welch_v04 whole-session feature spec and is not streaming (19.339333ms)
+✔ A08 bundles are the 7 causal_streaming deployment_full models with <=0 offsets only (8.971917ms)
+✔ expected feature-name order is exactly regenerated from the frozen A08 spec (1.32975ms)
+✔ reject: wrong MDF identity expectation (explicit loadModel expect) (39.646625ms)
+✔ reject: tampered mdf_profile inside the manifest (must also update manifest.sha256) (24.125833ms)
+✔ reject: model-version conflict and wrong dimension expectation (2.260417ms)
+✔ reject: truncated forest and flipped byte digest (2.005375ms)
+✔ reject: forest digest mismatch (manifest unchanged) (1.027916ms)
+✔ reject: fixture bundle cannot be loaded as a deployable bundle by default (0.262625ms)
+✔ reject: wrong feature dimension at inference time (21.6445ms)
+✔ reject: missing modality is not zero-filled (0.759125ms)
+✔ reject: non-finite signal returns unavailable, malformed interval throws (0.298542ms)
+✔ fixture: <= threshold equality, float32-adjacent values, multi-tree averaging and argmax (0.426ms)
+✔ fixture: exact class tie -> first class in class_order, tie flag true (0.1905ms)
+✔ hysteresis thresholds: enter uses >=, exit uses <, confirm_frames enforced (0.215541ms)
+✖ 7A scope guard: processBlock/finalizeSet are reserved and throw A17_7B_NOT_IMPLEMENTED (0.275834ms)
+✔ parity CLI: all 86 fixed-vector checks pass, no first divergence (0.348667ms)
+✔ parity tolerance: only tiny floating differences; discrete fields exact (0.129708ms)
+✔ A10 JS result: 14-d features -> 5-class probabilities -> lateral_raise (0.500542ms)
+✔ A08 JS result: 7 modes, feature dims, tail SHA, positive probabilities and active masks (0.195959ms)
+✔ parity inputs are the exact A00 fixed files (SHA pinned) (0.041458ms)
+✔ welch_v04 window count rule: complete 256-sample windows, step 128 (0.35425ms)
+✔ periodic Hann: 0.5-0.5*cos(2*pi*i/n), sum of squares = 96 for n=256 (0.134125ms)
+✔ radix-2 FFT: delta -> flat spectrum; single cosine -> two symmetric peaks (0.581667ms)
+✔ welch_v04 refusal: window_too_short and zero_power; no silent value (1.171542ms)
+✔ welch_v04 available: MDF in band, band ratios sum to 1, n_windows correct (0.7015ms)
+✔ whole-session refusal for short/out-of-bounds/zero-power input keeps values null (1.998ms)
+✔ percentile linear (numpy default) and A08 feature-name generator (0.793458ms)
+✔ missing modalities are rejected: buildBaseFeatures never zero-fills (0.338083ms)
+ℹ tests 31
+ℹ suites 0
+ℹ pass 30
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 258.304625
+
+✖ failing tests:
+
+test at deployment/tests/01_bundle_loader.test.mjs:373:1
+✖ 7A scope guard: processBlock/finalizeSet are reserved and throw A17_7B_NOT_IMPLEMENTED (0.275834ms)
+  AssertionError [ERR_ASSERTION]: The validation function is expected to return "true". Received false
+  
+  Caught error:
+  
+  A17Error: [A17_SHADOW_NOT_CONFIGURED] call configureShadowRuntime({model, sessionId, sourceIds}) first; 7B is shadow-only (read-only), no takeover
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/01_bundle_loader.test.mjs:374:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: A17Error: [A17_SHADOW_NOT_CONFIGURED] call configureShadowRuntime({model, sessionId, sourceIds}) first; 7B is shadow-only (read-only), no takeover
+        at processBlock (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/src/index.mjs:123:11)
+        at file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/01_bundle_loader.test.mjs:374:23
+        at getActual (node:assert:611:5)
+        at strict.throws (node:assert:759:24)
+        at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/01_bundle_loader.test.mjs:374:10)
+        at Test.runInAsyncScope (node:async_hooks:227:14)
+        at Test.run (node:internal/test_runner/test:1201:25)
+        at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+        at Test.postRun (node:internal/test_runner/test:1330:19)
+        at Test.run (node:internal/test_runner/test:1258:12),
+    operator: 'throws',
+    diff: 'simple'
+  }

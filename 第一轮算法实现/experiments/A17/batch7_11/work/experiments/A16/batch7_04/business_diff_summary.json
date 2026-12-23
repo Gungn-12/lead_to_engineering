@@ -1,0 +1,163 @@
+{
+  "after_checks": {
+    "A16.mdc_type": true,
+    "A16.prompted": true,
+    "control.mdc": true,
+    "control.prompted": true,
+    "control.unprompted.False": true,
+    "control.unprompted.True": true
+  },
+  "after_source": "experiments/A16/batch7_04/business_after.json",
+  "before_checks": {
+    "A16.mdc_type": false,
+    "A16.prompted": false,
+    "control.mdc": true,
+    "control.prompted": true,
+    "control.unprompted.False": true,
+    "control.unprompted.True": true
+  },
+  "before_source": "experiments/A16/batch7_04/business_before.json (run before fix)",
+  "cases": {
+    "mdc_broken": {
+      "after": {
+        "delta": 6.0,
+        "improved": null,
+        "mdc_valid": false,
+        "reasons": [
+          "mdc_invalid",
+          "mdc_conditions_invalid"
+        ],
+        "scope": "same_set_short_term",
+        "status": "observed_change_only"
+      },
+      "before": {
+        "delta": 6.0,
+        "improved": true,
+        "mdc_valid": true,
+        "reasons": [],
+        "scope": "same_set_short_term",
+        "status": "short_term_improvement_observed"
+      }
+    },
+    "mdc_match": {
+      "after": {
+        "delta": 6.0,
+        "improved": true,
+        "mdc_valid": true,
+        "reasons": [],
+        "scope": "same_set_short_term",
+        "status": "short_term_improvement_observed"
+      },
+      "before": {
+        "delta": 6.0,
+        "improved": true,
+        "mdc_valid": true,
+        "reasons": [],
+        "scope": "same_set_short_term",
+        "status": "short_term_improvement_observed"
+      }
+    },
+    "mdc_mismatch": {
+      "after": {
+        "delta": 6.0,
+        "improved": null,
+        "mdc_valid": false,
+        "reasons": [
+          "mdc_invalid",
+          "mdc_condition_mismatch"
+        ],
+        "scope": "same_set_short_term",
+        "status": "observed_change_only"
+      },
+      "before": {
+        "delta": 6.0,
+        "improved": null,
+        "mdc_valid": false,
+        "reasons": [
+          "mdc_invalid",
+          "mdc_condition_mismatch"
+        ],
+        "scope": "same_set_short_term",
+        "status": "observed_change_only"
+      }
+    },
+    "valid_False_prompted_False": {
+      "after": {
+        "delta": 6.0,
+        "improved": true,
+        "mdc_valid": true,
+        "reasons": [],
+        "scope": "next_set_unprompted",
+        "status": "next_set_maintenance_observed"
+      },
+      "before": {
+        "delta": 6.0,
+        "improved": true,
+        "mdc_valid": true,
+        "reasons": [],
+        "scope": "next_set_unprompted",
+        "status": "next_set_maintenance_observed"
+      }
+    },
+    "valid_False_prompted_True": {
+      "after": {
+        "delta": null,
+        "improved": null,
+        "mdc_valid": false,
+        "reasons": [
+          "next_set_had_prompt"
+        ],
+        "scope": "next_set_unprompted",
+        "status": "not_eligible_next_set_prompted"
+      },
+      "before": {
+        "delta": 6.0,
+        "improved": true,
+        "mdc_valid": true,
+        "reasons": [],
+        "scope": "next_set_unprompted",
+        "status": "next_set_maintenance_observed"
+      }
+    },
+    "valid_True_prompted_False": {
+      "after": {
+        "delta": 6.0,
+        "improved": true,
+        "mdc_valid": true,
+        "reasons": [],
+        "scope": "next_set_unprompted",
+        "status": "next_set_maintenance_observed"
+      },
+      "before": {
+        "delta": 6.0,
+        "improved": true,
+        "mdc_valid": true,
+        "reasons": [],
+        "scope": "next_set_unprompted",
+        "status": "next_set_maintenance_observed"
+      }
+    },
+    "valid_True_prompted_True": {
+      "after": {
+        "delta": null,
+        "improved": null,
+        "mdc_valid": false,
+        "reasons": [
+          "next_set_had_prompt"
+        ],
+        "scope": "next_set_unprompted",
+        "status": "not_eligible_next_set_prompted"
+      },
+      "before": {
+        "delta": null,
+        "improved": null,
+        "mdc_valid": false,
+        "reasons": [
+          "next_set_had_prompt"
+        ],
+        "scope": "next_set_unprompted",
+        "status": "not_eligible_next_set_prompted"
+      }
+    }
+  }
+}

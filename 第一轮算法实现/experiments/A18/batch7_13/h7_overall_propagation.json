@@ -1,0 +1,60 @@
+{
+ "schema_version": "a18.batch7_13.h7_overall_propagation.v1",
+ "overall_round_7c_summary": {
+  "total": 11,
+  "pass": 7,
+  "fail": 1,
+  "blocked": 1,
+  "not_run": 2,
+  "not_applicable": 0
+ },
+ "direct_7c_summary": {
+  "total": 11,
+  "pass": 7,
+  "fail": 1,
+  "blocked": 1,
+  "not_run": 2,
+  "not_applicable": 0
+ },
+ "propagation_equal": true,
+ "overall_summary": {
+  "total": 4,
+  "pass": 2,
+  "fail": 0,
+  "blocked": 2,
+  "not_run": 0,
+  "not_applicable": 0
+ },
+ "overall_official_statuses": {
+  "A17-01": "blocked",
+  "A17-02": "pass",
+  "A17-03": "blocked",
+  "A17-04": "pass"
+ },
+ "overall_round_summaries_summary": {
+  "7A": {
+   "total": 10,
+   "pass": 10,
+   "fail": 0,
+   "blocked": 0,
+   "not_run": 0,
+   "not_applicable": 0
+  },
+  "7B": {
+   "total": 11,
+   "pass": 10,
+   "fail": 0,
+   "blocked": 0,
+   "not_run": 1,
+   "not_applicable": 0
+  },
+  "7C": {
+   "total": 11,
+   "pass": 7,
+   "fail": 1,
+   "blocked": 1,
+   "not_run": 2,
+   "not_applicable": 0
+  }
+ }
+}

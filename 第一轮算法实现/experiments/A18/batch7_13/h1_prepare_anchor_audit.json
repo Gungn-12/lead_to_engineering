@@ -1,0 +1,59 @@
+{
+ "schema_version": "a18.batch7_13.h1_prepare_anchor_audit.v1",
+ "source": "tests/pipeline/test_batch7_prepare.py::test_python_expected_nodes_reproduce_on_this_machine",
+ "command_checked": "verify_batch7_prepare.verify_all() / build_batch7_prepare.anchor_summaries()",
+ "verify_all_ok": false,
+ "false_check_keys": [
+  "downstream_anchors_still_match"
+ ],
+ "leaf_diff_count": 4,
+ "leaf_diffs": [
+  {
+   "path": ".a16_prompt_reference_write_order.round2_versions.algorithm",
+   "expected": "A16-B6-R2",
+   "actual": "A16-B7FIX-R5"
+  },
+  {
+   "path": ".a16_prompt_reference_write_order.round2_versions.config",
+   "expected": "A16-CFG-B6-R2",
+   "actual": "A16-CFG-B7FIX-R5"
+  },
+  {
+   "path": ".a16_prompt_reference_write_order.round2_versions.module",
+   "expected": "A16-B6-R2",
+   "actual": "A16-B7FIX-R5"
+  },
+  {
+   "path": ".a16_prompt_reference_write_order.source_round2_evidence_sha256",
+   "expected": "8c98f55bf91ca948cf62f21df25e0297b6f5732eec4bae8629f0a62fae9a6fca",
+   "actual": "00f5df8bcf23f5a854f5b5abd5826f68b9be48f287a1c2c6a266452ecbc2c606"
+  }
+ ],
+ "first_deviation": {
+  "path": ".a16_prompt_reference_write_order.round2_versions.algorithm",
+  "expected": "A16-B6-R2",
+  "actual": "A16-B7FIX-R5"
+ },
+ "all_non_anchor_checks_true": true,
+ "actual_round2_sha_matches_file": true,
+ "actual_round2_versions": {
+  "algorithm": "A16-B7FIX-R5",
+  "config": "A16-CFG-B7FIX-R5",
+  "contract": "1.0.0",
+  "module": "A16-B7FIX-R5"
+ },
+ "expected_round2_versions": {
+  "algorithm": "A16-B6-R2",
+  "config": "A16-CFG-B6-R2",
+  "contract": "1.0.0",
+  "module": "A16-B6-R2"
+ },
+ "actual_round2_sha": "00f5df8bcf23f5a854f5b5abd5826f68b9be48f287a1c2c6a266452ecbc2c606",
+ "expected_round2_sha": "8c98f55bf91ca948cf62f21df25e0297b6f5732eec4bae8629f0a62fae9a6fca",
+ "current_a16_files": {
+  "algorithm_version": "A16-B7FIX-R5",
+  "config_version": "A16-CFG-B7FIX-R5",
+  "coaching_config_sha256": "12821412e8601a95d99b6ba54be8ab0ed3ccd258bd30e664273c9f5bbf534d18"
+ },
+ "reproduced": true
+}

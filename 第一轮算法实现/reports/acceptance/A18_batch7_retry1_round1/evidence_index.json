@@ -1,0 +1,255 @@
+{
+ "schema_version": "a18.acceptance.batch7_retry1.evidence_index.v1",
+ "by_id": {
+  "S1": {
+   "evidence": [
+    {
+     "path": "experiments/A18/batch7_retry1/probes_retry1_old.json",
+     "sha256": "4c51e7e877c6edb0c62b20a3139d37449fb02cda9ef95fce119b6fff252f2d83"
+    },
+    {
+     "path": "experiments/A18/batch7_retry1/probes_retry1_current.json",
+     "sha256": "1c4adadffee780d4a64eb42205b0542552c3f1ee168274ae8d8f026f166bb3cb"
+    },
+    {
+     "path": "reports/codex_review/batch7_01/probes_node.json",
+     "sha256": "55835b1932f5f3b3ef5190124e2ad72699bc2b032e9f2ae97f6c1eb2a2271253"
+    }
+   ]
+  },
+  "S2": {
+   "evidence": [
+    {
+     "path": "experiments/A18/batch7_retry1/probes_retry1_old.json",
+     "sha256": "4c51e7e877c6edb0c62b20a3139d37449fb02cda9ef95fce119b6fff252f2d83"
+    },
+    {
+     "path": "experiments/A18/batch7_retry1/probes_retry1_current.json",
+     "sha256": "1c4adadffee780d4a64eb42205b0542552c3f1ee168274ae8d8f026f166bb3cb"
+    }
+   ]
+  },
+  "S3": {
+   "evidence": [
+    {
+     "path": "experiments/A18/batch7_retry1/probes_retry1_old.json",
+     "sha256": "4c51e7e877c6edb0c62b20a3139d37449fb02cda9ef95fce119b6fff252f2d83"
+    },
+    {
+     "path": "experiments/A18/batch7_retry1/probes_retry1_current.json",
+     "sha256": "1c4adadffee780d4a64eb42205b0542552c3f1ee168274ae8d8f026f166bb3cb"
+    },
+    {
+     "path": "deployment/tests/09_repair1_regression.test.mjs",
+     "sha256": "de92d31af432a6ddc7c10dbc2268c74491041c105577c56023bd1749e3773003"
+    }
+   ]
+  },
+  "S4": {
+   "evidence": [
+    {
+     "path": "experiments/A18/batch7_retry1/probes_retry1_old.json",
+     "sha256": "4c51e7e877c6edb0c62b20a3139d37449fb02cda9ef95fce119b6fff252f2d83"
+    },
+    {
+     "path": "experiments/A18/batch7_retry1/probes_retry1_current.json",
+     "sha256": "1c4adadffee780d4a64eb42205b0542552c3f1ee168274ae8d8f026f166bb3cb"
+    },
+    {
+     "path": "deployment/tests/09_repair1_regression.test.mjs",
+     "sha256": "de92d31af432a6ddc7c10dbc2268c74491041c105577c56023bd1749e3773003"
+    }
+   ]
+  },
+  "P2": {
+   "evidence": [
+    {
+     "path": "experiments/A18/batch7_retry1/codex_probe_py_old.json",
+     "sha256": "92cc1fea0e3ad0fbbc865023af8cac10978adacb4d9066079dd417dd620610ee"
+    },
+    {
+     "path": "experiments/A18/batch7_retry1/codex_probe_py_current.json",
+     "sha256": "b0f143ad7e2b46948bcbe409a8068e923016b41b5b76af33d25c2f40512125b1"
+    },
+    {
+     "path": "experiments/A16/batch7_fix/probe_before.json",
+     "sha256": "92cc1fea0e3ad0fbbc865023af8cac10978adacb4d9066079dd417dd620610ee"
+    },
+    {
+     "path": "experiments/A16/batch7_fix/probe_after.json",
+     "sha256": "b0f143ad7e2b46948bcbe409a8068e923016b41b5b76af33d25c2f40512125b1"
+    }
+   ]
+  },
+  "P3": {
+   "evidence": [
+    {
+     "path": "experiments/A18/batch7_retry1/codex_probe_py_old.json",
+     "sha256": "92cc1fea0e3ad0fbbc865023af8cac10978adacb4d9066079dd417dd620610ee"
+    },
+    {
+     "path": "experiments/A18/batch7_retry1/codex_probe_py_current.json",
+     "sha256": "b0f143ad7e2b46948bcbe409a8068e923016b41b5b76af33d25c2f40512125b1"
+    },
+    {
+     "path": "experiments/A16/batch7_fix/probe_before.json",
+     "sha256": "92cc1fea0e3ad0fbbc865023af8cac10978adacb4d9066079dd417dd620610ee"
+    },
+    {
+     "path": "experiments/A16/batch7_fix/probe_after.json",
+     "sha256": "b0f143ad7e2b46948bcbe409a8068e923016b41b5b76af33d25c2f40512125b1"
+    }
+   ]
+  },
+  "A17-01": {
+   "evidence": [
+    {
+     "path": "experiments/A17/round2/parity_round2_result.json",
+     "sha256": "6ffbbf18b405eecd26a8e4ab89feaa3fc33675d0364a7501f144b40b1b3923cf"
+    },
+    {
+     "path": "experiments/A18/batch7_retry1/node_exports_retry1.json",
+     "sha256": "2d7c83102c71b79f8e65bf9291feca96aef9daf2c0fd625bb583bd427c2cf22d"
+    },
+    {
+     "path": "experiments/A17/round2/final_verification_round2.json",
+     "sha256": "5561d445f84dfa1e5a6ec93fe76d62d26ee3ba8429a3177289e818645918410c"
+    },
+    {
+     "path": "experiments/A17/round2/round2_inputs.v1.json",
+     "sha256": "513e81a81b056c39a5ac5578b521a1344fc3deee8e2c148018d80a94d4b53749"
+    },
+    {
+     "path": "experiments/A00/batch7_retry1_prepare/candidate_assembly_diagnostics.json",
+     "sha256": "511f935f1a80093991378f3628328ab4b83373d9975f4af023a92f5b0818a678"
+    }
+   ]
+  },
+  "A17-02": {
+   "evidence": [
+    {
+     "path": "experiments/A18/batch7_retry1/probes_retry1_current.json",
+     "sha256": "1c4adadffee780d4a64eb42205b0542552c3f1ee168274ae8d8f026f166bb3cb"
+    },
+    {
+     "path": "experiments/A17/round2/parity_round2_result.json",
+     "sha256": "6ffbbf18b405eecd26a8e4ab89feaa3fc33675d0364a7501f144b40b1b3923cf"
+    },
+    {
+     "path": "experiments/A17/repair1/after/final_verification_repair1.json",
+     "sha256": "48240f4ab3197384c59a1698aabcd61b70433ba201d12908d28b0671d1136031"
+    }
+   ]
+  },
+  "A17-03": {
+   "evidence": [
+    {
+     "path": "experiments/A17/round2/parity_round2_result.json",
+     "sha256": "6ffbbf18b405eecd26a8e4ab89feaa3fc33675d0364a7501f144b40b1b3923cf"
+    },
+    {
+     "path": "experiments/A17/round2/round2_inputs.v1.json",
+     "sha256": "513e81a81b056c39a5ac5578b521a1344fc3deee8e2c148018d80a94d4b53749"
+    },
+    {
+     "path": "experiments/A17/7a/source_audit_7a.json",
+     "sha256": "57c25bef3915c9165e9dc62bb1e95bbb158461d3c240720f8ef40992137538d0"
+    },
+    {
+     "path": "configs/A17/round2.config.json",
+     "sha256": "dd394bd801497d9431e7370d780e5745f0d6fdf92e805a910f4f5927d29c1765"
+    }
+   ]
+  },
+  "A17-04": {
+   "evidence": [
+    {
+     "path": "experiments/A17/7a/node_parity_7a_result.json",
+     "sha256": "2116790ff40ad47f82c104e76a5d3519f21d2390821db3b49f45e08fbeebab6a"
+    },
+    {
+     "path": "experiments/A17/7b/parity_7b_result.json",
+     "sha256": "21bb7d304e8bdb94cb05bbe511957ee338947e0139a41eae7b253cbef0ce5a44"
+    },
+    {
+     "path": "experiments/A17/7c/parity_7c_result.json",
+     "sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0"
+    },
+    {
+     "path": "experiments/A17/7c/mode_controller_7c_result.json",
+     "sha256": "77356b62c91beb7f9a22baaae24112eac9fd31b7e7c20ee6ad89118e6b07c742"
+    }
+   ]
+  },
+  "A00-04": {
+   "evidence": [
+    {
+     "path": "experiments/A00/batch7_retry1_prepare/candidate_assembly_diagnostics.json",
+     "sha256": "511f935f1a80093991378f3628328ab4b83373d9975f4af023a92f5b0818a678"
+    },
+    {
+     "path": "configs/runtime/no_scale_candidate.v1.json",
+     "sha256": "c3066775503a6b233822dfdae86b6db6748fdcbb9c0d381e5acb9b1f0334782b"
+    },
+    {
+     "path": "docs/integration/batch7_retry1_a00_assembly_preparation.md",
+     "sha256": "7f73a7aafef61ddf9719639a37c44d7750919394f4943f034bf4e41033bb4670"
+    }
+   ]
+  },
+  "A16-02": {
+   "evidence": [
+    {
+     "path": "experiments/A16/batch7_fix/probe_after.json",
+     "sha256": "b0f143ad7e2b46948bcbe409a8068e923016b41b5b76af33d25c2f40512125b1"
+    },
+    {
+     "path": "experiments/A16/batch7_fix/probe_before.json",
+     "sha256": "92cc1fea0e3ad0fbbc865023af8cac10978adacb4d9066079dd417dd620610ee"
+    },
+    {
+     "path": "experiments/A18/batch7_retry1/logs/pytest_A16.log",
+     "sha256": "c55859545a120a85a89a33d79ff333cfb8405356509f410783cb228796c98e13"
+    }
+   ]
+  },
+  "A11-P6": {
+   "evidence": [
+    {
+     "path": "experiments/A11/batch7_01/upstream_snapshot.json",
+     "sha256": "1e37ac5f345c35a50fdd6050ee9585f085809d766e358b79f3d3ea13a9036d3e"
+    },
+    {
+     "path": "experiments/A18/batch7_retry1/logs/pytest_A11.log",
+     "sha256": "fdb5302be1521baf746816d2adad05d2e7415199d52f769ca023fe847a01c827"
+    },
+    {
+     "path": "experiments/A18/batch7_retry1/logs/pytest_A11_p6_specific.log",
+     "sha256": "a33286c6a594617561f0e2dcac2a49e43285cbd1cba8a7c7c6e90fb2dbe961c8"
+    },
+    {
+     "path": "tests/unit/A11/test_a11_batch5_integration.py",
+     "sha256": "a070a2e1416d54b3aa5fd04abadd021e869f5512af47cd1359a50c2eecf3e2f9"
+    }
+   ]
+  },
+  "A09-P4": {
+   "evidence": [
+    {
+     "path": "experiments/A09/batch7_01/p4_after_fix.json",
+     "sha256": "9f48664aab7d60614abaa3cb48da025c88fb8106af08f6d5d467c797a0bc6850"
+    },
+    {
+     "path": "experiments/A09/batch7_01/p4_reproduction_before_fix.json",
+     "sha256": "f82df741afb6fa303bfa0cda92eed067a8c11ef1af9e7559401bedca29da059d"
+    },
+    {
+     "path": "experiments/A18/batch7_retry1/logs/pytest_A09_pairing.log",
+     "sha256": "2ae8f2817e9958cc181e54334e64cdb0f822408aefd258f49af7ed61b53a91ca"
+    }
+   ]
+  }
+ },
+ "test_summary": "experiments/A18/batch7_retry1/test_summary.json",
+ "replay100": "experiments/A18/batch7_retry1/logs/replay100_retry1_current.json"
+}

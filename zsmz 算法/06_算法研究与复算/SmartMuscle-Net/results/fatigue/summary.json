@@ -1,0 +1,27 @@
+{
+  "n_groups": 300,
+  "n_subjects": 20,
+  "n_exercises": 5,
+  "sets_per_subject_exercise": 3,
+  "target": "group-end Borg RPE 6-20",
+  "split": "leave-one-subject-out, 20 folds; all 15 sets of a held-out subject are test",
+  "feature_sets": {
+    "protocol": "exercise and set one-hot only; no sensor values",
+    "protocol_history": "protocol + previous set RPE only; no sensor values",
+    "sensor": "protocol + per-set sensor summary, last3-first3 deltas and relative deltas; no RPE history",
+    "history": "sensor + previous set RPE within the same subject/exercise (missing for set 1, train-median imputed)"
+  },
+  "bootstrap": "4000 resamples of the 20 subjects; 95% percentile intervals",
+  "available_models": [
+    "dummy",
+    "ridge",
+    "random_forest",
+    "extra_trees",
+    "hist_gb",
+    "xgboost",
+    "set_tcn",
+    "patchtst_mini"
+  ],
+  "neural_models_note": "set_tcn and patchtst_mini operate on the ordered clean repetition sequence of each set; one group-end RPE target per set; 3 training seeds averaged; see neural_metrics.csv and fatigue_neural.py",
+  "n_boot": 4000
+}

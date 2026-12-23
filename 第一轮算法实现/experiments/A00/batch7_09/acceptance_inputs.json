@@ -1,0 +1,96 @@
+{
+  "authority": "A18 independent revalidation only; A00 not accept/freeze itself",
+  "candidate_id": "A00-B7-09-GUARD-1",
+  "changed_code": [
+    {
+      "path": "smartmuscle/pipeline/offline_assembly.py",
+      "sha256": "7d552833a9cd6c6e4ace4bfba403673e25ea8f6445c843b618f7b284e177ddc8"
+    },
+    {
+      "path": "tests/pipeline/test_offline_assembly.py",
+      "sha256": "4f69c0fa3c9768412bff5332512f91b93564deb9582b00a4fa79fc92a4e78d27"
+    }
+  ],
+  "entry": "smartmuscle.pipeline.build_offline_assembly",
+  "evidence_files": [
+    {
+      "path": "experiments/A00/batch7_09/verify_after.json",
+      "sha256": "61e1676be351cc16683f3f121ef52e3b91d1464f04425a7759cf3def752507b1"
+    },
+    {
+      "path": "experiments/A00/batch7_09/verify_before.json",
+      "sha256": "cf998572d3f02ab2e4f6837c7fe382f26e01129df9b1c64862cb48797aac259d"
+    },
+    {
+      "path": "experiments/A00/batch7_09/guard_after.json",
+      "sha256": "02ac2e315938884bccd42c839cf1e112b27f0401793661d9186d699d499e98a7"
+    },
+    {
+      "path": "experiments/A00/batch7_09/guard_before.json",
+      "sha256": "625317ae73e855c72bdfe857d3ddba9768c3eb0f6d5eb3ad437334a20fa150a9"
+    },
+    {
+      "path": "experiments/A00/batch7_09/verify08_after.json",
+      "sha256": "6a8d47b1eaccd335ccdea3b96933607e000a2e8d0d82753abb3f872f58b1bf8e"
+    },
+    {
+      "path": "experiments/A00/batch7_09/verify08_before.json",
+      "sha256": "6a8d47b1eaccd335ccdea3b96933607e000a2e8d0d82753abb3f872f58b1bf8e"
+    },
+    {
+      "path": "experiments/A00/batch7_09/run_summary.json",
+      "sha256": "4f9d7e99fbc49d06dae36ebc92d068e75f6e6ff0d2dfcd686f1e0deecc791e2b"
+    },
+    {
+      "path": "experiments/A00/batch7_09/single_session_result.json",
+      "sha256": "c1d7724a3d91051c2c0e951990b94e5dfe7c5e4a7ef8f52da7c2c04bd86a72d2"
+    },
+    {
+      "path": "experiments/A00/batch7_09/chunks_session_result.json",
+      "sha256": "6021d030881d33bfeb8d0c0a4b9ae90fcc0c773eb7f0f004eb1a3a7e5e71bf66"
+    },
+    {
+      "path": "experiments/A00/batch7_09/chunk_comparison.json",
+      "sha256": "adaccd357ec03ae648209d72a2ab0e3588ff4e3dde97d10e5b129946bd76e989"
+    },
+    {
+      "path": "experiments/A00/batch7_09/previous_round_comparison.json",
+      "sha256": "27f217adf879edc9af50bff1b7d507e6259d644a83c80ec7f655e01bc53e6947"
+    },
+    {
+      "path": "experiments/A00/batch7_09/hundred_sessions_summary.json",
+      "sha256": "79064040ae6b9511daec040d96fa908681ad601d6d2556656ca97d42b14742d8"
+    },
+    {
+      "path": "experiments/A00/batch7_09/hundred_sessions_classifications.json",
+      "sha256": "85898877253619b278e894c78fff18ea0cbe4202b19fa2b4da71d662fb13f478"
+    },
+    {
+      "path": "experiments/A00/batch7_09/a11_source_snapshot_compare.json",
+      "sha256": "ebb67caa78d92cbe016ce70f1bd03116a908ebebd6ce152647ffe3c05d0329b5"
+    }
+  ],
+  "limits": [
+    "A02-A08-A09-A10-A11 partial chain only",
+    "A04/A05/A06/A13/A14/A15/A16/A17 blocked; prompt 0; no complete chain",
+    "strict native CSV grid 500/100/50 only, zero origin and continuous clock; no segmentation/re-sampling",
+    "A10/A11 visible_time unknown; no revision/reset/prompt persistence coverage",
+    "old A16 anchor kept; no shared full suite; no overall acceptance/freeze/A18/A19"
+  ],
+  "report": "docs/integration/batch7_09_a00_guard.md",
+  "schema_version": "a00.batch7_09.acceptance_inputs.v1",
+  "status": "offline_partial_chain_defensive_guard_only_not_final_acceptance",
+  "test_summary": {
+    "offline_assembly": "36 passed",
+    "pipeline": "99 passed / 1 historical A16-anchor failed",
+    "pipeline_excluding_historical_anchor": "96 passed",
+    "verify08_after": {
+      "exit": 0
+    },
+    "verify9_after": {
+      "checks": "15/15 true",
+      "exit": 0,
+      "synthetic_A00_rejected": "6/6 true"
+    }
+  }
+}

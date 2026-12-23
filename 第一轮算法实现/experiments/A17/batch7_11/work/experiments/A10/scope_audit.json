@@ -1,0 +1,20 @@
+{
+  "allowed_prefixes": [
+    "smartmuscle/classification/",
+    "models/A10/",
+    "tests/unit/A10/",
+    "docs/modules/A10.md",
+    "experiments/A10/",
+    "configs/A10/",
+    "reports/handoff/A10_交接报告.md"
+  ],
+  "checked_local": "2026-12-20T21:15:30.541131+08:00",
+  "delivered_files_before_manifest": 262,
+  "files_modified_since_task_start": 263,
+  "module_version": "A10-B4-R1",
+  "note": "All A10 writes are restricted to the task-authorised paths. mtime is a task-local audit signal only; pre-existing changes elsewhere are not attributed to A10.",
+  "outside_allowed_prefixes": [],
+  "own_cache_files_found": [],
+  "schema_version": "a10.scope_audit.v1",
+  "task_start_local": "2026-12-20T20:40:00+08:00"
+}

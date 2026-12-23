@@ -8,6 +8,7 @@ from typing import Any, Mapping
 
 from .config import CLASS_NAMES, PhaseConfig, config_from_mapping
 from .errors import PhaseInputError
+from .nextrep import NextRepReference, validate_next_rep
 from .signals import rep_identity, rep_interval
 from .types import (
     BoundaryEstimate,
@@ -108,6 +109,43 @@ def _validate_candidate_identity(rep: Any, candidates: TurnCandidates, a: int, b
         stored = getattr(candidates, key)
         if incoming is not None and stored is not None and incoming != stored:
             raise PhaseInputError("candidate_rep_identity_mismatch", f"{key} differs between rep and candidates")
+    incoming_revision = identity["revision"]
+    if (
+        incoming_revision is not None
+        and candidates.revision is not None
+        and incoming_revision != candidates.revision
+    ):
+        raise PhaseInputError(
+            "candidate_rep_revision_mismatch",
+            "candidates and rep carry different A09 source revisions",
+        )
+
+
+def _event_context(rep: Any, end_ms: int, identity: Mapping[str, Any]) -> dict[str, Any]:
+    """Preserve A09-owned visibility/status provenance on every resolution."""
+
+    raw_available = _get(rep, "available_at_ms")
+    available_at: float | None = None
+    if raw_available is not None:
+        if isinstance(raw_available, bool):
+            raise PhaseInputError("invalid_rep_available_time", "rep.available_at_ms must be numeric")
+        try:
+            available_at = float(raw_available)
+        except (TypeError, ValueError) as exc:
+            raise PhaseInputError(
+                "invalid_rep_available_time", "rep.available_at_ms must be numeric"
+            ) from exc
+        if not math.isfinite(available_at):
+            raise PhaseInputError("invalid_rep_available_time", "rep.available_at_ms must be finite")
+        available_at = max(available_at, float(end_ms))
+    status = _get(rep, "status")
+    countable = _get(rep, "countable")
+    return {
+        "source_revision": identity["revision"],
+        "source_status": str(status) if status is not None else None,
+        "source_countable": countable if isinstance(countable, bool) else None,
+        "available_at_ms": available_at,
+    }
 
 
 def _phase(
@@ -150,39 +188,40 @@ def _next_start(
     rep: Any,
     next_rep: Any,
     next_onset_ms: float | None,
-) -> tuple[float | None, str | None, str | None, float]:
-    """Return onset, before_rep_id, a reason for absence, and uncertainty."""
+    *,
+    current_session: str | None = None,
+) -> tuple[float | None, str | None, str | None, float, NextRepReference | None]:
+    """Return onset, before_rep_id, reason, uncertainty and validated reference."""
 
     if next_rep is not None:
-        incoming = rep_identity(next_rep)
-        current = rep_identity(rep)
-        if incoming["session_id"] is not None and current["session_id"] is not None and incoming["session_id"] != current["session_id"]:
-            raise PhaseInputError("next_rep_session_mismatch", "next_rep belongs to another session")
-        if current["rep_id"] is not None and incoming["rep_id"] == current["rep_id"]:
-            raise PhaseInputError("next_rep_is_same_rep", "next_rep must not be the same rep")
-        value = _get(next_rep, "start_ms")
-        if value is None or isinstance(value, bool):
-            raise PhaseInputError("invalid_next_rep", "next_rep needs start_ms")
-        try:
-            number = float(value)
-        except (TypeError, ValueError) as exc:
-            raise PhaseInputError("invalid_next_rep", "next_rep.start_ms must be numeric") from exc
-        if not math.isfinite(number):
-            raise PhaseInputError("invalid_next_rep", "next_rep.start_ms must be finite")
-        if next_onset_ms is not None and not math.isclose(number, float(next_onset_ms), abs_tol=1e-9):
+        reference = validate_next_rep(rep, next_rep, current_session=current_session)
+        if next_onset_ms is not None and not math.isclose(
+            reference.start_ms, float(next_onset_ms), abs_tol=1e-9
+        ):
             raise PhaseInputError("next_onset_conflict", "next_rep.start_ms and next_onset_ms differ")
-        return number, incoming["rep_id"], None, _rep_boundary_error(next_rep, "start_uncertainty_ms", 0.0)
+        return (
+            reference.start_ms,
+            reference.rep_id,
+            None,
+            _rep_boundary_error(next_rep, "start_uncertainty_ms", 0.0),
+            reference,
+        )
     if next_onset_ms is not None:
-        if isinstance(next_onset_ms, bool):
-            raise PhaseInputError("invalid_next_onset", "next_onset_ms must be numeric")
-        try:
-            number = float(next_onset_ms)
-        except (TypeError, ValueError) as exc:
-            raise PhaseInputError("invalid_next_onset", "next_onset_ms must be numeric") from exc
-        if not math.isfinite(number):
-            raise PhaseInputError("invalid_next_onset", "next_onset_ms must be finite")
-        return number, None, None, 0.0
-    return None, None, "next_onset_not_observed", 0.0
+        number = _next_onset_value(next_onset_ms)
+        return number, None, None, 0.0, None
+    return None, None, "next_onset_not_observed", 0.0, None
+
+
+def _next_onset_value(value: Any) -> float:
+    if isinstance(value, bool):
+        raise PhaseInputError("invalid_next_onset", "next_onset_ms must be numeric")
+    try:
+        number = float(value)
+    except (TypeError, ValueError) as exc:
+        raise PhaseInputError("invalid_next_onset", "next_onset_ms must be numeric") from exc
+    if not math.isfinite(number):
+        raise PhaseInputError("invalid_next_onset", "next_onset_ms must be finite")
+    return number
 
 
 def resolve_phases(
@@ -217,8 +256,10 @@ def resolve_phases(
         raise PhaseInputError("invalid_candidates", "candidates must be the return value of turn_candidates")
     a, b = rep_interval(rep)
     _validate_candidate_identity(rep, candidates, a, b)
+    identity = rep_identity(rep)
+    event_context = _event_context(rep, b, identity)
     if revision is None:
-        phase_revision = 1
+        phase_revision = max(1, identity["revision"] or 1)
     elif isinstance(revision, bool) or int(revision) != revision or int(revision) < 1:
         raise PhaseInputError("invalid_revision", "phase revision must be an integer >= 1")
     else:
@@ -227,7 +268,6 @@ def resolve_phases(
         if isinstance(supersedes_revision, bool) or int(supersedes_revision) < 1:
             raise PhaseInputError("invalid_supersedes_revision", "supersedes_revision must be >= 1")
         supersedes_revision = int(supersedes_revision)
-    identity = rep_identity(rep)
     reasons: list[str] = []
     rep_sources = _source_tuple(rep)
     candidates_by_name = {candidate.name: candidate for candidate in candidates.candidates}
@@ -311,6 +351,7 @@ def resolve_phases(
             },
             source_ids=rep_sources,
             quality=None,
+            **event_context,
         )
 
     assert chosen.time_ms is not None
@@ -421,6 +462,7 @@ def resolve_phases(
             diagnostics={**diagnostics, "mode": "historical_single_turn_offline_only"},
             source_ids=selected_sources,
             quality=chosen.confidence,
+            **event_context,
         )
 
     # Extended four-boundary route.
@@ -451,11 +493,22 @@ def resolve_phases(
                 boundary_map["down_end"] = _unavailable_boundary("down_end", "down_end_before_vision_turn")
                 boundary_map["next_onset"] = _unavailable_boundary("next_onset", "bottom_closure_unavailable")
     # Fill a missing next onset only from explicit A09-owned next event input.
-    supplied_next, before_rep_id, next_reason, next_uncertainty = _next_start(rep, next_rep, next_onset_ms)
+    supplied_next, before_rep_id, next_reason, next_uncertainty, next_reference = _next_start(
+        rep,
+        next_rep,
+        next_onset_ms,
+        current_session=identity["session_id"] or candidates.session_id,
+    )
     current_next = boundary_map["next_onset"].time_ms
     if supplied_next is not None:
-        if supplied_next <= a:
-            raise PhaseInputError("invalid_next_onset", "next onset must be after rep start")
+        if supplied_next <= a or supplied_next < b:
+            raise PhaseInputError("invalid_next_onset", "next onset must be at or after rep end")
+        availability = [float(b), float(supplied_next)]
+        if event_context["available_at_ms"] is not None:
+            availability.append(float(event_context["available_at_ms"]))
+        if next_reference is not None:
+            availability.append(float(next_reference.available_at_ms))
+        event_context["available_at_ms"] = max(availability)
         if current_next is None or next_rep is not None or next_onset_ms is not None:
             if next_rep is not None or next_onset_ms is not None:
                 boundary_map["next_onset"] = BoundaryEstimate(
@@ -702,6 +755,8 @@ def resolve_phases(
         diagnostics=diagnostics,
         source_ids=selected_sources,
         quality=chosen.confidence,
+        **event_context,
+        next_rep_ref=None if next_reference is None else next_reference.to_dict(),
     )
 
 

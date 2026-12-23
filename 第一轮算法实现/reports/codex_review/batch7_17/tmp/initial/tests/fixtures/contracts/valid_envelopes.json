@@ -1,0 +1,44 @@
+[
+  {
+    "envelope_version": "1.0.0",
+    "message_id": "demo-0001",
+    "kind": "candidate.observed",
+    "time_scale": "T1",
+    "session_id": "sess-demo",
+    "set_id": "set-demo-1",
+    "rep_id": null,
+    "set_revision": 0,
+    "event_time_ms": 1000.0,
+    "available_at_ms": 1260.0,
+    "source_ids": [
+      "stream-emg-1",
+      "stream-imu-1"
+    ],
+    "dedupe_key": "test:stream-emg-1:clock-emg-1:seq-100",
+    "task": null,
+    "payload": {
+      "candidate": {
+        "start_ms": 1000.0,
+        "end_ms": 1200.0
+      }
+    },
+    "reference_snapshot": null
+  },
+  {
+    "envelope_version": "1.0.0",
+    "kind": "session.analyze",
+    "time_scale": "T4",
+    "session_id": "sess-demo",
+    "set_id": null,
+    "rep_id": null,
+    "set_revision": 0,
+    "event_time_ms": 0.0,
+    "available_at_ms": 7200.0,
+    "source_ids": [
+      "stream-emg-1"
+    ],
+    "dedupe_key": "analyze:sess-demo",
+    "task": "post_set_review",
+    "payload": {}
+  }
+]

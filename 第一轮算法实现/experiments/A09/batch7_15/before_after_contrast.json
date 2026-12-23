@@ -1,0 +1,898 @@
+{
+  "schema_version": "a09.batch7_15.before_after_contrast.v1",
+  "generated_at": "2026-12-23T08:06:37.814440+00:00",
+  "role": "A09",
+  "batch": "batch7_15",
+  "rows_per_case": 4,
+  "a09_cases": 16,
+  "total_rows": 64,
+  "case_before_after_ok_count": {
+    "bool_revision": {
+      "before": 4,
+      "after": 4,
+      "rows": 4
+    },
+    "clear_member_ids": {
+      "before": 0,
+      "after": 4,
+      "rows": 4
+    },
+    "clear_member_ids_fresh_id": {
+      "before": 0,
+      "after": 4,
+      "rows": 4
+    },
+    "clear_roles_only": {
+      "before": 4,
+      "after": 4,
+      "rows": 4
+    },
+    "current_unpaired": {
+      "before": 4,
+      "after": 4,
+      "rows": 4
+    },
+    "empty_memberless": {
+      "before": 4,
+      "after": 4,
+      "rows": 4
+    },
+    "empty_withdraw": {
+      "before": 4,
+      "after": 4,
+      "rows": 4
+    },
+    "legacy_stale": {
+      "before": 4,
+      "after": 4,
+      "rows": 4
+    },
+    "legit_empty_trace": {
+      "before": 4,
+      "after": 4,
+      "rows": 4
+    },
+    "no_side_revision": {
+      "before": 4,
+      "after": 4,
+      "rows": 4
+    },
+    "paired_plus_unpaired": {
+      "before": 0,
+      "after": 4,
+      "rows": 4
+    },
+    "replay": {
+      "before": 4,
+      "after": 4,
+      "rows": 4
+    },
+    "right_revision": {
+      "before": 4,
+      "after": 4,
+      "rows": 4
+    },
+    "roles_conflict": {
+      "before": 4,
+      "after": 4,
+      "rows": 4
+    },
+    "stale_plus_fresh": {
+      "before": 4,
+      "after": 4,
+      "rows": 4
+    },
+    "valid_unpaired": {
+      "before": 4,
+      "after": 4,
+      "rows": 4
+    }
+  },
+  "fixed_case_rows": {
+    "clear_member_ids": {
+      "before": [
+        {
+          "api": "replan",
+          "reverse": true,
+          "case": "clear_member_ids",
+          "ok": false,
+          "units": 2,
+          "changed": true,
+          "unchanged": false,
+          "accepted": [
+            "ev-a15-bil-fdca7025b6ac12e28b482778",
+            "ev-a15-bil-7ce2ceab2d949ba541b51d62"
+          ],
+          "notes": [],
+          "groups": [],
+          "results": [
+            "unpaired",
+            "unpaired"
+          ],
+          "prior_units": 1,
+          "prior_groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ]
+        },
+        {
+          "api": "replan",
+          "reverse": false,
+          "case": "clear_member_ids",
+          "ok": false,
+          "units": 2,
+          "changed": true,
+          "unchanged": false,
+          "accepted": [
+            "ev-a15-bil-7ce2ceab2d949ba541b51d62",
+            "ev-a15-bil-fdca7025b6ac12e28b482778"
+          ],
+          "notes": [],
+          "groups": [],
+          "results": [
+            "unpaired",
+            "unpaired"
+          ],
+          "prior_units": 1,
+          "prior_groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ]
+        },
+        {
+          "api": "replace",
+          "reverse": true,
+          "case": "clear_member_ids",
+          "ok": false,
+          "units": 2,
+          "changed": true,
+          "unchanged": false,
+          "accepted": [
+            "ev-a15-bil-fdca7025b6ac12e28b482778",
+            "ev-a15-bil-7ce2ceab2d949ba541b51d62"
+          ],
+          "notes": [],
+          "groups": [],
+          "results": [
+            "unpaired",
+            "unpaired"
+          ],
+          "prior_units": 1,
+          "prior_groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ]
+        },
+        {
+          "api": "replace",
+          "reverse": false,
+          "case": "clear_member_ids",
+          "ok": false,
+          "units": 2,
+          "changed": true,
+          "unchanged": false,
+          "accepted": [
+            "ev-a15-bil-7ce2ceab2d949ba541b51d62",
+            "ev-a15-bil-fdca7025b6ac12e28b482778"
+          ],
+          "notes": [],
+          "groups": [],
+          "results": [
+            "unpaired",
+            "unpaired"
+          ],
+          "prior_units": 1,
+          "prior_groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ]
+        }
+      ],
+      "after": [
+        {
+          "api": "replan",
+          "reverse": true,
+          "case": "clear_member_ids",
+          "ok": true,
+          "units": 1,
+          "changed": false,
+          "unchanged": true,
+          "accepted": [],
+          "notes": [
+            "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+          ],
+          "groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ],
+          "results": [
+            "grouped"
+          ],
+          "prior_units": 1,
+          "prior_groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ]
+        },
+        {
+          "api": "replan",
+          "reverse": false,
+          "case": "clear_member_ids",
+          "ok": true,
+          "units": 1,
+          "changed": false,
+          "unchanged": true,
+          "accepted": [],
+          "notes": [
+            "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+          ],
+          "groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ],
+          "results": [
+            "grouped"
+          ],
+          "prior_units": 1,
+          "prior_groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ]
+        },
+        {
+          "api": "replace",
+          "reverse": true,
+          "case": "clear_member_ids",
+          "ok": true,
+          "units": 1,
+          "changed": false,
+          "unchanged": true,
+          "accepted": [],
+          "notes": [
+            "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+          ],
+          "groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ],
+          "results": [
+            "grouped"
+          ],
+          "prior_units": 1,
+          "prior_groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ]
+        },
+        {
+          "api": "replace",
+          "reverse": false,
+          "case": "clear_member_ids",
+          "ok": true,
+          "units": 1,
+          "changed": false,
+          "unchanged": true,
+          "accepted": [],
+          "notes": [
+            "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+          ],
+          "groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ],
+          "results": [
+            "grouped"
+          ],
+          "prior_units": 1,
+          "prior_groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ]
+        }
+      ]
+    },
+    "clear_member_ids_fresh_id": {
+      "before": [
+        {
+          "api": "replan",
+          "reverse": true,
+          "case": "clear_member_ids_fresh_id",
+          "ok": false,
+          "units": 2,
+          "changed": true,
+          "unchanged": false,
+          "accepted": [
+            "ev-review-cleared-members"
+          ],
+          "notes": [],
+          "groups": [],
+          "results": [
+            "unpaired"
+          ],
+          "prior_units": 1,
+          "prior_groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ]
+        },
+        {
+          "api": "replan",
+          "reverse": false,
+          "case": "clear_member_ids_fresh_id",
+          "ok": false,
+          "units": 2,
+          "changed": true,
+          "unchanged": false,
+          "accepted": [
+            "ev-review-cleared-members"
+          ],
+          "notes": [],
+          "groups": [],
+          "results": [
+            "unpaired"
+          ],
+          "prior_units": 1,
+          "prior_groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ]
+        },
+        {
+          "api": "replace",
+          "reverse": true,
+          "case": "clear_member_ids_fresh_id",
+          "ok": false,
+          "units": 2,
+          "changed": true,
+          "unchanged": false,
+          "accepted": [
+            "ev-review-cleared-members"
+          ],
+          "notes": [],
+          "groups": [],
+          "results": [
+            "unpaired"
+          ],
+          "prior_units": 1,
+          "prior_groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ]
+        },
+        {
+          "api": "replace",
+          "reverse": false,
+          "case": "clear_member_ids_fresh_id",
+          "ok": false,
+          "units": 2,
+          "changed": true,
+          "unchanged": false,
+          "accepted": [
+            "ev-review-cleared-members"
+          ],
+          "notes": [],
+          "groups": [],
+          "results": [
+            "unpaired"
+          ],
+          "prior_units": 1,
+          "prior_groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ]
+        }
+      ],
+      "after": [
+        {
+          "api": "replan",
+          "reverse": true,
+          "case": "clear_member_ids_fresh_id",
+          "ok": true,
+          "units": 1,
+          "changed": false,
+          "unchanged": true,
+          "accepted": [],
+          "notes": [
+            "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+          ],
+          "groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ],
+          "results": [
+            "grouped"
+          ],
+          "prior_units": 1,
+          "prior_groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ]
+        },
+        {
+          "api": "replan",
+          "reverse": false,
+          "case": "clear_member_ids_fresh_id",
+          "ok": true,
+          "units": 1,
+          "changed": false,
+          "unchanged": true,
+          "accepted": [],
+          "notes": [
+            "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+          ],
+          "groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ],
+          "results": [
+            "grouped"
+          ],
+          "prior_units": 1,
+          "prior_groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ]
+        },
+        {
+          "api": "replace",
+          "reverse": true,
+          "case": "clear_member_ids_fresh_id",
+          "ok": true,
+          "units": 1,
+          "changed": false,
+          "unchanged": true,
+          "accepted": [],
+          "notes": [
+            "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+          ],
+          "groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ],
+          "results": [
+            "grouped"
+          ],
+          "prior_units": 1,
+          "prior_groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ]
+        },
+        {
+          "api": "replace",
+          "reverse": false,
+          "case": "clear_member_ids_fresh_id",
+          "ok": true,
+          "units": 1,
+          "changed": false,
+          "unchanged": true,
+          "accepted": [],
+          "notes": [
+            "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+          ],
+          "groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ],
+          "results": [
+            "grouped"
+          ],
+          "prior_units": 1,
+          "prior_groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ]
+        }
+      ]
+    },
+    "paired_plus_unpaired": {
+      "before": [
+        {
+          "api": "replan",
+          "reverse": true,
+          "case": "paired_plus_unpaired",
+          "ok": false,
+          "units": 1,
+          "changed": false,
+          "unchanged": false,
+          "accepted": [
+            "ev-a15-bil-7ce2ceab2d949ba541b51d62"
+          ],
+          "notes": [],
+          "groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ],
+          "results": [
+            "grouped",
+            "unpaired"
+          ],
+          "prior_units": 1,
+          "prior_groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ]
+        },
+        {
+          "api": "replan",
+          "reverse": false,
+          "case": "paired_plus_unpaired",
+          "ok": false,
+          "units": 1,
+          "changed": false,
+          "unchanged": false,
+          "accepted": [
+            "ev-a15-bil-7ce2ceab2d949ba541b51d62"
+          ],
+          "notes": [],
+          "groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ],
+          "results": [
+            "grouped",
+            "unpaired"
+          ],
+          "prior_units": 1,
+          "prior_groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ]
+        },
+        {
+          "api": "replace",
+          "reverse": true,
+          "case": "paired_plus_unpaired",
+          "ok": false,
+          "units": 1,
+          "changed": false,
+          "unchanged": false,
+          "accepted": [
+            "ev-a15-bil-7ce2ceab2d949ba541b51d62"
+          ],
+          "notes": [],
+          "groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ],
+          "results": [
+            "grouped",
+            "unpaired"
+          ],
+          "prior_units": 1,
+          "prior_groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ]
+        },
+        {
+          "api": "replace",
+          "reverse": false,
+          "case": "paired_plus_unpaired",
+          "ok": false,
+          "units": 1,
+          "changed": false,
+          "unchanged": false,
+          "accepted": [
+            "ev-a15-bil-7ce2ceab2d949ba541b51d62"
+          ],
+          "notes": [],
+          "groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ],
+          "results": [
+            "grouped",
+            "unpaired"
+          ],
+          "prior_units": 1,
+          "prior_groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ]
+        }
+      ],
+      "after": [
+        {
+          "api": "replan",
+          "reverse": true,
+          "case": "paired_plus_unpaired",
+          "ok": true,
+          "units": 1,
+          "changed": false,
+          "unchanged": true,
+          "accepted": [],
+          "notes": [
+            "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+          ],
+          "groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ],
+          "results": [
+            "grouped"
+          ],
+          "prior_units": 1,
+          "prior_groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ]
+        },
+        {
+          "api": "replan",
+          "reverse": false,
+          "case": "paired_plus_unpaired",
+          "ok": true,
+          "units": 1,
+          "changed": false,
+          "unchanged": true,
+          "accepted": [],
+          "notes": [
+            "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+          ],
+          "groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ],
+          "results": [
+            "grouped"
+          ],
+          "prior_units": 1,
+          "prior_groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ]
+        },
+        {
+          "api": "replace",
+          "reverse": true,
+          "case": "paired_plus_unpaired",
+          "ok": true,
+          "units": 1,
+          "changed": false,
+          "unchanged": true,
+          "accepted": [],
+          "notes": [
+            "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+          ],
+          "groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ],
+          "results": [
+            "grouped"
+          ],
+          "prior_units": 1,
+          "prior_groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ]
+        },
+        {
+          "api": "replace",
+          "reverse": false,
+          "case": "paired_plus_unpaired",
+          "ok": true,
+          "units": 1,
+          "changed": false,
+          "unchanged": true,
+          "accepted": [],
+          "notes": [
+            "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_member_paired_unpaired_conflict"
+          ],
+          "groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ],
+          "results": [
+            "grouped"
+          ],
+          "prior_units": 1,
+          "prior_groups": [
+            [
+              "rep-X7",
+              "rep-Y8"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "verify_checks": {
+    "A09.bool_revision": {
+      "before": true,
+      "after": true
+    },
+    "A09.clear_member_ids": {
+      "before": false,
+      "after": true
+    },
+    "A09.clear_member_ids_fresh_id": {
+      "before": false,
+      "after": true
+    },
+    "A09.clear_roles_only": {
+      "before": true,
+      "after": true
+    },
+    "A09.current_unpaired": {
+      "before": true,
+      "after": true
+    },
+    "A09.empty_memberless": {
+      "before": true,
+      "after": true
+    },
+    "A09.empty_withdraw": {
+      "before": true,
+      "after": true
+    },
+    "A09.legacy_stale": {
+      "before": true,
+      "after": true
+    },
+    "A09.legit_empty_trace": {
+      "before": true,
+      "after": true
+    },
+    "A09.no_side_revision": {
+      "before": true,
+      "after": true
+    },
+    "A09.paired_plus_unpaired": {
+      "before": false,
+      "after": true
+    },
+    "A09.replay": {
+      "before": true,
+      "after": true
+    },
+    "A09.right_revision": {
+      "before": true,
+      "after": true
+    },
+    "A09.roles_conflict": {
+      "before": true,
+      "after": true
+    },
+    "A09.stale_plus_fresh": {
+      "before": true,
+      "after": true
+    },
+    "A09.valid_unpaired": {
+      "before": true,
+      "after": true
+    },
+    "A15.chain": {
+      "before": true,
+      "after": true
+    },
+    "A15.reset": {
+      "before": true,
+      "after": true
+    },
+    "prior_15": {
+      "before": true,
+      "after": true
+    }
+  },
+  "verify_failed_before": [
+    "A09.clear_member_ids",
+    "A09.clear_member_ids_fresh_id",
+    "A09.paired_plus_unpaired"
+  ],
+  "verify_failed_after": [],
+  "watermark_observation_only": [
+    {
+      "api": "replan",
+      "seen": false,
+      "units": [
+        2,
+        3
+      ]
+    },
+    {
+      "api": "replan",
+      "seen": true,
+      "units": [
+        2,
+        2
+      ]
+    },
+    {
+      "api": "replace",
+      "seen": false,
+      "units": [
+        2,
+        3
+      ]
+    },
+    {
+      "api": "replace",
+      "seen": true,
+      "units": [
+        2,
+        2
+      ]
+    }
+  ],
+  "alerts_before_after_same": true
+}

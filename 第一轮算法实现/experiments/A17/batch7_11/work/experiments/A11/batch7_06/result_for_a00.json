@@ -1,0 +1,104 @@
+{
+  "a11_tests": {
+    "after": {
+      "evidence": "experiments/A11/batch7_06/pytest.log",
+      "junit": {
+        "errors": "0",
+        "failures": "0",
+        "hostname": "huanglerandeMacBook-Pro.local",
+        "name": "pytest",
+        "skipped": "0",
+        "tests": "75",
+        "time": "0.982",
+        "timestamp": "2026-12-22T08:01:04.883845+08:00"
+      },
+      "result": "75 passed in 0.98s"
+    },
+    "before_existing_69": {
+      "evidence": "experiments/A11/batch7_06/before_fix_a11_group.log",
+      "result": "69 passed in 0.94s"
+    }
+  },
+  "changed_since_batch7_01": {
+    "A09": [
+      "smartmuscle/repetitions/__init__.py",
+      "smartmuscle/repetitions/config.py",
+      "smartmuscle/repetitions/ledger.py",
+      "smartmuscle/repetitions/models.py"
+    ],
+    "A10": [],
+    "A13": []
+  },
+  "changes": [
+    "smartmuscle/phase/signals.py: reject superseded/retracted A09 leaf before phase work",
+    "smartmuscle/phase/resolver.py: source revision/status/countable/available provenance; reject candidate/rep revision mismatch; phase revision defaults to source revision",
+    "smartmuscle/phase/types.py: propagate available_at_ms/source revision/status/countable; A01 record available uses max(rep end, source available, explicit)",
+    "smartmuscle/phase/state.py: PhaseLedger rejects stale source revision without replacing active leaf",
+    "smartmuscle/phase/config.py: MODULE_VERSION A11-B7-R1",
+    "tests/unit/A11: new batch7.06 regression file + helper; updated current version assertion in state contract"
+  ],
+  "config_version": "A11-CFG-B5-R1",
+  "contract_version": "1.0.0",
+  "evidence": {
+    "compatibility_evidence": "experiments/A11/batch7_06/compatibility_evidence.json",
+    "manifest": "experiments/A11/batch7_06/file_manifest.sha256",
+    "reproduce_script": "experiments/A11/batch7_06/reproduce_upstream_compat.py",
+    "ruff": "experiments/A11/batch7_06/ruff.log",
+    "scope_audit": "experiments/A11/batch7_06/scope_audit.json"
+  },
+  "full_repo": "not_run (instruction: shared full-repo run performed by Codex in isolated copy)",
+  "module_version": "A11-B7-R1",
+  "related_integration": {
+    "evidence": "experiments/A11/batch7_06/related_integration.log",
+    "result": "42 passed in 0.35s"
+  },
+  "requires_rerun": {
+    "current_snapshot": "A09/A10/A13 tree hashes equal at start and delivery pre-check; A11 75 passed after corrections; no further rerun needed for this exact snapshot.",
+    "when": "If A09/A10/A13 tree_sha256 or public contract/capability changes after this snapshot, or A11 source changes, rerun tests/unit/A11 whole group and record new upstream_snapshot.json before A00 accepts."
+  },
+  "role": "A11",
+  "schema_version": "a11.batch7_06.result_for_a00.v1",
+  "snapshot_comparison": {
+    "A09": {
+      "current_tree_sha256": "c135a7bda4c984dcc91baca0abbe907176ac0404da3f978ab5ebc444db27cd15",
+      "file_count": 9,
+      "final_snapshot_tree_sha256": "c135a7bda4c984dcc91baca0abbe907176ac0404da3f978ab5ebc444db27cd15",
+      "same_as_final_snapshot": true,
+      "same_as_start": true,
+      "start_tree_sha256": "c135a7bda4c984dcc91baca0abbe907176ac0404da3f978ab5ebc444db27cd15"
+    },
+    "A10": {
+      "current_tree_sha256": "5768ad552f5f49a27cb56cdebdde0d65a743099cf3d6afeee6f9a5c517da3a29",
+      "file_count": 7,
+      "final_snapshot_tree_sha256": "5768ad552f5f49a27cb56cdebdde0d65a743099cf3d6afeee6f9a5c517da3a29",
+      "same_as_final_snapshot": true,
+      "same_as_start": true,
+      "start_tree_sha256": "5768ad552f5f49a27cb56cdebdde0d65a743099cf3d6afeee6f9a5c517da3a29"
+    },
+    "A11": {
+      "current_tree_sha256": "497e1dc24415717bb7da38ca4cc760770ee5e8d1eb597c99ffecef1289a36601",
+      "file_count": 9,
+      "final_snapshot_tree_sha256": "497e1dc24415717bb7da38ca4cc760770ee5e8d1eb597c99ffecef1289a36601",
+      "same_as_final_snapshot": true,
+      "same_as_start": false,
+      "start_tree_sha256": "b58b47fc10cee28f7393fe801647d0b25c6d53aea2ea4f08900770838a807072"
+    },
+    "A13": {
+      "current_tree_sha256": "db8a9520d82958db5ecad2f96f911adbde6523c2703d6a9bac02335f49078656",
+      "file_count": 9,
+      "final_snapshot_tree_sha256": "db8a9520d82958db5ecad2f96f911adbde6523c2703d6a9bac02335f49078656",
+      "same_as_final_snapshot": true,
+      "same_as_start": true,
+      "start_tree_sha256": "db8a9520d82958db5ecad2f96f911adbde6523c2703d6a9bac02335f49078656"
+    }
+  },
+  "task": "第二阶段接口兼容回归 batch7_06",
+  "upstream_snapshot": "experiments/A11/batch7_06/upstream_snapshot.json",
+  "upstream_snapshot_start": "experiments/A11/batch7_06/upstream_snapshot_start.json",
+  "versions_measured": {
+    "A09": "A09-B7-R5",
+    "A10": "A10-B5-R1",
+    "A11": "A11-B7-R1",
+    "A13": "A13-B5-R1"
+  }
+}

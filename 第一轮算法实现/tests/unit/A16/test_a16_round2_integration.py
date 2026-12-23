@@ -70,17 +70,24 @@ def _a13_trajectory(amplitudes=((45.0, 165.0),), *, lean_deg: float | None = Non
     return extract_trajectory(frames, "side", "right")
 
 
-def _a13_rom(trajectory, rep_id: str, *, variant: str = "full"):
-    return assess_rom(a13_rep(rep_id, 0.0, 1200.0, variant=variant), full_target(), trajectory)
+def _a13_rom(trajectory, rep_id: str, *, variant: str = "full", start_ms: float = 0.0):
+    return assess_rom(
+        a13_rep(rep_id, start_ms, start_ms + 1200.0, variant=variant),
+        full_target(),
+        trajectory,
+    )
 
 
-def _rotated_arm_trajectory(phi_deg: float, amplitudes=((45.0, 165.0),)):
+def _rotated_arm_trajectory(
+    phi_deg: float, amplitudes=((45.0, 165.0),), *, time_shift_ms: float = 0.0
+):
     """Rotate elbow+wrist about the shoulder in pixel space (same elbow angle)."""
 
     delta = math.radians(phi_deg) - PHI
     rotated = []
     for frame in curl_series(list(amplitudes)):
         copy = dict(frame)
+        copy["t_ms"] = frame["t_ms"] + time_shift_ms
         copy["keypoints"] = {key: dict(value) for key, value in frame["keypoints"].items()}
         width, height = frame["width"], frame["height"]
         shoulder = frame["keypoints"]["right_shoulder"]
@@ -229,19 +236,23 @@ def test_review_rep_from_vision_uses_real_a13_metrics_for_improvement_shrink_and
     conditions = make_conditions()
 
     def vision_pair(phi, amplitude, prefix, set_id, prompted=False):
-        trajectory = _rotated_arm_trajectory(phi, (amplitude,))
+        base_shift = {"pre": 5000.0, "post": 11000.0}.get(prefix, 20000.0)
         reps = []
         for number in (1, 2):
             rep_id = f"rep-{prefix}-{number}"
-            rom_result = _a13_rom(trajectory, rep_id)
+            shift = base_shift + (number - 1) * 2000.0
+            trajectory = _rotated_arm_trajectory(phi, (amplitude,), time_shift_ms=shift)
+            rom_result = _a13_rom(trajectory, rep_id, start_ms=shift)
             reps.append(
                 review_rep_from_vision(
                     rep_id,
                     trajectory,
                     rom_result=rom_result,
                     set_id=set_id,
+                    session_id="sess-1",
+                    subject_id="subject-1",
                     conditions=conditions,
-                    available_at_ms=float(9000 + 100 * number if prefix == "pre" else 12000 + 100 * number),
+                    available_at_ms=float(shift + 1700.0),
                     prompted=prompted,
                 )
             )
@@ -282,20 +293,25 @@ def test_review_rep_from_vision_uses_real_a13_metrics_for_improvement_shrink_and
     assert not_eligible.status == "not_eligible_next_set_prompted"
 
     # Hip occlusion from the real A13 trajectory makes the review pending, never improved.
-    occluded_traj = extract_trajectory(
-        curl_series([(45.0, 165.0)], hip_confidence=0.1), "side", "right"
-    )
-    occluded_post = [
-        review_rep_from_vision(
-            f"rep-occ-{number}",
-            occluded_traj,
-            rom_result=_a13_rom(occluded_traj, f"rep-occ-{number}"),
-            set_id="set-1",
-            conditions=conditions,
-            available_at_ms=12000.0,
+    occluded_post = []
+    for number in (1, 2):
+        shift = 11000.0 + (number - 1) * 2000.0
+        occluded_frames = curl_series([(45.0, 165.0)], hip_confidence=0.1)
+        for frame in occluded_frames:
+            frame["t_ms"] = float(frame["t_ms"]) + shift
+        occluded_traj = extract_trajectory(occluded_frames, "side", "right")
+        occluded_post.append(
+            review_rep_from_vision(
+                f"rep-occ-{number}",
+                occluded_traj,
+                rom_result=_a13_rom(occluded_traj, f"rep-occ-{number}", start_ms=shift),
+                set_id="set-1",
+                session_id="sess-1",
+                subject_id="subject-1",
+                conditions=conditions,
+                available_at_ms=float(shift + 1700.0),
+            )
         )
-        for number in (1, 2)
-    ]
     pending = review_response(prompt, occluded_post)
     assert pending.status == "pending"
     assert pending.improved is None

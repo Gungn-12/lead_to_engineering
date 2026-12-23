@@ -1,0 +1,68 @@
+A18 B7A-R1 scope check (2026-12-21)
+root=/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现
+files modified/created since 2026-12-21 18:00 in E: 35
+A18-owned allowed files: 53
+out-of-role mtime-only from full pytest (content identical to A17 manifest, not edited by A18): 3
+allowed dirs: tests/integration/, tests/fixtures/acceptance/, tests/unit/A18/, tests/regression/, tests/performance/, reports/acceptance/, experiments/A18/, configs/A18/, docs/modules/A18.md, reports/handoff/A18_交接报告.md
+A18 edited A17 source? no. Full pytest includes tests/unit/A17; those tests rewrite 3 A17 7a result JSON files with byte-identical content and mkdir tmp_js_tests. A18 removed tmp_js_tests with rmdir. A17 file_manifest 75/75 still OK (see a17_manifest_after_full_check.log).
+same content, only mtime metadata changed for 3 files; no A17 source/docs/config edited.
+no business code/config/models/data/task-book/shared-contract files edited by A18.
+
+docs/modules/A18.md
+experiments/A18/batch7_7a/a17_manifest_after_full_check.log
+experiments/A18/batch7_7a/copied_tree/deployment/README.md
+experiments/A18/batch7_7a/copied_tree/deployment/__init__.py
+experiments/A18/batch7_7a/copied_tree/deployment/cli/demo_first_divergence_7a.mjs
+experiments/A18/batch7_7a/copied_tree/deployment/cli/real_threshold_parity_7a.mjs
+experiments/A18/batch7_7a/copied_tree/deployment/cli/run_parity_7a.mjs
+experiments/A18/batch7_7a/copied_tree/deployment/export_model.py
+experiments/A18/batch7_7a/copied_tree/deployment/make_fixture_bundles.py
+experiments/A18/batch7_7a/copied_tree/deployment/package.json
+experiments/A18/batch7_7a/copied_tree/deployment/src/compare.mjs
+experiments/A18/batch7_7a/copied_tree/deployment/src/detection_features.mjs
+experiments/A18/batch7_7a/copied_tree/deployment/src/errors.mjs
+experiments/A18/batch7_7a/copied_tree/deployment/src/forest.mjs
+experiments/A18/batch7_7a/copied_tree/deployment/src/index.mjs
+experiments/A18/batch7_7a/copied_tree/deployment/src/inference.mjs
+experiments/A18/batch7_7a/copied_tree/deployment/src/model.mjs
+experiments/A18/batch7_7a/copied_tree/deployment/src/thresholds.mjs
+experiments/A18/batch7_7a/copied_tree/deployment/src/welch_v04.mjs
+experiments/A18/batch7_7a/copied_tree/deployment/src/whole_session.mjs
+experiments/A18/batch7_7a/copied_tree/deployment/tests/01_bundle_loader.test.mjs
+experiments/A18/batch7_7a/copied_tree/deployment/tests/02_parity.test.mjs
+experiments/A18/batch7_7a/copied_tree/deployment/tests/03_numerics.test.mjs
+experiments/A18/batch7_7a/copied_tree/experiments/A17/7a/node_parity_7a_result.json
+experiments/A18/batch7_7a/export_check_7a.log
+experiments/A18/batch7_7a/node_facts_7a.json
+experiments/A18/batch7_7a/node_parity_7a_result.json
+experiments/A18/batch7_7a/node_parity_7a_run.log
+experiments/A18/batch7_7a/node_test_copied_tree.log
+experiments/A18/batch7_7a/node_version.txt
+experiments/A18/batch7_7a/previous_batch6_manifest_check.log
+experiments/A18/batch7_7a/probe_7a.mjs
+experiments/A18/batch7_7a/probe_7a_run.log
+experiments/A18/batch7_7a/pytest_A18_batch7a.log
+experiments/A18/batch7_7a/pytest_all.log
+experiments/A18/batch7_7a/pytest_all.xml
+experiments/A18/batch7_7a/pytest_all_excluding_a11_stale.log
+experiments/A18/batch7_7a/pytest_all_excluding_a11_stale.xml
+experiments/A18/batch7_7a/run_batch7_7a_acceptance.log
+experiments/A18/batch7_7a/run_batch7_7a_acceptance.py
+experiments/A18/batch7_7a/test_summary.json
+reports/acceptance/A18_batch7_7a_round1/a17_checklist.json
+reports/acceptance/A18_batch7_7a_round1/batch7_7a_result.json
+reports/acceptance/A18_batch7_7a_round1/blockers.json
+reports/acceptance/A18_batch7_7a_round1/evidence_index.json
+reports/acceptance/A18_batch7_7a_round1/minimal_failure_examples.json
+reports/acceptance/A18_batch7_7a_round1/results_by_id.json
+reports/acceptance/A18_batch7_7a_round1/summary.md
+reports/acceptance/README.md
+reports/handoff/A18_交接报告.md
+tests/fixtures/acceptance/batch7_7a/expected.v1.json
+tests/integration/a18_acceptance/batch7_7a.py
+tests/unit/A18/test_batch7_7a_acceptance.py
+
+OUT-OF-ROLE (mtime-only, did not edit content):
+experiments/A17/7a/first_divergence_demo.json
+experiments/A17/7a/node_parity_7a_result.json
+experiments/A17/7a/real_threshold_parity_7a_result.json

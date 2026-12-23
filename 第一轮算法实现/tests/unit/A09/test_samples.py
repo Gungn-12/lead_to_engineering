@@ -23,7 +23,7 @@ def _index():
 
 def test_sample_index_lists_all_required_publication_samples():
     index = _index()
-    assert index["module_version"] == "A09-B6-R1"
+    assert index["module_version"] == "A09-B7-R5"
     assert index["contract_version"] == "1.0.0"
     assert index["evidence_level"] == "synthetic_interface_sample"
     files = [item["file"] for item in index["samples"]]

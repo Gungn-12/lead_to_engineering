@@ -1,0 +1,9 @@
+A16 round2 evidence written to /Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A16/round2
+order: ['get_reference', 'decide_feedback', 'update_reference']
+selected: rom_short
+before: {'revision': 1, 'value_mps': 0.5, 'n_valid': 3, 'snapshot_id': 'a16ref-31b5ca1b721049320df7'}
+after: {'revision': 2, 'value_mps': 0.5, 'n_valid': 4, 'snapshot_id': 'a16ref-31b5ca1b721049320df7'}
+review improvement: short_term_improvement_observed
+review shrink: not_confirmed
+next set: next_set_maintenance_observed
+bilateral: bilateral_onset_lag

@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "record_type": "metric",
+  "id": "metric-quality-overflow",
+  "revision": 1,
+  "source_ids": [
+    "rep-1"
+  ],
+  "event_time_ms": 4500.0,
+  "available_at_ms": 4700.0,
+  "revision_time_ms": 4800.0,
+  "metric_key": "velocity_loss_pct",
+  "value": 0,
+  "unit": "%",
+  "quality": 1.2,
+  "status": "available",
+  "scope": {
+    "rep_id": "rep-1"
+  },
+  "version": "v1"
+}

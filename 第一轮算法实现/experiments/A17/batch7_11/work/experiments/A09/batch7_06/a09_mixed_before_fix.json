@@ -1,0 +1,649 @@
+{
+  "probe": "A09 batch7_06 mixed-mode same group_event_id before fix",
+  "phase": "before_fix",
+  "cases": {
+    "replan_control": {
+      "before": {
+        "units": 3,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R2"
+          ]
+        ],
+        "alternating": [],
+        "history": 1,
+        "notices": 5,
+        "evidence": 4,
+        "receipt_results": [
+          {
+            "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+            "status": "unpaired",
+            "reason": "no_compatible_counterpart_within_limits",
+            "member_ids": [
+              "rep-R1"
+            ]
+          },
+          {
+            "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+            "status": "grouped",
+            "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L1",
+              "rep-R2"
+            ]
+          }
+        ]
+      },
+      "after": {
+        "units": 3,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R2"
+          ]
+        ],
+        "alternating": [
+          {
+            "group_event_id": "bg-independent",
+            "member_ids": [
+              "rep-L2",
+              "rep-R1"
+            ],
+            "mode": "alternating"
+          }
+        ],
+        "history": 1,
+        "notices": 6,
+        "evidence": 5,
+        "receipt_results": [
+          {
+            "receipt_id": "aaa",
+            "status": "alternating_side_counts",
+            "reason": "alternating_pair_keeps_side_counts",
+            "group_event_id": "bg-independent",
+            "pairing_version": "A15-B6-R1:3892b0e49b9f89a5061ff2f3",
+            "member_ids": [
+              "rep-L2",
+              "rep-R1"
+            ],
+            "counts_as_single_event": false
+          },
+          {
+            "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+            "status": "grouped",
+            "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L1",
+              "rep-R2"
+            ]
+          }
+        ]
+      },
+      "changed": true,
+      "notes": [],
+      "receipts": [
+        {
+          "receipt_id": "aaa",
+          "status": "alternating_side_counts",
+          "reason": "alternating_pair_keeps_side_counts",
+          "group_event_id": "bg-independent",
+          "pairing_version": "A15-B6-R1:3892b0e49b9f89a5061ff2f3",
+          "member_ids": [
+            "rep-L2",
+            "rep-R1"
+          ],
+          "counts_as_single_event": false
+        },
+        {
+          "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+          "status": "grouped",
+          "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+          "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+          "member_ids": [
+            "rep-L1",
+            "rep-R2"
+          ]
+        }
+      ]
+    },
+    "replan_conflict": {
+      "before": {
+        "units": 3,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R2"
+          ]
+        ],
+        "alternating": [],
+        "history": 1,
+        "notices": 5,
+        "evidence": 4,
+        "receipt_results": [
+          {
+            "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+            "status": "unpaired",
+            "reason": "no_compatible_counterpart_within_limits",
+            "member_ids": [
+              "rep-R1"
+            ]
+          },
+          {
+            "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+            "status": "grouped",
+            "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L1",
+              "rep-R2"
+            ]
+          }
+        ]
+      },
+      "after": {
+        "units": 3,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R2"
+          ]
+        ],
+        "alternating": [
+          {
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L2",
+              "rep-R1"
+            ],
+            "mode": "alternating"
+          }
+        ],
+        "history": 1,
+        "notices": 6,
+        "evidence": 5,
+        "receipt_results": [
+          {
+            "receipt_id": "aaa",
+            "status": "alternating_side_counts",
+            "reason": "alternating_pair_keeps_side_counts",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "pairing_version": "A15-B6-R1:3892b0e49b9f89a5061ff2f3",
+            "member_ids": [
+              "rep-L2",
+              "rep-R1"
+            ],
+            "counts_as_single_event": false
+          },
+          {
+            "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+            "status": "grouped",
+            "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L1",
+              "rep-R2"
+            ]
+          }
+        ]
+      },
+      "changed": true,
+      "notes": [],
+      "receipts": [
+        {
+          "receipt_id": "aaa",
+          "status": "alternating_side_counts",
+          "reason": "alternating_pair_keeps_side_counts",
+          "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+          "pairing_version": "A15-B6-R1:3892b0e49b9f89a5061ff2f3",
+          "member_ids": [
+            "rep-L2",
+            "rep-R1"
+          ],
+          "counts_as_single_event": false
+        },
+        {
+          "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+          "status": "grouped",
+          "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+          "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+          "member_ids": [
+            "rep-L1",
+            "rep-R2"
+          ]
+        }
+      ]
+    },
+    "replan_conflict_reverse": {
+      "before": {
+        "units": 3,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R2"
+          ]
+        ],
+        "alternating": [],
+        "history": 1,
+        "notices": 5,
+        "evidence": 4,
+        "receipt_results": [
+          {
+            "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+            "status": "unpaired",
+            "reason": "no_compatible_counterpart_within_limits",
+            "member_ids": [
+              "rep-R1"
+            ]
+          },
+          {
+            "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+            "status": "grouped",
+            "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L1",
+              "rep-R2"
+            ]
+          }
+        ]
+      },
+      "after": {
+        "units": 3,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R2"
+          ]
+        ],
+        "alternating": [
+          {
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L2",
+              "rep-R1"
+            ],
+            "mode": "alternating"
+          }
+        ],
+        "history": 1,
+        "notices": 6,
+        "evidence": 5,
+        "receipt_results": [
+          {
+            "receipt_id": "aaa",
+            "status": "alternating_side_counts",
+            "reason": "alternating_pair_keeps_side_counts",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "pairing_version": "A15-B6-R1:3892b0e49b9f89a5061ff2f3",
+            "member_ids": [
+              "rep-L2",
+              "rep-R1"
+            ],
+            "counts_as_single_event": false
+          },
+          {
+            "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+            "status": "grouped",
+            "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L1",
+              "rep-R2"
+            ]
+          }
+        ]
+      },
+      "changed": true,
+      "notes": [],
+      "receipts": [
+        {
+          "receipt_id": "aaa",
+          "status": "alternating_side_counts",
+          "reason": "alternating_pair_keeps_side_counts",
+          "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+          "pairing_version": "A15-B6-R1:3892b0e49b9f89a5061ff2f3",
+          "member_ids": [
+            "rep-L2",
+            "rep-R1"
+          ],
+          "counts_as_single_event": false
+        },
+        {
+          "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+          "status": "grouped",
+          "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+          "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+          "member_ids": [
+            "rep-L1",
+            "rep-R2"
+          ]
+        }
+      ]
+    },
+    "replace_control": {
+      "before": {
+        "units": 3,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R2"
+          ]
+        ],
+        "alternating": [],
+        "history": 1,
+        "notices": 5,
+        "evidence": 4,
+        "receipt_results": [
+          {
+            "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+            "status": "unpaired",
+            "reason": "no_compatible_counterpart_within_limits",
+            "member_ids": [
+              "rep-R1"
+            ]
+          },
+          {
+            "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+            "status": "grouped",
+            "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L1",
+              "rep-R2"
+            ]
+          }
+        ]
+      },
+      "after": {
+        "units": 3,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R2"
+          ]
+        ],
+        "alternating": [
+          {
+            "group_event_id": "bg-independent",
+            "member_ids": [
+              "rep-L2",
+              "rep-R1"
+            ],
+            "mode": "alternating"
+          }
+        ],
+        "history": 1,
+        "notices": 6,
+        "evidence": 5,
+        "receipt_results": [
+          {
+            "receipt_id": "aaa",
+            "status": "alternating_side_counts",
+            "reason": "alternating_pair_keeps_side_counts",
+            "group_event_id": "bg-independent",
+            "pairing_version": "A15-B6-R1:3892b0e49b9f89a5061ff2f3",
+            "member_ids": [
+              "rep-L2",
+              "rep-R1"
+            ],
+            "counts_as_single_event": false
+          },
+          {
+            "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+            "status": "grouped",
+            "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L1",
+              "rep-R2"
+            ]
+          }
+        ]
+      },
+      "changed": true,
+      "notes": [],
+      "receipts": [
+        {
+          "receipt_id": "aaa",
+          "status": "alternating_side_counts",
+          "reason": "alternating_pair_keeps_side_counts",
+          "group_event_id": "bg-independent",
+          "pairing_version": "A15-B6-R1:3892b0e49b9f89a5061ff2f3",
+          "member_ids": [
+            "rep-L2",
+            "rep-R1"
+          ],
+          "counts_as_single_event": false
+        },
+        {
+          "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+          "status": "grouped",
+          "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+          "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+          "member_ids": [
+            "rep-L1",
+            "rep-R2"
+          ]
+        }
+      ]
+    },
+    "replace_conflict": {
+      "before": {
+        "units": 3,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R2"
+          ]
+        ],
+        "alternating": [],
+        "history": 1,
+        "notices": 5,
+        "evidence": 4,
+        "receipt_results": [
+          {
+            "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+            "status": "unpaired",
+            "reason": "no_compatible_counterpart_within_limits",
+            "member_ids": [
+              "rep-R1"
+            ]
+          },
+          {
+            "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+            "status": "grouped",
+            "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L1",
+              "rep-R2"
+            ]
+          }
+        ]
+      },
+      "after": {
+        "units": 3,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R2"
+          ]
+        ],
+        "alternating": [
+          {
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L2",
+              "rep-R1"
+            ],
+            "mode": "alternating"
+          }
+        ],
+        "history": 1,
+        "notices": 6,
+        "evidence": 5,
+        "receipt_results": [
+          {
+            "receipt_id": "aaa",
+            "status": "alternating_side_counts",
+            "reason": "alternating_pair_keeps_side_counts",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "pairing_version": "A15-B6-R1:3892b0e49b9f89a5061ff2f3",
+            "member_ids": [
+              "rep-L2",
+              "rep-R1"
+            ],
+            "counts_as_single_event": false
+          },
+          {
+            "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+            "status": "grouped",
+            "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L1",
+              "rep-R2"
+            ]
+          }
+        ]
+      },
+      "changed": true,
+      "notes": [],
+      "receipts": [
+        {
+          "receipt_id": "aaa",
+          "status": "alternating_side_counts",
+          "reason": "alternating_pair_keeps_side_counts",
+          "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+          "pairing_version": "A15-B6-R1:3892b0e49b9f89a5061ff2f3",
+          "member_ids": [
+            "rep-L2",
+            "rep-R1"
+          ],
+          "counts_as_single_event": false
+        },
+        {
+          "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+          "status": "grouped",
+          "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+          "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+          "member_ids": [
+            "rep-L1",
+            "rep-R2"
+          ]
+        }
+      ]
+    },
+    "replace_conflict_reverse": {
+      "before": {
+        "units": 3,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R2"
+          ]
+        ],
+        "alternating": [],
+        "history": 1,
+        "notices": 5,
+        "evidence": 4,
+        "receipt_results": [
+          {
+            "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+            "status": "unpaired",
+            "reason": "no_compatible_counterpart_within_limits",
+            "member_ids": [
+              "rep-R1"
+            ]
+          },
+          {
+            "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+            "status": "grouped",
+            "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L1",
+              "rep-R2"
+            ]
+          }
+        ]
+      },
+      "after": {
+        "units": 3,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R2"
+          ]
+        ],
+        "alternating": [
+          {
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L2",
+              "rep-R1"
+            ],
+            "mode": "alternating"
+          }
+        ],
+        "history": 1,
+        "notices": 6,
+        "evidence": 5,
+        "receipt_results": [
+          {
+            "receipt_id": "aaa",
+            "status": "alternating_side_counts",
+            "reason": "alternating_pair_keeps_side_counts",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "pairing_version": "A15-B6-R1:3892b0e49b9f89a5061ff2f3",
+            "member_ids": [
+              "rep-L2",
+              "rep-R1"
+            ],
+            "counts_as_single_event": false
+          },
+          {
+            "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+            "status": "grouped",
+            "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L1",
+              "rep-R2"
+            ]
+          }
+        ]
+      },
+      "changed": true,
+      "notes": [],
+      "receipts": [
+        {
+          "receipt_id": "aaa",
+          "status": "alternating_side_counts",
+          "reason": "alternating_pair_keeps_side_counts",
+          "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+          "pairing_version": "A15-B6-R1:3892b0e49b9f89a5061ff2f3",
+          "member_ids": [
+            "rep-L2",
+            "rep-R1"
+          ],
+          "counts_as_single_event": false
+        },
+        {
+          "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+          "status": "grouped",
+          "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+          "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+          "member_ids": [
+            "rep-L1",
+            "rep-R2"
+          ]
+        }
+      ]
+    }
+  },
+  "reproduced": true
+}

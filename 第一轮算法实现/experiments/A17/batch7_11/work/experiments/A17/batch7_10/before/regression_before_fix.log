@@ -1,0 +1,109 @@
+✖ batch7_10 all 12 wrap pairs: u32 nearest pending selection restores complete gaps and watermarks (0.454583ms)
+✖ batch7_10 single-channel IMU/FLEX wrap, pending end clear and repeat finalize (4.385375ms)
+✖ batch7_10 visibility: every interrupted candidate is available only at its triggering arrival (0.134625ms)
+✖ batch7_10 visibility preserves physical boundaries, event_time, onset time and trigger reason (0.074ms)
+✖ batch7_10 visibility is not a fixed +100ms: different arrival intervals gate each candidate (5.250292ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 0
+ℹ fail 5
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 355.257167
+
+✖ failing tests:
+
+test at deployment/tests/19_batch7_10_wrap_visibility.test.mjs:56:1
+✖ batch7_10 all 12 wrap pairs: u32 nearest pending selection restores complete gaps and watermarks (0.454583ms)
+  AssertionError [ERR_ASSERTION]: all 12 wrap cases ok
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/19_batch7_10_wrap_visibility.test.mjs:60:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.start (node:internal/test_runner/test:1096:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:385:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at deployment/tests/19_batch7_10_wrap_visibility.test.mjs:70:1
+✖ batch7_10 single-channel IMU/FLEX wrap, pending end clear and repeat finalize (4.385375ms)
+  AssertionError [ERR_ASSERTION]: single wrap [0,4294967266,0] [0,2,3]
+  
+  false !== true
+  
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/19_batch7_10_wrap_visibility.test.mjs:77:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:385:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at deployment/tests/19_batch7_10_wrap_visibility.test.mjs:91:1
+✖ batch7_10 visibility: every interrupted candidate is available only at its triggering arrival (0.134625ms)
+  AssertionError [ERR_ASSERTION]: no candidate available before trigger arrival
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/19_batch7_10_wrap_visibility.test.mjs:95:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at deployment/tests/19_batch7_10_wrap_visibility.test.mjs:100:1
+✖ batch7_10 visibility preserves physical boundaries, event_time, onset time and trigger reason (0.074ms)
+  AssertionError [ERR_ASSERTION]: availability before trigger at row 2
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/19_batch7_10_wrap_visibility.test.mjs:116:14)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at deployment/tests/19_batch7_10_wrap_visibility.test.mjs:137:1
+✖ batch7_10 visibility is not a fixed +100ms: different arrival intervals gate each candidate (5.250292ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  9155 !== 9248
+  
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/19_batch7_10_wrap_visibility.test.mjs:143:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 9155,
+    expected: 9248,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

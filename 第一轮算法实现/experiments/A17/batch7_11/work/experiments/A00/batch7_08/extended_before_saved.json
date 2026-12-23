@@ -1,0 +1,463 @@
+{
+  "checks": {
+    "control.normal": true,
+    "A00.source.offline": false,
+    "A00.magnetic.offline": false,
+    "A00.origin.offline": false,
+    "A00.source.chunks": false,
+    "A00.magnetic.chunks": false,
+    "A00.origin.chunks": true,
+    "control.duplicate": true,
+    "control.direct": true,
+    "A11.revision": false,
+    "control.seq_aligned": true,
+    "A17.emg": false,
+    "A17.imu": false,
+    "A17.wrap_emg": false,
+    "A17.wrap_common": false,
+    "control.no_loss": true
+  },
+  "failed": [
+    "A00.source.offline",
+    "A00.magnetic.offline",
+    "A00.origin.offline",
+    "A00.source.chunks",
+    "A00.magnetic.chunks",
+    "A11.revision",
+    "A17.emg",
+    "A17.imu",
+    "A17.wrap_emg",
+    "A17.wrap_common"
+  ],
+  "matrix": {
+    "control": {
+      "total": 12,
+      "different": 0,
+      "examples": []
+    },
+    "emg": {
+      "total": 6,
+      "different": 4,
+      "examples": [
+        {
+          "cut": 51,
+          "delta": -5,
+          "shift": [
+            50,
+            0,
+            0
+          ],
+          "ordered": [
+            [
+              5000,
+              5100,
+              "interrupted"
+            ]
+          ],
+          "swapped": []
+        },
+        {
+          "cut": 51,
+          "delta": 1000,
+          "shift": [
+            50,
+            0,
+            0
+          ],
+          "ordered": [
+            [
+              5000,
+              5100,
+              "interrupted"
+            ]
+          ],
+          "swapped": []
+        },
+        {
+          "cut": 52,
+          "delta": -5,
+          "shift": [
+            50,
+            0,
+            0
+          ],
+          "ordered": [
+            [
+              5000,
+              5200,
+              "interrupted"
+            ]
+          ],
+          "swapped": [
+            [
+              5000,
+              5100,
+              "interrupted"
+            ]
+          ]
+        },
+        {
+          "cut": 52,
+          "delta": 1000,
+          "shift": [
+            50,
+            0,
+            0
+          ],
+          "ordered": [
+            [
+              5000,
+              5200,
+              "interrupted"
+            ]
+          ],
+          "swapped": [
+            [
+              5000,
+              5100,
+              "interrupted"
+            ]
+          ]
+        }
+      ]
+    },
+    "imu": {
+      "total": 6,
+      "different": 4,
+      "examples": [
+        {
+          "cut": 51,
+          "delta": -5,
+          "shift": [
+            0,
+            10,
+            0
+          ],
+          "ordered": [
+            [
+              5000,
+              5100,
+              "interrupted"
+            ]
+          ],
+          "swapped": []
+        },
+        {
+          "cut": 51,
+          "delta": 1000,
+          "shift": [
+            0,
+            10,
+            0
+          ],
+          "ordered": [
+            [
+              5000,
+              5100,
+              "interrupted"
+            ]
+          ],
+          "swapped": []
+        },
+        {
+          "cut": 52,
+          "delta": -5,
+          "shift": [
+            0,
+            10,
+            0
+          ],
+          "ordered": [
+            [
+              5000,
+              5200,
+              "interrupted"
+            ]
+          ],
+          "swapped": [
+            [
+              5000,
+              5100,
+              "interrupted"
+            ]
+          ]
+        },
+        {
+          "cut": 52,
+          "delta": 1000,
+          "shift": [
+            0,
+            10,
+            0
+          ],
+          "ordered": [
+            [
+              5000,
+              5200,
+              "interrupted"
+            ]
+          ],
+          "swapped": [
+            [
+              5000,
+              5100,
+              "interrupted"
+            ]
+          ]
+        }
+      ]
+    },
+    "wrap_emg": {
+      "total": 6,
+      "different": 6,
+      "examples": [
+        {
+          "cut": 51,
+          "delta": -5,
+          "shift": [
+            4294964746,
+            0,
+            0
+          ],
+          "ordered": [
+            [
+              5000,
+              5100,
+              "interrupted"
+            ]
+          ],
+          "swapped": []
+        },
+        {
+          "cut": 51,
+          "delta": 1000,
+          "shift": [
+            4294964746,
+            0,
+            0
+          ],
+          "ordered": [
+            [
+              5000,
+              5100,
+              "interrupted"
+            ]
+          ],
+          "swapped": []
+        },
+        {
+          "cut": 51,
+          "delta": 0,
+          "shift": [
+            4294964746,
+            0,
+            0
+          ],
+          "ordered": [
+            [
+              5000,
+              5300,
+              "flushed"
+            ]
+          ],
+          "swapped": []
+        },
+        {
+          "cut": 52,
+          "delta": -5,
+          "shift": [
+            4294964696,
+            0,
+            0
+          ],
+          "ordered": [
+            [
+              5000,
+              5200,
+              "interrupted"
+            ]
+          ],
+          "swapped": [
+            [
+              5000,
+              5100,
+              "interrupted"
+            ]
+          ]
+        },
+        {
+          "cut": 52,
+          "delta": 1000,
+          "shift": [
+            4294964696,
+            0,
+            0
+          ],
+          "ordered": [
+            [
+              5000,
+              5200,
+              "interrupted"
+            ]
+          ],
+          "swapped": [
+            [
+              5000,
+              5100,
+              "interrupted"
+            ]
+          ]
+        },
+        {
+          "cut": 52,
+          "delta": 0,
+          "shift": [
+            4294964696,
+            0,
+            0
+          ],
+          "ordered": [
+            [
+              5000,
+              5400,
+              "flushed"
+            ]
+          ],
+          "swapped": [
+            [
+              5000,
+              5100,
+              "interrupted"
+            ]
+          ]
+        }
+      ]
+    },
+    "wrap_common": {
+      "total": 6,
+      "different": 6,
+      "examples": [
+        {
+          "cut": 51,
+          "delta": -5,
+          "shift": [
+            4294964750,
+            858992950,
+            429496475
+          ],
+          "ordered": [
+            [
+              5000,
+              5100,
+              "interrupted"
+            ]
+          ],
+          "swapped": []
+        },
+        {
+          "cut": 51,
+          "delta": 1000,
+          "shift": [
+            4294964750,
+            858992950,
+            429496475
+          ],
+          "ordered": [
+            [
+              5000,
+              5100,
+              "interrupted"
+            ]
+          ],
+          "swapped": []
+        },
+        {
+          "cut": 51,
+          "delta": 0,
+          "shift": [
+            4294964750,
+            858992950,
+            429496475
+          ],
+          "ordered": [
+            [
+              5000,
+              5300,
+              "flushed"
+            ]
+          ],
+          "swapped": []
+        },
+        {
+          "cut": 52,
+          "delta": -5,
+          "shift": [
+            4294964700,
+            858992940,
+            429496470
+          ],
+          "ordered": [
+            [
+              5000,
+              5200,
+              "interrupted"
+            ]
+          ],
+          "swapped": [
+            [
+              5000,
+              5100,
+              "interrupted"
+            ]
+          ]
+        },
+        {
+          "cut": 52,
+          "delta": 1000,
+          "shift": [
+            4294964700,
+            858992940,
+            429496470
+          ],
+          "ordered": [
+            [
+              5000,
+              5200,
+              "interrupted"
+            ]
+          ],
+          "swapped": [
+            [
+              5000,
+              5100,
+              "interrupted"
+            ]
+          ]
+        },
+        {
+          "cut": 52,
+          "delta": 0,
+          "shift": [
+            4294964700,
+            858992940,
+            429496470
+          ],
+          "ordered": [
+            [
+              5000,
+              5400,
+              "flushed"
+            ]
+          ],
+          "swapped": [
+            [
+              5000,
+              5100,
+              "interrupted"
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

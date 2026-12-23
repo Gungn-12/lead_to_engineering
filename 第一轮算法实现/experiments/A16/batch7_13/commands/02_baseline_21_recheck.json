@@ -1,0 +1,19 @@
+{
+  "id": "02_baseline_21_recheck",
+  "argv": [
+    "/opt/anaconda3/bin/python3",
+    "-B",
+    "experiments/A16/batch7_13/check_baseline_refs.py"
+  ],
+  "command": "cd /Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现 && TMPDIR=/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A16/batch7_13/tmp PYTHONDONTWRITEBYTECODE=1 /opt/anaconda3/bin/python3 -B experiments/A16/batch7_13/check_baseline_refs.py",
+  "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+  "started_at": "2026-12-23T09:19:11+08:00",
+  "ended_at": "2026-12-23T09:19:11+08:00",
+  "exit_code": 0,
+  "expected_exit": 0,
+  "ok": true,
+  "stdout_path": "experiments/A16/batch7_13/commands/02_baseline_21_recheck.stdout",
+  "stderr_path": "experiments/A16/batch7_13/commands/02_baseline_21_recheck.stderr",
+  "stdout_bytes": 125,
+  "stderr_bytes": 0
+}

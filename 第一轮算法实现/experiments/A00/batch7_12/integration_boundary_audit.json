@@ -1,0 +1,68 @@
+{
+  "calls": {
+    "PhaseLedger": [],
+    "RevisionLedger_refs": [
+      {
+        "line": 78,
+        "path": "smartmuscle/pipeline/__init__.py",
+        "text": "from .revisions import RevisionLedger"
+      },
+      {
+        "line": 121,
+        "path": "smartmuscle/pipeline/__init__.py",
+        "text": "\"RevisionLedger\","
+      },
+      {
+        "line": 46,
+        "path": "smartmuscle/pipeline/pipeline.py",
+        "text": "from .revisions import RevisionLedger"
+      },
+      {
+        "line": 174,
+        "path": "smartmuscle/pipeline/pipeline.py",
+        "text": "self._revisions = RevisionLedger()"
+      },
+      {
+        "line": 47,
+        "path": "smartmuscle/pipeline/revisions.py",
+        "text": "class RevisionLedger:"
+      }
+    ],
+    "message_id": [
+      {
+        "line": 1152,
+        "path": "smartmuscle/pipeline/offline_assembly.py",
+        "text": "out = push_samples({\"session_id\": state[\"session_id\"], \"message_id\": f\"offline-chunk-{k}\","
+      }
+    ],
+    "next_rep": [],
+    "resolve_phases": [
+      {
+        "line": 862,
+        "path": "smartmuscle/pipeline/offline_assembly.py",
+        "text": "result = phase.resolve_phases(record, candidates, cls[\"predicted_class\"], None)"
+      }
+    ],
+    "turn_candidates": [
+      {
+        "line": 861,
+        "path": "smartmuscle/pipeline/offline_assembly.py",
+        "text": "candidates = phase.turn_candidates(record, signals, strategy=\"historical\")"
+      }
+    ]
+  },
+  "findings": {
+    "A11_flow_actually_used": "only pure turn_candidates(historical)/resolve_phases(..., vision=None); PhaseLedger.observe is not called by smartmuscle/pipeline.",
+    "A17_boundary": "no Python pipeline call to A17 JS ShadowSession/Node adapter (no subprocess/node usage to deployment); A17 remains independent adapter, not integrated in A00 offline path. 100-session counts equal (3165) does not prove per-event cross-end identity.",
+    "explicit_revision": "no PhaseLedger.observe(revision=...) call in pipeline. pipeline.RevisionLedger is A00 scheduler; recompute_repetition(revision:int) is scheduler view, separate from A11.",
+    "message_id": "only chunk push_samples id \"offline-chunk-{k}\" for A08 (not A11 PhaseLedger).",
+    "next_rep": "zero occurrences in pipeline; the offline path never passes next_rep, no new wiring this round.",
+    "retry_policy": "normal retry only re-invokes pure phase functions; there is no caller conversion of message retry into explicit A11 revision. A11 explicit revision contract is tested independently in reports/codex_review/batch7_12/revisions.py (48/48) and unit A11 suite."
+  },
+  "probe_vs_integration": [
+    "tests/unit/A11 tests use PhaseLedger directly (independent probes)",
+    "reports/codex_review/batch7_12/revisions.py uses PhaseLedger direct (48 groups)",
+    "offline_assembly uses pure phase functions only"
+  ],
+  "schema_version": "a00.batch7_12.integration_boundary_audit.v1"
+}

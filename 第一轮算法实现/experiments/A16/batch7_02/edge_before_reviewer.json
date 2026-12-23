@@ -1,0 +1,69 @@
+{
+  "conflict_first": {
+    "delta": 6.0,
+    "improved": true,
+    "mdc_valid": true,
+    "reasons": [],
+    "review_id": "a16rv-6a0d7a550e46ca672401",
+    "scope": "same_set_short_term",
+    "status": "short_term_improvement_observed"
+  },
+  "conflict_last": {
+    "delta": -2.5,
+    "improved": false,
+    "mdc_valid": true,
+    "reasons": [
+      "delta_not_above_mdc"
+    ],
+    "review_id": "a16rv-6a0d7a550e46ca672401",
+    "scope": "same_set_short_term",
+    "status": "not_confirmed"
+  },
+  "load99_key_and_mdc8": {
+    "delta": 6.0,
+    "improved": true,
+    "mdc_valid": true,
+    "reasons": [],
+    "review_id": "a16rv-6a0d7a550e46ca672401",
+    "scope": "same_set_short_term",
+    "status": "short_term_improvement_observed"
+  },
+  "positive": {
+    "delta": 6.0,
+    "improved": true,
+    "mdc_valid": true,
+    "reasons": [],
+    "review_id": "a16rv-6a0d7a550e46ca672401",
+    "scope": "same_set_short_term",
+    "status": "short_term_improvement_observed"
+  },
+  "prompted_cross_set": {
+    "delta": null,
+    "improved": null,
+    "mdc_valid": false,
+    "reasons": [
+      "next_set_had_prompt"
+    ],
+    "review_id": "a16rv-c4d1ff11cc2e6ba9d21a",
+    "scope": "next_set_unprompted",
+    "status": "not_eligible_next_set_prompted"
+  },
+  "prompted_cross_set_no_prompt_set_id": {
+    "delta": 6.0,
+    "improved": true,
+    "mdc_valid": true,
+    "reasons": [],
+    "review_id": "a16rv-6a0d7a550e46ca672401",
+    "scope": "same_set_short_term",
+    "status": "short_term_improvement_observed"
+  },
+  "same_evidence_twice": {
+    "delta": 6.0,
+    "improved": true,
+    "mdc_valid": true,
+    "reasons": [],
+    "review_id": "a16rv-6a0d7a550e46ca672401",
+    "scope": "same_set_short_term",
+    "status": "short_term_improvement_observed"
+  }
+}

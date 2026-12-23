@@ -1,0 +1,177 @@
+✖ batch7_08 all 36 seq pairs after fix must equal and keep original ordered outputs (0.461875ms)
+✖ batch7_08 groups: control.seq_aligned plus A17 emg/imu/wrap_emg/wrap_common (0.104625ms)
+✖ batch7_08 zero-jump keeps flushed and jump/negative delta keeps interrupted (never both-drop) (0.5345ms)
+✖ batch7_07 all 36 detailed pairs: full box sequence/segments/status/warmup equal; candidate boundaries equal (31.152834ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 0
+ℹ fail 4
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 333.218583
+
+✖ failing tests:
+
+test at deployment/tests/17_batch7_08_seq_origin.test.mjs:34:1
+✖ batch7_08 all 36 seq pairs after fix must equal and keep original ordered outputs (0.461875ms)
+  AssertionError [ERR_ASSERTION]: all 36 equal candidates
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/17_batch7_08_seq_origin.test.mjs:36:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.start (node:internal/test_runner/test:1096:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:385:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at deployment/tests/17_batch7_08_seq_origin.test.mjs:43:1
+✖ batch7_08 groups: control.seq_aligned plus A17 emg/imu/wrap_emg/wrap_common (0.104625ms)
+  AssertionError [ERR_ASSERTION]: emg
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/17_batch7_08_seq_origin.test.mjs:48:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:385:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at deployment/tests/17_batch7_08_seq_origin.test.mjs:52:1
+✖ batch7_08 zero-jump keeps flushed and jump/negative delta keeps interrupted (never both-drop) (0.5345ms)
+  AssertionError [ERR_ASSERTION]: swapped cut=51 shift=50,0,0 delta=-5
+  + actual - expected
+  
+  + []
+  - [
+  -   [
+  -     5000,
+  -     5100,
+  -     'interrupted'
+  -   ]
+  - ]
+  
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/17_batch7_08_seq_origin.test.mjs:58:14)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: [],
+    expected: [ [ 5000, 5100, 'interrupted' ] ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at deployment/tests/17_batch7_08_seq_origin.test.mjs:87:1
+✖ batch7_07 all 36 detailed pairs: full box sequence/segments/status/warmup equal; candidate boundaries equal (31.152834ms)
+  AssertionError [ERR_ASSERTION]: full boxes pair 3
+  + actual - expected
+  ... Skipped lines
+  
+    [
+      [
+        0,
+        'warmup',
+        0,
+  ...
+        50,
+  +     'unavailable',
+  +     1,
+  +     'unavailable'
+  -     'closed',
+  -     0,
+  -     'active'
+      ],
+      [
+        51,
+  +     'unavailable',
+  +     2,
+  +     'unavailable'
+  -     'warmup',
+  -     1,
+  -     'warmup'
+      ]
+    ]
+  
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/17_batch7_08_seq_origin.test.mjs:91:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: [
+      [ 0, 'warmup', 0, 'warmup' ],            [ 1, 'warmup', 0, 'warmup' ],
+      [ 2, 'warmup', 0, 'warmup' ],            [ 3, 'warmup', 0, 'warmup' ],
+      [ 4, 'warmup', 0, 'warmup' ],            [ 5, 'warmup', 0, 'warmup' ],
+      [ 6, 'warmup', 0, 'warmup' ],            [ 7, 'warmup', 0, 'warmup' ],
+      [ 8, 'warmup', 0, 'warmup' ],            [ 9, 'warmup', 0, 'warmup' ],
+      [ 10, 'warmup', 0, 'warmup' ],           [ 11, 'warmup', 0, 'warmup' ],
+      [ 12, 'warmup', 0, 'warmup' ],           [ 13, 'warmup', 0, 'warmup' ],
+      [ 14, 'warmup', 0, 'warmup' ],           [ 15, 'warmup', 0, 'warmup' ],
+      [ 16, 'warmup', 0, 'warmup' ],           [ 17, 'warmup', 0, 'warmup' ],
+      [ 18, 'warmup', 0, 'warmup' ],           [ 19, 'warmup', 0, 'warmup' ],
+      [ 20, 'warmup', 0, 'warmup' ],           [ 21, 'warmup', 0, 'warmup' ],
+      [ 22, 'warmup', 0, 'warmup' ],           [ 23, 'warmup', 0, 'warmup' ],
+      [ 24, 'warmup', 0, 'warmup' ],           [ 25, 'warmup', 0, 'warmup' ],
+      [ 26, 'warmup', 0, 'warmup' ],           [ 27, 'warmup', 0, 'warmup' ],
+      [ 28, 'warmup', 0, 'warmup' ],           [ 29, 'warmup', 0, 'warmup' ],
+      [ 30, 'warmup', 0, 'warmup' ],           [ 31, 'warmup', 0, 'warmup' ],
+      [ 32, 'warmup', 0, 'warmup' ],           [ 33, 'warmup', 0, 'warmup' ],
+      [ 34, 'warmup', 0, 'warmup' ],           [ 35, 'warmup', 0, 'warmup' ],
+      [ 36, 'warmup', 0, 'warmup' ],           [ 37, 'warmup', 0, 'warmup' ],
+      [ 38, 'warmup', 0, 'warmup' ],           [ 39, 'warmup', 0, 'warmup' ],
+      [ 40, 'warmup', 0, 'warmup' ],           [ 41, 'warmup', 0, 'warmup' ],
+      [ 42, 'warmup', 0, 'warmup' ],           [ 43, 'warmup', 0, 'warmup' ],
+      [ 44, 'warmup', 0, 'warmup' ],           [ 45, 'warmup', 0, 'warmup' ],
+      [ 46, 'warmup', 0, 'warmup' ],           [ 47, 'warmup', 0, 'warmup' ],
+      [ 48, 'warmup', 0, 'warmup' ],           [ 49, 'warmup', 0, 'warmup' ],
+      [ 50, 'unavailable', 1, 'unavailable' ], [ 51, 'unavailable', 2, 'unavailable' ]
+    ],
+    expected: [
+      [ 0, 'warmup', 0, 'warmup' ],  [ 1, 'warmup', 0, 'warmup' ],
+      [ 2, 'warmup', 0, 'warmup' ],  [ 3, 'warmup', 0, 'warmup' ],
+      [ 4, 'warmup', 0, 'warmup' ],  [ 5, 'warmup', 0, 'warmup' ],
+      [ 6, 'warmup', 0, 'warmup' ],  [ 7, 'warmup', 0, 'warmup' ],
+      [ 8, 'warmup', 0, 'warmup' ],  [ 9, 'warmup', 0, 'warmup' ],
+      [ 10, 'warmup', 0, 'warmup' ], [ 11, 'warmup', 0, 'warmup' ],
+      [ 12, 'warmup', 0, 'warmup' ], [ 13, 'warmup', 0, 'warmup' ],
+      [ 14, 'warmup', 0, 'warmup' ], [ 15, 'warmup', 0, 'warmup' ],
+      [ 16, 'warmup', 0, 'warmup' ], [ 17, 'warmup', 0, 'warmup' ],
+      [ 18, 'warmup', 0, 'warmup' ], [ 19, 'warmup', 0, 'warmup' ],
+      [ 20, 'warmup', 0, 'warmup' ], [ 21, 'warmup', 0, 'warmup' ],
+      [ 22, 'warmup', 0, 'warmup' ], [ 23, 'warmup', 0, 'warmup' ],
+      [ 24, 'warmup', 0, 'warmup' ], [ 25, 'warmup', 0, 'warmup' ],
+      [ 26, 'warmup', 0, 'warmup' ], [ 27, 'warmup', 0, 'warmup' ],
+      [ 28, 'warmup', 0, 'warmup' ], [ 29, 'warmup', 0, 'warmup' ],
+      [ 30, 'warmup', 0, 'warmup' ], [ 31, 'warmup', 0, 'warmup' ],
+      [ 32, 'warmup', 0, 'warmup' ], [ 33, 'warmup', 0, 'warmup' ],
+      [ 34, 'warmup', 0, 'warmup' ], [ 35, 'warmup', 0, 'warmup' ],
+      [ 36, 'warmup', 0, 'warmup' ], [ 37, 'warmup', 0, 'warmup' ],
+      [ 38, 'warmup', 0, 'warmup' ], [ 39, 'warmup', 0, 'warmup' ],
+      [ 40, 'warmup', 0, 'warmup' ], [ 41, 'warmup', 0, 'warmup' ],
+      [ 42, 'warmup', 0, 'warmup' ], [ 43, 'warmup', 0, 'warmup' ],
+      [ 44, 'warmup', 0, 'warmup' ], [ 45, 'warmup', 0, 'warmup' ],
+      [ 46, 'warmup', 0, 'warmup' ], [ 47, 'warmup', 0, 'warmup' ],
+      [ 48, 'warmup', 0, 'warmup' ], [ 49, 'warmup', 0, 'warmup' ],
+      [ 50, 'closed', 0, 'active' ], [ 51, 'warmup', 1, 'warmup' ]
+    ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }

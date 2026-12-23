@@ -17,7 +17,7 @@ from pathlib import Path
 from typing import Any, Mapping
 
 CONFIG_VERSION = "A09-CFG-B4-R1"
-MODULE_VERSION = "A09-B6-R1"
+MODULE_VERSION = "A09-B7-R5"
 BRANCHES = ("deployment", "historical")
 """``deployment`` is the release-protected default.
 

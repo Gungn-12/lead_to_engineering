@@ -1,0 +1,155 @@
+...F...FF........FFF..F                                                  [100%]
+=================================== FAILURES ===================================
+_______ test_duplicate_out_of_order_and_message_conflict_are_state_noops _______
+
+    def test_duplicate_out_of_order_and_message_conflict_are_state_noops():
+        state, _, results, chunks, _, _ = _rest_prefix()
+        last_chunk = chunks[-1]
+        last_result = results[-1]
+        before = copy.deepcopy(state)
+        duplicate = screen_stream(last_chunk, state)
+        assert duplicate.disposition == "duplicate"
+        assert duplicate.status == last_result.status and duplicate.risk == last_result.risk
+        assert state == before
+    
+        conflict = EmgChunk(
+            session_id=last_chunk.session_id, source_id=last_chunk.source_id, site=last_chunk.site,
+            side=last_chunk.side, sequence=last_chunk.sequence, start_ms=last_chunk.start_ms,
+            samples_uv=np.asarray(last_chunk.samples_uv) + 1.0, message_id=last_chunk.message_id,
+            context=last_chunk.context,
+        )
+        refused = screen_stream(conflict, state)
+>       assert refused.disposition == "message_conflict"
+E       AssertionError: assert 'out_of_order' == 'message_conflict'
+E         
+E         - message_conflict
+E         + out_of_order
+
+tests/unit/A05/test_causal.py:159: AssertionError
+__ test_low_frequency_10hz_and_high_frequency_100hz_have_different_low_ratio ___
+
+    def test_low_frequency_10hz_and_high_frequency_100hz_have_different_low_ratio():
+        # Same amplitude/full-cycle RMS: only the frequency differs.  A 100-sample
+        # window at 500 Hz is exactly 200 ms, containing two full cycles at 10 Hz
+        # and twenty full cycles at 100 Hz.
+        t_ms = np.arange(100, dtype=float) * 2.0
+        emg10 = 100.0 * np.sin(2.0 * np.pi * 10.0 * t_ms / 1000.0)
+        emg100 = 100.0 * np.sin(2.0 * np.pi * 100.0 * t_ms / 1000.0)
+        rep = RepWindow(0.0, 200.0, rep_id="freq-demo")
+        fv10 = extract_given_segment_features(_raw(emg10), rep)
+        fv100 = extract_given_segment_features(_raw(emg100), rep)
+        low10 = fv10.values[3]
+        low100 = fv100.values[3]
+        assert low10 is not None and low100 is not None
+        assert low10 > 0.5
+        assert low100 < 0.01
+        assert low10 > low100 + 0.5
+        assert fv10.n_windows == 1 and fv100.n_windows == 1
+        # Same amplitude statistics; therefore the separation is spectral, not a
+        # magnitude threshold.
+>       assert math.isclose(fv10.values[0], fv100.values[0], rel_tol=1e-9, abs_tol=1e-9)
+E       assert False
+E        +  where False = <built-in function isclose>(99.80267284282715, 95.10565162951569, rel_tol=1e-09, abs_tol=1e-09)
+E        +    where <built-in function isclose> = math.isclose
+
+tests/unit/A05/test_features.py:40: AssertionError
+_ test_99_points_zero_rms_saturation_and_nonfinite_have_explicit_nan_free_refusals _
+
+    def test_99_points_zero_rms_saturation_and_nonfinite_have_explicit_nan_free_refusals():
+        rep = RepWindow(0.0, 200.0, rep_id="bad-input")
+        bad_inputs = [
+            (_raw(np.full(99, 7.0)), "window_too_short"),
+            (_raw(np.zeros(100)), "zero_rms"),
+            (_raw(np.linspace(-100, 100, 120), emg_saturated=True), "emg_saturated"),
+            (_raw(np.where(np.arange(120) == 4, np.nan, 1.0)), "non_finite_emg"),
+        ]
+        for raw, expected in bad_inputs:
+            fv = extract_given_segment_features(raw, rep)
+            assert fv.status == "unavailable"
+>           assert fv.reason == expected
+E           AssertionError: assert 'incomplete_emg_segment' == 'window_too_short'
+E             
+E             - window_too_short
+E             + incomplete_emg_segment
+
+tests/unit/A05/test_features.py:55: AssertionError
+_______ test_assess_rep_returns_probability_and_only_emg_comparison_gate _______
+
+    def test_assess_rep_returns_probability_and_only_emg_comparison_gate():
+        emg, accel, flex = _emg_fixture()
+        raw = RawRecording(emg_uv=emg, accel_m_s2=accel, flex_adc=flex)
+        rep = RepWindow(0.0, 200.0, rep_id="rep-17", boundary_source="given")
+        hit = assess_rep(raw, rep, fixed_model(0.75, feature_set=9))
+        assert hit.status == "contaminated" and hit.is_contaminated is True
+        assert hit.probability == pytest.approx(0.75) and hit.threshold == 0.5
+        assert hit.affected_metrics.scope == "rep"
+        assert hit.affected_metrics.rep_id == "rep-17"
+        assert hit.affected_metrics.windows == (rep.to_window(),)
+>       assert set(hit.restricted_metric_keys) == {"emg.local.*", "emg.cross_modal.*"}
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'RepAssessment' object has no attribute 'restricted_metric_keys'
+
+tests/unit/A05/test_models_and_assessment.py:104: AttributeError
+_ test_missing_flex_disables_only_the_joint_9d_model_not_emg_6d_or_independent_outputs _
+
+    def test_missing_flex_disables_only_the_joint_9d_model_not_emg_6d_or_independent_outputs():
+        emg, accel, flex = _emg_fixture()
+        raw_no_flex = RawRecording(emg_uv=emg, accel_m_s2=accel, flex_adc=None)
+        raw_with_flex = RawRecording(emg_uv=emg, accel_m_s2=accel, flex_adc=flex)
+        rep = RepWindow(0.0, 200.0, rep_id="rep-flex-loss")
+        models = {fs: fixed_model(0.75, feature_set=fs) for fs in (2, 6, 9)}
+    
+        a2 = assess_rep(raw_no_flex, rep, models[2])
+        a6 = assess_rep(raw_no_flex, rep, models[6])
+        a9 = assess_rep(raw_no_flex, rep, models[9])
+        assert a2.status == "contaminated" and a6.status == "contaminated"
+        assert a6.features.values[6] is not None and a6.features.values[7] is None
+        assert a9.status == "unavailable" and a9.probability is None and a9.is_contaminated is None
+>       assert a9.affected_metrics.action == "none" and a9.restricted_metric_keys == ()
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'RepAssessment' object has no attribute 'restricted_metric_keys'
+
+tests/unit/A05/test_models_and_assessment.py:137: AttributeError
+___ test_unlocalizable_rep_id_masks_session_family_and_bad_boundaries_refuse ___
+
+    def test_unlocalizable_rep_id_masks_session_family_and_bad_boundaries_refuse():
+        emg, accel, flex = _emg_fixture()
+        raw = RawRecording(emg_uv=emg, accel_m_s2=accel, flex_adc=flex)
+        no_id = assess_rep(raw, RepWindow(0.0, 200.0, rep_id=None), fixed_model(0.75, feature_set=9))
+        assert no_id.status == "contaminated" and no_id.affected_metrics.scope == "session"
+        assert no_id.affected_metrics.rep_id is None
+>       assert set(no_id.restricted_metric_keys) == {"emg.local.*", "emg.cross_modal.*"}
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'RepAssessment' object has no attribute 'restricted_metric_keys'
+
+tests/unit/A05/test_models_and_assessment.py:156: AttributeError
+______ test_versioned_config_files_exactly_match_code_parameters_and_hash ______
+
+    def test_versioned_config_files_exactly_match_code_parameters_and_hash():
+        base = json.loads((E / "configs/A05/baseline.v1.json").read_text(encoding="utf-8"))
+        causal = json.loads((E / "configs/A05/causal.v1.json").read_text(encoding="utf-8"))
+        assert base["parameters"] == q.BASELINE_PARAMS
+        assert causal["parameters"] == q.CAUSAL_PARAMS
+        assert base["parameters_sha256"] == _sha256_json(q.BASELINE_PARAMS) == q.CONFIG_SHA256
+        assert causal["parameters_sha256"] == _sha256_json(q.CAUSAL_PARAMS)
+        assert base["validation_status"] == "historical_reproduction_parameters"
+        assert causal["validation_status"] == "unvalidated_heuristic_proposal"
+        # These are explicitly different evidence levels; the causal proposal
+        # never inherits the offline AP.
+>       assert "AP" not in str(causal["parameters"])
+E       assert 'AP' not in "{'clear_z':...(100)))**2'}"
+E         
+E         'AP' is contained here:
+E           ic_not_an_AP_or_probability', 'window_power': 'abs(rfft(window * symmetric_hann(100)))**2'}
+E         ?           ++
+
+tests/unit/A05/test_public_api_and_config.py:36: AssertionError
+=========================== short test summary info ============================
+FAILED tests/unit/A05/test_causal.py::test_duplicate_out_of_order_and_message_conflict_are_state_noops
+FAILED tests/unit/A05/test_features.py::test_low_frequency_10hz_and_high_frequency_100hz_have_different_low_ratio
+FAILED tests/unit/A05/test_features.py::test_99_points_zero_rms_saturation_and_nonfinite_have_explicit_nan_free_refusals
+FAILED tests/unit/A05/test_models_and_assessment.py::test_assess_rep_returns_probability_and_only_emg_comparison_gate
+FAILED tests/unit/A05/test_models_and_assessment.py::test_missing_flex_disables_only_the_joint_9d_model_not_emg_6d_or_independent_outputs
+FAILED tests/unit/A05/test_models_and_assessment.py::test_unlocalizable_rep_id_masks_session_family_and_bad_boundaries_refuse
+FAILED tests/unit/A05/test_public_api_and_config.py::test_versioned_config_files_exactly_match_code_parameters_and_hash
+7 failed, 16 passed in 1.13s

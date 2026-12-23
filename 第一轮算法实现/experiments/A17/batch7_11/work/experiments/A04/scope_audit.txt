@@ -1,0 +1,59 @@
+A04-B3-R1 scope audit (2026-12-20, Asia/Shanghai)
+Authorized paths: smartmuscle/calibration/ ; configs/A04/ ; tests/unit/A04/ ; docs/modules/A04.md ; experiments/A04/ ; reports/handoff/A04_交接报告.md
+A04 wrote/validated only those paths (manifest below is the fingerprint). No shared contract/core/config/runtime/other-module/task-book/data files written.
+files_in_manifest=45 total_bytes=1426167 out_of_scope=0
+(manifest excludes file_manifest.sha256 itself and manifest_check.log)
+
+Concurrent batch-3 A05 artifacts observed in the workspace during this session (NOT written by A04):
+  smartmuscle/emg_quality  (9 files)
+  tests/unit/A05  (9 files)
+  configs/A05  (3 files)
+  experiments/A05  (21 files)
+  models/A05  (128 files)
+
+All A04 files (relative to E):
+  configs/A04/README.md
+  configs/A04/calibration.json
+  docs/modules/A04.md
+  experiments/A04/README.md
+  experiments/A04/build_interface_samples.py
+  experiments/A04/full_regression.log
+  experiments/A04/historical_first5s.py
+  experiments/A04/historical_first5s_reproduction.json
+  experiments/A04/junit_A04.xml
+  experiments/A04/minimal_example.py
+  experiments/A04/minimal_example_output.txt
+  experiments/A04/pytest_A04.log
+  experiments/A04/samples/01_rest_reference.json
+  experiments/A04/samples/02_three_trials.json
+  experiments/A04/samples/03_flex_polarity_positive.json
+  experiments/A04/samples/04_flex_polarity_negative.json
+  experiments/A04/samples/05_flex_uncalibrated.json
+  experiments/A04/samples/06_reposition_reset.json
+  experiments/A04/samples/07_flex_bottom_release.json
+  experiments/A04/samples/08_flex_top_hold.json
+  experiments/A04/samples/09_flex_pending_release.json
+  experiments/A04/samples/10_flex_low_snr.json
+  experiments/A04/samples/README.md
+  experiments/A04/scope_audit.txt
+  experiments/A04/verify_interface_samples.py
+  experiments/A04/verify_samples_output.json
+  experiments/A04/write_manifest.py
+  reports/handoff/A04_交接报告.md
+  smartmuscle/calibration/__init__.py
+  smartmuscle/calibration/adapters.py
+  smartmuscle/calibration/calibrate.py
+  smartmuscle/calibration/config.py
+  smartmuscle/calibration/errors.py
+  smartmuscle/calibration/flex.py
+  smartmuscle/calibration/inputs.py
+  smartmuscle/calibration/rest.py
+  smartmuscle/calibration/state.py
+  smartmuscle/calibration/trials.py
+  smartmuscle/calibration/types.py
+  tests/unit/A04/builders.py
+  tests/unit/A04/conftest.py
+  tests/unit/A04/test_examples_and_contract.py
+  tests/unit/A04/test_flex_release.py
+  tests/unit/A04/test_rest_and_calibration.py
+  tests/unit/A04/test_state_and_reset.py

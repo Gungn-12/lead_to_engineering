@@ -13,9 +13,9 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Any, Mapping
 
-MODULE_VERSION = "A16-B6-R2"
-CONFIG_VERSION = "A16-CFG-B6-R2"
-ALGORITHM_VERSION = "A16-B6-R2"
+MODULE_VERSION = "A16-B7FIX-R5"
+CONFIG_VERSION = "A16-CFG-B7FIX-R5"
+ALGORITHM_VERSION = "A16-B7FIX-R5"
 SCHEMA_VERSION = "1.0.0"
 SNAPSHOT_VERSION = "1.0.0"
 

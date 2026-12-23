@@ -1,0 +1,4087 @@
+{
+  "n": 240,
+  "interrupts": 192,
+  "failed": 0,
+  "rows": [
+    {
+      "mode": "absent",
+      "cut": 52,
+      "offset": 0,
+      "delta": -1700,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5200,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5200,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 52,
+      "offset": 0,
+      "delta": -1700,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5200,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 3975,
+          "available": 5200,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 52,
+      "offset": 0,
+      "delta": -1700,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5200,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9168,
+          "available": 9168,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 52,
+      "offset": 0,
+      "delta": -1700,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5200,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5200,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 52,
+      "offset": 0,
+      "delta": -1700,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5200,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 3975,
+          "available": 5200,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 52,
+      "offset": 0,
+      "delta": -1700,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5200,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9168,
+          "available": 9168,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 52,
+      "offset": 0,
+      "delta": -710,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5200,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5200,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 52,
+      "offset": 0,
+      "delta": -710,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5200,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 3975,
+          "available": 5200,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 52,
+      "offset": 0,
+      "delta": -710,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5200,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9168,
+          "available": 9168,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 52,
+      "offset": 0,
+      "delta": -710,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5200,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5200,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 52,
+      "offset": 0,
+      "delta": -710,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5200,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 3975,
+          "available": 5200,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 52,
+      "offset": 0,
+      "delta": -710,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5200,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9168,
+          "available": 9168,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 52,
+      "offset": 0,
+      "delta": -111,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5200,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5200,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 52,
+      "offset": 0,
+      "delta": -111,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5200,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 3975,
+          "available": 5200,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 52,
+      "offset": 0,
+      "delta": -111,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5200,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9168,
+          "available": 9168,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 52,
+      "offset": 0,
+      "delta": -111,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5200,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5200,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 52,
+      "offset": 0,
+      "delta": -111,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5200,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 3975,
+          "available": 5200,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 52,
+      "offset": 0,
+      "delta": -111,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5200,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9168,
+          "available": 9168,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 52,
+      "offset": 0,
+      "delta": 0,
+      "swap": false,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 52,
+      "offset": 0,
+      "delta": 0,
+      "swap": false,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 52,
+      "offset": 0,
+      "delta": 0,
+      "swap": false,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 52,
+      "offset": 0,
+      "delta": 0,
+      "swap": true,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 52,
+      "offset": 0,
+      "delta": 0,
+      "swap": true,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 52,
+      "offset": 0,
+      "delta": 0,
+      "swap": true,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 52,
+      "offset": 0,
+      "delta": 470,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5200,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5770,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 52,
+      "offset": 0,
+      "delta": 470,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5200,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 3975,
+          "available": 5770,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 52,
+      "offset": 0,
+      "delta": 470,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5200,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9168,
+          "available": 9168,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 52,
+      "offset": 0,
+      "delta": 470,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5200,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5770,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 52,
+      "offset": 0,
+      "delta": 470,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5200,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 3975,
+          "available": 5770,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 52,
+      "offset": 0,
+      "delta": 470,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5200,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9168,
+          "available": 9168,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 52,
+      "offset": 1000,
+      "delta": -1700,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6200,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6200,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 52,
+      "offset": 1000,
+      "delta": -1700,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6200,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 3975,
+          "available": 6200,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 52,
+      "offset": 1000,
+      "delta": -1700,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6200,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9168,
+          "available": 9168,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 52,
+      "offset": 1000,
+      "delta": -1700,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6200,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6200,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 52,
+      "offset": 1000,
+      "delta": -1700,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6200,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 3975,
+          "available": 6200,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 52,
+      "offset": 1000,
+      "delta": -1700,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6200,
+          "at": 6100,
+          "onset": 9168,
+          "arrival": 9168,
+          "available": 9168,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 52,
+      "offset": 1000,
+      "delta": -710,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6200,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6200,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 52,
+      "offset": 1000,
+      "delta": -710,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6200,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 3975,
+          "available": 6200,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 52,
+      "offset": 1000,
+      "delta": -710,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6200,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9168,
+          "available": 9168,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 52,
+      "offset": 1000,
+      "delta": -710,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6200,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6200,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 52,
+      "offset": 1000,
+      "delta": -710,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6200,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 3975,
+          "available": 6200,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 52,
+      "offset": 1000,
+      "delta": -710,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6200,
+          "at": 6100,
+          "onset": 9168,
+          "arrival": 9168,
+          "available": 9168,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 52,
+      "offset": 1000,
+      "delta": -111,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6200,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6200,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 52,
+      "offset": 1000,
+      "delta": -111,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6200,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 3975,
+          "available": 6200,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 52,
+      "offset": 1000,
+      "delta": -111,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6200,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9168,
+          "available": 9168,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 52,
+      "offset": 1000,
+      "delta": -111,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6200,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6200,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 52,
+      "offset": 1000,
+      "delta": -111,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6200,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 3975,
+          "available": 6200,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 52,
+      "offset": 1000,
+      "delta": -111,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6200,
+          "at": 6100,
+          "onset": 9168,
+          "arrival": 9168,
+          "available": 9168,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 52,
+      "offset": 1000,
+      "delta": 0,
+      "swap": false,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 52,
+      "offset": 1000,
+      "delta": 0,
+      "swap": false,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 52,
+      "offset": 1000,
+      "delta": 0,
+      "swap": false,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 52,
+      "offset": 1000,
+      "delta": 0,
+      "swap": true,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 52,
+      "offset": 1000,
+      "delta": 0,
+      "swap": true,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 52,
+      "offset": 1000,
+      "delta": 0,
+      "swap": true,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 52,
+      "offset": 1000,
+      "delta": 470,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6200,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6770,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 52,
+      "offset": 1000,
+      "delta": 470,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6200,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 3975,
+          "available": 6770,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 52,
+      "offset": 1000,
+      "delta": 470,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6200,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9168,
+          "available": 9168,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 52,
+      "offset": 1000,
+      "delta": 470,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6200,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6770,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 52,
+      "offset": 1000,
+      "delta": 470,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6200,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 3975,
+          "available": 6770,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 52,
+      "offset": 1000,
+      "delta": 470,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6200,
+          "at": 6100,
+          "onset": 9168,
+          "arrival": 9168,
+          "available": 9168,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 53,
+      "offset": 0,
+      "delta": -1700,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5300,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5300,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 53,
+      "offset": 0,
+      "delta": -1700,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5300,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 4050,
+          "available": 5300,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 53,
+      "offset": 0,
+      "delta": -1700,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5300,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9185,
+          "available": 9185,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 53,
+      "offset": 0,
+      "delta": -1700,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5300,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5300,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 53,
+      "offset": 0,
+      "delta": -1700,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5300,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 4050,
+          "available": 5300,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 53,
+      "offset": 0,
+      "delta": -1700,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5300,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9185,
+          "available": 9185,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 53,
+      "offset": 0,
+      "delta": -710,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5300,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5300,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 53,
+      "offset": 0,
+      "delta": -710,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5300,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 4050,
+          "available": 5300,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 53,
+      "offset": 0,
+      "delta": -710,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5300,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9185,
+          "available": 9185,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 53,
+      "offset": 0,
+      "delta": -710,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5300,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5300,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 53,
+      "offset": 0,
+      "delta": -710,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5300,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 4050,
+          "available": 5300,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 53,
+      "offset": 0,
+      "delta": -710,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5300,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9185,
+          "available": 9185,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 53,
+      "offset": 0,
+      "delta": -111,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5300,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5300,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 53,
+      "offset": 0,
+      "delta": -111,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5300,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 4050,
+          "available": 5300,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 53,
+      "offset": 0,
+      "delta": -111,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5300,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9185,
+          "available": 9185,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 53,
+      "offset": 0,
+      "delta": -111,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5300,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5300,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 53,
+      "offset": 0,
+      "delta": -111,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5300,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 4050,
+          "available": 5300,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 53,
+      "offset": 0,
+      "delta": -111,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5300,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9185,
+          "available": 9185,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 53,
+      "offset": 0,
+      "delta": 0,
+      "swap": false,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 53,
+      "offset": 0,
+      "delta": 0,
+      "swap": false,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 53,
+      "offset": 0,
+      "delta": 0,
+      "swap": false,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 53,
+      "offset": 0,
+      "delta": 0,
+      "swap": true,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 53,
+      "offset": 0,
+      "delta": 0,
+      "swap": true,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 53,
+      "offset": 0,
+      "delta": 0,
+      "swap": true,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 53,
+      "offset": 0,
+      "delta": 470,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5300,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5870,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 53,
+      "offset": 0,
+      "delta": 470,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5300,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 4050,
+          "available": 5870,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 53,
+      "offset": 0,
+      "delta": 470,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5300,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9185,
+          "available": 9185,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 53,
+      "offset": 0,
+      "delta": 470,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5300,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5870,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 53,
+      "offset": 0,
+      "delta": 470,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5300,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 4050,
+          "available": 5870,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 53,
+      "offset": 0,
+      "delta": 470,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5300,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9185,
+          "available": 9185,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 53,
+      "offset": 1000,
+      "delta": -1700,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6300,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6300,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 53,
+      "offset": 1000,
+      "delta": -1700,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6300,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 4050,
+          "available": 6300,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 53,
+      "offset": 1000,
+      "delta": -1700,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6300,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9185,
+          "available": 9185,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 53,
+      "offset": 1000,
+      "delta": -1700,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6300,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6300,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 53,
+      "offset": 1000,
+      "delta": -1700,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6300,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 4050,
+          "available": 6300,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 53,
+      "offset": 1000,
+      "delta": -1700,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6300,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9185,
+          "available": 9185,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 53,
+      "offset": 1000,
+      "delta": -710,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6300,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6300,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 53,
+      "offset": 1000,
+      "delta": -710,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6300,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 4050,
+          "available": 6300,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 53,
+      "offset": 1000,
+      "delta": -710,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6300,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9185,
+          "available": 9185,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 53,
+      "offset": 1000,
+      "delta": -710,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6300,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6300,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 53,
+      "offset": 1000,
+      "delta": -710,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6300,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 4050,
+          "available": 6300,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 53,
+      "offset": 1000,
+      "delta": -710,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6300,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9185,
+          "available": 9185,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 53,
+      "offset": 1000,
+      "delta": -111,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6300,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6300,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 53,
+      "offset": 1000,
+      "delta": -111,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6300,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 4050,
+          "available": 6300,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 53,
+      "offset": 1000,
+      "delta": -111,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6300,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9185,
+          "available": 9185,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 53,
+      "offset": 1000,
+      "delta": -111,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6300,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6300,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 53,
+      "offset": 1000,
+      "delta": -111,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6300,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 4050,
+          "available": 6300,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 53,
+      "offset": 1000,
+      "delta": -111,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6300,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9185,
+          "available": 9185,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 53,
+      "offset": 1000,
+      "delta": 0,
+      "swap": false,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 53,
+      "offset": 1000,
+      "delta": 0,
+      "swap": false,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 53,
+      "offset": 1000,
+      "delta": 0,
+      "swap": false,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 53,
+      "offset": 1000,
+      "delta": 0,
+      "swap": true,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 53,
+      "offset": 1000,
+      "delta": 0,
+      "swap": true,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 53,
+      "offset": 1000,
+      "delta": 0,
+      "swap": true,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 53,
+      "offset": 1000,
+      "delta": 470,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6300,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6870,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 53,
+      "offset": 1000,
+      "delta": 470,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6300,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 4050,
+          "available": 6870,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 53,
+      "offset": 1000,
+      "delta": 470,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6300,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9185,
+          "available": 9185,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 53,
+      "offset": 1000,
+      "delta": 470,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6300,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6870,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 53,
+      "offset": 1000,
+      "delta": 470,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6300,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 4050,
+          "available": 6870,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 53,
+      "offset": 1000,
+      "delta": 470,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6300,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9185,
+          "available": 9185,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 54,
+      "offset": 0,
+      "delta": -1700,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5400,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5400,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 54,
+      "offset": 0,
+      "delta": -1700,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5400,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 4125,
+          "available": 5400,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 54,
+      "offset": 0,
+      "delta": -1700,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5400,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9311,
+          "available": 9311,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 54,
+      "offset": 0,
+      "delta": -1700,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5400,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5400,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 54,
+      "offset": 0,
+      "delta": -1700,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5400,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 4125,
+          "available": 5400,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 54,
+      "offset": 0,
+      "delta": -1700,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5400,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9311,
+          "available": 9311,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 54,
+      "offset": 0,
+      "delta": -710,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5400,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5400,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 54,
+      "offset": 0,
+      "delta": -710,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5400,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 4125,
+          "available": 5400,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 54,
+      "offset": 0,
+      "delta": -710,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5400,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9311,
+          "available": 9311,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 54,
+      "offset": 0,
+      "delta": -710,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5400,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5400,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 54,
+      "offset": 0,
+      "delta": -710,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5400,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 4125,
+          "available": 5400,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 54,
+      "offset": 0,
+      "delta": -710,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5400,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9311,
+          "available": 9311,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 54,
+      "offset": 0,
+      "delta": -111,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5400,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5400,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 54,
+      "offset": 0,
+      "delta": -111,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5400,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 4125,
+          "available": 5400,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 54,
+      "offset": 0,
+      "delta": -111,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5400,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9311,
+          "available": 9311,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 54,
+      "offset": 0,
+      "delta": -111,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5400,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5400,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 54,
+      "offset": 0,
+      "delta": -111,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5400,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 4125,
+          "available": 5400,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 54,
+      "offset": 0,
+      "delta": -111,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5400,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9311,
+          "available": 9311,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 54,
+      "offset": 0,
+      "delta": 0,
+      "swap": false,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 54,
+      "offset": 0,
+      "delta": 0,
+      "swap": false,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 54,
+      "offset": 0,
+      "delta": 0,
+      "swap": false,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 54,
+      "offset": 0,
+      "delta": 0,
+      "swap": true,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 54,
+      "offset": 0,
+      "delta": 0,
+      "swap": true,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 54,
+      "offset": 0,
+      "delta": 0,
+      "swap": true,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 54,
+      "offset": 0,
+      "delta": 470,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5400,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5970,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 54,
+      "offset": 0,
+      "delta": 470,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5400,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 4125,
+          "available": 5970,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 54,
+      "offset": 0,
+      "delta": 470,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5400,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9311,
+          "available": 9311,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 54,
+      "offset": 0,
+      "delta": 470,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5400,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5970,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 54,
+      "offset": 0,
+      "delta": 470,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5400,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 4125,
+          "available": 5970,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 54,
+      "offset": 0,
+      "delta": 470,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5400,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9311,
+          "available": 9311,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 54,
+      "offset": 1000,
+      "delta": -1700,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6400,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6400,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 54,
+      "offset": 1000,
+      "delta": -1700,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6400,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 4125,
+          "available": 6400,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 54,
+      "offset": 1000,
+      "delta": -1700,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6400,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9311,
+          "available": 9311,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 54,
+      "offset": 1000,
+      "delta": -1700,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6400,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6400,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 54,
+      "offset": 1000,
+      "delta": -1700,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6400,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 4125,
+          "available": 6400,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 54,
+      "offset": 1000,
+      "delta": -1700,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6400,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9311,
+          "available": 9311,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 54,
+      "offset": 1000,
+      "delta": -710,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6400,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6400,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 54,
+      "offset": 1000,
+      "delta": -710,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6400,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 4125,
+          "available": 6400,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 54,
+      "offset": 1000,
+      "delta": -710,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6400,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9311,
+          "available": 9311,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 54,
+      "offset": 1000,
+      "delta": -710,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6400,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6400,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 54,
+      "offset": 1000,
+      "delta": -710,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6400,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 4125,
+          "available": 6400,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 54,
+      "offset": 1000,
+      "delta": -710,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6400,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9311,
+          "available": 9311,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 54,
+      "offset": 1000,
+      "delta": -111,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6400,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6400,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 54,
+      "offset": 1000,
+      "delta": -111,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6400,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 4125,
+          "available": 6400,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 54,
+      "offset": 1000,
+      "delta": -111,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6400,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9311,
+          "available": 9311,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 54,
+      "offset": 1000,
+      "delta": -111,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6400,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6400,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 54,
+      "offset": 1000,
+      "delta": -111,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6400,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 4125,
+          "available": 6400,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 54,
+      "offset": 1000,
+      "delta": -111,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6400,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9311,
+          "available": 9311,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 54,
+      "offset": 1000,
+      "delta": 0,
+      "swap": false,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 54,
+      "offset": 1000,
+      "delta": 0,
+      "swap": false,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 54,
+      "offset": 1000,
+      "delta": 0,
+      "swap": false,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 54,
+      "offset": 1000,
+      "delta": 0,
+      "swap": true,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 54,
+      "offset": 1000,
+      "delta": 0,
+      "swap": true,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 54,
+      "offset": 1000,
+      "delta": 0,
+      "swap": true,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 54,
+      "offset": 1000,
+      "delta": 470,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6400,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6970,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 54,
+      "offset": 1000,
+      "delta": 470,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6400,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 4125,
+          "available": 6970,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 54,
+      "offset": 1000,
+      "delta": 470,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6400,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9311,
+          "available": 9311,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 54,
+      "offset": 1000,
+      "delta": 470,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6400,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6970,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 54,
+      "offset": 1000,
+      "delta": 470,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6400,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 4125,
+          "available": 6970,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 54,
+      "offset": 1000,
+      "delta": 470,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6400,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9311,
+          "available": 9311,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 55,
+      "offset": 0,
+      "delta": -1700,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5500,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5500,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 55,
+      "offset": 0,
+      "delta": -1700,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5500,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 4200,
+          "available": 5500,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 55,
+      "offset": 0,
+      "delta": -1700,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5500,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9531,
+          "available": 9531,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 55,
+      "offset": 0,
+      "delta": -1700,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5500,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5500,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 55,
+      "offset": 0,
+      "delta": -1700,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5500,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 4200,
+          "available": 5500,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 55,
+      "offset": 0,
+      "delta": -1700,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5500,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9531,
+          "available": 9531,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 55,
+      "offset": 0,
+      "delta": -710,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5500,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5500,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 55,
+      "offset": 0,
+      "delta": -710,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5500,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 4200,
+          "available": 5500,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 55,
+      "offset": 0,
+      "delta": -710,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5500,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9531,
+          "available": 9531,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 55,
+      "offset": 0,
+      "delta": -710,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5500,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5500,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 55,
+      "offset": 0,
+      "delta": -710,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5500,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 4200,
+          "available": 5500,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 55,
+      "offset": 0,
+      "delta": -710,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5500,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9531,
+          "available": 9531,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 55,
+      "offset": 0,
+      "delta": -111,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5500,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5500,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 55,
+      "offset": 0,
+      "delta": -111,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5500,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 4200,
+          "available": 5500,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 55,
+      "offset": 0,
+      "delta": -111,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5500,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9531,
+          "available": 9531,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 55,
+      "offset": 0,
+      "delta": -111,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5500,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 5500,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 55,
+      "offset": 0,
+      "delta": -111,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5500,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 4200,
+          "available": 5500,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 55,
+      "offset": 0,
+      "delta": -111,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5500,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9531,
+          "available": 9531,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 55,
+      "offset": 0,
+      "delta": 0,
+      "swap": false,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 55,
+      "offset": 0,
+      "delta": 0,
+      "swap": false,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 55,
+      "offset": 0,
+      "delta": 0,
+      "swap": false,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 55,
+      "offset": 0,
+      "delta": 0,
+      "swap": true,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 55,
+      "offset": 0,
+      "delta": 0,
+      "swap": true,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 55,
+      "offset": 0,
+      "delta": 0,
+      "swap": true,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 55,
+      "offset": 0,
+      "delta": 470,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5500,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 6070,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 55,
+      "offset": 0,
+      "delta": 470,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5500,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 4200,
+          "available": 6070,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 55,
+      "offset": 0,
+      "delta": 470,
+      "swap": false,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5500,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9531,
+          "available": 9531,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 55,
+      "offset": 0,
+      "delta": 470,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5500,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": null,
+          "available": 6070,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 55,
+      "offset": 0,
+      "delta": 470,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5500,
+          "at": 5000,
+          "onset": 5100,
+          "arrival": 4200,
+          "available": 6070,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 55,
+      "offset": 0,
+      "delta": 470,
+      "swap": true,
+      "events": [
+        {
+          "start": 5000,
+          "end": 5500,
+          "at": 5000,
+          "onset": 8875,
+          "arrival": 9531,
+          "available": 9531,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 55,
+      "offset": 1000,
+      "delta": -1700,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6500,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6500,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 55,
+      "offset": 1000,
+      "delta": -1700,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6500,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 4200,
+          "available": 6500,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 55,
+      "offset": 1000,
+      "delta": -1700,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6500,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9531,
+          "available": 9531,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 55,
+      "offset": 1000,
+      "delta": -1700,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6500,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6500,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 55,
+      "offset": 1000,
+      "delta": -1700,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6500,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 4200,
+          "available": 6500,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 55,
+      "offset": 1000,
+      "delta": -1700,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6500,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9531,
+          "available": 9531,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 55,
+      "offset": 1000,
+      "delta": -710,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6500,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6500,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 55,
+      "offset": 1000,
+      "delta": -710,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6500,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 4200,
+          "available": 6500,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 55,
+      "offset": 1000,
+      "delta": -710,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6500,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9531,
+          "available": 9531,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 55,
+      "offset": 1000,
+      "delta": -710,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6500,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6500,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 55,
+      "offset": 1000,
+      "delta": -710,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6500,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 4200,
+          "available": 6500,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 55,
+      "offset": 1000,
+      "delta": -710,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6500,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9531,
+          "available": 9531,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 55,
+      "offset": 1000,
+      "delta": -111,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6500,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6500,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 55,
+      "offset": 1000,
+      "delta": -111,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6500,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 4200,
+          "available": 6500,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 55,
+      "offset": 1000,
+      "delta": -111,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6500,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9531,
+          "available": 9531,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 55,
+      "offset": 1000,
+      "delta": -111,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6500,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 6500,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 55,
+      "offset": 1000,
+      "delta": -111,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6500,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 4200,
+          "available": 6500,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 55,
+      "offset": 1000,
+      "delta": -111,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6500,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9531,
+          "available": 9531,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 55,
+      "offset": 1000,
+      "delta": 0,
+      "swap": false,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 55,
+      "offset": 1000,
+      "delta": 0,
+      "swap": false,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 55,
+      "offset": 1000,
+      "delta": 0,
+      "swap": false,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 55,
+      "offset": 1000,
+      "delta": 0,
+      "swap": true,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 55,
+      "offset": 1000,
+      "delta": 0,
+      "swap": true,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 55,
+      "offset": 1000,
+      "delta": 0,
+      "swap": true,
+      "events": [],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 55,
+      "offset": 1000,
+      "delta": 470,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6500,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 7070,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 55,
+      "offset": 1000,
+      "delta": 470,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6500,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 4200,
+          "available": 7070,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 55,
+      "offset": 1000,
+      "delta": 470,
+      "swap": false,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6500,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9531,
+          "available": 9531,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "absent",
+      "cut": 55,
+      "offset": 1000,
+      "delta": 470,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6500,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": null,
+          "available": 7070,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "steady",
+      "cut": 55,
+      "offset": 1000,
+      "delta": 470,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6500,
+          "at": 6100,
+          "onset": 6200,
+          "arrival": 4200,
+          "available": 7070,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "mode": "uneven",
+      "cut": 55,
+      "offset": 1000,
+      "delta": 470,
+      "swap": true,
+      "events": [
+        {
+          "start": 6100,
+          "end": 6500,
+          "at": 6100,
+          "onset": 9095,
+          "arrival": 9531,
+          "available": 9531,
+          "ok": true
+        }
+      ],
+      "valid": true
+    }
+  ]
+}

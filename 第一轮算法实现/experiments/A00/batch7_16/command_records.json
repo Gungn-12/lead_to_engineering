@@ -1,0 +1,79 @@
+{
+  "commands": [
+    {
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "reports/codex_review/batch7_14/pair.py"
+      ],
+      "exit_file": "pair_before.exit",
+      "name": "pair_before"
+    },
+    {
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "reports/codex_review/batch7_15/verify.py"
+      ],
+      "exit_file": "verify15_before.exit",
+      "name": "verify15_before"
+    },
+    {
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "-m",
+        "pytest",
+        "tests/unit/A09",
+        "tests/unit/A15",
+        "-q",
+        "--tb=short",
+        "-p",
+        "no:cacheprovider"
+      ],
+      "exit_file": "targeted_before.exit",
+      "name": "targeted_before"
+    },
+    {
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "-m",
+        "pytest",
+        "tests/pipeline/test_pairing_order_16.py",
+        "-q",
+        "--tb=short",
+        "-p",
+        "no:cacheprovider"
+      ],
+      "exit_file": "pytest_before.exit",
+      "name": "pytest_before"
+    },
+    {
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "-m",
+        "pytest",
+        "tests/pipeline/test_pairing_order_16.py",
+        "-q",
+        "--tb=short",
+        "-p",
+        "no:cacheprovider"
+      ],
+      "exit_file": "pytest_blocked.exit",
+      "name": "pytest_blocked"
+    },
+    {
+      "description": "60 iterations every 20s for both A09/A15 batch7_16 file_manifest.sha256; result exit 1 timeout",
+      "exit_file": null,
+      "name": "wait_for_manifests"
+    }
+  ],
+  "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+  "env": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "TMPDIR": "E/experiments/A00/batch7_16/tmp"
+  },
+  "schema_version": "a00.repair16.command_records.v1"
+}

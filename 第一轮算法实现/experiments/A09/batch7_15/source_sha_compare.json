@@ -1,0 +1,27 @@
+{
+  "schema_version": "a09.batch7_15.source_sha_compare.v1",
+  "generated_at": "2026-12-23T08:06:55.998166+00:00",
+  "before_file": "source_sha_before.json",
+  "after_file": "source_sha_after.json",
+  "files_total": 23,
+  "changed_count": 3,
+  "unchanged_count": 20,
+  "changed": [
+    {
+      "path": "smartmuscle/repetitions/ledger.py",
+      "before_sha256": "1ba1593289faa02775118121c7cbffb6b887d19626048d95cbfe320b2b825325",
+      "after_sha256": "1ab5e20b90669ace058fd1193832f60e60c832bdbcadb9bf60ee69741bf43244"
+    },
+    {
+      "path": "tests/unit/A09/test_pairing_revision.py",
+      "before_sha256": "0f25abbaac63cfac8ceb8e12dd903f3f6f3ec35387f7b2047bb116f68b32d0c8",
+      "after_sha256": "00c43b1516f17cbf59d5d5f6846349093630380cec86935d83202cf8b81ba2f2"
+    },
+    {
+      "path": "docs/modules/A09.md",
+      "before_sha256": "64fd34565c3f5fe473ddcb203aa7987d734e1a4885970fa3d8d15ca3832ebf3c",
+      "after_sha256": "1a2f0a58704618a254276813ae64d4f1614a128a777b231646314d27f1864c84"
+    }
+  ],
+  "same": false
+}

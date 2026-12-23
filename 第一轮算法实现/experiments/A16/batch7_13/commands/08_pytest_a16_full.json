@@ -1,0 +1,25 @@
+{
+  "id": "08_pytest_a16_full",
+  "argv": [
+    "/opt/anaconda3/bin/python3",
+    "-B",
+    "-m",
+    "pytest",
+    "-p",
+    "no:cacheprovider",
+    "-q",
+    "tests/unit/A16/",
+    "--junitxml=experiments/A16/batch7_13/pytest_junit.xml"
+  ],
+  "command": "cd /Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现 && TMPDIR=/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A16/batch7_13/tmp PYTHONDONTWRITEBYTECODE=1 /opt/anaconda3/bin/python3 -B -m pytest -p no:cacheprovider -q tests/unit/A16/ --junitxml=experiments/A16/batch7_13/pytest_junit.xml",
+  "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+  "started_at": "2026-12-23T09:19:13+08:00",
+  "ended_at": "2026-12-23T09:19:14+08:00",
+  "exit_code": 0,
+  "expected_exit": 0,
+  "ok": true,
+  "stdout_path": "experiments/A16/batch7_13/commands/08_pytest_a16_full.stdout",
+  "stderr_path": "experiments/A16/batch7_13/commands/08_pytest_a16_full.stderr",
+  "stdout_bytes": 395,
+  "stderr_bytes": 0
+}

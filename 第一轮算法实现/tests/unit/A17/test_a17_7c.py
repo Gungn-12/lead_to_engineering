@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -24,8 +25,32 @@ MODE = "experiments/A17/7c/mode_controller_7c_result.json"
 CFG = "configs/A17/7c.config.json"
 
 
+SCRATCH = E / "experiments/A17/repair1/test_scratch/pytest_7c"
+SCRATCH.mkdir(parents=True, exist_ok=True)
+
+
 def read_json(rel: str):
     return json.loads((E / rel).read_text(encoding="utf-8"))
+
+
+def _run_cli(script: str):
+    env = dict(os.environ)
+    env["A17_EVIDENCE_DIR"] = str(SCRATCH)
+    p = subprocess.run([NODE, script], cwd=str(E), capture_output=True, text=True, timeout=300, env=env)
+    assert p.returncode == 0, p.stderr[-2000:]
+    return p
+
+
+def prompt_parity():
+    _run_cli("deployment/cli/run_7c_parity.mjs")
+    return json.loads((SCRATCH / "parity_7c_result.json").read_text(encoding="utf-8")), json.loads(
+        (SCRATCH / "node_7c_prompt_result.json").read_text(encoding="utf-8")
+    )
+
+
+def mode_result():
+    _run_cli("deployment/cli/run_7c_mode_check.mjs")
+    return json.loads((SCRATCH / "mode_controller_7c_result.json").read_text(encoding="utf-8"))
 
 
 def test_7c_reference_cases_and_python_a16_recompute():
@@ -54,9 +79,7 @@ def test_7c_reference_cases_and_python_a16_recompute():
 
 @needs_node
 def test_7c_prompt_parity_cli_23_of_23():
-    p = subprocess.run([NODE, "deployment/cli/run_7c_parity.mjs"], cwd=str(E), capture_output=True, text=True, timeout=300)
-    assert p.returncode == 0, p.stderr[-2000:]
-    r = read_json(PARITY)
+    r, _ = prompt_parity()
     assert r["summary"]["ok"] is True
     assert r["summary"]["total_checks"] == 23
     assert r["summary"]["passed"] == 23
@@ -67,9 +90,7 @@ def test_7c_prompt_parity_cli_23_of_23():
 
 @needs_node
 def test_7c_mode_controller_check_30_of_30_and_production_takeover_blocked():
-    p = subprocess.run([NODE, "deployment/cli/run_7c_mode_check.mjs"], cwd=str(E), capture_output=True, text=True, timeout=300)
-    assert p.returncode == 0, p.stderr[-2000:]
-    r = read_json(MODE)
+    r = mode_result()
     assert r["summary"]["ok"] is True
     assert r["summary"]["total_checks"] == 30
     assert r["summary"]["passed"] == 30
@@ -84,9 +105,10 @@ def test_7c_mode_controller_check_30_of_30_and_production_takeover_blocked():
     assert by_id["takeover_emit_uses_only_a16_equiv_outlet"]["ok"] is True
 
 
+@needs_node
 def test_7c_ledger_flow_and_audio_dedupe_are_recorded():
     ref = read_json(REF)
-    node = read_json(NODE_OUT)
+    _, node = prompt_parity()
     assert node["ledger_flow"] == ref["ledger_flow"]
     assert len(ref["ledger_flow"]) == 5
     assert ref["ledger_flow"][2]["status"] == "suppressed_cooldown"

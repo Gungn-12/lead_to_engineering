@@ -1,0 +1,79 @@
+{
+  "actual_matches_expected": {
+    "counts": true,
+    "errors": true,
+    "f1": true,
+    "manifest": true,
+    "refs": true,
+    "splits": true,
+    "status": true
+  },
+  "expected": {
+    "double_boundary_f1": 1.0,
+    "double_boundary_tp": 1,
+    "end_error_ms": 500.0,
+    "first_sessions_csv_line": 2,
+    "fold0_test_count": 5,
+    "fold0_test_rows": [
+      2,
+      22,
+      42,
+      62,
+      82
+    ],
+    "fold0_train_count": 95,
+    "fold_count": 20,
+    "joint_f1": 1.0,
+    "joint_tp": 1,
+    "reference_event_count": 3173,
+    "session_count": 100,
+    "start_error_ms": 500.0,
+    "status": "tp",
+    "tail": 0
+  },
+  "f1": {
+    "denominator": 2,
+    "double_boundary": 1.0,
+    "joint": 1.0,
+    "start": 1.0
+  },
+  "inputs": "[synth] ref 1000..2000, pred 1500..2500, both class=curl; local D manifest",
+  "loso": {
+    "fold0_id": "LOSO-SIM01",
+    "fold0_test_count": 5,
+    "fold0_test_rows": [
+      2,
+      22,
+      42,
+      62,
+      82
+    ],
+    "fold0_train_count": 95,
+    "fold_count": 20
+  },
+  "manifest": {
+    "first_session_id": "sess-19dfe165fd5508e1",
+    "first_sessions_csv_line": 2,
+    "inference_input_count": 100,
+    "manifest_digest": "9c440148919b1c6be2828168ab994ecccc079820ea64e13e83017a0e2cf98e61",
+    "reference_end_is_pause_start": true,
+    "reference_event_count": 3173,
+    "session_count": 100
+  },
+  "match_counts": {
+    "double_boundary_tp": 1,
+    "joint_tp": 1,
+    "n_pred": 1,
+    "n_ref": 1,
+    "start_matched": 1,
+    "tail": 0
+  },
+  "row": {
+    "boundary_ok": true,
+    "class_correct": true,
+    "end_error_ms": 500.0,
+    "joint_success": true,
+    "start_error_ms": 500.0,
+    "status": "tp"
+  }
+}

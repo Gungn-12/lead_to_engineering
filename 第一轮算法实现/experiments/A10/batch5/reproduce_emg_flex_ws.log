@@ -1,0 +1,63 @@
+extracting A07 whole-session features for plan boundaries
+extracting A07 whole-session features for no-IMU predicted boundaries
+retraining 20 LOSO EMG_FLEX_WS deployment models from A07 whole-session features
+EMG_FLEX_WS SIM01: trained/predicted 158; errors=57
+EMG_FLEX_WS SIM02: trained/predicted 153; errors=44
+EMG_FLEX_WS SIM03: trained/predicted 161; errors=47
+EMG_FLEX_WS SIM04: trained/predicted 156; errors=55
+EMG_FLEX_WS SIM05: trained/predicted 156; errors=65
+EMG_FLEX_WS SIM06: trained/predicted 154; errors=54
+EMG_FLEX_WS SIM07: trained/predicted 152; errors=30
+EMG_FLEX_WS SIM08: trained/predicted 154; errors=50
+EMG_FLEX_WS SIM09: trained/predicted 147; errors=54
+EMG_FLEX_WS SIM10: trained/predicted 143; errors=47
+EMG_FLEX_WS SIM11: trained/predicted 161; errors=49
+EMG_FLEX_WS SIM12: trained/predicted 153; errors=55
+EMG_FLEX_WS SIM13: trained/predicted 158; errors=60
+EMG_FLEX_WS SIM14: trained/predicted 167; errors=22
+EMG_FLEX_WS SIM15: trained/predicted 158; errors=57
+EMG_FLEX_WS SIM16: trained/predicted 159; errors=78
+EMG_FLEX_WS SIM17: trained/predicted 157; errors=59
+EMG_FLEX_WS SIM18: trained/predicted 157; errors=53
+EMG_FLEX_WS SIM19: trained/predicted 155; errors=55
+EMG_FLEX_WS SIM20: trained/predicted 166; errors=46
+saved full EMG_FLEX_WS deployment model
+same-fold A07 plan-boundary control (weights are not kept)
+{
+  "primary": {
+    "n": 3125,
+    "errors": 1037,
+    "accuracy": 0.66816,
+    "macro_f1": 0.6622984347043509
+  },
+  "same_fold_plan": {
+    "errors": 855,
+    "accuracy": 0.7305389221556886,
+    "macro_f1": 0.7253590464424258,
+    "vs_old": {
+      "method": "same 3173 given intervals and same 20 LOSO folds; only features/old weights differ from old historical given L/LR (history_bin256 table)",
+      "old_historical_lr_errors": 846,
+      "old_historical_lr_accuracy": 0.7333753545540498,
+      "new_a07_plan_lr_errors": 855,
+      "new_a07_plan_lr_accuracy": 0.7305389221556886,
+      "old_to_new_prediction_changes": 158,
+      "new_corrected_old_wrong": 61,
+      "old_correct_new_wrong": 70,
+      "accuracy_delta_new_minus_old": -0.0028364323983611772
+    }
+  },
+  "coverage": {
+    "n_reference": 3173,
+    "n_pred_raw": 3085,
+    "n_pred_split": 3125,
+    "start_tp_raw": 3085,
+    "start_tp_split": 3125,
+    "double_boundary_tp_raw": 3004,
+    "double_boundary_tp_split": 3077,
+    "start_coverage_split": 0.9848723605420737,
+    "double_boundary_coverage_split": 0.9697447210841474,
+    "start_f1_split": 0.992378532867577,
+    "double_boundary_f1_split": 0.977135598602731
+  },
+  "runtime": 136.052
+}

@@ -1,0 +1,266 @@
+{
+  "schema_version": "a17.7b.parity.v1",
+  "delivery_version": "A17-B7B-R1",
+  "node_version": "v24.15.0",
+  "stream_sha256": "c67febb016fd0e23c57ccd53c0f6e204f0bba60c5bdf46a8816661fb7308cddf",
+  "tolerance": {
+    "rtol": 1e-9,
+    "atol": 1e-12
+  },
+  "checks": [
+    {
+      "id": "decode.summaries",
+      "kind": "deep",
+      "ok": true,
+      "compared": 1876,
+      "max_abs_diff": 0,
+      "first_divergence": null
+    },
+    {
+      "id": "decode.hashes.emg_values",
+      "kind": "discrete",
+      "ok": true,
+      "compared": 1,
+      "first_divergence": null
+    },
+    {
+      "id": "decode.hashes.emg_raw",
+      "kind": "discrete",
+      "ok": true,
+      "compared": 1,
+      "first_divergence": null
+    },
+    {
+      "id": "decode.hashes.imu_values",
+      "kind": "discrete",
+      "ok": true,
+      "compared": 1,
+      "first_divergence": null
+    },
+    {
+      "id": "decode.hashes.imu_raw",
+      "kind": "discrete",
+      "ok": true,
+      "compared": 1,
+      "first_divergence": null
+    },
+    {
+      "id": "decode.hashes.flex_values",
+      "kind": "discrete",
+      "ok": true,
+      "compared": 1,
+      "first_divergence": null
+    },
+    {
+      "id": "decode.hashes.flex_raw",
+      "kind": "discrete",
+      "ok": true,
+      "compared": 1,
+      "first_divergence": null
+    },
+    {
+      "id": "ingest.status",
+      "kind": "discrete",
+      "ok": true,
+      "compared": 1,
+      "first_divergence": null
+    },
+    {
+      "id": "ingest.coverage_right_ms.emg",
+      "kind": "float_array",
+      "ok": true,
+      "compared": 75,
+      "max_abs_diff": 0,
+      "max_rel_diff": 0,
+      "first_divergence": null
+    },
+    {
+      "id": "ingest.coverage_available_at_ms.emg",
+      "kind": "float_array",
+      "ok": true,
+      "compared": 75,
+      "max_abs_diff": 0,
+      "max_rel_diff": 0,
+      "first_divergence": null
+    },
+    {
+      "id": "ingest.coverage_right_ms.imu",
+      "kind": "float_array",
+      "ok": true,
+      "compared": 75,
+      "max_abs_diff": 0,
+      "max_rel_diff": 0,
+      "first_divergence": null
+    },
+    {
+      "id": "ingest.coverage_available_at_ms.imu",
+      "kind": "float_array",
+      "ok": true,
+      "compared": 75,
+      "max_abs_diff": 0,
+      "max_rel_diff": 0,
+      "first_divergence": null
+    },
+    {
+      "id": "ingest.coverage_right_ms.flex",
+      "kind": "float_array",
+      "ok": true,
+      "compared": 75,
+      "max_abs_diff": 0,
+      "max_rel_diff": 0,
+      "first_divergence": null
+    },
+    {
+      "id": "ingest.coverage_available_at_ms.flex",
+      "kind": "float_array",
+      "ok": true,
+      "compared": 75,
+      "max_abs_diff": 0,
+      "max_rel_diff": 0,
+      "first_divergence": null
+    },
+    {
+      "id": "ingest.path_watermark_emg_imu",
+      "kind": "float_array",
+      "ok": true,
+      "compared": 75,
+      "max_abs_diff": 0,
+      "max_rel_diff": 0,
+      "first_divergence": null
+    },
+    {
+      "id": "ingest.path_watermark_emg_imu_flex",
+      "kind": "float_array",
+      "ok": true,
+      "compared": 75,
+      "max_abs_diff": 0,
+      "max_rel_diff": 0,
+      "first_divergence": null
+    },
+    {
+      "id": "detector.state",
+      "kind": "discrete",
+      "ok": true,
+      "compared": 1,
+      "first_divergence": null
+    },
+    {
+      "id": "detector.watermark_ms",
+      "kind": "float_array",
+      "ok": true,
+      "compared": 75,
+      "max_abs_diff": 0,
+      "max_rel_diff": 0,
+      "first_divergence": null
+    },
+    {
+      "id": "detector.available_at_ms",
+      "kind": "float_array",
+      "ok": true,
+      "compared": 75,
+      "max_abs_diff": 0,
+      "max_rel_diff": 0,
+      "first_divergence": null
+    },
+    {
+      "id": "detector.boxes",
+      "kind": "deep",
+      "ok": true,
+      "compared": 1051,
+      "max_abs_diff": 0,
+      "first_divergence": null
+    },
+    {
+      "id": "detector.candidates",
+      "kind": "deep",
+      "ok": true,
+      "compared": 22,
+      "max_abs_diff": 0,
+      "first_divergence": null
+    },
+    {
+      "id": "detector.flush",
+      "kind": "deep",
+      "ok": true,
+      "compared": 8,
+      "max_abs_diff": 0,
+      "first_divergence": null
+    },
+    {
+      "id": "detector.final_snapshot",
+      "kind": "deep",
+      "ok": true,
+      "compared": 32,
+      "max_abs_diff": 0,
+      "first_divergence": null
+    },
+    {
+      "id": "routing.no_calibration__emg_imu_flex",
+      "kind": "deep",
+      "ok": true,
+      "compared": 18,
+      "max_abs_diff": 0,
+      "first_divergence": null
+    },
+    {
+      "id": "routing.no_calibration__emg_imu",
+      "kind": "deep",
+      "ok": true,
+      "compared": 17,
+      "max_abs_diff": 0,
+      "first_divergence": null
+    },
+    {
+      "id": "routing.a04_02_three_trials__emg_imu_flex",
+      "kind": "deep",
+      "ok": true,
+      "compared": 20,
+      "max_abs_diff": 0,
+      "first_divergence": null
+    },
+    {
+      "id": "routing.a04_02_three_trials__emg_imu",
+      "kind": "deep",
+      "ok": true,
+      "compared": 17,
+      "max_abs_diff": 0,
+      "first_divergence": null
+    },
+    {
+      "id": "routing.a04_05_uncalibrated__emg_imu_flex",
+      "kind": "deep",
+      "ok": true,
+      "compared": 18,
+      "max_abs_diff": 0,
+      "first_divergence": null
+    },
+    {
+      "id": "routing.a04_05_uncalibrated__emg_imu",
+      "kind": "deep",
+      "ok": true,
+      "compared": 17,
+      "max_abs_diff": 0,
+      "first_divergence": null
+    }
+  ],
+  "summary": {
+    "total_checks": 29,
+    "passed": 29,
+    "failed": 0,
+    "ok": true,
+    "first_divergence": null,
+    "max_abs_diff_any_float": 0
+  },
+  "checks_group_counts": {
+    "decode": 7,
+    "ingest": 9,
+    "detector": 7,
+    "routing": 6
+  },
+  "node_output": "experiments/A17/repair1/test_scratch/pytest_7b/node_7b_replay_result.json",
+  "not_in_js_scope": [
+    "A09 RepetitionLedger (global clustering/split/revision) is NOT ported to JS; python_reference_7b.a09 is the oracle from the same raw stream",
+    "A11 turn_candidates/resolve_phases is NOT ported to JS; python_reference_7b.a11 is the oracle from the same raw stream",
+    "A16 prompt/feedback, takeover/rollback = 7C, not implemented"
+  ]
+}

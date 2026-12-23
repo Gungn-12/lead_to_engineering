@@ -1,0 +1,53 @@
+{
+  "authority": "A18 independent revalidation only; A00 not accept/freeze itself",
+  "candidate_id": "A00-B7-06-OFFLINE-1",
+  "config": "configs/runtime/no_scale_offline.v1.json",
+  "entry": "smartmuscle.pipeline.build_offline_assembly",
+  "evidence_files": [
+    {
+      "path": "experiments/A00/batch7_06/run_summary.json",
+      "sha256": "513cb29951c079f31b25b3b216fb0745a474cf80caa33b292f333b85ea3786b4"
+    },
+    {
+      "path": "experiments/A00/batch7_06/single_session_result.json",
+      "sha256": "6c85996979e36e96b69f240fd9da6369d9f10a5710f5179366972a0dbbc02903"
+    },
+    {
+      "path": "experiments/A00/batch7_06/chunks_session_result.json",
+      "sha256": "b44a412e409b05f1a58e1aa94d1abdb825d62c80dfd044c5731aa07520a7b186"
+    },
+    {
+      "path": "experiments/A00/batch7_06/chunk_comparison.json",
+      "sha256": "4a90d6de8085f7b498d69a967d5c39e4d0bb290995ea427f1cac9a0dd6740b83"
+    },
+    {
+      "path": "experiments/A00/batch7_06/old_anchor_bypass_comparison.json",
+      "sha256": "f72c72e807215d85fe6fb99a155892d1011e5c63673f90426597fad7cd7f9a28"
+    },
+    {
+      "path": "experiments/A00/batch7_06/hundred_sessions_summary.json",
+      "sha256": "1a0c41d4a1ab5c7207e10f82f3b8847bc044b95487581eee6c8997c569d0a8d8"
+    },
+    {
+      "path": "experiments/A00/batch7_06/hundred_sessions_events_snapshot.json",
+      "sha256": "c1b1601730ab15aaf6734d20b02af29f605a5f83c53c7fb9ff7625dff13a12e7"
+    },
+    {
+      "path": "experiments/A00/batch7_06/hundred_sessions_prompts.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "experiments/A00/batch7_06/test_results_offline_assembly.xml",
+      "sha256": "023df64df867d25b4c8062f090bd2a15ac58fa0eae92a4fab12e66e287248317"
+    }
+  ],
+  "known_limits": [
+    "only A02-A08-A09-A10-A11 partial chain; A14/A16 blocked; prompt snapshot empty",
+    "A04/A05/A06/A13/A14/A15/A16/A17 blocked; no real video/device/A19",
+    "not overall acceptance, no freeze, no production dispatch/takeover",
+    "candidate IDs differ between A08 offline and chunk API; normalized events equal; owner A08/A09"
+  ],
+  "reproduce": "/opt/anaconda3/bin/python3 -B experiments/A00/batch7_06/run_offline_assembly.py",
+  "schema_version": "a00.batch7_06.acceptance_inputs.v1",
+  "status": "offline_partial_real_chain_not_final_acceptance"
+}

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="3" failures="0" skipped="0" tests="3" time="2.349" timestamp="2026-12-21T06:29:12.138966+08:00" hostname="huanglerandeMacBook-Pro.local"><testcase classname="" name="tests.unit.A08.test_routing_records" time="0.000"><error message="collection failure">ImportError while importing test module '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/tests/unit/A08/test_routing_records.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/anaconda3/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/unit/A08/test_routing_records.py:24: in &lt;module&gt;
+    from _helpers import FirstFeatureEstimator, make_detector_model
+E   ImportError: cannot import name 'FirstFeatureEstimator' from '_helpers' (/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/tests/unit/A07/_helpers.py)</error></testcase><testcase classname="" name="tests.unit.A08.test_state_machine" time="0.000"><error message="collection failure">ImportError while importing test module '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/tests/unit/A08/test_state_machine.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/anaconda3/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/unit/A08/test_state_machine.py:13: in &lt;module&gt;
+    from _helpers import (
+E   ImportError: cannot import name 'SequenceEstimator' from '_helpers' (/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/tests/unit/A07/_helpers.py)</error></testcase><testcase classname="" name="tests.unit.A08.test_state_streaming" time="0.000"><error message="collection failure">ImportError while importing test module '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/tests/unit/A08/test_state_streaming.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/anaconda3/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/unit/A08/test_state_streaming.py:20: in &lt;module&gt;
+    from _helpers import make_bin_chunk, make_packet_chunk
+E   ImportError: cannot import name 'make_bin_chunk' from '_helpers' (/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/tests/unit/A07/_helpers.py)</error></testcase></testsuite></testsuites>

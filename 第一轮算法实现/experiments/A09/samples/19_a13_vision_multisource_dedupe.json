@@ -2,7 +2,7 @@
  "sample_id": "A09-B5-SAMPLE-19",
  "title": "第五批回接：真实 A13 两相机候选 + 臂环主候选同一次 → 1 个事件",
  "purpose": "调用 A13 的 extract_trajectory/visual_candidates 实际输出（A01 candidate/evidence）经 ingest_visual_candidates 进 A09；source_ids 区分两相机。",
- "module_version": "A09-B6-R1",
+ "module_version": "A09-B7-R5",
  "contract_version": "1.0.0",
  "evidence_level": "synthetic_interface_sample",
  "branch": "deployment",

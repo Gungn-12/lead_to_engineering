@@ -1,0 +1,14 @@
+✔ S3a switchNegative after block0: indices/time grid restart correctly; 75 boxes, 7500ms, no out_of_order (9.8615ms)
+✔ S3a switchSame re-selection after block0 also processes remaining 74 packets (75 boxes) (4.143875ms)
+✔ S3b switchPath to FLEX gate without any polarity must reject like constructor; state unchanged (4.72375ms)
+✔ S4a queued pending block released later must apply the same clock-jump check as direct ordered arrival (0.349334ms)
+✔ S4b finalizeSet consumes pending ingest blocks, confirms gaps and reports true coverage (0 + 2) (1.627083ms)
+✔ S4c nonzero-offset stream: gap record uses session time [1100,1200) while keeping sample indices (0.130792ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 61.643708

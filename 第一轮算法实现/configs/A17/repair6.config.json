@@ -1,0 +1,47 @@
+{
+ "schema_version": "a17.batch7_06.repair6.config.v1",
+ "role": "A17",
+ "delivery_version": "A17-B7C-REPAIR6-R1",
+ "date": "2026-12-22",
+ "scope": "batch7_06 Standards 1 only: clock overlap/rollback/out-of-order; D2 deferred",
+ "review": "reports/codex_review/batch7_06/第一阶段追加补修验收.md",
+ "changed": [
+  "deployment/src/detector_stream.mjs"
+ ],
+ "fix": {
+  "Standards1": "pushIngest groups accepted chunks by source sequence grid (sample_index_start*1000/fs_hz), sorts by source order, consumes old segment then reset/warmup new. No :cN suffix, no time-overlap, no session-time sort. Missing source order throws source_order_unresolvable."
+ },
+ "checks": {
+  "new_regressions": "4/4",
+  "node_tests": "109/109",
+  "pytest": "41 passed",
+  "clock_equal": "30/30",
+  "verify06_A17": true,
+  "verify04_failed": [],
+  "verify03_failed": [],
+  "replay100": "100/100",
+  "rollback_mode": "30/30",
+  "round3": "18/18",
+  "round2": "33/33",
+  "7a": "86/86",
+  "7b": "29/29",
+  "7c": "23/23",
+  "export": "16/16",
+  "verify06_failed_first_capture": [
+   "A16.status_withdrawn",
+   "A16.status_cancelled",
+   "A16.other_session.True",
+   "A16.other_session.False"
+  ],
+  "verify06_failed_final": []
+ },
+ "evidence": "experiments/A17/batch7_06",
+ "qualified_takeover_paths": [],
+ "production_takeover_enabled": false,
+ "deferred": [
+  "D2 chain integration",
+  "A17-01 full chain",
+  "A18/A19",
+  "real device/video/audio"
+ ]
+}

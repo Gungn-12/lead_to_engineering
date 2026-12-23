@@ -2,7 +2,7 @@
  "sample_id": "A09-B6-SAMPLE-23",
  "title": "第六批回接：A15 交替配对回执 → 不折成一个汇总；按侧 2+2 / event_units=4",
  "purpose": "alternating 关系只记录，不进入 bilateral_group，不改变 event_units/by_side。",
- "module_version": "A09-B6-R1",
+ "module_version": "A09-B7-R5",
  "contract_version": "1.0.0",
  "evidence_level": "synthetic_interface_sample",
  "branch": "deployment",
@@ -1607,11 +1607,30 @@
        }
       ],
       "revision_time_ms": 3600.0
+     },
+     {
+      "notice_id": "a09-notice-set-a09-sample-0001",
+      "session_id": "sess-a09-sample",
+      "set_id": "set-a09-sample",
+      "set_revision": 1,
+      "reason": "ingest",
+      "earliest_affected_ms": 0.0,
+      "affected_ids": [
+       "rep-L1",
+       "rep-L2",
+       "rep-R1",
+       "rep-R2"
+      ],
+      "replaces": [],
+      "creates": [],
+      "revision_time_ms": 3600.0
      }
     ],
     "new_event_keys": [],
     "new_replacement_ids": [],
-    "new_notice_set_revisions": [],
+    "new_notice_set_revisions": [
+     1
+    ],
     "new_group_ids": [],
     "accepted_candidate_ids": [],
     "duplicate_candidate_ids": [],
@@ -2130,11 +2149,30 @@
        }
       ],
       "revision_time_ms": 3600.0
+     },
+     {
+      "notice_id": "a09-notice-set-a09-sample-0001",
+      "session_id": "sess-a09-sample",
+      "set_id": "set-a09-sample",
+      "set_revision": 1,
+      "reason": "ingest",
+      "earliest_affected_ms": 0.0,
+      "affected_ids": [
+       "rep-L1",
+       "rep-L2",
+       "rep-R1",
+       "rep-R2"
+      ],
+      "replaces": [],
+      "creates": [],
+      "revision_time_ms": 3600.0
      }
     ],
     "new_event_keys": [],
     "new_replacement_ids": [],
-    "new_notice_set_revisions": [],
+    "new_notice_set_revisions": [
+     1
+    ],
     "new_group_ids": [],
     "accepted_candidate_ids": [],
     "duplicate_candidate_ids": [],

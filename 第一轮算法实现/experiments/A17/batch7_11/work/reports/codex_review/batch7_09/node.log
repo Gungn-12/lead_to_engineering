@@ -1,0 +1,166 @@
+✔ bundle index: 8 real deployable bundles + 2 explicitly marked fixtures (0.7765ms)
+✔ all real bundle digests, counts, feature orders and source pins match disk (265.699125ms)
+✔ A10 bundle has the frozen welch_v04 whole-session feature spec and is not streaming (229.241125ms)
+✔ A08 bundles are the 7 causal_streaming deployment_full models with <=0 offsets only (77.24225ms)
+✔ expected feature-name order is exactly regenerated from the frozen A08 spec (1.343875ms)
+✔ reject: wrong MDF identity expectation (explicit loadModel expect) (86.046917ms)
+✔ reject: tampered mdf_profile inside the manifest (must also update manifest.sha256) (59.631417ms)
+✔ reject: model-version conflict and wrong dimension expectation (2.368416ms)
+✔ reject: truncated forest and flipped byte digest (9.433959ms)
+✔ reject: forest digest mismatch (manifest unchanged) (1.311958ms)
+✔ reject: fixture bundle cannot be loaded as a deployable bundle by default (0.349166ms)
+✔ reject: wrong feature dimension at inference time (36.295375ms)
+✔ reject: missing modality is not zero-filled (1.305125ms)
+✔ reject: non-finite signal returns unavailable, malformed interval throws (0.38975ms)
+✔ fixture: <= threshold equality, float32-adjacent values, multi-tree averaging and argmax (0.750083ms)
+✔ fixture: exact class tie -> first class in class_order, tie flag true (0.617667ms)
+✔ hysteresis thresholds: enter uses >=, exit uses <, confirm_frames enforced (0.267708ms)
+✔ 7B guard: processBlock/finalizeSet are shadow-only and need explicit configuration; no takeover (0.080334ms)
+✔ parity CLI: all 86 fixed-vector checks pass, no first divergence (0.401209ms)
+✔ parity tolerance: only tiny floating differences; discrete fields exact (0.172916ms)
+✔ A10 JS result: 14-d features -> 5-class probabilities -> lateral_raise (0.723459ms)
+✔ A08 JS result: 7 modes, feature dims, tail SHA, positive probabilities and active masks (0.338916ms)
+✔ parity inputs are the exact A00 fixed files (SHA pinned) (0.089125ms)
+✔ welch_v04 window count rule: complete 256-sample windows, step 128 (0.502542ms)
+✔ periodic Hann: 0.5-0.5*cos(2*pi*i/n), sum of squares = 96 for n=256 (0.187917ms)
+✔ radix-2 FFT: delta -> flat spectrum; single cosine -> two symmetric peaks (3.298583ms)
+✔ welch_v04 refusal: window_too_short and zero_power; no silent value (1.212917ms)
+✔ welch_v04 available: MDF in band, band ratios sum to 1, n_windows correct (0.652209ms)
+✔ whole-session refusal for short/out-of-bounds/zero-power input keeps values null (3.389167ms)
+✔ percentile linear (numpy default) and A08 feature-name generator (1.658791ms)
+✔ missing modalities are rejected: buildBaseFeatures never zero-fills (0.531291ms)
+✔ SMB1 decode: the A00 fixed block matches the Python a02_decode node exactly (2.718167ms)
+✔ SMB1 decode parity: all 75 fixed-line summaries and channel value/raw digests equal Python (7.688291ms)
+✔ SMB1 crc16Ccitt matches the Python/JS-W reference on known data (0.091042ms)
+✔ SMB1 strict decode errors: prefix, base64, version, CRC, length (1.990375ms)
+✔ tryDecodeLine returns a no-sample diagnostic instead of throwing (0.180958ms)
+✔ ingest: 75 sequential SMB1 blocks accept, coverage/watermarks match Python step by step (2.778166ms)
+✔ watermark = min of required channels; box closure uses watermark >= box end and continuity (0.406583ms)
+✔ duplicate block: status duplicate, coverage unchanged, no accepted chunk (0.448125ms)
+✔ out-of-order: block2 buffered, block1 fills it and drains block2, coverage advances (0.345125ms)
+✔ gap: skipping block2 -> pending across 4 blocks confirms packet_loss gaps and new continuity (0.21ms)
+✔ expirePending confirms a gap without filling samples and advances only with the pending block (0.086ms)
+✔ session mismatch, switchSession, resetStream: old session rejected, coverage cleared, continuity rotates (0.132625ms)
+✔ shadow replay: 75 raw SMB1 lines -> 75 boxes, 1 completed candidate, read-only counters zero (21.384167ms)
+✔ detector steps equal the Python shadow reference (states, watermarks, boxes, candidate) (92.062125ms)
+✔ box 49 is rest_reference_ready, box 50 enters active; candidate [5000,5700) (6.214042ms)
+✔ truncated stream (55 bins): flush emits a non-complete tail candidate without inventing future bins (5.567167ms)
+✔ streaming hysteresis boundary: p==enter enters; p==exit holds; p<exit exits; confirm_frames=2 needs 2 frames (3.30425ms)
+✔ contract names: processBlock/finalizeSet need explicit shadow runtime configuration (2.1405ms)
+✔ 7B parity CLI: 29/29 checks and exact zero float difference (211.243ms)
+✔ local injection result is explicitly labelled LOCAL_ONLY (not end-to-end, no takeover) (0.518625ms)
+✔ 7C prompt parity: all 14 fixed A16 decisions deep-equal the Python reference (53.766833ms)
+✔ prompt suppression: priority selects rom_short, lower eligible gets lower_priority_than_selected (7.010292ms)
+✔ prompt suppression: duplicate dedupe_key and duplicate message_id do not add prompts (0.784042ms)
+✔ prompt suppression: cooldown only -> suppressed_cooldown; cooldown fallback to next candidate; expiry issues again (1.004792ms)
+✔ prompt suppression: suspected merge / pending confirmation / invalid rep freeze prompts (3.2325ms)
+✔ prompt: missing amplitude evidence cannot claim rom_short; quality below threshold is rejected (1.479ms)
+✔ PromptLedger flow equals Python CoachingLedger: suppressed goes only to decision_log (0.633875ms)
+✔ history read: archive survives session switch / reset, filtered reads, deep-copy read-only (0.267125ms)
+✔ audio dedupe: one feedback id speaks once; new feedback key speaks; non-issued never speaks (0.274041ms)
+✔ production controller: closed default, qualifiedPaths empty, takeover fails closed (0.7715ms)
+✔ shadow mode uses no outlets; takeover requires explicit=true + testOnly qualification + outlets (1.510959ms)
+✔ testOnly explicit takeover: only A09/A16 equivalent outlets, old session readable; rollback restores shadow (0.332ms)
+✔ after rollback a new takeover again requires explicit=true (0.13725ms)
+✔ 7C CLIs: prompt parity 23/23 and mode-controller 30/30 results are consistent (127.545833ms)
+✔ S1: non-empty Set qualification is rejected outside testOnly (was: entered takeover) (0.883792ms)
+✔ S1: production controller rejects a qualification-looking object before any switch (0.072334ms)
+✔ S2: repeated testOnly takeover is rejected, previousMode preserved, one rollback stops both outlets (0.1375ms)
+✔ S3: uncalibrated FLEX gate selects allowed emg_imu model instead of processing supplied flex model (107.389625ms)
+✔ S3: explicit negative flexPolarity is passed to the detector; gate-open without polarity is rejected (3.669ms)
+✔ S3: switchPath re-runs the calibration gate, uses allowed model and resets detector state (10.225458ms)
+✔ S4: after a gap the recovered continuity starts at the actually received block time, absent box is not closed (0.329125ms)
+✔ S4: clock jump rebuilds coverage grid from the jumped block t0; right boundary is 1200 not 200 (0.423083ms)
+✔ S4: 80 ms normal vs one dropped packet — closure keeps the lost box open and does not fill it (590.191917ms)
+✔ round2 exports include A09/A11/A16 names required by the acceptance audit (both namings) (0.5485ms)
+✔ A09 narrow ledger: candidate -> rev1, duplicate, rev2 replacement, history kept; counts stay 1 (2.914917ms)
+✔ A11 JS historical path: full Python reference equality for turn_candidates and resolve_phases (4.006ms)
+✔ A16 get_reference projection equals Python (median3, conditions, snapshot id); update_reference accepted (0.92625ms)
+✔ A16 review_response: 5 official P2/P3 probe cases match Python fields incl review_id (3.392625ms)
+✔ A16 prompt after latest A16 revision still deep-equals the fixed decide_feedback decision (1.761667ms)
+✔ A13 short<800ms / rom<20deg / peak<145deg visual candidates reach JS A09 ledger; replay is idempotent (3.8815ms)
+✔ round2 parity CLI: 33/33 checks, first_divergence null, isolated scratch output (71.204958ms)
+✔ round3 single-chain CLI: 18/18 checks, first_divergence null (213.340041ms)
+✔ round3 chain uses ONE fixed stream: decode → candidate → features → class → event revision → phase → feedback → prompt (0.485167ms)
+✔ round3 chain: read-only stream candidate, prompt audio speaks once only (0.124834ms)
+✔ round3 non-zero rep start: FLEX anchors and IMU first index use the session index base (regression for discovered divergence) (6.215542ms)
+✔ S3a switchNegative after block0: indices/time grid restart correctly; 75 boxes, 7500ms, no out_of_order (22.02425ms)
+✔ S3a switchSame re-selection after block0 also processes remaining 74 packets (75 boxes) (8.598209ms)
+✔ S3b switchPath to FLEX gate without any polarity must reject like constructor; state unchanged (11.3325ms)
+✔ S4a queued pending block released later must apply the same clock-jump check as direct ordered arrival (0.712667ms)
+✔ S4b finalizeSet consumes pending ingest blocks, confirms gaps and reports true coverage (0 + 2) (2.621959ms)
+✔ S4c nonzero-offset stream: gap record uses session time [1100,1200) while keeping sample indices (0.247ms)
+✔ A17.1 ordered/reordered clock jump: equal candidate boundaries and no candidate across the gap (0.844417ms)
+✔ A17.2 non-required FLEX loss does not reset EMG+IMU: flex50 and flex72 identical to normal (0.11825ms)
+✔ A17.2 control: in the real 3-way emg_imu_flex mode, missing FLEX still degrades (61.697ms)
+✔ A17.3a finalize pending candidate used for candidate delivery exactly once (0..53,55) (0.067292ms)
+✔ A17.3b repeated finalizeSet keeps the same terminal complete/coverage state (0.076083ms)
+✔ A17.3 finalize distinguishes confirmed gaps from partial bins (97.711834ms)
+✔ A17.4 non-boolean FLEX gate is downgraded (not Boolean()-coerced); booleans unchanged (0.109375ms)
+✔ A17.4.1 control (no EMG loss) ordered/reversed stay equal (1900ms, warmup last3 6/17/18) (0.76925ms)
+✔ A17.4.1 missing EMG at packet1 then clock jump: ordered and reversed must have identical boxes/watermark/warmups (0.116833ms)
+✔ A17.4.1 the other required channel (IMU) breaking first also gives ordered==reversed (10.408084ms)
+✔ A17.4.1 EMG loss also equalizes with the direct ordered run and preserves arrival-based available times (6.79375ms)
+✔ A17.4.2 optional FLEX t0 rollback: detector snapshot flex becomes current segment 100ms; EMG+IMU 300ms unchanged (0.08775ms)
+✔ A17.4.2 independent diagnostic flag: fixture coverage matches (0.045708ms)
+✔ batch7_06 all 30 pairs: reversed must equal ordered, and must not fix by dropping data (1.113458ms)
+✔ batch7_06 rollback -5ms retains [5000,5100) interrupted candidate in both orders (0.112083ms)
+✔ batch7_06 all negative rollback groups of cut7/cut51, with and without EMG/IMU loss, are now equal (0.132083ms)
+✔ batch7_06 -5ms rollback preserves real arrival-based availability and finalize idempotence (17.868833ms)
+✔ batch7_07 all 45 start pairs: reversed equals ordered; ordered baseline unchanged (non-loss control) (0.998542ms)
+✔ batch7_07 cut52 first-packet missing EMG: -5ms and +1000ms both retain [5100,5200) interrupted (0.156333ms)
+✔ batch7_07 detailed full boxes/segments/warmup/candidate boundary equal after reorder; availability retained (18.058167ms)
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: node:internal/modules/cjs/loader:1479
+  throw err;
+  ^
+
+Error: Cannot find module '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_09/check/第一轮算法实现/reports/codex_review/batch7_08/seq.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1476:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1049:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1073:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1094:12)
+    at Module._load (node:internal/modules/cjs/loader:1262:25)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v24.15.0
+
+
+1 !== 0
+
+    at file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/reports/codex_review/batch7_09/check/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/17_batch7_08_seq_origin.test.mjs:21:8
+    at ModuleJob.run (node:internal/modules/esm/module_job:437:25)
+    at async node:internal/modules/esm/loader:639:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 1,
+  expected: 0,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.15.0
+✖ deployment/tests/17_batch7_08_seq_origin.test.mjs (97.611625ms)
+ℹ tests 113
+ℹ suites 0
+ℹ pass 112
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 891.726625
+
+✖ failing tests:
+
+test at deployment/tests/17_batch7_08_seq_origin.test.mjs:1:1
+✖ deployment/tests/17_batch7_08_seq_origin.test.mjs (97.611625ms)
+  'test failed'

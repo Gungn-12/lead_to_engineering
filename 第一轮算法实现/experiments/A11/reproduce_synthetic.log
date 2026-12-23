@@ -1,0 +1,195 @@
+{
+  "schema_version": "a11.synthetic_checks.v1",
+  "module_version": "A11-B4-R1",
+  "evidence_level": "deterministic_synthetic_not_independent_measurement",
+  "asymmetric_1s_up_5s_down": {
+    "evidence": "deterministic_synthetic",
+    "baseline_status": "available",
+    "baseline_turn_ms": 1200.0,
+    "extended_status": "available",
+    "extended_search_phase": [
+      0.11666666666666665,
+      0.21666666666666667
+    ],
+    "extended_turn_ms": 1020.0,
+    "extended_phase": 0.17,
+    "expected_about_ms": 1000.0,
+    "baseline_fixed_window_bias_ms": 200.0,
+    "pass": true
+  },
+  "top_hold_and_next_onset": {
+    "evidence": "deterministic_synthetic",
+    "without_a04": {
+      "status": "pending",
+      "reasons": [
+        "a04_crosscheck_not_available"
+      ],
+      "turn_time_ms": 1030.0,
+      "turn_candidate": "adaptive_axis_plus_flex",
+      "four_stage_complete": true,
+      "phases": [
+        {
+          "phase_type": "concentric",
+          "start_ms": 0.0,
+          "end_ms": 1030.0,
+          "status": "pending",
+          "reason": "a04_crosscheck_not_available",
+          "method": "axis_speed_low_flex_high"
+        },
+        {
+          "phase_type": "top_hold",
+          "start_ms": 1030.0,
+          "end_ms": 1570.0,
+          "status": "pending",
+          "reason": "a04_crosscheck_not_available",
+          "method": "axis_speed_low_flex_high"
+        },
+        {
+          "phase_type": "eccentric",
+          "start_ms": 1570.0,
+          "end_ms": 3630.0,
+          "status": "pending",
+          "reason": "a04_crosscheck_not_available",
+          "method": "eccentric_negative_run_end"
+        }
+      ],
+      "boundaries": [
+        {
+          "name": "up_end",
+          "time_ms": 1030.0,
+          "status": "available",
+          "reason": null,
+          "method": "axis_speed_low_flex_high"
+        },
+        {
+          "name": "top_leave",
+          "time_ms": 1570.0,
+          "status": "available",
+          "reason": null,
+          "method": "axis_speed_low_flex_high"
+        },
+        {
+          "name": "down_end",
+          "time_ms": 3630.0,
+          "status": "available",
+          "reason": null,
+          "method": "eccentric_negative_run_end"
+        },
+        {
+          "name": "next_onset",
+          "time_ms": 4200.0,
+          "status": "available",
+          "reason": null,
+          "method": "a09_next_rep_start"
+        }
+      ],
+      "rest_interval": {
+        "start_ms": 3630.0,
+        "end_ms": 4200.0,
+        "start_error_ms": 35.0,
+        "end_error_ms": 35.0,
+        "status": "pending",
+        "reason": null,
+        "after_rep_id": "rep-1",
+        "before_rep_id": "rep-2",
+        "confidence": null,
+        "method": "a09_next_rep_start"
+      }
+    },
+    "with_a04_top_hold": {
+      "status": "available",
+      "reasons": [
+        "extended_four_stage_candidate_unvalidated"
+      ],
+      "turn_time_ms": 1030.0,
+      "turn_candidate": "adaptive_axis_plus_flex",
+      "four_stage_complete": true,
+      "phases": [
+        {
+          "phase_type": "concentric",
+          "start_ms": 0.0,
+          "end_ms": 1000.0,
+          "status": "pending",
+          "reason": "extended_four_stage_candidate_unvalidated",
+          "method": "a04_top_hold"
+        },
+        {
+          "phase_type": "top_hold",
+          "start_ms": 1000.0,
+          "end_ms": 1600.0,
+          "status": "pending",
+          "reason": "extended_four_stage_candidate_unvalidated",
+          "method": "a04_top_hold"
+        },
+        {
+          "phase_type": "eccentric",
+          "start_ms": 1600.0,
+          "end_ms": 3630.0,
+          "status": "pending",
+          "reason": "extended_four_stage_candidate_unvalidated",
+          "method": "eccentric_negative_run_end"
+        }
+      ],
+      "boundaries": [
+        {
+          "name": "up_end",
+          "time_ms": 1000.0,
+          "status": "available",
+          "reason": null,
+          "method": "a04_top_hold"
+        },
+        {
+          "name": "top_leave",
+          "time_ms": 1600.0,
+          "status": "available",
+          "reason": null,
+          "method": "a04_top_hold"
+        },
+        {
+          "name": "down_end",
+          "time_ms": 3630.0,
+          "status": "available",
+          "reason": null,
+          "method": "eccentric_negative_run_end"
+        },
+        {
+          "name": "next_onset",
+          "time_ms": 4200.0,
+          "status": "available",
+          "reason": null,
+          "method": "a09_next_rep_start"
+        }
+      ],
+      "rest_interval": {
+        "start_ms": 3630.0,
+        "end_ms": 4200.0,
+        "start_error_ms": 35.0,
+        "end_error_ms": 35.0,
+        "status": "pending",
+        "reason": null,
+        "after_rep_id": "rep-1",
+        "before_rep_id": "rep-2",
+        "confidence": null,
+        "method": "a09_next_rep_start"
+      }
+    },
+    "top_hold_phase_count": 1,
+    "pass": true
+  },
+  "phase_denominator_and_flex_terminal_anchor": {
+    "rep_start_ms": 37000,
+    "rep_end_ms": 37452,
+    "denominator_ms": 452.0,
+    "last_t_ms": 37450.0,
+    "last_phase": 0.995575221238938,
+    "expected_last_phase": 0.995575221238938,
+    "flex_last_source_index": 1872,
+    "flex_last_anchor_ms": 37440.0,
+    "flex_right_clamped_count": 1,
+    "flex_interpolated_unchanged_when_index_1873_changes": true,
+    "pass": true
+  },
+  "pass": true
+}
+
+[exit code: 0]

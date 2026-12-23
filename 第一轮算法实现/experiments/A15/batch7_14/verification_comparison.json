@@ -1,0 +1,101 @@
+{
+  "role": "A15",
+  "batch": "batch7_14",
+  "generated_at": "2026-12-23T11:15:15+08:00",
+  "source_before": "before_R_verify.stdout.txt",
+  "source_after": "after_R_verify.stdout.txt",
+  "before": {
+    "exit_code": 1,
+    "checks": {
+      "legacy.rejected": true,
+      "A09.normal": true,
+      "A15.revision_alert": true,
+      "A15.unchanged.duplicate_message": true,
+      "A15.no_repeat_alert.duplicate_message": false,
+      "A15.unchanged.duplicate_event": true,
+      "A15.no_repeat_alert.duplicate_event": false,
+      "A15.unchanged.same_watermark": true,
+      "A15.no_repeat_alert.same_watermark": false,
+      "A15.unchanged.stale_revision": true,
+      "A15.no_repeat_alert.stale_revision": false,
+      "A09.replace.known_unpaired": true,
+      "A09.replan.known_unpaired": true,
+      "A09.replace.unseen_unpaired": true,
+      "A09.replan.unseen_unpaired": true
+    },
+    "failed": [
+      "A15.no_repeat_alert.duplicate_message",
+      "A15.no_repeat_alert.duplicate_event",
+      "A15.no_repeat_alert.same_watermark",
+      "A15.no_repeat_alert.stale_revision"
+    ],
+    "passed_count": 11,
+    "total": 15
+  },
+  "after": {
+    "exit_code": 0,
+    "checks": {
+      "legacy.rejected": true,
+      "A09.normal": true,
+      "A15.revision_alert": true,
+      "A15.unchanged.duplicate_message": true,
+      "A15.no_repeat_alert.duplicate_message": true,
+      "A15.unchanged.duplicate_event": true,
+      "A15.no_repeat_alert.duplicate_event": true,
+      "A15.unchanged.same_watermark": true,
+      "A15.no_repeat_alert.same_watermark": true,
+      "A15.unchanged.stale_revision": true,
+      "A15.no_repeat_alert.stale_revision": true,
+      "A09.replace.known_unpaired": true,
+      "A09.replan.known_unpaired": true,
+      "A09.replace.unseen_unpaired": true,
+      "A09.replan.unseen_unpaired": true
+    },
+    "failed": [],
+    "passed_count": 15,
+    "total": 15
+  },
+  "required_checks": [
+    "A15.revision_alert",
+    "A15.unchanged.duplicate_message",
+    "A15.unchanged.duplicate_event",
+    "A15.unchanged.same_watermark",
+    "A15.unchanged.stale_revision",
+    "A15.no_repeat_alert.duplicate_message",
+    "A15.no_repeat_alert.duplicate_event",
+    "A15.no_repeat_alert.same_watermark",
+    "A15.no_repeat_alert.stale_revision"
+  ],
+  "required_before": {
+    "A15.revision_alert": true,
+    "A15.unchanged.duplicate_message": true,
+    "A15.unchanged.duplicate_event": true,
+    "A15.unchanged.same_watermark": true,
+    "A15.unchanged.stale_revision": true,
+    "A15.no_repeat_alert.duplicate_message": false,
+    "A15.no_repeat_alert.duplicate_event": false,
+    "A15.no_repeat_alert.same_watermark": false,
+    "A15.no_repeat_alert.stale_revision": false
+  },
+  "required_after": {
+    "A15.revision_alert": true,
+    "A15.unchanged.duplicate_message": true,
+    "A15.unchanged.duplicate_event": true,
+    "A15.unchanged.same_watermark": true,
+    "A15.unchanged.stale_revision": true,
+    "A15.no_repeat_alert.duplicate_message": true,
+    "A15.no_repeat_alert.duplicate_event": true,
+    "A15.no_repeat_alert.same_watermark": true,
+    "A15.no_repeat_alert.stale_revision": true
+  },
+  "all_required_true_after": true,
+  "other_role_failures_before": [],
+  "other_role_failures_after": [],
+  "changed_from_before_to_after": [
+    "A15.no_repeat_alert.duplicate_message",
+    "A15.no_repeat_alert.duplicate_event",
+    "A15.no_repeat_alert.same_watermark",
+    "A15.no_repeat_alert.stale_revision"
+  ],
+  "no_longer_true": "none"
+}

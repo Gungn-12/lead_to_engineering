@@ -1,0 +1,126 @@
+{
+  "a11_source_files": 10,
+  "exact_match": true,
+  "aggregate": "ae21335a7d81a6f9e388a599b162c929f8cb6cb31536d364e533a3b82d70857e",
+  "aggregate_match": true,
+  "order": {
+    "n": 36,
+    "passed": 36
+  },
+  "seq": {
+    "n": 36,
+    "passed": 36
+  },
+  "start": {
+    "n": 45,
+    "passed": 45
+  },
+  "clock": {
+    "n": 30,
+    "passed": 30
+  },
+  "A11": {
+    "n": 253,
+    "bad": []
+  },
+  "A17": {
+    "n": 669,
+    "bad": []
+  },
+  "scratch_newer": 22,
+  "linked": {
+    "experiments/A17/batch7_10/work/experiments/A17/round3": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A17/round3",
+    "experiments/A17/batch7_10/work/experiments/A17/round2": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A17/round2"
+  },
+  "scratch_different_from_prior": [],
+  "scratch": {
+    "experiments/A17/repair1/test_scratch/node_02_parity/node_parity_7a_result.json": {
+      "mtime": "2026-12-23T05:08:58.585830",
+      "sha256": "2116790ff40ad47f82c104e76a5d3519f21d2390821db3b49f45e08fbeebab6a"
+    },
+    "experiments/A17/repair1/test_scratch/node_06_7b/node_7b_replay_result.json": {
+      "mtime": "2026-12-23T05:08:58.609400",
+      "sha256": "ec09c81b04a14af363f666edb50c99cc6f609b7ce4f493c4d766d2131181a959"
+    },
+    "experiments/A17/repair1/test_scratch/node_06_7b/parity_7b_result.json": {
+      "mtime": "2026-12-23T05:08:58.609565",
+      "sha256": "93522b47fd758065c00d20ab8f0dd70c112198d59c14cde416c16dcba7f5f3c8"
+    },
+    "experiments/A17/repair1/test_scratch/node_08_7c/mode_controller_7c_result.json": {
+      "mtime": "2026-12-23T05:08:58.592623",
+      "sha256": "c255095a1f6559fa0ba2057cf3bc4aa3ecce5290e4ced3dfb64c775937f60cb3"
+    },
+    "experiments/A17/repair1/test_scratch/node_08_7c/node_7c_prompt_result.json": {
+      "mtime": "2026-12-23T05:08:58.533470",
+      "sha256": "631c00410bebfc9e1432ad5b999cbf21553fb233eda91e038e79986a785078df"
+    },
+    "experiments/A17/repair1/test_scratch/node_08_7c/parity_7c_result.json": {
+      "mtime": "2026-12-23T05:08:58.533631",
+      "sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0"
+    },
+    "experiments/A17/repair1/test_scratch/pytest_7a/first_divergence_demo.json": {
+      "mtime": "2026-12-23T05:08:59.614621",
+      "sha256": "dd4ea557433c80ceb74ef6d2876798f3b93455cee44b65165b64ce870ac66150"
+    },
+    "experiments/A17/repair1/test_scratch/pytest_7a/node_parity_7a_result.json": {
+      "mtime": "2026-12-23T05:08:59.516939",
+      "sha256": "2116790ff40ad47f82c104e76a5d3519f21d2390821db3b49f45e08fbeebab6a"
+    },
+    "experiments/A17/repair1/test_scratch/pytest_7a/real_threshold_parity_7a_result.json": {
+      "mtime": "2026-12-23T05:08:59.584092",
+      "sha256": "046bdc807948e9bdacd297f3fbdc740885cb65c5ec2023c0db0f9f257c36accb"
+    },
+    "experiments/A17/repair1/test_scratch/pytest_7b/node_7b_replay_result.json": {
+      "mtime": "2026-12-23T05:08:59.674116",
+      "sha256": "ec09c81b04a14af363f666edb50c99cc6f609b7ce4f493c4d766d2131181a959"
+    },
+    "experiments/A17/repair1/test_scratch/pytest_7b/parity_7b_result.json": {
+      "mtime": "2026-12-23T05:08:59.674283",
+      "sha256": "e61cf301d8485c84534418427d32a512511b647d88fc281b8a44b42e0ef89203"
+    },
+    "experiments/A17/repair1/test_scratch/pytest_7c/mode_controller_7c_result.json": {
+      "mtime": "2026-12-23T05:08:59.774090",
+      "sha256": "c255095a1f6559fa0ba2057cf3bc4aa3ecce5290e4ced3dfb64c775937f60cb3"
+    },
+    "experiments/A17/repair1/test_scratch/pytest_7c/node_7c_prompt_result.json": {
+      "mtime": "2026-12-23T05:08:59.811878",
+      "sha256": "631c00410bebfc9e1432ad5b999cbf21553fb233eda91e038e79986a785078df"
+    },
+    "experiments/A17/repair1/test_scratch/pytest_7c/parity_7c_result.json": {
+      "mtime": "2026-12-23T05:08:59.812001",
+      "sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0"
+    },
+    "experiments/A17/round2/test_scratch/node_10_round2/node_round2_result.json": {
+      "mtime": "2026-12-23T05:08:58.550996",
+      "sha256": "d7acf94314ba06c63f1efc7f0361265201beb0ed34ee559834fc575de80cb26f"
+    },
+    "experiments/A17/round2/test_scratch/node_10_round2/parity_round2_result.json": {
+      "mtime": "2026-12-23T05:08:58.551209",
+      "sha256": "6ffbbf18b405eecd26a8e4ab89feaa3fc33675d0364a7501f144b40b1b3923cf"
+    },
+    "experiments/A17/round2/test_scratch/pytest_round2/node_round2_result.json": {
+      "mtime": "2026-12-23T05:08:59.863777",
+      "sha256": "d7acf94314ba06c63f1efc7f0361265201beb0ed34ee559834fc575de80cb26f"
+    },
+    "experiments/A17/round2/test_scratch/pytest_round2/parity_round2_result.json": {
+      "mtime": "2026-12-23T05:08:59.863932",
+      "sha256": "6ffbbf18b405eecd26a8e4ab89feaa3fc33675d0364a7501f144b40b1b3923cf"
+    },
+    "experiments/A17/round3/test_scratch/node_11_round3/chain_parity_round3_result.json": {
+      "mtime": "2026-12-23T05:08:58.602806",
+      "sha256": "01bbb0aead49cba06822b174a4e7e6b309ecadd162fbc4ad883aafa85d4ef5b2"
+    },
+    "experiments/A17/round3/test_scratch/pytest_round3/chain_parity_round3_result.json": {
+      "mtime": "2026-12-23T05:08:59.939082",
+      "sha256": "01bbb0aead49cba06822b174a4e7e6b309ecadd162fbc4ad883aafa85d4ef5b2"
+    },
+    "experiments/A17/round3/test_scratch/pytest_round3/round2/node_round2_result.json": {
+      "mtime": "2026-12-23T05:08:59.981877",
+      "sha256": "d7acf94314ba06c63f1efc7f0361265201beb0ed34ee559834fc575de80cb26f"
+    },
+    "experiments/A17/round3/test_scratch/pytest_round3/round2/parity_round2_result.json": {
+      "mtime": "2026-12-23T05:08:59.982023",
+      "sha256": "6ffbbf18b405eecd26a8e4ab89feaa3fc33675d0364a7501f144b40b1b3923cf"
+    }
+  }
+}

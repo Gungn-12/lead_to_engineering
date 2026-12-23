@@ -1,9 +1,13 @@
-# configs/A16 · 个人参考与反馈仲裁参数（第 6 批第 1、2 轮）
+# configs/A16 · 个人参考与反馈仲裁参数（第 6 批第 1、2 轮 + 第七批返修）
 
-- 配置文件：`coaching.v1.json`；第 2 轮 `config_version = A16-CFG-B6-R2`，
-  `algorithm_version = A16-B6-R2`，`contract_version = 1.0.0`。
-  （第 1 轮历史版为 `A16-CFG-B6-R1` / `A16-B6-R1`，其样例保留
-  `experiments/A16/round1/`。）
+- 配置文件：`coaching.v1.json`；第七批返修 batch7_06 `config_version = A16-CFG-B7FIX-R5`，
+  `algorithm_version = A16-B7FIX-R5`，`contract_version = 1.0.0`（阈值值未改；
+  返修改变的是 `review_response` 的校验逻辑）。
+  （上一版为 `A16-CFG-B7FIX-R3` / `A16-B7FIX-R3`；更早依次为
+  `A16-CFG-B7FIX-R2` / `A16-B7FIX-R2`、`A16-CFG-B7FIX-R1` / `A16-B7FIX-R1`；
+  第 2 轮历史版为
+  `A16-CFG-B6-R2` / `A16-B6-R2`；第 1 轮历史版为
+  `A16-CFG-B6-R1` / `A16-B6-R1`，其样例保留 `experiments/A16/round1/`。）
 - 全部参数状态为 **project proposal / example_not_frozen**。
   它们是可复算的示例阈值，不是临床试验、部署或独立实测标定值。
 - 加载：`from smartmuscle.coaching import load_config`；`load_config()` 读取本文件，

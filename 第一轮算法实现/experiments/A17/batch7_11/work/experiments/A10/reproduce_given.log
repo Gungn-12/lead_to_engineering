@@ -1,0 +1,51 @@
+L SIM01: fitted; predicted 158 given reps
+L SIM02: fitted; predicted 154 given reps
+L SIM03: fitted; predicted 161 given reps
+L SIM04: fitted; predicted 156 given reps
+L SIM05: fitted; predicted 159 given reps
+L SIM06: fitted; predicted 154 given reps
+L SIM07: fitted; predicted 157 given reps
+L SIM08: fitted; predicted 160 given reps
+L SIM09: fitted; predicted 151 given reps
+L SIM10: fitted; predicted 148 given reps
+L SIM11: fitted; predicted 163 given reps
+L SIM12: fitted; predicted 158 given reps
+L SIM13: fitted; predicted 158 given reps
+L SIM14: fitted; predicted 167 given reps
+L SIM15: fitted; predicted 165 given reps
+L SIM16: fitted; predicted 159 given reps
+L SIM17: fitted; predicted 158 given reps
+L SIM18: fitted; predicted 157 given reps
+L SIM19: fitted; predicted 164 given reps
+L SIM20: fitted; predicted 166 given reps
+LR SIM01: fitted; predicted 158 given reps
+LR SIM02: fitted; predicted 154 given reps
+LR SIM03: fitted; predicted 161 given reps
+LR SIM04: fitted; predicted 156 given reps
+LR SIM05: fitted; predicted 159 given reps
+LR SIM06: fitted; predicted 154 given reps
+LR SIM07: fitted; predicted 157 given reps
+LR SIM08: fitted; predicted 160 given reps
+LR SIM09: fitted; predicted 151 given reps
+LR SIM10: fitted; predicted 148 given reps
+LR SIM11: fitted; predicted 163 given reps
+LR SIM12: fitted; predicted 158 given reps
+LR SIM13: fitted; predicted 158 given reps
+LR SIM14: fitted; predicted 167 given reps
+LR SIM15: fitted; predicted 165 given reps
+LR SIM16: fitted; predicted 159 given reps
+LR SIM17: fitted; predicted 158 given reps
+LR SIM18: fitted; predicted 157 given reps
+LR SIM19: fitted; predicted 164 given reps
+LR SIM20: fitted; predicted 166 given reps
+{
+  "expected_reference_lr_accuracy_percent": 73.34,
+  "actual_lr_accuracy_percent": 73.33753545540497,
+  "actual_lr_accuracy_rounded_percent": 73.34,
+  "actual_lr_errors": 846,
+  "matches_reference_rounded": true,
+  "reference_is_historical_ablation_only": true
+}
+L errors 1056 LR errors 846
+matching original {'L': {'rows': 3173, 'matching_original_predictions': 3173, 'mismatches': 0}, 'LR': {'rows': 3173, 'matching_original_predictions': 3173, 'mismatches': 0}}
+runtime_seconds 101.08 models 42

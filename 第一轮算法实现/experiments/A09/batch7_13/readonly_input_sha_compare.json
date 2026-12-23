@@ -1,0 +1,92 @@
+{
+  "schema_version": "a09.batch7_13.input_sha_compare.v1",
+  "generated_at": "2026-12-23T01:19:36.270622+00:00",
+  "before": "2026-12-23T01:18:48.718618+00:00",
+  "after": "2026-12-23T01:19:34.242215+00:00",
+  "files_count": 20,
+  "missing_keys": [],
+  "changed": [],
+  "same": true,
+  "files": {
+    "00_任务管理/DeepSeek任务书/A09_连做拆分与统一计次.md": {
+      "before": "2d95edfc1620af995e68acdf5057fd84a3bc89976f14e38b25f44b5d590f6257",
+      "after": "2d95edfc1620af995e68acdf5057fd84a3bc89976f14e38b25f44b5d590f6257"
+    },
+    "smartmuscle/repetitions/__init__.py": {
+      "before": "dea88e56a4885f4bc34ed99e669e74ff42b3316048e7fa725257e09048cb7c70",
+      "after": "dea88e56a4885f4bc34ed99e669e74ff42b3316048e7fa725257e09048cb7c70"
+    },
+    "smartmuscle/repetitions/config.py": {
+      "before": "90010ee34943cdf8001c211f49d45c2a2dc0eae5c95ff6c6d545b8866b8d6d86",
+      "after": "90010ee34943cdf8001c211f49d45c2a2dc0eae5c95ff6c6d545b8866b8d6d86"
+    },
+    "smartmuscle/repetitions/evidence.py": {
+      "before": "d9981ac0174650b2e215fa5a2b320992690226267f0374f83fd5e7b47d4e63f5",
+      "after": "d9981ac0174650b2e215fa5a2b320992690226267f0374f83fd5e7b47d4e63f5"
+    },
+    "smartmuscle/repetitions/grouping.py": {
+      "before": "5bee30b8ffd71bba62ad6a3197d1c68c424b52ebe76b9e8a26922fdb7ecf219a",
+      "after": "5bee30b8ffd71bba62ad6a3197d1c68c424b52ebe76b9e8a26922fdb7ecf219a"
+    },
+    "smartmuscle/repetitions/ledger.py": {
+      "before": "2a13e49b84c40369fa1934e3272680817ab1514250e32ca4a79e92952f58385e",
+      "after": "2a13e49b84c40369fa1934e3272680817ab1514250e32ca4a79e92952f58385e"
+    },
+    "smartmuscle/repetitions/models.py": {
+      "before": "0eaf609195b2bd04ec605ad253995fbd04fe1f2513c85393a9ebfd6e6e103df0",
+      "after": "0eaf609195b2bd04ec605ad253995fbd04fe1f2513c85393a9ebfd6e6e103df0"
+    },
+    "smartmuscle/coordination/__init__.py": {
+      "before": "e95e9eeb91d0bb2baabe92f9e815d52ebc50e2e71abf157dc24e96505c6ae0cd",
+      "after": "e95e9eeb91d0bb2baabe92f9e815d52ebc50e2e71abf157dc24e96505c6ae0cd"
+    },
+    "smartmuscle/coordination/models.py": {
+      "before": "aa987ae08af368c8aee5351eaefbae235e61097f2b2b3521a818cd14bccaa4a0",
+      "after": "aa987ae08af368c8aee5351eaefbae235e61097f2b2b3521a818cd14bccaa4a0"
+    },
+    "smartmuscle/coordination/pairing.py": {
+      "before": "f70edd7125f06b477f884cd163b6dd8ef9851b0208e779d1d0033244f2a8b555",
+      "after": "f70edd7125f06b477f884cd163b6dd8ef9851b0208e779d1d0033244f2a8b555"
+    },
+    "smartmuscle/coordination/state.py": {
+      "before": "884b22722616f5be2fcb3c08386c8fd1e763e4ae1c4b20492dc9ff065c7ba2df",
+      "after": "884b22722616f5be2fcb3c08386c8fd1e763e4ae1c4b20492dc9ff065c7ba2df"
+    },
+    "tests/unit/A09/test_pairing_revision.py": {
+      "before": "29fa53ebb79e137ccddd8660268f10aa908f4efdd52160ef6ff16dfb84320d99",
+      "after": "29fa53ebb79e137ccddd8660268f10aa908f4efdd52160ef6ff16dfb84320d99"
+    },
+    "tests/unit/A09/test_a15_pairing_integration.py": {
+      "before": "a6a7ee01f432d773c264be71ce5b1ddcc65bb03b04a8e35eca13d72c55d3fc77",
+      "after": "a6a7ee01f432d773c264be71ce5b1ddcc65bb03b04a8e35eca13d72c55d3fc77"
+    },
+    "tests/unit/A09/test_bilateral_receipt.py": {
+      "before": "dbaf72c814573c137eb430892bd7cbddb13954dede15c819a9a0bc58d9fd4f72",
+      "after": "dbaf72c814573c137eb430892bd7cbddb13954dede15c819a9a0bc58d9fd4f72"
+    },
+    "tests/integration/a18_acceptance/batch6.py": {
+      "before": "94631d6fae3160a4df80f46064892959fe073e8d520f9ca35bacb850afd37744",
+      "after": "94631d6fae3160a4df80f46064892959fe073e8d520f9ca35bacb850afd37744"
+    },
+    "experiments/A15/reproduce_a09_integration.py": {
+      "before": "3710cc329863867051b5571a16ea58153df450747a324ca3352843086b384b70",
+      "after": "3710cc329863867051b5571a16ea58153df450747a324ca3352843086b384b70"
+    },
+    "reports/codex_review/batch7_13/history_probe.py": {
+      "before": "8874001789118e4d2621212303bf42a6b7db2ffd61f9b80284ce10503f217d81",
+      "after": "8874001789118e4d2621212303bf42a6b7db2ffd61f9b80284ce10503f217d81"
+    },
+    "reports/codex_review/batch7_13/history_probe.json": {
+      "before": "8ef4e7595ba285b6fe96a28f2cfbe1b3d2f6c01e6c76d449c266b61674f34cbb",
+      "after": "8ef4e7595ba285b6fe96a28f2cfbe1b3d2f6c01e6c76d449c266b61674f34cbb"
+    },
+    "reports/codex_review/batch7_13/A00集成复核验收.md": {
+      "before": "b21c0e550a90e17785ae2615b6674577568e476dfa5c007a13ccd50983793bd3",
+      "after": "b21c0e550a90e17785ae2615b6674577568e476dfa5c007a13ccd50983793bd3"
+    },
+    "experiments/A00/batch7_12/historical_failures.json": {
+      "before": "b4ff3cd80c17bcfe56077fc8a4b23a209991e5969f7c0326e93ab13ebec957cf",
+      "after": "b4ff3cd80c17bcfe56077fc8a4b23a209991e5969f7c0326e93ab13ebec957cf"
+    }
+  }
+}

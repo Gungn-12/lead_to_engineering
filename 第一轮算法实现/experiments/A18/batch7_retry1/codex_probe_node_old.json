@@ -1,0 +1,110 @@
+{
+  "default": {
+    "code": "A17_TAKEOVER_BLOCKED_NO_QUALIFIED_PATH",
+    "feedback": 0,
+    "rep": 0
+  },
+  "nonEmptySet": {
+    "test_only": false,
+    "mode": "takeover",
+    "feedback": 1,
+    "rep": 1
+  },
+  "mutatedSet": {
+    "test_only": false,
+    "mode": "takeover",
+    "feedback": 1,
+    "rep": 1
+  },
+  "repeatTestOnly": {
+    "test_only": true,
+    "mode": "takeover",
+    "feedback": 1,
+    "rep": 1
+  },
+  "gap": {
+    "absent": {
+      "box_start_ms": 100,
+      "box_end_ms": 200,
+      "closed": true,
+      "reason": "closed",
+      "watermark_ms": 300,
+      "available_at_ms": 300,
+      "required_channels": [
+        "emg"
+      ],
+      "as_of_ms": null
+    },
+    "recovered": {
+      "box_start_ms": 200,
+      "box_end_ms": 300,
+      "closed": true,
+      "reason": "closed",
+      "watermark_ms": 300,
+      "available_at_ms": 300,
+      "required_channels": [
+        "emg"
+      ],
+      "as_of_ms": null
+    }
+  },
+  "uncalibrated": {
+    "route": "emg_imu",
+    "actual": "emg_imu_flex",
+    "polarity": 1,
+    "boxes": 75,
+    "candidates": 0
+  },
+  "negative": {
+    "route": "emg_imu_flex",
+    "actual": "emg_imu_flex",
+    "polarity": 1,
+    "boxes": 75,
+    "candidates": 0
+  },
+  "clockJump": [
+    {
+      "channel": "emg",
+      "first": 1100,
+      "last": 1198,
+      "right": 200
+    },
+    {
+      "channel": "imu",
+      "first": 1100,
+      "last": 1190,
+      "right": 200
+    },
+    {
+      "channel": "flex",
+      "first": 1100,
+      "last": 1180,
+      "right": 200
+    }
+  ],
+  "dataReplay": {
+    "n": 4500,
+    "first5Boxes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "stats": {
+      "blocksDecoded": 4500,
+      "decodeErrors": 0,
+      "acceptedSteps": 4500,
+      "duplicateSteps": 0,
+      "sessionMismatchSteps": 0,
+      "boxes": 3600,
+      "candidates": 35,
+      "ledgerWrites": 0,
+      "countWrites": 0,
+      "promptWrites": 0,
+      "audioCalls": 0
+    },
+    "complete": true,
+    "watermark": 360000
+  }
+}

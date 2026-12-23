@@ -1,5 +1,18 @@
 """Public runtime surface of the first-batch A00 skeleton."""
 
+from .candidate_assembly import (
+    CANDIDATE_ASSEMBLY_SCHEMA_VERSION,
+    CANDIDATE_DIAGNOSTICS_SCHEMA_VERSION,
+    DEFAULT_CANDIDATE_ASSEMBLY_CONFIG,
+    CandidateAssembly,
+    CandidateAssemblyConfig,
+    CandidateAssemblyError,
+    CandidateDegradation,
+    CandidateHandoff,
+    CandidateNode,
+    build_candidate_assembly,
+    load_candidate_assembly_config,
+)
 from .config import (
     DEFAULT_RUNTIME_CONFIG,
     PROJECT_ROOT,
@@ -44,13 +57,53 @@ from .models import (
     RevisionApplyResult,
     TimeScale,
 )
+from .offline_assembly import (
+    DEFAULT_OFFLINE_ASSEMBLY_CONFIG,
+    OFFLINE_ASSEMBLY_SCHEMA_VERSION,
+    OFFLINE_STAGE_ORDER,
+    OfflineAssembly,
+    OfflineAssemblyError,
+    OfflineInputError,
+    assess_magnetic_validity,
+    build_offline_assembly,
+    build_offline_bindings,
+    load_offline_assembly_config,
+    validate_channel_alignment,
+    validate_detector_candidates,
+    validate_manifest_entry,
+    validate_offline_clock,
+)
+from .pairing_order_16 import (
+    ORDER_SCHEMA_VERSION,
+    ORDERED_SNAPSHOT_SCHEMA_VERSION,
+    PairingOrderPreconditionError,
+    PairingSubmission,
+    build_pairing_order,
+    ordered_pairing_snapshot_envelope,
+    submit_pairing_snapshot,
+)
 from .pipeline import Pipeline, build_pipeline
 from .registry import Registry, describe_registry, validate_module_spec
 from .revisions import RevisionLedger
 from .snapshots import freeze_snapshot, thaw_snapshot
 
 __all__ = [
+    "CANDIDATE_ASSEMBLY_SCHEMA_VERSION",
+    "CANDIDATE_DIAGNOSTICS_SCHEMA_VERSION",
+    "DEFAULT_CANDIDATE_ASSEMBLY_CONFIG",
+    "CandidateAssembly",
+    "CandidateAssemblyConfig",
+    "CandidateAssemblyError",
+    "CandidateDegradation",
+    "CandidateHandoff",
+    "CandidateNode",
     "ConfigError",
+    "DEFAULT_OFFLINE_ASSEMBLY_CONFIG",
+    "OFFLINE_ASSEMBLY_SCHEMA_VERSION",
+    "OFFLINE_STAGE_ORDER",
+    "OfflineAssembly",
+    "OfflineAssemblyError",
+    "OfflineInputError",
     "DEFAULT_RUNTIME_CONFIG",
     "DiagnosticsReport",
     "DispatchResult",
@@ -83,16 +136,32 @@ __all__ = [
     "TaskDiagnosis",
     "TaskSpec",
     "TaskUnavailableError",
+    "ORDER_SCHEMA_VERSION",
+    "ORDERED_SNAPSHOT_SCHEMA_VERSION",
+    "PairingOrderPreconditionError",
+    "PairingSubmission",
     "TimeScale",
     "TimeScaleViolationError",
     "UnknownRepetitionError",
     "build_diagnostics",
+    "build_pairing_order",
+    "build_candidate_assembly",
+    "build_offline_assembly",
+    "build_offline_bindings",
     "build_pipeline",
+    "assess_magnetic_validity",
     "describe_registry",
     "ensure_runtime_config",
     "freeze_snapshot",
+    "load_offline_assembly_config",
     "load_runtime_config",
+    "load_candidate_assembly_config",
+    "ordered_pairing_snapshot_envelope",
+    "submit_pairing_snapshot",
     "thaw_snapshot",
     "validate_module_spec",
+    "validate_channel_alignment",
+    "validate_detector_candidates",
+    "validate_manifest_entry",
+    "validate_offline_clock",
 ]
-

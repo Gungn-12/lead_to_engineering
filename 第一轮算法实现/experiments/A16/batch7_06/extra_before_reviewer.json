@@ -1,0 +1,105 @@
+{
+  "missing_session_False": {
+    "improved": null,
+    "post": [],
+    "reasons": [
+      "next_set_had_prompt"
+    ],
+    "status": "not_eligible_next_set_prompted"
+  },
+  "missing_session_True": {
+    "improved": true,
+    "post": [
+      "rep-22",
+      "rep-23"
+    ],
+    "reasons": [],
+    "status": "next_set_maintenance_observed"
+  },
+  "session_none_False": {
+    "improved": null,
+    "post": [],
+    "reasons": [
+      "next_set_had_prompt"
+    ],
+    "status": "not_eligible_next_set_prompted"
+  },
+  "session_none_True": {
+    "improved": null,
+    "post": [],
+    "reasons": [
+      "next_set_had_prompt"
+    ],
+    "status": "not_eligible_next_set_prompted"
+  },
+  "session_other_False": {
+    "improved": true,
+    "post": [
+      "rep-22",
+      "rep-23"
+    ],
+    "reasons": [],
+    "status": "next_set_maintenance_observed"
+  },
+  "session_other_True": {
+    "improved": true,
+    "post": [
+      "rep-22",
+      "rep-23"
+    ],
+    "reasons": [],
+    "status": "next_set_maintenance_observed"
+  },
+  "session_same_False": {
+    "improved": true,
+    "post": [
+      "rep-22",
+      "rep-23"
+    ],
+    "reasons": [],
+    "status": "next_set_maintenance_observed"
+  },
+  "session_same_True": {
+    "improved": true,
+    "post": [
+      "rep-22",
+      "rep-23"
+    ],
+    "reasons": [],
+    "status": "next_set_maintenance_observed"
+  },
+  "status_cancelled": {
+    "improved": true,
+    "post": [
+      "rep-21",
+      "rep-22"
+    ],
+    "reasons": [],
+    "status": "next_set_maintenance_observed"
+  },
+  "status_confirmed": {
+    "improved": null,
+    "post": [],
+    "reasons": [
+      "next_set_had_prompt"
+    ],
+    "status": "not_eligible_next_set_prompted"
+  },
+  "status_retracted": {
+    "improved": null,
+    "post": [],
+    "reasons": [
+      "insufficient_followup_valid_reps"
+    ],
+    "status": "pending"
+  },
+  "status_withdrawn": {
+    "improved": true,
+    "post": [
+      "rep-21",
+      "rep-22"
+    ],
+    "reasons": [],
+    "status": "next_set_maintenance_observed"
+  }
+}

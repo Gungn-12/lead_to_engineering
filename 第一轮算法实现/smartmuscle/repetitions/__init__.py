@@ -80,6 +80,7 @@ from .ledger import (
     ingest_candidates,
     ingest_pairing_receipts,
     ingest_visual_candidates,
+    replan_pairing_receipts,
     resolve_pending,
 )
 from .models import (
@@ -152,6 +153,7 @@ __all__ = [
     "ingest_candidates",
     "ingest_pairing_receipts",
     "ingest_visual_candidates",
+    "replan_pairing_receipts",
     "resolve_pending",
     "ActiveRepsView",
     "AlternatingRelation",

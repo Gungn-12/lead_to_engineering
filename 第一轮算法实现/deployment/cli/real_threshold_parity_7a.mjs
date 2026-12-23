@@ -11,7 +11,12 @@ import { numberArrayCheck, discreteCheck, isClose } from "../src/compare.mjs";
 
 const E = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const casesPath = path.join(E, "experiments/A17/7a/real_threshold_cases_7a.json");
-const outRel = "experiments/A17/7a/real_threshold_parity_7a_result.json";
+const EVIDENCE_DIR = process.env.A17_EVIDENCE_DIR
+  ? path.resolve(E, process.env.A17_EVIDENCE_DIR)
+  : path.join(E, "experiments/A17/7a");
+fs.mkdirSync(EVIDENCE_DIR, { recursive: true });
+const outAbs = path.join(EVIDENCE_DIR, "real_threshold_parity_7a_result.json");
+const outRel = path.relative(E, outAbs);
 const doc = JSON.parse(fs.readFileSync(casesPath, "utf8"));
 const tol = doc.tolerance || { rtol: 1e-9, atol: 1e-12 };
 const checks = [];
@@ -85,7 +90,7 @@ const result = {
     a08_next_up_changes_positive_probability: true,
   },
 };
-fs.writeFileSync(path.join(E, outRel), JSON.stringify(result, null, 2) + "\n");
+fs.writeFileSync(outAbs, JSON.stringify(result, null, 2) + "\n");
 console.log(
   JSON.stringify({
     out: outRel,

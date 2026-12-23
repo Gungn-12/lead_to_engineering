@@ -1,0 +1,206 @@
+{
+  "new": [],
+  "deleted": [],
+  "changed": [
+    "reports/handoff/A00_交接报告.md",
+    "reports/handoff/A09_交接报告.md",
+    "reports/handoff/A15_交接报告.md",
+    "reports/handoff/A16_交接报告.md",
+    "reports/handoff/A18_交接报告.md"
+  ],
+  "tests": {
+    "ok": 1600,
+    "fail": 8
+  },
+  "exact_cases_and_results_match": true,
+  "error_order_same": false,
+  "error_lines_equal_ignoring_order": true,
+  "failures_same": true,
+  "failures_match_A18": true,
+  "target_groups": {
+    "A09": 134,
+    "A15": 50,
+    "A16": 190,
+    "A11": 8
+  },
+  "artifacts": {
+    "A00": {
+      "entries": 39,
+      "not_listed": [],
+      "mismatches": [],
+      "prior_report_preserved_as_prefix": true
+    },
+    "A16": {
+      "entries": 60,
+      "not_listed": [],
+      "mismatches": [],
+      "prior_report_preserved_as_prefix": true
+    },
+    "A18": {
+      "entries": 25,
+      "not_listed": [],
+      "mismatches": [],
+      "prior_report_preserved_as_prefix": true
+    },
+    "A09": {
+      "entries": 28,
+      "not_listed": [],
+      "mismatches": [],
+      "prior_report_preserved_as_prefix": true
+    },
+    "A15": {
+      "entries": 36,
+      "not_listed": [],
+      "mismatches": [],
+      "prior_report_preserved_as_prefix": true
+    }
+  },
+  "samples": [
+    "2026-12-23T09:17:14+08:00",
+    "2026-12-23T09:19:42+08:00"
+  ],
+  "source_trees": {
+    "A09": {
+      "n": 9,
+      "tree": "c135a7bda4c984dcc91baca0abbe907176ac0404da3f978ab5ebc444db27cd15",
+      "samples_match": true,
+      "receipt_match": true
+    },
+    "A10": {
+      "n": 7,
+      "tree": "5768ad552f5f49a27cb56cdebdde0d65a743099cf3d6afeee6f9a5c517da3a29",
+      "samples_match": true,
+      "receipt_match": true
+    },
+    "A11": {
+      "n": 10,
+      "tree": "c26f3cfb36836be5f07803ce3aa2e74d9005436cea969acb26f48c15200d790e",
+      "samples_match": true,
+      "receipt_match": true
+    },
+    "A13": {
+      "n": 9,
+      "tree": "db8a9520d82958db5ecad2f96f911adbde6523c2703d6a9bac02335f49078656",
+      "samples_match": true,
+      "receipt_match": true
+    }
+  },
+  "A00_reproduced": {
+    "9": true,
+    "10": true,
+    "11": true,
+    "12": true,
+    "13": true
+  },
+  "anchor_same": true,
+  "history_same": true,
+  "comparison": {
+    "initial": {
+      "matched": true,
+      "A09": {
+        "units": 2,
+        "complete": 3,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R1"
+          ]
+        ],
+        "ids": [
+          "bil-bg-a15-72d584b471db8a008d1ffb15"
+        ],
+        "old": [],
+        "notices": 3
+      },
+      "A15": {
+        "units": 2,
+        "complete": 3,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R1"
+          ]
+        ],
+        "ids": [
+          "bil-bg-a15-72d584b471db8a008d1ffb15"
+        ],
+        "old": [],
+        "notices": 3
+      }
+    },
+    "middle": {
+      "matched": true,
+      "A09": {
+        "units": 3,
+        "complete": 3,
+        "groups": [],
+        "ids": [],
+        "old": [
+          [
+            "rep-L1",
+            "rep-R1"
+          ]
+        ],
+        "notices": 4
+      },
+      "A15": {
+        "units": 3,
+        "complete": 3,
+        "groups": [],
+        "ids": [],
+        "old": [
+          [
+            "rep-L1",
+            "rep-R1"
+          ]
+        ],
+        "notices": 4
+      }
+    },
+    "after": {
+      "matched": true,
+      "A09": {
+        "units": 2,
+        "complete": 3,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R2"
+          ]
+        ],
+        "ids": [
+          "bil-bg-a15-6f9e99a2c5161e175cac5cbd"
+        ],
+        "old": [
+          [
+            "rep-L1",
+            "rep-R1"
+          ]
+        ],
+        "notices": 5
+      },
+      "A15": {
+        "units": 2,
+        "complete": 3,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R2"
+          ]
+        ],
+        "ids": [
+          "bil-bg-a15-6f9e99a2c5161e175cac5cbd"
+        ],
+        "old": [
+          [
+            "rep-L1",
+            "rep-R1"
+          ]
+        ],
+        "notices": 5
+      }
+    }
+  },
+  "final_version_match": true,
+  "final_receipts_match": true
+}

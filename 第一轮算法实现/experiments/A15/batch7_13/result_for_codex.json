@@ -1,0 +1,221 @@
+{
+  "role": "A15",
+  "batch": "batch7_13",
+  "status": "completed_with_findings",
+  "verification_scope": "A15 pairing production-end snapshot/revision contract validated against real A09-B7-R5 using the common synthetic history_probe vector.",
+  "evidence_grade": "synthetic in-memory vectors + real A15-B6-R1/A09-B7-R5 code calls; not independent real-device, video, online-causal or formal acceptance",
+  "passed": 38,
+  "failed": 4,
+  "blocked": 1,
+  "uncovered": 5,
+  "counts": {
+    "total": 42,
+    "passed": 38,
+    "failed": 4,
+    "blocked": 1,
+    "uncovered": 5
+  },
+  "checks_passed": [
+    "B7-13-A15-INITIAL-RECEIPTS",
+    "B7-13-A09-INITIAL-COUNTS",
+    "B7-13-A09-INITIAL-MEMBERS",
+    "B7-13-A15-REVISION-MATCH",
+    "B7-13-A15-REVISION-VERSION",
+    "B7-13-LEGACY-BLOCKED-BY-REVISION",
+    "B7-13-LEGACY-EVIDENCE-STORED",
+    "B7-13-LEAF-SUPERSEDES-OLD-GROUP-TEMPORARILY",
+    "B7-13-A15-FULL-SNAPSHOT-EQUALS-NEW-DELTA",
+    "B7-13-REPLAN-ATOMIC-NEW-MATCH",
+    "B7-13-REPLAN-RETIRES-OLD-RECEIPTS",
+    "B7-13-REPLAN-NOTICE",
+    "B7-13-REPLAN-REPLAY-IDEMPOTENT",
+    "B7-13-REPLAN-ORDER-INSENSITIVE",
+    "B7-13-DUPLICATE-MESSAGE-NOOP",
+    "B7-13-SAME-CONTENT-NEW-MESSAGE-NOOP",
+    "B7-13-REPEATED-SNAPSHOT-READ-STABLE",
+    "B7-13-SAME-WATERMARK-NOOP",
+    "B7-13-WATERMARK-ADVANCE-NO-NEW-RECEIPT",
+    "B7-13-A09-STATE-UNCHANGED-BY-A15-NOOPS",
+    "B7-13-STALE-SNAPSHOT-REJECTED",
+    "B7-13-STALE-SNAPSHOT-REJECTED-BOTH-APIS",
+    "B7-13-OLD-APPEND-DOES-NOT-RESURRECT",
+    "B7-13-A15-OLD-REVISION-STALE",
+    "B7-13-NEW-RELATION-SURVIVES-STALE",
+    "B7-13-BEFORE-WATERMARK-NO-FINAL",
+    "B7-13-WATERMARK-2699-STILL-PENDING",
+    "B7-13-WATERMARK-2700-PARTIAL-MATURITY",
+    "B7-13-WATERMARK-2720-PAIR-MATURES",
+    "B7-13-WATERMARK-4700-COMPLETE-SNAPSHOT",
+    "B7-13-WATERMARK-5000-NOOP",
+    "B7-13-WATERMARK-VERSION-CHURN-OBSERVED",
+    "B7-13-WATERMARK-FINAL-REPLAN",
+    "B7-13-WATERMARK-REPLAN-COUNTS-STABLE",
+    "B7-13-WATERMARK-REPLAN-REVERSION",
+    "B7-13-WATERMARK-REPLAN-2700-UNPAIRED-NOT-GROUP",
+    "B7-13-LEGACY-THEN-LEAF-CONVERGES",
+    "B7-13-REPLAN-AFTER-AUTO-CHANGED-FALSE-STILL-RETIRES"
+  ],
+  "checks_failed": [
+    "B7-13-F01-DUPLICATE-NOTE-CLEAN",
+    "B7-13-F01-DUPLICATE-EVENT-NOTE-CLEAN",
+    "B7-13-F01-SAME-WATERMARK-NOTE-CLEAN",
+    "B7-13-F01-STALE-REVISION-NOTE-CLEAN"
+  ],
+  "blocked_items": [
+    {
+      "id": "A15-B6-GAP-02",
+      "status": "blocked",
+      "scope": "A00/A04/A09/A15 context enrichment not production-wired",
+      "evidence": "All A15 events here are synthetic enriched copies. A09 RepetitionEvent.to_dict() has no body_site/calibration_id/calibration_version/reference_id/clock_group_id; no production binding adapter is exercised."
+    }
+  ],
+  "uncovered_items": [
+    "real sensor/device/video/trajectory input",
+    "A00 runtime registration and live T1-T4 scheduling",
+    "A00/A04 binding+calibration+clock adapter for GAP-02",
+    "T4 replan inside an external durable DB/filesystem (all A09/A15 ledgers are in-memory)",
+    "independent acceptance by A18, D2, freeze, production takeover, A19; explicitly not run"
+  ],
+  "findings": [
+    {
+      "id": "A15-B7-13-F01",
+      "severity": "low",
+      "status": "open_in_this_verification_not_fixed",
+      "summary": "After a T4 revision that changed matched membership, A15_update.notes repeats 'requires_replay: prior matched receipt membership changed' on later no-op updates even when new_receipt_ids is empty and metadata state is unchanged.",
+      "root_cause_hypothesis": "_emitted_matches updates/accumulates old and new matches but never clears superseded membership; every later _update compares against old members and appends requires_replay.",
+      "observed_checks": [
+        "B7-13-F01-DUPLICATE-NOTE-CLEAN",
+        "B7-13-F01-DUPLICATE-EVENT-NOTE-CLEAN",
+        "B7-13-F01-SAME-WATERMARK-NOTE-CLEAN",
+        "B7-13-F01-STALE-REVISION-NOTE-CLEAN"
+      ],
+      "impact": "misleading replay signal on duplicated/stale/no-op messages; counts/snapshot/receipt IDs did not change. No source fix performed.",
+      "owner": "A15"
+    },
+    {
+      "id": "A15-B7-13-OBS-01",
+      "severity": "risk-or-choice",
+      "status": "observed_not_a_failed_count_assertion",
+      "summary": "pairing_version and receipt ids are global to the full mature snapshot. Maturity of unrelated R2 at 4700 ms changes L1-R1 receipt id/version and A09 replan retires/recreates the same-member group; counts stay 3 completed / 2 units / one active group.",
+      "implication": "Caller must use snapshot().finalized_receipts (full) and A09 replan; do not assume stable group id for a same-member pair across maturity stages. Replan as a snapshot transition, not by blindly appending versions."
+    },
+    {
+      "id": "A15-B7-13-OBS-02",
+      "severity": "risk-or-choice",
+      "status": "observed_not_a_failed_count_assertion",
+      "summary": "snapshot().pairing is the all-event draft; snapshot().finalized_pairing/receipts cover only mature events. Before watermark finalized_pairing is None; at 2700/2720 draft and finalized versions differ.",
+      "implication": "Never submit snapshot().pairing.receipts or snapshot().pairing.pairing_version as finalized. Gate on finalized_pairing is not None after watermark; after reset_stream wait for re-finalization before replan."
+    },
+    {
+      "id": "A15-B7-13-OBS-03",
+      "severity": "risk-or-choice",
+      "status": "observed_not_a_failed_count_assertion",
+      "summary": "Legacy old-leaf append stores the new evidence entries but does not group them (member_revision_mismatch); after leaf rev2 arrives A09 automatically re-evaluates stored receipts and converges with counts2/group1. A subsequent full replan returns changed=False/no new notices while newly marking old receipt ids superseded.",
+      "implication": "Use leaf sync followed by full snapshot replan; do not use changed=False as a byte-level state-equality claim and do not rely on default append ordering for atomic replacement."
+    }
+  ],
+  "evidence": [
+    "experiments/A15/batch7_13/pairing_trace.json",
+    "experiments/A15/batch7_13/probe_pairing_production.py",
+    "experiments/A15/batch7_13/command_records.json",
+    "experiments/A15/batch7_13/input_sha256_before.json",
+    "experiments/A15/batch7_13/input_sha256_after.json",
+    "experiments/A15/batch7_13/caller_sequence.md",
+    "experiments/A15/batch7_13/README.md",
+    "experiments/A15/batch7_13/logs/pytest_a15_required.stdout.txt",
+    "experiments/A15/batch7_13/logs/pytest_a09_pairing_revision.stdout.txt",
+    "experiments/A15/batch7_13/logs/probe.stdout.txt",
+    "experiments/A15/batch7_13/logs/verify_evidence.stdout.txt",
+    "experiments/A15/batch7_13/file_manifest.sha256"
+  ],
+  "commands": [
+    {
+      "id": "pytest_a15_required_three_files",
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "--junitxml",
+        "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A15/batch7_13/logs/pytest_a15_required.xml",
+        "tests/unit/A15/test_stateful_ledger.py",
+        "tests/unit/A15/test_a09_receipts.py",
+        "tests/unit/A15/test_pairing_required.py"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "exit_code": 0,
+      "stdout_path": "experiments/A15/batch7_13/logs/pytest_a15_required.stdout.txt",
+      "stderr_path": "experiments/A15/batch7_13/logs/pytest_a15_required.stderr.txt",
+      "log": "experiments/A15/batch7_13/logs/pytest_a15_required.stdout.txt"
+    },
+    {
+      "id": "pytest_a09_pairing_revision_targeted",
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "--junitxml",
+        "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A15/batch7_13/logs/pytest_a09_pairing_revision.xml",
+        "tests/unit/A09/test_pairing_revision.py"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "exit_code": 0,
+      "stdout_path": "experiments/A15/batch7_13/logs/pytest_a09_pairing_revision.stdout.txt",
+      "stderr_path": "experiments/A15/batch7_13/logs/pytest_a09_pairing_revision.stderr.txt",
+      "log": "experiments/A15/batch7_13/logs/pytest_a09_pairing_revision.stdout.txt"
+    },
+    {
+      "id": "a15_batch7_13_probe",
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "experiments/A15/batch7_13/probe_pairing_production.py"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "exit_code": 2,
+      "stdout_path": "experiments/A15/batch7_13/logs/probe.stdout.txt",
+      "stderr_path": "experiments/A15/batch7_13/logs/probe.stderr.txt",
+      "log": "experiments/A15/batch7_13/logs/probe.stdout.txt"
+    },
+    {
+      "id": "verify_artifact_structure",
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "experiments/A15/batch7_13/verify_evidence.py"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "exit_code": 0,
+      "stdout_path": "experiments/A15/batch7_13/logs/verify_evidence.stdout.txt",
+      "stderr_path": "experiments/A15/batch7_13/logs/verify_evidence.stderr.txt",
+      "log": "experiments/A15/batch7_13/logs/verify_evidence.stdout.txt"
+    }
+  ],
+  "command_records_path": "experiments/A15/batch7_13/command_records.json",
+  "next_owner": {
+    "A15-B7-13-F01": "A15 (low severity, notes diagnostic only; do not modify in this verification round)",
+    "A15-B6-GAP-02": "A00/A04/A09/A15 (context enrichment adapter blocked/unwired)",
+    "A09-B7-R5-REPLAN": "A09 (consumer contract confirmed; use full snapshot replan after leaf sync)",
+    "A16": "A16 downstream may consume A15 suggestions only after A09 count ownership"
+  },
+  "next_step": [
+    "A15: decide whether to fix F01 sticky requires_replay note in a later authorized implementation batch; current task only reports it.",
+    "A00/A04/A09/A15: provide versioned read-only enrichment adapter for GAP-02 before any production pairing.",
+    "A09/A15/A00: codify consumer sequence in caller_sequence.md: revised leaf first, then full current snapshot replan; never use draft pairing or partial delta as replacement.",
+    "A16: consume confirmed A15 difference claims only where finalized A15/A09 state exists."
+  ],
+  "status_detail": "Verification completed: full leaf_then_snapshot replan closes the A15-B6-GAP-01 behavior path against A09-B7-R5 (old group retired, new L1rev2+R2 group active, R1 unpaired, replay does not revive old pair). One low-severity A15 diagnostic finding F01 remains open; GAP-02 context remains blocked; no source was changed.",
+  "readonly_inputs_unchanged": true,
+  "probe_exit_code": 2,
+  "artifact_manifest": "experiments/A15/batch7_13/file_manifest.sha256",
+  "generated_at": "2026-12-23T09:24:50.993+08:00",
+  "artifact_integrity_all_passed": true,
+  "artifact_checks_failed": []
+}

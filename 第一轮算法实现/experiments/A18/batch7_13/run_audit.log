@@ -1,0 +1,10 @@
+{
+ "matrix_summary": {
+  "total": 8,
+  "reproduced": 8,
+  "new_this_round": 0,
+  "explained_metadata_or_historical": 7,
+  "blocked_closure": 1
+ },
+ "conclusion": "Eight existing failures match H-1..H-8 names; all are historical baseline/assertion drift, not new failures. H-2 is not closed: old probe's not_reproduced is an artifact of not delivering revised leaf. No original test is counted as passed; no historical expectation changed."
+}

@@ -1,0 +1,13 @@
+✔ batch7_08 all 36 seq pairs after fix must equal and keep original ordered outputs (0.778625ms)
+✔ batch7_08 groups: control.seq_aligned plus A17 emg/imu/wrap_emg/wrap_common (0.105959ms)
+✔ batch7_08 zero-jump keeps flushed and jump/negative delta keeps interrupted (never both-drop) (0.13925ms)
+✔ batch7_08 all 36 detailed pairs: full box sequence/segments/status/warmup equal; candidate boundaries equal (188.586ms)
+✔ batch7_08 calibrated origin keeps real arrival visibility and finalize repeat idempotence (5.701125ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 484.282458

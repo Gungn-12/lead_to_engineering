@@ -1,0 +1,38 @@
+[
+ {
+  "id": "OVERALL-B7-JS-FULL-CHAIN",
+  "owner": "A17",
+  "severity": "blocking-A17-01",
+  "text": "JS A09 RepetitionLedger/revision + A11 phases + A16 reference/review/update missing; 7A/7B/7C are round-level/shadow/testOnly, not one end-to-end chain."
+ },
+ {
+  "id": "OVERALL-B7-A17-03",
+  "owner": "A17",
+  "severity": "blocking-A17-03",
+  "text": "Short <800ms / low <20deg / 145deg visual candidate gate has no implementation/test evidence; W only read-only."
+ },
+ {
+  "id": "OVERALL-B7-PRODUCTION-TAKEOVER",
+  "owner": "A17",
+  "severity": "blocking-production",
+  "text": "production qualified_takeover_paths=[]; only testOnly harness can enter takeover; cannot be production qualification."
+ },
+ {
+  "id": "A18-B6-D01",
+  "owner": "A11",
+  "severity": "high",
+  "text": "stale A09-B5-R1 pin: full Python suite still 1 failed; not a 7C/7A function defect."
+ },
+ {
+  "id": "OVERALL-B7-REAL-DEVICE",
+  "owner": "all",
+  "severity": "medium",
+  "text": "no real device/browser/real audio/video/arrival timing/latency memory thermal; synthetic fixed vectors only."
+ },
+ {
+  "id": "CARRYOVER-7",
+  "owner": "A05/A06/A15/etc",
+  "severity": "medium",
+  "text": "A05 no deployable streaming model; A06 vqf absent; A15-B6-GAP-01/02; A16 real MDC; A00 runtime ModuleBinding; A19 not included."
+ }
+]

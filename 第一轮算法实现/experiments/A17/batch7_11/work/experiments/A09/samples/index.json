@@ -1,0 +1,199 @@
+{
+ "module_version": "A09-B7-R5",
+ "contract_version": "1.0.0",
+ "evidence_level": "synthetic_interface_sample",
+ "samples": [
+  {
+   "sample_id": "A09-B4-SAMPLE-01",
+   "file": "01_single_event.json",
+   "title": "单次事件：一个主路候选 → 一个 confirmed/countable 叶子",
+   "purpose": "给 A10/A11 的最小重复事件；含 A01 repetition wire record。",
+   "branch": "deployment",
+   "steps": 1
+  },
+  {
+   "sample_id": "A09-B4-SAMPLE-02",
+   "file": "02_merged_split_historical.json",
+   "title": "合并段拆分（历史离线规则）：[0,3000) 两个 FLEX 间隙 → 3 个子段",
+   "purpose": "复算复算长段拆分.py 的 a+500≤u<v≤b−500；仅离线回归，不是部署授权。",
+   "branch": "historical",
+   "steps": 1
+  },
+  {
+   "sample_id": "A09-B4-SAMPLE-03",
+   "file": "03_merged_split_deployment.json",
+   "title": "合并段拆分（部署保护）：底部释放 + 方向往返 → 2 个子段，旧父 superseded",
+   "purpose": "部署分支必须同时满足标定/极性、bottom_release(split_allowed) 与 roundtrip_trusted。",
+   "branch": "deployment",
+   "steps": 1
+  },
+  {
+   "sample_id": "A09-B4-SAMPLE-04",
+   "file": "04_duplicate_message.json",
+   "title": "重复消息：同一 candidate 原样重放两次 → 不累计次数",
+   "purpose": "消息级幂等：同 id、同 revision、同 payload 的重复只返回 duplicate，不新增事件/通知。",
+   "branch": "deployment",
+   "steps": 2
+  },
+  {
+   "sample_id": "A09-B4-SAMPLE-05",
+   "file": "05_parent_child_replacement.json",
+   "title": "父子替换：T3 证据到达后原子 revision，旧父 superseded、两个子段为有效叶",
+   "purpose": "先待定（T2 冻结提示），再证据到达确认拆分；历史 revision 保留。",
+   "branch": "deployment",
+   "steps": 2
+  },
+  {
+   "sample_id": "A09-B4-SAMPLE-06",
+   "file": "06_top_hold_route_a11.json",
+   "title": "部署决策 top_hold：不拆，一个事件 + A11 交接记录",
+   "purpose": "顶端保持（高位平台低回落）无 split 授权；A09 不按高位空白切段。",
+   "branch": "deployment",
+   "steps": 1
+  },
+  {
+   "sample_id": "A09-B4-SAMPLE-07",
+   "file": "07_flex_uncalibrated.json",
+   "title": "部署决策 FLEX 未标定：拒拆，保留原单段一个 completed_roundtrip",
+   "purpose": "标定/极性门关闭时不采纳 FLEX 间隙，也不把它当 pending；主段计一次并记拒拆原因。",
+   "branch": "deployment",
+   "steps": 1
+  },
+  {
+   "sample_id": "A09-B4-SAMPLE-08",
+   "file": "08_conflict_pending.json",
+   "title": "部署决策 证据冲突：bottom_release 与 top_hold 同时存在 → pending + 冻结单次提示/参考",
+   "purpose": "证据冲突不猜；T2 冻结该次提示与参考更新，T3/T4 再按新证据处理。",
+   "branch": "deployment",
+   "steps": 1
+  },
+  {
+   "sample_id": "A09-B4-SAMPLE-09",
+   "file": "09_bilateral_sync_one_event.json",
+   "title": "双侧同步：A15 回执配对两个成员 → 一个汇总事件，保留原分侧边界",
+   "purpose": "成员仍是 confirmed/countable 叶；bilateral_group 只算 1 个 event_unit。",
+   "branch": "deployment",
+   "steps": 2
+  },
+  {
+   "sample_id": "A09-B4-SAMPLE-10",
+   "file": "10_alternating_per_side.json",
+   "title": "交替训练：无配对回执，按侧分别计数",
+   "purpose": "没有 A15 回执时不自行配对；by_side 左 2 右 1。",
+   "branch": "deployment",
+   "steps": 1
+  },
+  {
+   "sample_id": "A09-B4-SAMPLE-11",
+   "file": "11_left_dropout_right_event.json",
+   "title": "左臂掉线：右臂独立合格事件仍保留计数；随后断流重置拒绝 pending",
+   "purpose": "掉线后不复用旧左臂状态，不为右臂补造配对；已确认叶子保留。",
+   "branch": "deployment",
+   "steps": 3
+  },
+  {
+   "sample_id": "A09-B4-SAMPLE-12",
+   "file": "12_vision_optional_candidate.json",
+   "title": "预留第五批：两相机视觉候选 + 臂环主候选融合为同一事件",
+   "purpose": "A13 真实候选将走 ingest_candidates(vision=...) / ingest_visual_candidates。",
+   "branch": "deployment",
+   "steps": 1
+  },
+  {
+   "sample_id": "A09-B4-SAMPLE-13",
+   "file": "13_vision_occluded.json",
+   "title": "预留第五批：视觉遮挡证据（unavailable, visual_occluded）不产生候选/计数",
+   "purpose": "遮挡是显式缺失证据，不是零检测；A13 不编候选，A09 也不计次。",
+   "branch": "deployment",
+   "steps": 1
+  },
+  {
+   "sample_id": "A09-B4-SAMPLE-14",
+   "file": "14_pairing_receipt_replay.json",
+   "title": "预留第六批：A15 配对回执重放两次 → 仍只一个汇总事件",
+   "purpose": "重复回执幂等；成员边界与 by_side 保持。",
+   "branch": "deployment",
+   "steps": 3
+  },
+  {
+   "sample_id": "A09-B4-SAMPLE-15",
+   "file": "15_single_side_empty_pair.json",
+   "title": "预留第六批：单侧缺失的空配回执 → 不建组，保留独立合格右臂事件",
+   "purpose": "空配不是失败计零；右臂独立事件仍为 1 个 completed event_unit。",
+   "branch": "deployment",
+   "steps": 2
+  },
+  {
+   "sample_id": "A09-B4-SAMPLE-16",
+   "file": "16_one_long_two_short_review.json",
+   "title": "多源一长对两短：需复核，不把视角数累加 → 一个 pending 审核叶",
+   "purpose": "同一侧一个长候选桥接两个互不重叠的短候选 = ambiguous；不是 1 次也不是 2 次。",
+   "branch": "deployment",
+   "steps": 1
+  },
+  {
+   "sample_id": "A09-B4-SAMPLE-17",
+   "file": "17_count_classes.json",
+   "title": "统一计次四分类：completed_roundtrip / attempt / non_target / pending",
+   "purpose": "四类互斥；只有 completed_roundtrip 进入 event_units。",
+   "branch": "deployment",
+   "steps": 2
+  },
+  {
+   "sample_id": "A09-B4-SAMPLE-18",
+   "file": "18_pending_timeout_and_set_end.json",
+   "title": "待定→拒判：水位超时或组末无更多证据时 pending 转 retracted，不计次",
+   "purpose": "resolve_pending(watermark) 使用会话 ms 水位；resolve_pending(None) 是组末拒判。",
+   "branch": "deployment",
+   "steps": 2
+  },
+  {
+   "sample_id": "A09-B5-SAMPLE-19",
+   "file": "19_a13_vision_multisource_dedupe.json",
+   "title": "第五批回接：真实 A13 两相机候选 + 臂环主候选同一次 → 1 个事件",
+   "purpose": "调用 A13 的 extract_trajectory/visual_candidates 实际输出（A01 candidate/evidence）经 ingest_visual_candidates 进 A09；source_ids 区分两相机。",
+   "branch": "deployment",
+   "steps": 2
+  },
+  {
+   "sample_id": "A09-B5-SAMPLE-20",
+   "file": "20_a13_occlusion_main_independent.json",
+   "title": "第五批回接：A13 全遮挡只给 unavailable/visual_occluded，主路独立计数不受影响",
+   "purpose": "遮挡不是零检测：A13 不编候选；没有候选进来时，已存在的主路叶仍是唯一有效叶。",
+   "branch": "deployment",
+   "steps": 2
+  },
+  {
+   "sample_id": "A09-B5-SAMPLE-21",
+   "file": "21_a13_no_vision_and_vision_only.json",
+   "title": "第五批回接：无视觉时主路独立计数；有视觉无主路时视觉独立成为一个 A09 事件",
+   "purpose": "第一步只有 main（完全无 vision 输入）→ 1；第二步加入 A13 第二个可见循环的视觉候选 → 2。",
+   "branch": "deployment",
+   "steps": 2
+  },
+  {
+   "sample_id": "A09-B6-SAMPLE-22",
+   "file": "22_a15_sync_pairs.json",
+   "title": "第六批回接：A15 真实同步配对回执 → 2 个汇总事件，成员边界/计数分离；重放不重计",
+   "purpose": "真实 pair_bilateral(left,right,'synchronous') 的 A01 bilateral_relation_receipt；A09 唯一写组与计数。",
+   "branch": "deployment",
+   "steps": 3
+  },
+  {
+   "sample_id": "A09-B6-SAMPLE-23",
+   "file": "23_a15_alternating_side_counts.json",
+   "title": "第六批回接：A15 交替配对回执 → 不折成一个汇总；按侧 2+2 / event_units=4",
+   "purpose": "alternating 关系只记录，不进入 bilateral_group，不改变 event_units/by_side。",
+   "branch": "deployment",
+   "steps": 2
+  },
+  {
+   "sample_id": "A09-B6-SAMPLE-24",
+   "file": "24_a15_unpaired_empty_side.json",
+   "title": "第六批回接：A15 单侧空配回执 → 无 group、无补造，unpaired 留痕且独立叶仍 1",
+   "purpose": "真实 pair_bilateral(left, []) 的 unpaired 回执（payload.member_ids 单成员，reason=counterpart_side_empty）。",
+   "branch": "deployment",
+   "steps": 2
+  }
+ ]
+}

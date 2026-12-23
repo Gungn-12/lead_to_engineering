@@ -1,0 +1,511 @@
+{
+ "schema_version": "a18.acceptance.batch7_7c.evidence_index.v1",
+ "by_id": {
+  "7C-01": {
+   "evidence": [
+    {
+     "path": "experiments/A17/7c/parity_7c_result.json",
+     "sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0"
+    },
+    {
+     "path": "experiments/A17/7c/mode_controller_7c_result.json",
+     "sha256": "77356b62c91beb7f9a22baaae24112eac9fd31b7e7c20ee6ad89118e6b07c742"
+    },
+    {
+     "path": "experiments/A17/7c/python_reference_7c.v1.json",
+     "sha256": "c9e958dd45a11e8ccdc0a00f70a856df6bf0d10669613e8cb94ae487d047a479"
+    },
+    {
+     "path": "docs/modules/A17.md",
+     "sha256": "3d638b08ea62365468e1666fca2d34d6f760c76834cd16e268b9d56d0349bc38"
+    },
+    {
+     "path": "reports/handoff/A17_交接报告.md",
+     "sha256": "dbb46a9d82af17ad157e03b279ad4553e3433bc53d43c9a8ba1e58f83d821c54"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/independent_7c_probe.json",
+     "sha256": "3e38cf226685655b31c98e7b7f732f8bcf6fe24b0991d5935ccfa8d0271f92bc"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/node_7c_prompt_result_from_A18_mirror.json",
+     "sha256": "59fb812379c3b6a11ffe3957b5aafc976df8fdc3f42dbbfd4d758c9f254ee95f"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/parity_7c_result_from_A18_mirror.json",
+     "sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/mode_controller_7c_result_from_A18_mirror.json",
+     "sha256": "77356b62c91beb7f9a22baaae24112eac9fd31b7e7c20ee6ad89118e6b07c742"
+    },
+    {
+     "path": "experiments/A17/7c/node_7c_prompt_result.json",
+     "sha256": "59fb812379c3b6a11ffe3957b5aafc976df8fdc3f42dbbfd4d758c9f254ee95f"
+    },
+    {
+     "path": "experiments/A17/7c/w_unchanged_7c.json",
+     "sha256": "dee641fea796f2d23017b7eeb5720af67ed6e43b5579aaf56ebeeaa3523b582a"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/a16_threshold_source_sha.json",
+     "sha256": "bc1476397952345483d4a9af165420cd7f1826aa2306d4852c0b66bd5e4ccab1"
+    }
+   ],
+   "subchecks": [
+    "7C-01_independent_probe"
+   ]
+  },
+  "7C-02": {
+   "evidence": [
+    {
+     "path": "experiments/A17/7c/parity_7c_result.json",
+     "sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0"
+    },
+    {
+     "path": "experiments/A17/7c/mode_controller_7c_result.json",
+     "sha256": "77356b62c91beb7f9a22baaae24112eac9fd31b7e7c20ee6ad89118e6b07c742"
+    },
+    {
+     "path": "experiments/A17/7c/python_reference_7c.v1.json",
+     "sha256": "c9e958dd45a11e8ccdc0a00f70a856df6bf0d10669613e8cb94ae487d047a479"
+    },
+    {
+     "path": "docs/modules/A17.md",
+     "sha256": "3d638b08ea62365468e1666fca2d34d6f760c76834cd16e268b9d56d0349bc38"
+    },
+    {
+     "path": "reports/handoff/A17_交接报告.md",
+     "sha256": "dbb46a9d82af17ad157e03b279ad4553e3433bc53d43c9a8ba1e58f83d821c54"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/independent_7c_probe.json",
+     "sha256": "3e38cf226685655b31c98e7b7f732f8bcf6fe24b0991d5935ccfa8d0271f92bc"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/node_7c_prompt_result_from_A18_mirror.json",
+     "sha256": "59fb812379c3b6a11ffe3957b5aafc976df8fdc3f42dbbfd4d758c9f254ee95f"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/parity_7c_result_from_A18_mirror.json",
+     "sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/mode_controller_7c_result_from_A18_mirror.json",
+     "sha256": "77356b62c91beb7f9a22baaae24112eac9fd31b7e7c20ee6ad89118e6b07c742"
+    },
+    {
+     "path": "experiments/A17/7c/node_7c_prompt_result.json",
+     "sha256": "59fb812379c3b6a11ffe3957b5aafc976df8fdc3f42dbbfd4d758c9f254ee95f"
+    },
+    {
+     "path": "experiments/A17/7c/w_unchanged_7c.json",
+     "sha256": "dee641fea796f2d23017b7eeb5720af67ed6e43b5579aaf56ebeeaa3523b582a"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/a16_threshold_source_sha.json",
+     "sha256": "bc1476397952345483d4a9af165420cd7f1826aa2306d4852c0b66bd5e4ccab1"
+    }
+   ],
+   "subchecks": [
+    "7C-02_independent_probe"
+   ]
+  },
+  "7C-03": {
+   "evidence": [
+    {
+     "path": "experiments/A17/7c/parity_7c_result.json",
+     "sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0"
+    },
+    {
+     "path": "experiments/A17/7c/mode_controller_7c_result.json",
+     "sha256": "77356b62c91beb7f9a22baaae24112eac9fd31b7e7c20ee6ad89118e6b07c742"
+    },
+    {
+     "path": "experiments/A17/7c/python_reference_7c.v1.json",
+     "sha256": "c9e958dd45a11e8ccdc0a00f70a856df6bf0d10669613e8cb94ae487d047a479"
+    },
+    {
+     "path": "docs/modules/A17.md",
+     "sha256": "3d638b08ea62365468e1666fca2d34d6f760c76834cd16e268b9d56d0349bc38"
+    },
+    {
+     "path": "reports/handoff/A17_交接报告.md",
+     "sha256": "dbb46a9d82af17ad157e03b279ad4553e3433bc53d43c9a8ba1e58f83d821c54"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/independent_7c_probe.json",
+     "sha256": "3e38cf226685655b31c98e7b7f732f8bcf6fe24b0991d5935ccfa8d0271f92bc"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/node_7c_prompt_result_from_A18_mirror.json",
+     "sha256": "59fb812379c3b6a11ffe3957b5aafc976df8fdc3f42dbbfd4d758c9f254ee95f"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/parity_7c_result_from_A18_mirror.json",
+     "sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/mode_controller_7c_result_from_A18_mirror.json",
+     "sha256": "77356b62c91beb7f9a22baaae24112eac9fd31b7e7c20ee6ad89118e6b07c742"
+    },
+    {
+     "path": "experiments/A17/7c/node_7c_prompt_result.json",
+     "sha256": "59fb812379c3b6a11ffe3957b5aafc976df8fdc3f42dbbfd4d758c9f254ee95f"
+    },
+    {
+     "path": "experiments/A17/7c/w_unchanged_7c.json",
+     "sha256": "dee641fea796f2d23017b7eeb5720af67ed6e43b5579aaf56ebeeaa3523b582a"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/a16_threshold_source_sha.json",
+     "sha256": "bc1476397952345483d4a9af165420cd7f1826aa2306d4852c0b66bd5e4ccab1"
+    }
+   ],
+   "subchecks": [
+    "7C-03_independent_probe"
+   ]
+  },
+  "7C-04": {
+   "evidence": [
+    {
+     "path": "experiments/A17/7c/parity_7c_result.json",
+     "sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0"
+    },
+    {
+     "path": "experiments/A17/7c/mode_controller_7c_result.json",
+     "sha256": "77356b62c91beb7f9a22baaae24112eac9fd31b7e7c20ee6ad89118e6b07c742"
+    },
+    {
+     "path": "experiments/A17/7c/python_reference_7c.v1.json",
+     "sha256": "c9e958dd45a11e8ccdc0a00f70a856df6bf0d10669613e8cb94ae487d047a479"
+    },
+    {
+     "path": "docs/modules/A17.md",
+     "sha256": "3d638b08ea62365468e1666fca2d34d6f760c76834cd16e268b9d56d0349bc38"
+    },
+    {
+     "path": "reports/handoff/A17_交接报告.md",
+     "sha256": "dbb46a9d82af17ad157e03b279ad4553e3433bc53d43c9a8ba1e58f83d821c54"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/independent_7c_probe.json",
+     "sha256": "3e38cf226685655b31c98e7b7f732f8bcf6fe24b0991d5935ccfa8d0271f92bc"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/node_7c_prompt_result_from_A18_mirror.json",
+     "sha256": "59fb812379c3b6a11ffe3957b5aafc976df8fdc3f42dbbfd4d758c9f254ee95f"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/parity_7c_result_from_A18_mirror.json",
+     "sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/mode_controller_7c_result_from_A18_mirror.json",
+     "sha256": "77356b62c91beb7f9a22baaae24112eac9fd31b7e7c20ee6ad89118e6b07c742"
+    },
+    {
+     "path": "experiments/A17/7c/node_7c_prompt_result.json",
+     "sha256": "59fb812379c3b6a11ffe3957b5aafc976df8fdc3f42dbbfd4d758c9f254ee95f"
+    },
+    {
+     "path": "experiments/A17/7c/w_unchanged_7c.json",
+     "sha256": "dee641fea796f2d23017b7eeb5720af67ed6e43b5579aaf56ebeeaa3523b582a"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/a16_threshold_source_sha.json",
+     "sha256": "bc1476397952345483d4a9af165420cd7f1826aa2306d4852c0b66bd5e4ccab1"
+    }
+   ],
+   "subchecks": [
+    "7C-04_independent_probe"
+   ]
+  },
+  "7C-05": {
+   "evidence": [
+    {
+     "path": "experiments/A17/7c/parity_7c_result.json",
+     "sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0"
+    },
+    {
+     "path": "experiments/A17/7c/mode_controller_7c_result.json",
+     "sha256": "77356b62c91beb7f9a22baaae24112eac9fd31b7e7c20ee6ad89118e6b07c742"
+    },
+    {
+     "path": "experiments/A17/7c/python_reference_7c.v1.json",
+     "sha256": "c9e958dd45a11e8ccdc0a00f70a856df6bf0d10669613e8cb94ae487d047a479"
+    },
+    {
+     "path": "docs/modules/A17.md",
+     "sha256": "3d638b08ea62365468e1666fca2d34d6f760c76834cd16e268b9d56d0349bc38"
+    },
+    {
+     "path": "reports/handoff/A17_交接报告.md",
+     "sha256": "dbb46a9d82af17ad157e03b279ad4553e3433bc53d43c9a8ba1e58f83d821c54"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/independent_7c_probe.json",
+     "sha256": "3e38cf226685655b31c98e7b7f732f8bcf6fe24b0991d5935ccfa8d0271f92bc"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/node_7c_prompt_result_from_A18_mirror.json",
+     "sha256": "59fb812379c3b6a11ffe3957b5aafc976df8fdc3f42dbbfd4d758c9f254ee95f"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/parity_7c_result_from_A18_mirror.json",
+     "sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/mode_controller_7c_result_from_A18_mirror.json",
+     "sha256": "77356b62c91beb7f9a22baaae24112eac9fd31b7e7c20ee6ad89118e6b07c742"
+    },
+    {
+     "path": "experiments/A17/7c/node_7c_prompt_result.json",
+     "sha256": "59fb812379c3b6a11ffe3957b5aafc976df8fdc3f42dbbfd4d758c9f254ee95f"
+    },
+    {
+     "path": "experiments/A17/7c/w_unchanged_7c.json",
+     "sha256": "dee641fea796f2d23017b7eeb5720af67ed6e43b5579aaf56ebeeaa3523b582a"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/a16_threshold_source_sha.json",
+     "sha256": "bc1476397952345483d4a9af165420cd7f1826aa2306d4852c0b66bd5e4ccab1"
+    }
+   ],
+   "subchecks": [
+    "7C-05_independent_probe"
+   ]
+  },
+  "7C-06": {
+   "evidence": [
+    {
+     "path": "experiments/A17/7c/parity_7c_result.json",
+     "sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0"
+    },
+    {
+     "path": "experiments/A17/7c/mode_controller_7c_result.json",
+     "sha256": "77356b62c91beb7f9a22baaae24112eac9fd31b7e7c20ee6ad89118e6b07c742"
+    },
+    {
+     "path": "experiments/A17/7c/python_reference_7c.v1.json",
+     "sha256": "c9e958dd45a11e8ccdc0a00f70a856df6bf0d10669613e8cb94ae487d047a479"
+    },
+    {
+     "path": "docs/modules/A17.md",
+     "sha256": "3d638b08ea62365468e1666fca2d34d6f760c76834cd16e268b9d56d0349bc38"
+    },
+    {
+     "path": "reports/handoff/A17_交接报告.md",
+     "sha256": "dbb46a9d82af17ad157e03b279ad4553e3433bc53d43c9a8ba1e58f83d821c54"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/independent_7c_probe.json",
+     "sha256": "3e38cf226685655b31c98e7b7f732f8bcf6fe24b0991d5935ccfa8d0271f92bc"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/node_7c_prompt_result_from_A18_mirror.json",
+     "sha256": "59fb812379c3b6a11ffe3957b5aafc976df8fdc3f42dbbfd4d758c9f254ee95f"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/parity_7c_result_from_A18_mirror.json",
+     "sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/mode_controller_7c_result_from_A18_mirror.json",
+     "sha256": "77356b62c91beb7f9a22baaae24112eac9fd31b7e7c20ee6ad89118e6b07c742"
+    },
+    {
+     "path": "experiments/A17/7c/node_7c_prompt_result.json",
+     "sha256": "59fb812379c3b6a11ffe3957b5aafc976df8fdc3f42dbbfd4d758c9f254ee95f"
+    },
+    {
+     "path": "experiments/A17/7c/w_unchanged_7c.json",
+     "sha256": "dee641fea796f2d23017b7eeb5720af67ed6e43b5579aaf56ebeeaa3523b582a"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/a16_threshold_source_sha.json",
+     "sha256": "bc1476397952345483d4a9af165420cd7f1826aa2306d4852c0b66bd5e4ccab1"
+    }
+   ],
+   "subchecks": [
+    "7C-06_independent_probe"
+   ]
+  },
+  "7C-07": {
+   "evidence": [
+    {
+     "path": "experiments/A17/7c/parity_7c_result.json",
+     "sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0"
+    },
+    {
+     "path": "experiments/A17/7c/mode_controller_7c_result.json",
+     "sha256": "77356b62c91beb7f9a22baaae24112eac9fd31b7e7c20ee6ad89118e6b07c742"
+    },
+    {
+     "path": "experiments/A17/7c/python_reference_7c.v1.json",
+     "sha256": "c9e958dd45a11e8ccdc0a00f70a856df6bf0d10669613e8cb94ae487d047a479"
+    },
+    {
+     "path": "docs/modules/A17.md",
+     "sha256": "3d638b08ea62365468e1666fca2d34d6f760c76834cd16e268b9d56d0349bc38"
+    },
+    {
+     "path": "reports/handoff/A17_交接报告.md",
+     "sha256": "dbb46a9d82af17ad157e03b279ad4553e3433bc53d43c9a8ba1e58f83d821c54"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/independent_7c_probe.json",
+     "sha256": "3e38cf226685655b31c98e7b7f732f8bcf6fe24b0991d5935ccfa8d0271f92bc"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/node_7c_prompt_result_from_A18_mirror.json",
+     "sha256": "59fb812379c3b6a11ffe3957b5aafc976df8fdc3f42dbbfd4d758c9f254ee95f"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/parity_7c_result_from_A18_mirror.json",
+     "sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/mode_controller_7c_result_from_A18_mirror.json",
+     "sha256": "77356b62c91beb7f9a22baaae24112eac9fd31b7e7c20ee6ad89118e6b07c742"
+    },
+    {
+     "path": "experiments/A17/7c/node_7c_prompt_result.json",
+     "sha256": "59fb812379c3b6a11ffe3957b5aafc976df8fdc3f42dbbfd4d758c9f254ee95f"
+    },
+    {
+     "path": "experiments/A17/7c/w_unchanged_7c.json",
+     "sha256": "dee641fea796f2d23017b7eeb5720af67ed6e43b5579aaf56ebeeaa3523b582a"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/a16_threshold_source_sha.json",
+     "sha256": "bc1476397952345483d4a9af165420cd7f1826aa2306d4852c0b66bd5e4ccab1"
+    }
+   ],
+   "subchecks": [
+    "7C-07_independent_probe"
+   ]
+  },
+  "7C-08": {
+   "evidence": [
+    {
+     "path": "experiments/A17/7c/parity_7c_result.json",
+     "sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0"
+    },
+    {
+     "path": "experiments/A17/7c/mode_controller_7c_result.json",
+     "sha256": "77356b62c91beb7f9a22baaae24112eac9fd31b7e7c20ee6ad89118e6b07c742"
+    },
+    {
+     "path": "experiments/A17/7c/python_reference_7c.v1.json",
+     "sha256": "c9e958dd45a11e8ccdc0a00f70a856df6bf0d10669613e8cb94ae487d047a479"
+    },
+    {
+     "path": "docs/modules/A17.md",
+     "sha256": "3d638b08ea62365468e1666fca2d34d6f760c76834cd16e268b9d56d0349bc38"
+    },
+    {
+     "path": "reports/handoff/A17_交接报告.md",
+     "sha256": "dbb46a9d82af17ad157e03b279ad4553e3433bc53d43c9a8ba1e58f83d821c54"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/independent_7c_probe.json",
+     "sha256": "3e38cf226685655b31c98e7b7f732f8bcf6fe24b0991d5935ccfa8d0271f92bc"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/node_7c_prompt_result_from_A18_mirror.json",
+     "sha256": "59fb812379c3b6a11ffe3957b5aafc976df8fdc3f42dbbfd4d758c9f254ee95f"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/parity_7c_result_from_A18_mirror.json",
+     "sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/mode_controller_7c_result_from_A18_mirror.json",
+     "sha256": "77356b62c91beb7f9a22baaae24112eac9fd31b7e7c20ee6ad89118e6b07c742"
+    },
+    {
+     "path": "experiments/A17/7c/node_7c_prompt_result.json",
+     "sha256": "59fb812379c3b6a11ffe3957b5aafc976df8fdc3f42dbbfd4d758c9f254ee95f"
+    },
+    {
+     "path": "experiments/A17/7c/w_unchanged_7c.json",
+     "sha256": "dee641fea796f2d23017b7eeb5720af67ed6e43b5579aaf56ebeeaa3523b582a"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/a16_threshold_source_sha.json",
+     "sha256": "bc1476397952345483d4a9af165420cd7f1826aa2306d4852c0b66bd5e4ccab1"
+    }
+   ],
+   "subchecks": [
+    "7C-08_independent_probe"
+   ]
+  },
+  "7C-09": {
+   "evidence": [
+    {
+     "path": "experiments/A17/7c/mode_controller_7c_result.json",
+     "sha256": "77356b62c91beb7f9a22baaae24112eac9fd31b7e7c20ee6ad89118e6b07c742"
+    },
+    {
+     "path": "configs/A17/7c.config.json",
+     "sha256": "57f05cf353ab16ffcdaee4f445a1605751b5a572c4c85aaf1252d74f20abb7cc"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/independent_7c_probe.json",
+     "sha256": "3e38cf226685655b31c98e7b7f732f8bcf6fe24b0991d5935ccfa8d0271f92bc"
+    },
+    {
+     "path": "docs/modules/A17.md",
+     "sha256": "3d638b08ea62365468e1666fca2d34d6f760c76834cd16e268b9d56d0349bc38"
+    }
+   ],
+   "subchecks": [
+    "7C-09_production_takeover_blocked"
+   ]
+  },
+  "7C-10": {
+   "evidence": [
+    {
+     "path": "experiments/A18/batch7_7c/node_exports_audit_7c.json",
+     "sha256": "a52f93e04d66db3a5308d3fefeeb4074dd69b016801c3624127f908cfa776040"
+    },
+    {
+     "path": "docs/modules/A17.md",
+     "sha256": "3d638b08ea62365468e1666fca2d34d6f760c76834cd16e268b9d56d0349bc38"
+    },
+    {
+     "path": "reports/handoff/A17_交接报告.md",
+     "sha256": "dbb46a9d82af17ad157e03b279ad4553e3433bc53d43c9a8ba1e58f83d821c54"
+    }
+   ],
+   "subchecks": [
+    "7C-10_missing_js_end_to_end_ports"
+   ]
+  },
+  "7C-11": {
+   "evidence": [
+    {
+     "path": "configs/A17/7c.config.json",
+     "sha256": "57f05cf353ab16ffcdaee4f445a1605751b5a572c4c85aaf1252d74f20abb7cc"
+    },
+    {
+     "path": "docs/modules/A17.md",
+     "sha256": "3d638b08ea62365468e1666fca2d34d6f760c76834cd16e268b9d56d0349bc38"
+    }
+   ],
+   "subchecks": [
+    "7C-11_real_device_not_run"
+   ]
+  }
+ },
+ "key_paths": {
+  "summary": "reports/acceptance/A18_batch7_7c_round1/summary.md",
+  "config": "configs/A17/7c.config.json",
+  "a16_config": "configs/A16/coaching.v1.json",
+  "python_reference": "experiments/A17/7c/python_reference_7c.v1.json",
+  "independent_probe": "experiments/A18/batch7_7c/independent_7c_probe.json",
+  "parity_mirror": "experiments/A18/batch7_7c/parity_7c_result_from_A18_mirror.json",
+  "mode_mirror": "experiments/A18/batch7_7c/mode_controller_7c_result_from_A18_mirror.json"
+ }
+}

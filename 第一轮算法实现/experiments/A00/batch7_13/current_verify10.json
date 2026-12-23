@@ -1,0 +1,31 @@
+{
+  "checks": {
+    "A00.six": true,
+    "A00.reject_missing": true,
+    "control.split4500": true,
+    "control.same_start": true,
+    "control.split4200": true,
+    "A11.parent_replay": true,
+    "control.switch": true,
+    "A11.session_replay": true,
+    "control.gap": true,
+    "A17.wrap_finalize": true,
+    "A17.wrap_full_window": true,
+    "A17.wrap_continuation": true,
+    "control.no_jump": true,
+    "control.signal_ordered": true,
+    "A17.visible_ordered": true,
+    "control.signal_swapped": true,
+    "A17.visible_swapped": true
+  },
+  "failed": [],
+  "advisories": {
+    "A00.channel_named": true
+  },
+  "early_interrupted": {
+    "ordered": 0,
+    "swapped": 0
+  },
+  "gap_passed": 12,
+  "gap_total": 12
+}

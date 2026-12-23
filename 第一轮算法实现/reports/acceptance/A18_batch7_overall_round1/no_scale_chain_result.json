@@ -1,0 +1,61 @@
+{
+ "no_scale": {
+  "smartmuscle_submodules": [
+   "acquisition",
+   "alignment",
+   "calibration",
+   "classification",
+   "coaching",
+   "coordination",
+   "core",
+   "detection",
+   "emg_features",
+   "emg_quality",
+   "orientation",
+   "performance",
+   "phase",
+   "pipeline",
+   "repetitions",
+   "vision"
+  ],
+  "smartmuscle_submodule_count": 16,
+  "scale_or_a19_named_files_in_smartmuscle": [],
+  "smartmuscle_scale_module_spec": false,
+  "smartmuscle_support_module_spec": false,
+  "a19_included": false,
+  "scale_input_present": false,
+  "a00_full_no_scale_chain_complete": false,
+  "a00_no_scale_file_sha256": "804236e7d3925ccc119bd754417c1f705334f77d354b137c281dad2e400274ed"
+ },
+ "algorithm_inventory": {
+  "algorithm_count": 18,
+  "algorithm_ids": [
+   "01",
+   "02",
+   "03",
+   "04",
+   "05",
+   "06",
+   "07",
+   "08",
+   "09",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16",
+   "17",
+   "18"
+  ],
+  "entry_symbol_count": 51,
+  "callable_entry_count": 51,
+  "entry_failures": [],
+  "all_entry_points_resolve": true,
+  "test_dir_count": 19,
+  "missing_test_dirs": [],
+  "all_test_dirs_exist": true
+ },
+ "full_no_scale_chain_complete": false
+}

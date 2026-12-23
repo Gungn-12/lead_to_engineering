@@ -2,7 +2,7 @@
  "sample_id": "A09-B4-SAMPLE-13",
  "title": "预留第五批：视觉遮挡证据（unavailable, visual_occluded）不产生候选/计数",
  "purpose": "遮挡是显式缺失证据，不是零检测；A13 不编候选，A09 也不计次。",
- "module_version": "A09-B6-R1",
+ "module_version": "A09-B7-R5",
  "contract_version": "1.0.0",
  "evidence_level": "synthetic_interface_sample",
  "branch": "deployment",

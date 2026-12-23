@@ -1,0 +1,89 @@
+{
+ "cases": 14,
+ "statuses": {
+  "priority_select_rom": "issued",
+  "duplicate_dedupe_key": "duplicate",
+  "suppressed_cooldown_only_rom": "suppressed_cooldown",
+  "cooldown_fallback_to_lowering_fast": "issued",
+  "after_cooldown_issued_rom": "issued",
+  "frozen_suspected_merge": "frozen_suspected_merge",
+  "pending_confirmation": "pending_confirmation",
+  "invalid_rep": "not_eligible",
+  "tempo_only_lowering_fast": "issued",
+  "no_evidence_missing_amplitude": "no_actionable_candidate",
+  "message_id_first": "issued",
+  "duplicate_message_id": "duplicate",
+  "quality_below_threshold": "no_actionable_candidate",
+  "evidence_forward_copy_dedupe": "issued"
+ },
+ "flow": [
+  {
+   "id": "flow_1_issue",
+   "status": "issued",
+   "reason": null,
+   "selected": "rom_short",
+   "duplicate": false,
+   "feedback_id": "a16fb-8fc2b348bad8a07f7823",
+   "decision_log_len": 1,
+   "feedback_log_len": 1
+  },
+  {
+   "id": "flow_2_duplicate",
+   "status": "duplicate",
+   "reason": "duplicate_dedupe_key",
+   "selected": "rom_short",
+   "duplicate": true,
+   "feedback_id": "a16fb-8fc2b348bad8a07f7823",
+   "decision_log_len": 1,
+   "feedback_log_len": 1
+  },
+  {
+   "id": "flow_3_suppressed",
+   "status": "suppressed_cooldown",
+   "reason": "cooldown_active",
+   "selected": null,
+   "duplicate": false,
+   "feedback_id": null,
+   "decision_log_len": 2,
+   "feedback_log_len": 1
+  },
+  {
+   "id": "flow_4_fallback",
+   "status": "issued",
+   "reason": null,
+   "selected": "lowering_fast",
+   "duplicate": false,
+   "feedback_id": "a16fb-17d73abde58c32a4bfd9",
+   "decision_log_len": 3,
+   "feedback_log_len": 2
+  },
+  {
+   "id": "flow_5_after",
+   "status": "issued",
+   "reason": null,
+   "selected": "rom_short",
+   "duplicate": false,
+   "feedback_id": "a16fb-93c80485ffd8d5dbe7fc",
+   "decision_log_len": 4,
+   "feedback_log_len": 3
+  }
+ ],
+ "before_switch": {
+  "decision_log_len": 4,
+  "feedback_log_len": 3,
+  "feedback_ids": [
+   "a16fb-8fc2b348bad8a07f7823",
+   "a16fb-17d73abde58c32a4bfd9",
+   "a16fb-93c80485ffd8d5dbe7fc"
+  ]
+ },
+ "after_switch": {
+  "decision_log_len": 4,
+  "feedback_log_len": 3,
+  "feedback_ids": [
+   "a16fb-8fc2b348bad8a07f7823",
+   "a16fb-17d73abde58c32a4bfd9",
+   "a16fb-93c80485ffd8d5dbe7fc"
+  ]
+ }
+}

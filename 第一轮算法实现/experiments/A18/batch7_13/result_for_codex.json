@@ -1,0 +1,213 @@
+{
+ "schema_version": "a18.batch7_13.result_for_codex.v1",
+ "role": "A18",
+ "batch": "batch7_13",
+ "status": "historical_baseline_audit_complete_not_formal_acceptance_no_signoff",
+ "generated_at_utc": "2026-12-23T01:15:24+00:00",
+ "task": "reports/parallel13/a18.md",
+ "passed": {
+  "count": 7,
+  "definition": "H项完成独立复现/根因核对（不是原测试通过，不是验收放行）",
+  "ids": [
+   "H-1",
+   "H-3",
+   "H-4",
+   "H-5",
+   "H-6",
+   "H-7",
+   "H-8"
+  ]
+ },
+ "failed": {
+  "count": 0,
+  "definition": "本轮独立审计脚本失败；不等于原8个历史测试通过",
+  "ids": []
+ },
+ "blocked": {
+  "count": 1,
+  "definition": "需上游独立证据或审批才能关闭/更新版本化基线的项",
+  "ids": [
+   "H-2"
+  ],
+  "detail": [
+   "H-2: old probe not_reproduced due missing revised-leaf delivery; corrected probe passes 2 units/1 group, but A09/A15 independent confirmation and versioned decision still missing.",
+   "H-1/H-3/H-4/H-5/H-7/H-8: root cause confirmed; original tests stay failing until new versioned baseline is separately approved. No old expected changed.",
+   "No D2/fullchain/freeze/production/A19; this is not formal A18 acceptance."
+  ]
+ },
+ "uncovered": [
+  "Did not run full suite in this task; 1600 passed/8 failed is read from reports/codex_review/batch7_13/pytest.log and failure set compared with batch7_12/pytest.log.",
+  "No official A18 report generator, no frozen record, no D2, no production takeover, no real device, no A19.",
+  "H-2 A09/A15 independent same-ledger acceptance not performed; only A18 local corrected probe."
+ ],
+ "counts": {
+  "historical_rows": 8,
+  "reproduced": 8,
+  "new_this_round": 0,
+  "passed_audit_items": 7,
+  "failed_audit_items": 0,
+  "blocked_items": 1
+ },
+ "key_findings": {
+  "H-1": {
+   "verify_all_ok": false,
+   "false_check_keys": [
+    "downstream_anchors_still_match"
+   ],
+   "leaf_diff_count": 4,
+   "diff": [
+    "A16-B7FIX-R5 vs A16-B6-R2 algorithm",
+    "A16-CFG-B7FIX-R5 vs A16-CFG-B6-R2 config",
+    "A16-B7FIX-R5 vs A16-B6-R2 module",
+    "00f5df8b… vs 8c98f55b… round2 evidence sha"
+   ]
+  },
+  "H-2": {
+   "current_defect_probe": "A15-B6-GAP-01 not_reproduced; rejected_reasons=['member_revision_mismatch']",
+   "old_probe_missing_leaf": true,
+   "corrected_incremental": "event_units=2,bilateral_groups=1, group rep-L1 rev2+rep-R2 rev1",
+   "corrected_full_snapshot_same": true,
+   "old_group_superseded": true,
+   "verdict": "not closed; A09/A15 required"
+  },
+  "H-3": {
+   "current_versions": {
+    "A09": "A09-B7-R5",
+    "A10": "A10-B5-R1",
+    "A13": "A13-B5-R1"
+   },
+   "a11_old_pin_count": 0,
+   "a11_target_test_exit": 0
+  },
+  "H-4_H-5": {
+   "summary": "total11 pass7 fail1 blocked1 not_run2",
+   "7C-01_diffs": 3,
+   "thresholds_equal": true,
+   "qualified_takeover_paths": [],
+   "first_deviation": "a16_config_sha256"
+  },
+  "H-6": {
+   "baseline_failure_set": [
+    "7C-01"
+   ],
+   "tampered_failure_set": [
+    "7C-01",
+    "7C-02"
+   ],
+   "added": [
+    "7C-02"
+   ],
+   "retained": [
+    "7C-01"
+   ]
+  },
+  "H-7": {
+   "propagation_equal": true
+  },
+  "H-8": {
+   "ref_count": 21,
+   "match_count": 20,
+   "mismatch_count": 1,
+   "mismatched": [
+    "configs/A16/coaching.v1.json"
+   ]
+  }
+ },
+ "evidence": {
+  "dir": "experiments/A18/batch7_13",
+  "historical_matrix": "experiments/A18/batch7_13/historical_matrix.json",
+  "baseline_plan": "experiments/A18/batch7_13/baseline_plan.md",
+  "h1": "experiments/A18/batch7_13/h1_prepare_anchor_audit.json",
+  "h2": "experiments/A18/batch7_13/h2_gap01_probe.json",
+  "h3": "experiments/A18/batch7_13/h3_version_series_audit.json",
+  "h45": "experiments/A18/batch7_13/h45_7c_audit.json",
+  "h6": "experiments/A18/batch7_13/h6_tamper_setdiff.json",
+  "h7": "experiments/A18/batch7_13/h7_overall_propagation.json",
+  "h8": "experiments/A18/batch7_13/h8_baseline_recalc.json",
+  "regression_delta": "experiments/A18/batch7_13/historical_regression_delta.json",
+  "commands": "experiments/A18/batch7_13/commands.json",
+  "manifest": "experiments/A18/batch7_13/file_manifest.sha256",
+  "readme": "experiments/A18/batch7_13/README.md"
+ },
+ "next_owner": {
+  "A00/A16": [
+   "H-1/H-8 confirm current version, issue separate versioned anchor/batch8 baseline"
+  ],
+  "A16/A18": [
+   "H-4/H-5/H-7 confirm version fields and new 7C baseline; do not mutate old expected"
+  ],
+  "A09/A15": [
+   "H-2 independently accept corrected revised-leaf/full-snapshot GAP-01 flow; decide closure separately"
+  ],
+  "A18": [
+   "H-3 record history vs current, H-6 set-difference tamper assertion in future version, H-2 corrected probe"
+  ],
+  "all": "No formal acceptance/signoff until new explicit task; preserve old baselines"
+ },
+ "commands": {
+  "entry": {
+   "argv": [
+    "/opt/anaconda3/bin/python3",
+    "-B",
+    "experiments/A18/batch7_13/audit_batch7_13.py"
+   ],
+   "exit_code": 0,
+   "stdout": "run_audit.log",
+   "note": "script catches no exceptions; shell wrapper records this invocation separately"
+  },
+  "subprocess": [
+   {
+    "id": "h1_prepare_expected_nodes_test",
+    "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+    "argv": [
+     "/opt/anaconda3/bin/python3",
+     "-B",
+     "-m",
+     "pytest",
+     "-p",
+     "no:cacheprovider",
+     "-q",
+     "tests/pipeline/test_batch7_prepare.py::test_python_expected_nodes_reproduce_on_this_machine"
+    ],
+    "exit_code": 1,
+    "stdout": "h1_prepare_expected_nodes_test.log",
+    "stderr": "h1_prepare_expected_nodes_test.log.err",
+    "captured_at": "2026-12-23T01:14:51+00:00"
+   },
+   {
+    "id": "h3_a11_version_target_test",
+    "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+    "argv": [
+     "/opt/anaconda3/bin/python3",
+     "-B",
+     "-m",
+     "pytest",
+     "-p",
+     "no:cacheprovider",
+     "-q",
+     "tests/unit/A11/test_a11_batch5_integration.py::test_real_a09_b5_events_a10_b5_class_and_a13_minimum_drive_a11_curl_route"
+    ],
+    "exit_code": 0,
+    "stdout": "h3_a11_version_target_test.log",
+    "stderr": "h3_a11_version_target_test.log.err",
+    "captured_at": "2026-12-23T01:14:52+00:00"
+   }
+  ],
+  "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+  "env": {
+   "TMPDIR": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A18/batch7_13/tmp",
+   "PYTHONDONTWRITEBYTECODE": "1",
+   "python": "/opt/anaconda3/bin/python3",
+   "pytest": "-m pytest -p no:cacheprovider -q"
+  },
+  "reproduce": [
+   "cd \"$E\"",
+   "export TMPDIR=\"$PWD/experiments/A18/batch7_13/tmp\" PYTHONDONTWRITEBYTECODE=1",
+   "/opt/anaconda3/bin/python3 -B experiments/A18/batch7_13/audit_batch7_13.py > experiments/A18/batch7_13/run_audit.log 2> experiments/A18/batch7_13/run_audit.err"
+  ]
+ },
+ "changed_files": [
+  "(D only) all files under experiments/A18/batch7_13; plus appended reports/handoff/A18_交接报告.md"
+ ],
+ "unchanged_assertion": "No source/config/tests/fixtures/contracts/Codex/old experiments/handoff except permitted append changed; see input_sha256_before/after and manifest."
+}

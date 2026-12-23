@@ -1,0 +1,12 @@
+{
+  "all_expected": true,
+  "verify09_synthetic_A00_rejected": {
+    "half_chunks": true,
+    "half_offline": true,
+    "nonfinite_chunks": true,
+    "nonfinite_offline": true,
+    "right_nan_chunks": true,
+    "right_nan_offline": true
+  },
+  "verify10_A00.channel_named": true
+}

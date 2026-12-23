@@ -1,0 +1,12 @@
+✔ batch7_06 all 30 pairs: reversed must equal ordered, and must not fix by dropping data (0.804166ms)
+✔ batch7_06 rollback -5ms retains [5000,5100) interrupted candidate in both orders (0.073917ms)
+✔ batch7_06 all negative rollback groups of cut7/cut51, with and without EMG/IMU loss, are now equal (0.107292ms)
+✔ batch7_06 -5ms rollback preserves real arrival-based availability and finalize idempotence (13.811875ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 193.94575

@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -29,8 +30,16 @@ NODE_OUT = "experiments/A17/7b/node_7b_replay_result.json"
 PARITY = "experiments/A17/7b/parity_7b_result.json"
 
 
+SCRATCH = E / "experiments/A17/repair1/test_scratch/pytest_7b"
+SCRATCH.mkdir(parents=True, exist_ok=True)
+
+
 def read_json(rel: str):
     return json.loads((E / rel).read_text(encoding="utf-8"))
+
+
+def scratch_json(name: str):
+    return json.loads((SCRATCH / name).read_text(encoding="utf-8"))
 
 
 def test_7b_stream_sha_and_reference_identity():
@@ -107,11 +116,13 @@ def test_7b_routing_conditional_flex_gate_values():
 
 @needs_node
 def test_7b_js_shadow_parity_cli_passes():
+    env = dict(os.environ)
+    env["A17_EVIDENCE_DIR"] = str(SCRATCH)
     p = subprocess.run(
-        [NODE, "deployment/cli/run_7b_parity.mjs"], cwd=str(E), capture_output=True, text=True, timeout=300
+        [NODE, "deployment/cli/run_7b_parity.mjs"], cwd=str(E), capture_output=True, text=True, timeout=300, env=env
     )
     assert p.returncode == 0, p.stderr[-2000:]
-    parity = read_json(PARITY)
+    parity = scratch_json("parity_7b_result.json")
     assert parity["summary"]["ok"] is True
     assert parity["summary"]["total_checks"] == 29
     assert parity["summary"]["passed"] == 29
@@ -120,7 +131,7 @@ def test_7b_js_shadow_parity_cli_passes():
     assert parity["summary"]["max_abs_diff_any_float"] == 0
     assert parity["checks_group_counts"] == {"decode": 7, "ingest": 9, "detector": 7, "routing": 6}
 
-    node_out = read_json(NODE_OUT)
+    node_out = scratch_json("node_7b_replay_result.json")
     assert node_out["runtime_mode"] == "shadow"
     assert node_out["read_only"] is True
     assert node_out["stats"]["blocksDecoded"] == 75

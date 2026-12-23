@@ -1,0 +1,50 @@
+{
+  "a11_delivery_files": 10,
+  "a11_receipt_files_match": true,
+  "a11_start_matches": true,
+  "a11_tree_recomputed": "e6b1627fba0598866aff1d2345e9d104b21812544961c48264b0c60bd2110594",
+  "a11_tree_in_receipt": "e6b1627fba0598866aff1d2345e9d104b21812544961c48264b0c60bd2110594",
+  "a00_tree_in_report": "95d807acf478f26f5b52ebc1cab10839068db66310f9a2d2c75644bb8fe740bf",
+  "order": {
+    "n": 36,
+    "preserved": 36,
+    "matches": 36
+  },
+  "seq": {
+    "n": 36,
+    "preserved": 36,
+    "matches": 36
+  },
+  "clock": {
+    "n": 30,
+    "preserved": 30,
+    "matches": 30
+  },
+  "start": {
+    "n": 45,
+    "preserved": 45,
+    "matches": 45
+  },
+  "aggregate": {
+    "all_actions_imu9_bp": true,
+    "all_alignment_valid": true,
+    "all_event_snapshot_prompt_empty": true,
+    "all_magnetic_windows_valid": true,
+    "candidates": 3165,
+    "class_counts": {
+      "bench": 649,
+      "curl": 659,
+      "fly": 621,
+      "lateral_raise": 630,
+      "shoulder_press": 606
+    },
+    "completed_roundtrip": 3165,
+    "events": 3165,
+    "phase_status_counts": {
+      "available": 2506,
+      "pending": 659
+    },
+    "prompt_count": 0
+  },
+  "same_v09": true
+}

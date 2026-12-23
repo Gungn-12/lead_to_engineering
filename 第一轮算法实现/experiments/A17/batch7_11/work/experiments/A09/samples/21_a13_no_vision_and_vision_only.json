@@ -1,0 +1,1125 @@
+{
+ "sample_id": "A09-B5-SAMPLE-21",
+ "title": "第五批回接：无视觉时主路独立计数；有视觉无主路时视觉独立成为一个 A09 事件",
+ "purpose": "第一步只有 main（完全无 vision 输入）→ 1；第二步加入 A13 第二个可见循环的视觉候选 → 2。",
+ "module_version": "A09-B7-R5",
+ "contract_version": "1.0.0",
+ "evidence_level": "synthetic_interface_sample",
+ "branch": "deployment",
+ "tolerance_ms": 0.0,
+ "discrete_assertions": [
+  {
+   "step": 1,
+   "path": "counts.completed_roundtrip",
+   "equals": 1
+  },
+  {
+   "step": 2,
+   "path": "counts.completed_roundtrip",
+   "equals": 2
+  },
+  {
+   "step": 2,
+   "path": "counts.event_units",
+   "equals": 2
+  },
+  {
+   "step": 2,
+   "path": "events.0.start_ms",
+   "equals": 0.0
+  },
+  {
+   "step": 2,
+   "path": "events.1.start_ms",
+   "equals": 1200.0
+  },
+  {
+   "step": 2,
+   "path": "events.1.end_ms",
+   "equals": 2400.0
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "op": "ingest_candidates",
+   "input": {
+    "main": [
+     {
+      "id": "main-1",
+      "side": "right",
+      "start_ms": 0.0,
+      "end_ms": 1200.0,
+      "event_time_ms": 0.0,
+      "available_at_ms": 1300.0,
+      "source_path": "arm-ring",
+      "source_device_id": "arm-ring",
+      "source_ids": [
+       "arm-ring"
+      ],
+      "kind": "activity",
+      "score": 1.0
+     }
+    ],
+    "flex": [],
+    "vision": [],
+    "evidence": []
+   },
+   "expected": {
+    "changed": true,
+    "counts": {
+     "completed_roundtrip": 1,
+     "event_units": 1,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0,
+     "bilateral_groups": 0,
+     "by_side": {
+      "left": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "right": {
+       "completed_roundtrip": 1,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "midline": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "unknown": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "not_applicable": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      }
+     },
+     "alternating_relations": 0
+    },
+    "events": [
+     {
+      "id": "rep-main-1",
+      "revision": 1,
+      "ordinal": 1,
+      "start_ms": 0.0,
+      "end_ms": 1200.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": null,
+      "split_branch": null,
+      "split_decision": null,
+      "split_from": null,
+      "rest_intervals": [],
+      "supersedes": [],
+      "replaced_by": [],
+      "flags": [],
+      "handoff": null,
+      "candidate_ids": [
+       "main-1"
+      ],
+      "evidence_ids": [],
+      "source_ids": [
+       "arm-ring"
+      ],
+      "available_at_ms": 1300.0,
+      "revision_time_ms": 1300.0
+     }
+    ],
+    "repetition_records": [
+     {
+      "schema_version": "1.0.0",
+      "record_type": "repetition",
+      "id": "rep-main-1",
+      "revision": 1,
+      "source_ids": [
+       "arm-ring"
+      ],
+      "event_time_ms": 1200.0,
+      "available_at_ms": 1300.0,
+      "revision_time_ms": 1300.0,
+      "set_id": "set-a09-sample",
+      "ordinal": 1,
+      "start_ms": 0.0,
+      "end_ms": 1200.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true
+     }
+    ],
+    "bilateral_groups": [],
+    "bilateral_group_records": [],
+    "alternating_relations": [],
+    "new_alternating_ids": [],
+    "handoffs": [],
+    "refused_events": [],
+    "history_events": [
+     {
+      "id": "rep-main-1",
+      "revision": 1,
+      "ordinal": 1,
+      "start_ms": 0.0,
+      "end_ms": 1200.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": null,
+      "split_branch": null,
+      "split_decision": null,
+      "split_from": null,
+      "rest_intervals": [],
+      "supersedes": [],
+      "replaced_by": [],
+      "flags": [],
+      "handoff": null,
+      "candidate_ids": [
+       "main-1"
+      ],
+      "evidence_ids": [],
+      "source_ids": [
+       "arm-ring"
+      ],
+      "available_at_ms": 1300.0,
+      "revision_time_ms": 1300.0
+     }
+    ],
+    "replacement_records": [],
+    "recompute_notices": [
+     {
+      "notice_id": "a09-notice-set-a09-sample-0000",
+      "session_id": "sess-a09-sample",
+      "set_id": "set-a09-sample",
+      "set_revision": 0,
+      "reason": "ingest",
+      "earliest_affected_ms": 0.0,
+      "affected_ids": [
+       "rep-main-1"
+      ],
+      "replaces": [],
+      "creates": [
+       {
+        "rep_id": "rep-main-1",
+        "start_ms": 0.0,
+        "end_ms": 1200.0,
+        "source_ids": [
+         "arm-ring"
+        ],
+        "session_id": "sess-a09-sample"
+       }
+      ],
+      "revision_time_ms": 1300.0
+     }
+    ],
+    "new_event_keys": [
+     "rep-main-1:r1"
+    ],
+    "new_replacement_ids": [],
+    "new_notice_set_revisions": [
+     0
+    ],
+    "new_group_ids": [],
+    "accepted_candidate_ids": [
+     "main-1"
+    ],
+    "duplicate_candidate_ids": [],
+    "accepted_evidence_ids": [],
+    "duplicate_evidence_ids": [],
+    "refused_event_ids": [],
+    "review_event_ids": [],
+    "receipt_results": [],
+    "ledger_watermark_ms": null
+   },
+   "actual": {
+    "changed": true,
+    "counts": {
+     "completed_roundtrip": 1,
+     "event_units": 1,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0,
+     "bilateral_groups": 0,
+     "by_side": {
+      "left": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "right": {
+       "completed_roundtrip": 1,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "midline": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "unknown": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "not_applicable": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      }
+     },
+     "alternating_relations": 0
+    },
+    "events": [
+     {
+      "id": "rep-main-1",
+      "revision": 1,
+      "ordinal": 1,
+      "start_ms": 0.0,
+      "end_ms": 1200.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": null,
+      "split_branch": null,
+      "split_decision": null,
+      "split_from": null,
+      "rest_intervals": [],
+      "supersedes": [],
+      "replaced_by": [],
+      "flags": [],
+      "handoff": null,
+      "candidate_ids": [
+       "main-1"
+      ],
+      "evidence_ids": [],
+      "source_ids": [
+       "arm-ring"
+      ],
+      "available_at_ms": 1300.0,
+      "revision_time_ms": 1300.0
+     }
+    ],
+    "repetition_records": [
+     {
+      "schema_version": "1.0.0",
+      "record_type": "repetition",
+      "id": "rep-main-1",
+      "revision": 1,
+      "source_ids": [
+       "arm-ring"
+      ],
+      "event_time_ms": 1200.0,
+      "available_at_ms": 1300.0,
+      "revision_time_ms": 1300.0,
+      "set_id": "set-a09-sample",
+      "ordinal": 1,
+      "start_ms": 0.0,
+      "end_ms": 1200.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true
+     }
+    ],
+    "bilateral_groups": [],
+    "bilateral_group_records": [],
+    "alternating_relations": [],
+    "new_alternating_ids": [],
+    "handoffs": [],
+    "refused_events": [],
+    "history_events": [
+     {
+      "id": "rep-main-1",
+      "revision": 1,
+      "ordinal": 1,
+      "start_ms": 0.0,
+      "end_ms": 1200.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": null,
+      "split_branch": null,
+      "split_decision": null,
+      "split_from": null,
+      "rest_intervals": [],
+      "supersedes": [],
+      "replaced_by": [],
+      "flags": [],
+      "handoff": null,
+      "candidate_ids": [
+       "main-1"
+      ],
+      "evidence_ids": [],
+      "source_ids": [
+       "arm-ring"
+      ],
+      "available_at_ms": 1300.0,
+      "revision_time_ms": 1300.0
+     }
+    ],
+    "replacement_records": [],
+    "recompute_notices": [
+     {
+      "notice_id": "a09-notice-set-a09-sample-0000",
+      "session_id": "sess-a09-sample",
+      "set_id": "set-a09-sample",
+      "set_revision": 0,
+      "reason": "ingest",
+      "earliest_affected_ms": 0.0,
+      "affected_ids": [
+       "rep-main-1"
+      ],
+      "replaces": [],
+      "creates": [
+       {
+        "rep_id": "rep-main-1",
+        "start_ms": 0.0,
+        "end_ms": 1200.0,
+        "source_ids": [
+         "arm-ring"
+        ],
+        "session_id": "sess-a09-sample"
+       }
+      ],
+      "revision_time_ms": 1300.0
+     }
+    ],
+    "new_event_keys": [
+     "rep-main-1:r1"
+    ],
+    "new_replacement_ids": [],
+    "new_notice_set_revisions": [
+     0
+    ],
+    "new_group_ids": [],
+    "accepted_candidate_ids": [
+     "main-1"
+    ],
+    "duplicate_candidate_ids": [],
+    "accepted_evidence_ids": [],
+    "duplicate_evidence_ids": [],
+    "refused_event_ids": [],
+    "review_event_ids": [],
+    "receipt_results": [],
+    "ledger_watermark_ms": null
+   }
+  },
+  {
+   "step": 2,
+   "op": "ingest_visual_candidates",
+   "input": {
+    "candidates": [
+     {
+      "schema_version": "1.0.0",
+      "record_type": "candidate",
+      "id": "vc-r-elb-1200000-2400000-5b6a7799",
+      "revision": 1,
+      "source_ids": [
+       "video-cam-1"
+      ],
+      "event_time_ms": 1200.0,
+      "available_at_ms": 2400.0,
+      "revision_time_ms": 2400.0,
+      "kind": "visual_repetition",
+      "side": "right",
+      "source_path": "vision",
+      "start_ms": 1200.0,
+      "end_ms": 2400.0,
+      "score": 0.95,
+      "status": "tentative",
+      "countable": false,
+      "evidence_ids": [
+       "vc-r-elb-1200000-2400000-5b6a7799-ev"
+      ],
+      "reason": "visual_roundtrip:elbow_angle_deg"
+     }
+    ],
+    "evidence": [
+     {
+      "schema_version": "1.0.0",
+      "record_type": "evidence",
+      "id": "vc-r-elb-1200000-2400000-5b6a7799-ev",
+      "revision": 1,
+      "source_ids": [
+       "video-cam-1"
+      ],
+      "event_time_ms": 1800.0,
+      "available_at_ms": 2400.0,
+      "revision_time_ms": 2400.0,
+      "kind": "visual_candidate",
+      "interval": {
+       "start_ms": 1200.0,
+       "end_ms": 2400.0
+      },
+      "quality": 0.95,
+      "status": "available",
+      "payload": {
+       "candidate_id": "vc-r-elb-1200000-2400000-5b6a7799",
+       "signal": "elbow_angle_deg",
+       "unit": "deg",
+       "view": "side",
+       "projection": "sagittal",
+       "side": "right",
+       "start_ms": 1200.0,
+       "end_ms": 2400.0,
+       "turn_time_ms": 1800.0,
+       "start_value": 165.0,
+       "turn_value": 75.00000000000001,
+       "end_value": 165.0,
+       "peak_value": 165.0,
+       "trough_value": 75.00000000000001,
+       "excursion": 89.99999999999999,
+       "n_frames": 37,
+       "elapsed_ms": 1200.0,
+       "frame_confidence_median": 0.95,
+       "confidence_semantics": "heuristic median of per-frame keypoint confidence, not a probability",
+       "algorithm_version": "A13-B5-R1",
+       "config_version": "A13-CFG-B5-R1",
+       "elbow_angle_deg": 75.00000000000001,
+       "elbow_confidence": 0.95,
+       "prominence_deg": 89.99999999999999,
+       "a11_turn_hint": {
+        "time_ms": 1800.0,
+        "elbow_angle_deg": 75.00000000000001,
+        "prominence_deg": 89.99999999999999,
+        "confidence": 0.95
+       }
+      }
+     }
+    ]
+   },
+   "expected": {
+    "changed": true,
+    "counts": {
+     "completed_roundtrip": 2,
+     "event_units": 2,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0,
+     "bilateral_groups": 0,
+     "by_side": {
+      "left": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "right": {
+       "completed_roundtrip": 2,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "midline": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "unknown": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "not_applicable": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      }
+     },
+     "alternating_relations": 0
+    },
+    "events": [
+     {
+      "id": "rep-main-1",
+      "revision": 1,
+      "ordinal": 1,
+      "start_ms": 0.0,
+      "end_ms": 1200.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": null,
+      "split_branch": null,
+      "split_decision": null,
+      "split_from": null,
+      "rest_intervals": [],
+      "supersedes": [],
+      "replaced_by": [],
+      "flags": [],
+      "handoff": null,
+      "candidate_ids": [
+       "main-1"
+      ],
+      "evidence_ids": [],
+      "source_ids": [
+       "arm-ring"
+      ],
+      "available_at_ms": 1300.0,
+      "revision_time_ms": 1300.0
+     },
+     {
+      "id": "rep-vc-r-elb-1200000-2400000-5b6a7799",
+      "revision": 1,
+      "ordinal": 2,
+      "start_ms": 1200.0,
+      "end_ms": 2400.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": null,
+      "split_branch": null,
+      "split_decision": null,
+      "split_from": null,
+      "rest_intervals": [],
+      "supersedes": [],
+      "replaced_by": [],
+      "flags": [],
+      "handoff": null,
+      "candidate_ids": [
+       "vc-r-elb-1200000-2400000-5b6a7799"
+      ],
+      "evidence_ids": [
+       "vc-r-elb-1200000-2400000-5b6a7799-ev"
+      ],
+      "source_ids": [
+       "video-cam-1"
+      ],
+      "available_at_ms": 2400.0,
+      "revision_time_ms": 2400.0
+     }
+    ],
+    "repetition_records": [
+     {
+      "schema_version": "1.0.0",
+      "record_type": "repetition",
+      "id": "rep-main-1",
+      "revision": 1,
+      "source_ids": [
+       "arm-ring"
+      ],
+      "event_time_ms": 1200.0,
+      "available_at_ms": 1300.0,
+      "revision_time_ms": 1300.0,
+      "set_id": "set-a09-sample",
+      "ordinal": 1,
+      "start_ms": 0.0,
+      "end_ms": 1200.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true
+     },
+     {
+      "schema_version": "1.0.0",
+      "record_type": "repetition",
+      "id": "rep-vc-r-elb-1200000-2400000-5b6a7799",
+      "revision": 1,
+      "source_ids": [
+       "video-cam-1"
+      ],
+      "event_time_ms": 2400.0,
+      "available_at_ms": 2400.0,
+      "revision_time_ms": 2400.0,
+      "set_id": "set-a09-sample",
+      "ordinal": 2,
+      "start_ms": 1200.0,
+      "end_ms": 2400.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true
+     }
+    ],
+    "bilateral_groups": [],
+    "bilateral_group_records": [],
+    "alternating_relations": [],
+    "new_alternating_ids": [],
+    "handoffs": [],
+    "refused_events": [],
+    "history_events": [
+     {
+      "id": "rep-main-1",
+      "revision": 1,
+      "ordinal": 1,
+      "start_ms": 0.0,
+      "end_ms": 1200.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": null,
+      "split_branch": null,
+      "split_decision": null,
+      "split_from": null,
+      "rest_intervals": [],
+      "supersedes": [],
+      "replaced_by": [],
+      "flags": [],
+      "handoff": null,
+      "candidate_ids": [
+       "main-1"
+      ],
+      "evidence_ids": [],
+      "source_ids": [
+       "arm-ring"
+      ],
+      "available_at_ms": 1300.0,
+      "revision_time_ms": 1300.0
+     },
+     {
+      "id": "rep-vc-r-elb-1200000-2400000-5b6a7799",
+      "revision": 1,
+      "ordinal": 2,
+      "start_ms": 1200.0,
+      "end_ms": 2400.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": null,
+      "split_branch": null,
+      "split_decision": null,
+      "split_from": null,
+      "rest_intervals": [],
+      "supersedes": [],
+      "replaced_by": [],
+      "flags": [],
+      "handoff": null,
+      "candidate_ids": [
+       "vc-r-elb-1200000-2400000-5b6a7799"
+      ],
+      "evidence_ids": [
+       "vc-r-elb-1200000-2400000-5b6a7799-ev"
+      ],
+      "source_ids": [
+       "video-cam-1"
+      ],
+      "available_at_ms": 2400.0,
+      "revision_time_ms": 2400.0
+     }
+    ],
+    "replacement_records": [],
+    "recompute_notices": [
+     {
+      "notice_id": "a09-notice-set-a09-sample-0000",
+      "session_id": "sess-a09-sample",
+      "set_id": "set-a09-sample",
+      "set_revision": 0,
+      "reason": "ingest",
+      "earliest_affected_ms": 0.0,
+      "affected_ids": [
+       "rep-main-1"
+      ],
+      "replaces": [],
+      "creates": [
+       {
+        "rep_id": "rep-main-1",
+        "start_ms": 0.0,
+        "end_ms": 1200.0,
+        "source_ids": [
+         "arm-ring"
+        ],
+        "session_id": "sess-a09-sample"
+       }
+      ],
+      "revision_time_ms": 1300.0
+     },
+     {
+      "notice_id": "a09-notice-set-a09-sample-0001",
+      "session_id": "sess-a09-sample",
+      "set_id": "set-a09-sample",
+      "set_revision": 1,
+      "reason": "ingest",
+      "earliest_affected_ms": 1200.0,
+      "affected_ids": [
+       "rep-vc-r-elb-1200000-2400000-5b6a7799"
+      ],
+      "replaces": [],
+      "creates": [
+       {
+        "rep_id": "rep-vc-r-elb-1200000-2400000-5b6a7799",
+        "start_ms": 1200.0,
+        "end_ms": 2400.0,
+        "source_ids": [
+         "video-cam-1"
+        ],
+        "session_id": "sess-a09-sample"
+       }
+      ],
+      "revision_time_ms": 2400.0
+     }
+    ],
+    "new_event_keys": [
+     "rep-vc-r-elb-1200000-2400000-5b6a7799:r1"
+    ],
+    "new_replacement_ids": [],
+    "new_notice_set_revisions": [
+     1
+    ],
+    "new_group_ids": [],
+    "accepted_candidate_ids": [
+     "vc-r-elb-1200000-2400000-5b6a7799"
+    ],
+    "duplicate_candidate_ids": [],
+    "accepted_evidence_ids": [
+     "vc-r-elb-1200000-2400000-5b6a7799-ev"
+    ],
+    "duplicate_evidence_ids": [],
+    "refused_event_ids": [],
+    "review_event_ids": [],
+    "receipt_results": [],
+    "ledger_watermark_ms": null
+   },
+   "actual": {
+    "changed": true,
+    "counts": {
+     "completed_roundtrip": 2,
+     "event_units": 2,
+     "attempts": 0,
+     "non_target": 0,
+     "pending": 0,
+     "refused": 0,
+     "bilateral_groups": 0,
+     "by_side": {
+      "left": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "right": {
+       "completed_roundtrip": 2,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "midline": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "unknown": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      },
+      "not_applicable": {
+       "completed_roundtrip": 0,
+       "attempts": 0,
+       "non_target": 0,
+       "pending": 0,
+       "refused": 0
+      }
+     },
+     "alternating_relations": 0
+    },
+    "events": [
+     {
+      "id": "rep-main-1",
+      "revision": 1,
+      "ordinal": 1,
+      "start_ms": 0.0,
+      "end_ms": 1200.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": null,
+      "split_branch": null,
+      "split_decision": null,
+      "split_from": null,
+      "rest_intervals": [],
+      "supersedes": [],
+      "replaced_by": [],
+      "flags": [],
+      "handoff": null,
+      "candidate_ids": [
+       "main-1"
+      ],
+      "evidence_ids": [],
+      "source_ids": [
+       "arm-ring"
+      ],
+      "available_at_ms": 1300.0,
+      "revision_time_ms": 1300.0
+     },
+     {
+      "id": "rep-vc-r-elb-1200000-2400000-5b6a7799",
+      "revision": 1,
+      "ordinal": 2,
+      "start_ms": 1200.0,
+      "end_ms": 2400.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": null,
+      "split_branch": null,
+      "split_decision": null,
+      "split_from": null,
+      "rest_intervals": [],
+      "supersedes": [],
+      "replaced_by": [],
+      "flags": [],
+      "handoff": null,
+      "candidate_ids": [
+       "vc-r-elb-1200000-2400000-5b6a7799"
+      ],
+      "evidence_ids": [
+       "vc-r-elb-1200000-2400000-5b6a7799-ev"
+      ],
+      "source_ids": [
+       "video-cam-1"
+      ],
+      "available_at_ms": 2400.0,
+      "revision_time_ms": 2400.0
+     }
+    ],
+    "repetition_records": [
+     {
+      "schema_version": "1.0.0",
+      "record_type": "repetition",
+      "id": "rep-main-1",
+      "revision": 1,
+      "source_ids": [
+       "arm-ring"
+      ],
+      "event_time_ms": 1200.0,
+      "available_at_ms": 1300.0,
+      "revision_time_ms": 1300.0,
+      "set_id": "set-a09-sample",
+      "ordinal": 1,
+      "start_ms": 0.0,
+      "end_ms": 1200.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true
+     },
+     {
+      "schema_version": "1.0.0",
+      "record_type": "repetition",
+      "id": "rep-vc-r-elb-1200000-2400000-5b6a7799",
+      "revision": 1,
+      "source_ids": [
+       "video-cam-1"
+      ],
+      "event_time_ms": 2400.0,
+      "available_at_ms": 2400.0,
+      "revision_time_ms": 2400.0,
+      "set_id": "set-a09-sample",
+      "ordinal": 2,
+      "start_ms": 1200.0,
+      "end_ms": 2400.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true
+     }
+    ],
+    "bilateral_groups": [],
+    "bilateral_group_records": [],
+    "alternating_relations": [],
+    "new_alternating_ids": [],
+    "handoffs": [],
+    "refused_events": [],
+    "history_events": [
+     {
+      "id": "rep-main-1",
+      "revision": 1,
+      "ordinal": 1,
+      "start_ms": 0.0,
+      "end_ms": 1200.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": null,
+      "split_branch": null,
+      "split_decision": null,
+      "split_from": null,
+      "rest_intervals": [],
+      "supersedes": [],
+      "replaced_by": [],
+      "flags": [],
+      "handoff": null,
+      "candidate_ids": [
+       "main-1"
+      ],
+      "evidence_ids": [],
+      "source_ids": [
+       "arm-ring"
+      ],
+      "available_at_ms": 1300.0,
+      "revision_time_ms": 1300.0
+     },
+     {
+      "id": "rep-vc-r-elb-1200000-2400000-5b6a7799",
+      "revision": 1,
+      "ordinal": 2,
+      "start_ms": 1200.0,
+      "end_ms": 2400.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "count_class": "completed_roundtrip",
+      "reason": null,
+      "split_branch": null,
+      "split_decision": null,
+      "split_from": null,
+      "rest_intervals": [],
+      "supersedes": [],
+      "replaced_by": [],
+      "flags": [],
+      "handoff": null,
+      "candidate_ids": [
+       "vc-r-elb-1200000-2400000-5b6a7799"
+      ],
+      "evidence_ids": [
+       "vc-r-elb-1200000-2400000-5b6a7799-ev"
+      ],
+      "source_ids": [
+       "video-cam-1"
+      ],
+      "available_at_ms": 2400.0,
+      "revision_time_ms": 2400.0
+     }
+    ],
+    "replacement_records": [],
+    "recompute_notices": [
+     {
+      "notice_id": "a09-notice-set-a09-sample-0000",
+      "session_id": "sess-a09-sample",
+      "set_id": "set-a09-sample",
+      "set_revision": 0,
+      "reason": "ingest",
+      "earliest_affected_ms": 0.0,
+      "affected_ids": [
+       "rep-main-1"
+      ],
+      "replaces": [],
+      "creates": [
+       {
+        "rep_id": "rep-main-1",
+        "start_ms": 0.0,
+        "end_ms": 1200.0,
+        "source_ids": [
+         "arm-ring"
+        ],
+        "session_id": "sess-a09-sample"
+       }
+      ],
+      "revision_time_ms": 1300.0
+     },
+     {
+      "notice_id": "a09-notice-set-a09-sample-0001",
+      "session_id": "sess-a09-sample",
+      "set_id": "set-a09-sample",
+      "set_revision": 1,
+      "reason": "ingest",
+      "earliest_affected_ms": 1200.0,
+      "affected_ids": [
+       "rep-vc-r-elb-1200000-2400000-5b6a7799"
+      ],
+      "replaces": [],
+      "creates": [
+       {
+        "rep_id": "rep-vc-r-elb-1200000-2400000-5b6a7799",
+        "start_ms": 1200.0,
+        "end_ms": 2400.0,
+        "source_ids": [
+         "video-cam-1"
+        ],
+        "session_id": "sess-a09-sample"
+       }
+      ],
+      "revision_time_ms": 2400.0
+     }
+    ],
+    "new_event_keys": [
+     "rep-vc-r-elb-1200000-2400000-5b6a7799:r1"
+    ],
+    "new_replacement_ids": [],
+    "new_notice_set_revisions": [
+     1
+    ],
+    "new_group_ids": [],
+    "accepted_candidate_ids": [
+     "vc-r-elb-1200000-2400000-5b6a7799"
+    ],
+    "duplicate_candidate_ids": [],
+    "accepted_evidence_ids": [
+     "vc-r-elb-1200000-2400000-5b6a7799-ev"
+    ],
+    "duplicate_evidence_ids": [],
+    "refused_event_ids": [],
+    "review_event_ids": [],
+    "receipt_results": [],
+    "ledger_watermark_ms": null
+   }
+  }
+ ],
+ "expected_equals_actual": true,
+ "upstream": {
+  "producer": "smartmuscle.vision.extract_trajectory -> visual_candidates",
+  "evidence_level": "A13 deterministic synthetic keypoints (no real video data exists in E)",
+  "frame_helper": "tests/unit/A13/a13_helpers.curl_series",
+  "amplitudes_deg": [
+   [
+    45.0,
+    165.0
+   ],
+   [
+    75.0,
+    165.0
+   ]
+  ],
+  "view": "side",
+  "side": "right",
+  "kwargs": {},
+  "a13_algorithm_version": "A13-B5-R1"
+ }
+}

@@ -1,0 +1,74 @@
+{
+  "actual_round2_versions": {
+    "algorithm": "A16-B7FIX-R5",
+    "config": "A16-CFG-B7FIX-R5",
+    "contract": "1.0.0",
+    "module": "A16-B7FIX-R5"
+  },
+  "actual_source_round2_evidence_sha256": "00f5df8bcf23f5a854f5b5abd5826f68b9be48f287a1c2c6a266452ecbc2c606",
+  "anchor_sha256_canonical": "59eadd7eb7603eb749077fc82221ed7f3be6c67dba20f9f6100cb0c7dde9483f",
+  "batch": "batch7_13",
+  "checked_at": "2026-12-23T09:19:11+08:00",
+  "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+  "diff": [
+    {
+      "actual": "A16-B7FIX-R5",
+      "expected": "A16-B6-R2",
+      "path": "a16_prompt_reference_write_order.round2_versions.algorithm"
+    },
+    {
+      "actual": "A16-CFG-B7FIX-R5",
+      "expected": "A16-CFG-B6-R2",
+      "path": "a16_prompt_reference_write_order.round2_versions.config"
+    },
+    {
+      "actual": "A16-B7FIX-R5",
+      "expected": "A16-B6-R2",
+      "path": "a16_prompt_reference_write_order.round2_versions.module"
+    },
+    {
+      "actual": "00f5df8bcf23f5a854f5b5abd5826f68b9be48f287a1c2c6a266452ecbc2c606",
+      "expected": "8c98f55bf91ca948cf62f21df25e0297b6f5732eec4bae8629f0a62fae9a6fca",
+      "path": "a16_prompt_reference_write_order.source_round2_evidence_sha256"
+    }
+  ],
+  "diff_count": 4,
+  "diff_paths": [
+    "a16_prompt_reference_write_order.round2_versions.algorithm",
+    "a16_prompt_reference_write_order.round2_versions.config",
+    "a16_prompt_reference_write_order.round2_versions.module",
+    "a16_prompt_reference_write_order.source_round2_evidence_sha256"
+  ],
+  "evidence_file_versions": {
+    "algorithm": "A16-B7FIX-R5",
+    "config": "A16-CFG-B7FIX-R5",
+    "contract": "1.0.0",
+    "module": "A16-B7FIX-R5"
+  },
+  "expected_four_paths": [
+    "a16_prompt_reference_write_order.round2_versions.algorithm",
+    "a16_prompt_reference_write_order.round2_versions.config",
+    "a16_prompt_reference_write_order.round2_versions.module",
+    "a16_prompt_reference_write_order.source_round2_evidence_sha256"
+  ],
+  "expected_round2_versions": {
+    "algorithm": "A16-B6-R2",
+    "config": "A16-CFG-B6-R2",
+    "contract": "1.0.0",
+    "module": "A16-B6-R2"
+  },
+  "expected_source_round2_evidence_sha256": "8c98f55bf91ca948cf62f21df25e0297b6f5732eec4bae8629f0a62fae9a6fca",
+  "note": "Computed from the current round2 evidence through the repository's pure anchor_summaries() helper, then compared to the frozen A00 expected pointer with this script's own recursive diff. Four and only four leaf differences are present.",
+  "only_the_four_expected_fields_differ": true,
+  "restored_expected_only_changes_equal_actual": true,
+  "role": "A16",
+  "schema_version": "a16.batch7_13.anchor_recheck.v1",
+  "sources": {
+    "anchor_builder": "experiments/A00/batch7_prepare/build_batch7_prepare.py",
+    "anchor_builder_sha256": "a5e791dc2010eb095e88832ccab6c03f939f0d6552c86d3ec6aac7c86345c389",
+    "expected": "experiments/A00/batch7_prepare/python_expected_outputs.v1.json",
+    "expected_sha256": "0bb338be86c135896443c362e0d786538b386458c44a85913f78988add410a11",
+    "round2_evidence": "experiments/A16/round2/round2_integration_evidence.json",
+    "round2_evidence_sha256": "00f5df8bcf23f5a854f5b5abd5826f68b9be48f287a1c2c6a266452ecbc2c606"
+  }
+}

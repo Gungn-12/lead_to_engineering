@@ -1,0 +1,41 @@
+{
+ "schema_version": "a17.batch7_02.repair2.config.v1",
+ "role": "A17",
+ "delivery_version": "A17-B7C-REPAIR2-R1",
+ "date": "2026-12-21",
+ "task": "batch7_02 phase 1 only: S3a S3b S4a S4b S4c; D2 chain integration deferred",
+ "review": "reports/codex_review/batch7_02/第七批返修独立核验.md",
+ "edge": "reports/codex_review/batch7_02/edge.mjs",
+ "changed": [
+  "deployment/src/shadow_session.mjs",
+  "deployment/src/ingest_state.mjs"
+ ],
+ "fixes": {
+  "S3a": "switchPath reuses detector and syncs sample index/time grid via soft reset for mode/FLEX-polarity changes; same-mode same-polarity keeps warmup/history (A08 switch_mode).",
+  "S3b": "switchPath uses same flexPolarity validation as constructor; no old fallback; missing gate-open polarity rejects before mutation.",
+  "S4a": "_drainPending applies t0 jump check before accept (queued block clock jump -> new continuity, no fake closed box).",
+  "S4b": "finalizeSet consumes ingest pending via expirePending then detector.pushIngest, then flush; returns ingest_pending_before/resolved/remaining/ingest_gaps.",
+  "S4c": "_gapAndContinue computes gap start/end in session ms from expected_t0_us/period (sample indices kept)."
+ },
+ "checks": {
+  "new_regressions": "6/6",
+  "node_tests": "92/92",
+  "pytest": "32 passed",
+  "replay100": "100/100, 450000 packets/360000 boxes/3165 candidates/0 writes",
+  "rollback_mode": "30/30",
+  "round3": "18/18",
+  "round2": "33/33",
+  "7a": "86/86",
+  "7b": "29/29",
+  "7c": "23/23",
+  "export": "16/16"
+ },
+ "qualified_takeover_paths": [],
+ "production_takeover_enabled": false,
+ "evidence": "experiments/A17/repair2",
+ "deferred": [
+  "D2 chain integration",
+  "A17-01/A17-03 acceptance",
+  "A18/A19/real device/video/audio"
+ ]
+}

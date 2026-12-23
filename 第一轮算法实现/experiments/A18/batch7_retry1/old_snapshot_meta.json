@@ -1,0 +1,13 @@
+{
+ "head": "70ed4398d5bb51ee665fe14149fc9ef69159ed5d",
+ "old_files_sha256": {
+  "deployment/src/runtime_mode.mjs": "81e2d5b9b9392252398c9f63238cd41cd8aabe47caf50c7bdfb0bd8d14f3bd3a",
+  "deployment/src/shadow_session.mjs": "e1f6fe4ded7838c0270f737667f128fb714012925e09f4cd9072f0e6b99cdb2f",
+  "deployment/src/ingest_state.mjs": "d896b71991341465ef8870ac0b031758da35db0b8189747de76c3fc5cecbc6dd",
+  "deployment/src/detector_stream.mjs": "4cf97f82544c70399ffedf600752a1f1276413fd9b684b29ecbe88a0f455b484",
+  "smartmuscle/coaching/review.py": "cd83a862441f860e2ae2990aa2fda2fc6a29d6071913911985ff09733dbc0fcb"
+ },
+ "how": "git archive HEAD to /tmp/a18_batch7_retry1_old; hashes match reports/codex_review/batch7_01/reviewed.sha256",
+ "old_probe_node_equals_reviewed": true,
+ "old_probe_py_equals_reviewed": true
+}

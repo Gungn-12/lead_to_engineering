@@ -1,0 +1,673 @@
+...........................................................F............ [  5%]
+........................................................................ [ 10%]
+........................................................................ [ 16%]
+........................................................................ [ 21%]
+........................................................................ [ 27%]
+........................................................................ [ 32%]
+........................................................................ [ 38%]
+........................................................................ [ 43%]
+........................................................................ [ 49%]
+.................................................................F...... [ 54%]
+........................................................................ [ 60%]
+........................................................................ [ 65%]
+........................................................................ [ 71%]
+........................................................................ [ 76%]
+........................................................................ [ 82%]
+........................................................................ [ 87%]
+........................................................................ [ 93%]
+..............EEEEEEEEEEFEEEEEEEEEEFEEEEEEEEEEE......................... [ 98%]
+....................                                                     [100%]
+==================================== ERRORS ====================================
+_______________ ERROR at setup of test_batch7b_summary_and_scope _______________
+tests/unit/A18/test_batch7_7b_acceptance.py:21: in result
+    return run_batch7_7b_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:334: in run_batch7_7b_acceptance
+    actual08, local, local0, parity_object = _probe_mirror_and_scope(E)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:274: in _probe_mirror_and_scope
+    local = load_json(E / MIRROR_LOCAL); local0 = load_json(E / "experiments/A17/7b/local_injection_7b_result.json")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7b/copied_tree/experiments/A17/7b/local_injection_7b_result.json'
+____ ERROR at setup of test_batch7b_fixed_stream_identity_and_decode_parity ____
+tests/unit/A18/test_batch7_7b_acceptance.py:21: in result
+    return run_batch7_7b_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:334: in run_batch7_7b_acceptance
+    actual08, local, local0, parity_object = _probe_mirror_and_scope(E)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:274: in _probe_mirror_and_scope
+    local = load_json(E / MIRROR_LOCAL); local0 = load_json(E / "experiments/A17/7b/local_injection_7b_result.json")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7b/copied_tree/experiments/A17/7b/local_injection_7b_result.json'
+______ ERROR at setup of test_batch7b_ingest_watermarks_time_and_metadata ______
+tests/unit/A18/test_batch7_7b_acceptance.py:21: in result
+    return run_batch7_7b_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:334: in run_batch7_7b_acceptance
+    actual08, local, local0, parity_object = _probe_mirror_and_scope(E)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:274: in _probe_mirror_and_scope
+    local = load_json(E / MIRROR_LOCAL); local0 = load_json(E / "experiments/A17/7b/local_injection_7b_result.json")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7b/copied_tree/experiments/A17/7b/local_injection_7b_result.json'
+______ ERROR at setup of test_batch7b_detector_boxes_candidate_and_state _______
+tests/unit/A18/test_batch7_7b_acceptance.py:21: in result
+    return run_batch7_7b_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:334: in run_batch7_7b_acceptance
+    actual08, local, local0, parity_object = _probe_mirror_and_scope(E)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:274: in _probe_mirror_and_scope
+    local = load_json(E / MIRROR_LOCAL); local0 = load_json(E / "experiments/A17/7b/local_injection_7b_result.json")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7b/copied_tree/experiments/A17/7b/local_injection_7b_result.json'
+___________ ERROR at setup of test_batch7b_final_flush_and_snapshot ____________
+tests/unit/A18/test_batch7_7b_acceptance.py:21: in result
+    return run_batch7_7b_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:334: in run_batch7_7b_acceptance
+    actual08, local, local0, parity_object = _probe_mirror_and_scope(E)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:274: in _probe_mirror_and_scope
+    local = load_json(E / MIRROR_LOCAL); local0 = load_json(E / "experiments/A17/7b/local_injection_7b_result.json")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7b/copied_tree/experiments/A17/7b/local_injection_7b_result.json'
+______ ERROR at setup of test_batch7b_shadow_no_duplicate_count_or_audio _______
+tests/unit/A18/test_batch7_7b_acceptance.py:21: in result
+    return run_batch7_7b_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:334: in run_batch7_7b_acceptance
+    actual08, local, local0, parity_object = _probe_mirror_and_scope(E)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:274: in _probe_mirror_and_scope
+    local = load_json(E / MIRROR_LOCAL); local0 = load_json(E / "experiments/A17/7b/local_injection_7b_result.json")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7b/copied_tree/experiments/A17/7b/local_injection_7b_result.json'
+_______ ERROR at setup of test_batch7b_shadow_guard_no_takeover_exports ________
+tests/unit/A18/test_batch7_7b_acceptance.py:21: in result
+    return run_batch7_7b_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:334: in run_batch7_7b_acceptance
+    actual08, local, local0, parity_object = _probe_mirror_and_scope(E)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:274: in _probe_mirror_and_scope
+    local = load_json(E / MIRROR_LOCAL); local0 = load_json(E / "experiments/A17/7b/local_injection_7b_result.json")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7b/copied_tree/experiments/A17/7b/local_injection_7b_result.json'
+___________ ERROR at setup of test_batch7b_mirror_tests_parity_logs ____________
+tests/unit/A18/test_batch7_7b_acceptance.py:21: in result
+    return run_batch7_7b_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:334: in run_batch7_7b_acceptance
+    actual08, local, local0, parity_object = _probe_mirror_and_scope(E)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:274: in _probe_mirror_and_scope
+    local = load_json(E / MIRROR_LOCAL); local0 = load_json(E / "experiments/A17/7b/local_injection_7b_result.json")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7b/copied_tree/experiments/A17/7b/local_injection_7b_result.json'
+_______ ERROR at setup of test_batch7b_routing_and_local_injection_scope _______
+tests/unit/A18/test_batch7_7b_acceptance.py:21: in result
+    return run_batch7_7b_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:334: in run_batch7_7b_acceptance
+    actual08, local, local0, parity_object = _probe_mirror_and_scope(E)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:274: in _probe_mirror_and_scope
+    local = load_json(E / MIRROR_LOCAL); local0 = load_json(E / "experiments/A17/7b/local_injection_7b_result.json")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7b/copied_tree/experiments/A17/7b/local_injection_7b_result.json'
+_ ERROR at setup of test_batch7b_difference_audit_is_null_and_tamper_is_located _
+tests/unit/A18/test_batch7_7b_acceptance.py:21: in result
+    return run_batch7_7b_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:334: in run_batch7_7b_acceptance
+    actual08, local, local0, parity_object = _probe_mirror_and_scope(E)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:274: in _probe_mirror_and_scope
+    local = load_json(E / MIRROR_LOCAL); local0 = load_json(E / "experiments/A17/7b/local_injection_7b_result.json")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7b/copied_tree/experiments/A17/7b/local_injection_7b_result.json'
+__ ERROR at setup of test_batch7b_json_serializable_and_evidence_paths_exist ___
+tests/unit/A18/test_batch7_7b_acceptance.py:21: in result
+    return run_batch7_7b_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:334: in run_batch7_7b_acceptance
+    actual08, local, local0, parity_object = _probe_mirror_and_scope(E)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:274: in _probe_mirror_and_scope
+    local = load_json(E / MIRROR_LOCAL); local0 = load_json(E / "experiments/A17/7b/local_injection_7b_result.json")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7b/copied_tree/experiments/A17/7b/local_injection_7b_result.json'
+_____ ERROR at setup of test_batch7c_summary_scope_and_no_false_end_to_end _____
+tests/unit/A18/test_batch7_7c_acceptance.py:18: in result
+    return run_batch7_7c_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7c.py:236: in run_batch7_7c_acceptance
+    actuals, cfg, ref, node, parity, mode, probe = _probe_7c(E, expected)
+                                                   ^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7c.py:177: in _probe_7c
+    p7a = load_json(root / MIRROR / "experiments/A17/7a/node_parity_7a_result.json")["summary"]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7c/copied_tree/experiments/A17/7a/node_parity_7a_result.json'
+________ ERROR at setup of test_batch7c_versions_thresholds_and_config _________
+tests/unit/A18/test_batch7_7c_acceptance.py:18: in result
+    return run_batch7_7c_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7c.py:236: in run_batch7_7c_acceptance
+    actuals, cfg, ref, node, parity, mode, probe = _probe_7c(E, expected)
+                                                   ^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7c.py:177: in _probe_7c
+    p7a = load_json(root / MIRROR / "experiments/A17/7a/node_parity_7a_result.json")["summary"]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7c/copied_tree/experiments/A17/7a/node_parity_7a_result.json'
+________ ERROR at setup of test_batch7c_14_decisions_deep_equal_python _________
+tests/unit/A18/test_batch7_7c_acceptance.py:18: in result
+    return run_batch7_7c_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7c.py:236: in run_batch7_7c_acceptance
+    actuals, cfg, ref, node, parity, mode, probe = _probe_7c(E, expected)
+                                                   ^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7c.py:177: in _probe_7c
+    p7a = load_json(root / MIRROR / "experiments/A17/7a/node_parity_7a_result.json")["summary"]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7c/copied_tree/experiments/A17/7a/node_parity_7a_result.json'
+__ ERROR at setup of test_batch7c_suppression_priority_and_fallback_semantics __
+tests/unit/A18/test_batch7_7c_acceptance.py:18: in result
+    return run_batch7_7c_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7c.py:236: in run_batch7_7c_acceptance
+    actuals, cfg, ref, node, parity, mode, probe = _probe_7c(E, expected)
+                                                   ^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7c.py:177: in _probe_7c
+    p7a = load_json(root / MIRROR / "experiments/A17/7a/node_parity_7a_result.json")["summary"]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7c/copied_tree/experiments/A17/7a/node_parity_7a_result.json'
+______________ ERROR at setup of test_batch7c_ledger_and_history _______________
+tests/unit/A18/test_batch7_7c_acceptance.py:18: in result
+    return run_batch7_7c_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7c.py:236: in run_batch7_7c_acceptance
+    actuals, cfg, ref, node, parity, mode, probe = _probe_7c(E, expected)
+                                                   ^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7c.py:177: in _probe_7c
+    p7a = load_json(root / MIRROR / "experiments/A17/7a/node_parity_7a_result.json")["summary"]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7c/copied_tree/experiments/A17/7a/node_parity_7a_result.json'
+__ ERROR at setup of test_batch7c_audio_speak_once_and_no_audio_side_effects ___
+tests/unit/A18/test_batch7_7c_acceptance.py:18: in result
+    return run_batch7_7c_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7c.py:236: in run_batch7_7c_acceptance
+    actuals, cfg, ref, node, parity, mode, probe = _probe_7c(E, expected)
+                                                   ^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7c.py:177: in _probe_7c
+    p7a = load_json(root / MIRROR / "experiments/A17/7a/node_parity_7a_result.json")["summary"]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7c/copied_tree/experiments/A17/7a/node_parity_7a_result.json'
+_________ ERROR at setup of test_batch7c_mode_failclosed_and_rollback __________
+tests/unit/A18/test_batch7_7c_acceptance.py:18: in result
+    return run_batch7_7c_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7c.py:236: in run_batch7_7c_acceptance
+    actuals, cfg, ref, node, parity, mode, probe = _probe_7c(E, expected)
+                                                   ^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7c.py:177: in _probe_7c
+    p7a = load_json(root / MIRROR / "experiments/A17/7a/node_parity_7a_result.json")["summary"]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7c/copied_tree/experiments/A17/7a/node_parity_7a_result.json'
+__________ ERROR at setup of test_batch7c_regressions_and_W_unchanged __________
+tests/unit/A18/test_batch7_7c_acceptance.py:18: in result
+    return run_batch7_7c_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7c.py:236: in run_batch7_7c_acceptance
+    actuals, cfg, ref, node, parity, mode, probe = _probe_7c(E, expected)
+                                                   ^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7c.py:177: in _probe_7c
+    p7a = load_json(root / MIRROR / "experiments/A17/7a/node_parity_7a_result.json")["summary"]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7c/copied_tree/experiments/A17/7a/node_parity_7a_result.json'
+_____________ ERROR at setup of test_batch7c_blocked_missing_scope _____________
+tests/unit/A18/test_batch7_7c_acceptance.py:18: in result
+    return run_batch7_7c_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7c.py:236: in run_batch7_7c_acceptance
+    actuals, cfg, ref, node, parity, mode, probe = _probe_7c(E, expected)
+                                                   ^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7c.py:177: in _probe_7c
+    p7a = load_json(root / MIRROR / "experiments/A17/7a/node_parity_7a_result.json")["summary"]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7c/copied_tree/experiments/A17/7a/node_parity_7a_result.json'
+__ ERROR at setup of test_batch7c_json_serializable_and_evidence_paths_exist ___
+tests/unit/A18/test_batch7_7c_acceptance.py:18: in result
+    return run_batch7_7c_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7c.py:236: in run_batch7_7c_acceptance
+    actuals, cfg, ref, node, parity, mode, probe = _probe_7c(E, expected)
+                                                   ^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7c.py:177: in _probe_7c
+    p7a = load_json(root / MIRROR / "experiments/A17/7a/node_parity_7a_result.json")["summary"]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7c/copied_tree/experiments/A17/7a/node_parity_7a_result.json'
+___________ ERROR at setup of test_batch7_overall_checklist_summary ____________
+tests/unit/A18/test_batch7_overall_acceptance.py:17: in result
+    return run_batch7_overall_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_overall.py:131: in run_batch7_overall_acceptance
+    a7b = run_batch7_7b_acceptance(E)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:334: in run_batch7_7b_acceptance
+    actual08, local, local0, parity_object = _probe_mirror_and_scope(E)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:274: in _probe_mirror_and_scope
+    local = load_json(E / MIRROR_LOCAL); local0 = load_json(E / "experiments/A17/7b/local_injection_7b_result.json")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7b/copied_tree/experiments/A17/7b/local_injection_7b_result.json'
+____________ ERROR at setup of test_batch7_overall_round_summaries _____________
+tests/unit/A18/test_batch7_overall_acceptance.py:17: in result
+    return run_batch7_overall_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_overall.py:131: in run_batch7_overall_acceptance
+    a7b = run_batch7_7b_acceptance(E)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:334: in run_batch7_7b_acceptance
+    actual08, local, local0, parity_object = _probe_mirror_and_scope(E)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:274: in _probe_mirror_and_scope
+    local = load_json(E / MIRROR_LOCAL); local0 = load_json(E / "experiments/A17/7b/local_injection_7b_result.json")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7b/copied_tree/experiments/A17/7b/local_injection_7b_result.json'
+________ ERROR at setup of test_batch7_overall_a1701_blocked_full_chain ________
+tests/unit/A18/test_batch7_overall_acceptance.py:17: in result
+    return run_batch7_overall_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_overall.py:131: in run_batch7_overall_acceptance
+    a7b = run_batch7_7b_acceptance(E)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:334: in run_batch7_7b_acceptance
+    actual08, local, local0, parity_object = _probe_mirror_and_scope(E)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:274: in _probe_mirror_and_scope
+    local = load_json(E / MIRROR_LOCAL); local0 = load_json(E / "experiments/A17/7b/local_injection_7b_result.json")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7b/copied_tree/experiments/A17/7b/local_injection_7b_result.json'
+___________ ERROR at setup of test_batch7_overall_a1702_layered_pass ___________
+tests/unit/A18/test_batch7_overall_acceptance.py:17: in result
+    return run_batch7_overall_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_overall.py:131: in run_batch7_overall_acceptance
+    a7b = run_batch7_7b_acceptance(E)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:334: in run_batch7_7b_acceptance
+    actual08, local, local0, parity_object = _probe_mirror_and_scope(E)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:274: in _probe_mirror_and_scope
+    local = load_json(E / MIRROR_LOCAL); local0 = load_json(E / "experiments/A17/7b/local_injection_7b_result.json")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7b/copied_tree/experiments/A17/7b/local_injection_7b_result.json'
+_____ ERROR at setup of test_batch7_overall_a1703_blocked_threshold_chain ______
+tests/unit/A18/test_batch7_overall_acceptance.py:17: in result
+    return run_batch7_overall_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_overall.py:131: in run_batch7_overall_acceptance
+    a7b = run_batch7_7b_acceptance(E)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:334: in run_batch7_7b_acceptance
+    actual08, local, local0, parity_object = _probe_mirror_and_scope(E)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:274: in _probe_mirror_and_scope
+    local = load_json(E / MIRROR_LOCAL); local0 = load_json(E / "experiments/A17/7b/local_injection_7b_result.json")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7b/copied_tree/experiments/A17/7b/local_injection_7b_result.json'
+____ ERROR at setup of test_batch7_overall_a1704_three_rounds_and_boundary _____
+tests/unit/A18/test_batch7_overall_acceptance.py:17: in result
+    return run_batch7_overall_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_overall.py:131: in run_batch7_overall_acceptance
+    a7b = run_batch7_7b_acceptance(E)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:334: in run_batch7_7b_acceptance
+    actual08, local, local0, parity_object = _probe_mirror_and_scope(E)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:274: in _probe_mirror_and_scope
+    local = load_json(E / MIRROR_LOCAL); local0 = load_json(E / "experiments/A17/7b/local_injection_7b_result.json")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7b/copied_tree/experiments/A17/7b/local_injection_7b_result.json'
+____ ERROR at setup of test_batch7_overall_all_no_scale_algorithms_resolve _____
+tests/unit/A18/test_batch7_overall_acceptance.py:17: in result
+    return run_batch7_overall_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_overall.py:131: in run_batch7_overall_acceptance
+    a7b = run_batch7_7b_acceptance(E)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:334: in run_batch7_7b_acceptance
+    actual08, local, local0, parity_object = _probe_mirror_and_scope(E)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:274: in _probe_mirror_and_scope
+    local = load_json(E / MIRROR_LOCAL); local0 = load_json(E / "experiments/A17/7b/local_injection_7b_result.json")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7b/copied_tree/experiments/A17/7b/local_injection_7b_result.json'
+___ ERROR at setup of test_batch7_overall_tests_and_minimal_failure_example ____
+tests/unit/A18/test_batch7_overall_acceptance.py:17: in result
+    return run_batch7_overall_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_overall.py:131: in run_batch7_overall_acceptance
+    a7b = run_batch7_7b_acceptance(E)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:334: in run_batch7_7b_acceptance
+    actual08, local, local0, parity_object = _probe_mirror_and_scope(E)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:274: in _probe_mirror_and_scope
+    local = load_json(E / MIRROR_LOCAL); local0 = load_json(E / "experiments/A17/7b/local_injection_7b_result.json")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7b/copied_tree/experiments/A17/7b/local_injection_7b_result.json'
+________ ERROR at setup of test_batch7_overall_baseline_digest_verified ________
+tests/unit/A18/test_batch7_overall_acceptance.py:17: in result
+    return run_batch7_overall_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_overall.py:131: in run_batch7_overall_acceptance
+    a7b = run_batch7_7b_acceptance(E)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:334: in run_batch7_7b_acceptance
+    actual08, local, local0, parity_object = _probe_mirror_and_scope(E)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:274: in _probe_mirror_and_scope
+    local = load_json(E / MIRROR_LOCAL); local0 = load_json(E / "experiments/A17/7b/local_injection_7b_result.json")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7b/copied_tree/experiments/A17/7b/local_injection_7b_result.json'
+________ ERROR at setup of test_batch7_overall_blockers_scope_and_json _________
+tests/unit/A18/test_batch7_overall_acceptance.py:17: in result
+    return run_batch7_overall_acceptance(ROOT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_overall.py:131: in run_batch7_overall_acceptance
+    a7b = run_batch7_7b_acceptance(E)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:334: in run_batch7_7b_acceptance
+    actual08, local, local0, parity_object = _probe_mirror_and_scope(E)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:274: in _probe_mirror_and_scope
+    local = load_json(E / MIRROR_LOCAL); local0 = load_json(E / "experiments/A17/7b/local_injection_7b_result.json")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7b/copied_tree/experiments/A17/7b/local_injection_7b_result.json'
+=================================== FAILURES ===================================
+_______________ test_expected_values_regenerate_byte_identically _______________
+tests/regression/test_a18_acceptance_regression.py:33: in test_expected_values_regenerate_byte_identically
+    assert proc.returncode == 0, (proc.stdout[-2000:], proc.stderr[-2000:])
+E   AssertionError: ('OK tests/fixtures/acceptance/expected/coverage_cases.v1.json
+E     OK tests/fixtures/acceptance/expected/box_closure_case...usal/future_tamper_case.v1.json
+E     OK tests/fixtures/acceptance/counterexamples/causal/label_shuffle_case.v1.json
+E     ', '')
+E   assert 1 == 0
+E    +  where 1 = CompletedProcess(args=['/opt/anaconda3/bin/python3', '-B', 'experiments/A18/batch2_round1/build_expected.py'], returnc...ture_tamper_case.v1.json\nOK tests/fixtures/acceptance/counterexamples/causal/label_shuffle_case.v1.json\n', stderr='').returncode
+__ test_real_a09_b5_events_a10_b5_class_and_a13_minimum_drive_a11_curl_route ___
+tests/unit/A11/test_a11_batch5_integration.py:83: in test_real_a09_b5_events_a10_b5_class_and_a13_minimum_drive_a11_curl_route
+    assert A09_VERSION == "A09-B5-R1"
+E   AssertionError: assert 'A09-B6-R1' == 'A09-B5-R1'
+E     
+E     - A09-B5-R1
+E     ?      ^
+E     + A09-B6-R1
+E     ?      ^
+___________________ test_batch7b_tampered_expected_detected ____________________
+tests/unit/A18/test_batch7_7b_acceptance.py:201: in test_batch7b_tampered_expected_detected
+    r = run_batch7_7b_acceptance(ROOT)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:334: in run_batch7_7b_acceptance
+    actual08, local, local0, parity_object = _probe_mirror_and_scope(E)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7b.py:274: in _probe_mirror_and_scope
+    local = load_json(E / MIRROR_LOCAL); local0 = load_json(E / "experiments/A17/7b/local_injection_7b_result.json")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/unit/A18/test_batch7_7b_acceptance.py:194: in tampered
+    data = real_load(path)
+           ^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7b/copied_tree/experiments/A17/7b/local_injection_7b_result.json'
+___________________ test_batch7c_tampered_expected_detected ____________________
+tests/unit/A18/test_batch7_7c_acceptance.py:166: in test_batch7c_tampered_expected_detected
+    r = run_batch7_7c_acceptance(ROOT)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7c.py:236: in run_batch7_7c_acceptance
+    actuals, cfg, ref, node, parity, mode, probe = _probe_7c(E, expected)
+                                                   ^^^^^^^^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/batch7_7c.py:177: in _probe_7c
+    p7a = load_json(root / MIRROR / "experiments/A17/7a/node_parity_7a_result.json")["summary"]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/unit/A18/test_batch7_7c_acceptance.py:159: in tampered
+    data = real_load(path)
+           ^^^^^^^^^^^^^^^
+tests/integration/a18_acceptance/common.py:89: in load_json
+    with Path(path).open("r", encoding="utf-8") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_01/check/第一轮算法实现/experiments/A18/batch7_7c/copied_tree/experiments/A17/7a/node_parity_7a_result.json'
+=========================== short test summary info ============================
+FAILED tests/regression/test_a18_acceptance_regression.py::test_expected_values_regenerate_byte_identically
+FAILED tests/unit/A11/test_a11_batch5_integration.py::test_real_a09_b5_events_a10_b5_class_and_a13_minimum_drive_a11_curl_route
+FAILED tests/unit/A18/test_batch7_7b_acceptance.py::test_batch7b_tampered_expected_detected
+FAILED tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_tampered_expected_detected
+ERROR tests/unit/A18/test_batch7_7b_acceptance.py::test_batch7b_summary_and_scope
+ERROR tests/unit/A18/test_batch7_7b_acceptance.py::test_batch7b_fixed_stream_identity_and_decode_parity
+ERROR tests/unit/A18/test_batch7_7b_acceptance.py::test_batch7b_ingest_watermarks_time_and_metadata
+ERROR tests/unit/A18/test_batch7_7b_acceptance.py::test_batch7b_detector_boxes_candidate_and_state
+ERROR tests/unit/A18/test_batch7_7b_acceptance.py::test_batch7b_final_flush_and_snapshot
+ERROR tests/unit/A18/test_batch7_7b_acceptance.py::test_batch7b_shadow_no_duplicate_count_or_audio
+ERROR tests/unit/A18/test_batch7_7b_acceptance.py::test_batch7b_shadow_guard_no_takeover_exports
+ERROR tests/unit/A18/test_batch7_7b_acceptance.py::test_batch7b_mirror_tests_parity_logs
+ERROR tests/unit/A18/test_batch7_7b_acceptance.py::test_batch7b_routing_and_local_injection_scope
+ERROR tests/unit/A18/test_batch7_7b_acceptance.py::test_batch7b_difference_audit_is_null_and_tamper_is_located
+ERROR tests/unit/A18/test_batch7_7b_acceptance.py::test_batch7b_json_serializable_and_evidence_paths_exist
+ERROR tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_summary_scope_and_no_false_end_to_end
+ERROR tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_versions_thresholds_and_config
+ERROR tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_14_decisions_deep_equal_python
+ERROR tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_suppression_priority_and_fallback_semantics
+ERROR tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_ledger_and_history
+ERROR tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_audio_speak_once_and_no_audio_side_effects
+ERROR tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_mode_failclosed_and_rollback
+ERROR tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_regressions_and_W_unchanged
+ERROR tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_blocked_missing_scope
+ERROR tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_json_serializable_and_evidence_paths_exist
+ERROR tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_checklist_summary
+ERROR tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_round_summaries
+ERROR tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_a1701_blocked_full_chain
+ERROR tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_a1702_layered_pass
+ERROR tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_a1703_blocked_threshold_chain
+ERROR tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_a1704_three_rounds_and_boundary
+ERROR tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_all_no_scale_algorithms_resolve
+ERROR tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_tests_and_minimal_failure_example
+ERROR tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_baseline_digest_verified
+ERROR tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_blockers_scope_and_json
+4 failed, 1281 passed, 31 errors in 40.59s

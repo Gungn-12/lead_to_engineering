@@ -1,0 +1,38 @@
+{
+ "schema_version": "a18.batch7_13.evidence_index.v1",
+ "generated_at_utc": "2026-12-23T01:16:30+00:00",
+ "input_records": [
+  "input_sha256_before.json",
+  "input_sha256_after.json"
+ ],
+ "outputs": {
+  "historical_matrix": "historical_matrix.json",
+  "baseline_plan": "baseline_plan.md",
+  "H1": "h1_prepare_anchor_audit.json",
+  "H2": "h2_gap01_probe.json",
+  "H3": "h3_version_series_audit.json",
+  "H4_H5": "h45_7c_audit.json",
+  "H6": "h6_tamper_setdiff.json",
+  "H7": "h7_overall_propagation.json",
+  "H8": "h8_baseline_recalc.json",
+  "regression_delta": "historical_regression_delta.json",
+  "commands": "commands.json",
+  "manifest": "file_manifest.sha256",
+  "readme": "README.md",
+  "result_for_codex": "result_for_codex.json",
+  "input_before": "input_sha256_before.json",
+  "input_after": "input_sha256_after.json",
+  "run_log": "run_audit.log",
+  "run_err": "run_audit.err",
+  "run_exit": "run_audit.exit",
+  "scope_check": "scope_check.txt"
+ },
+ "tool_inputs_read_only": [
+  "reports/codex_review/batch7_13/*",
+  "reports/codex_review/batch7_12/pytest.log",
+  "tests/**",
+  "experiments/A00/batch7_prepare/*",
+  "experiments/A16/round2/round2_integration_evidence.json",
+  "experiments/A00/batch7_integration/batch8_baseline_digest.v1.json"
+ ]
+}

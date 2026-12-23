@@ -1,0 +1,244 @@
+{
+  "all_ok": false,
+  "audit": "A00-B7-I1 batch-seven integration / 7C / overall review",
+  "baseline_digest_file": "batch8_baseline_digest.v1.json",
+  "baseline_summary": {
+    "bundle_count": 8,
+    "bundle_index_sha256": "eda6dac6e57774ef41b713cbb37bf03df925a08e29e4753995249cfa0b85c736",
+    "configs": {
+      "A16_threshold_source": "a01aa629761d8fecb34d3b9541e4e1529cae78ed63954e91bb2686156c02773a",
+      "A17_7a": "269ab24205e9965641ece90efd32e77af83cd85994a094e057507cd7d7dbe110",
+      "A17_7b": "fac7275d47cdab39d738557249a827d92835a6326b099b2232328c22443a9903",
+      "A17_7c": "57f05cf353ab16ffcdaee4f445a1605751b5a572c4c85aaf1252d74f20abb7cc"
+    },
+    "fixed_replay_sha256": "2de1a327644a59836459bd6934f0e543a1f1c4e23e4a3f040cfa6370842589d1"
+  },
+  "checks": {
+    "a17_current_manifest_137_ok": true,
+    "a17_python_tests_pass": true,
+    "a19_not_included": true,
+    "all_18_algorithm_entries_present": true,
+    "baseline_digest_written": true,
+    "batch7_prepare_revalidated": true,
+    "bundle_index_8_real_2_fixture": true,
+    "mode_7c_30_pass": true,
+    "no_scale_chain_audit_recorded": true,
+    "node_tests_65_pass": true,
+    "parity_7a_86": true,
+    "parity_7b_29": true,
+    "parity_7c_23": true,
+    "production_takeover_closed": true,
+    "python_excluding_stale_1294": true,
+    "shadow_7b_zero_writes": true,
+    "test_partition": true,
+    "w_core_files_unchanged": true
+  },
+  "first_divergence": {
+    "classification": "stale_A09_version_pin_not_business_regression",
+    "failure": "assert 'A09-B6-R1' == 'A09-B5-R1'",
+    "location": "tests/unit/A11/test_a11_batch5_integration.py:83-84",
+    "next_action": "A11 refresh the old A09 pin or assert capability; A00 does not edit A11.",
+    "nodeid": "tests.unit.A11.test_a11_batch5_integration::test_real_a09_b5_events_a10_b5_class_and_a13_minimum_drive_a11_curl_route",
+    "owner": "A11"
+  },
+  "full_suite_ok": false,
+  "no_scale_chain": {
+    "file": "no_scale_chain_audit.json",
+    "full_no_scale_chain_complete": false,
+    "why_not_complete": [
+      "JS A09 RepetitionLedger/split/revision is not ported",
+      "JS A11 phase is not ported",
+      "JS A16 reference/review/update and qualified production outlet are not ported",
+      "A18 has not delivered 7C/overall acceptance",
+      "A11 stale A09 version pin leaves full Python suite 1 failed"
+    ]
+  },
+  "node_outputs": {
+    "7a": {
+      "failed": 0,
+      "max_abs_diff_any_float": 1.7763568394002505e-15,
+      "ok": true,
+      "passed": 86,
+      "total_checks": 86
+    },
+    "7b": {
+      "failed": 0,
+      "first_divergence": null,
+      "max_abs_diff_any_float": 0,
+      "ok": true,
+      "passed": 29,
+      "total_checks": 29
+    },
+    "7b_final": {
+      "available_at_ms": 7500,
+      "candidates": [],
+      "complete": true,
+      "coverage_complete": true,
+      "diagnostics": [],
+      "pending": null,
+      "state": "rest",
+      "status": "finalized",
+      "watermark_ms": 7500
+    },
+    "7b_not_in_js_scope": [
+      "A09 RepetitionLedger (global clustering/split/revision) is NOT ported to JS; python_reference_7b.a09 is the oracle from the same raw stream",
+      "A11 turn_candidates/resolve_phases is NOT ported to JS; python_reference_7b.a11 is the oracle from the same raw stream",
+      "A16 prompt/feedback, takeover/rollback = 7C, not implemented"
+    ],
+    "7b_stats": {
+      "acceptedSteps": 75,
+      "audioCalls": 0,
+      "blocksDecoded": 75,
+      "boxes": 75,
+      "candidates": 1,
+      "countWrites": 0,
+      "decodeErrors": 0,
+      "duplicateSteps": 0,
+      "ledgerWrites": 0,
+      "promptWrites": 0,
+      "sessionMismatchSteps": 0
+    },
+    "7c": {
+      "failed": 0,
+      "first_divergence": null,
+      "ok": true,
+      "passed": 23,
+      "total_checks": 23
+    },
+    "7c_mode": {
+      "failed": 0,
+      "ok": true,
+      "passed": 30,
+      "total_checks": 30
+    }
+  },
+  "overall_acceptance": {
+    "A17_final_claim_boundary": "7C prompt layer testable / production takeover closed; JS A09/A11 and A16 reference/review/update not ported",
+    "a18_7a": {
+      "blocked": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "not_run": 0,
+      "pass": 10,
+      "total": 10
+    },
+    "a18_7b": {
+      "blocked": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "not_run": 1,
+      "pass": 10,
+      "total": 11
+    },
+    "a18_7b_full_complete": false,
+    "a18_7b_verdict": "shadow candidate path pass; full event revision/phase and 7C not complete (7B-11 not_run)",
+    "a18_7c_acceptance_present": false,
+    "decision": "not_complete_pending_A18_7C_and_JS_A09_A11_A16_ports"
+  },
+  "rollback": {
+    "checks": {
+      "after_rollback_outlets_not_called": true,
+      "old_session_readable_after_rollback": true,
+      "re_takeover_still_requires_explicit": true,
+      "rollback_from_shadow_closes": true,
+      "rollback_returns_to_previous_shadow": true,
+      "rollback_when_closed_throws": true,
+      "takeover_needs_explicit_true": true
+    },
+    "meaning": "rollback was verified only in the explicit testOnly fixture state machine; production takeover remains fail-closed (no qualified path).",
+    "production_qualified_paths": [],
+    "testOnlyHarness": true
+  },
+  "scope_checks_ok": true,
+  "status": "BLOCKED_BY_A11_STALE_PIN_AND_7C_ACCEPTANCE_NOT_RUN",
+  "tests": {
+    "node": {
+      "failed": 0,
+      "passed": 65,
+      "tests": 65
+    },
+    "python_A17": {
+      "errors": 0,
+      "failure_details": [],
+      "failures": 0,
+      "file": "experiments/A00/batch7_integration/test_results_a17.xml",
+      "skipped": 0,
+      "tests": 22,
+      "time_s": 2.032
+    },
+    "python_all": {
+      "errors": 0,
+      "failure_details": [
+        {
+          "message": "AssertionError: assert 'A09-B6-R1' == 'A09-B5-R1'\n  \n  - A09-B5-R1\n  ?      ^\n  + A09-B6-R1\n  ?      ^",
+          "nodeid": "tests.unit.A11.test_a11_batch5_integration::test_real_a09_b5_events_a10_b5_class_and_a13_minimum_drive_a11_curl_route"
+        }
+      ],
+      "failures": 1,
+      "file": "experiments/A00/batch7_integration/test_results_all.xml",
+      "skipped": 0,
+      "tests": 1295,
+      "time_s": 36.932
+    },
+    "python_excluding_a11_stale": {
+      "errors": 0,
+      "failure_details": [],
+      "failures": 0,
+      "file": "experiments/A00/batch7_integration/test_results_all_excluding_a11_stale.xml",
+      "skipped": 0,
+      "tests": 1294,
+      "time_s": 37.107
+    }
+  },
+  "versions": {
+    "A16_threshold_source": "A16-CFG-B6-R2",
+    "A17_7a": "A17-B7A-R1",
+    "A17_7b": "A17-B7B-R1",
+    "A17_7c": "A17-B7C-R1",
+    "a19_included": false,
+    "contract": "1.0.0",
+    "node": "v24.15.0",
+    "python": "3.13.9"
+  },
+  "w_original_app": {
+    "audited_root": "/Users/huangleran/Desktop/lead_to_engineering/工程文档/1. 软件部分/SmartMuscle-source",
+    "files": {
+      "W/assets/studio/camera.js": {
+        "actual_sha256": "cd79bee8790e74dfa444fcf4d3c25068a7cd665e5ad752d1a53b9817872a8f48",
+        "expected_sha256": "cd79bee8790e74dfa444fcf4d3c25068a7cd665e5ad752d1a53b9817872a8f48",
+        "unchanged": true
+      },
+      "W/assets/studio/engine.js": {
+        "actual_sha256": "0736fa3df1a181133c3a2b1504a0babf528967b6135d6520cd8d733bb669d002",
+        "expected_sha256": "0736fa3df1a181133c3a2b1504a0babf528967b6135d6520cd8d733bb669d002",
+        "unchanged": true
+      },
+      "W/assets/studio/filters.js": {
+        "actual_sha256": "b68ac1ffcd597cca023dc4d8390e865dd6ff3cf89f57c97074045c4f59f8d3b4",
+        "expected_sha256": "b68ac1ffcd597cca023dc4d8390e865dd6ff3cf89f57c97074045c4f59f8d3b4",
+        "unchanged": true
+      },
+      "W/assets/studio/index.src.html": {
+        "actual_sha256": "666cdac5f7c5a77ca4613667d1075238d4483392d1f8c2f2749076398de8ff48",
+        "expected_sha256": "666cdac5f7c5a77ca4613667d1075238d4483392d1f8c2f2749076398de8ff48",
+        "unchanged": true
+      },
+      "W/assets/studio/smartmuscle-protocol.js": {
+        "actual_sha256": "28f5909d3f73440dadee05c8ebd8a2b1c155a09cce7b136e769c42e2773beb37",
+        "expected_sha256": "28f5909d3f73440dadee05c8ebd8a2b1c155a09cce7b136e769c42e2773beb37",
+        "unchanged": true
+      }
+    },
+    "patch_dry_run": {
+      "w_prompt_takeover_wiring.proposed.patch": {
+        "applied": false,
+        "exit_code": 0
+      },
+      "w_shadow_wiring.proposed.patch": {
+        "applied": false,
+        "exit_code": 0
+      }
+    },
+    "scope": "A17-audited 5 W studio core files; patch files not applied"
+  }
+}

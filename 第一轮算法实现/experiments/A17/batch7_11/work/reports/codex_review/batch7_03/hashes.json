@@ -1,0 +1,59 @@
+{
+  "a00_digest": "1f96240e93dfbfd3643e86613a13ad9b8c0ea198a5036b4f23c59f7dff76168e",
+  "matches_a18_record": true,
+  "a00_references": {
+    "files": 21,
+    "failed": [
+      "configs/A16/coaching.v1.json"
+    ]
+  },
+  "contract": {
+    "files": 6,
+    "failed": []
+  },
+  "card": {
+    "files": 546,
+    "failed": []
+  },
+  "weight": {
+    "files": 546,
+    "failed": []
+  },
+  "bundles": {
+    "files": 20,
+    "failed": []
+  },
+  "app": {
+    "files": 5,
+    "failed": []
+  },
+  "7c_manifest": {
+    "files": 137,
+    "failed": [
+      "deployment/README.md",
+      "deployment/cli/demo_first_divergence_7a.mjs",
+      "deployment/cli/real_threshold_parity_7a.mjs",
+      "deployment/cli/run_7b_parity.mjs",
+      "deployment/cli/run_7c_mode_check.mjs",
+      "deployment/cli/run_7c_parity.mjs",
+      "deployment/cli/run_parity_7a.mjs",
+      "deployment/src/detector_stream.mjs",
+      "deployment/src/index.mjs",
+      "deployment/src/ingest_state.mjs",
+      "deployment/src/prompt_governor.mjs",
+      "deployment/src/runtime_mode.mjs",
+      "deployment/src/shadow_session.mjs",
+      "deployment/tests/01_bundle_loader.test.mjs",
+      "deployment/tests/02_parity.test.mjs",
+      "deployment/tests/06_detector_stream_7b.test.mjs",
+      "deployment/tests/07_prompt_7c.test.mjs",
+      "deployment/tests/08_mode_7c.test.mjs",
+      "docs/modules/A17.md",
+      "experiments/A17/7b/verify_local_injection_7b.py",
+      "reports/handoff/A17_交接报告.md",
+      "tests/unit/A17/test_a17_7a.py",
+      "tests/unit/A17/test_a17_7b.py",
+      "tests/unit/A17/test_a17_7c.py"
+    ]
+  }
+}

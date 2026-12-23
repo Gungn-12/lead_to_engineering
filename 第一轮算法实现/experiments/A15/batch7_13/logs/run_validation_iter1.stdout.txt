@@ -1,0 +1,20 @@
+{
+  "status": "completed_with_findings",
+  "passed": 38,
+  "failed": 4,
+  "blocked": 1,
+  "uncovered": 5,
+  "failed_ids": [
+    "B7-13-F01-DUPLICATE-NOTE-CLEAN",
+    "B7-13-F01-DUPLICATE-EVENT-NOTE-CLEAN",
+    "B7-13-F01-SAME-WATERMARK-NOTE-CLEAN",
+    "B7-13-F01-STALE-REVISION-NOTE-CLEAN"
+  ],
+  "command_exit_codes": {
+    "pytest_a15_required_three_files": 0,
+    "pytest_a09_pairing_revision_targeted": 0,
+    "a15_batch7_13_probe": 2,
+    "verify_artifact_structure": 1
+  },
+  "readonly_inputs_unchanged": true
+}

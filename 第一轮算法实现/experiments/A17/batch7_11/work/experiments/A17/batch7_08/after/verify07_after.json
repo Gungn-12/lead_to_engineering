@@ -1,0 +1,22 @@
+{
+  "checks": {
+    "control.normal": true,
+    "control.undeclared": true,
+    "control.clock": true,
+    "control.interrupted": true,
+    "A17.candidate_equivalence": true,
+    "A17.clock_equivalence": true,
+    "A11.retracted": true,
+    "A11.visible": true,
+    "A00.gap": true,
+    "A00.grid": true,
+    "A00.session": true,
+    "A00.mag": true,
+    "A00.config": true
+  },
+  "failed": [],
+  "errors": [],
+  "clock_equal": 45,
+  "clock_total": 45,
+  "candidate_differences": []
+}

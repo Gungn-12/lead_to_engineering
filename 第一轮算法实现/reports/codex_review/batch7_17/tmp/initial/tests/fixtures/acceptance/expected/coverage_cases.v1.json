@@ -1,0 +1,88 @@
+{
+ "schema_version": "a18.acceptance.coverage_cases.v1",
+ "rule_source": "A18 任务书 §2 分箱水位与可见时间：N 个样本右界 = map_time(t0_us + N×1e6/fs)；不是末样本/接收时刻",
+ "unit": "ms",
+ "generator": "experiments/A18/batch2_round1/build_expected.py",
+ "cases": [
+  {
+   "id": "COV-01-EMG-250",
+   "description": "250 samples @500 Hz from zero grid -> 500 ms covering right; last sample 498 ms",
+   "stream": {
+    "sample_rate_hz": 500.0,
+    "grid_origin_device_us": "0"
+   },
+   "clock_segment": {
+    "id": "clock-acceptance",
+    "device_time_origin_us": "0",
+    "session_time_origin_ms": 0.0,
+    "rate": 1.0,
+    "valid_from_ms": 0.0,
+    "valid_to_ms": 100000.0
+   },
+   "first_sample_index": 0,
+   "sample_count": 250,
+   "expected_right_ms": 500.0,
+   "expected_last_sample_ms": 498.0
+  },
+  {
+   "id": "COV-02-BIGINT-1sample",
+   "description": "device grid > 2^53 us; exact integer/Fraction path gives 2 ms for 1 sample @500 Hz",
+   "stream": {
+    "sample_rate_hz": 500.0,
+    "grid_origin_device_us": "9007199254740993"
+   },
+   "clock_segment": {
+    "id": "clock-acceptance",
+    "device_time_origin_us": "9007199254740993",
+    "session_time_origin_ms": 0.0,
+    "rate": 1.0,
+    "valid_from_ms": 0.0,
+    "valid_to_ms": 100000.0
+   },
+   "first_sample_index": 0,
+   "sample_count": 1,
+   "expected_right_ms": 2.0,
+   "expected_last_sample_ms": 0.0
+  },
+  {
+   "id": "COV-03-RATE-1p001-OFFSET",
+   "description": "non-zero session origin + rate 1.001: device-time boundary then map; 10 samples skipped",
+   "stream": {
+    "sample_rate_hz": 500.0,
+    "grid_origin_device_us": "1000000"
+   },
+   "clock_segment": {
+    "id": "clock-acceptance",
+    "device_time_origin_us": "1000000",
+    "session_time_origin_ms": 250.0,
+    "rate": 1.001,
+    "valid_from_ms": 0.0,
+    "valid_to_ms": 100000.0
+   },
+   "first_sample_index": 10,
+   "sample_count": 250,
+   "expected_right_ms": 770.52,
+   "expected_last_sample_ms": 768.518
+  },
+  {
+   "id": "COV-04-VIDEO-30Hz",
+   "description": "30 Hz, 30 samples from zero -> 1000 ms covering right, not 966.667 ms last-sample time",
+   "stream": {
+    "sample_rate_hz": 30.0,
+    "grid_origin_device_us": "0"
+   },
+   "clock_segment": {
+    "id": "clock-acceptance",
+    "device_time_origin_us": "0",
+    "session_time_origin_ms": 0.0,
+    "rate": 1.0,
+    "valid_from_ms": 0.0,
+    "valid_to_ms": 100000.0
+   },
+   "first_sample_index": 0,
+   "sample_count": 30,
+   "expected_right_ms": 1000.0,
+   "expected_last_sample_ms": 966.6666666666666
+  }
+ ]
+}

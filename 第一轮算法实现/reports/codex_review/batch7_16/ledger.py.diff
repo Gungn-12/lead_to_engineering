@@ -1,0 +1,64 @@
+--- /Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_16/tmp/initial/smartmuscle/repetitions/ledger.py	2026-12-23 16:03:50
++++ smartmuscle/repetitions/ledger.py	2026-12-23 16:06:14
+@@ -404,6 +404,7 @@
+             if event.status in ("confirmed", "provisional")
+         }
+         seen_members: set[str] = set()
++        unpaired_members: set[str] = set()
+         seen_receipt_ids: set[str] = set()
+         for normalized, _digest in prepared:
+             if normalized.evidence_id in seen_receipt_ids:
+@@ -423,6 +424,7 @@
+                 )
+                 if reason is not None:
+                     return reason
++                unpaired_members.update(member_ids)
+                 continue
+             if len(member_ids) < 2:
+                 if declared == "paired":
+@@ -439,6 +441,7 @@
+                 )
+                 if reason is not None:
+                     return reason
++                unpaired_members.update(member_ids)
+                 continue
+             if len(member_ids) != 2 or len(set(member_ids)) != 2:
+                 return "invalid_pairing_snapshot_member_ids"
+@@ -480,6 +483,11 @@
+             if seen_members & set(member_ids):
+                 return "invalid_pairing_snapshot_member_reused"
+             seen_members.update(member_ids)
++        if seen_members & unpaired_members:
++            # One member cannot simultaneously be paired/grouped and
++            # independently unpaired in the same complete snapshot.  The check
++            # is after collection, so traversal/evidence-id order is irrelevant.
++            return "invalid_pairing_snapshot_member_paired_unpaired_conflict"
+         return None
+ 
+     def _invalid_unpaired_snapshot_reason(
+@@ -499,6 +507,25 @@
+         """
+ 
+         if not member_ids:
++            # A truly memberless withdrawal/empty trace is legal only when no
++            # OTHER member-declaration field still points to a member.  An empty
++            # member_ids list must not erase a still-present member_roles entry,
++            # side or side_revision (source_ids is provenance, not a claim).
++            roles = payload.get("member_roles")
++            if roles is not None and not isinstance(roles, Mapping):
++                return "invalid_pairing_snapshot_unpaired_member_roles_type"
++            if roles:
++                return "invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
++            for declaration_key in (
++                "side",
++                "side_revision",
++                "left_id",
++                "left_revision",
++                "right_id",
++                "right_revision",
++            ):
++                if payload.get(declaration_key) is not None:
++                    return "invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+             return None
+         if len(member_ids) != 1:
+             return "invalid_pairing_snapshot_unpaired_declaration_conflict"

@@ -1,0 +1,1031 @@
+..........................................FFFFFFFFFFFF....               [100%]
+=================================== FAILURES ===================================
+_ test_missing_or_none_timestamps_report_the_actual_channel[offline-none-emg] __
+
+entry = SessionEntry(order=1, sessions_csv_line=3, session_id='sess-0bde220270e5f598', subject='SIM02', exercise='curl', exerc...与评估/右大臂五动作训练记录/五动作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估'))
+patched_loaded = LoadedSession(session_id='SIM02:curl', subject='SIM02', exercise='curl', source_kind='csv', streams={'emg': NativeStre...SV is authoritative).', 'CSV path has no filter state/warmup evidence; warmup flags are all False.'), block_count=None)
+via = 'offline', expected_match = 'emg'
+
+    def _guard_call(entry, patched_loaded, via, expected_match):
+        """Run one synthetic boundary case; assert reject before detector/ledger."""
+        with patch.object(OfflineAssembly, "_run_detection",
+                          side_effect=AssertionError("A08 must not be called")) as detect,          patch("smartmuscle.repetitions.RepetitionLedger",
+                   side_effect=AssertionError("A09 must not be called")) as ledger,          patch.object(acquisition, "load_session", return_value=patched_loaded):
+            with pytest.raises(OfflineInputError, match=expected_match):
+>               build_offline_assembly().run_session(entry, via=via)
+
+tests/pipeline/test_offline_assembly.py:339: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+smartmuscle/pipeline/offline_assembly.py:951: in run_session
+    state.update(self._call(OFFLINE_STAGE_ORDER[0], state, "offline.A02_load"))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:932: in _call
+    output = binding.handler(message, context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:752: in a02
+    clock = validate_offline_clock(
+smartmuscle/pipeline/offline_assembly.py:244: in validate_offline_clock
+    times = _clock_array(stream)
+            ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+stream = NativeStream(channel='emg', sample_rate_hz=500.0, axes=1, axis_names=('emg_uV',), units=('uV',), seq=(0, 1, 2, 3, 4, 5... False, False, False), stream_id='SIM02:curl:emg:csv', clock_segment_id=None, filtered=False, seq_source='csv_ordinal')
+
+    def _clock_array(stream: Any) -> list[float]:
+        raw = getattr(stream, "t_session_ms", None)
+        if raw is None:
+>           raise OfflineInputError("stream has no t_session_ms")
+E           smartmuscle.pipeline.offline_assembly.OfflineInputError: stream has no t_session_ms
+
+smartmuscle/pipeline/offline_assembly.py:219: OfflineInputError
+
+During handling of the above exception, another exception occurred:
+
+channel = 'emg', bad = 'none', via = 'offline'
+
+    @pytest.mark.parametrize("channel", ["emg", "imu", "flex"])
+    @pytest.mark.parametrize("bad", ["none", "bad_item"])
+    @pytest.mark.parametrize("via", ["offline", "chunks"])
+    def test_missing_or_none_timestamps_report_the_actual_channel(channel, bad, via) -> None:
+        entry = datasets.build_manifest().sessions[1]
+        loaded = acquisition.load_session(entry.session_source(), mode="csv")
+        streams = dict(loaded.streams)
+        stream = streams[channel]
+        streams[channel] = replace(
+            stream, t_session_ms=None if bad == "none" else (None,) + stream.t_session_ms[1:]
+        )
+>       _guard_call(entry, replace(loaded, streams=streams), via, channel)
+
+tests/pipeline/test_offline_assembly.py:422: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+entry = SessionEntry(order=1, sessions_csv_line=3, session_id='sess-0bde220270e5f598', subject='SIM02', exercise='curl', exerc...与评估/右大臂五动作训练记录/五动作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估'))
+patched_loaded = LoadedSession(session_id='SIM02:curl', subject='SIM02', exercise='curl', source_kind='csv', streams={'emg': NativeStre...SV is authoritative).', 'CSV path has no filter state/warmup evidence; warmup flags are all False.'), block_count=None)
+via = 'offline', expected_match = 'emg'
+
+    def _guard_call(entry, patched_loaded, via, expected_match):
+        """Run one synthetic boundary case; assert reject before detector/ledger."""
+        with patch.object(OfflineAssembly, "_run_detection",
+                          side_effect=AssertionError("A08 must not be called")) as detect,          patch("smartmuscle.repetitions.RepetitionLedger",
+                   side_effect=AssertionError("A09 must not be called")) as ledger,          patch.object(acquisition, "load_session", return_value=patched_loaded):
+>           with pytest.raises(OfflineInputError, match=expected_match):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: Regex pattern did not match.
+E            Regex: 'emg'
+E            Input: 'stream has no t_session_ms'
+
+tests/pipeline/test_offline_assembly.py:338: AssertionError
+_ test_missing_or_none_timestamps_report_the_actual_channel[offline-none-imu] __
+
+entry = SessionEntry(order=1, sessions_csv_line=3, session_id='sess-0bde220270e5f598', subject='SIM02', exercise='curl', exerc...与评估/右大臂五动作训练记录/五动作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估'))
+patched_loaded = LoadedSession(session_id='SIM02:curl', subject='SIM02', exercise='curl', source_kind='csv', streams={'emg': NativeStre...SV is authoritative).', 'CSV path has no filter state/warmup evidence; warmup flags are all False.'), block_count=None)
+via = 'offline', expected_match = 'imu'
+
+    def _guard_call(entry, patched_loaded, via, expected_match):
+        """Run one synthetic boundary case; assert reject before detector/ledger."""
+        with patch.object(OfflineAssembly, "_run_detection",
+                          side_effect=AssertionError("A08 must not be called")) as detect,          patch("smartmuscle.repetitions.RepetitionLedger",
+                   side_effect=AssertionError("A09 must not be called")) as ledger,          patch.object(acquisition, "load_session", return_value=patched_loaded):
+            with pytest.raises(OfflineInputError, match=expected_match):
+>               build_offline_assembly().run_session(entry, via=via)
+
+tests/pipeline/test_offline_assembly.py:339: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+smartmuscle/pipeline/offline_assembly.py:951: in run_session
+    state.update(self._call(OFFLINE_STAGE_ORDER[0], state, "offline.A02_load"))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:932: in _call
+    output = binding.handler(message, context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:752: in a02
+    clock = validate_offline_clock(
+smartmuscle/pipeline/offline_assembly.py:244: in validate_offline_clock
+    times = _clock_array(stream)
+            ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+stream = NativeStream(channel='imu', sample_rate_hz=100.0, axes=9, axis_names=('ax_m_s2', 'ay_m_s2', 'az_m_s2', 'gx_rad_s', 'gy... False, False, False), stream_id='SIM02:curl:imu:csv', clock_segment_id=None, filtered=False, seq_source='csv_ordinal')
+
+    def _clock_array(stream: Any) -> list[float]:
+        raw = getattr(stream, "t_session_ms", None)
+        if raw is None:
+>           raise OfflineInputError("stream has no t_session_ms")
+E           smartmuscle.pipeline.offline_assembly.OfflineInputError: stream has no t_session_ms
+
+smartmuscle/pipeline/offline_assembly.py:219: OfflineInputError
+
+During handling of the above exception, another exception occurred:
+
+channel = 'imu', bad = 'none', via = 'offline'
+
+    @pytest.mark.parametrize("channel", ["emg", "imu", "flex"])
+    @pytest.mark.parametrize("bad", ["none", "bad_item"])
+    @pytest.mark.parametrize("via", ["offline", "chunks"])
+    def test_missing_or_none_timestamps_report_the_actual_channel(channel, bad, via) -> None:
+        entry = datasets.build_manifest().sessions[1]
+        loaded = acquisition.load_session(entry.session_source(), mode="csv")
+        streams = dict(loaded.streams)
+        stream = streams[channel]
+        streams[channel] = replace(
+            stream, t_session_ms=None if bad == "none" else (None,) + stream.t_session_ms[1:]
+        )
+>       _guard_call(entry, replace(loaded, streams=streams), via, channel)
+
+tests/pipeline/test_offline_assembly.py:422: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+entry = SessionEntry(order=1, sessions_csv_line=3, session_id='sess-0bde220270e5f598', subject='SIM02', exercise='curl', exerc...与评估/右大臂五动作训练记录/五动作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估'))
+patched_loaded = LoadedSession(session_id='SIM02:curl', subject='SIM02', exercise='curl', source_kind='csv', streams={'emg': NativeStre...SV is authoritative).', 'CSV path has no filter state/warmup evidence; warmup flags are all False.'), block_count=None)
+via = 'offline', expected_match = 'imu'
+
+    def _guard_call(entry, patched_loaded, via, expected_match):
+        """Run one synthetic boundary case; assert reject before detector/ledger."""
+        with patch.object(OfflineAssembly, "_run_detection",
+                          side_effect=AssertionError("A08 must not be called")) as detect,          patch("smartmuscle.repetitions.RepetitionLedger",
+                   side_effect=AssertionError("A09 must not be called")) as ledger,          patch.object(acquisition, "load_session", return_value=patched_loaded):
+>           with pytest.raises(OfflineInputError, match=expected_match):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: Regex pattern did not match.
+E            Regex: 'imu'
+E            Input: 'stream has no t_session_ms'
+
+tests/pipeline/test_offline_assembly.py:338: AssertionError
+_ test_missing_or_none_timestamps_report_the_actual_channel[offline-none-flex] _
+
+entry = SessionEntry(order=1, sessions_csv_line=3, session_id='sess-0bde220270e5f598', subject='SIM02', exercise='curl', exerc...与评估/右大臂五动作训练记录/五动作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估'))
+patched_loaded = LoadedSession(session_id='SIM02:curl', subject='SIM02', exercise='curl', source_kind='csv', streams={'emg': NativeStre...SV is authoritative).', 'CSV path has no filter state/warmup evidence; warmup flags are all False.'), block_count=None)
+via = 'offline', expected_match = 'flex'
+
+    def _guard_call(entry, patched_loaded, via, expected_match):
+        """Run one synthetic boundary case; assert reject before detector/ledger."""
+        with patch.object(OfflineAssembly, "_run_detection",
+                          side_effect=AssertionError("A08 must not be called")) as detect,          patch("smartmuscle.repetitions.RepetitionLedger",
+                   side_effect=AssertionError("A09 must not be called")) as ledger,          patch.object(acquisition, "load_session", return_value=patched_loaded):
+            with pytest.raises(OfflineInputError, match=expected_match):
+>               build_offline_assembly().run_session(entry, via=via)
+
+tests/pipeline/test_offline_assembly.py:339: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+smartmuscle/pipeline/offline_assembly.py:951: in run_session
+    state.update(self._call(OFFLINE_STAGE_ORDER[0], state, "offline.A02_load"))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:932: in _call
+    output = binding.handler(message, context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:752: in a02
+    clock = validate_offline_clock(
+smartmuscle/pipeline/offline_assembly.py:244: in validate_offline_clock
+    times = _clock_array(stream)
+            ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+stream = NativeStream(channel='flex', sample_rate_hz=50.0, axes=1, axis_names=('flex_adc',), units=('ADC',), seq=(0, 1, 2, 3, 4...False, False, False), stream_id='SIM02:curl:flex:csv', clock_segment_id=None, filtered=False, seq_source='csv_ordinal')
+
+    def _clock_array(stream: Any) -> list[float]:
+        raw = getattr(stream, "t_session_ms", None)
+        if raw is None:
+>           raise OfflineInputError("stream has no t_session_ms")
+E           smartmuscle.pipeline.offline_assembly.OfflineInputError: stream has no t_session_ms
+
+smartmuscle/pipeline/offline_assembly.py:219: OfflineInputError
+
+During handling of the above exception, another exception occurred:
+
+channel = 'flex', bad = 'none', via = 'offline'
+
+    @pytest.mark.parametrize("channel", ["emg", "imu", "flex"])
+    @pytest.mark.parametrize("bad", ["none", "bad_item"])
+    @pytest.mark.parametrize("via", ["offline", "chunks"])
+    def test_missing_or_none_timestamps_report_the_actual_channel(channel, bad, via) -> None:
+        entry = datasets.build_manifest().sessions[1]
+        loaded = acquisition.load_session(entry.session_source(), mode="csv")
+        streams = dict(loaded.streams)
+        stream = streams[channel]
+        streams[channel] = replace(
+            stream, t_session_ms=None if bad == "none" else (None,) + stream.t_session_ms[1:]
+        )
+>       _guard_call(entry, replace(loaded, streams=streams), via, channel)
+
+tests/pipeline/test_offline_assembly.py:422: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+entry = SessionEntry(order=1, sessions_csv_line=3, session_id='sess-0bde220270e5f598', subject='SIM02', exercise='curl', exerc...与评估/右大臂五动作训练记录/五动作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估'))
+patched_loaded = LoadedSession(session_id='SIM02:curl', subject='SIM02', exercise='curl', source_kind='csv', streams={'emg': NativeStre...SV is authoritative).', 'CSV path has no filter state/warmup evidence; warmup flags are all False.'), block_count=None)
+via = 'offline', expected_match = 'flex'
+
+    def _guard_call(entry, patched_loaded, via, expected_match):
+        """Run one synthetic boundary case; assert reject before detector/ledger."""
+        with patch.object(OfflineAssembly, "_run_detection",
+                          side_effect=AssertionError("A08 must not be called")) as detect,          patch("smartmuscle.repetitions.RepetitionLedger",
+                   side_effect=AssertionError("A09 must not be called")) as ledger,          patch.object(acquisition, "load_session", return_value=patched_loaded):
+>           with pytest.raises(OfflineInputError, match=expected_match):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: Regex pattern did not match.
+E            Regex: 'flex'
+E            Input: 'stream has no t_session_ms'
+
+tests/pipeline/test_offline_assembly.py:338: AssertionError
+_ test_missing_or_none_timestamps_report_the_actual_channel[offline-bad_item-emg] _
+
+stream = NativeStream(channel='emg', sample_rate_hz=500.0, axes=1, axis_names=('emg_uV',), units=('uV',), seq=(0, 1, 2, 3, 4, 5... False, False, False), stream_id='SIM02:curl:emg:csv', clock_segment_id=None, filtered=False, seq_source='csv_ordinal')
+
+    def _clock_array(stream: Any) -> list[float]:
+        raw = getattr(stream, "t_session_ms", None)
+        if raw is None:
+            raise OfflineInputError("stream has no t_session_ms")
+        try:
+>           return [float(x) for x in raw]
+                    ^^^^^^^^
+E           TypeError: float() argument must be a string or a real number, not 'NoneType'
+
+smartmuscle/pipeline/offline_assembly.py:221: TypeError
+
+The above exception was the direct cause of the following exception:
+
+entry = SessionEntry(order=1, sessions_csv_line=3, session_id='sess-0bde220270e5f598', subject='SIM02', exercise='curl', exerc...与评估/右大臂五动作训练记录/五动作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估'))
+patched_loaded = LoadedSession(session_id='SIM02:curl', subject='SIM02', exercise='curl', source_kind='csv', streams={'emg': NativeStre...SV is authoritative).', 'CSV path has no filter state/warmup evidence; warmup flags are all False.'), block_count=None)
+via = 'offline', expected_match = 'emg'
+
+    def _guard_call(entry, patched_loaded, via, expected_match):
+        """Run one synthetic boundary case; assert reject before detector/ledger."""
+        with patch.object(OfflineAssembly, "_run_detection",
+                          side_effect=AssertionError("A08 must not be called")) as detect,          patch("smartmuscle.repetitions.RepetitionLedger",
+                   side_effect=AssertionError("A09 must not be called")) as ledger,          patch.object(acquisition, "load_session", return_value=patched_loaded):
+            with pytest.raises(OfflineInputError, match=expected_match):
+>               build_offline_assembly().run_session(entry, via=via)
+
+tests/pipeline/test_offline_assembly.py:339: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+smartmuscle/pipeline/offline_assembly.py:951: in run_session
+    state.update(self._call(OFFLINE_STAGE_ORDER[0], state, "offline.A02_load"))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:932: in _call
+    output = binding.handler(message, context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:752: in a02
+    clock = validate_offline_clock(
+smartmuscle/pipeline/offline_assembly.py:244: in validate_offline_clock
+    times = _clock_array(stream)
+            ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+stream = NativeStream(channel='emg', sample_rate_hz=500.0, axes=1, axis_names=('emg_uV',), units=('uV',), seq=(0, 1, 2, 3, 4, 5... False, False, False), stream_id='SIM02:curl:emg:csv', clock_segment_id=None, filtered=False, seq_source='csv_ordinal')
+
+    def _clock_array(stream: Any) -> list[float]:
+        raw = getattr(stream, "t_session_ms", None)
+        if raw is None:
+            raise OfflineInputError("stream has no t_session_ms")
+        try:
+            return [float(x) for x in raw]
+        except (TypeError, ValueError, OverflowError) as exc:
+>           raise OfflineInputError("t_session_ms contains a non-numeric/missing value") from exc
+E           smartmuscle.pipeline.offline_assembly.OfflineInputError: t_session_ms contains a non-numeric/missing value
+
+smartmuscle/pipeline/offline_assembly.py:223: OfflineInputError
+
+During handling of the above exception, another exception occurred:
+
+channel = 'emg', bad = 'bad_item', via = 'offline'
+
+    @pytest.mark.parametrize("channel", ["emg", "imu", "flex"])
+    @pytest.mark.parametrize("bad", ["none", "bad_item"])
+    @pytest.mark.parametrize("via", ["offline", "chunks"])
+    def test_missing_or_none_timestamps_report_the_actual_channel(channel, bad, via) -> None:
+        entry = datasets.build_manifest().sessions[1]
+        loaded = acquisition.load_session(entry.session_source(), mode="csv")
+        streams = dict(loaded.streams)
+        stream = streams[channel]
+        streams[channel] = replace(
+            stream, t_session_ms=None if bad == "none" else (None,) + stream.t_session_ms[1:]
+        )
+>       _guard_call(entry, replace(loaded, streams=streams), via, channel)
+
+tests/pipeline/test_offline_assembly.py:422: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+entry = SessionEntry(order=1, sessions_csv_line=3, session_id='sess-0bde220270e5f598', subject='SIM02', exercise='curl', exerc...与评估/右大臂五动作训练记录/五动作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估'))
+patched_loaded = LoadedSession(session_id='SIM02:curl', subject='SIM02', exercise='curl', source_kind='csv', streams={'emg': NativeStre...SV is authoritative).', 'CSV path has no filter state/warmup evidence; warmup flags are all False.'), block_count=None)
+via = 'offline', expected_match = 'emg'
+
+    def _guard_call(entry, patched_loaded, via, expected_match):
+        """Run one synthetic boundary case; assert reject before detector/ledger."""
+        with patch.object(OfflineAssembly, "_run_detection",
+                          side_effect=AssertionError("A08 must not be called")) as detect,          patch("smartmuscle.repetitions.RepetitionLedger",
+                   side_effect=AssertionError("A09 must not be called")) as ledger,          patch.object(acquisition, "load_session", return_value=patched_loaded):
+>           with pytest.raises(OfflineInputError, match=expected_match):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: Regex pattern did not match.
+E            Regex: 'emg'
+E            Input: 't_session_ms contains a non-numeric/missing value'
+
+tests/pipeline/test_offline_assembly.py:338: AssertionError
+_ test_missing_or_none_timestamps_report_the_actual_channel[offline-bad_item-imu] _
+
+stream = NativeStream(channel='imu', sample_rate_hz=100.0, axes=9, axis_names=('ax_m_s2', 'ay_m_s2', 'az_m_s2', 'gx_rad_s', 'gy... False, False, False), stream_id='SIM02:curl:imu:csv', clock_segment_id=None, filtered=False, seq_source='csv_ordinal')
+
+    def _clock_array(stream: Any) -> list[float]:
+        raw = getattr(stream, "t_session_ms", None)
+        if raw is None:
+            raise OfflineInputError("stream has no t_session_ms")
+        try:
+>           return [float(x) for x in raw]
+                    ^^^^^^^^
+E           TypeError: float() argument must be a string or a real number, not 'NoneType'
+
+smartmuscle/pipeline/offline_assembly.py:221: TypeError
+
+The above exception was the direct cause of the following exception:
+
+entry = SessionEntry(order=1, sessions_csv_line=3, session_id='sess-0bde220270e5f598', subject='SIM02', exercise='curl', exerc...与评估/右大臂五动作训练记录/五动作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估'))
+patched_loaded = LoadedSession(session_id='SIM02:curl', subject='SIM02', exercise='curl', source_kind='csv', streams={'emg': NativeStre...SV is authoritative).', 'CSV path has no filter state/warmup evidence; warmup flags are all False.'), block_count=None)
+via = 'offline', expected_match = 'imu'
+
+    def _guard_call(entry, patched_loaded, via, expected_match):
+        """Run one synthetic boundary case; assert reject before detector/ledger."""
+        with patch.object(OfflineAssembly, "_run_detection",
+                          side_effect=AssertionError("A08 must not be called")) as detect,          patch("smartmuscle.repetitions.RepetitionLedger",
+                   side_effect=AssertionError("A09 must not be called")) as ledger,          patch.object(acquisition, "load_session", return_value=patched_loaded):
+            with pytest.raises(OfflineInputError, match=expected_match):
+>               build_offline_assembly().run_session(entry, via=via)
+
+tests/pipeline/test_offline_assembly.py:339: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+smartmuscle/pipeline/offline_assembly.py:951: in run_session
+    state.update(self._call(OFFLINE_STAGE_ORDER[0], state, "offline.A02_load"))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:932: in _call
+    output = binding.handler(message, context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:752: in a02
+    clock = validate_offline_clock(
+smartmuscle/pipeline/offline_assembly.py:244: in validate_offline_clock
+    times = _clock_array(stream)
+            ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+stream = NativeStream(channel='imu', sample_rate_hz=100.0, axes=9, axis_names=('ax_m_s2', 'ay_m_s2', 'az_m_s2', 'gx_rad_s', 'gy... False, False, False), stream_id='SIM02:curl:imu:csv', clock_segment_id=None, filtered=False, seq_source='csv_ordinal')
+
+    def _clock_array(stream: Any) -> list[float]:
+        raw = getattr(stream, "t_session_ms", None)
+        if raw is None:
+            raise OfflineInputError("stream has no t_session_ms")
+        try:
+            return [float(x) for x in raw]
+        except (TypeError, ValueError, OverflowError) as exc:
+>           raise OfflineInputError("t_session_ms contains a non-numeric/missing value") from exc
+E           smartmuscle.pipeline.offline_assembly.OfflineInputError: t_session_ms contains a non-numeric/missing value
+
+smartmuscle/pipeline/offline_assembly.py:223: OfflineInputError
+
+During handling of the above exception, another exception occurred:
+
+channel = 'imu', bad = 'bad_item', via = 'offline'
+
+    @pytest.mark.parametrize("channel", ["emg", "imu", "flex"])
+    @pytest.mark.parametrize("bad", ["none", "bad_item"])
+    @pytest.mark.parametrize("via", ["offline", "chunks"])
+    def test_missing_or_none_timestamps_report_the_actual_channel(channel, bad, via) -> None:
+        entry = datasets.build_manifest().sessions[1]
+        loaded = acquisition.load_session(entry.session_source(), mode="csv")
+        streams = dict(loaded.streams)
+        stream = streams[channel]
+        streams[channel] = replace(
+            stream, t_session_ms=None if bad == "none" else (None,) + stream.t_session_ms[1:]
+        )
+>       _guard_call(entry, replace(loaded, streams=streams), via, channel)
+
+tests/pipeline/test_offline_assembly.py:422: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+entry = SessionEntry(order=1, sessions_csv_line=3, session_id='sess-0bde220270e5f598', subject='SIM02', exercise='curl', exerc...与评估/右大臂五动作训练记录/五动作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估'))
+patched_loaded = LoadedSession(session_id='SIM02:curl', subject='SIM02', exercise='curl', source_kind='csv', streams={'emg': NativeStre...SV is authoritative).', 'CSV path has no filter state/warmup evidence; warmup flags are all False.'), block_count=None)
+via = 'offline', expected_match = 'imu'
+
+    def _guard_call(entry, patched_loaded, via, expected_match):
+        """Run one synthetic boundary case; assert reject before detector/ledger."""
+        with patch.object(OfflineAssembly, "_run_detection",
+                          side_effect=AssertionError("A08 must not be called")) as detect,          patch("smartmuscle.repetitions.RepetitionLedger",
+                   side_effect=AssertionError("A09 must not be called")) as ledger,          patch.object(acquisition, "load_session", return_value=patched_loaded):
+>           with pytest.raises(OfflineInputError, match=expected_match):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: Regex pattern did not match.
+E            Regex: 'imu'
+E            Input: 't_session_ms contains a non-numeric/missing value'
+
+tests/pipeline/test_offline_assembly.py:338: AssertionError
+_ test_missing_or_none_timestamps_report_the_actual_channel[offline-bad_item-flex] _
+
+stream = NativeStream(channel='flex', sample_rate_hz=50.0, axes=1, axis_names=('flex_adc',), units=('ADC',), seq=(0, 1, 2, 3, 4...False, False, False), stream_id='SIM02:curl:flex:csv', clock_segment_id=None, filtered=False, seq_source='csv_ordinal')
+
+    def _clock_array(stream: Any) -> list[float]:
+        raw = getattr(stream, "t_session_ms", None)
+        if raw is None:
+            raise OfflineInputError("stream has no t_session_ms")
+        try:
+>           return [float(x) for x in raw]
+                    ^^^^^^^^
+E           TypeError: float() argument must be a string or a real number, not 'NoneType'
+
+smartmuscle/pipeline/offline_assembly.py:221: TypeError
+
+The above exception was the direct cause of the following exception:
+
+entry = SessionEntry(order=1, sessions_csv_line=3, session_id='sess-0bde220270e5f598', subject='SIM02', exercise='curl', exerc...与评估/右大臂五动作训练记录/五动作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估'))
+patched_loaded = LoadedSession(session_id='SIM02:curl', subject='SIM02', exercise='curl', source_kind='csv', streams={'emg': NativeStre...SV is authoritative).', 'CSV path has no filter state/warmup evidence; warmup flags are all False.'), block_count=None)
+via = 'offline', expected_match = 'flex'
+
+    def _guard_call(entry, patched_loaded, via, expected_match):
+        """Run one synthetic boundary case; assert reject before detector/ledger."""
+        with patch.object(OfflineAssembly, "_run_detection",
+                          side_effect=AssertionError("A08 must not be called")) as detect,          patch("smartmuscle.repetitions.RepetitionLedger",
+                   side_effect=AssertionError("A09 must not be called")) as ledger,          patch.object(acquisition, "load_session", return_value=patched_loaded):
+            with pytest.raises(OfflineInputError, match=expected_match):
+>               build_offline_assembly().run_session(entry, via=via)
+
+tests/pipeline/test_offline_assembly.py:339: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+smartmuscle/pipeline/offline_assembly.py:951: in run_session
+    state.update(self._call(OFFLINE_STAGE_ORDER[0], state, "offline.A02_load"))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:932: in _call
+    output = binding.handler(message, context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:752: in a02
+    clock = validate_offline_clock(
+smartmuscle/pipeline/offline_assembly.py:244: in validate_offline_clock
+    times = _clock_array(stream)
+            ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+stream = NativeStream(channel='flex', sample_rate_hz=50.0, axes=1, axis_names=('flex_adc',), units=('ADC',), seq=(0, 1, 2, 3, 4...False, False, False), stream_id='SIM02:curl:flex:csv', clock_segment_id=None, filtered=False, seq_source='csv_ordinal')
+
+    def _clock_array(stream: Any) -> list[float]:
+        raw = getattr(stream, "t_session_ms", None)
+        if raw is None:
+            raise OfflineInputError("stream has no t_session_ms")
+        try:
+            return [float(x) for x in raw]
+        except (TypeError, ValueError, OverflowError) as exc:
+>           raise OfflineInputError("t_session_ms contains a non-numeric/missing value") from exc
+E           smartmuscle.pipeline.offline_assembly.OfflineInputError: t_session_ms contains a non-numeric/missing value
+
+smartmuscle/pipeline/offline_assembly.py:223: OfflineInputError
+
+During handling of the above exception, another exception occurred:
+
+channel = 'flex', bad = 'bad_item', via = 'offline'
+
+    @pytest.mark.parametrize("channel", ["emg", "imu", "flex"])
+    @pytest.mark.parametrize("bad", ["none", "bad_item"])
+    @pytest.mark.parametrize("via", ["offline", "chunks"])
+    def test_missing_or_none_timestamps_report_the_actual_channel(channel, bad, via) -> None:
+        entry = datasets.build_manifest().sessions[1]
+        loaded = acquisition.load_session(entry.session_source(), mode="csv")
+        streams = dict(loaded.streams)
+        stream = streams[channel]
+        streams[channel] = replace(
+            stream, t_session_ms=None if bad == "none" else (None,) + stream.t_session_ms[1:]
+        )
+>       _guard_call(entry, replace(loaded, streams=streams), via, channel)
+
+tests/pipeline/test_offline_assembly.py:422: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+entry = SessionEntry(order=1, sessions_csv_line=3, session_id='sess-0bde220270e5f598', subject='SIM02', exercise='curl', exerc...与评估/右大臂五动作训练记录/五动作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估'))
+patched_loaded = LoadedSession(session_id='SIM02:curl', subject='SIM02', exercise='curl', source_kind='csv', streams={'emg': NativeStre...SV is authoritative).', 'CSV path has no filter state/warmup evidence; warmup flags are all False.'), block_count=None)
+via = 'offline', expected_match = 'flex'
+
+    def _guard_call(entry, patched_loaded, via, expected_match):
+        """Run one synthetic boundary case; assert reject before detector/ledger."""
+        with patch.object(OfflineAssembly, "_run_detection",
+                          side_effect=AssertionError("A08 must not be called")) as detect,          patch("smartmuscle.repetitions.RepetitionLedger",
+                   side_effect=AssertionError("A09 must not be called")) as ledger,          patch.object(acquisition, "load_session", return_value=patched_loaded):
+>           with pytest.raises(OfflineInputError, match=expected_match):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: Regex pattern did not match.
+E            Regex: 'flex'
+E            Input: 't_session_ms contains a non-numeric/missing value'
+
+tests/pipeline/test_offline_assembly.py:338: AssertionError
+__ test_missing_or_none_timestamps_report_the_actual_channel[chunks-none-emg] __
+
+entry = SessionEntry(order=1, sessions_csv_line=3, session_id='sess-0bde220270e5f598', subject='SIM02', exercise='curl', exerc...与评估/右大臂五动作训练记录/五动作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估'))
+patched_loaded = LoadedSession(session_id='SIM02:curl', subject='SIM02', exercise='curl', source_kind='csv', streams={'emg': NativeStre...SV is authoritative).', 'CSV path has no filter state/warmup evidence; warmup flags are all False.'), block_count=None)
+via = 'chunks', expected_match = 'emg'
+
+    def _guard_call(entry, patched_loaded, via, expected_match):
+        """Run one synthetic boundary case; assert reject before detector/ledger."""
+        with patch.object(OfflineAssembly, "_run_detection",
+                          side_effect=AssertionError("A08 must not be called")) as detect,          patch("smartmuscle.repetitions.RepetitionLedger",
+                   side_effect=AssertionError("A09 must not be called")) as ledger,          patch.object(acquisition, "load_session", return_value=patched_loaded):
+            with pytest.raises(OfflineInputError, match=expected_match):
+>               build_offline_assembly().run_session(entry, via=via)
+
+tests/pipeline/test_offline_assembly.py:339: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+smartmuscle/pipeline/offline_assembly.py:951: in run_session
+    state.update(self._call(OFFLINE_STAGE_ORDER[0], state, "offline.A02_load"))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:932: in _call
+    output = binding.handler(message, context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:752: in a02
+    clock = validate_offline_clock(
+smartmuscle/pipeline/offline_assembly.py:244: in validate_offline_clock
+    times = _clock_array(stream)
+            ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+stream = NativeStream(channel='emg', sample_rate_hz=500.0, axes=1, axis_names=('emg_uV',), units=('uV',), seq=(0, 1, 2, 3, 4, 5... False, False, False), stream_id='SIM02:curl:emg:csv', clock_segment_id=None, filtered=False, seq_source='csv_ordinal')
+
+    def _clock_array(stream: Any) -> list[float]:
+        raw = getattr(stream, "t_session_ms", None)
+        if raw is None:
+>           raise OfflineInputError("stream has no t_session_ms")
+E           smartmuscle.pipeline.offline_assembly.OfflineInputError: stream has no t_session_ms
+
+smartmuscle/pipeline/offline_assembly.py:219: OfflineInputError
+
+During handling of the above exception, another exception occurred:
+
+channel = 'emg', bad = 'none', via = 'chunks'
+
+    @pytest.mark.parametrize("channel", ["emg", "imu", "flex"])
+    @pytest.mark.parametrize("bad", ["none", "bad_item"])
+    @pytest.mark.parametrize("via", ["offline", "chunks"])
+    def test_missing_or_none_timestamps_report_the_actual_channel(channel, bad, via) -> None:
+        entry = datasets.build_manifest().sessions[1]
+        loaded = acquisition.load_session(entry.session_source(), mode="csv")
+        streams = dict(loaded.streams)
+        stream = streams[channel]
+        streams[channel] = replace(
+            stream, t_session_ms=None if bad == "none" else (None,) + stream.t_session_ms[1:]
+        )
+>       _guard_call(entry, replace(loaded, streams=streams), via, channel)
+
+tests/pipeline/test_offline_assembly.py:422: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+entry = SessionEntry(order=1, sessions_csv_line=3, session_id='sess-0bde220270e5f598', subject='SIM02', exercise='curl', exerc...与评估/右大臂五动作训练记录/五动作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估'))
+patched_loaded = LoadedSession(session_id='SIM02:curl', subject='SIM02', exercise='curl', source_kind='csv', streams={'emg': NativeStre...SV is authoritative).', 'CSV path has no filter state/warmup evidence; warmup flags are all False.'), block_count=None)
+via = 'chunks', expected_match = 'emg'
+
+    def _guard_call(entry, patched_loaded, via, expected_match):
+        """Run one synthetic boundary case; assert reject before detector/ledger."""
+        with patch.object(OfflineAssembly, "_run_detection",
+                          side_effect=AssertionError("A08 must not be called")) as detect,          patch("smartmuscle.repetitions.RepetitionLedger",
+                   side_effect=AssertionError("A09 must not be called")) as ledger,          patch.object(acquisition, "load_session", return_value=patched_loaded):
+>           with pytest.raises(OfflineInputError, match=expected_match):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: Regex pattern did not match.
+E            Regex: 'emg'
+E            Input: 'stream has no t_session_ms'
+
+tests/pipeline/test_offline_assembly.py:338: AssertionError
+__ test_missing_or_none_timestamps_report_the_actual_channel[chunks-none-imu] __
+
+entry = SessionEntry(order=1, sessions_csv_line=3, session_id='sess-0bde220270e5f598', subject='SIM02', exercise='curl', exerc...与评估/右大臂五动作训练记录/五动作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估'))
+patched_loaded = LoadedSession(session_id='SIM02:curl', subject='SIM02', exercise='curl', source_kind='csv', streams={'emg': NativeStre...SV is authoritative).', 'CSV path has no filter state/warmup evidence; warmup flags are all False.'), block_count=None)
+via = 'chunks', expected_match = 'imu'
+
+    def _guard_call(entry, patched_loaded, via, expected_match):
+        """Run one synthetic boundary case; assert reject before detector/ledger."""
+        with patch.object(OfflineAssembly, "_run_detection",
+                          side_effect=AssertionError("A08 must not be called")) as detect,          patch("smartmuscle.repetitions.RepetitionLedger",
+                   side_effect=AssertionError("A09 must not be called")) as ledger,          patch.object(acquisition, "load_session", return_value=patched_loaded):
+            with pytest.raises(OfflineInputError, match=expected_match):
+>               build_offline_assembly().run_session(entry, via=via)
+
+tests/pipeline/test_offline_assembly.py:339: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+smartmuscle/pipeline/offline_assembly.py:951: in run_session
+    state.update(self._call(OFFLINE_STAGE_ORDER[0], state, "offline.A02_load"))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:932: in _call
+    output = binding.handler(message, context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:752: in a02
+    clock = validate_offline_clock(
+smartmuscle/pipeline/offline_assembly.py:244: in validate_offline_clock
+    times = _clock_array(stream)
+            ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+stream = NativeStream(channel='imu', sample_rate_hz=100.0, axes=9, axis_names=('ax_m_s2', 'ay_m_s2', 'az_m_s2', 'gx_rad_s', 'gy... False, False, False), stream_id='SIM02:curl:imu:csv', clock_segment_id=None, filtered=False, seq_source='csv_ordinal')
+
+    def _clock_array(stream: Any) -> list[float]:
+        raw = getattr(stream, "t_session_ms", None)
+        if raw is None:
+>           raise OfflineInputError("stream has no t_session_ms")
+E           smartmuscle.pipeline.offline_assembly.OfflineInputError: stream has no t_session_ms
+
+smartmuscle/pipeline/offline_assembly.py:219: OfflineInputError
+
+During handling of the above exception, another exception occurred:
+
+channel = 'imu', bad = 'none', via = 'chunks'
+
+    @pytest.mark.parametrize("channel", ["emg", "imu", "flex"])
+    @pytest.mark.parametrize("bad", ["none", "bad_item"])
+    @pytest.mark.parametrize("via", ["offline", "chunks"])
+    def test_missing_or_none_timestamps_report_the_actual_channel(channel, bad, via) -> None:
+        entry = datasets.build_manifest().sessions[1]
+        loaded = acquisition.load_session(entry.session_source(), mode="csv")
+        streams = dict(loaded.streams)
+        stream = streams[channel]
+        streams[channel] = replace(
+            stream, t_session_ms=None if bad == "none" else (None,) + stream.t_session_ms[1:]
+        )
+>       _guard_call(entry, replace(loaded, streams=streams), via, channel)
+
+tests/pipeline/test_offline_assembly.py:422: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+entry = SessionEntry(order=1, sessions_csv_line=3, session_id='sess-0bde220270e5f598', subject='SIM02', exercise='curl', exerc...与评估/右大臂五动作训练记录/五动作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估'))
+patched_loaded = LoadedSession(session_id='SIM02:curl', subject='SIM02', exercise='curl', source_kind='csv', streams={'emg': NativeStre...SV is authoritative).', 'CSV path has no filter state/warmup evidence; warmup flags are all False.'), block_count=None)
+via = 'chunks', expected_match = 'imu'
+
+    def _guard_call(entry, patched_loaded, via, expected_match):
+        """Run one synthetic boundary case; assert reject before detector/ledger."""
+        with patch.object(OfflineAssembly, "_run_detection",
+                          side_effect=AssertionError("A08 must not be called")) as detect,          patch("smartmuscle.repetitions.RepetitionLedger",
+                   side_effect=AssertionError("A09 must not be called")) as ledger,          patch.object(acquisition, "load_session", return_value=patched_loaded):
+>           with pytest.raises(OfflineInputError, match=expected_match):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: Regex pattern did not match.
+E            Regex: 'imu'
+E            Input: 'stream has no t_session_ms'
+
+tests/pipeline/test_offline_assembly.py:338: AssertionError
+_ test_missing_or_none_timestamps_report_the_actual_channel[chunks-none-flex] __
+
+entry = SessionEntry(order=1, sessions_csv_line=3, session_id='sess-0bde220270e5f598', subject='SIM02', exercise='curl', exerc...与评估/右大臂五动作训练记录/五动作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估'))
+patched_loaded = LoadedSession(session_id='SIM02:curl', subject='SIM02', exercise='curl', source_kind='csv', streams={'emg': NativeStre...SV is authoritative).', 'CSV path has no filter state/warmup evidence; warmup flags are all False.'), block_count=None)
+via = 'chunks', expected_match = 'flex'
+
+    def _guard_call(entry, patched_loaded, via, expected_match):
+        """Run one synthetic boundary case; assert reject before detector/ledger."""
+        with patch.object(OfflineAssembly, "_run_detection",
+                          side_effect=AssertionError("A08 must not be called")) as detect,          patch("smartmuscle.repetitions.RepetitionLedger",
+                   side_effect=AssertionError("A09 must not be called")) as ledger,          patch.object(acquisition, "load_session", return_value=patched_loaded):
+            with pytest.raises(OfflineInputError, match=expected_match):
+>               build_offline_assembly().run_session(entry, via=via)
+
+tests/pipeline/test_offline_assembly.py:339: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+smartmuscle/pipeline/offline_assembly.py:951: in run_session
+    state.update(self._call(OFFLINE_STAGE_ORDER[0], state, "offline.A02_load"))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:932: in _call
+    output = binding.handler(message, context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:752: in a02
+    clock = validate_offline_clock(
+smartmuscle/pipeline/offline_assembly.py:244: in validate_offline_clock
+    times = _clock_array(stream)
+            ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+stream = NativeStream(channel='flex', sample_rate_hz=50.0, axes=1, axis_names=('flex_adc',), units=('ADC',), seq=(0, 1, 2, 3, 4...False, False, False), stream_id='SIM02:curl:flex:csv', clock_segment_id=None, filtered=False, seq_source='csv_ordinal')
+
+    def _clock_array(stream: Any) -> list[float]:
+        raw = getattr(stream, "t_session_ms", None)
+        if raw is None:
+>           raise OfflineInputError("stream has no t_session_ms")
+E           smartmuscle.pipeline.offline_assembly.OfflineInputError: stream has no t_session_ms
+
+smartmuscle/pipeline/offline_assembly.py:219: OfflineInputError
+
+During handling of the above exception, another exception occurred:
+
+channel = 'flex', bad = 'none', via = 'chunks'
+
+    @pytest.mark.parametrize("channel", ["emg", "imu", "flex"])
+    @pytest.mark.parametrize("bad", ["none", "bad_item"])
+    @pytest.mark.parametrize("via", ["offline", "chunks"])
+    def test_missing_or_none_timestamps_report_the_actual_channel(channel, bad, via) -> None:
+        entry = datasets.build_manifest().sessions[1]
+        loaded = acquisition.load_session(entry.session_source(), mode="csv")
+        streams = dict(loaded.streams)
+        stream = streams[channel]
+        streams[channel] = replace(
+            stream, t_session_ms=None if bad == "none" else (None,) + stream.t_session_ms[1:]
+        )
+>       _guard_call(entry, replace(loaded, streams=streams), via, channel)
+
+tests/pipeline/test_offline_assembly.py:422: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+entry = SessionEntry(order=1, sessions_csv_line=3, session_id='sess-0bde220270e5f598', subject='SIM02', exercise='curl', exerc...与评估/右大臂五动作训练记录/五动作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估'))
+patched_loaded = LoadedSession(session_id='SIM02:curl', subject='SIM02', exercise='curl', source_kind='csv', streams={'emg': NativeStre...SV is authoritative).', 'CSV path has no filter state/warmup evidence; warmup flags are all False.'), block_count=None)
+via = 'chunks', expected_match = 'flex'
+
+    def _guard_call(entry, patched_loaded, via, expected_match):
+        """Run one synthetic boundary case; assert reject before detector/ledger."""
+        with patch.object(OfflineAssembly, "_run_detection",
+                          side_effect=AssertionError("A08 must not be called")) as detect,          patch("smartmuscle.repetitions.RepetitionLedger",
+                   side_effect=AssertionError("A09 must not be called")) as ledger,          patch.object(acquisition, "load_session", return_value=patched_loaded):
+>           with pytest.raises(OfflineInputError, match=expected_match):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: Regex pattern did not match.
+E            Regex: 'flex'
+E            Input: 'stream has no t_session_ms'
+
+tests/pipeline/test_offline_assembly.py:338: AssertionError
+_ test_missing_or_none_timestamps_report_the_actual_channel[chunks-bad_item-emg] _
+
+stream = NativeStream(channel='emg', sample_rate_hz=500.0, axes=1, axis_names=('emg_uV',), units=('uV',), seq=(0, 1, 2, 3, 4, 5... False, False, False), stream_id='SIM02:curl:emg:csv', clock_segment_id=None, filtered=False, seq_source='csv_ordinal')
+
+    def _clock_array(stream: Any) -> list[float]:
+        raw = getattr(stream, "t_session_ms", None)
+        if raw is None:
+            raise OfflineInputError("stream has no t_session_ms")
+        try:
+>           return [float(x) for x in raw]
+                    ^^^^^^^^
+E           TypeError: float() argument must be a string or a real number, not 'NoneType'
+
+smartmuscle/pipeline/offline_assembly.py:221: TypeError
+
+The above exception was the direct cause of the following exception:
+
+entry = SessionEntry(order=1, sessions_csv_line=3, session_id='sess-0bde220270e5f598', subject='SIM02', exercise='curl', exerc...与评估/右大臂五动作训练记录/五动作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估'))
+patched_loaded = LoadedSession(session_id='SIM02:curl', subject='SIM02', exercise='curl', source_kind='csv', streams={'emg': NativeStre...SV is authoritative).', 'CSV path has no filter state/warmup evidence; warmup flags are all False.'), block_count=None)
+via = 'chunks', expected_match = 'emg'
+
+    def _guard_call(entry, patched_loaded, via, expected_match):
+        """Run one synthetic boundary case; assert reject before detector/ledger."""
+        with patch.object(OfflineAssembly, "_run_detection",
+                          side_effect=AssertionError("A08 must not be called")) as detect,          patch("smartmuscle.repetitions.RepetitionLedger",
+                   side_effect=AssertionError("A09 must not be called")) as ledger,          patch.object(acquisition, "load_session", return_value=patched_loaded):
+            with pytest.raises(OfflineInputError, match=expected_match):
+>               build_offline_assembly().run_session(entry, via=via)
+
+tests/pipeline/test_offline_assembly.py:339: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+smartmuscle/pipeline/offline_assembly.py:951: in run_session
+    state.update(self._call(OFFLINE_STAGE_ORDER[0], state, "offline.A02_load"))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:932: in _call
+    output = binding.handler(message, context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:752: in a02
+    clock = validate_offline_clock(
+smartmuscle/pipeline/offline_assembly.py:244: in validate_offline_clock
+    times = _clock_array(stream)
+            ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+stream = NativeStream(channel='emg', sample_rate_hz=500.0, axes=1, axis_names=('emg_uV',), units=('uV',), seq=(0, 1, 2, 3, 4, 5... False, False, False), stream_id='SIM02:curl:emg:csv', clock_segment_id=None, filtered=False, seq_source='csv_ordinal')
+
+    def _clock_array(stream: Any) -> list[float]:
+        raw = getattr(stream, "t_session_ms", None)
+        if raw is None:
+            raise OfflineInputError("stream has no t_session_ms")
+        try:
+            return [float(x) for x in raw]
+        except (TypeError, ValueError, OverflowError) as exc:
+>           raise OfflineInputError("t_session_ms contains a non-numeric/missing value") from exc
+E           smartmuscle.pipeline.offline_assembly.OfflineInputError: t_session_ms contains a non-numeric/missing value
+
+smartmuscle/pipeline/offline_assembly.py:223: OfflineInputError
+
+During handling of the above exception, another exception occurred:
+
+channel = 'emg', bad = 'bad_item', via = 'chunks'
+
+    @pytest.mark.parametrize("channel", ["emg", "imu", "flex"])
+    @pytest.mark.parametrize("bad", ["none", "bad_item"])
+    @pytest.mark.parametrize("via", ["offline", "chunks"])
+    def test_missing_or_none_timestamps_report_the_actual_channel(channel, bad, via) -> None:
+        entry = datasets.build_manifest().sessions[1]
+        loaded = acquisition.load_session(entry.session_source(), mode="csv")
+        streams = dict(loaded.streams)
+        stream = streams[channel]
+        streams[channel] = replace(
+            stream, t_session_ms=None if bad == "none" else (None,) + stream.t_session_ms[1:]
+        )
+>       _guard_call(entry, replace(loaded, streams=streams), via, channel)
+
+tests/pipeline/test_offline_assembly.py:422: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+entry = SessionEntry(order=1, sessions_csv_line=3, session_id='sess-0bde220270e5f598', subject='SIM02', exercise='curl', exerc...与评估/右大臂五动作训练记录/五动作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估'))
+patched_loaded = LoadedSession(session_id='SIM02:curl', subject='SIM02', exercise='curl', source_kind='csv', streams={'emg': NativeStre...SV is authoritative).', 'CSV path has no filter state/warmup evidence; warmup flags are all False.'), block_count=None)
+via = 'chunks', expected_match = 'emg'
+
+    def _guard_call(entry, patched_loaded, via, expected_match):
+        """Run one synthetic boundary case; assert reject before detector/ledger."""
+        with patch.object(OfflineAssembly, "_run_detection",
+                          side_effect=AssertionError("A08 must not be called")) as detect,          patch("smartmuscle.repetitions.RepetitionLedger",
+                   side_effect=AssertionError("A09 must not be called")) as ledger,          patch.object(acquisition, "load_session", return_value=patched_loaded):
+>           with pytest.raises(OfflineInputError, match=expected_match):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: Regex pattern did not match.
+E            Regex: 'emg'
+E            Input: 't_session_ms contains a non-numeric/missing value'
+
+tests/pipeline/test_offline_assembly.py:338: AssertionError
+_ test_missing_or_none_timestamps_report_the_actual_channel[chunks-bad_item-imu] _
+
+stream = NativeStream(channel='imu', sample_rate_hz=100.0, axes=9, axis_names=('ax_m_s2', 'ay_m_s2', 'az_m_s2', 'gx_rad_s', 'gy... False, False, False), stream_id='SIM02:curl:imu:csv', clock_segment_id=None, filtered=False, seq_source='csv_ordinal')
+
+    def _clock_array(stream: Any) -> list[float]:
+        raw = getattr(stream, "t_session_ms", None)
+        if raw is None:
+            raise OfflineInputError("stream has no t_session_ms")
+        try:
+>           return [float(x) for x in raw]
+                    ^^^^^^^^
+E           TypeError: float() argument must be a string or a real number, not 'NoneType'
+
+smartmuscle/pipeline/offline_assembly.py:221: TypeError
+
+The above exception was the direct cause of the following exception:
+
+entry = SessionEntry(order=1, sessions_csv_line=3, session_id='sess-0bde220270e5f598', subject='SIM02', exercise='curl', exerc...与评估/右大臂五动作训练记录/五动作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估'))
+patched_loaded = LoadedSession(session_id='SIM02:curl', subject='SIM02', exercise='curl', source_kind='csv', streams={'emg': NativeStre...SV is authoritative).', 'CSV path has no filter state/warmup evidence; warmup flags are all False.'), block_count=None)
+via = 'chunks', expected_match = 'imu'
+
+    def _guard_call(entry, patched_loaded, via, expected_match):
+        """Run one synthetic boundary case; assert reject before detector/ledger."""
+        with patch.object(OfflineAssembly, "_run_detection",
+                          side_effect=AssertionError("A08 must not be called")) as detect,          patch("smartmuscle.repetitions.RepetitionLedger",
+                   side_effect=AssertionError("A09 must not be called")) as ledger,          patch.object(acquisition, "load_session", return_value=patched_loaded):
+            with pytest.raises(OfflineInputError, match=expected_match):
+>               build_offline_assembly().run_session(entry, via=via)
+
+tests/pipeline/test_offline_assembly.py:339: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+smartmuscle/pipeline/offline_assembly.py:951: in run_session
+    state.update(self._call(OFFLINE_STAGE_ORDER[0], state, "offline.A02_load"))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:932: in _call
+    output = binding.handler(message, context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:752: in a02
+    clock = validate_offline_clock(
+smartmuscle/pipeline/offline_assembly.py:244: in validate_offline_clock
+    times = _clock_array(stream)
+            ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+stream = NativeStream(channel='imu', sample_rate_hz=100.0, axes=9, axis_names=('ax_m_s2', 'ay_m_s2', 'az_m_s2', 'gx_rad_s', 'gy... False, False, False), stream_id='SIM02:curl:imu:csv', clock_segment_id=None, filtered=False, seq_source='csv_ordinal')
+
+    def _clock_array(stream: Any) -> list[float]:
+        raw = getattr(stream, "t_session_ms", None)
+        if raw is None:
+            raise OfflineInputError("stream has no t_session_ms")
+        try:
+            return [float(x) for x in raw]
+        except (TypeError, ValueError, OverflowError) as exc:
+>           raise OfflineInputError("t_session_ms contains a non-numeric/missing value") from exc
+E           smartmuscle.pipeline.offline_assembly.OfflineInputError: t_session_ms contains a non-numeric/missing value
+
+smartmuscle/pipeline/offline_assembly.py:223: OfflineInputError
+
+During handling of the above exception, another exception occurred:
+
+channel = 'imu', bad = 'bad_item', via = 'chunks'
+
+    @pytest.mark.parametrize("channel", ["emg", "imu", "flex"])
+    @pytest.mark.parametrize("bad", ["none", "bad_item"])
+    @pytest.mark.parametrize("via", ["offline", "chunks"])
+    def test_missing_or_none_timestamps_report_the_actual_channel(channel, bad, via) -> None:
+        entry = datasets.build_manifest().sessions[1]
+        loaded = acquisition.load_session(entry.session_source(), mode="csv")
+        streams = dict(loaded.streams)
+        stream = streams[channel]
+        streams[channel] = replace(
+            stream, t_session_ms=None if bad == "none" else (None,) + stream.t_session_ms[1:]
+        )
+>       _guard_call(entry, replace(loaded, streams=streams), via, channel)
+
+tests/pipeline/test_offline_assembly.py:422: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+entry = SessionEntry(order=1, sessions_csv_line=3, session_id='sess-0bde220270e5f598', subject='SIM02', exercise='curl', exerc...与评估/右大臂五动作训练记录/五动作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估'))
+patched_loaded = LoadedSession(session_id='SIM02:curl', subject='SIM02', exercise='curl', source_kind='csv', streams={'emg': NativeStre...SV is authoritative).', 'CSV path has no filter state/warmup evidence; warmup flags are all False.'), block_count=None)
+via = 'chunks', expected_match = 'imu'
+
+    def _guard_call(entry, patched_loaded, via, expected_match):
+        """Run one synthetic boundary case; assert reject before detector/ledger."""
+        with patch.object(OfflineAssembly, "_run_detection",
+                          side_effect=AssertionError("A08 must not be called")) as detect,          patch("smartmuscle.repetitions.RepetitionLedger",
+                   side_effect=AssertionError("A09 must not be called")) as ledger,          patch.object(acquisition, "load_session", return_value=patched_loaded):
+>           with pytest.raises(OfflineInputError, match=expected_match):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: Regex pattern did not match.
+E            Regex: 'imu'
+E            Input: 't_session_ms contains a non-numeric/missing value'
+
+tests/pipeline/test_offline_assembly.py:338: AssertionError
+_ test_missing_or_none_timestamps_report_the_actual_channel[chunks-bad_item-flex] _
+
+stream = NativeStream(channel='flex', sample_rate_hz=50.0, axes=1, axis_names=('flex_adc',), units=('ADC',), seq=(0, 1, 2, 3, 4...False, False, False), stream_id='SIM02:curl:flex:csv', clock_segment_id=None, filtered=False, seq_source='csv_ordinal')
+
+    def _clock_array(stream: Any) -> list[float]:
+        raw = getattr(stream, "t_session_ms", None)
+        if raw is None:
+            raise OfflineInputError("stream has no t_session_ms")
+        try:
+>           return [float(x) for x in raw]
+                    ^^^^^^^^
+E           TypeError: float() argument must be a string or a real number, not 'NoneType'
+
+smartmuscle/pipeline/offline_assembly.py:221: TypeError
+
+The above exception was the direct cause of the following exception:
+
+entry = SessionEntry(order=1, sessions_csv_line=3, session_id='sess-0bde220270e5f598', subject='SIM02', exercise='curl', exerc...与评估/右大臂五动作训练记录/五动作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估'))
+patched_loaded = LoadedSession(session_id='SIM02:curl', subject='SIM02', exercise='curl', source_kind='csv', streams={'emg': NativeStre...SV is authoritative).', 'CSV path has no filter state/warmup evidence; warmup flags are all False.'), block_count=None)
+via = 'chunks', expected_match = 'flex'
+
+    def _guard_call(entry, patched_loaded, via, expected_match):
+        """Run one synthetic boundary case; assert reject before detector/ledger."""
+        with patch.object(OfflineAssembly, "_run_detection",
+                          side_effect=AssertionError("A08 must not be called")) as detect,          patch("smartmuscle.repetitions.RepetitionLedger",
+                   side_effect=AssertionError("A09 must not be called")) as ledger,          patch.object(acquisition, "load_session", return_value=patched_loaded):
+            with pytest.raises(OfflineInputError, match=expected_match):
+>               build_offline_assembly().run_session(entry, via=via)
+
+tests/pipeline/test_offline_assembly.py:339: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+smartmuscle/pipeline/offline_assembly.py:951: in run_session
+    state.update(self._call(OFFLINE_STAGE_ORDER[0], state, "offline.A02_load"))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:932: in _call
+    output = binding.handler(message, context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:752: in a02
+    clock = validate_offline_clock(
+smartmuscle/pipeline/offline_assembly.py:244: in validate_offline_clock
+    times = _clock_array(stream)
+            ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+stream = NativeStream(channel='flex', sample_rate_hz=50.0, axes=1, axis_names=('flex_adc',), units=('ADC',), seq=(0, 1, 2, 3, 4...False, False, False), stream_id='SIM02:curl:flex:csv', clock_segment_id=None, filtered=False, seq_source='csv_ordinal')
+
+    def _clock_array(stream: Any) -> list[float]:
+        raw = getattr(stream, "t_session_ms", None)
+        if raw is None:
+            raise OfflineInputError("stream has no t_session_ms")
+        try:
+            return [float(x) for x in raw]
+        except (TypeError, ValueError, OverflowError) as exc:
+>           raise OfflineInputError("t_session_ms contains a non-numeric/missing value") from exc
+E           smartmuscle.pipeline.offline_assembly.OfflineInputError: t_session_ms contains a non-numeric/missing value
+
+smartmuscle/pipeline/offline_assembly.py:223: OfflineInputError
+
+During handling of the above exception, another exception occurred:
+
+channel = 'flex', bad = 'bad_item', via = 'chunks'
+
+    @pytest.mark.parametrize("channel", ["emg", "imu", "flex"])
+    @pytest.mark.parametrize("bad", ["none", "bad_item"])
+    @pytest.mark.parametrize("via", ["offline", "chunks"])
+    def test_missing_or_none_timestamps_report_the_actual_channel(channel, bad, via) -> None:
+        entry = datasets.build_manifest().sessions[1]
+        loaded = acquisition.load_session(entry.session_source(), mode="csv")
+        streams = dict(loaded.streams)
+        stream = streams[channel]
+        streams[channel] = replace(
+            stream, t_session_ms=None if bad == "none" else (None,) + stream.t_session_ms[1:]
+        )
+>       _guard_call(entry, replace(loaded, streams=streams), via, channel)
+
+tests/pipeline/test_offline_assembly.py:422: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+entry = SessionEntry(order=1, sessions_csv_line=3, session_id='sess-0bde220270e5f598', subject='SIM02', exercise='curl', exerc...与评估/右大臂五动作训练记录/五动作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估'))
+patched_loaded = LoadedSession(session_id='SIM02:curl', subject='SIM02', exercise='curl', source_kind='csv', streams={'emg': NativeStre...SV is authoritative).', 'CSV path has no filter state/warmup evidence; warmup flags are all False.'), block_count=None)
+via = 'chunks', expected_match = 'flex'
+
+    def _guard_call(entry, patched_loaded, via, expected_match):
+        """Run one synthetic boundary case; assert reject before detector/ledger."""
+        with patch.object(OfflineAssembly, "_run_detection",
+                          side_effect=AssertionError("A08 must not be called")) as detect,          patch("smartmuscle.repetitions.RepetitionLedger",
+                   side_effect=AssertionError("A09 must not be called")) as ledger,          patch.object(acquisition, "load_session", return_value=patched_loaded):
+>           with pytest.raises(OfflineInputError, match=expected_match):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: Regex pattern did not match.
+E            Regex: 'flex'
+E            Input: 't_session_ms contains a non-numeric/missing value'
+
+tests/pipeline/test_offline_assembly.py:338: AssertionError
+- generated xml file: /Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A00/batch7_12/test_results_offline_assembly_before.xml -
+=========================== short test summary info ============================
+FAILED tests/pipeline/test_offline_assembly.py::test_missing_or_none_timestamps_report_the_actual_channel[offline-none-emg]
+FAILED tests/pipeline/test_offline_assembly.py::test_missing_or_none_timestamps_report_the_actual_channel[offline-none-imu]
+FAILED tests/pipeline/test_offline_assembly.py::test_missing_or_none_timestamps_report_the_actual_channel[offline-none-flex]
+FAILED tests/pipeline/test_offline_assembly.py::test_missing_or_none_timestamps_report_the_actual_channel[offline-bad_item-emg]
+FAILED tests/pipeline/test_offline_assembly.py::test_missing_or_none_timestamps_report_the_actual_channel[offline-bad_item-imu]
+FAILED tests/pipeline/test_offline_assembly.py::test_missing_or_none_timestamps_report_the_actual_channel[offline-bad_item-flex]
+FAILED tests/pipeline/test_offline_assembly.py::test_missing_or_none_timestamps_report_the_actual_channel[chunks-none-emg]
+FAILED tests/pipeline/test_offline_assembly.py::test_missing_or_none_timestamps_report_the_actual_channel[chunks-none-imu]
+FAILED tests/pipeline/test_offline_assembly.py::test_missing_or_none_timestamps_report_the_actual_channel[chunks-none-flex]
+FAILED tests/pipeline/test_offline_assembly.py::test_missing_or_none_timestamps_report_the_actual_channel[chunks-bad_item-emg]
+FAILED tests/pipeline/test_offline_assembly.py::test_missing_or_none_timestamps_report_the_actual_channel[chunks-bad_item-imu]
+FAILED tests/pipeline/test_offline_assembly.py::test_missing_or_none_timestamps_report_the_actual_channel[chunks-bad_item-flex]
+12 failed, 46 passed in 68.04s (0:01:08)

@@ -1,0 +1,39 @@
+✔ bundle index: 8 real deployable bundles + 2 explicitly marked fixtures (0.615959ms)
+✔ all real bundle digests, counts, feature orders and source pins match disk (87.701417ms)
+✔ A10 bundle has the frozen welch_v04 whole-session feature spec and is not streaming (20.041583ms)
+✔ A08 bundles are the 7 causal_streaming deployment_full models with <=0 offsets only (8.79375ms)
+✔ expected feature-name order is exactly regenerated from the frozen A08 spec (1.290542ms)
+✔ reject: wrong MDF identity expectation (explicit loadModel expect) (40.114958ms)
+✔ reject: tampered mdf_profile inside the manifest (must also update manifest.sha256) (24.333208ms)
+✔ reject: model-version conflict and wrong dimension expectation (2.264292ms)
+✔ reject: truncated forest and flipped byte digest (1.815167ms)
+✔ reject: forest digest mismatch (manifest unchanged) (1.011958ms)
+✔ reject: fixture bundle cannot be loaded as a deployable bundle by default (0.282792ms)
+✔ reject: wrong feature dimension at inference time (22.500667ms)
+✔ reject: missing modality is not zero-filled (1.592334ms)
+✔ reject: non-finite signal returns unavailable, malformed interval throws (0.99ms)
+✔ fixture: <= threshold equality, float32-adjacent values, multi-tree averaging and argmax (0.510708ms)
+✔ fixture: exact class tie -> first class in class_order, tie flag true (0.200625ms)
+✔ hysteresis thresholds: enter uses >=, exit uses <, confirm_frames enforced (0.291458ms)
+✔ 7A scope guard: processBlock/finalizeSet are reserved and throw A17_7B_NOT_IMPLEMENTED (0.11675ms)
+✔ parity CLI: all 86 fixed-vector checks pass, no first divergence (0.288125ms)
+✔ parity tolerance: only tiny floating differences; discrete fields exact (0.131333ms)
+✔ A10 JS result: 14-d features -> 5-class probabilities -> lateral_raise (0.495375ms)
+✔ A08 JS result: 7 modes, feature dims, tail SHA, positive probabilities and active masks (0.195291ms)
+✔ parity inputs are the exact A00 fixed files (SHA pinned) (0.041542ms)
+✔ welch_v04 window count rule: complete 256-sample windows, step 128 (0.311083ms)
+✔ periodic Hann: 0.5-0.5*cos(2*pi*i/n), sum of squares = 96 for n=256 (0.107667ms)
+✔ radix-2 FFT: delta -> flat spectrum; single cosine -> two symmetric peaks (0.369625ms)
+✔ welch_v04 refusal: window_too_short and zero_power; no silent value (0.915958ms)
+✔ welch_v04 available: MDF in band, band ratios sum to 1, n_windows correct (0.32025ms)
+✔ whole-session refusal for short/out-of-bounds/zero-power input keeps values null (2.504459ms)
+✔ percentile linear (numpy default) and A08 feature-name generator (0.814875ms)
+✔ missing modalities are rejected: buildBaseFeatures never zero-fills (0.529875ms)
+ℹ tests 31
+ℹ suites 0
+ℹ pass 31
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 262.474042

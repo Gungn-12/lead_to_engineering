@@ -1,0 +1,53 @@
+{
+ "schema_version": "a17.batch7_11.repair11.config.v1",
+ "role": "A17",
+ "delivery_version": "A17-B7C-REPAIR11-R1",
+ "date": "2026-12-23",
+ "scope": "batch7_11 Standards 1-3 only: rollback availability lower bounds + real isolation + variable-arrival fix; D2 deferred",
+ "review": "reports/codex_review/batch7_11/双角色补修验收.md",
+ "changed": [
+  "deployment/src/detector_stream.mjs",
+  "deployment/tests/19_batch7_10_wrap_visibility.test.mjs",
+  "deployment/tests/20_batch7_11_time_boundary.test.mjs",
+  "tests/unit/A17/test_a17_batch7_11.py",
+  "tests/unit/A17/test_a17_7a.py"
+ ],
+ "fix": {
+  "Standards1": "_finishActiveInterrupted available_at_ms = max(start_ms,end_ms,onset_available_at_ms,_lastAvailableAtMs,evidenceAvailableAtMs); no fixed add; boundaries/onset/event/reason preserved.",
+  "Standards2": "new D prepare_work_copy.py full isolated work copy; real round2/round3/repair1 scratch dirs; no D recursion; preflight all output resolve in D; original scratch snapshot 0 changed; Node+pytest only in D/work.",
+  "Standards3": "fix variable arrival interval 37+211+64+143+389=844 ms cumulative, monotonic and exact gap asserts."
+ },
+ "checks": {
+  "new_regressions": "5/5",
+  "node_tests": "134/134",
+  "pytest": "57 passed",
+  "time_invalid": 0,
+  "gap30": "30/30",
+  "check10": "15/15",
+  "order36": "36/36",
+  "seq36": "36/36",
+  "start45": "45/45",
+  "clock30": "30/30",
+  "verify11_failed": [],
+  "verify10_failed": [],
+  "verify09_failed": [],
+  "scratch_unchanged": true,
+  "replay100": "100/100 450000 packets 360000 boxes 3165 candidates 0 err/write",
+  "rollback_mode": "30/30",
+  "round3": "18/18",
+  "round2": "33/33",
+  "7a": "86/86",
+  "7b": "29/29",
+  "7c": "23/23",
+  "export": "16/16"
+ },
+ "evidence": "experiments/A17/batch7_11",
+ "qualified_takeover_paths": [],
+ "production_takeover_enabled": false,
+ "deferred": [
+  "D2 chain integration",
+  "A17-01 full chain",
+  "A18/A19",
+  "real device/video/audio"
+ ]
+}

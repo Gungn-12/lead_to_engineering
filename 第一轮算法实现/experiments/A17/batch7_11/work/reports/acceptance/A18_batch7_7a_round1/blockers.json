@@ -1,0 +1,54 @@
+{
+ "blockers": [
+  {
+   "id": "7B-7C-NOT-RUN",
+   "owner": "A17",
+   "severity": "blocking-whole-A17",
+   "text": "only 7A accepted; full A17-01..04 not complete; 7B stream/event and 7C prompt/override are not implemented."
+  },
+  {
+   "id": "A05-NO-MODEL",
+   "owner": "A05/A17",
+   "severity": "medium",
+   "text": "A05 has no deployable frozen streaming model; not exported (correctly reported)."
+  },
+  {
+   "id": "A18-B6-D01",
+   "owner": "A11",
+   "severity": "high",
+   "text": "prior stale A09-B5-R1 pin remains from B6; not changed by A17 7A."
+  }
+ ],
+ "unresolved_limitations": [
+  {
+   "id": "7B-7C-not-run",
+   "owner": "A17",
+   "reason": "7A only: processBlock/finalizeSet intentionally throw A17_7B_NOT_IMPLEMENTED; no stream/watermark/event/revision/phase nor prompt/override/rollback."
+  },
+  {
+   "id": "A05-no-deployable-model",
+   "owner": "A05/A17",
+   "reason": "A05 has no frozen deployable streaming model; not exported. Given/auto models are offline research/backtest."
+  },
+  {
+   "id": "no-real-device",
+   "owner": "A17/all",
+   "reason": "No real device/browser/WebView/video/sensor; 7A uses synthetic fixed vectors and frozen models; no independent measurement."
+  },
+  {
+   "id": "source-model-generalization",
+   "owner": "A10/A08",
+   "reason": "A10 full and A08 deployment_full are not holdout-evaluated in source; this round is not performance evidence."
+  },
+  {
+   "id": "prior-stale-A11-pin",
+   "owner": "A11",
+   "reason": "Previous A18-B6-D01 A11 old A09-B5-R1 pin remains open in earlier suite; not changed by 17."
+  },
+  {
+   "id": "prior-gaps",
+   "owner": "A09/A15/etc",
+   "reason": "A15-B6-GAP-01/02, A06 vqf, A11 four-stage, A10 nested A08, A16 real MDC and A00 runtime remain from earlier batches."
+  }
+ ]
+}

@@ -22,7 +22,7 @@ import {
 } from "../src/index.mjs";
 
 const E = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
-const TMP = path.join(E, "experiments/A17/7a/tmp_js_tests");
+const TMP = path.join(E, "experiments/A17/repair1/test_scratch/tmp_js_tests");
 fs.mkdirSync(TMP, { recursive: true });
 
 const INDEX = path.join(E, "models/bundles/bundle_index.json");

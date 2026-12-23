@@ -1,0 +1,36 @@
+{
+  "raw_copies": 24,
+  "command_codes": {
+    "hash_sources_before": 0,
+    "extra_before": 0,
+    "verify_before": 1,
+    "new_regression_before_fix": 1,
+    "extra_after": 0,
+    "verify_after": 0,
+    "new_regression_after_fix": 0,
+    "pytest_after": 0,
+    "pytest_a09_after": 0,
+    "ruff_after": 0,
+    "hash_sources_after": 0
+  },
+  "evidence_links": 16,
+  "text_hashes": {
+    "README.md": [
+      {
+        "digest": "1ab5e20b906699ace058fd1193832f60e60c832bdbcadb9bf60ee69741bf43244",
+        "length": 65,
+        "matches": false
+      }
+    ],
+    "A09_交接报告.added.md": [
+      {
+        "digest": "1ab5e20b90669ace058fd1193832f60e60c832bdbcadb9bf60ee69741bf43244",
+        "length": 64,
+        "matches": true
+      }
+    ]
+  },
+  "actual": "1ab5e20b90669ace058fd1193832f60e60c832bdbcadb9bf60ee69741bf43244",
+  "all_old_A09_files": 14,
+  "old_A09_prefixes_changed": []
+}

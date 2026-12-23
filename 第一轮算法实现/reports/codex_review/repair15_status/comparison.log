@@ -1,0 +1,19 @@
+verify matches prior True
+16 19 ['A09.clear_member_ids', 'A09.clear_member_ids_fresh_id', 'A09.paired_plus_unpaired']
+v14 matches prior True
+15 15 []
+extra matches prior True
+64 52
+clear_member_ids replan True 1 2 False 2 True
+clear_member_ids replan False 1 2 False 2 True
+clear_member_ids replace True 1 2 False 2 True
+clear_member_ids replace False 1 2 False 2 True
+clear_member_ids_fresh_id replan True 1 2 False 1 True
+clear_member_ids_fresh_id replan False 1 2 False 1 True
+clear_member_ids_fresh_id replace True 1 2 False 1 True
+clear_member_ids_fresh_id replace False 1 2 False 1 True
+paired_plus_unpaired replan True 1 1 False 1 False
+paired_plus_unpaired replan False 1 1 False 1 False
+paired_plus_unpaired replace True 1 1 False 1 False
+paired_plus_unpaired replace False 1 1 False 1 False
+delivery exists False

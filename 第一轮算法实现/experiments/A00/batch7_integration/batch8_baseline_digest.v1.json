@@ -1,0 +1,294 @@
+{
+  "contract": {
+    "contract_tree": {
+      "files": 7,
+      "root": "contracts/v1",
+      "sha256_of_sorted_path_sha256_list": "6e89f8caef4c9c7bfa3bd86386f1699cb5faa08db6f10a26368d6743448de2c3"
+    },
+    "freeze_tag": "A00-FREEZE-B1-R2",
+    "key_files": {
+      "contracts/v1/INTERFACES.md": "cb114e0f801e0cdbc5b241fb6568e0f03cae5d51fb9e75dedf412103f3134246",
+      "contracts/v1/OBJECT_DICTIONARY.md": "70e7e2c00eb708b19c7d0a8022bdaeb6fb9adb6d1aee69f26d3e0294f57d55f0",
+      "contracts/v1/VERSIONING.md": "6eebacf1c0aa0fe587fcdd710fc421c0ac3a2b70150a9707b8fbbb61cfe51e9a",
+      "contracts/v1/mdf_profiles.json": "9299ade24c20f0b9581e20611191fe190412fd565b679a02de8c1c27342f7d71",
+      "contracts/v1/schema/contract.schema.json": "7b1a0193db840fbb661ebdd15c849718cf2275054509f1c03fc8acb943b4d9cc",
+      "contracts/v1/schema/runtime_envelope.schema.json": "57e818e344553e067045013fac1ad97b8a0b52ee50a62b9c3b4a09a3fb780166"
+    },
+    "version": "1.0.0"
+  },
+  "created_on": "2026-12-21",
+  "inputs": {
+    "contract_dependency_status": {
+      "bytes": 3697,
+      "path": "experiments/A00/batch7_prepare/contract_dependency_status.v1.json",
+      "sha256": "18fd648ff0419a0260d2ccb133a6951da377b71edd861421f1f4de94a6cd5358"
+    },
+    "fixed_replay": {
+      "bytes": 198462,
+      "path": "experiments/A00/batch7_prepare/fixed_replay_input.v1.json",
+      "sha256": "2de1a327644a59836459bd6934f0e543a1f1c4e23e4a3f040cfa6370842589d1"
+    },
+    "fixed_replay_input_sha256_in_expected_pointer": true,
+    "frozen_source_models": {
+      "bytes": 450327,
+      "path": "experiments/A00/batch7_prepare/frozen_source_models.v1.json",
+      "sha256": "1e0401317d8758f8d996904e9de6d703cf1eab9072ac5d4080834de2d3ed4575"
+    },
+    "python_expected_outputs": {
+      "bytes": 54496,
+      "path": "experiments/A00/batch7_prepare/python_expected_outputs.v1.json",
+      "sha256": "0bb338be86c135896443c362e0d786538b386458c44a85913f78988add410a11"
+    }
+  },
+  "integration_id": "A00-B7-I1",
+  "models": {
+    "a05_unavailable": {
+      "auto_segment_applicable_path": {
+        "allowed": "offline A05 quality recheck on A09 saved-prediction automatic segments with separately fitted auto models",
+        "name": "a09_auto_segment_historical_backtest_only",
+        "note": "Trained on A09 historical saved-prediction automatic boundaries, not on a live A09 stream and not end-side. Not a given-segment T1/T2 model. The 33 boundary-tail A09 segments were excluded from training and primary scoring.",
+        "production_deployed": false,
+        "streaming_eligible": false
+      },
+      "auto_segment_boundary_source": "a09_auto",
+      "auto_segment_feature_version": null,
+      "auto_segment_manifest": "models/A05/auto_segment/1.0.0/manifest.json",
+      "auto_segment_manifest_sha256": "5729ac36049e830b5c937b24c05f7ad092b76cc14100982fa9ab18eb85edbe46",
+      "banned_paths": [
+        "A05 given_segment research/full/LOSO models (offline given-segment only)",
+        "A05 auto_segment historical saved-boundary backtest models (not streaming)"
+      ],
+      "counts": {
+        "auto_segment": 63,
+        "given_segment": 63
+      },
+      "exportable_for_end_side": false,
+      "family": "A05",
+      "future_work": "A05 would need an explicitly frozen causal/streaming quality model with a versioned feature profile before an A17 bundle can exist; no such model is on disk in this round.",
+      "given_segment_applicable_path": {
+        "auto_segment_eligible_without_refit": false,
+        "name": "offline_given_segment_research_only",
+        "note": "Historical whole-segment demeaning and global low-frequency peak are not causal. These are research/offline models, not T1 or end-side deployment models.",
+        "streaming_eligible": false
+      },
+      "given_segment_feature_version": "a05_given_segment.v1.0.0",
+      "given_segment_manifest": "models/A05/given_segment/1.0.0/manifest.json",
+      "given_segment_manifest_sha256": "78df05ac5242b90c5be5288e0d2350b5430c201ee682179ab26beadef3372f78",
+      "no_bundle_written": true,
+      "reason": "A05 has no frozen deployment model: given_segment models use full-segment demean + global peak window (streaming_eligible=false, research_full_fit_not_deploy); auto_segment models are historical A09 saved-boundary backtests (streaming_eligible=false, production_deployed=false, boundary_source=a09_auto). Their feature profile is not a deployable MDF profile in contracts/v1/mdf_profiles.json.",
+      "reason_code": "no_deployable_frozen_model"
+    },
+    "bundle_count": 8,
+    "bundle_index": {
+      "bytes": 11388,
+      "path": "models/bundles/bundle_index.json",
+      "sha256": "eda6dac6e57774ef41b713cbb37bf03df925a08e29e4753995249cfa0b85c736"
+    },
+    "exported_bundles": [
+      {
+        "bundle_id": "a10_emg_flex_ws_full",
+        "deployable": true,
+        "evidence_level": "real_frozen_deployment_backup_model",
+        "forest_sha256": "0e274fb63f99d89f0d05eb56da6d6249e764f63b148081644b4df78fb5b6d964",
+        "manifest_path": "a10_emg_flex_ws_full/manifest.json",
+        "manifest_sha256": "c454db03322459f1d2a50dfb615b0730d61e49eb229754b858d1326e15dbc329"
+      },
+      {
+        "bundle_id": "a08_causal_streaming_emg",
+        "deployable": true,
+        "evidence_level": "real_causal_streaming_deployment_full_model",
+        "forest_sha256": "ae763ee1a82a7ae87369c187e84513c0646f30059f29ebb1742ad8e94e216501",
+        "manifest_path": "a08_causal_streaming_emg/manifest.json",
+        "manifest_sha256": "710a515e3cb7f9b2defcedb660d975510a706674d57996e6edd4685a22799850"
+      },
+      {
+        "bundle_id": "a08_causal_streaming_imu",
+        "deployable": true,
+        "evidence_level": "real_causal_streaming_deployment_full_model",
+        "forest_sha256": "35f3c154e8d2547eeded8a995eb5aafe80cbb22ee17d60f07836485ad7ffaeed",
+        "manifest_path": "a08_causal_streaming_imu/manifest.json",
+        "manifest_sha256": "0cba2c6ae35d9b564fb17a964ce6b0cbd7e9b58b4b6b6863bdc43da98d9882ef"
+      },
+      {
+        "bundle_id": "a08_causal_streaming_flex",
+        "deployable": true,
+        "evidence_level": "real_causal_streaming_deployment_full_model",
+        "forest_sha256": "8c7d3b89da09de0af3a16447aeb1302f9c756c96a51b3b9c1f38e97f54c8ab1c",
+        "manifest_path": "a08_causal_streaming_flex/manifest.json",
+        "manifest_sha256": "c56a665a3f117da5fd61b92b763f1b034365c2efd6b271a80e4a638fca8f6a80"
+      },
+      {
+        "bundle_id": "a08_causal_streaming_emg_imu",
+        "deployable": true,
+        "evidence_level": "real_causal_streaming_deployment_full_model",
+        "forest_sha256": "7c688018c6a881b2315ec0408775a884f167f14a733c6617377c07616d6fa43c",
+        "manifest_path": "a08_causal_streaming_emg_imu/manifest.json",
+        "manifest_sha256": "8e8307610601a7f010ced0fd35a7aae567aa2e8853a9e40c28b2863712bd3795"
+      },
+      {
+        "bundle_id": "a08_causal_streaming_emg_flex",
+        "deployable": true,
+        "evidence_level": "real_causal_streaming_deployment_full_model",
+        "forest_sha256": "9b21c841b2f59c51d422fc5e240969cb3d11a2d95137fc1137f592a49181fc3d",
+        "manifest_path": "a08_causal_streaming_emg_flex/manifest.json",
+        "manifest_sha256": "3a41089dca41b274d94d0e405dbd84d72ff1365f7389c82d7480e5a1fe0b444d"
+      },
+      {
+        "bundle_id": "a08_causal_streaming_imu_flex",
+        "deployable": true,
+        "evidence_level": "real_causal_streaming_deployment_full_model",
+        "forest_sha256": "184644c3ba6d49d727d24ad9f884951344e95daeb5b37cffc80cd302b1fd935c",
+        "manifest_path": "a08_causal_streaming_imu_flex/manifest.json",
+        "manifest_sha256": "f243eb757a7d41d8d0c9b838065efcfe495c1b0c901eb79cb18fa99bbcf807d4"
+      },
+      {
+        "bundle_id": "a08_causal_streaming_emg_imu_flex",
+        "deployable": true,
+        "evidence_level": "real_causal_streaming_deployment_full_model",
+        "forest_sha256": "52cdf33aa4d2b6524b384309ca8a492d37116e550beb66d3086c9752b757fb50",
+        "manifest_path": "a08_causal_streaming_emg_imu_flex/manifest.json",
+        "manifest_sha256": "386d9fc6efb90a682df597a06efc408c4e832697a442ffa035b1e62d0b9af9f8"
+      },
+      {
+        "bundle_id": "a17_fixed_tree_fixture_v1",
+        "deployable": false,
+        "evidence_level": "synthetic_fixture_not_a_source_model",
+        "forest_sha256": "89b647744cf84bf54bcbf050d4744ec458706ec87efbbd0b82b6c1f79b76747b",
+        "manifest_path": "fixtures/a17_fixed_tree_fixture_v1/manifest.json",
+        "manifest_sha256": "22cec6b439cd46e8d7394bc9b1555efc738a2b33750f660b40723d01bce9b575"
+      },
+      {
+        "bundle_id": "a17_tie_fixture_v1",
+        "deployable": false,
+        "evidence_level": "synthetic_fixture_not_a_source_model",
+        "forest_sha256": "5118ae8df6b4396c40fe6051986163b67d3fb6564f8c1c29364c416c48a05a47",
+        "manifest_path": "fixtures/a17_tie_fixture_v1/manifest.json",
+        "manifest_sha256": "53837d63df23a3451748cb80ae3de4eaa25b481756d4d483da5622087ea59167"
+      }
+    ],
+    "fixture_count": 2,
+    "offline_lookahead_banned_from_t1": true,
+    "source_inventory_classification": {
+      "offline_lookahead_model": 147,
+      "offline_research_model": 231,
+      "real_causal_streaming_model": 147,
+      "real_frozen_deployment_backup_model": 21
+    },
+    "source_inventory_verification": {
+      "all_card_hashes_match": true,
+      "all_refs_found": true,
+      "all_weight_hashes_match": true,
+      "card_sha256_mismatches": [],
+      "cards_checked": 546,
+      "families": 7,
+      "missing_files": [],
+      "total_model_entries": 546,
+      "weight_sha256_mismatches": [],
+      "weights_checked": 546
+    }
+  },
+  "outputs": {
+    "7a_parity": {
+      "bytes": 61387,
+      "path": "experiments/A00/batch7_integration/rerun_7a_parity.json",
+      "sha256": "2116790ff40ad47f82c104e76a5d3519f21d2390821db3b49f45e08fbeebab6a"
+    },
+    "7b_parity": {
+      "bytes": 6153,
+      "path": "experiments/A00/batch7_integration/rerun_7b_parity.json",
+      "sha256": "9a0df138caa99b8228675520fad5240fab8a89a27509f4b3b7a1f8ce33439336"
+    },
+    "7c_mode": {
+      "bytes": 5587,
+      "path": "experiments/A00/batch7_integration/rerun_7c_mode.json",
+      "sha256": "77356b62c91beb7f9a22baaae24112eac9fd31b7e7c20ee6ad89118e6b07c742"
+    },
+    "7c_parity": {
+      "bytes": 3514,
+      "path": "experiments/A00/batch7_integration/rerun_7c_parity.json",
+      "sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0"
+    },
+    "A17_file_manifest_7c": {
+      "bytes": 14778,
+      "path": "experiments/A17/7c/file_manifest_7c.sha256",
+      "sha256": "9b36d1a321ce6f2dfee0f219de3f0815a198a68fa5053e79faf1819c25d504fc"
+    },
+    "A17_w_unchanged_7c": {
+      "bytes": 2468,
+      "path": "experiments/A17/7c/w_unchanged_7c.json",
+      "sha256": "dee641fea796f2d23017b7eeb5720af67ed6e43b5579aaf56ebeeaa3523b582a"
+    },
+    "integration_audit": {
+      "bytes": 8482,
+      "path": "experiments/A00/batch7_integration/integration_audit.json",
+      "sha256": "d68b2521e03dffe28bb508a2ae523b5afb32626e8c0917087fb5b77dd3a60104"
+    },
+    "no_scale_chain_audit": {
+      "bytes": 4066,
+      "path": "experiments/A00/batch7_integration/no_scale_chain_audit.json",
+      "sha256": "804236e7d3925ccc119bd754417c1f705334f77d354b137c281dad2e400274ed"
+    },
+    "node_tests": {
+      "bytes": 6330,
+      "path": "experiments/A00/batch7_integration/node_tests.log",
+      "sha256": "fac040e81e2ab4356e372ecdaf846b74c4695745d01fe7409558922192a81db4"
+    },
+    "python_a17": {
+      "bytes": 247,
+      "path": "experiments/A00/batch7_integration/pytest_a17.log",
+      "sha256": "95c7fbce41c2f395bb14bfe7eefcabfa2468f780f80aaa8c32cacfc15cf377af"
+    },
+    "python_all": {
+      "bytes": 2426,
+      "path": "experiments/A00/batch7_integration/pytest_all.log",
+      "sha256": "fc55e8295aa8cb48c444b207eb7f01a5d37342a5112a3c480f4384a885007aab"
+    },
+    "python_excluding_stale": {
+      "bytes": 1644,
+      "path": "experiments/A00/batch7_integration/pytest_all_excluding_a11_stale.log",
+      "sha256": "94f9f4e5da8ab0dbb802d7a07a8fa4e7ef781a7d964bac430de5118b3e600947"
+    }
+  },
+  "owner": "A00",
+  "parameters": {
+    "A16_threshold_source": {
+      "bytes": 5555,
+      "path": "configs/A16/coaching.v1.json",
+      "sha256": "a01aa629761d8fecb34d3b9541e4e1529cae78ed63954e91bb2686156c02773a"
+    },
+    "A17_7a": {
+      "bytes": 3750,
+      "path": "configs/A17/7a.config.json",
+      "sha256": "269ab24205e9965641ece90efd32e77af83cd85994a094e057507cd7d7dbe110"
+    },
+    "A17_7b": {
+      "bytes": 3463,
+      "path": "configs/A17/7b.config.json",
+      "sha256": "fac7275d47cdab39d738557249a827d92835a6326b099b2232328c22443a9903"
+    },
+    "A17_7c": {
+      "bytes": 3698,
+      "path": "configs/A17/7c.config.json",
+      "sha256": "57f05cf353ab16ffcdaee4f445a1605751b5a572c4c85aaf1252d74f20abb7cc"
+    },
+    "configs_A17_tree": {
+      "files": 3,
+      "root": "configs/A17",
+      "sha256_of_sorted_path_sha256_list": "be9010503142be6de0747bec1af9a9c461290d99d47bc25df89651b6fca421d0"
+    }
+  },
+  "purpose": "Digest-only baseline for batch-8 comparison; no new performance claim and no A19/scale input.",
+  "schema_version": "a00.batch7.batch8_baseline_digest.v1",
+  "scope_note": "Batch 7 is the no-scale baseline. Batch 8 must compare to these digests; A19 is not included and must not alter mainline results when disabled.",
+  "versions": {
+    "A16_threshold_source": "A16-CFG-B6-R2",
+    "A17_7a": "A17-B7A-R1",
+    "A17_7b": "A17-B7B-R1",
+    "A17_final": "A17-B7C-R1",
+    "a19_included": false,
+    "contract": "1.0.0",
+    "node": "v24.15.0",
+    "python": "3.13.9",
+    "scale_input_present": false
+  }
+}

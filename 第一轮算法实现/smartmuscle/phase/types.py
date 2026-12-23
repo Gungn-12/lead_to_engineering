@@ -9,6 +9,7 @@ from typing import Any, Mapping
 
 from .config import CONFIG_VERSION, MODULE_VERSION
 from .errors import PhaseInputError
+from .nextrep import validate_next_rep
 
 
 def _jsonable(value: Any) -> Any:
@@ -39,6 +40,18 @@ def safe_token(value: str | None, fallback: str = "unknown") -> str:
     text = str(value) if value not in (None, "") else fallback
     token = re.sub(r"[^A-Za-z0-9_.-]+", "-", text).strip("-")
     return token or fallback
+
+
+def _next_ref_matches(stored: Mapping[str, Any], current: Mapping[str, Any]) -> bool:
+    for key in set(stored) | set(current):
+        if key == "session_id":
+            continue
+        if stored.get(key) != current.get(key):
+            return False
+    left_session, right_session = stored.get("session_id"), current.get("session_id")
+    if left_session is not None and right_session is not None and left_session != right_session:
+        return False
+    return True
 
 
 @dataclass(frozen=True)
@@ -236,6 +249,11 @@ class PhaseResolution:
     config_version: str = CONFIG_VERSION
     source_ids: tuple[str, ...] = ()
     quality: float | None = None
+    source_revision: int | None = None
+    source_status: str | None = None
+    source_countable: bool | None = None
+    available_at_ms: float | None = None
+    next_rep_ref: Mapping[str, Any] | None = None
 
     def boundary(self, name: str) -> BoundaryEstimate | None:
         for item in self.boundaries:
@@ -269,7 +287,8 @@ class PhaseResolution:
         The default is ``pending``: this batch has no independent phase
         validation that would justify writing ``confirmed``.  Callers may choose
         ``confirmed`` only after their own confirmation workflow.  Full-segment
-        evidence is conservatively made visible at the caller-supplied rep end.
+        evidence is conservatively made visible at the later of rep end,
+        captured A09 availability, and an explicit availability override.
         """
 
         if record_status not in {"pending", "confirmed"}:
@@ -280,6 +299,28 @@ class PhaseResolution:
                 raise PhaseInputError("invalid_record_time", "available_at_ms must be finite")
         if revision_time_ms is not None and not math.isfinite(float(revision_time_ms)):
             raise PhaseInputError("invalid_record_time", "revision_time_ms must be finite")
+        validated_next = None
+        if next_rep is not None:
+            context_session = self.session_id
+            if context_session is None and self.next_rep_ref is not None:
+                context_session = self.next_rep_ref.get("session_id")
+            validated_next = validate_next_rep(
+                rep, next_rep, current_session=context_session
+            )
+            if self.next_rep_ref is None:
+                raise PhaseInputError(
+                    "next_rep_context_mismatch",
+                    "to_a01_records received a next_rep that was not part of this resolution",
+                )
+            if not _next_ref_matches(self.next_rep_ref, validated_next.to_dict()):
+                raise PhaseInputError(
+                    "next_rep_context_mismatch",
+                    "serialization next_rep differs from the validated context used by resolve_phases",
+                )
+        stored_next = self.next_rep_ref
+        next_available = (
+            float(stored_next["available_at_ms"]) if stored_next is not None else None
+        )
         rid = self.rep_id or _field(rep, "id") or _field(rep, "rep_id")
         if not rid:
             raise PhaseInputError("rep_id_required", "A01 conversion needs a stable rep id")
@@ -291,8 +332,13 @@ class PhaseResolution:
         rec_revision = int(self.revision if revision is None else revision)
         if rec_revision < 1:
             raise PhaseInputError("invalid_revision", "A01 phase revision must be >= 1")
-        visible = float(self.end_ms if available_at_ms is None else available_at_ms)
-        visible = max(visible, float(self.end_ms))
+        visible = float(self.end_ms)
+        if self.available_at_ms is not None:
+            visible = max(visible, float(self.available_at_ms))
+        if available_at_ms is not None:
+            visible = max(visible, float(available_at_ms))
+        if next_available is not None:
+            visible = max(visible, next_available)
         committed = float(visible if revision_time_ms is None else revision_time_ms)
         if committed < visible:
             raise PhaseInputError("revision_before_available", "revision_time_ms must be >= available_at_ms")
@@ -339,8 +385,8 @@ class PhaseResolution:
                     rest_visible if revision_time_ms is None else max(float(revision_time_ms), rest_visible)
                 )
                 rest_sources = source_list
-                if next_rep is not None:
-                    extra = _field(next_rep, "source_ids", ()) or ()
+                if stored_next is not None:
+                    extra = stored_next.get("source_ids", ()) or ()
                     rest_sources = list(dict.fromkeys([*source_list, *[str(i) for i in extra]]))
                 record = {
                     "schema_version": "1.0.0",
@@ -359,8 +405,14 @@ class PhaseResolution:
                     "status": record_status,
                 }
                 before = rest.before_rep_id
-                if before is None and next_rep is not None:
-                    before = _field(next_rep, "id") or _field(next_rep, "rep_id")
+                if stored_next is not None:
+                    stored_before = stored_next.get("rep_id")
+                    if before is not None and before != stored_before:
+                        raise PhaseInputError(
+                            "next_rep_context_mismatch",
+                            "rest_interval.before_rep_id differs from the validated next_rep",
+                        )
+                    before = stored_before
                 if before is not None:
                     record["before_rep_id"] = str(before)
                 if rest.reason:

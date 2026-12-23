@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_09/spec/ledger.py", line 29, in <module>
+    test('wrong-session',current,c,PhaseLedger(session),replace(orig,session_id='different'),8000)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_09/spec/ledger.py", line 16, in test
+    obs=p.observe(rep,c,next_rep=nxt,message_id=str(ms),observed_at_ms=ms)
+  File "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/smartmuscle/phase/state.py", line 284, in observe
+    return self._observe(
+           ~~~~~~~~~~~~~^
+        rep,
+        ^^^^
+    ...<7 lines>...
+        next_onset_ms=next_onset_ms,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/smartmuscle/phase/state.py", line 363, in _observe
+    next_reference = validate_next_rep(
+        effective_rep, next_rep, current_session=session_key
+    )
+  File "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/smartmuscle/phase/nextrep.py", line 113, in validate_next_rep
+    raise PhaseInputError("next_rep_session_mismatch", "next_rep belongs to another session")
+smartmuscle.phase.errors.PhaseInputError: next_rep_session_mismatch: next_rep belongs to another session

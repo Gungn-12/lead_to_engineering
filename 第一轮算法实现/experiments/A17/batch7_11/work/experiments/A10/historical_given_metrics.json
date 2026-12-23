@@ -1,0 +1,346 @@
+{
+  "artifact_exclusion_note": "matches original given-segment ablation denominator 3173; deployment gate still refuses emg_artifact",
+  "artifact_flags_total": 57,
+  "artifact_flags_used_in_historical_loso": true,
+  "class_sequence_reproduction": {
+    "L": {
+      "matching_original_predictions": 3173,
+      "mismatches": 0,
+      "rows": 3173
+    },
+    "LR": {
+      "matching_original_predictions": 3173,
+      "mismatches": 0,
+      "rows": 3173
+    }
+  },
+  "command": "PYTHONDONTWRITEBYTECODE=1 python3 -B experiments/A10/reproduce_given.py",
+  "deployable": false,
+  "deployment_status": "RESERVED_NOT_AVAILABLE_UNTIL_BATCH5_A07_WHOLE_SESSION_RETRAIN",
+  "diagnostics": {
+    "definition": "20 ms bin peaks (first argmax), nominal bin-start timestamps; 20 ms resolution. loading=up to first FLEX peak, release=after peak; compare EMG RMS at same 10 equal-width baseline-subtracted FLEX level bins. Diagnostic only, never appended to 14-d features.",
+    "loading_release_available_count": 3173,
+    "median_abs_emg_minus_flex_peak_ms": 420.0,
+    "median_loading_minus_release_uV_when_available": 25.85810296989098,
+    "n_rows": 3173,
+    "peak_order_counts": {
+      "emg_after_flex": 2635,
+      "emg_before_flex": 531,
+      "same_20ms_bin": 7
+    }
+  },
+  "evidence_level": "raw_waveform_retraining_loso_with_given_plan_reference_boundaries_historical_table_rms_mdf",
+  "feature_dimensions": {
+    "L": 6,
+    "LR": 14,
+    "R": 8
+  },
+  "feature_names": {
+    "L": [
+      "emg_rms_uV",
+      "emg_mdf_Hz",
+      "flex_delta_p10_ADC",
+      "flex_delta_p50_ADC",
+      "flex_delta_p90_ADC",
+      "flex_delta_p100_ADC"
+    ],
+    "LR": [
+      "emg_rms_uV",
+      "emg_mdf_Hz",
+      "flex_delta_p10_ADC",
+      "flex_delta_p50_ADC",
+      "flex_delta_p90_ADC",
+      "flex_delta_p100_ADC",
+      "emg_rel_mean_q1",
+      "emg_rel_mean_q2",
+      "emg_rel_mean_q3",
+      "emg_rel_mean_q4",
+      "flex_rel_mean_q1",
+      "flex_rel_mean_q2",
+      "flex_rel_mean_q3",
+      "flex_rel_mean_q4"
+    ],
+    "R": [
+      "emg_rel_mean_q1",
+      "emg_rel_mean_q2",
+      "emg_rel_mean_q3",
+      "emg_rel_mean_q4",
+      "flex_rel_mean_q1",
+      "flex_rel_mean_q2",
+      "flex_rel_mean_q3",
+      "flex_rel_mean_q4"
+    ]
+  },
+  "feature_order_sha256": {
+    "L": "32c8fdf325c2dcc70176783f25ac27207359eb9063f043c51da17d850fc982a1",
+    "LR": "f3b4a06fef0824951fc00786228472d784d42440c65629d906855334bdf4ebea",
+    "R": "26a149f28cdeaeea47794bf02d262533caad47a620e8021725cc3c45e9f7cdd7"
+  },
+  "feature_preflight": {
+    "low_signal_amplitude_rejected": 0,
+    "min_emg_abs_mean_uV": 11.505095942078578,
+    "min_flex_abs_mean_delta_adc": 47491.22,
+    "note": "denominator guards are in extract_features; the actual historical data have no sub-1e-8 denominators"
+  },
+  "feature_scope": "rep",
+  "feature_units": {
+    "L": [
+      "uV",
+      "Hz",
+      "ADC",
+      "ADC",
+      "ADC",
+      "ADC"
+    ],
+    "LR": [
+      "uV",
+      "Hz",
+      "ADC",
+      "ADC",
+      "ADC",
+      "ADC",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "R": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ]
+  },
+  "folds": 20,
+  "global_correlation_features_in_vector": false,
+  "historical_backup_only": true,
+  "is_end_side": false,
+  "is_independent_measurement": false,
+  "is_online_causal": false,
+  "is_retraining": true,
+  "mdf_profile": "history_bin256",
+  "mdf_source": "historical per-rep table RMS/MDF read-only; not A07 welch_v04, not deployment whole-session features",
+  "metrics": {
+    "L": {
+      "accuracy": 0.6671919319256224,
+      "confusion_matrix_rows_actual_columns_predicted": {
+        "bench": {
+          "bench": 305,
+          "curl": 0,
+          "fly": 73,
+          "lateral_raise": 100,
+          "shoulder_press": 154
+        },
+        "curl": {
+          "bench": 0,
+          "curl": 632,
+          "fly": 11,
+          "lateral_raise": 2,
+          "shoulder_press": 0
+        },
+        "fly": {
+          "bench": 41,
+          "curl": 23,
+          "fly": 408,
+          "lateral_raise": 54,
+          "shoulder_press": 117
+        },
+        "lateral_raise": {
+          "bench": 54,
+          "curl": 0,
+          "fly": 29,
+          "lateral_raise": 494,
+          "shoulder_press": 49
+        },
+        "shoulder_press": {
+          "bench": 146,
+          "curl": 0,
+          "fly": 124,
+          "lateral_raise": 79,
+          "shoulder_press": 278
+        }
+      },
+      "correct_by_subject": {
+        "SIM01": 98,
+        "SIM02": 98,
+        "SIM03": 118,
+        "SIM04": 98,
+        "SIM05": 89,
+        "SIM06": 92,
+        "SIM07": 117,
+        "SIM08": 117,
+        "SIM09": 89,
+        "SIM10": 116,
+        "SIM11": 111,
+        "SIM12": 106,
+        "SIM13": 100,
+        "SIM14": 130,
+        "SIM15": 106,
+        "SIM16": 81,
+        "SIM17": 104,
+        "SIM18": 99,
+        "SIM19": 121,
+        "SIM20": 127
+      },
+      "error_count_bench_to_shoulder_press": 154,
+      "error_count_shoulder_press_to_bench": 146,
+      "errors": 1056,
+      "errors_by_action": {
+        "bench": 327,
+        "curl": 13,
+        "fly": 235,
+        "lateral_raise": 132,
+        "shoulder_press": 349
+      },
+      "errors_by_subject": {
+        "SIM01": 60,
+        "SIM02": 56,
+        "SIM03": 43,
+        "SIM04": 58,
+        "SIM05": 70,
+        "SIM06": 62,
+        "SIM07": 40,
+        "SIM08": 43,
+        "SIM09": 62,
+        "SIM10": 32,
+        "SIM11": 52,
+        "SIM12": 52,
+        "SIM13": 58,
+        "SIM14": 37,
+        "SIM15": 59,
+        "SIM16": 78,
+        "SIM17": 54,
+        "SIM18": 58,
+        "SIM19": 43,
+        "SIM20": 39
+      },
+      "macro_f1": 0.6613407465278315,
+      "n": 3173
+    },
+    "LR": {
+      "accuracy": 0.7333753545540498,
+      "confusion_matrix_rows_actual_columns_predicted": {
+        "bench": {
+          "bench": 428,
+          "curl": 0,
+          "fly": 32,
+          "lateral_raise": 41,
+          "shoulder_press": 131
+        },
+        "curl": {
+          "bench": 0,
+          "curl": 638,
+          "fly": 5,
+          "lateral_raise": 2,
+          "shoulder_press": 0
+        },
+        "fly": {
+          "bench": 16,
+          "curl": 22,
+          "fly": 432,
+          "lateral_raise": 56,
+          "shoulder_press": 117
+        },
+        "lateral_raise": {
+          "bench": 25,
+          "curl": 0,
+          "fly": 33,
+          "lateral_raise": 534,
+          "shoulder_press": 34
+        },
+        "shoulder_press": {
+          "bench": 141,
+          "curl": 0,
+          "fly": 120,
+          "lateral_raise": 71,
+          "shoulder_press": 295
+        }
+      },
+      "correct_by_subject": {
+        "SIM01": 118,
+        "SIM02": 123,
+        "SIM03": 119,
+        "SIM04": 110,
+        "SIM05": 110,
+        "SIM06": 110,
+        "SIM07": 135,
+        "SIM08": 133,
+        "SIM09": 96,
+        "SIM10": 121,
+        "SIM11": 117,
+        "SIM12": 116,
+        "SIM13": 105,
+        "SIM14": 145,
+        "SIM15": 120,
+        "SIM16": 82,
+        "SIM17": 101,
+        "SIM18": 115,
+        "SIM19": 117,
+        "SIM20": 134
+      },
+      "error_count_bench_to_shoulder_press": 131,
+      "error_count_shoulder_press_to_bench": 141,
+      "errors": 846,
+      "errors_by_action": {
+        "bench": 204,
+        "curl": 7,
+        "fly": 211,
+        "lateral_raise": 92,
+        "shoulder_press": 332
+      },
+      "errors_by_subject": {
+        "SIM01": 40,
+        "SIM02": 31,
+        "SIM03": 42,
+        "SIM04": 46,
+        "SIM05": 49,
+        "SIM06": 44,
+        "SIM07": 22,
+        "SIM08": 27,
+        "SIM09": 55,
+        "SIM10": 27,
+        "SIM11": 46,
+        "SIM12": 42,
+        "SIM13": 53,
+        "SIM14": 22,
+        "SIM15": 45,
+        "SIM16": 77,
+        "SIM17": 57,
+        "SIM18": 42,
+        "SIM19": 47,
+        "SIM20": 32
+      },
+      "macro_f1": 0.7286066843631636,
+      "n": 3173
+    }
+  },
+  "model_manifest": "models/A10/given_segment/1.0.0/manifest.json",
+  "module_version": "A10-B4-R1",
+  "n": 3173,
+  "probability_row_sums_max_abs_error": 4.440892098500626e-16,
+  "runtime_seconds": 101.08,
+  "schema_version": "a10.historical_given_metrics.v1",
+  "source_sha256": {
+    "features_csv": "2e768b8f2d05cc93d06336d2d992d5abca8c156f0b5e22ed5412688e0c0aa86f",
+    "gain_csv": "06941c4f6f15ac94a5f94e0f17b9f29f9bc69752f18778254c55c439d6855b0b",
+    "original_given_csv": "edf7a979bfad97399d95f0402f251efc47880fb970f8daaab54df9fc182cd685",
+    "reps_csv": "475199f88b20ed55954a2734634b15d571e8b67d90083b1b25ffd04ca4dd5958"
+  },
+  "subjects": 20,
+  "target_check": {
+    "actual_lr_accuracy_percent": 73.33753545540497,
+    "actual_lr_accuracy_rounded_percent": 73.34,
+    "actual_lr_errors": 846,
+    "expected_reference_lr_accuracy_percent": 73.34,
+    "matches_reference_rounded": true,
+    "reference_is_historical_ablation_only": true
+  }
+}

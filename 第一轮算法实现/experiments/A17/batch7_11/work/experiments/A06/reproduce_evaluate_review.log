@@ -1,0 +1,10 @@
+A10 saved segments: 3139 reviewable by initial class: 1239
+  features: 10/40 files, 301 segments
+  features: 20/40 files, 604 segments
+  features: 30/40 files, 921 segments
+  features: 40/40 files, 1239 segments
+{"correct": 1184, "errors": 55, "accuracy": 0.9556093623890234}
+gated: {'override_enabled': False, 'n_reviewable': 1239, 'corrected': 0, 'new_wrong': 0, 'net_gain': 0, 'switched': 0, 'coverage': 0.0, 'decision': 'keep_initial_no_frozen_rule'}
+ungated candidate: {'n_reviewable': 1239, 'corrected': 28, 'new_wrong': 400, 'net_gain': -372, 'switched': 428, 'coverage': 0.3454398708635997, 'note': 'what the selected thresholds would have done if forced on; NOT enabled'}
+folds with training positive gain: 0 / 20
+runtime_s 16.656

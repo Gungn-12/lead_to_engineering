@@ -1,0 +1,61 @@
+{
+  "schema_version": "a08.leakage_checks.v1",
+  "module_version": "A08-B3-R1",
+  "profile": "causal_streaming",
+  "evidence_level": "retrained_causal_streaming_replay_coverage_right_assumed",
+  "model_id": "a08.causal_streaming.emg_imu_flex.LOSO-SIM01.v1.0.0",
+  "model_profile": "causal_streaming",
+  "fold_id": "LOSO-SIM01",
+  "session_id": "sess-19dfe165fd5508e1",
+  "exercise": "curl",
+  "cutoff_bin": 480,
+  "cutoff_ms": 48000.0,
+  "prefix_message_count": 480,
+  "prefix_messages_sha256": "98725a8d493c65cb3290b69fc0564f2022ca5ec739e5900310c1aaf6c6b78fb7",
+  "prefix_messages_json_bytes": 282353,
+  "prefix_messages_identical_full_vs_prefix_only_vs_mutated_suffix": true,
+  "prefix_messages_unchanged_after_suffix": true,
+  "suffix_original_vs_mutated_candidate_count": [
+    31,
+    0
+  ],
+  "suffix_original_vs_mutated_probabilities_equal": false,
+  "suffix_is_not_the_same_after_cutoff": true,
+  "state_flush_complete_original": [
+    true,
+    true
+  ],
+  "state_flush_complete_mutated": [
+    false,
+    true
+  ],
+  "state_vs_predict_offline_common_probability_bins": 3550,
+  "state_vs_predict_offline_max_abs_probability_diff": 0.0,
+  "predict_offline_prefix_probability_max_abs_diff_under_mutated_suffix": 0.0,
+  "predict_offline_prefix_active_mask_equal_under_mutated_suffix": true,
+  "predict_offline_prefix_completed_candidates_equal": true,
+  "predict_offline_prefix_completed_candidates": [
+    [
+      35100.0,
+      37500.0
+    ],
+    [
+      38100.0,
+      41100.0
+    ],
+    [
+      41400.0,
+      43900.0
+    ],
+    [
+      44500.0,
+      47000.0
+    ]
+  ],
+  "offline_baseline_model_rejected_by_stream_state": {
+    "code": "offline_model_not_streamable",
+    "expected": "offline_model_not_streamable",
+    "model_id": "a08.offline_baseline.emg_imu_flex.LOSO-SIM01.v1.0.0"
+  },
+  "rest_reference_note": "causal features use only first 50 closed bins of the current continuous segment; before that warmup bins carry probability=None and no state transitions; no label, subject/exercise, path or plan boundary enters inference"
+}

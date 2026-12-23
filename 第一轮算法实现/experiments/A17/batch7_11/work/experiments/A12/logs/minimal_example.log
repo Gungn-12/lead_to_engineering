@@ -1,0 +1,64 @@
+{
+  "entry_order": [
+    "estimate_onsets",
+    "fit_progress",
+    "project_features"
+  ],
+  "evidence_level": "deterministic_synthetic_minimal_call_not_performance",
+  "onset": {
+    "emg_corrected_ms": 100.0,
+    "emg_observed_ms": 104.0,
+    "imu_corrected_ms": 130.0,
+    "imu_minus_emg_ms": 30.0,
+    "imu_observed_ms": 135.0,
+    "includes_zero": true,
+    "interval_ms": [
+      -5.0,
+      65.0
+    ],
+    "order": "uncertain",
+    "parameters_frozen": false,
+    "status": "available",
+    "uncertainty_ms": 35.0
+  },
+  "progress": {
+    "anchor_names": [
+      "start",
+      "concentric_peak",
+      "concentric_to_eccentric",
+      "end"
+    ],
+    "anchor_progress_pct": [
+      0.0,
+      12.5,
+      50.0,
+      100.0
+    ],
+    "inverse_250ms_progress_pct": 12.5,
+    "inverse_time_ms": 250.0,
+    "mapping_digest": "635dd2035c298be535c3d007f43a905c30b9fd96779e47678a165e84cc45a114",
+    "phase_types": [
+      "concentric",
+      "eccentric"
+    ],
+    "rep_2s_peak_progress_pct": 12.5,
+    "rep_4s_peak_progress_pct": 12.5,
+    "status": "available"
+  },
+  "projection": {
+    "envelope_peak_progress_pct": 12.5,
+    "envelope_progress_pct": [
+      0.0,
+      12.5,
+      30.0,
+      50.0
+    ],
+    "mdf_progress_start_end_pct": [
+      0.0,
+      50.0
+    ],
+    "mdf_value_hz": 80.0,
+    "status": "available"
+  },
+  "summary": "ok: EMG 104-4=100 ms, IMU 135-5=130 ms, diff +30 +/-35 -> uncertain; 2 s and 4 s same-shape peaks both at 12.5 % progress"
+}

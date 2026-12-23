@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "record_type": "binding_segment",
+  "id": "bind-emg-overlap",
+  "revision": 1,
+  "device_id": "dev-emg-1",
+  "session_id": "sess-demo",
+  "subject_id": "subject-demo",
+  "body_site": "forearm",
+  "side": "left",
+  "placement_orientation": "anterior_long_axis_distal",
+  "started_at_ms": 10000.0,
+  "ended_at_ms": 20000.0,
+  "calibration_id": null
+}

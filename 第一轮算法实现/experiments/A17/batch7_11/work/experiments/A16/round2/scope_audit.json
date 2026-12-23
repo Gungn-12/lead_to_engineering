@@ -1,0 +1,46 @@
+{
+  "all_recent_writes_inside_authorized_paths": true,
+  "allowed_prefixes": [
+    "smartmuscle/coaching/",
+    "configs/A16/",
+    "tests/unit/A16/",
+    "experiments/A16/",
+    "docs/modules/A16.md",
+    "reports/handoff/A16_交接报告.md"
+  ],
+  "checked_at": "2026-12-21 (Asia/Shanghai)",
+  "files_newer_than_round_start": [
+    "configs/A16/README.md",
+    "configs/A16/coaching.v1.json",
+    "docs/modules/A16.md",
+    "experiments/A16/round2/README.md",
+    "experiments/A16/round2/build_round2_evidence.py",
+    "experiments/A16/round2/environment.txt",
+    "experiments/A16/round2/file_manifest.sha256",
+    "experiments/A16/round2/pytest.log",
+    "experiments/A16/round2/pytest_junit.xml",
+    "experiments/A16/round2/round2_integration_evidence.json",
+    "experiments/A16/round2/scope_audit.json",
+    "experiments/A16/round2/upstream_regression.log",
+    "experiments/A16/round2/upstream_snapshot.sha256",
+    "reports/handoff/A16_交接报告.md",
+    "smartmuscle/coaching/__init__.py",
+    "smartmuscle/coaching/adapters.py",
+    "smartmuscle/coaching/arbitration.py",
+    "smartmuscle/coaching/config.py",
+    "smartmuscle/coaching/cycle.py",
+    "tests/unit/A16/test_a16_config_conditions.py",
+    "tests/unit/A16/test_a16_feedback.py",
+    "tests/unit/A16/test_a16_ledger_flow.py",
+    "tests/unit/A16/test_a16_reference.py",
+    "tests/unit/A16/test_a16_round2_integration.py"
+  ],
+  "files_outside_allowed_prefixes": [],
+  "notes": [
+    "No upstream source or contract file was modified.",
+    "A lint run without --no-cache briefly created two files under .ruff_cache/0.12.0; both were removed before this audit and are not in the final recent list.",
+    "All persistent writes are inside A16-authorized paths.",
+    "Round-1 files under experiments/A16/round1 remain historical and were not rewritten."
+  ],
+  "round": "A16-B6-R2"
+}

@@ -1,0 +1,43 @@
+✔ batch7_09 all 36 order pairs after fix: candidates equal and ordered baseline unchanged (1.347125ms)
+✔ batch7_09 controls: 28 ordinary pairs, decode warnings none, signal exactly matches (0.271625ms)
+✔ batch7_09 detailed all36: full box order, state, segment, warmup, candidate ends, watermark equal (230.754916ms)
+✖ batch7_09 zero delta stays flushed; all difficult delayed arrivals remain causally later (18.045959ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 3
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 634.921166
+
+✖ failing tests:
+
+test at deployment/tests/18_batch7_09_order.test.mjs:86:1
+✖ batch7_09 zero delta stays flushed; all difficult delayed arrivals remain causally later (18.045959ms)
+  AssertionError [ERR_ASSERTION]: zero delta event 52 100 false
+  + actual - expected
+  
+    [
+      [
+  +     5200,
+  -     5100,
+        5600,
+        'flushed'
+      ]
+    ]
+  
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/18_batch7_09_order.test.mjs:90:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: [ [ 5200, 5600, 'flushed' ] ],
+    expected: [ [ 5100, 5600, 'flushed' ] ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }

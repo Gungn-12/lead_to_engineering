@@ -396,6 +396,8 @@ class ActiveRepsView:
     refused_events: tuple[RepetitionEvent, ...] = ()
     alternating_relations: tuple[AlternatingRelation, ...] = ()
     receipt_results: tuple[dict[str, Any], ...] = ()
+    superseded_bilateral_groups: tuple[BilateralGroup, ...] = ()
+    superseded_pairing_receipt_ids: tuple[str, ...] = ()
 
     def __iter__(self):
         return iter(self.events)
@@ -437,6 +439,10 @@ class ActiveRepsView:
             "refused_events": [event.to_dict() for event in self.refused_events],
             "alternating_relations": [relation.to_dict() for relation in self.alternating_relations],
             "receipt_results": _plain(self.receipt_results),
+            "superseded_bilateral_groups": [
+                group.to_dict() for group in self.superseded_bilateral_groups
+            ],
+            "superseded_pairing_receipt_ids": list(self.superseded_pairing_receipt_ids),
         }
         if include_records:
             payload["repetition_records"] = [event.to_record() for event in self.events]
@@ -471,6 +477,7 @@ class LedgerResult:
     handoffs: tuple[HandoffRecord, ...] = ()
     alternating_relations: tuple[AlternatingRelation, ...] = ()
     new_alternating_ids: tuple[str, ...] = ()
+    superseded_group_ids: tuple[str, ...] = ()
 
     def to_dict(self) -> dict[str, Any]:
         return {
@@ -497,6 +504,7 @@ class LedgerResult:
             "handoffs": [handoff.to_dict() for handoff in self.handoffs],
             "alternating_relations": [relation.to_dict() for relation in self.alternating_relations],
             "new_alternating_ids": list(self.new_alternating_ids),
+            "superseded_group_ids": list(self.superseded_group_ids),
         }
 
 

@@ -109,6 +109,10 @@ export class IngestState {
     this.late_blocks = [];
     this.diagnostics = [];
     this.late_seen = new Set();
+    // Common physical source-block identity: one pushBlock call gets one id
+    // shared by all channel chunks, including chunks released from pending.
+    this._sourceBlockSeq = 0;
+    this._sourceBlockIdByCb = new WeakMap();
   }
 
   _ch(channel) {
@@ -203,12 +207,11 @@ export class IngestState {
       warmup[k] = cs.warmup_until_ms !== null && tSession[k] < cs.warmup_until_ms;
     }
     const startIndex = cs.next_sample_index;
-    // coverage convention: grid_origin + N samples (N = index after this block),
-    // computed on device time then mapped to session ms.
-    if (cs.grid_origin_us === null || cs.grid_origin_us === undefined) {
-      cs.grid_origin_us = cb.t0_us - startIndex * (1_000_000 / fs);
-    }
-    const boundaryUs = cs.grid_origin_us + (startIndex + count) * (1_000_000 / fs);
+    // REPAIR-1 (S4): rebuild the coverage grid from this accepted block's own
+    // t0 (not a stale grid origin) after a clock jump / gap.  boundary =
+    // t0 + N*1e6/fs = coverage right, never the last sample or arrival time.
+    cs.grid_origin_us = cb.t0_us - startIndex * (1_000_000 / fs);
+    const boundaryUs = cb.t0_us + (count * 1_000_000) / fs;
     const coverageRight = boundaryUs / 1000.0;
     let available;
     let basis;
@@ -232,6 +235,7 @@ export class IngestState {
       stream_id: cs.stream_id,
       clock_segment_id: this.clock_segment_id,
       continuity_id: cs.continuity_id,
+      source_block_id: this._sourceBlockIdByCb.get(cb) ?? null,
       seq_start: cb.seq_start ?? cb.seqStart,
       sample_count: count,
       fs_hz: fs,
@@ -292,17 +296,26 @@ export class IngestState {
     const gapEndIndex = gapStartIndex + missingSamples;
     const startMs = cs.continuity_start_ms === null ? 0 : cs.continuity_start_ms;
     const oldContinuity = cs.continuity_id;
-    const expectTimeMs = cs.expected_t0_us === null ? null : cs.expected_t0_us / 1000.0;
-    this._rotateContinuityOnly(cs, expectTimeMs ?? startMs, gapEndIndex);
+    // REPAIR-1 (S4): the recovered continuity starts at the *actually received*
+    // block's first sample time (not the missing interval's nominal end), so a
+    // pre-gap box can never be reported closed from the new continuity.
+    const recoverStartMs = cb.t0_us / 1000.0;
+    this._rotateContinuityOnly(cs, recoverStartMs, gapEndIndex);
     const newContinuity = cs.continuity_id;
+    // S4c: sample indices are an index-space concept; start_ms/end_ms are the
+    // session-time interval of the missing samples.  When the whole stream is
+    // offset (t0 != 0) the old index*period formula reported the wrong times.
+    const periodMs = 1000 / cs.fs_hz;
+    const gapStartMs = cs.expected_t0_us !== null ? cs.expected_t0_us / 1000.0 : gapStartIndex * periodMs;
+    const gapEndMs = gapStartMs + missingSamples * periodMs;
     const g = {
       channel: cs.channel,
       stream_id: cs.stream_id,
       clock_segment_id: this.clock_segment_id,
       continuity_id: oldContinuity,
       next_continuity_id: newContinuity,
-      start_ms: gapStartIndex * (1000 / cs.fs_hz),
-      end_ms: gapEndIndex * (1000 / cs.fs_hz),
+      start_ms: gapStartMs,
+      end_ms: gapEndMs,
       start_sample_index: gapStartIndex,
       end_sample_index: gapEndIndex,
       reason: "packet_loss",
@@ -346,11 +359,7 @@ export class IngestState {
       acc.diagnostics.push(`out_of_order_buffered:${cs.channel}:${cb.seq_start}>${cs.expected_seq}`);
       this.diagnostics.push(`out_of_order_buffered:${cs.channel}:${cb.seq_start}>${cs.expected_seq}`);
       if (cs.pending.size >= this.config.reorder_window_blocks) {
-        const pendingSeq = Math.min(...cs.pending.keys());
-        const nextBlock = cs.pending.get(pendingSeq);
-        cs.pending.delete(pendingSeq);
-        this._gapAndContinue(cs, pendingSeq, nextBlock, arrivalMs, acc);
-        this._drainPending(cs, arrivalMs, acc);
+        this._releaseOnePending(cs, arrivalMs, acc);
       }
       return;
     }
@@ -368,6 +377,55 @@ export class IngestState {
     }
   }
 
+  /** Pick the pending block nearest ahead of expected_seq in u32 modular
+   * distance.  Raw Math.min is wrong across a wrap: 0 can be newer than near-2^32.
+   * Entries behind expected (stale/late/unresolvable direction) are discarded
+   * with an explicit diagnostic, never turned into a giant positive gap. */
+  _nearestPendingSeq(cs, acc) {
+    if (cs.expected_seq === null) return null;
+    const exp = u32(cs.expected_seq);
+    let best = null;
+    let bestDist = null;
+    for (const seq of Array.from(cs.pending.keys())) {
+      const raw = (u32(seq) - exp) >>> 0;
+      if (raw === 0) return seq; // already the expected block (no gap)
+      if (raw === 0x80000000) {
+        const msg = `pending_discarded:${cs.channel}:${seq}:ambiguous_direction`;
+        this.diagnostics.push(msg);
+        if (acc) acc.diagnostics.push(msg);
+        cs.pending.delete(seq);
+        continue;
+      }
+      if (raw < 0x80000000) {
+        if (best === null || raw < bestDist) { best = seq; bestDist = raw; }
+      } else {
+        const msg = `pending_discarded:${cs.channel}:${seq}:behind_expected`;
+        this.diagnostics.push(msg);
+        if (acc) acc.diagnostics.push(msg);
+        cs.pending.delete(seq);
+      }
+    }
+    return best;
+  }
+
+  _releaseOnePending(cs, arrivalMs, acc) {
+    const pendingSeq = this._nearestPendingSeq(cs, acc);
+    if (pendingSeq === null) return false;
+    const nextBlock = cs.pending.get(pendingSeq);
+    cs.pending.delete(pendingSeq);
+    if (pendingSeq === cs.expected_seq) {
+      acc.channel_status[cs.channel] = "accepted_from_pending";
+      const msg = `out_of_order_filled:${cs.channel}:${pendingSeq}`;
+      acc.diagnostics.push(msg);
+      this.diagnostics.push(msg);
+      this._accept(cs, nextBlock, arrivalMs, acc, "accepted_from_pending");
+    } else {
+      this._gapAndContinue(cs, pendingSeq, nextBlock, arrivalMs, acc);
+    }
+    this._drainPending(cs, arrivalMs, acc);
+    return true;
+  }
+
   _drainPending(cs, arrivalMs, acc) {
     for (;;) {
       if (cs.expected_seq === null) return;
@@ -377,7 +435,17 @@ export class IngestState {
       cs.pending.delete(key);
       acc.diagnostics.push(`out_of_order_filled:${cs.channel}:${key}`);
       this.diagnostics.push(`out_of_order_filled:${cs.channel}:${key}`);
-      this._accept(cs, cb, arrivalMs, acc, "accepted_from_pending");
+      // S4a: a queued block must pass the same clock-jump check as a block
+      // arriving in order.  Otherwise a delayed block with a later t0 would be
+      // stitched onto the old grid and a no-sample interval could look closed.
+      const jump = cs.expected_t0_us !== null && Math.abs(cb.t0_us - cs.expected_t0_us) > this.config.t0_tolerance_us;
+      if (jump) {
+        this._startContinuity(cs, cb.t0_us / 1000.0, cs.next_sample_index);
+        acc.channel_status[cs.channel] = "accepted_after_gap";
+        this._accept(cs, cb, arrivalMs, acc, "accepted_after_gap");
+      } else {
+        this._accept(cs, cb, arrivalMs, acc, "accepted_from_pending");
+      }
     }
   }
 
@@ -391,11 +459,13 @@ export class IngestState {
       throw new IngestContractError("invalid_block", "pushBlock expects a decoded SMB1 block");
     }
     const acc = emptyResult("empty");
+    const sourceBlockId = ++this._sourceBlockSeq;
     let any = false;
     for (const ch of ["emg", "imu", "flex"]) {
       const cb = block.channels[ch];
       if (!cb) continue;
       any = true;
+      this._sourceBlockIdByCb.set(cb, sourceBlockId);
       const cs = this._ch(ch);
       this._ingestChannel(cs, cb, arrival_ms, acc);
     }
@@ -416,11 +486,7 @@ export class IngestState {
     const acc = emptyResult("accepted");
     for (const cs of this.channels.values()) {
       if (cs.pending.size === 0) continue;
-      const pendingSeq = Math.min(...cs.pending.keys());
-      const nextBlock = cs.pending.get(pendingSeq);
-      cs.pending.delete(pendingSeq);
-      this._gapAndContinue(cs, pendingSeq, nextBlock, nowMs, acc);
-      this._drainPending(cs, nowMs, acc);
+      this._releaseOnePending(cs, nowMs, acc);
     }
     if (acc.accepted.length === 0) acc.status = "empty";
     return acc;

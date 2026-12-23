@@ -550,3 +550,278 @@ A05 batch3/A00 batch3 manifests 是历史快照，追加后不再当前有效。
   **不得**要求概率 bitwise 或改 gold。无 A17 JS 实测；A19 不接；A18 batch7
   验收未出现；A00 runtime ModuleBinding 未注册。
 
+## A00-B7-I1 · 2026-12-21 · 第 7 批集成（7C + 整体验收复核，无秤）
+
+**状态：7C Node 提示/回退层可复测；整体验收未完成。** 全库原样 **1295 tests
+/ 1294 passed / 1 failed**（唯一 fail = A11 旧 `A09-B5-R1` pin，A18-B6-D01，
+owner A11；deselect 后 1294 passed）。A18 无 7C 验收，JS 全链缺 A09/A11/A16
+reference；`full_no_scale_chain_complete=false`。完整报告
+`docs/integration/batch7_integration.md`，证据 `experiments/A00/batch7_integration/`。
+
+| 项 | 实测 |
+|---|---|
+| A17 三轮 | `A17-B7A-R1` → `A17-B7B-R1` → **`A17-B7C-R1`**；配置 7a/7b/7c SHA `269ab242…` / `fac7275d…` / `57f05cf3…`；A16 阈值来源 `A16-CFG-B6-R2` |
+| 契约/依赖 | contract **1.0.0** / `A00-FREEZE-B1-R2`；Python 3.13.9, numpy2.3.5, sklearn1.7.2, joblib1.5.2, jsonschema4.25.0, pytest8.4.2；Node **v24.15.0**；无新增依赖；vqf 不可用；**A19 未接** |
+| 输入/模型 | 固定输入 `2de1a327…89d1`；期望 `0bb338be…0a11`；源模型清单 `1e040131…4575`（546 weight+546 card 全匹配，21 真实部署备用/147 因果流/147 离线前瞻/231 离线研究）；bundle index `eda6dac6…c736` 8 真 +2 fixture；A05 无部署模型 |
+| 输出/清单 | A17 7C manifest 137/137 OK；7A parity `2116790f…`、7B parity `9a0df138…`、7C parity `1475ae58…`、7C mode `77356b62…`；Python 去 stale `94f9f4e5…`；全量 baseline 见 `batch8_baseline_digest.v1.json` |
+| Python | 全库 1295 /1294 passed /1 failed（36.93s）；deselect `test_real_a09_b5_events_a10_b5_class_and_a13_minimum_drive_a11_curl_route` 后 1294 passed /1 deselected（37.11s）；A17 单测 22 passed（2.03s） |
+| Node | 全测 **65/65**；7A parity **86/86** max float diff 1.776e-15；7B raw SMB1→shadow candidate **29/29**, max diff0；7C prompt **23/23**; 7C mode **30/30** |
+| 7B | 75 SMB1→75 accepted/75 boxes/1 candidate；ledgerWrites/countWrites/promptWrites/audioCalls 全 0；read_only true；watermark7500；JS 仅到 A08 candidate，A09/A11 是 Python-only |
+| 7C | 14 fixed A16 decisions全字段 deep-equal、5 ledger/history、4 audio；`production_qualified_paths=[]`，生产 takeover fail-closed；testOnly 成功接管/回退、回退后 outlets 不再调用、旧会话可读、rollback from shadow closes、closed rollback throws、re-takeover 仍需 explicit |
+| W 原 App | A17 审计的 5 studio 核心文件 SHA 与 7A 相同，all_unchanged=true；2 patch dry-run exit0 applied=false；未改 W |
+| A18 | 7A 10/10 pass；7B 10 pass /0 fail/0 blocked/**1 not_run**，full_7b_complete=false（JS A09/A11/7C）；**无 A18_batch7_7c_round1**；整体独立验收未交 |
+
+**首个/唯一实际回归失败=待返修 A11（高）**：
+`tests/unit/A11/test_a11_batch5_integration.py:83-84` 仍 pin
+`A09_VERSION=="A09-B5-R1"`，实得 `A09-B6-R1`；非业务回归，A00 未改 A11。
+**整体验收第一阻塞=待 A17（高）**：7B-11 not_run，JS A09 ledger/revision、A11
+phase、A16 ref/review/update 未移植，无 production takeover/W 接线；A18 7C
+验收未交。**既有未完成**：A15-B6-GAP-01/02、A05 无冻结端侧模型、A06 vqf、
+A11 四阶段独立标签、A16 真 MDC、A10/A17 真机、A00 runtime 仍开。
+
+无秤范围：18/18 算法入口仍在；A19 未接（`a19_included=false`、
+`scale_input_present=false`）；`no_scale_chain_audit.json` 明确
+`full_no_scale_chain_complete=false`。7A/7B 旧 file_manifest 是历史快照，
+后轮共享文件修改导致 8/7 条不再匹配；当前以 7C 的 137/137 为准，非篡改。
+本轮未改其他角色业务代码，未联网/安装/服务，A00 runtime ModuleBinding 未注册。
+
+## A00-B7-CLOSE-1 · 2026-12-21 · 第 7 批收尾（A18 复验后）
+
+**结论：整体独立验收 `A18-B7-ALL-R1` = `blocked_not_all_passed`，
+`overall_pass=false`；A00 不标记通过。** A18 官方 A17-01…04 = **2 pass / 0 fail
+/ 2 blocked**：A17-02、A17-04 pass；A17-01、A17-03 blocked。报告
+`docs/integration/batch7_closeout.md`；证据 `experiments/A00/batch7_closeout/`。
+
+- A18 7A **10/10 pass**；7B **10 pass /0 fail/0 blocked/1 not_run**（7B-11 未运行）；
+  7C **8 pass/0 fail/1 blocked/2 not_run**。7A/7B/7C parity 86/86、29/29、23/23，
+  first_divergence=null；Node 65/65；7C mode 30/30；A18 全部 126 tests passed。
+  这些只证明有限分层/影子/testOnly 范围；**不能填整体通过**。
+- **先列返修人**：① **A11** `A18-B6-D01`：`tests/unit/A11/test_a11_batch5_integration.py:83-84`
+  仍 pin `A09-B5-R1`（实得 A09-B6-R1），不是业务回归但使全库仍失败；
+  ② **A17** `OVERALL-B7-JS-FULL-CHAIN`（A17-01）：JS A09 ledger/修订、A11 phases、
+  A16 reference/review/update 未移植；③ **A17** `OVERALL-B7-A17-03`：<800ms /
+  <20°候选、145°视觉候选过滤链无实现/测试证据；④ **A17**
+  `OVERALL-B7-PRODUCTION-TAKEOVER`：`qualified_takeover_paths=[]`，仅 testOnly
+  接管，不能当生产资格；⑤ carryover：A05 无端侧模型、A06 vqf、A15 GAP-01/02、
+  A16 真 MDC、A00 runtime、A19 未接。
+- A00 收尾再跑：**1316 tests / 1315 passed / 1 failed**（42.06 s）；deselect
+  唯一 A11 旧 pin 后 **1315 passed /1 deselected**（40.21 s exit0）。
+  `experiments/A18/batch7_overall/file_manifest.sha256` 161 条 `shasum -c` rc0。
+  `closeout_audit.json` `all_checks_ok=true` 只表示 A18 判定被正确记录，**不是
+  overall_pass**。
+- **无秤快照实际路径**：`experiments/A00/batch7_integration/batch8_baseline_digest.v1.json`，
+  SHA-256 **`1f96240e93dfbfd3643e86613a13ad9b8c0ea198a5036b4f23c59f7dff76168e`**；
+  A18 `reports/acceptance/A18_batch7_overall_round1/batch8_baseline_reference.v1.json`
+  `source_sha256` 同；A18 复核 21 路径，missing/mismatched 空、all_refs_ok=true。
+  快照固定输入 `2de1a327…89d1`、Python 期望 `0bb338be…0a11`、源模型清单
+  `1e040131…4575`、bundle index `eda6dac6…c736`（8 真+2 fixture）、7C manifest
+  `9b36d1a3…04fc`。`a19_included=false`、`scale_input_present=false`。
+- **仍禁用**：production takeover（`qualified_takeover_paths=[]`）、完整 JS
+  A09/A11/A16 端到端、A17-03候选过滤、真实 audio/设备/浏览器/视频/时延、
+  A05 端侧模型；`full_no_scale_chain_complete=false`。7A 推理、7B 影子候选、
+  7C 提示/回退及 Python 18入口仅按已通过有限范围报告。快照是第八批比较基线，
+  不是通过证书；不改 A18、A17 交付。
+
+## A00-B7-RETRY1-PREP-1 · 2026-12-21 · 第 7 批返修第一轮 · A00 真实装配前期准备
+
+**状态：只做准备，未正式集成/未跑真实链/未最终冻结。** 读 Codex
+`reports/codex_review/batch7_01/返修指令.md` A00 段与 `第七批独立核验.md` P1/P4；
+P1（缺真实装配）与 P4（A09/A15 T4 改配）均未在本轮关闭。报告
+`docs/integration/batch7_retry1_a00_assembly_preparation.md`，证据
+`experiments/A00/batch7_retry1_prepare/`。
+
+- 新增 A00 候选入口 `smartmuscle/pipeline.build_candidate_assembly` /
+  `load_candidate_assembly_config`（`candidate_assembly.py`）与
+  `configs/runtime/no_scale_candidate.v1.json`：16 节点、25 handoff、8 降级；
+  只读诊断 `ready=false`、`dispatch_enabled=false`、无 process_stream；
+  40 个 Python 绑定可解析、2 个 JS 绑定只声明；`candidate_only=true`,
+  `final_freeze=false`, `production_takeover=false`, `a19_included=false`。
+- 保留空配置：默认 `build_pipeline().diagnostics().state=="empty"`；未改
+  bootstrap 或 runtime.v1。候选 config 是独立 `a00.candidate_assembly_config.v1`，
+  不可当可执行 runtime；guardrail 改生产/冻结布尔会被拒绝。
+- 绑定图覆盖 A02→A04/A05/A06/A08→A09→A10/A11→A07/A14→A16→A00 revision，
+  A13 视觉候选、A15 双边回执作为分支；逐项记录 missing/degradation。
+  **未注册真实 ModuleBinding，未接真实数据，未跑按块/单场/百场。**
+- 实测：candidate+bootstrap 24 passed（12 新测试+12 原 bootstrap，1.12 s）。
+  `tests/pipeline` 全组 63 passed / **1 failed**（64）：已有
+  `test_batch7_prepare` anchor 因 A16-B7FIX-R1 更新 round2 evidence（version
+  `A16-B6-R2`→`A16-B7FIX-R1`，sha `8c98f55b…`→`3a70a297…`）而失败；**不是
+  candidate 引入，未改旧 baseline/gold，仍待统一确认**。
+- baseline `experiments/A00/batch7_integration/batch8_baseline_digest.v1.json`
+  SHA 仍 `1f96240e93dfbfd3643e86613a13ad9b8c0ea198a5036b4f23c59f7dff76168e`，
+  未改；旧快照/证据保留。本轮停止等待 **A09(P4/GAP-01/02)、A11(P6)、
+  A16(P2/P3)、A17(S1–S4/7B/7C)** 统一确认；生产 takeover 不开放；A19 不接。
+
+## A00-B7-RETRY1-FREEZE-1 · 2026-12-21 · 第 7 批返修第一轮有限冻结
+
+**依据最新本地 `A18-B7-RETRY1-R1` 与 Codex 第七批反例：14 编号 = 11 pass /0 fail
+/3 blocked；`overall_pass=false`、`overall_decision=not_passed_full_chain_still_blocked`。
+只冻结 11 个独立通过项，不标记整体验收通过，不把当前结果当 A19 已通过联合基线。**
+报告 `docs/integration/batch7_retry1_freeze.md`；机读
+`experiments/A00/batch7_retry1_freeze/freeze_manifest.json`（SHA
+`774d9e1705bf992d36c8cfde7ef5a6d688aa264a1d5bf315d9e6d019d1839e33`）。
+
+- 冻结（仅限定范围）：**S1 S2 S3 S4 P2 P3 A17-02 A17-04 A16-02 A11-P6 A09-P4**。
+  版本 A17-B7-ROUND2-R1 / A16-B7FIX-R1 / A11-B5-R1 / A09-B7-R1；配置 SHA
+  A17 round2 `dd394bd8…`、A16 coaching `1869492b…`、A11 phase `543ab4fa…`、
+  A09 repetition `ee314a6b…`。冻结证据全部 48 个 path SHA 已重算：0 missing/
+  0 mismatch。整包冻结/manifest 记录每项旧/新输出、evidence、输入与版本。
+- **未冻结/阻塞**：A17-01（窄 JS A09/A11/A16 端口是33项contract投影，不是
+  同一输入完整链）、A17-03（三条合成边界可达 A09，但无 JS A13/视频/W 全链）、
+  A00-04（candidate ready=false/dispatch=false，真实 ModuleBinding/单场/百场/
+  按块未跑）。仍开：production takeover（qualified_paths=[]）、GAP-02（leaf
+  上下文）、A11 upstream_snapshot 仍记 A09-B6（待刷新）、全库隔离
+  **1362 passed/10 failed**（1 个 A00 旧anchor +9 个 A18 R1 旧快照，不是新
+  功能回归但全库不全绿）、real device/A19 not_run。
+- 修复前后摘要：S1 绕过 Set 阻断（test override code+输出0）；S2 重复 takeover
+  ALREADY_ACTIVE→一次 rollback 回 shadow/calls0；S3 无标定→emg_imu sibling/
+  boxes75/candidate1，负极性→-1/candidate0；S4 缺口 residual_box false/
+  clock jump right1200；P2 load/time→not_comparable/null；P3 0.4rad vs 8°→
+  pending metric_unit_mismatch；P6 A11 69 pass旧pin移除；P4 A09-B7
+  replan event_units2/groups1旧组superseded。**无新的确定数值 first_divergence；
+  但核心链 blocked，不能通过。**
+- 旧快照保留未改：`batch8_baseline_digest` SHA `1f96240e…168e`、A18 R1 summary
+  `98b267db…`/result `b9633124…`、A00 closeout audit `5099ce41…`、candidate
+  prep `63c688bb…`。下一轮需查文件清单见冻结报告 §5（A00 candidate 与 A16
+  旧anchor、A17 窄JS链、A18 旧快照9条、A09 GAP02/A11 snapshot 等）。
+  未改其他角色/原 App/评审目录/旧快照；未联网/安装/Git；生产 takeover 关闭，A19 未接。
+
+### A00-B7-RETRY1-FREEZE-1 · 22:24 源更新复核（冻结集不变）
+
+`A18-B7-RETRY1-R1` 与 Codex 第七批反例文件 hash 未变（无新独立复验）。
+新增上游仅 A17 自报 `A17-B7-ROUND3-R1`：`configs/A17/round3.config.json` SHA
+`807081cb…5396`；`chain_parity_round3_result.json` SHA `01bbb0ae…f5b2`
+自报单一 fixed 7B 流 JS 单链 18/18 first_divergence=null、Node86/86、pytest29；
+`qualified_takeover_paths=[]`。**尚无 A18 复验；不计入冻结集**。
+冻结仍 11 项；A17-01/A17-03/A00-04 仍 blocked；不整体通过、不是 A19 联合基线。
+记录 `experiments/A00/batch7_retry1_freeze/round3_pending.json`；
+下一轮 A18 先查 `deployment/cli/run_round3_chain.mjs`、
+`deployment/src/phase_stage.mjs`、`configs/A17/round3.config.json` 与
+`experiments/A17/round3/`。旧快照/原冻结 manifest 未改。
+
+## A00-B7-06-OFFLINE-1 · 2026-12-22 · 第 7 批第二阶段隔离装配
+
+**按 `reports/parallel06/a00.md`：完成显式离线单会话真实子链
+A02→A08→A09→A10→A11（5 个 real ModuleBinding）。** 这不是整体验收/冻结；
+A14/A16 等仍 blocked，未发提示；未开放生产 dispatch/takeover/音频/外发/App写/A19。
+报告 `docs/integration/batch7_06_a00_offline_assembly.md`；证据
+`experiments/A00/batch7_06/`。
+
+- 新入口 `smartmuscle.pipeline.build_offline_assembly`（`offline_assembly.py`
+  `29fd28d0…8a76`）+ `configs/runtime/no_scale_offline.v1.json`
+  `d1351220…f55a` + `tests/pipeline/test_offline_assembly.py` `830fd973…dc7d`。
+  旧 `candidate_assembly` 仍 ready=false/dispatch=false；默认 bootstrap 仍
+  state=empty；旧快照未改。配置显式 `offline_only`, single_session,
+  single_side_only, production_dispatch/takeover/A19/external_prompt/audio/app_write=false。
+- 真实绑定顺序/版本（本轮实际）：A02-B2-R1 load_session →
+  A08-B3-R1 causal emg_imu model/predict_offline（warmup50）→ A09-B7-R5
+  RepetitionLedger → A10-B5-R1 classify_for_a11 → A11-B7-R1 turn candidates/
+  resolve phases。`call_trace` 记录 actual_calls、输入输出、event/available 时间。
+  并行版本已观察到 A09 B7-R5、A11 B7-R1、A16 B7FIX-R5，以后续重测为准。
+- 实测：SIM02 curl 单场 **29 candidates→29 events/event_units，29/29 curl，
+  A11 29 pending vision_unavailable，0 prompt**；按块 3600×100ms 同 29 events；
+  百场 **3165 candidates→3165 events**（class counts curl659 etc；phase
+  available2506/pending659），0 prompt，无异常。输入 digest 单场 `9c853364…3a55`、
+  event snapshot `72107de8…ff5e`；100-session summary `1a0c41d4…a8d8`。
+- **首个分歧**：chunk/offline candidate 的 id 命名空间不同
+  (`a08-causal-emg_imu-0000` vs `a08:emg_imu:sess-…:c1`) → event id/phase rep_id
+  不同；按 ordinal 归一的 events/phase 全等、classification 全等，无数值差异。
+  不静默改写 id；需 A08/A09 约定 stable identity（owner A08/A09）。
+- Guard：`validate_offline_clock` 只收连续或显式
+  `verified_positive_jumps_ms` 的正跳，回拨/重叠/未知gap前拒；候选跨会话/混模式/
+  同id异内容/重叠前拒，重复同id同内容只记 duplicate。A09 唯一计数。
+  旧 pipeline revision/replay/reset/rollback/reference snapshot 测试仍跑通过。
+- 测试：新 `tests/pipeline/test_offline_assembly.py` **6 passed**；`tests/pipeline`
+  全组 **69 passed /1 failed**：旧 `test_batch7_prepare` A16 anchor（expected
+  `A16-B6-R2` sha `8c98f55b…`，actual `A16-B7FIX-R5` `00f5df8b…`，仅 version/
+  sha 两字段，其余相等）保留旧期望不改；忽略该文件后 66 passed。新 A16 anchor
+  对照 `old_anchor_bypass_comparison.json`。未改旧 baseline、未跑共享全库。
+- 未覆盖：A04/A05/A06/A13/A14/A15/A16/A17 全部 blocked；无真实视频/设备、
+  无 A19。A16 不发提示/更新参考；无完整无秤链通过，不冻结。证据详见
+  `run_summary.json`、`single_session_result.json`、`chunks_session_result.json`、
+  `hundred_sessions_summary.json`、`chunk_comparison.json`、`call_trace`。
+
+## A00-B7-07-REPAIR-1 · 2026-12-22 · 第 7 批定向返修（边界与证据）
+
+依据 `reports/repair07/a00.md` / `resumea00.md`；4 项 A00 Spec 已最小修复，
+仍仅 A02→A08→A09→A10→A11 离线部分链，无完整反馈/生产/A18/A19/冻结。
+报告 `docs/integration/batch7_07_a00_boundary_repair.md`；证据 `experiments/A00/batch7_07/`。
+
+- **命令/测试**（E，`PYTHONDONTWRITEBYTECODE=1`）：新
+  `tests/pipeline/test_offline_assembly.py` **10 passed**；`tests/pipeline`
+  **73 passed /1 failed**（唯一历史 `test_batch7_prepare` 旧 A16 anchor，未改旧期望）；
+  忽略该文件 **70 passed**。修后 `reports/codex_review/batch7_07/verify.py`
+  **exit0, 13/13 true**，A00.gap/grid/session/mag/config 与 control.normal/undeclared
+  全 true，45/45 clock equal。修前 capture（review 的 `extended.json`）5 项 A00 false；
+  本会话未本地重跑修前，来源限制已写入 `before_after_verify_summary.json`。
+- **时钟**：`validate_offline_clock` 逐 step；100Hz `[0,10,110,111]` 的 1ms 短步长
+  拒绝；真实入口对任何已验证正跳在 A02 后、A08/A09 前 `OfflineInputError
+  (positive jump validated but segmented replay is not supported…)`，offline 与
+  chunks 都会拒绝；不跨 gap 计数。连续/未声明/回拨/重叠与原 validator 对照保留。
+- **来源/配置**：`validate_manifest_entry` 先对 `datasets.build_manifest()` 可信
+  清单按 session_id 核对 subject/exercise/11 个源文件字段及文件存在；A02 alias
+  必须等于 canonical `subject:exercise`。SIM02 源换 SIM01 ID 在 A02 前被拒（测试
+  BombLedger 证明未建账）；`build_offline_assembly(mapping)` 与文件共用同一
+  validator，拒绝 mixed/single_session_only=false/越界开关。
+- **磁场**：`assess_magnetic_validity` 用轴标签+stream_id+finite+nonzero 数等证据
+  （含 mag_sha256），无证据/全零不走 `imu9_bp`；零场改 `imu6_sp` 29，normal 仍
+  `imu9_bp` 29；未改 A10/模型。
+- **可见时间/源码**：A10 分类 items 与 A11 phase summary 均逐项带 source_ids 和
+  `visible_time.status=unknown, available_at_ms=null`（明确上游无独立测量时间）；
+  trace 的 A10/A11 改用 `input_event_time_range_ms` + `output_visible_at_ms=null`。
+  不把 A09 时刻冒充后续实测；无修订/重置/已提示保留接入，不宣称覆盖。
+- **新回放**：SIM02 单场 29 candidates/events、29 curl/imu9_bp、29 phase pending
+  (`vision_unavailable`)、prompt[]；chunks 同 29、normalized events/phase/class
+  相同、**max confidence delta 0.0**，首差仍是 A08 candidate_id 命名
+  `a08-causal-emg_imu-0000` vs `a08:emg_imu:sess-…:c1`（29 个 event/rep id 不同，
+  不静默改）；100 场 3165 candidates/events、3165 分类 items 全 available 且
+  path imu9_bp、phase 2506 available/659 pending、prompt0。逐事件分类原值已存
+  `hundred_sessions_classifications.json`。
+- **旧 38 场**：review `compare.json` n_changed=38，aggregate/其他字段同、仅
+  classification_sha 差；4 个 probe 样本 24/27/30 labels/status 同，最大
+  confidence spread **2.22e-16**。旧交付无全 38 场 per-event 浮点，不承诺统一；
+  新 schema 加 trace 使新 hash 与旧 38 不可直接比。详见 `review38_probe_audit.json`。
+- **A11 并行变化**：开工 review phase tree `c622568b…4b64` → 交付
+  `34c88c34…4fd6`，`resolver.py`/`types.py` 改、新增 `nextrep.py`，版本仍 A11-B7-R1；
+  发现后重跑单场/按块/百场/tests/最终 verify（`a11_source_snapshot_compare.json`）。
+- 改动：`offline_assembly.py` `5d3fe6d6…43c4`、`pipeline/__init__.py` `e30c2a75…aa15`、
+  `test_offline_assembly.py` `c6e50619…d26c`；只 A00 范围；旧 baseline
+  `1f96240e…168e`/旧快照未改。仍 blocked：A04/A05/A06/A13/A14/A15/A16/A17；
+  A15 顺序、GAP-02 上下文、反馈修订/回滚/已发提示保留无覆盖；无整体验收/冻结。
+
+## A00-B7-08-REPAIR-1 · 2026-12-22 · batch7_08 来源/局部磁场/物理时间补修
+
+依据 `reports/repair08/a00.md`；三项 A00 Spec 已修并复测；仍仅 A02→A08→A09→A10→A11
+离线部分链。报告 `docs/integration/batch7_08_a00_boundary_repair2.md`；D=`experiments/A00/batch7_08/`。
+
+- **修前/修后**：`R/verify.py`、`boundaries.py`、`seq.mjs` 原样拷 D/live_review_script 后从 E
+  运行（TMPDIR=D/tmp）；修前 exit1（A00 source/mag/origin 两 via 中5 false；control.normal true），
+  修后 exit0 **16/16 true**（A00 6/6、control.normal true；matrix different 全0），
+  旧 `batch7_07/verify.py` 修后 exit0；`--saved` 只读旧结果 exit1。
+- **修复**：① `validate_manifest_entry` 对 canonical A03 manifest 比较实际的 resolved
+  raw/device/replay/sessions_dir/data_root 路径并只用 canonical `session_source()` 加载；
+  sessions_dir 换 SIM01 同名副本/other-source symlink 在 A02 前 `OfflineInputError`
+  (resolved_source_paths)，normal/合法同源 symlink alias 仍通过，guard audit 证明
+  A08/A09 未调用、无建账。② `assess_magnetic_validity(stream,start_ms,end_ms)` 镜像 A10
+  `ceil(start/10):ceil(end/10)` 并用 t_session_ms 复核；逐动作窗口全部 finite 且每样本
+  三轴 nonzero 才 `imu9_bp`；local-zero 35–40s 后两路均 29 events、`imu6_sp:2/imu9_bp:27`，
+  首个 36–38.8s 为 SP，正常仍29 BP，未改 A10。③ `validate_channel_alignment` 核对
+  共同零起点/coverage_right/last+dt/available_at/sample_count；IMU +40s 后两路均 A02 后
+  A08 前拒绝（origin/coverage mismatch），不重零，不跨 gap。
+- **测试**：新 `tests/pipeline/test_offline_assembly.py` **14 passed**；`tests/pipeline`
+  **77 passed/1 failed**（历史 A16 anchor，未改旧值），忽略后 **74 passed**；未跑共享全库。
+- **回放**：SIM02 单场29、chunks29，归一后 events/phase/classification items 全等，
+  confidence 最大差0.0；raw 首差仍 events.snapshot[1].id (A08 candidate_id 命名)，29 个
+  event/classification rep_id/phase rep_id 不同，ID 未改。百场100/3165 events/3165
+  classification items，全 available/imu9_bp、alignment 全 valid、prompt0。
+- **对上一轮**：labels/status/path/rep_id/source_ids/visible_time 差全0；event snapshot/
+  prompt 全同；confidence 92 事件(39场)差 ≤**2.22e-16**（第一处 sess-05d… ordinal4），
+  item 仅新增 `magnetic_evidence`；classification_sha 100 场因新增字段改变，不拿新 hash
+  声称旧 38 场浮点同。reviewer 38 场/95条/max3.33e-16 作为核对而非重写。
+- **A11 并行**：baseline phase tree `34c88c34…4fd6` → 交付 `f5ff11ae…e913f`，改
+  nextrep.py/state.py/types.py；发现后重跑 verify/单场/chunks/百场/tests（14:05–14:07
+  后），版本仍 A11-B7-R1。证据 `a11_source_snapshot_compare.json`。未改 A11。
+- 变更：`offline_assembly.py` `85415325…2e02`、`pipeline/__init__.py` `76048222…4d2c`、
+  `test_offline_assembly.py` `27c0a54e…2dc2`；旧 baseline `1f96240e…168e`/旧快照未改。
+  仍 blocked：A04/A05/A06/A13/A14/A15/A16/A17；反馈/修订/重置/已提示保留/GAP-02/
+  A15 顺序未接；无整体验收/冻结/D2/A18/A19/生产 takeover。

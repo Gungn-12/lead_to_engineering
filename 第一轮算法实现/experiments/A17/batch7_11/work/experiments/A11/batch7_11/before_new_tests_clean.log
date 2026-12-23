@@ -1,0 +1,111 @@
+FF...FF                                                                  [100%]
+=================================== FAILURES ===================================
+_ test_old_revision_content_with_new_message_id_never_switches[old_content_new_id-8600.0] _
+
+mode = 'old_content_new_id', arrival = 8600.0
+
+    @pytest.mark.parametrize(
+        ("mode", "arrival"),
+        [("old_content_new_id", 8600.0), ("original_time", 8000.0)],
+    )
+    def test_old_revision_content_with_new_message_id_never_switches(mode, arrival):
+        ledger = PhaseLedger()
+        a, b = _history_state(ledger, mode)
+        baseline_snapshot = ledger.snapshot()
+        baseline_checkpoint = copy.deepcopy(ledger._checkpoint())
+        before_index = copy.deepcopy(ledger._message_index)
+        before_active = ledger.active_phases()[0]
+    
+        result = _observe(ledger, a, "m3", arrival)
+>       assert result.accepted is False and result.changed is False
+E       AssertionError: assert (True is False)
+E        +  where True = PhaseLedgerResult(operation='observe', changed=True, accepted=True, reason='session_switch', session_switched=True, ep...inal': 2, 'event_time_ms': 7500.0, 'end_ms': 7500.0, 'start_uncertainty_ms': 0.0, 'supersedes': [], 'reason': None}),)).accepted
+
+tests/unit/A11/test_a11_batch7_11_history_replay.py:65: AssertionError
+_ test_old_revision_content_with_new_message_id_never_switches[original_time-8000.0] _
+
+mode = 'original_time', arrival = 8000.0
+
+    @pytest.mark.parametrize(
+        ("mode", "arrival"),
+        [("old_content_new_id", 8600.0), ("original_time", 8000.0)],
+    )
+    def test_old_revision_content_with_new_message_id_never_switches(mode, arrival):
+        ledger = PhaseLedger()
+        a, b = _history_state(ledger, mode)
+        baseline_snapshot = ledger.snapshot()
+        baseline_checkpoint = copy.deepcopy(ledger._checkpoint())
+        before_index = copy.deepcopy(ledger._message_index)
+        before_active = ledger.active_phases()[0]
+    
+        result = _observe(ledger, a, "m3", arrival)
+>       assert result.accepted is False and result.changed is False
+E       AssertionError: assert (True is False)
+E        +  where True = PhaseLedgerResult(operation='observe', changed=True, accepted=True, reason='session_switch', session_switched=True, ep...inal': 2, 'event_time_ms': 7500.0, 'end_ms': 7500.0, 'start_uncertainty_ms': 0.0, 'supersedes': [], 'reason': None}),)).accepted
+
+tests/unit/A11/test_a11_batch7_11_history_replay.py:65: AssertionError
+_ test_all_accepted_revision_content_is_retained_for_no_id_multirev_and_reset __
+
+    def test_all_accepted_revision_content_is_retained_for_no_id_multirev_and_reset():
+        ledger = PhaseLedger()
+        a = previous._session_case("A")
+        b = previous._session_case("B")
+        first = _observe(ledger, a, "m1", 8000.0)
+        second = _observe(ledger, a, "m2", 8100.0, extra_turn=800.0)
+        assert first.revision == 1 and second.revision == 2
+        before_old = copy.deepcopy(ledger._checkpoint())
+        before_old_snapshot = ledger.snapshot()
+        # An older fingerprint with a new message id is rejected even within A.
+        old_in_session = _observe(ledger, a, "a-old-id", 8200.0)
+>       assert old_in_session.accepted is False and old_in_session.changed is False
+E       AssertionError: assert (True is False)
+E        +  where True = PhaseLedgerResult(operation='observe', changed=True, accepted=True, reason=None, session_switched=False, epoch=0, sess...inal': 2, 'event_time_ms': 7500.0, 'end_ms': 7500.0, 'start_uncertainty_ms': 0.0, 'supersedes': [], 'reason': None}),)).accepted
+
+tests/unit/A11/test_a11_batch7_11_history_replay.py:123: AssertionError
+_ test_same_message_conflict_exception_rollback_and_cross_session_history_are_safe _
+
+    def test_same_message_conflict_exception_rollback_and_cross_session_history_are_safe():
+        ledger = PhaseLedger()
+        a, b = _history_state(ledger, "old_content_new_id")
+        baseline = copy.deepcopy(ledger._checkpoint())
+        # Same message id with different content is still a message conflict.
+        conflict = _observe(ledger, a, "m1", 8600.0, extra_turn=750.0)
+        assert conflict.accepted is False and conflict.changed is False
+        assert conflict.reason == "duplicate_message_conflict"
+        assert ledger.session_id == "B" and ledger.epoch == 1 and ledger.watermark_ms == 8500.0
+        assert ledger._checkpoint() == baseline
+    
+        # An exception after fingerprinting must roll back any tentative history/id.
+        with pytest.raises(PhaseInputError) as caught:
+            ledger.observe(
+                a[0],
+                a[1],
+                next_rep=a[2],
+                predicted_class="bogus-class",
+                message_id="throw",
+                observed_at_ms=8600.0,
+            )
+        assert caught.value.code == "invalid_predicted_class"
+        assert ledger._checkpoint() == baseline
+    
+        # The same message id was not consumed and the failed fingerprint was not
+        # remembered: a proven new evidence envelope can switch back to A.
+        fresh = _observe(ledger, a, "throw", 8600.0, extra_turn=700.0)
+        assert fresh.changed and fresh.accepted and fresh.session_switched
+        assert ledger.session_id == "A" and ledger.epoch == 2 and ledger.watermark_ms == 8600.0
+        assert fresh.revision == 3
+    
+        # B has its own same-name rep-r history and was independently accepted.
+>       assert (b[0].session_id, b[0].id) in ledger._content_fingerprints
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'PhaseLedger' object has no attribute '_content_fingerprints'. Did you mean: '_next_rep_fingerprints'?
+
+tests/unit/A11/test_a11_batch7_11_history_replay.py:196: AttributeError
+=========================== short test summary info ============================
+FAILED tests/unit/A11/test_a11_batch7_11_history_replay.py::test_old_revision_content_with_new_message_id_never_switches[old_content_new_id-8600.0]
+FAILED tests/unit/A11/test_a11_batch7_11_history_replay.py::test_old_revision_content_with_new_message_id_never_switches[original_time-8000.0]
+FAILED tests/unit/A11/test_a11_batch7_11_history_replay.py::test_all_accepted_revision_content_is_retained_for_no_id_multirev_and_reset
+FAILED tests/unit/A11/test_a11_batch7_11_history_replay.py::test_same_message_conflict_exception_rollback_and_cross_session_history_are_safe
+4 failed, 3 passed in 0.17s
+
+[exit code: 1]

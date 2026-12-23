@@ -272,6 +272,7 @@ def make_review_rep(
     valid: bool = True,
     prompted: bool = False,
     available_at_ms: float | None = None,
+    event_time_ms: float | None = None,
     event_version: str | None = None,
     superseded: bool = False,
     metrics: Mapping[str, Any] | None = None,
@@ -281,6 +282,8 @@ def make_review_rep(
     number = _number_from_rep(rep_id) or 1
     if available_at_ms is None:
         available_at_ms = number * 1000.0 + 500.0
+    if event_time_ms is None:
+        event_time_ms = float(available_at_ms) - 500.0
     if event_version is None:
         event_version = f"{rep_id}@1"
     if metrics is None:
@@ -295,6 +298,7 @@ def make_review_rep(
         "session_id": session_id,
         "subject_id": "subject-1",
         "event_version": event_version,
+        "event_time_ms": float(event_time_ms),
         "available_at_ms": float(available_at_ms),
         "valid": valid,
         "prompted": prompted,
@@ -340,6 +344,7 @@ def make_review_prompt(
     conditions: Mapping[str, Any] | None = None,
     mdc: Mapping[str, Any] | None | str = "default",
     condition_profile: str = "standard",
+    issued_at_ms: float = 10500.0,
 ) -> dict[str, Any]:
     from smartmuscle.coaching import build_context_key
 
@@ -353,7 +358,7 @@ def make_review_prompt(
         "session_id": "sess-1",
         "set_id": set_id,
         "subject_id": "subject-1",
-        "issued_at_ms": 10500.0,
+        "issued_at_ms": float(issued_at_ms),
         "conditions": current_conditions,
         "condition_profile": condition_profile,
         "condition_key": condition_key,

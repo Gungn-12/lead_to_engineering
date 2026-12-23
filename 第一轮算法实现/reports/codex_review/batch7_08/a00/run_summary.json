@@ -1,0 +1,118 @@
+{
+  "a19_included": false,
+  "app_write": false,
+  "audio_output": false,
+  "blocked_nodes": [
+    {
+      "node": "A04.calibration",
+      "reason": "no authoritative calibration or binding context in the saved session input; FLEX-gated route is not enabled",
+      "status": "blocked"
+    },
+    {
+      "node": "A05.quality",
+      "reason": "no authoritative quality-model selection for this offline input in the minimal path; no quality claim",
+      "status": "blocked"
+    },
+    {
+      "node": "A06.orientation",
+      "reason": "vqf is unavailable; gravity-only orientation cannot feed the validated nine-axis path",
+      "status": "blocked"
+    },
+    {
+      "node": "A13.vision",
+      "reason": "no real video/keypoints or calibrated target for this offline session",
+      "status": "blocked"
+    },
+    {
+      "node": "A14.performance",
+      "reason": "no authoritative user goal, load, scale or as-of reference for this input",
+      "status": "blocked"
+    },
+    {
+      "node": "A15.coordination",
+      "reason": "single-side path only; no paired second side or versioned calibration/clock context",
+      "status": "blocked"
+    },
+    {
+      "node": "A16.feedback",
+      "reason": "no authoritative conditions, goal, as-of reference or independent evidence; no prompt/update is issued",
+      "status": "blocked"
+    },
+    {
+      "node": "A17.edge",
+      "reason": "JS/App path is out of this Python offline entry; production takeover remains closed",
+      "status": "blocked"
+    }
+  ],
+  "caveat": "no feedback prompt emitted: A14/A16 blocked from missing authoritative goal/reference/conditions; no production dispatch/takeover; A19 not included",
+  "chunks": {
+    "candidates": 29,
+    "event_snapshot_sha256": "4b189a09621593426f4bf7dd49a74c387668c3a5becb5b63c3d9eafc436d8d1d",
+    "event_units": 29,
+    "n_bins": 3600,
+    "phase_sha256": "cd10f475f59b95754ada63f2982b3e599b38255b1158a28d7f62267ed656ff72",
+    "via": "chunks"
+  },
+  "comparison": {
+    "chunk_event_snapshot_sha256": "4b189a09621593426f4bf7dd49a74c387668c3a5becb5b63c3d9eafc436d8d1d",
+    "first_divergence": {
+      "actual": "ed725a896dc3203ae0e3d1d5a9883527f9bc77ea0ccb233ab87c80e92e50fd8b",
+      "expected": "85466d99b0b4b66b27c3c44f17a39db115eb8834973c2be0a8b2ca477e980b79",
+      "path": "candidates.sha256"
+    },
+    "single_event_snapshot_sha256": "72107de8de01c056f265432bb6e2fd27d82ad234418faed64ad3a5b1db61ff5e",
+    "single_input_sha256": "9c8533645e2a647de56ba8b6324abdb608cb9b5be8a4e34e3b1b226e1fbe3a55"
+  },
+  "config": "configs/runtime/no_scale_offline.v1.json",
+  "external_prompt_delivery": false,
+  "hundred_sessions": {
+    "aggregate": {
+      "candidates": 3165,
+      "completed_roundtrip": 3165,
+      "events": 3165,
+      "prompt_count": 0
+    },
+    "sessions": 100
+  },
+  "not_run_paths": [
+    "A14",
+    "A16",
+    "A15",
+    "A13",
+    "A17",
+    "A19"
+  ],
+  "offline_only": true,
+  "production_dispatch": false,
+  "production_takeover": false,
+  "schema_version": "a00.offline_assembly_run_summary.v1",
+  "single_session": {
+    "candidates": 29,
+    "classifications": {
+      "curl": 29
+    },
+    "event_snapshot_sha256": "72107de8de01c056f265432bb6e2fd27d82ad234418faed64ad3a5b1db61ff5e",
+    "event_units": 29,
+    "exercise": "curl",
+    "input_sha256": "9c8533645e2a647de56ba8b6324abdb608cb9b5be8a4e34e3b1b226e1fbe3a55",
+    "phase_reasons": {
+      "vision_unavailable": 29
+    },
+    "phase_sha256": "cc599f59422a1ec90a0162904241ef7ef5a3dc41ca8421547d3310c7874cf8e8",
+    "phase_statuses": {
+      "pending": 29
+    },
+    "prompt_count": 0,
+    "session_id": "sess-0bde220270e5f598",
+    "stage_versions": {
+      "a00.offline.a02_input": "A02-B2-R1",
+      "a00.offline.a08_detection": "A08-B3-R1",
+      "a00.offline.a09_events": "A09-B7-R5",
+      "a00.offline.a10_classification": "A10-B5-R1",
+      "a00.offline.a11_phase": "A11-B7-R1"
+    },
+    "subject": "SIM02",
+    "via": "offline"
+  },
+  "status": "partial_real_offline_chain"
+}

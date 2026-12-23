@@ -1,0 +1,122 @@
+{
+  "current": {
+    "changed": true,
+    "units": 2,
+    "groups": [
+      [
+        "rep-L1",
+        "rep-R2"
+      ]
+    ],
+    "receipts": [
+      {
+        "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+        "status": "unpaired",
+        "reason": "no_compatible_counterpart_within_limits",
+        "member_ids": [
+          "rep-R1"
+        ]
+      },
+      {
+        "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+        "status": "grouped",
+        "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+        "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+        "member_ids": [
+          "rep-L1",
+          "rep-R2"
+        ]
+      }
+    ]
+  },
+  "repeat": {
+    "changed": false,
+    "units": 2,
+    "groups": [
+      [
+        "rep-L1",
+        "rep-R2"
+      ]
+    ],
+    "receipts": [
+      {
+        "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+        "status": "unpaired",
+        "reason": "no_compatible_counterpart_within_limits",
+        "member_ids": [
+          "rep-R1"
+        ]
+      },
+      {
+        "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+        "status": "grouped",
+        "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+        "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+        "member_ids": [
+          "rep-L1",
+          "rep-R2"
+        ]
+      }
+    ]
+  },
+  "old_after_new": {
+    "changed": false,
+    "units": 2,
+    "groups": [
+      [
+        "rep-L1",
+        "rep-R2"
+      ]
+    ],
+    "receipts": [
+      {
+        "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+        "status": "unpaired",
+        "reason": "no_compatible_counterpart_within_limits",
+        "member_ids": [
+          "rep-R1"
+        ]
+      },
+      {
+        "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+        "status": "grouped",
+        "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+        "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+        "member_ids": [
+          "rep-L1",
+          "rep-R2"
+        ]
+      }
+    ]
+  },
+  "restore": {
+    "changed": false,
+    "units": 2,
+    "groups": [
+      [
+        "rep-L1",
+        "rep-R2"
+      ]
+    ],
+    "receipts": [
+      {
+        "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+        "status": "unpaired",
+        "reason": "no_compatible_counterpart_within_limits",
+        "member_ids": [
+          "rep-R1"
+        ]
+      },
+      {
+        "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+        "status": "grouped",
+        "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+        "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+        "member_ids": [
+          "rep-L1",
+          "rep-R2"
+        ]
+      }
+    ]
+  }
+}

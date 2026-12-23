@@ -1,0 +1,16 @@
+{
+ "schema_version": "a18.batch7_7c.a16_threshold_source.v1",
+ "path": "configs/A16/coaching.v1.json",
+ "sha256": "a01aa629761d8fecb34d3b9541e4e1529cae78ed63954e91bb2686156c02773a",
+ "a16_config_version": "A16-CFG-B6-R2",
+ "a16_algorithm_version": "A16-B6-R2",
+ "thresholds_used_by_7c": {
+  "feedback_min_evidence_quality": 0.6,
+  "feedback_cooldown_ms": 8000.0,
+  "feedback_cooldown_min_rep_gap": 1,
+  "compensation_trunk_lean_deg": 15.0,
+  "compensation_arm_forward_deg": 25.0,
+  "fast_lowering_ratio_max": 0.8
+ },
+ "thresholds_match": true
+}

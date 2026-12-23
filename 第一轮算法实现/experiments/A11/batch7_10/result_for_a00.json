@@ -1,0 +1,527 @@
+{
+  "A00_followup_recheck_scope": [
+    "A00 does not pass next_rep in reviewed百场; confirm no regression. If it starts, pass only A09 active_reps().events official to_record and same next_rep into PhaseLedger.observe/to_a01_records or omit serializer copy.",
+    "Check A11 final 10 source file SHAs against this result and upstream snapshot before accepting; re-run A11 123 tests, upstream 286 and both batch7_09/batch7_10 verify if any source or integration changes.",
+    "Do not rely on retired old-parent ids or old-session duplicate messages to switch; use a genuinely new message/content for legitimate old-session reactivation.",
+    "A11 cannot read A09 active view; caller remains responsible for not passing history parents/old relations. A known superseded relationship is scoped per session and current action."
+  ],
+  "a11_source_file_count": 10,
+  "a11_source_files": [
+    {
+      "path": "smartmuscle/phase/__init__.py",
+      "sha256": "b79e8878b4c6e8f01b5bcb8a4f6124a3d294ada98e276d4fb5fd5bac575bf959",
+      "size": 2498
+    },
+    {
+      "path": "smartmuscle/phase/config.py",
+      "sha256": "a858e719a84c9165309f875f4d648cd8a6b7f53044698256819aae6253f0e991",
+      "size": 7136
+    },
+    {
+      "path": "smartmuscle/phase/core.py",
+      "sha256": "aed18509174b2f8bf9a7ba44670a3af8d404dd8b746c12b8daace58809ae532b",
+      "size": 32001
+    },
+    {
+      "path": "smartmuscle/phase/errors.py",
+      "sha256": "39f4a86b791803cca25d51b4f8d4e557fbe6c83338ac3ef315f0aedb00dc6c8e",
+      "size": 674
+    },
+    {
+      "path": "smartmuscle/phase/nextrep.py",
+      "sha256": "49ba43357880de3f73acf35133c0b9bb1f4b7c243d14ccb2fa6f3ef2c3552b55",
+      "size": 11184
+    },
+    {
+      "path": "smartmuscle/phase/resolver.py",
+      "sha256": "18486857f205feaa025be247168b3acda98b6f341f41d8b4d352d200531326ec",
+      "size": 31245
+    },
+    {
+      "path": "smartmuscle/phase/signals.py",
+      "sha256": "a1975da25b71d0613eeac5c6992fefccf32ad038bc282fa1d3030c7a204fdb68",
+      "size": 14685
+    },
+    {
+      "path": "smartmuscle/phase/state.py",
+      "sha256": "213ac0ce886f1e448aef1172cf520846339f2c79c33321dee565bb01b3588225",
+      "size": 29315
+    },
+    {
+      "path": "smartmuscle/phase/types.py",
+      "sha256": "e3da1f42979380db38348d4900f80e7fa5c9de1f7ccbc1897ca637ea33deb45e",
+      "size": 15630
+    },
+    {
+      "path": "smartmuscle/phase/vision.py",
+      "sha256": "fee57a00690ee841b274c346ff77a32cdbe42610fd797033fb559afa6a830bb0",
+      "size": 18012
+    }
+  ],
+  "a11_source_tree_sha256": "ae21335a7d81a6f9e388a599b162c929f8cb6cb31536d364e533a3b82d70857e",
+  "aggregate_algorithm": {
+    "digest": "sha256 over UTF-8 bytes of the sorted joined lines (file-hash manifest digest, not a tar digest)",
+    "digest_value": "ae21335a7d81a6f9e388a599b162c929f8cb6cb31536d364e533a3b82d70857e",
+    "file_count": 10,
+    "hint": "与 A00 自报或其他角色不同格式的汇总值不能直接互换；请按本字段复算。",
+    "line_format": "\"{file_sha256}  {relative_path}\" (two spaces)",
+    "line_separator": "LF (\\n)",
+    "selection": "all files p.is_file()",
+    "sort": "ascending by POSIX relative path from E (Unicode code point, Python sorted)",
+    "target": "smartmuscle/phase/** regular files; recursive; exclude any __pycache__ path",
+    "trailing_newline": false
+  },
+  "behavior_verified": {
+    "parent_persistence": "Retired set keyed by (session,current_rep_id); survives later accepted current update and reset; does not leak to different current action or another session; old parent as same old message id remains duplicate_message no-op.",
+    "parent_replay": "After A09 real split v1(parent start4200)->v2(4500)+children s1/s2 (s1.supersedes=[rep-x]), A11 accepts parent rev1 then child s1 rev2 at watermark8100; replaying old parent with a new message id at8200 is rejected next_rep_superseded, active ref remains rep-x-s1, rest_before rep-x-s1/rest_end4500, revision2, watermark8100, history [1,2], snapshot unchanged, A01 valid. Same-start 4500 control and earlier true insertion y unaffected.",
+    "session_replay": "A m1 accepted, B m2 accepted (epoch1 watermark8000), exact replay A m1 returns accepted=false changed=false reason duplicate_message and leaves session B/active B/epoch1/watermark8000/reset_log/message index unchanged. Old A same message changed content -> duplicate_message_conflict; old A new message same content -> duplicate_content (message index not mutated); invalid next raises and leaves state; only valid new message/content switches back to A with epoch2."
+  },
+  "changed_paths": [
+    "smartmuscle/phase/state.py",
+    "tests/unit/A11/test_a11_batch7_10_replay.py",
+    "tests/unit/A11/test_a11_batch7_09_ledger_association.py",
+    "docs/modules/A11.md",
+    "reports/handoff/A11_交接报告.md",
+    "experiments/A11/batch7_10/"
+  ],
+  "config_version": "A11-CFG-B5-R1",
+  "contract_version": "1.0.0",
+  "delivery_status": "ready_for_independent_recheck",
+  "delivery_status_note": "A11 自测完成，待 Codex 隔离复验及 A00 交付后复核；等待期间不宣称整批验收或生产通过。",
+  "evidence": {
+    "after_new_tests": "experiments/A11/batch7_10/after_new_tests.log",
+    "after_verify09": "experiments/A11/batch7_10/after_verify09.json",
+    "after_verify10": "experiments/A11/batch7_10/after_verify10.json",
+    "before_new_tests": "experiments/A11/batch7_10/before_new_tests.log",
+    "before_verify09": "experiments/A11/batch7_10/before_verify09.json",
+    "before_verify10": "experiments/A11/batch7_10/before_verify10.json",
+    "manifest": "experiments/A11/batch7_10/file_manifest.sha256"
+  },
+  "finalized_local": "2026-12-23T05:07:18.207597+08:00",
+  "minimal_repro_after": {
+    "parent": [
+      {
+        "a09_active": [
+          "rep-x-s1",
+          "rep-x-s2"
+        ],
+        "accepted": true,
+        "active_next": "rep-x",
+        "index": 0,
+        "next": "rep-x",
+        "next_start": 4500.0,
+        "original_start": 4500,
+        "reason": null,
+        "rest_before": "rep-x",
+        "rest_end": 4500.0,
+        "revision": 1,
+        "supersedes": null,
+        "valid": true,
+        "watermark": 8000.0
+      },
+      {
+        "a09_active": [
+          "rep-x-s1",
+          "rep-x-s2"
+        ],
+        "accepted": true,
+        "active_next": "rep-x-s1",
+        "index": 1,
+        "next": "rep-x-s1",
+        "next_start": 4500.0,
+        "original_start": 4500,
+        "reason": null,
+        "rest_before": "rep-x-s1",
+        "rest_end": 4500.0,
+        "revision": 2,
+        "supersedes": [
+          "rep-x"
+        ],
+        "valid": true,
+        "watermark": 8100.0
+      },
+      {
+        "a09_active": [
+          "rep-x-s1",
+          "rep-x-s2"
+        ],
+        "accepted": false,
+        "active_next": "rep-x-s1",
+        "index": 2,
+        "next": "rep-x",
+        "next_start": 4500.0,
+        "original_start": 4500,
+        "reason": "next_rep_superseded",
+        "rest_before": "rep-x-s1",
+        "rest_end": 4500.0,
+        "revision": 2,
+        "supersedes": null,
+        "valid": true,
+        "watermark": 8100.0
+      },
+      {
+        "a09_active": [
+          "rep-x-s1",
+          "rep-x-s2"
+        ],
+        "accepted": true,
+        "active_next": "rep-x",
+        "index": 0,
+        "next": "rep-x",
+        "next_start": 4200.0,
+        "original_start": 4200,
+        "reason": null,
+        "rest_before": "rep-x",
+        "rest_end": 4200.0,
+        "revision": 1,
+        "supersedes": null,
+        "valid": true,
+        "watermark": 8000.0
+      },
+      {
+        "a09_active": [
+          "rep-x-s1",
+          "rep-x-s2"
+        ],
+        "accepted": true,
+        "active_next": "rep-x-s1",
+        "index": 1,
+        "next": "rep-x-s1",
+        "next_start": 4500.0,
+        "original_start": 4200,
+        "reason": null,
+        "rest_before": "rep-x-s1",
+        "rest_end": 4500.0,
+        "revision": 2,
+        "supersedes": [
+          "rep-x"
+        ],
+        "valid": true,
+        "watermark": 8100.0
+      },
+      {
+        "a09_active": [
+          "rep-x-s1",
+          "rep-x-s2"
+        ],
+        "accepted": false,
+        "active_next": "rep-x-s1",
+        "index": 2,
+        "next": "rep-x",
+        "next_start": 4200.0,
+        "original_start": 4200,
+        "reason": "next_rep_superseded",
+        "rest_before": "rep-x-s1",
+        "rest_end": 4500.0,
+        "revision": 2,
+        "supersedes": null,
+        "valid": true,
+        "watermark": 8100.0
+      }
+    ],
+    "switch": [
+      {
+        "accepted": true,
+        "active": [
+          [
+            "rep-r",
+            "A"
+          ]
+        ],
+        "changed": true,
+        "epoch": 0,
+        "message_id": "m1",
+        "reason": null,
+        "session_in": "A",
+        "session_out": "A",
+        "watermark": 8000.0
+      },
+      {
+        "accepted": true,
+        "active": [
+          [
+            "rep-r",
+            "B"
+          ]
+        ],
+        "changed": true,
+        "epoch": 1,
+        "message_id": "m2",
+        "reason": "session_switch",
+        "session_in": "B",
+        "session_out": "B",
+        "watermark": 8000.0
+      },
+      {
+        "accepted": false,
+        "active": [
+          [
+            "rep-r",
+            "B"
+          ]
+        ],
+        "changed": false,
+        "epoch": 1,
+        "message_id": "m1",
+        "reason": "duplicate_message",
+        "session_in": "A",
+        "session_out": "B",
+        "watermark": 8000.0
+      }
+    ]
+  },
+  "minimal_repro_before": {
+    "parent": [
+      {
+        "a09_active": [
+          "rep-x-s1",
+          "rep-x-s2"
+        ],
+        "accepted": true,
+        "active_next": "rep-x",
+        "index": 0,
+        "next": "rep-x",
+        "next_start": 4500.0,
+        "original_start": 4500,
+        "reason": null,
+        "rest_before": "rep-x",
+        "rest_end": 4500.0,
+        "revision": 1,
+        "supersedes": null,
+        "valid": true,
+        "watermark": 8000.0
+      },
+      {
+        "a09_active": [
+          "rep-x-s1",
+          "rep-x-s2"
+        ],
+        "accepted": true,
+        "active_next": "rep-x-s1",
+        "index": 1,
+        "next": "rep-x-s1",
+        "next_start": 4500.0,
+        "original_start": 4500,
+        "reason": null,
+        "rest_before": "rep-x-s1",
+        "rest_end": 4500.0,
+        "revision": 2,
+        "supersedes": [
+          "rep-x"
+        ],
+        "valid": true,
+        "watermark": 8100.0
+      },
+      {
+        "a09_active": [
+          "rep-x-s1",
+          "rep-x-s2"
+        ],
+        "accepted": false,
+        "active_next": "rep-x-s1",
+        "index": 2,
+        "next": "rep-x",
+        "next_start": 4500.0,
+        "original_start": 4500,
+        "reason": "next_association_conflict",
+        "rest_before": "rep-x-s1",
+        "rest_end": 4500.0,
+        "revision": 2,
+        "supersedes": null,
+        "valid": true,
+        "watermark": 8100.0
+      },
+      {
+        "a09_active": [
+          "rep-x-s1",
+          "rep-x-s2"
+        ],
+        "accepted": true,
+        "active_next": "rep-x",
+        "index": 0,
+        "next": "rep-x",
+        "next_start": 4200.0,
+        "original_start": 4200,
+        "reason": null,
+        "rest_before": "rep-x",
+        "rest_end": 4200.0,
+        "revision": 1,
+        "supersedes": null,
+        "valid": true,
+        "watermark": 8000.0
+      },
+      {
+        "a09_active": [
+          "rep-x-s1",
+          "rep-x-s2"
+        ],
+        "accepted": true,
+        "active_next": "rep-x-s1",
+        "index": 1,
+        "next": "rep-x-s1",
+        "next_start": 4500.0,
+        "original_start": 4200,
+        "reason": null,
+        "rest_before": "rep-x-s1",
+        "rest_end": 4500.0,
+        "revision": 2,
+        "supersedes": [
+          "rep-x"
+        ],
+        "valid": true,
+        "watermark": 8100.0
+      },
+      {
+        "a09_active": [
+          "rep-x-s1",
+          "rep-x-s2"
+        ],
+        "accepted": true,
+        "active_next": "rep-x",
+        "index": 2,
+        "next": "rep-x",
+        "next_start": 4200.0,
+        "original_start": 4200,
+        "reason": null,
+        "rest_before": "rep-x",
+        "rest_end": 4200.0,
+        "revision": 3,
+        "supersedes": null,
+        "valid": true,
+        "watermark": 8200.0
+      }
+    ],
+    "switch": [
+      {
+        "accepted": true,
+        "active": [
+          [
+            "rep-r",
+            "A"
+          ]
+        ],
+        "changed": true,
+        "epoch": 0,
+        "message_id": "m1",
+        "reason": null,
+        "session_in": "A",
+        "session_out": "A",
+        "watermark": 8000.0
+      },
+      {
+        "accepted": true,
+        "active": [
+          [
+            "rep-r",
+            "B"
+          ]
+        ],
+        "changed": true,
+        "epoch": 1,
+        "message_id": "m2",
+        "reason": "session_switch",
+        "session_in": "B",
+        "session_out": "B",
+        "watermark": 8000.0
+      },
+      {
+        "accepted": false,
+        "active": [],
+        "changed": false,
+        "epoch": 2,
+        "message_id": "m1",
+        "reason": "session_switch",
+        "session_in": "A",
+        "session_out": "A",
+        "watermark": null
+      }
+    ]
+  },
+  "module_version": "A11-B7-R1",
+  "new_tests": {
+    "after": "6 passed in 0.13 s",
+    "before": "5 failed, 1 passed on batch7_09 delivered state.py",
+    "count": 6,
+    "file": "tests/unit/A11/test_a11_batch7_10_replay.py"
+  },
+  "risks_remaining": [
+    "Only current module functions + synthetic A09 ledger events; no real capture/device/online evidence.",
+    "A11 no active-view access; ambiguous truly-different next id not provable by incoming.supersedes or earlier start still returns next_association_conflict (caller supplies active leaf).",
+    "No full repo run; historical A16/A18 failures remain for Codex.",
+    "Production/D2/A18 formal/freeze/A19 remain closed."
+  ],
+  "role": "A11",
+  "schema_version": "a11.batch7_10.result_for_a00.v1",
+  "task": "batch7_10 并行补修 · 防止旧父动作复活和旧消息破坏当前会话",
+  "upstream_snapshot": "experiments/A11/batch7_10/upstream_snapshot.json",
+  "upstream_summary": {
+    "A09": {
+      "file_count": 9,
+      "tree_sha256": "c135a7bda4c984dcc91baca0abbe907176ac0404da3f978ab5ebc444db27cd15",
+      "unchanged_vs_batch7_09": true,
+      "version": "A09-B7-R5"
+    },
+    "A10": {
+      "file_count": 7,
+      "tree_sha256": "5768ad552f5f49a27cb56cdebdde0d65a743099cf3d6afeee6f9a5c517da3a29",
+      "unchanged_vs_batch7_09": true,
+      "version": "A10-B5-R1"
+    },
+    "A13": {
+      "file_count": 9,
+      "tree_sha256": "db8a9520d82958db5ecad2f96f911adbde6523c2703d6a9bac02335f49078656",
+      "unchanged_vs_batch7_09": true,
+      "version": "A13-B5-R1"
+    }
+  },
+  "verified_scope": {
+    "A11_suite": {
+      "after": {
+        "errors": 0,
+        "failures": 0,
+        "passed": 123,
+        "skipped": 0,
+        "time_s": 1.178
+      },
+      "before": "117 passed in 1.37 s",
+      "junit": "experiments/A11/batch7_10/pytest_results.xml"
+    },
+    "batch7_09_verify": {
+      "after_exit": 0,
+      "after_failed": [],
+      "before_exit": 0,
+      "before_failed": []
+    },
+    "batch7_10_verify": {
+      "after_A11": {
+        "A11.parent_replay": true,
+        "A11.session_replay": true
+      },
+      "after_control": {
+        "control.gap": true,
+        "control.no_jump": true,
+        "control.same_start": true,
+        "control.signal_ordered": true,
+        "control.signal_swapped": true,
+        "control.split4200": true,
+        "control.split4500": true,
+        "control.switch": true
+      },
+      "after_exit": 0,
+      "after_failed": [],
+      "before_exit": 1,
+      "before_failed": [
+        "A11.parent_replay",
+        "A11.session_replay"
+      ]
+    },
+    "full_repo": "not run by A11; Codex isolated verification",
+    "ruff": "All checks passed!",
+    "upstream_regression": {
+      "command": "tests/unit/A09 tests/unit/A10 tests/unit/A13 tests/unit/A14/test_a14_tempo.py",
+      "exit": 0,
+      "log": "experiments/A11/batch7_10/after_upstream_regression.log",
+      "result": "286 passed in 1.69 s"
+    }
+  }
+}

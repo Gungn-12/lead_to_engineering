@@ -1,0 +1,16 @@
+<!doctype html><html lang=zh><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>SmartMuscle · 观察端</title>
+<style>body{background:#0b2020;color:white;font:18px system-ui;max-width:1060px;margin:5vw auto;padding:0 20px}b,small{color:#ccfb69}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:14px}div{background:#183735;border-radius:18px;padding:24px}strong{display:block;font-size:36px}svg{width:100%}</style>
+<small>SMARTMUSCLE　 /　实时观察端</small><h1 id="state">等待训练窗口推送</h1><main></main><p>关节角度 · 最近 100 帧</p><svg viewBox="0 0 800 170"><polyline stroke="#cff975" fill="none" stroke-width="3"/></svg><p>仅接收同机训练页指标。未提供的信号显示为 — 。</p>
+<script>
+const q=[],s=new EventSource('/api/live?key='+encodeURIComponent(location.hash.slice(1)))
+let timer
+s.onmessage=e=>{
+ let a=JSON.parse(e.data)
+ state.textContent=['坐姿弯举','俯卧撑','徒手深蹲','坐姿推肩','侧平举'][a[0]]+' · '+(['起始','准备','屈曲','返回'][a[1]]||'等待入镜')
+ document.querySelector('main').innerHTML=['角度 °','完成次数','表现下降分','肌电 RMS μV','角速度 °/s','形变 ADC','臂带分段'].map((k,i)=>'<div>'+k+'<strong>'+((i===6?['间歇','发力','下放'][a[8]]:a[i+2])??'—')+'</strong></div>').join('')
+ if(a[2]!=null)q.push(a[2]);if(q.length>100)q.shift()
+ document.querySelector('polyline').setAttribute('points',q.map((v,i)=>[i*8,165-v*.88].join(',')).join(' '))
+ clearTimeout(timer);timer=setTimeout(()=>state.textContent='信号暂停 · 上次记录',2200)
+}
+s.onerror=()=>{s.close();clearTimeout(timer);state.textContent='连接结束 · 上次记录'}
+</script></html>

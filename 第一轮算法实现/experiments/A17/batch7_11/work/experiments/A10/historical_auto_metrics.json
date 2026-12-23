@@ -1,0 +1,611 @@
+{
+  "class_order": [
+    "bench",
+    "curl",
+    "fly",
+    "lateral_raise",
+    "shoulder_press"
+  ],
+  "class_sequence_reproduction": {
+    "B": {
+      "matching_original_predictions": 9310,
+      "mismatches": 0,
+      "rows": 9310
+    },
+    "BP": {
+      "matching_original_predictions": 9310,
+      "mismatches": 0,
+      "rows": 9310
+    },
+    "SP": {
+      "matching_original_predictions": 9310,
+      "mismatches": 0,
+      "rows": 9310
+    }
+  },
+  "command": "PYTHONDONTWRITEBYTECODE=1 python3 -B experiments/A10/reproduce_auto.py",
+  "evidence_level": "raw_waveform_retraining_loso_with_saved_prediction_boundaries",
+  "feature_orders": {
+    "B": [
+      "imu_mean_ax_m_s2",
+      "imu_mean_ay_m_s2",
+      "imu_mean_az_m_s2",
+      "imu_mean_gx_rad_s",
+      "imu_mean_gy_rad_s",
+      "imu_mean_gz_rad_s",
+      "imu_mean_mx_uT",
+      "imu_mean_my_uT",
+      "imu_mean_mz_uT",
+      "imu_std_ax_m_s2",
+      "imu_std_ay_m_s2",
+      "imu_std_az_m_s2",
+      "imu_std_gx_rad_s",
+      "imu_std_gy_rad_s",
+      "imu_std_gz_rad_s",
+      "imu_std_mx_uT",
+      "imu_std_my_uT",
+      "imu_std_mz_uT",
+      "imu_gyro_norm_p95_deg_s"
+    ],
+    "BP": [
+      "imu_mean_ax_m_s2",
+      "imu_mean_ay_m_s2",
+      "imu_mean_az_m_s2",
+      "imu_mean_gx_rad_s",
+      "imu_mean_gy_rad_s",
+      "imu_mean_gz_rad_s",
+      "imu_mean_mx_uT",
+      "imu_mean_my_uT",
+      "imu_mean_mz_uT",
+      "imu_std_ax_m_s2",
+      "imu_std_ay_m_s2",
+      "imu_std_az_m_s2",
+      "imu_std_gx_rad_s",
+      "imu_std_gy_rad_s",
+      "imu_std_gz_rad_s",
+      "imu_std_mx_uT",
+      "imu_std_my_uT",
+      "imu_std_mz_uT",
+      "imu_gyro_norm_p95_deg_s",
+      "imu_q1_mean_ax_m_s2",
+      "imu_q1_mean_ay_m_s2",
+      "imu_q1_mean_az_m_s2",
+      "imu_q1_mean_gx_rad_s",
+      "imu_q1_mean_gy_rad_s",
+      "imu_q1_mean_gz_rad_s",
+      "imu_q2_mean_ax_m_s2",
+      "imu_q2_mean_ay_m_s2",
+      "imu_q2_mean_az_m_s2",
+      "imu_q2_mean_gx_rad_s",
+      "imu_q2_mean_gy_rad_s",
+      "imu_q2_mean_gz_rad_s",
+      "imu_q3_mean_ax_m_s2",
+      "imu_q3_mean_ay_m_s2",
+      "imu_q3_mean_az_m_s2",
+      "imu_q3_mean_gx_rad_s",
+      "imu_q3_mean_gy_rad_s",
+      "imu_q3_mean_gz_rad_s",
+      "imu_q4_mean_ax_m_s2",
+      "imu_q4_mean_ay_m_s2",
+      "imu_q4_mean_az_m_s2",
+      "imu_q4_mean_gx_rad_s",
+      "imu_q4_mean_gy_rad_s",
+      "imu_q4_mean_gz_rad_s"
+    ],
+    "LR": [
+      "emg_rms_uV",
+      "emg_mdf_Hz",
+      "flex_delta_p10_ADC",
+      "flex_delta_p50_ADC",
+      "flex_delta_p90_ADC",
+      "flex_delta_p100_ADC",
+      "emg_rel_mean_q1",
+      "emg_rel_mean_q2",
+      "emg_rel_mean_q3",
+      "emg_rel_mean_q4",
+      "flex_rel_mean_q1",
+      "flex_rel_mean_q2",
+      "flex_rel_mean_q3",
+      "flex_rel_mean_q4"
+    ],
+    "R": [
+      "emg_rel_mean_q1",
+      "emg_rel_mean_q2",
+      "emg_rel_mean_q3",
+      "emg_rel_mean_q4",
+      "flex_rel_mean_q1",
+      "flex_rel_mean_q2",
+      "flex_rel_mean_q3",
+      "flex_rel_mean_q4"
+    ],
+    "SP": [
+      "imu6_mean_ax_m_s2",
+      "imu6_mean_ay_m_s2",
+      "imu6_mean_az_m_s2",
+      "imu6_mean_gx_rad_s",
+      "imu6_mean_gy_rad_s",
+      "imu6_mean_gz_rad_s",
+      "imu6_std_ax_m_s2",
+      "imu6_std_ay_m_s2",
+      "imu6_std_az_m_s2",
+      "imu6_std_gx_rad_s",
+      "imu6_std_gy_rad_s",
+      "imu6_std_gz_rad_s",
+      "imu_gyro_norm_p95_deg_s",
+      "imu_q1_mean_ax_m_s2",
+      "imu_q1_mean_ay_m_s2",
+      "imu_q1_mean_az_m_s2",
+      "imu_q1_mean_gx_rad_s",
+      "imu_q1_mean_gy_rad_s",
+      "imu_q1_mean_gz_rad_s",
+      "imu_q2_mean_ax_m_s2",
+      "imu_q2_mean_ay_m_s2",
+      "imu_q2_mean_az_m_s2",
+      "imu_q2_mean_gx_rad_s",
+      "imu_q2_mean_gy_rad_s",
+      "imu_q2_mean_gz_rad_s",
+      "imu_q3_mean_ax_m_s2",
+      "imu_q3_mean_ay_m_s2",
+      "imu_q3_mean_az_m_s2",
+      "imu_q3_mean_gx_rad_s",
+      "imu_q3_mean_gy_rad_s",
+      "imu_q3_mean_gz_rad_s",
+      "imu_q4_mean_ax_m_s2",
+      "imu_q4_mean_ay_m_s2",
+      "imu_q4_mean_az_m_s2",
+      "imu_q4_mean_gx_rad_s",
+      "imu_q4_mean_gy_rad_s",
+      "imu_q4_mean_gz_rad_s"
+    ]
+  },
+  "is_end_side": false,
+  "is_independent_measurement": false,
+  "is_online_causal": false,
+  "is_retraining": true,
+  "label_drift_diagnostics": {
+    "definition": "within_session_class_switch_rate counts predicted class changes between adjacent predicted segments (sorted by start) in a same-exercise session; class_distribution_total_variation compares predicted counts with training plan-label counts. These are diagnostics only, not a frozen drift threshold.",
+    "per_detector": {
+      "FLEX": {
+        "B": {
+          "class_counts": {
+            "bench": 652,
+            "curl": 623,
+            "fly": 621,
+            "lateral_raise": 626,
+            "shoulder_press": 570
+          },
+          "class_distribution_total_variation_vs_train": 0.01685449146644412,
+          "n_adjacent_pairs": 2992,
+          "n_sessions_with_prediction": 100,
+          "n_within_session_class_switches": 68,
+          "train_plan_label_counts": {
+            "bench": 632,
+            "curl": 645,
+            "fly": 643,
+            "lateral_raise": 626,
+            "shoulder_press": 627
+          },
+          "within_session_class_switch_rate": 0.022727272727272728
+        },
+        "BP": {
+          "class_counts": {
+            "bench": 644,
+            "curl": 623,
+            "fly": 621,
+            "lateral_raise": 626,
+            "shoulder_press": 578
+          },
+          "class_distribution_total_variation_vs_train": 0.014267169344839986,
+          "n_adjacent_pairs": 2992,
+          "n_sessions_with_prediction": 100,
+          "n_within_session_class_switches": 72,
+          "train_plan_label_counts": {
+            "bench": 632,
+            "curl": 645,
+            "fly": 643,
+            "lateral_raise": 626,
+            "shoulder_press": 627
+          },
+          "within_session_class_switch_rate": 0.02406417112299465
+        },
+        "SP": {
+          "class_counts": {
+            "bench": 595,
+            "curl": 623,
+            "fly": 602,
+            "lateral_raise": 626,
+            "shoulder_press": 646
+          },
+          "class_distribution_total_variation_vs_train": 0.016489795652108327,
+          "n_adjacent_pairs": 2992,
+          "n_sessions_with_prediction": 100,
+          "n_within_session_class_switches": 99,
+          "train_plan_label_counts": {
+            "bench": 632,
+            "curl": 645,
+            "fly": 643,
+            "lateral_raise": 626,
+            "shoulder_press": 627
+          },
+          "within_session_class_switch_rate": 0.03308823529411765
+        }
+      },
+      "三路": {
+        "B": {
+          "class_counts": {
+            "bench": 645,
+            "curl": 630,
+            "fly": 624,
+            "lateral_raise": 616,
+            "shoulder_press": 564
+          },
+          "class_distribution_total_variation_vs_train": 0.014428434459434508,
+          "n_adjacent_pairs": 2979,
+          "n_sessions_with_prediction": 100,
+          "n_within_session_class_switches": 74,
+          "train_plan_label_counts": {
+            "bench": 632,
+            "curl": 645,
+            "fly": 643,
+            "lateral_raise": 626,
+            "shoulder_press": 627
+          },
+          "within_session_class_switch_rate": 0.02484055052030883
+        },
+        "BP": {
+          "class_counts": {
+            "bench": 631,
+            "curl": 630,
+            "fly": 624,
+            "lateral_raise": 616,
+            "shoulder_press": 578
+          },
+          "class_distribution_total_variation_vs_train": 0.009881503637739153,
+          "n_adjacent_pairs": 2979,
+          "n_sessions_with_prediction": 100,
+          "n_within_session_class_switches": 80,
+          "train_plan_label_counts": {
+            "bench": 632,
+            "curl": 645,
+            "fly": 643,
+            "lateral_raise": 626,
+            "shoulder_press": 627
+          },
+          "within_session_class_switch_rate": 0.02685464921114468
+        },
+        "SP": {
+          "class_counts": {
+            "bench": 588,
+            "curl": 633,
+            "fly": 607,
+            "lateral_raise": 616,
+            "shoulder_press": 635
+          },
+          "class_distribution_total_variation_vs_train": 0.013714899392169647,
+          "n_adjacent_pairs": 2979,
+          "n_sessions_with_prediction": 100,
+          "n_within_session_class_switches": 109,
+          "train_plan_label_counts": {
+            "bench": 632,
+            "curl": 645,
+            "fly": 643,
+            "lateral_raise": 626,
+            "shoulder_press": 627
+          },
+          "within_session_class_switch_rate": 0.036589459550184625
+        }
+      },
+      "三路加FLEX拆分": {
+        "B": {
+          "class_counts": {
+            "bench": 658,
+            "curl": 636,
+            "fly": 638,
+            "lateral_raise": 626,
+            "shoulder_press": 581
+          },
+          "class_distribution_total_variation_vs_train": 0.013179355478945054,
+          "n_adjacent_pairs": 3039,
+          "n_sessions_with_prediction": 100,
+          "n_within_session_class_switches": 74,
+          "train_plan_label_counts": {
+            "bench": 632,
+            "curl": 645,
+            "fly": 643,
+            "lateral_raise": 626,
+            "shoulder_press": 627
+          },
+          "within_session_class_switch_rate": 0.02435011516946364
+        },
+        "BP": {
+          "class_counts": {
+            "bench": 648,
+            "curl": 636,
+            "fly": 638,
+            "lateral_raise": 626,
+            "shoulder_press": 591
+          },
+          "class_distribution_total_variation_vs_train": 0.009993627540111016,
+          "n_adjacent_pairs": 3039,
+          "n_sessions_with_prediction": 100,
+          "n_within_session_class_switches": 77,
+          "train_plan_label_counts": {
+            "bench": 632,
+            "curl": 645,
+            "fly": 643,
+            "lateral_raise": 626,
+            "shoulder_press": 627
+          },
+          "within_session_class_switch_rate": 0.02533728200065811
+        },
+        "SP": {
+          "class_counts": {
+            "bench": 607,
+            "curl": 636,
+            "fly": 618,
+            "lateral_raise": 626,
+            "shoulder_press": 652
+          },
+          "class_distribution_total_variation_vs_train": 0.012241608900038337,
+          "n_adjacent_pairs": 3039,
+          "n_sessions_with_prediction": 100,
+          "n_within_session_class_switches": 95,
+          "train_plan_label_counts": {
+            "bench": 632,
+            "curl": 645,
+            "fly": 643,
+            "lateral_raise": 626,
+            "shoulder_press": 627
+          },
+          "within_session_class_switch_rate": 0.03126028298782494
+        }
+      }
+    }
+  },
+  "model_manifest": "models/A10/auto_segment/1.0.0/manifest.json",
+  "module_version": "A10-B4-R1",
+  "n_pred_total": 9310,
+  "n_ref_total": 3173,
+  "n_train": 3173,
+  "pairwise_prediction_disagreement": {
+    "FLEX": {
+      "BP_vs_SP": {
+        "n_differ": 124,
+        "rate": 0.040103492884864166
+      },
+      "B_vs_BP": {
+        "n_differ": 26,
+        "rate": 0.008408796895213453
+      },
+      "B_vs_SP": {
+        "n_differ": 148,
+        "rate": 0.047865459249676584
+      }
+    },
+    "三路": {
+      "BP_vs_SP": {
+        "n_differ": 127,
+        "rate": 0.04124715816823644
+      },
+      "B_vs_BP": {
+        "n_differ": 24,
+        "rate": 0.007794738551477752
+      },
+      "B_vs_SP": {
+        "n_differ": 147,
+        "rate": 0.04774277362780124
+      }
+    },
+    "三路加FLEX拆分": {
+      "BP_vs_SP": {
+        "n_differ": 123,
+        "rate": 0.03918445364765849
+      },
+      "B_vs_BP": {
+        "n_differ": 22,
+        "rate": 0.007008601465434852
+      },
+      "B_vs_SP": {
+        "n_differ": 141,
+        "rate": 0.04491876393755973
+      }
+    }
+  },
+  "per_detector": {
+    "FLEX": {
+      "B": {
+        "boundary_correct": 3015,
+        "boundary_correct_label_wrong": 65,
+        "joint_correct": 2950,
+        "joint_f1": 0.9417398244213887,
+        "joint_f1_denominator": 6265,
+        "joint_f1_numerator": 5900,
+        "label_accuracy_all_pred": 0.9770375161707633,
+        "label_accuracy_among_boundary_correct": 0.978441127694859,
+        "label_correct_irrespective_of_boundary": 3021,
+        "n_pred": 3092
+      },
+      "BP": {
+        "boundary_correct": 3015,
+        "boundary_correct_label_wrong": 52,
+        "joint_correct": 2963,
+        "joint_f1": 0.9458898643256185,
+        "joint_f1_denominator": 6265,
+        "joint_f1_numerator": 5926,
+        "label_accuracy_all_pred": 0.9828589909443726,
+        "label_accuracy_among_boundary_correct": 0.9827529021558872,
+        "label_correct_irrespective_of_boundary": 3039,
+        "n_pred": 3092
+      },
+      "SP": {
+        "boundary_correct": 3015,
+        "boundary_correct_label_wrong": 70,
+        "joint_correct": 2945,
+        "joint_f1": 0.9401436552274541,
+        "joint_f1_denominator": 6265,
+        "joint_f1_numerator": 5890,
+        "label_accuracy_all_pred": 0.973156532988357,
+        "label_accuracy_among_boundary_correct": 0.9767827529021559,
+        "label_correct_irrespective_of_boundary": 3009,
+        "n_pred": 3092
+      },
+      "boundary_correct": 3015,
+      "n_pred": 3092,
+      "pairwise_disagreement": {
+        "BP_vs_SP": {
+          "n_differ": 124,
+          "rate": 0.040103492884864166
+        },
+        "B_vs_BP": {
+          "n_differ": 26,
+          "rate": 0.008408796895213453
+        },
+        "B_vs_SP": {
+          "n_differ": 148,
+          "rate": 0.047865459249676584
+        }
+      }
+    },
+    "三路": {
+      "B": {
+        "boundary_correct": 2995,
+        "boundary_correct_label_wrong": 62,
+        "joint_correct": 2933,
+        "joint_f1": 0.9382597568777991,
+        "joint_f1_denominator": 6252,
+        "joint_f1_numerator": 5866,
+        "label_accuracy_all_pred": 0.9785644689834362,
+        "label_accuracy_among_boundary_correct": 0.9792988313856428,
+        "label_correct_irrespective_of_boundary": 3013,
+        "n_pred": 3079
+      },
+      "BP": {
+        "boundary_correct": 2995,
+        "boundary_correct_label_wrong": 52,
+        "joint_correct": 2943,
+        "joint_f1": 0.9414587332053743,
+        "joint_f1_denominator": 6252,
+        "joint_f1_numerator": 5886,
+        "label_accuracy_all_pred": 0.9818122767132186,
+        "label_accuracy_among_boundary_correct": 0.9826377295492488,
+        "label_correct_irrespective_of_boundary": 3023,
+        "n_pred": 3079
+      },
+      "SP": {
+        "boundary_correct": 2995,
+        "boundary_correct_label_wrong": 68,
+        "joint_correct": 2927,
+        "joint_f1": 0.936340371081254,
+        "joint_f1_denominator": 6252,
+        "joint_f1_numerator": 5854,
+        "label_accuracy_all_pred": 0.9723936342968497,
+        "label_accuracy_among_boundary_correct": 0.9772954924874792,
+        "label_correct_irrespective_of_boundary": 2994,
+        "n_pred": 3079
+      },
+      "boundary_correct": 2995,
+      "n_pred": 3079,
+      "pairwise_disagreement": {
+        "BP_vs_SP": {
+          "n_differ": 127,
+          "rate": 0.04124715816823644
+        },
+        "B_vs_BP": {
+          "n_differ": 24,
+          "rate": 0.007794738551477752
+        },
+        "B_vs_SP": {
+          "n_differ": 147,
+          "rate": 0.04774277362780124
+        }
+      }
+    },
+    "三路加FLEX拆分": {
+      "B": {
+        "boundary_correct": 3106,
+        "boundary_correct_label_wrong": 65,
+        "joint_correct": 3041,
+        "joint_f1": 0.9635614702154626,
+        "joint_f1_denominator": 6312,
+        "joint_f1_numerator": 6082,
+        "label_accuracy_all_pred": 0.978655622809812,
+        "label_accuracy_among_boundary_correct": 0.9790727623953638,
+        "label_correct_irrespective_of_boundary": 3072,
+        "n_pred": 3139
+      },
+      "BP": {
+        "boundary_correct": 3106,
+        "boundary_correct_label_wrong": 54,
+        "joint_correct": 3052,
+        "joint_f1": 0.9670468948035488,
+        "joint_f1_denominator": 6312,
+        "joint_f1_numerator": 6104,
+        "label_accuracy_all_pred": 0.9824784963364128,
+        "label_accuracy_among_boundary_correct": 0.9826142949130715,
+        "label_correct_irrespective_of_boundary": 3084,
+        "n_pred": 3139
+      },
+      "SP": {
+        "boundary_correct": 3106,
+        "boundary_correct_label_wrong": 70,
+        "joint_correct": 3036,
+        "joint_f1": 0.9619771863117871,
+        "joint_f1_denominator": 6312,
+        "joint_f1_numerator": 6072,
+        "label_accuracy_all_pred": 0.9751513220770947,
+        "label_accuracy_among_boundary_correct": 0.9774629748873149,
+        "label_correct_irrespective_of_boundary": 3061,
+        "n_pred": 3139
+      },
+      "boundary_correct": 3106,
+      "n_pred": 3139,
+      "pairwise_disagreement": {
+        "BP_vs_SP": {
+          "n_differ": 123,
+          "rate": 0.03918445364765849
+        },
+        "B_vs_BP": {
+          "n_differ": 22,
+          "rate": 0.007008601465434852
+        },
+        "B_vs_SP": {
+          "n_differ": 141,
+          "rate": 0.04491876393755973
+        }
+      }
+    }
+  },
+  "probability_columns": [
+    "mode_prob_<class>",
+    "mode_prob_<class>",
+    "mode_prob_<class>"
+  ],
+  "probability_row_sums_max_abs_error": 4.440892098500626e-16,
+  "rejection": {
+    "n_predictions": 9310,
+    "n_rejected": 0,
+    "reason": "all 9,310 feature vectors were complete on native grids; historical script has no abstention threshold",
+    "rejection_rate": 0.0
+  },
+  "runtime_seconds": 417.182,
+  "schema_version": "a10.historical_auto_metrics.v1",
+  "source_sha256": {
+    "a09_segments_json": "a09d8df3117db859f8fad9702be5f962a8afd4a1328c6032a94b3c68d828bcc0",
+    "events_csv": "a5b1fd87a2d0bf4621f7fc26d2c2fc2ce4176a709550016859ec7d1a3e534b75",
+    "original_predictions_csv": "484ed7ed344183de08b62cbf1b128fdb18c021ada08ebc9231990550c74f9e01",
+    "round_comparison_csv": "2d8eff9c84f12cdbcfeba19dc979942fa9199cfd60e77b0872b1b402b96b8796",
+    "sessions_csv": "1e44a136e3b7df314f52f35ae6c00ae90edc5de83b5d1d76d76a7e8e1515c4c4"
+  },
+  "target_checks": {
+    "bp_split_category_accuracy_among_double_boundary": 0.9826142949130715,
+    "bp_split_double_boundary_correct": 3106,
+    "bp_split_joint_correct": 3052,
+    "bp_split_joint_f1_denominator": 6312,
+    "denominator_matches_reference": true,
+    "double_boundary_matches_reference": true,
+    "joint_correct_matches_reference": true,
+    "reference_expected_denominator": 6312,
+    "reference_expected_double_boundary_correct": 3106,
+    "reference_expected_joint_correct": 3052
+  }
+}

@@ -1,0 +1,172 @@
+............F........................................................... [  5%]
+........................................................................ [ 10%]
+........................................................................ [ 15%]
+........................................................................ [ 20%]
+........................................................................ [ 25%]
+........................................................................ [ 31%]
+........................................................................ [ 36%]
+........................................................................ [ 41%]
+........................................................................ [ 46%]
+........................................................................ [ 51%]
+........................................................................ [ 56%]
+........................................................................ [ 62%]
+........................................................................ [ 67%]
+........................................................................ [ 72%]
+........................................................................ [ 77%]
+........................................................................ [ 82%]
+........................................................................ [ 87%]
+......................F..................................F......F....... [ 93%]
+...................FF.......F..F......F................................. [ 98%]
+........................                                                 [100%]
+=================================== FAILURES ===================================
+_____________ test_python_expected_nodes_reproduce_on_this_machine _____________
+
+    def test_python_expected_nodes_reproduce_on_this_machine():
+        import verify_batch7_prepare
+    
+        result = verify_batch7_prepare.verify_all()
+>       assert result["all_checks_ok"] is True, result
+E       AssertionError: {'a08_modes': 7, 'all_checks_ok': False, 'checks': {'a07_filter_matches_current_python': True, 'a08_7_modes_match_curr...sification_match': True, ...}, 'input_sha256': '2de1a327644a59836459bd6934f0e543a1f1c4e23e4a3f040cfa6370842589d1', ...}
+E       assert False is True
+
+tests/pipeline/test_batch7_prepare.py:91: AssertionError
+______________ test_after_edge_output_closes_S3a_S3b_S4a_S4b_S4c _______________
+
+    def test_after_edge_output_closes_S3a_S3b_S4a_S4b_S4c():
+        after = j(D / "after/edge_node_after.json")
+        # S3a
+        assert after["switchNegative"]["stats"]["boxes"] == 75
+        assert after["switchNegative"]["detector_ms"] == 7500
+>       assert after["switchNegative"].get("first_diag") is None
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'first_diag'
+
+tests/unit/A17/test_a17_batch7_02.py:36: KeyError
+________________ test_batch6_summary_10_pass_no_checklist_fail _________________
+
+result = {'acceptance_version': 'A18-B6-R1', 'algorithm_inventory': {'algorithm_count': 18, 'algorithm_ids': ['01', '02', '03',...ity': 'medium', ...}, {'id': 'SCENARIO-B', 'owner': 'A18', 'ref': 'scenario_audit.B', 'severity': 'medium', ...}], ...}
+
+    def test_batch6_summary_10_pass_no_checklist_fail(result):
+        assert result["summary"] == {
+            "total": 10, "pass": 10, "fail": 0, "blocked": 0, "not_run": 0, "not_applicable": 0
+        }
+        assert list(result["by_id"]) == list(PRIMARY_ORDER)
+        assert all(result["by_id"][i]["status"] == "pass" for i in PRIMARY_ORDER)
+        assert result["previous_batch5_supersession"]["A09-04"]["current_status"] == "pass"
+        assert result["previous_batch5_supersession"]["A09-04"]["previous_status"] == "blocked"
+        assert len(result["defects"]) == 3
+>       assert [d["status"] for d in result["defects"]] == ["open", "open", "open"]
+E       AssertionError: assert ['open', 'not...uced', 'open'] == ['open', 'open', 'open']
+E         
+E         At index 1 diff: 'not_reproduced' != 'open'
+E         Use -v to get more diff
+
+tests/unit/A18/test_batch6_acceptance.py:31: AssertionError
+________________ test_batch6_known_defects_and_minimal_examples ________________
+
+result = {'acceptance_version': 'A18-B6-R1', 'algorithm_inventory': {'algorithm_count': 18, 'algorithm_ids': ['01', '02', '03',...ity': 'medium', ...}, {'id': 'SCENARIO-B', 'owner': 'A18', 'ref': 'scenario_audit.B', 'severity': 'medium', ...}], ...}
+
+    def test_batch6_known_defects_and_minimal_examples(result):
+        d = result["defects"]
+        assert d[0]["defect_id"] == "A18-B6-D01" and d[0]["owner"] == "A11"
+>       assert d[0]["expected_by_test"] == "A09-B5-R1" and d[0]["actual"] == "A09-B6-R1"
+E       AssertionError: assert ('A09-B5-R1' == 'A09-B5-R1'
+E         
+E           A09-B5-R1 and 'A09-B7-R2' == 'A09-B6-R1'
+E         
+E         - A09-B6-R1
+E         ?      ^  ^
+E         + A09-B7-R2
+E         ?      ^  ^)
+
+tests/unit/A18/test_batch6_acceptance.py:172: AssertionError
+______________ test_batch7c_summary_scope_and_no_false_end_to_end ______________
+
+result = {'7c_prompt_and_rollback_layer_verified': True, 'a17_checklist_note': 'A17-01/02/03 still not fully close (see overall...owner': 'A11', 'severity': 'high', 'text': 'stale A09-B5-R1 pin remains in prior full-suite; not a 7C failure.'}], ...}
+
+    def test_batch7c_summary_scope_and_no_false_end_to_end(result):
+>       assert result["summary"] == {"total": 11, "pass": 8, "fail": 0, "blocked": 1, "not_run": 2, "not_applicable": 0}
+E       AssertionError: assert {'blocked': 1..._run': 2, ...} == {'blocked': 1..._run': 2, ...}
+E         
+E         Omitting 4 identical items, use -vv to show
+E         Differing items:
+E         {'fail': 1} != {'fail': 0}
+E         {'pass': 7} != {'pass': 8}
+E         Use -v to get more diff
+
+tests/unit/A18/test_batch7_7c_acceptance.py:22: AssertionError
+_________________ test_batch7c_versions_thresholds_and_config __________________
+
+result = {'7c_prompt_and_rollback_layer_verified': True, 'a17_checklist_note': 'A17-01/02/03 still not fully close (see overall...owner': 'A11', 'severity': 'high', 'text': 'stale A09-B5-R1 pin remains in prior full-suite; not a 7C failure.'}], ...}
+
+    def test_batch7c_versions_thresholds_and_config(result):
+        a = result["by_id"]["7C-01"]["subchecks"][0]["actual"]
+        assert a["delivery_version"] == "A17-B7C-R1" and a["contract_version"] == "1.0.0"
+>       assert a["a16_config_version"] == "A16-CFG-B6-R2" and a["a16_algorithm_version"] == "A16-B6-R2"
+E       AssertionError: assert ('A16-CFG-B7FIX-R2' == 'A16-CFG-B6-R2'
+E         
+E         - A16-CFG-B6-R2
+E         ?          ^
+E         + A16-CFG-B7FIX-R2
+E         ?          ^^^^)
+
+tests/unit/A18/test_batch7_7c_acceptance.py:38: AssertionError
+___________________ test_batch7c_tampered_expected_detected ____________________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1020b0670>
+
+    def test_batch7c_tampered_expected_detected(monkeypatch):
+        real_load = batch7_7c.load_json
+    
+        def tampered(path):
+            data = real_load(path)
+            if str(path).endswith("batch7_7c/expected.v1.json"):
+                data = copy.deepcopy(data)
+                data["7C-02"]["decision_deep_equal_count"] = 0
+            return data
+    
+        monkeypatch.setattr(batch7_7c, "load_json", tampered)
+        r = run_batch7_7c_acceptance(ROOT)
+        assert r["by_id"]["7C-02"]["status"] == "fail"
+>       assert r["summary"]["fail"] == 1
+E       assert 2 == 1
+
+tests/unit/A18/test_batch7_7c_acceptance.py:168: AssertionError
+_____________________ test_batch7_overall_round_summaries ______________________
+
+result = {'acceptance_version': 'A18-B7-ALL-R1', 'algorithm_inventory': {'algorithm_count': 18, 'algorithm_ids': ['01', '02', '...7-I1', ...}, ...}, 'batch8_digest_digest_sha': '1f96240e93dfbfd3643e86613a13ad9b8c0ea198a5036b4f23c59f7dff76168e', ...}
+
+    def test_batch7_overall_round_summaries(result):
+        assert result["round_summaries"]["7A"]["summary"] == {"total": 10, "pass": 10, "fail": 0, "blocked": 0, "not_run": 0, "not_applicable": 0}
+        assert result["round_summaries"]["7B"]["summary"] == {"total": 11, "pass": 10, "fail": 0, "blocked": 0, "not_run": 1, "not_applicable": 0}
+>       assert result["round_summaries"]["7C"]["summary"] == {"total": 11, "pass": 8, "fail": 0, "blocked": 1, "not_run": 2, "not_applicable": 0}
+E       AssertionError: assert {'blocked': 1..._run': 2, ...} == {'blocked': 1..._run': 2, ...}
+E         
+E         Omitting 4 identical items, use -vv to show
+E         Differing items:
+E         {'fail': 1} != {'fail': 0}
+E         {'pass': 7} != {'pass': 8}
+E         Use -v to get more diff
+
+tests/unit/A18/test_batch7_overall_acceptance.py:33: AssertionError
+_________________ test_batch7_overall_baseline_digest_verified _________________
+
+result = {'acceptance_version': 'A18-B7-ALL-R1', 'algorithm_inventory': {'algorithm_count': 18, 'algorithm_ids': ['01', '02', '...7-I1', ...}, ...}, 'batch8_digest_digest_sha': '1f96240e93dfbfd3643e86613a13ad9b8c0ea198a5036b4f23c59f7dff76168e', ...}
+
+    def test_batch7_overall_baseline_digest_verified(result):
+        b = result["batch8_baseline"]
+>       assert b["validated_path_refs"] == 21 and b["all_refs_ok"] is True
+E       assert (21 == 21 and False is True)
+
+tests/unit/A18/test_batch7_overall_acceptance.py:106: AssertionError
+=========================== short test summary info ============================
+FAILED tests/pipeline/test_batch7_prepare.py::test_python_expected_nodes_reproduce_on_this_machine
+FAILED tests/unit/A17/test_a17_batch7_02.py::test_after_edge_output_closes_S3a_S3b_S4a_S4b_S4c
+FAILED tests/unit/A18/test_batch6_acceptance.py::test_batch6_summary_10_pass_no_checklist_fail
+FAILED tests/unit/A18/test_batch6_acceptance.py::test_batch6_known_defects_and_minimal_examples
+FAILED tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_summary_scope_and_no_false_end_to_end
+FAILED tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_versions_thresholds_and_config
+FAILED tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_tampered_expected_detected
+FAILED tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_round_summaries
+FAILED tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_baseline_digest_verified
+9 failed, 1383 passed in 40.73s

@@ -1,0 +1,545 @@
+{
+  "role": "A15",
+  "batch": "batch7_14",
+  "status": "passed_with_scoped_limits",
+  "delivery_version": "A15-B6-R1 (repair14 patch)",
+  "config_version": "A15-CFG-B6-R1",
+  "task": "Fix A15-B7-13-F01: no repeated requires_replay on no-op updates after real settled-membership change.",
+  "started_at": "2026-12-23T11:11:25+08:00",
+  "generated_at": "2026-12-23T11:16:23+08:00",
+  "evidence_grade": "synthetic in-memory inputs + real A15/A09 code offline calls; not real device or independent measurement",
+  "passed": 15,
+  "failed": 0,
+  "blocked": 2,
+  "uncovered": 4,
+  "counts_definition": "passed/failed are the 15 R/verify.py checks after repair (all 15 true; 0 failed). blocked/uncovered count the residual items listed below, not assertions. Extra test results are under test_results.",
+  "checks": {
+    "before": {
+      "exit_code": 1,
+      "checks": {
+        "legacy.rejected": true,
+        "A09.normal": true,
+        "A15.revision_alert": true,
+        "A15.unchanged.duplicate_message": true,
+        "A15.no_repeat_alert.duplicate_message": false,
+        "A15.unchanged.duplicate_event": true,
+        "A15.no_repeat_alert.duplicate_event": false,
+        "A15.unchanged.same_watermark": true,
+        "A15.no_repeat_alert.same_watermark": false,
+        "A15.unchanged.stale_revision": true,
+        "A15.no_repeat_alert.stale_revision": false,
+        "A09.replace.known_unpaired": true,
+        "A09.replan.known_unpaired": true,
+        "A09.replace.unseen_unpaired": true,
+        "A09.replan.unseen_unpaired": true
+      },
+      "failed": [
+        "A15.no_repeat_alert.duplicate_message",
+        "A15.no_repeat_alert.duplicate_event",
+        "A15.no_repeat_alert.same_watermark",
+        "A15.no_repeat_alert.stale_revision"
+      ],
+      "passed_count": 11,
+      "total": 15
+    },
+    "after": {
+      "exit_code": 0,
+      "checks": {
+        "legacy.rejected": true,
+        "A09.normal": true,
+        "A15.revision_alert": true,
+        "A15.unchanged.duplicate_message": true,
+        "A15.no_repeat_alert.duplicate_message": true,
+        "A15.unchanged.duplicate_event": true,
+        "A15.no_repeat_alert.duplicate_event": true,
+        "A15.unchanged.same_watermark": true,
+        "A15.no_repeat_alert.same_watermark": true,
+        "A15.unchanged.stale_revision": true,
+        "A15.no_repeat_alert.stale_revision": true,
+        "A09.replace.known_unpaired": true,
+        "A09.replan.known_unpaired": true,
+        "A09.replace.unseen_unpaired": true,
+        "A09.replan.unseen_unpaired": true
+      },
+      "failed": [],
+      "passed_count": 15,
+      "total": 15
+    },
+    "required_after": {
+      "A15.revision_alert": true,
+      "A15.unchanged.duplicate_message": true,
+      "A15.unchanged.duplicate_event": true,
+      "A15.unchanged.same_watermark": true,
+      "A15.unchanged.stale_revision": true,
+      "A15.no_repeat_alert.duplicate_message": true,
+      "A15.no_repeat_alert.duplicate_event": true,
+      "A15.no_repeat_alert.same_watermark": true,
+      "A15.no_repeat_alert.stale_revision": true
+    },
+    "all_required_true_after": true,
+    "other_role_failures_before": [],
+    "other_role_failures_after": []
+  },
+  "test_results": {
+    "role": "A15",
+    "batch": "batch7_14",
+    "generated_at": "2026-12-23T11:15:15+08:00",
+    "new_regression": {
+      "file": "tests/unit/A15/test_stateful_replay_alert.py",
+      "before": {
+        "exit_code": 1,
+        "summary": "10 failed, 5 passed in 0.16s",
+        "failed": [
+          "FAILED tests/unit/A15/test_stateful_replay_alert.py::test_each_noop_after_real_reassignment_does_not_repeat_replay[duplicate_message]",
+          "FAILED tests/unit/A15/test_stateful_replay_alert.py::test_each_noop_after_real_reassignment_does_not_repeat_replay[duplicate_event]",
+          "FAILED tests/unit/A15/test_stateful_replay_alert.py::test_each_noop_after_real_reassignment_does_not_repeat_replay[same_watermark]",
+          "FAILED tests/unit/A15/test_stateful_replay_alert.py::test_each_noop_after_real_reassignment_does_not_repeat_replay[stale_revision]",
+          "FAILED tests/unit/A15/test_stateful_replay_alert.py::test_consecutive_noops_after_real_reassignment_stay_silent",
+          "FAILED tests/unit/A15/test_stateful_replay_alert.py::test_watermark_advance_without_new_maturity_does_not_replay",
+          "FAILED tests/unit/A15/test_stateful_replay_alert.py::test_first_finalize_set_after_revision_is_silent_and_repeat_is_noop",
+          "FAILED tests/unit/A15/test_stateful_replay_alert.py::test_reassignment_chain_alert_follows_current_settled_members_and_withdrawal",
+          "FAILED tests/unit/A15/test_stateful_replay_alert.py::test_version_only_change_keeps_settled_members_and_does_not_replay",
+          "FAILED tests/unit/A15/test_stateful_replay_alert.py::test_reset_stream_same_membership_replans_silently_without_duplicate_receipts"
+        ],
+        "failed_count": 10,
+        "passed_count": 5
+      },
+      "after": {
+        "exit_code": 0,
+        "summary": "15 passed in 0.15s",
+        "failed": []
+      }
+    },
+    "after_full_a15": {
+      "exit_code": 0,
+      "summary": "65 passed in 0.30s"
+    },
+    "after_a09_pairing_revision": {
+      "exit_code": 0,
+      "summary": "66 passed in 0.31s"
+    },
+    "ruff": {
+      "exit_code": 0,
+      "output": "All checks passed!"
+    }
+  },
+  "root_cause": "_emitted_matches was accumulated by union of all prior vs new matches. After first real reassignment (L1@1+R1@1 -> L1@2+R2@1), old members stayed in the set; later no-op updates therefore failed the subset test and appended requires_replay again.",
+  "fix": {
+    "file": "smartmuscle/coordination/state.py",
+    "summary": "Treat _emitted_matches as the last settled (finalized) match set, not cumulative history. Compare previous settled set with new settled matches; alert only when a non-empty previous set is not a subset of the new set; assign (not union) new_matches as next baseline. Keep baseline across reset_stream; clear on session/set/reset. No interface/count/receipt-id/DP change.",
+    "new_regression_test": "tests/unit/A15/test_stateful_replay_alert.py",
+    "new_test_count": 15,
+    "docs_updated": "docs/modules/A15.md"
+  },
+  "blocked_items": [
+    {
+      "id": "A15-B6-GAP-02",
+      "status": "blocked",
+      "owner": "A00/A04/A09/A15",
+      "reason": "No production A04/A02/binding read-only enrichment adapter for body_site/calibration/reference/clock context; this round still uses synthetic wrappers; missing context must stay blocked, not default-filled."
+    },
+    {
+      "id": "A00-runtime-online-integration",
+      "status": "blocked",
+      "owner": "A00/A15",
+      "reason": "A00 runtime ModuleBinding, T1-T4 scheduling and live arrival/hydration are not wired; this repair is offline unit and real-module in-memory validation only."
+    }
+  ],
+  "uncovered_items": [
+    "real devices/cameras/video/trajectory, measured clocks/calibration, independent clinical or performance measurement",
+    "production durable storage/transactions/crash-retry and online causal replay",
+    "formal A18 acceptance re-run, D2, freeze, production takeover, A19 (not run by task design)",
+    "full-repository suite (not run in this repair); 8 existing historical failures are separate and not claimed fixed"
+  ],
+  "watermark_observation_only": {
+    "role": "A15",
+    "batch": "batch7_14",
+    "generated_at": "2026-12-23T11:15:15+08:00",
+    "source": "after_R_verify.stdout.txt key watermark_observation_only; identical before/after: True",
+    "verify_failed_does_not_include_it": true,
+    "data": [
+      {
+        "api": "replan",
+        "seen": false,
+        "units": [
+          2,
+          3
+        ]
+      },
+      {
+        "api": "replan",
+        "seen": true,
+        "units": [
+          2,
+          2
+        ]
+      },
+      {
+        "api": "replace",
+        "seen": false,
+        "units": [
+          2,
+          3
+        ]
+      },
+      {
+        "api": "replace",
+        "seen": true,
+        "units": [
+          2,
+          2
+        ]
+      }
+    ],
+    "meaning": {
+      "vector": "non-single delayed watermark scenario",
+      "seen_false": "old 2700ms mature subset never delivered before arrives after current 5000ms snapshot; member revisions still match",
+      "seen_true": "old snapshot had already been delivered once, so version/member guards reject",
+      "observed": "seen=False: A09 unit counts 2 -> 3; seen=True: 2 -> 2; both replan and replace_existing, both orders same"
+    },
+    "handling": "watermark_observation_only. NOT changed in this repair, not a failed verify item. Do not order snapshots by lexical digest; do not change public API; do not extend into A00 wiring in this task. Caller owns per-session/set/continuity finalized watermark ordering; late older subsets must not blindly replace a newer full snapshot. Record for A00/A09 caller follow-up."
+  },
+  "historical_failures": {
+    "count": 8,
+    "ids": [
+      "H-1",
+      "H-2",
+      "H-3",
+      "H-4",
+      "H-5",
+      "H-6",
+      "H-7",
+      "H-8"
+    ],
+    "source": "experiments/A00/batch7_12/historical_failures.json",
+    "relation": "historical/pre-existing; not caused or fixed by this A15 repair; not mixed into passed/failed above"
+  },
+  "actual_changes": {
+    "role": "A15",
+    "batch": "batch7_14",
+    "generated_at": "2026-12-23T11:16:06+08:00",
+    "before_snapshot": "input_sha256_before.json",
+    "after_snapshot": "input_sha256_after.json",
+    "snapshot_before_count": 35,
+    "snapshot_after_count": 36,
+    "unchanged_count": 31,
+    "changed_files": [
+      {
+        "path": "docs/modules/A15.md",
+        "before_sha256": "a9c8bcaeaf8316c3275da6dbe16c5321ecf42f12ac422ef82f18b4fe0d1f7500",
+        "after_sha256": "50076f7aa76ad8c412c3d2ea69eb2954a89f9210f6ddfeecbca1546cf21e454a",
+        "change": "modified",
+        "category": "A15_authorized_fix"
+      },
+      {
+        "path": "reports/handoff/A15_交接报告.md",
+        "before_sha256": "fc62d91ea290319814542f766abab3de798b4a845c89d0ef51b50f64381fa247",
+        "after_sha256": "fe71dd6bca3dd0525550ca8c06a22cb783b90e3ae7f49306432932d4685711c9",
+        "change": "modified",
+        "category": "A15_authorized_fix"
+      },
+      {
+        "path": "smartmuscle/coordination/state.py",
+        "before_sha256": "884b22722616f5be2fcb3c08386c8fd1e763e4ae1c4b20492dc9ff065c7ba2df",
+        "after_sha256": "9e88a93136fe2be71426132852955deb1c266cdda163e0def36ff31eadb5bd35",
+        "change": "modified",
+        "category": "A15_authorized_fix"
+      },
+      {
+        "path": "smartmuscle/repetitions/ledger.py",
+        "before_sha256": "ea6acccf19a16fd620675aeffc5ebce53c05ac7227947cf7e0b2311a70130d0e",
+        "after_sha256": "1ba1593289faa02775118121c7cbffb6b887d19626048d95cbfe320b2b825325",
+        "change": "modified",
+        "category": "parallel_A09_dependency_not_changed_by_A15"
+      },
+      {
+        "path": "tests/unit/A15/test_stateful_replay_alert.py",
+        "before_sha256": null,
+        "after_sha256": "fa421c824a0e92a26906d92de0ae11c3bbd32360d3e84e1bb839c1ee43d26bf6",
+        "change": "added",
+        "category": "A15_new_regression_test"
+      }
+    ],
+    "A15_authorized_writes": [
+      "smartmuscle/coordination/state.py",
+      "tests/unit/A15/test_stateful_replay_alert.py",
+      "docs/modules/A15.md",
+      "reports/handoff/A15_交接报告.md",
+      "experiments/A15/batch7_14/**"
+    ],
+    "parallel_dependency_changes": {
+      "a15_version": "A15-B6-R1 (unchanged)",
+      "a09_version": "A09-B7-R5 (unchanged label)",
+      "a09_ledger_sha256_before": "ea6acccf19a16fd620675aeffc5ebce53c05ac7227947cf7e0b2311a70130d0e",
+      "a09_ledger_sha256_after": "1ba1593289faa02775118121c7cbffb6b887d19626048d95cbfe320b2b825325",
+      "a09_test_file_mtime_note": "tests/unit/A09/test_pairing_revision.py mtime 2026-12-23 11:11:59 +08 is after this A15 work started; it was not in before hash snapshot; after sha256 0f25abbaac63cfac8ceb8e12dd903f3f6f3ec35387f7b2047bb116f68b32d0c8",
+      "changed_by_A15": false
+    },
+    "note": "Only A15-owned implementation/test/docs/report plus D outputs were changed by A15. A09 ledger parallel change is recorded, not touched or interpreted."
+  },
+  "evidence": [
+    "experiments/A15/batch7_14/README.md",
+    "experiments/A15/batch7_14/result_for_codex.json",
+    "experiments/A15/batch7_14/verification_comparison.json",
+    "experiments/A15/batch7_14/test_comparison.json",
+    "experiments/A15/batch7_14/watermark_observation_only.json",
+    "experiments/A15/batch7_14/commands.json",
+    "experiments/A15/batch7_14/actual_changes.json",
+    "experiments/A15/batch7_14/input_sha256_before.json",
+    "experiments/A15/batch7_14/input_sha256_after.json",
+    "experiments/A15/batch7_14/versions_before.json",
+    "experiments/A15/batch7_14/versions_after.json",
+    "experiments/A15/batch7_14/before_R_pair.stdout.txt",
+    "experiments/A15/batch7_14/before_R_pair.stderr.txt",
+    "experiments/A15/batch7_14/before_R_pair.exit.txt",
+    "experiments/A15/batch7_14/before_R_verify.stdout.txt",
+    "experiments/A15/batch7_14/before_R_verify.stderr.txt",
+    "experiments/A15/batch7_14/before_R_verify.exit.txt",
+    "experiments/A15/batch7_14/before_new_regression.stdout.txt",
+    "experiments/A15/batch7_14/before_new_regression.stderr.txt",
+    "experiments/A15/batch7_14/before_new_regression.exit.txt",
+    "experiments/A15/batch7_14/after_new_regression.stdout.txt",
+    "experiments/A15/batch7_14/after_new_regression.stderr.txt",
+    "experiments/A15/batch7_14/after_new_regression.exit.txt",
+    "experiments/A15/batch7_14/after_pytest_A15.stdout.txt",
+    "experiments/A15/batch7_14/after_pytest_A15.stderr.txt",
+    "experiments/A15/batch7_14/after_pytest_A15.exit.txt",
+    "experiments/A15/batch7_14/after_pytest_A09_revision.stdout.txt",
+    "experiments/A15/batch7_14/after_pytest_A09_revision.stderr.txt",
+    "experiments/A15/batch7_14/after_pytest_A09_revision.exit.txt",
+    "experiments/A15/batch7_14/after_R_pair.stdout.txt",
+    "experiments/A15/batch7_14/after_R_pair.stderr.txt",
+    "experiments/A15/batch7_14/after_R_pair.exit.txt",
+    "experiments/A15/batch7_14/after_R_verify.stdout.txt",
+    "experiments/A15/batch7_14/after_R_verify.stderr.txt",
+    "experiments/A15/batch7_14/after_R_verify.exit.txt",
+    "experiments/A15/batch7_14/after_ruff.stdout.txt",
+    "experiments/A15/batch7_14/after_ruff.stderr.txt",
+    "experiments/A15/batch7_14/after_ruff.exit.txt",
+    "experiments/A15/batch7_14/file_manifest.sha256",
+    "smartmuscle/coordination/state.py",
+    "tests/unit/A15/test_stateful_replay_alert.py",
+    "docs/modules/A15.md",
+    "reports/handoff/A15_交接报告.md"
+  ],
+  "commands": [
+    {
+      "phase": "before_fix",
+      "id": "before_R_pair",
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "reports/codex_review/batch7_14/pair.py"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "env_overrides": {
+        "TMPDIR": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A15/batch7_14/tmp",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "stdout_path": "experiments/A15/batch7_14/before_R_pair.stdout.txt",
+      "stderr_path": "experiments/A15/batch7_14/before_R_pair.stderr.txt",
+      "exit_code_path": "experiments/A15/batch7_14/before_R_pair.exit.txt",
+      "exit_code": 0,
+      "completed_at_stdout_mtime": "2026-12-23T11:11:36+08:00",
+      "time_note": "completed_at derived from filesystem mtime of raw stdout, not backfilled; start per command was not separately sampled"
+    },
+    {
+      "phase": "before_fix",
+      "id": "before_R_verify",
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "reports/codex_review/batch7_14/verify.py"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "env_overrides": {
+        "TMPDIR": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A15/batch7_14/tmp",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "stdout_path": "experiments/A15/batch7_14/before_R_verify.stdout.txt",
+      "stderr_path": "experiments/A15/batch7_14/before_R_verify.stderr.txt",
+      "exit_code_path": "experiments/A15/batch7_14/before_R_verify.exit.txt",
+      "exit_code": 1,
+      "completed_at_stdout_mtime": "2026-12-23T11:11:36+08:00",
+      "time_note": "completed_at derived from filesystem mtime of raw stdout, not backfilled; start per command was not separately sampled"
+    },
+    {
+      "phase": "before_fix",
+      "id": "before_new_regression",
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests/unit/A15/test_stateful_replay_alert.py"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "env_overrides": {
+        "TMPDIR": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A15/batch7_14/tmp",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "stdout_path": "experiments/A15/batch7_14/before_new_regression.stdout.txt",
+      "stderr_path": "experiments/A15/batch7_14/before_new_regression.stderr.txt",
+      "exit_code_path": "experiments/A15/batch7_14/before_new_regression.exit.txt",
+      "exit_code": 1,
+      "completed_at_stdout_mtime": "2026-12-23T11:12:35+08:00",
+      "time_note": "completed_at derived from filesystem mtime of raw stdout, not backfilled; start per command was not separately sampled"
+    },
+    {
+      "phase": "after_fix",
+      "id": "after_new_regression",
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests/unit/A15/test_stateful_replay_alert.py"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "env_overrides": {
+        "TMPDIR": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A15/batch7_14/tmp",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "stdout_path": "experiments/A15/batch7_14/after_new_regression.stdout.txt",
+      "stderr_path": "experiments/A15/batch7_14/after_new_regression.stderr.txt",
+      "exit_code_path": "experiments/A15/batch7_14/after_new_regression.exit.txt",
+      "exit_code": 0,
+      "completed_at_stdout_mtime": "2026-12-23T11:14:46+08:00",
+      "time_note": "completed_at derived from filesystem mtime of raw stdout, not backfilled; start per command was not separately sampled"
+    },
+    {
+      "phase": "after_fix",
+      "id": "after_pytest_A15",
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests/unit/A15"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "env_overrides": {
+        "TMPDIR": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A15/batch7_14/tmp",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "stdout_path": "experiments/A15/batch7_14/after_pytest_A15.stdout.txt",
+      "stderr_path": "experiments/A15/batch7_14/after_pytest_A15.stderr.txt",
+      "exit_code_path": "experiments/A15/batch7_14/after_pytest_A15.exit.txt",
+      "exit_code": 0,
+      "completed_at_stdout_mtime": "2026-12-23T11:14:46+08:00",
+      "time_note": "completed_at derived from filesystem mtime of raw stdout, not backfilled; start per command was not separately sampled"
+    },
+    {
+      "phase": "after_fix",
+      "id": "after_pytest_A09_revision",
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests/unit/A09/test_pairing_revision.py"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "env_overrides": {
+        "TMPDIR": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A15/batch7_14/tmp",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "stdout_path": "experiments/A15/batch7_14/after_pytest_A09_revision.stdout.txt",
+      "stderr_path": "experiments/A15/batch7_14/after_pytest_A09_revision.stderr.txt",
+      "exit_code_path": "experiments/A15/batch7_14/after_pytest_A09_revision.exit.txt",
+      "exit_code": 0,
+      "completed_at_stdout_mtime": "2026-12-23T11:14:47+08:00",
+      "time_note": "completed_at derived from filesystem mtime of raw stdout, not backfilled; start per command was not separately sampled"
+    },
+    {
+      "phase": "after_fix",
+      "id": "after_R_pair",
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "reports/codex_review/batch7_14/pair.py"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "env_overrides": {
+        "TMPDIR": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A15/batch7_14/tmp",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "stdout_path": "experiments/A15/batch7_14/after_R_pair.stdout.txt",
+      "stderr_path": "experiments/A15/batch7_14/after_R_pair.stderr.txt",
+      "exit_code_path": "experiments/A15/batch7_14/after_R_pair.exit.txt",
+      "exit_code": 0,
+      "completed_at_stdout_mtime": "2026-12-23T11:14:47+08:00",
+      "time_note": "completed_at derived from filesystem mtime of raw stdout, not backfilled; start per command was not separately sampled"
+    },
+    {
+      "phase": "after_fix",
+      "id": "after_R_verify",
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "reports/codex_review/batch7_14/verify.py"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "env_overrides": {
+        "TMPDIR": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A15/batch7_14/tmp",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "stdout_path": "experiments/A15/batch7_14/after_R_verify.stdout.txt",
+      "stderr_path": "experiments/A15/batch7_14/after_R_verify.stderr.txt",
+      "exit_code_path": "experiments/A15/batch7_14/after_R_verify.exit.txt",
+      "exit_code": 0,
+      "completed_at_stdout_mtime": "2026-12-23T11:14:47+08:00",
+      "time_note": "completed_at derived from filesystem mtime of raw stdout, not backfilled; start per command was not separately sampled"
+    },
+    {
+      "phase": "after_fix",
+      "id": "after_ruff",
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "-m",
+        "ruff",
+        "check",
+        "--no-cache",
+        "smartmuscle/coordination/state.py",
+        "tests/unit/A15/test_stateful_replay_alert.py"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "env_overrides": {
+        "TMPDIR": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A15/batch7_14/tmp",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "stdout_path": "experiments/A15/batch7_14/after_ruff.stdout.txt",
+      "stderr_path": "experiments/A15/batch7_14/after_ruff.stderr.txt",
+      "exit_code_path": "experiments/A15/batch7_14/after_ruff.exit.txt",
+      "exit_code": 0,
+      "completed_at_stdout_mtime": "2026-12-23T11:14:56+08:00",
+      "time_note": "completed_at derived from filesystem mtime of raw stdout, not backfilled; start per command was not separately sampled"
+    }
+  ],
+  "next_owner": {
+    "A15-B7-13-F01": "A15 (fixed in this repair; follow-up review by A18/Codex)",
+    "A15-B6-GAP-02": "A00/A04/A09/A15 (enrichment adapter still unwired)",
+    "watermark_observation_only": "A00/A09/A15 (caller ordering policy; not fixed here)",
+    "historical_failures_H1_H8": "A00/A16/A18/A11 per historical_failures.json (outside A15 repair)",
+    "A00-runtime-online-integration": "A00/A15 (runtime wiring not done)"
+  },
+  "next_steps": [
+    "Review/accept A15 repair via rerun reports/codex_review/batch7_14/verify.py; A15 keys must remain true.",
+    "Keep consuming full snapshot only after A09 leaf sync; new_receipts is incremental.",
+    "A00/A04/A09/A15 supply GAP-02 context adapter before production pairing.",
+    "A00/A09/A15 define caller-owned finalized snapshot ordering; do not use content-digest lexical ordering."
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "all_ok": false,
+  "audit": "A00-B5-I1 batch-five integration",
+  "checks": {
+    "all_current_manifests_pass": true,
+    "all_suite_excluding_known_stale_pass": true,
+    "dependencies_declared": true,
+    "model_manifest_b5": true,
+    "new_role_tests_all_pass": true,
+    "prior_H01_H07_still_ok": true,
+    "real_upstream_chain": true,
+    "rom_statistics": true,
+    "targeted_upstream_links_pass": true,
+    "test_partition": true,
+    "three_mdf_profiles": true,
+    "time_axis_isolation": true
+  },
+  "dependencies": {
+    "declared": [
+      "jsonschema>=4.18",
+      "numpy>=2.0,<3",
+      "scikit-learn>=1.7,<1.8",
+      "joblib>=1.5,<1.6"
+    ],
+    "installed": {
+      "joblib": "1.5.2",
+      "jsonschema": "4.25.0",
+      "numpy": "2.3.5",
+      "pandas_reproduction_only": "2.3.3",
+      "pytest": "8.4.2",
+      "scikit-learn": "1.7.2",
+      "vqf": null
+    },
+    "package_include": [
+      "smartmuscle*",
+      "datasets*",
+      "evaluation*"
+    ],
+    "required_declared": {
+      "joblib": true,
+      "jsonschema": true,
+      "numpy": true,
+      "scikit-learn": true
+    },
+    "vqf_availability": {
+      "available": false,
+      "backend": "vqf_python",
+      "detail": "ModuleNotFoundError: No module named 'vqf'",
+      "paper": "Laidig & Seel, Information Fusion 2023, DOI 10.1016/j.inffus.2022.10.014",
+      "reason": "vqf_backend_unavailable",
+      "version": null
+    }
+  },
+  "evidence": {
+    "mdf_time_axis_rom": "three_mdf_timeaxis_range_audit.json",
+    "model_manifest": "model_manifest_audit.json",
+    "real_upstream_chain": "real_upstream_chain_audit.json"
+  },
+  "file_manifests": {
+    "A06": {
+      "files": 43,
+      "log": "experiments/A00/batch5_integration/A06_manifest_check.log",
+      "ok": true
+    },
+    "A07": {
+      "files": 47,
+      "log": "experiments/A00/batch5_integration/A07_manifest_check.log",
+      "ok": true
+    },
+    "A09": {
+      "files": 61,
+      "log": "experiments/A00/batch5_integration/A09_manifest_check.log",
+      "ok": true
+    },
+    "A10_batch5": {
+      "files": 343,
+      "log": "experiments/A00/batch5_integration/A10_batch5_manifest_check.log",
+      "ok": true
+    },
+    "A11_batch5": {
+      "files": 64,
+      "log": "experiments/A00/batch5_integration/A11_batch5_manifest_check.log",
+      "ok": true
+    },
+    "A12": {
+      "files": 41,
+      "log": "experiments/A00/batch5_integration/A12_manifest_check.log",
+      "ok": true
+    },
+    "A13": {
+      "files": 37,
+      "log": "experiments/A00/batch5_integration/A13_manifest_check.log",
+      "ok": true
+    }
+  },
+  "first_divergence": {
+    "actual_now": "A09-B5-R1 fixed it to True; A18-B4 acceptance datum is stale",
+    "classification": "stale_acceptance_test_not_product_regression",
+    "expected_by_old_test": "A09 RecomputeNotice.to_a00_notice_has_affected_ids is False",
+    "next_action": "A18 must refresh batch4 acceptance data/tests; A00 does not edit A18 files.",
+    "nodeid": "tests.unit.A18.test_batch4_acceptance::test_batch4_known_a09_notice_defect_minimal",
+    "owner": "A18"
+  },
+  "full_suite_ok": false,
+  "prior_historical_H01_H07": {
+    "all_ok": true,
+    "rows": {
+      "H01": {
+        "actual": {
+          "blocks": 450000,
+          "emg_samples": 18000000,
+          "flagged_reps": 57,
+          "flex_samples": 1800000,
+          "full_audit_all_ok": true,
+          "imu_samples": 3600000,
+          "planned_reps": 3173,
+          "sessions": 100,
+          "sets": 300,
+          "subjects": 20
+        },
+        "evidence_class": "dataset_protocol_inventory",
+        "expected": {
+          "blocks": 450000,
+          "emg_samples": 18000000,
+          "flagged_reps": 57,
+          "flex_samples": 1800000,
+          "imu_samples": 3600000,
+          "planned_reps": 3173,
+          "sessions": 100,
+          "sets": 300,
+          "subjects": 20
+        },
+        "full_audit": "experiments/A00/batch3/a02_full_audit/full_audit.json",
+        "manifest_digest": "9c440148919b1c6be2828168ab994ecccc079820ea64e13e83017a0e2cf98e61",
+        "ok": true
+      },
+      "H02": {
+        "comparison_csv_sha256_ok": true,
+        "double_boundary_tp": 2995,
+        "evidence_class": "saved_prediction_replay_no_retraining",
+        "n_pred": 3079,
+        "ok": true,
+        "source_sha256_ok": true,
+        "start_tp": 3079
+      },
+      "H03": {
+        "comparison_csv_sha256_ok": true,
+        "double_boundary_f1": 0.9841571609632446,
+        "double_boundary_fn": 67,
+        "double_boundary_fp": 33,
+        "double_boundary_tp": 3106,
+        "evidence_class": "saved_prediction_replay_no_retraining",
+        "n_pred": 3139,
+        "ok": true,
+        "source_sha256_ok": true,
+        "start_f1": 0.9946134347275032,
+        "start_fn": 34,
+        "start_fp": 0,
+        "start_tp": 3139
+      },
+      "H04": {
+        "BP_joint_correct": 3052,
+        "BP_joint_f1": 0.9670468948035488,
+        "BP_joint_f1_denominator": 6312,
+        "B_joint_correct": 3041,
+        "B_joint_f1": 0.9635614702154626,
+        "all_detectors_prediction_rows": 9310,
+        "class_sequence_reproduction": {
+          "B": {
+            "matching_original_predictions": 9310,
+            "mismatches": 0,
+            "rows": 9310
+          },
+          "BP": {
+            "matching_original_predictions": 9310,
+            "mismatches": 0,
+            "rows": 9310
+          },
+          "SP": {
+            "matching_original_predictions": 9310,
+            "mismatches": 0,
+            "rows": 9310
+          }
+        },
+        "detector": "三路加FLEX拆分",
+        "evidence_class": "raw_waveform_retrained_loso_on_saved_prediction_boundaries",
+        "n_pred": 3139,
+        "n_ref": 3173,
+        "ok": true
+      },
+      "H05": {
+        "curl": {
+          "mae_ms": 37.42356687898089,
+          "median_ms": 30.0,
+          "n": 628,
+          "over_100ms": 24,
+          "p95_ms": 90.0
+        },
+        "evidence_class": "saved_prediction_selection_plus_raw_waveform_offline_recomputation",
+        "evidence_level": "saved_prediction_selection_plus_raw_waveform_offline_recomputation",
+        "is_four_stage_validation": false,
+        "is_independent_measurement": false,
+        "is_online_causal": false,
+        "n_double_boundary_matches": 3106,
+        "non_curl": {
+          "mae_ms": 7.3841807909604515,
+          "median_ms": 6.0,
+          "n": 2478,
+          "over_100ms": 0,
+          "p95_ms": 16.0
+        },
+        "ok": true,
+        "overall": {
+          "mae_ms": 13.457823567289118,
+          "median_ms": 8.0,
+          "n": 3106,
+          "over_100ms": 24,
+          "p95_ms": 50.0
+        },
+        "target_checks": {
+          "curl_mae_rounded_2dp": true,
+          "curl_n": true,
+          "non_curl_mae_rounded_2dp": true,
+          "non_curl_n": true,
+          "overall_mae_rounded_2dp": true,
+          "overall_n": true
+        }
+      },
+      "H06": {
+        "6d": {
+          "average_precision": 0.9233640297276309,
+          "coverage": 1.0,
+          "detected": 52,
+          "false_positives": 4,
+          "missed": 5,
+          "n": 3173,
+          "n_positive": 57,
+          "rejection_rate": 0.0
+        },
+        "9d": {
+          "average_precision": 0.9387397842076102,
+          "coverage": 1.0,
+          "detected": 52,
+          "false_positives": 3,
+          "missed": 5,
+          "n": 3173,
+          "n_positive": 57,
+          "rejection_rate": 0.0
+        },
+        "evidence_class": "raw_waveform_retrained_loso_on_given_reference_boundaries",
+        "evidence_level": "raw_waveform_retraining_from_saved_reference_boundaries",
+        "ok": true
+      },
+      "H07": {
+        "14d": {
+          "accuracy": 0.7333753545540498,
+          "accuracy_percent": 73.33753545540497,
+          "errors": 846,
+          "n": 3173
+        },
+        "6d": {
+          "accuracy": 0.6671919319256224,
+          "accuracy_percent": 66.71919319256224,
+          "errors": 1056,
+          "n": 3173
+        },
+        "deployable": false,
+        "evidence_class": "historical_given_segment_ablative_retrain_history_bin256",
+        "ok": true
+      }
+    },
+    "source": "experiments/A00/batch4_integration/historical_h01_h07_audit.json"
+  },
+  "scope_checks_ok": true,
+  "status": "BLOCKED_BY_STALE_A18_ACCEPTANCE_TEST",
+  "tests": {
+    "all": {
+      "errors": 0,
+      "failure_details": [
+        {
+          "message": "assert True is False",
+          "nodeid": "tests.unit.A18.test_batch4_acceptance::test_batch4_known_a09_notice_defect_minimal"
+        }
+      ],
+      "failures": 1,
+      "file": "experiments/A00/batch5_integration/test_results_all.xml",
+      "skipped": 0,
+      "tests": 960,
+      "time_s": 30.749,
+      "timestamp": "2026-12-21T07:17:00.473759+08:00"
+    },
+    "all_excluding_a18_stale": {
+      "errors": 0,
+      "failure_details": [],
+      "failures": 0,
+      "file": "experiments/A00/batch5_integration/test_results_all_excluding_a18_stale.xml",
+      "skipped": 0,
+      "tests": 959,
+      "time_s": 29.773,
+      "timestamp": "2026-12-21T07:21:51.659145+08:00"
+    },
+    "prior_excluding_a18_stale": {
+      "errors": 0,
+      "failure_details": [],
+      "failures": 0,
+      "file": "experiments/A00/batch5_integration/test_results_prior_excluding_a18_stale.xml",
+      "skipped": 0,
+      "tests": 435,
+      "time_s": 27.92,
+      "timestamp": "2026-12-21T07:18:56.915745+08:00"
+    },
+    "role_plus_prior": 959,
+    "role_sum": 524,
+    "roles": {
+      "a06": {
+        "errors": 0,
+        "failure_details": [],
+        "failures": 0,
+        "file": "experiments/A00/batch5_integration/test_results_a06.xml",
+        "skipped": 0,
+        "tests": 73,
+        "time_s": 1.036,
+        "timestamp": "2026-12-21T07:18:48.838018+08:00"
+      },
+      "a07": {
+        "errors": 0,
+        "failure_details": [],
+        "failures": 0,
+        "file": "experiments/A00/batch5_integration/test_results_a07.xml",
+        "skipped": 0,
+        "tests": 73,
+        "time_s": 1.08,
+        "timestamp": "2026-12-21T07:18:50.122253+08:00"
+      },
+      "a09": {
+        "errors": 0,
+        "failure_details": [],
+        "failures": 0,
+        "file": "experiments/A00/batch5_integration/test_results_a09.xml",
+        "skipped": 0,
+        "tests": 90,
+        "time_s": 0.413,
+        "timestamp": "2026-12-21T07:18:51.474469+08:00"
+      },
+      "a10": {
+        "errors": 0,
+        "failure_details": [],
+        "failures": 0,
+        "file": "experiments/A00/batch5_integration/test_results_a10.xml",
+        "skipped": 0,
+        "tests": 71,
+        "time_s": 0.85,
+        "timestamp": "2026-12-21T07:18:52.948369+08:00"
+      },
+      "a11": {
+        "errors": 0,
+        "failure_details": [],
+        "failures": 0,
+        "file": "experiments/A00/batch5_integration/test_results_a11.xml",
+        "skipped": 0,
+        "tests": 68,
+        "time_s": 1.085,
+        "timestamp": "2026-12-21T07:18:54.209711+08:00"
+      },
+      "a12": {
+        "errors": 0,
+        "failure_details": [],
+        "failures": 0,
+        "file": "experiments/A00/batch5_integration/test_results_a12.xml",
+        "skipped": 0,
+        "tests": 86,
+        "time_s": 0.363,
+        "timestamp": "2026-12-21T07:18:55.671091+08:00"
+      },
+      "a13": {
+        "errors": 0,
+        "failure_details": [],
+        "failures": 0,
+        "file": "experiments/A00/batch5_integration/test_results_a13.xml",
+        "skipped": 0,
+        "tests": 63,
+        "time_s": 0.472,
+        "timestamp": "2026-12-21T07:18:56.281705+08:00"
+      }
+    },
+    "targeted_upstream_links": {
+      "errors": 0,
+      "failure_details": [],
+      "failures": 0,
+      "file": "experiments/A00/batch5_integration/test_results_upstream_links.xml",
+      "skipped": 0,
+      "tests": 55,
+      "time_s": 0.498,
+      "timestamp": "2026-12-21T07:22:24.711886+08:00"
+    }
+  },
+  "versions": {
+    "A06": "A06-B5-R1",
+    "A07": "A07-B5-R1",
+    "A09": "A09-B5-R1",
+    "A10": "A10-B5-R1",
+    "A11": "A11-B5-R1",
+    "A12": "A12-B5-R1",
+    "A13": "A13-B5-R1",
+    "contract": "1.0.0",
+    "smartmuscle": "0.2.0.dev0"
+  }
+}

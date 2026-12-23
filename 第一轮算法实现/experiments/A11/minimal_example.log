@@ -1,0 +1,97 @@
+{
+  "a01_records_valid": [
+    true,
+    true
+  ],
+  "evidence_level": "deterministic_synthetic_minimal_call_not_performance",
+  "extended": {
+    "candidate_status": "available",
+    "four_stage_complete": false,
+    "phases": [
+      {
+        "confidence": 1.0,
+        "end_boundary": "up_end",
+        "end_error_ms": 35.0,
+        "end_ms": 1018.3333333333334,
+        "method": "axis_zero_crossing",
+        "phase_type": "concentric",
+        "reason": "next_onset_not_observed",
+        "start_boundary": "rep_start",
+        "start_error_ms": 35.0,
+        "start_ms": 0.0,
+        "status": "pending"
+      }
+    ],
+    "reasons": [
+      "next_onset_not_observed",
+      "bottom_not_closed"
+    ],
+    "resolution_status": "pending",
+    "search_phase_window": [
+      0.11666666666666665,
+      0.21666666666666667
+    ],
+    "selected_candidate": "adaptive_axis_plus_flex",
+    "turn_time_ms": 1020.0
+  },
+  "historical": {
+    "candidate_status": "available",
+    "phases": [
+      {
+        "confidence": 1.0,
+        "end_boundary": "turn",
+        "end_error_ms": 35.0,
+        "end_ms": 1200.0,
+        "method": "historical_axis_plus_flex",
+        "phase_type": "concentric",
+        "reason": "historical_phase_awaiting_confirmation",
+        "start_boundary": "rep_start",
+        "start_error_ms": 35.0,
+        "start_ms": 0.0,
+        "status": "pending"
+      },
+      {
+        "confidence": 1.0,
+        "end_boundary": "rep_end",
+        "end_error_ms": 35.0,
+        "end_ms": 6000.0,
+        "method": "historical_axis_plus_flex",
+        "phase_type": "eccentric",
+        "reason": "historical_phase_awaiting_confirmation",
+        "start_boundary": "turn",
+        "start_error_ms": 35.0,
+        "start_ms": 1200.0,
+        "status": "pending"
+      }
+    ],
+    "resolution_status": "available",
+    "selected_candidate": "axis_plus_flex",
+    "turn_time_ms": 1200.0
+  },
+  "input": {
+    "clock": "session_ms; IMU native 100 Hz, FLEX native 50 Hz",
+    "rep": {
+      "end_ms": 6000,
+      "id": "example-rep-1",
+      "revision": 1,
+      "session_id": "example-session",
+      "set_id": "example-set",
+      "source_ids": [
+        "example-synthetic-source"
+      ],
+      "start_ms": 0
+    },
+    "signal_shape": {
+      "flex": [
+        301
+      ],
+      "imu": [
+        600,
+        9
+      ]
+    },
+    "synthetic_truth_about_ms": 1000.0
+  }
+}
+
+[exit code: 0]

@@ -1,0 +1,1808 @@
+[
+  {
+    "shift": [
+      0,
+      0,
+      0
+    ],
+    "order": [
+      0,
+      2,
+      3
+    ],
+    "seq": [
+      [
+        0,
+        {
+          "emg": 0,
+          "imu": 0,
+          "flex": 0
+        },
+        0
+      ],
+      [
+        2,
+        {
+          "emg": 100,
+          "imu": 20,
+          "flex": 10
+        },
+        200000
+      ],
+      [
+        3,
+        {
+          "emg": 150,
+          "imu": 30,
+          "flex": 15
+        },
+        300000
+      ]
+    ],
+    "warnings": [],
+    "steps": [
+      {
+        "status": "accepted",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      }
+    ],
+    "boxes": [
+      [
+        0,
+        "warmup",
+        0,
+        2600
+      ]
+    ],
+    "events": [],
+    "watermark": 400,
+    "coverage": {
+      "emg": 400,
+      "imu": 400,
+      "flex": 400
+    },
+    "gaps": [
+      [
+        "emg",
+        100,
+        200,
+        50,
+        100
+      ],
+      [
+        "imu",
+        100,
+        200,
+        10,
+        20
+      ],
+      [
+        "flex",
+        100,
+        200,
+        5,
+        10
+      ]
+    ],
+    "remaining": {
+      "emg": 0,
+      "imu": 0,
+      "flex": 0
+    }
+  },
+  {
+    "shift": [
+      4294967146,
+      0,
+      0
+    ],
+    "order": [
+      0,
+      2,
+      3
+    ],
+    "seq": [
+      [
+        0,
+        {
+          "emg": 4294967146,
+          "imu": 0,
+          "flex": 0
+        },
+        0
+      ],
+      [
+        2,
+        {
+          "emg": 4294967246,
+          "imu": 20,
+          "flex": 10
+        },
+        200000
+      ],
+      [
+        3,
+        {
+          "emg": 0,
+          "imu": 30,
+          "flex": 15
+        },
+        300000
+      ]
+    ],
+    "warnings": [],
+    "steps": [
+      {
+        "status": "accepted",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      }
+    ],
+    "boxes": [
+      [
+        0,
+        "warmup",
+        0,
+        2600
+      ]
+    ],
+    "events": [],
+    "watermark": 400,
+    "coverage": {
+      "emg": 400,
+      "imu": 400,
+      "flex": 400
+    },
+    "gaps": [
+      [
+        "emg",
+        100,
+        200,
+        50,
+        100
+      ],
+      [
+        "imu",
+        100,
+        200,
+        10,
+        20
+      ],
+      [
+        "flex",
+        100,
+        200,
+        5,
+        10
+      ]
+    ],
+    "remaining": {
+      "emg": 0,
+      "imu": 0,
+      "flex": 0
+    }
+  },
+  {
+    "shift": [
+      4294967146,
+      4294967266,
+      4294967281
+    ],
+    "order": [
+      0,
+      2,
+      3
+    ],
+    "seq": [
+      [
+        0,
+        {
+          "emg": 4294967146,
+          "imu": 4294967266,
+          "flex": 4294967281
+        },
+        0
+      ],
+      [
+        2,
+        {
+          "emg": 4294967246,
+          "imu": 4294967286,
+          "flex": 4294967291
+        },
+        200000
+      ],
+      [
+        3,
+        {
+          "emg": 0,
+          "imu": 0,
+          "flex": 0
+        },
+        300000
+      ]
+    ],
+    "warnings": [],
+    "steps": [
+      {
+        "status": "accepted",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      }
+    ],
+    "boxes": [
+      [
+        0,
+        "warmup",
+        0,
+        2600
+      ]
+    ],
+    "events": [],
+    "watermark": 400,
+    "coverage": {
+      "emg": 400,
+      "imu": 400,
+      "flex": 400
+    },
+    "gaps": [
+      [
+        "emg",
+        100,
+        200,
+        50,
+        100
+      ],
+      [
+        "imu",
+        100,
+        200,
+        10,
+        20
+      ],
+      [
+        "flex",
+        100,
+        200,
+        5,
+        10
+      ]
+    ],
+    "remaining": {
+      "emg": 0,
+      "imu": 0,
+      "flex": 0
+    }
+  },
+  {
+    "shift": [
+      0,
+      0,
+      0
+    ],
+    "order": [
+      0,
+      2,
+      3,
+      4,
+      5
+    ],
+    "seq": [
+      [
+        0,
+        {
+          "emg": 0,
+          "imu": 0,
+          "flex": 0
+        },
+        0
+      ],
+      [
+        2,
+        {
+          "emg": 100,
+          "imu": 20,
+          "flex": 10
+        },
+        200000
+      ],
+      [
+        3,
+        {
+          "emg": 150,
+          "imu": 30,
+          "flex": 15
+        },
+        300000
+      ],
+      [
+        4,
+        {
+          "emg": 200,
+          "imu": 40,
+          "flex": 20
+        },
+        400000
+      ],
+      [
+        5,
+        {
+          "emg": 250,
+          "imu": 50,
+          "flex": 25
+        },
+        500000
+      ]
+    ],
+    "warnings": [],
+    "steps": [
+      {
+        "status": "accepted",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "accepted",
+        "coverage": {
+          "emg": 600,
+          "imu": 600,
+          "flex": 600
+        }
+      }
+    ],
+    "boxes": [
+      [
+        0,
+        "warmup",
+        0,
+        2600
+      ],
+      [
+        2,
+        "warmup",
+        1,
+        3000
+      ],
+      [
+        3,
+        "warmup",
+        1,
+        3000
+      ],
+      [
+        4,
+        "warmup",
+        1,
+        3000
+      ],
+      [
+        5,
+        "warmup",
+        1,
+        3000
+      ]
+    ],
+    "events": [],
+    "watermark": 600,
+    "coverage": {
+      "emg": 600,
+      "imu": 600,
+      "flex": 600
+    },
+    "gaps": [
+      [
+        "emg",
+        100,
+        200,
+        50,
+        100
+      ],
+      [
+        "imu",
+        100,
+        200,
+        10,
+        20
+      ],
+      [
+        "flex",
+        100,
+        200,
+        5,
+        10
+      ]
+    ],
+    "remaining": {
+      "emg": 0,
+      "imu": 0,
+      "flex": 0
+    }
+  },
+  {
+    "shift": [
+      4294967146,
+      0,
+      0
+    ],
+    "order": [
+      0,
+      2,
+      3,
+      4,
+      5
+    ],
+    "seq": [
+      [
+        0,
+        {
+          "emg": 4294967146,
+          "imu": 0,
+          "flex": 0
+        },
+        0
+      ],
+      [
+        2,
+        {
+          "emg": 4294967246,
+          "imu": 20,
+          "flex": 10
+        },
+        200000
+      ],
+      [
+        3,
+        {
+          "emg": 0,
+          "imu": 30,
+          "flex": 15
+        },
+        300000
+      ],
+      [
+        4,
+        {
+          "emg": 50,
+          "imu": 40,
+          "flex": 20
+        },
+        400000
+      ],
+      [
+        5,
+        {
+          "emg": 100,
+          "imu": 50,
+          "flex": 25
+        },
+        500000
+      ]
+    ],
+    "warnings": [],
+    "steps": [
+      {
+        "status": "accepted",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "accepted",
+        "coverage": {
+          "emg": 600,
+          "imu": 600,
+          "flex": 600
+        }
+      }
+    ],
+    "boxes": [
+      [
+        0,
+        "warmup",
+        0,
+        2600
+      ],
+      [
+        2,
+        "warmup",
+        1,
+        3000
+      ],
+      [
+        3,
+        "warmup",
+        1,
+        3000
+      ],
+      [
+        4,
+        "warmup",
+        1,
+        3000
+      ],
+      [
+        5,
+        "warmup",
+        1,
+        3000
+      ]
+    ],
+    "events": [],
+    "watermark": 600,
+    "coverage": {
+      "emg": 600,
+      "imu": 600,
+      "flex": 600
+    },
+    "gaps": [
+      [
+        "emg",
+        100,
+        200,
+        50,
+        100
+      ],
+      [
+        "imu",
+        100,
+        200,
+        10,
+        20
+      ],
+      [
+        "flex",
+        100,
+        200,
+        5,
+        10
+      ]
+    ],
+    "remaining": {
+      "emg": 0,
+      "imu": 0,
+      "flex": 0
+    }
+  },
+  {
+    "shift": [
+      4294967146,
+      4294967266,
+      4294967281
+    ],
+    "order": [
+      0,
+      2,
+      3,
+      4,
+      5
+    ],
+    "seq": [
+      [
+        0,
+        {
+          "emg": 4294967146,
+          "imu": 4294967266,
+          "flex": 4294967281
+        },
+        0
+      ],
+      [
+        2,
+        {
+          "emg": 4294967246,
+          "imu": 4294967286,
+          "flex": 4294967291
+        },
+        200000
+      ],
+      [
+        3,
+        {
+          "emg": 0,
+          "imu": 0,
+          "flex": 0
+        },
+        300000
+      ],
+      [
+        4,
+        {
+          "emg": 50,
+          "imu": 10,
+          "flex": 5
+        },
+        400000
+      ],
+      [
+        5,
+        {
+          "emg": 100,
+          "imu": 20,
+          "flex": 10
+        },
+        500000
+      ]
+    ],
+    "warnings": [],
+    "steps": [
+      {
+        "status": "accepted",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "accepted",
+        "coverage": {
+          "emg": 600,
+          "imu": 600,
+          "flex": 600
+        }
+      }
+    ],
+    "boxes": [
+      [
+        0,
+        "warmup",
+        0,
+        2600
+      ],
+      [
+        2,
+        "warmup",
+        1,
+        3000
+      ],
+      [
+        3,
+        "warmup",
+        1,
+        3000
+      ],
+      [
+        4,
+        "warmup",
+        1,
+        3000
+      ],
+      [
+        5,
+        "warmup",
+        1,
+        3000
+      ]
+    ],
+    "events": [],
+    "watermark": 600,
+    "coverage": {
+      "emg": 600,
+      "imu": 600,
+      "flex": 600
+    },
+    "gaps": [
+      [
+        "emg",
+        100,
+        200,
+        50,
+        100
+      ],
+      [
+        "imu",
+        100,
+        200,
+        10,
+        20
+      ],
+      [
+        "flex",
+        100,
+        200,
+        5,
+        10
+      ]
+    ],
+    "remaining": {
+      "emg": 0,
+      "imu": 0,
+      "flex": 0
+    }
+  },
+  {
+    "shift": [
+      0,
+      0,
+      0
+    ],
+    "order": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "seq": [
+      [
+        0,
+        {
+          "emg": 0,
+          "imu": 0,
+          "flex": 0
+        },
+        0
+      ],
+      [
+        2,
+        {
+          "emg": 100,
+          "imu": 20,
+          "flex": 10
+        },
+        200000
+      ],
+      [
+        3,
+        {
+          "emg": 150,
+          "imu": 30,
+          "flex": 15
+        },
+        300000
+      ],
+      [
+        4,
+        {
+          "emg": 200,
+          "imu": 40,
+          "flex": 20
+        },
+        400000
+      ],
+      [
+        5,
+        {
+          "emg": 250,
+          "imu": 50,
+          "flex": 25
+        },
+        500000
+      ],
+      [
+        6,
+        {
+          "emg": 300,
+          "imu": 60,
+          "flex": 30
+        },
+        600000
+      ]
+    ],
+    "warnings": [],
+    "steps": [
+      {
+        "status": "accepted",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "accepted",
+        "coverage": {
+          "emg": 600,
+          "imu": 600,
+          "flex": 600
+        }
+      },
+      {
+        "status": "accepted",
+        "coverage": {
+          "emg": 700,
+          "imu": 700,
+          "flex": 700
+        }
+      }
+    ],
+    "boxes": [
+      [
+        0,
+        "warmup",
+        0,
+        2600
+      ],
+      [
+        2,
+        "warmup",
+        1,
+        3000
+      ],
+      [
+        3,
+        "warmup",
+        1,
+        3000
+      ],
+      [
+        4,
+        "warmup",
+        1,
+        3000
+      ],
+      [
+        5,
+        "warmup",
+        1,
+        3000
+      ],
+      [
+        6,
+        "warmup",
+        1,
+        3100
+      ]
+    ],
+    "events": [],
+    "watermark": 700,
+    "coverage": {
+      "emg": 700,
+      "imu": 700,
+      "flex": 700
+    },
+    "gaps": [
+      [
+        "emg",
+        100,
+        200,
+        50,
+        100
+      ],
+      [
+        "imu",
+        100,
+        200,
+        10,
+        20
+      ],
+      [
+        "flex",
+        100,
+        200,
+        5,
+        10
+      ]
+    ],
+    "remaining": {
+      "emg": 0,
+      "imu": 0,
+      "flex": 0
+    }
+  },
+  {
+    "shift": [
+      4294967146,
+      0,
+      0
+    ],
+    "order": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "seq": [
+      [
+        0,
+        {
+          "emg": 4294967146,
+          "imu": 0,
+          "flex": 0
+        },
+        0
+      ],
+      [
+        2,
+        {
+          "emg": 4294967246,
+          "imu": 20,
+          "flex": 10
+        },
+        200000
+      ],
+      [
+        3,
+        {
+          "emg": 0,
+          "imu": 30,
+          "flex": 15
+        },
+        300000
+      ],
+      [
+        4,
+        {
+          "emg": 50,
+          "imu": 40,
+          "flex": 20
+        },
+        400000
+      ],
+      [
+        5,
+        {
+          "emg": 100,
+          "imu": 50,
+          "flex": 25
+        },
+        500000
+      ],
+      [
+        6,
+        {
+          "emg": 150,
+          "imu": 60,
+          "flex": 30
+        },
+        600000
+      ]
+    ],
+    "warnings": [],
+    "steps": [
+      {
+        "status": "accepted",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "accepted",
+        "coverage": {
+          "emg": 600,
+          "imu": 600,
+          "flex": 600
+        }
+      },
+      {
+        "status": "accepted",
+        "coverage": {
+          "emg": 700,
+          "imu": 700,
+          "flex": 700
+        }
+      }
+    ],
+    "boxes": [
+      [
+        0,
+        "warmup",
+        0,
+        2600
+      ],
+      [
+        2,
+        "warmup",
+        1,
+        3000
+      ],
+      [
+        3,
+        "warmup",
+        1,
+        3000
+      ],
+      [
+        4,
+        "warmup",
+        1,
+        3000
+      ],
+      [
+        5,
+        "warmup",
+        1,
+        3000
+      ],
+      [
+        6,
+        "warmup",
+        1,
+        3100
+      ]
+    ],
+    "events": [],
+    "watermark": 700,
+    "coverage": {
+      "emg": 700,
+      "imu": 700,
+      "flex": 700
+    },
+    "gaps": [
+      [
+        "emg",
+        100,
+        200,
+        50,
+        100
+      ],
+      [
+        "imu",
+        100,
+        200,
+        10,
+        20
+      ],
+      [
+        "flex",
+        100,
+        200,
+        5,
+        10
+      ]
+    ],
+    "remaining": {
+      "emg": 0,
+      "imu": 0,
+      "flex": 0
+    }
+  },
+  {
+    "shift": [
+      4294967146,
+      4294967266,
+      4294967281
+    ],
+    "order": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "seq": [
+      [
+        0,
+        {
+          "emg": 4294967146,
+          "imu": 4294967266,
+          "flex": 4294967281
+        },
+        0
+      ],
+      [
+        2,
+        {
+          "emg": 4294967246,
+          "imu": 4294967286,
+          "flex": 4294967291
+        },
+        200000
+      ],
+      [
+        3,
+        {
+          "emg": 0,
+          "imu": 0,
+          "flex": 0
+        },
+        300000
+      ],
+      [
+        4,
+        {
+          "emg": 50,
+          "imu": 10,
+          "flex": 5
+        },
+        400000
+      ],
+      [
+        5,
+        {
+          "emg": 100,
+          "imu": 20,
+          "flex": 10
+        },
+        500000
+      ],
+      [
+        6,
+        {
+          "emg": 150,
+          "imu": 30,
+          "flex": 15
+        },
+        600000
+      ]
+    ],
+    "warnings": [],
+    "steps": [
+      {
+        "status": "accepted",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "accepted",
+        "coverage": {
+          "emg": 600,
+          "imu": 600,
+          "flex": 600
+        }
+      },
+      {
+        "status": "accepted",
+        "coverage": {
+          "emg": 700,
+          "imu": 700,
+          "flex": 700
+        }
+      }
+    ],
+    "boxes": [
+      [
+        0,
+        "warmup",
+        0,
+        2600
+      ],
+      [
+        2,
+        "warmup",
+        1,
+        3000
+      ],
+      [
+        3,
+        "warmup",
+        1,
+        3000
+      ],
+      [
+        4,
+        "warmup",
+        1,
+        3000
+      ],
+      [
+        5,
+        "warmup",
+        1,
+        3000
+      ],
+      [
+        6,
+        "warmup",
+        1,
+        3100
+      ]
+    ],
+    "events": [],
+    "watermark": 700,
+    "coverage": {
+      "emg": 700,
+      "imu": 700,
+      "flex": 700
+    },
+    "gaps": [
+      [
+        "emg",
+        100,
+        200,
+        50,
+        100
+      ],
+      [
+        "imu",
+        100,
+        200,
+        10,
+        20
+      ],
+      [
+        "flex",
+        100,
+        200,
+        5,
+        10
+      ]
+    ],
+    "remaining": {
+      "emg": 0,
+      "imu": 0,
+      "flex": 0
+    }
+  },
+  {
+    "shift": [
+      0,
+      0,
+      0
+    ],
+    "order": [
+      0,
+      2,
+      3,
+      1
+    ],
+    "seq": [
+      [
+        0,
+        {
+          "emg": 0,
+          "imu": 0,
+          "flex": 0
+        },
+        0
+      ],
+      [
+        2,
+        {
+          "emg": 100,
+          "imu": 20,
+          "flex": 10
+        },
+        200000
+      ],
+      [
+        3,
+        {
+          "emg": 150,
+          "imu": 30,
+          "flex": 15
+        },
+        300000
+      ],
+      [
+        1,
+        {
+          "emg": 50,
+          "imu": 10,
+          "flex": 5
+        },
+        100000
+      ]
+    ],
+    "warnings": [],
+    "steps": [
+      {
+        "status": "accepted",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "accepted",
+        "coverage": {
+          "emg": 400,
+          "imu": 400,
+          "flex": 400
+        }
+      }
+    ],
+    "boxes": [
+      [
+        0,
+        "warmup",
+        0,
+        2600
+      ],
+      [
+        1,
+        "warmup",
+        0,
+        2900
+      ],
+      [
+        2,
+        "warmup",
+        0,
+        2900
+      ],
+      [
+        3,
+        "warmup",
+        0,
+        2900
+      ]
+    ],
+    "events": [],
+    "watermark": 400,
+    "coverage": {
+      "emg": 400,
+      "imu": 400,
+      "flex": 400
+    },
+    "gaps": [],
+    "remaining": {
+      "emg": 0,
+      "imu": 0,
+      "flex": 0
+    }
+  },
+  {
+    "shift": [
+      4294967146,
+      0,
+      0
+    ],
+    "order": [
+      0,
+      2,
+      3,
+      1
+    ],
+    "seq": [
+      [
+        0,
+        {
+          "emg": 4294967146,
+          "imu": 0,
+          "flex": 0
+        },
+        0
+      ],
+      [
+        2,
+        {
+          "emg": 4294967246,
+          "imu": 20,
+          "flex": 10
+        },
+        200000
+      ],
+      [
+        3,
+        {
+          "emg": 0,
+          "imu": 30,
+          "flex": 15
+        },
+        300000
+      ],
+      [
+        1,
+        {
+          "emg": 4294967196,
+          "imu": 10,
+          "flex": 5
+        },
+        100000
+      ]
+    ],
+    "warnings": [],
+    "steps": [
+      {
+        "status": "accepted",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "accepted",
+        "coverage": {
+          "emg": 400,
+          "imu": 400,
+          "flex": 400
+        }
+      }
+    ],
+    "boxes": [
+      [
+        0,
+        "warmup",
+        0,
+        2600
+      ],
+      [
+        1,
+        "warmup",
+        0,
+        2900
+      ],
+      [
+        2,
+        "warmup",
+        0,
+        2900
+      ],
+      [
+        3,
+        "warmup",
+        0,
+        2900
+      ]
+    ],
+    "events": [],
+    "watermark": 400,
+    "coverage": {
+      "emg": 400,
+      "imu": 400,
+      "flex": 400
+    },
+    "gaps": [],
+    "remaining": {
+      "emg": 0,
+      "imu": 0,
+      "flex": 0
+    }
+  },
+  {
+    "shift": [
+      4294967146,
+      4294967266,
+      4294967281
+    ],
+    "order": [
+      0,
+      2,
+      3,
+      1
+    ],
+    "seq": [
+      [
+        0,
+        {
+          "emg": 4294967146,
+          "imu": 4294967266,
+          "flex": 4294967281
+        },
+        0
+      ],
+      [
+        2,
+        {
+          "emg": 4294967246,
+          "imu": 4294967286,
+          "flex": 4294967291
+        },
+        200000
+      ],
+      [
+        3,
+        {
+          "emg": 0,
+          "imu": 0,
+          "flex": 0
+        },
+        300000
+      ],
+      [
+        1,
+        {
+          "emg": 4294967196,
+          "imu": 4294967276,
+          "flex": 4294967286
+        },
+        100000
+      ]
+    ],
+    "warnings": [],
+    "steps": [
+      {
+        "status": "accepted",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "buffered_out_of_order",
+        "coverage": {
+          "emg": 100,
+          "imu": 100,
+          "flex": 100
+        }
+      },
+      {
+        "status": "accepted",
+        "coverage": {
+          "emg": 400,
+          "imu": 400,
+          "flex": 400
+        }
+      }
+    ],
+    "boxes": [
+      [
+        0,
+        "warmup",
+        0,
+        2600
+      ],
+      [
+        1,
+        "warmup",
+        0,
+        2900
+      ],
+      [
+        2,
+        "warmup",
+        0,
+        2900
+      ],
+      [
+        3,
+        "warmup",
+        0,
+        2900
+      ]
+    ],
+    "events": [],
+    "watermark": 400,
+    "coverage": {
+      "emg": 400,
+      "imu": 400,
+      "flex": 400
+    },
+    "gaps": [],
+    "remaining": {
+      "emg": 0,
+      "imu": 0,
+      "flex": 0
+    }
+  }
+]

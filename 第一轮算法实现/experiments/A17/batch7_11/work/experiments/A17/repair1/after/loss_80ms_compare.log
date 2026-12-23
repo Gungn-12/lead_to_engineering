@@ -1,0 +1,40 @@
+{
+  "comparison": {
+    "normal_box_closed": true,
+    "lost_box_closed": false,
+    "lost_box_reason": "residual_box",
+    "boxes_difference": 1,
+    "candidates_difference": 0,
+    "both_watermark_360000": true,
+    "both_coverage_complete": true,
+    "normal_gaps": 0,
+    "lost_gaps": 3,
+    "all_zero_writes": true
+  },
+  "normalStats": {
+    "blocksDecoded": 4500,
+    "decodeErrors": 0,
+    "acceptedSteps": 4500,
+    "duplicateSteps": 0,
+    "sessionMismatchSteps": 0,
+    "boxes": 3600,
+    "candidates": 35,
+    "ledgerWrites": 0,
+    "countWrites": 0,
+    "promptWrites": 0,
+    "audioCalls": 0
+  },
+  "lostStats": {
+    "blocksDecoded": 4499,
+    "decodeErrors": 0,
+    "acceptedSteps": 4496,
+    "duplicateSteps": 0,
+    "sessionMismatchSteps": 0,
+    "boxes": 3599,
+    "candidates": 35,
+    "ledgerWrites": 0,
+    "countWrites": 0,
+    "promptWrites": 0,
+    "audioCalls": 0
+  }
+}

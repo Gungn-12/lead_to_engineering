@@ -1,0 +1,387 @@
+[
+  {
+    "mode": "latest",
+    "steps": [
+      {
+        "incoming": "A",
+        "message": "m1",
+        "extra_evidence": false,
+        "arrival": 8000,
+        "accepted": true,
+        "changed": true,
+        "reason": null,
+        "active": [
+          [
+            "A",
+            "rep-r",
+            1
+          ]
+        ],
+        "ledger": "A",
+        "epoch": 0,
+        "watermark": 8000.0,
+        "unchanged": false
+      },
+      {
+        "incoming": "B",
+        "message": "b",
+        "extra_evidence": false,
+        "arrival": 8500,
+        "accepted": true,
+        "changed": true,
+        "reason": "session_switch",
+        "active": [
+          [
+            "B",
+            "rep-r",
+            1
+          ]
+        ],
+        "ledger": "B",
+        "epoch": 1,
+        "watermark": 8500.0,
+        "unchanged": false
+      },
+      {
+        "incoming": "A",
+        "message": "m3",
+        "extra_evidence": false,
+        "arrival": 8600,
+        "accepted": false,
+        "changed": false,
+        "reason": "duplicate_content",
+        "active": [
+          [
+            "B",
+            "rep-r",
+            1
+          ]
+        ],
+        "ledger": "B",
+        "epoch": 1,
+        "watermark": 8500.0,
+        "unchanged": true
+      }
+    ]
+  },
+  {
+    "mode": "original_id",
+    "steps": [
+      {
+        "incoming": "A",
+        "message": "m1",
+        "extra_evidence": false,
+        "arrival": 8000,
+        "accepted": true,
+        "changed": true,
+        "reason": null,
+        "active": [
+          [
+            "A",
+            "rep-r",
+            1
+          ]
+        ],
+        "ledger": "A",
+        "epoch": 0,
+        "watermark": 8000.0,
+        "unchanged": false
+      },
+      {
+        "incoming": "A",
+        "message": "m2",
+        "extra_evidence": true,
+        "arrival": 8100,
+        "accepted": true,
+        "changed": true,
+        "reason": null,
+        "active": [
+          [
+            "A",
+            "rep-r",
+            2
+          ]
+        ],
+        "ledger": "A",
+        "epoch": 0,
+        "watermark": 8100.0,
+        "unchanged": false
+      },
+      {
+        "incoming": "B",
+        "message": "b",
+        "extra_evidence": false,
+        "arrival": 8500,
+        "accepted": true,
+        "changed": true,
+        "reason": "session_switch",
+        "active": [
+          [
+            "B",
+            "rep-r",
+            1
+          ]
+        ],
+        "ledger": "B",
+        "epoch": 1,
+        "watermark": 8500.0,
+        "unchanged": false
+      },
+      {
+        "incoming": "A",
+        "message": "m1",
+        "extra_evidence": false,
+        "arrival": 8600,
+        "accepted": false,
+        "changed": false,
+        "reason": "duplicate_message",
+        "active": [
+          [
+            "B",
+            "rep-r",
+            1
+          ]
+        ],
+        "ledger": "B",
+        "epoch": 1,
+        "watermark": 8500.0,
+        "unchanged": true
+      }
+    ]
+  },
+  {
+    "mode": "fresh",
+    "steps": [
+      {
+        "incoming": "A",
+        "message": "m1",
+        "extra_evidence": false,
+        "arrival": 8000,
+        "accepted": true,
+        "changed": true,
+        "reason": null,
+        "active": [
+          [
+            "A",
+            "rep-r",
+            1
+          ]
+        ],
+        "ledger": "A",
+        "epoch": 0,
+        "watermark": 8000.0,
+        "unchanged": false
+      },
+      {
+        "incoming": "B",
+        "message": "b",
+        "extra_evidence": false,
+        "arrival": 8500,
+        "accepted": true,
+        "changed": true,
+        "reason": "session_switch",
+        "active": [
+          [
+            "B",
+            "rep-r",
+            1
+          ]
+        ],
+        "ledger": "B",
+        "epoch": 1,
+        "watermark": 8500.0,
+        "unchanged": false
+      },
+      {
+        "incoming": "A",
+        "message": "m3",
+        "extra_evidence": true,
+        "arrival": 8600,
+        "accepted": true,
+        "changed": true,
+        "reason": "session_switch",
+        "active": [
+          [
+            "A",
+            "rep-r",
+            2
+          ]
+        ],
+        "ledger": "A",
+        "epoch": 2,
+        "watermark": 8600.0,
+        "unchanged": false
+      }
+    ]
+  },
+  {
+    "mode": "old_content_new_id",
+    "steps": [
+      {
+        "incoming": "A",
+        "message": "m1",
+        "extra_evidence": false,
+        "arrival": 8000,
+        "accepted": true,
+        "changed": true,
+        "reason": null,
+        "active": [
+          [
+            "A",
+            "rep-r",
+            1
+          ]
+        ],
+        "ledger": "A",
+        "epoch": 0,
+        "watermark": 8000.0,
+        "unchanged": false
+      },
+      {
+        "incoming": "A",
+        "message": "m2",
+        "extra_evidence": true,
+        "arrival": 8100,
+        "accepted": true,
+        "changed": true,
+        "reason": null,
+        "active": [
+          [
+            "A",
+            "rep-r",
+            2
+          ]
+        ],
+        "ledger": "A",
+        "epoch": 0,
+        "watermark": 8100.0,
+        "unchanged": false
+      },
+      {
+        "incoming": "B",
+        "message": "b",
+        "extra_evidence": false,
+        "arrival": 8500,
+        "accepted": true,
+        "changed": true,
+        "reason": "session_switch",
+        "active": [
+          [
+            "B",
+            "rep-r",
+            1
+          ]
+        ],
+        "ledger": "B",
+        "epoch": 1,
+        "watermark": 8500.0,
+        "unchanged": false
+      },
+      {
+        "incoming": "A",
+        "message": "m3",
+        "extra_evidence": false,
+        "arrival": 8600,
+        "accepted": false,
+        "changed": false,
+        "reason": "duplicate_content",
+        "active": [
+          [
+            "B",
+            "rep-r",
+            1
+          ]
+        ],
+        "ledger": "B",
+        "epoch": 1,
+        "watermark": 8500.0,
+        "unchanged": true
+      }
+    ]
+  },
+  {
+    "mode": "original_time",
+    "steps": [
+      {
+        "incoming": "A",
+        "message": "m1",
+        "extra_evidence": false,
+        "arrival": 8000,
+        "accepted": true,
+        "changed": true,
+        "reason": null,
+        "active": [
+          [
+            "A",
+            "rep-r",
+            1
+          ]
+        ],
+        "ledger": "A",
+        "epoch": 0,
+        "watermark": 8000.0,
+        "unchanged": false
+      },
+      {
+        "incoming": "A",
+        "message": "m2",
+        "extra_evidence": true,
+        "arrival": 8100,
+        "accepted": true,
+        "changed": true,
+        "reason": null,
+        "active": [
+          [
+            "A",
+            "rep-r",
+            2
+          ]
+        ],
+        "ledger": "A",
+        "epoch": 0,
+        "watermark": 8100.0,
+        "unchanged": false
+      },
+      {
+        "incoming": "B",
+        "message": "b",
+        "extra_evidence": false,
+        "arrival": 8500,
+        "accepted": true,
+        "changed": true,
+        "reason": "session_switch",
+        "active": [
+          [
+            "B",
+            "rep-r",
+            1
+          ]
+        ],
+        "ledger": "B",
+        "epoch": 1,
+        "watermark": 8500.0,
+        "unchanged": false
+      },
+      {
+        "incoming": "A",
+        "message": "m3",
+        "extra_evidence": false,
+        "arrival": 8000,
+        "accepted": false,
+        "changed": false,
+        "reason": "duplicate_content",
+        "active": [
+          [
+            "B",
+            "rep-r",
+            1
+          ]
+        ],
+        "ledger": "B",
+        "epoch": 1,
+        "watermark": 8500.0,
+        "unchanged": true
+      }
+    ]
+  }
+]

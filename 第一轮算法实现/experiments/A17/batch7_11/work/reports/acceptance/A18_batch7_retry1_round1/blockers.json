@@ -1,0 +1,58 @@
+[
+ {
+  "id": "B7-RT1-A17-01",
+  "owner": "A17/A00",
+  "status": "blocked",
+  "text": "JS narrow ports exist (33/33 contract projection) but no single complete chain; A00 candidate only.",
+  "repair_owner": "A17/A00"
+ },
+ {
+  "id": "B7-RT1-A17-03",
+  "owner": "A17",
+  "status": "blocked",
+  "text": "Synthetic boundary candidates reach JS A09; full-chain/real video/W path not verified; A17-03 not closed as complete.",
+  "repair_owner": "A17/A00"
+ },
+ {
+  "id": "B7-RT1-A00-04",
+  "owner": "A00",
+  "status": "blocked",
+  "text": "candidate assembly only: ready=false/dispatch_enabled=false; real single/100/chunk chain not integrated.",
+  "repair_owner": "A00"
+ },
+ {
+  "id": "B7-RT1-PRODUCTION-TAKEOVER",
+  "owner": "A17",
+  "status": "blocked",
+  "text": "qualified_takeover_paths remains empty; production takeover fail-closed; testOnly harness is not qualification.",
+  "repair_owner": "A17"
+ },
+ {
+  "id": "B7-RT1-GAP02",
+  "owner": "A00/A04/A15",
+  "status": "blocked",
+  "text": "A09 leaf still lacks context wrapper; bilateral GAP-02 remains open.",
+  "repair_owner": "A00/A04/A15"
+ },
+ {
+  "id": "A11-SNAPSHOT-REFRESH",
+  "owner": "A11",
+  "status": "blocked",
+  "text": "A11 upstream_snapshot still records A09-B6; actual A09-B7 changed 4 files; tests pass but snapshot must refresh.",
+  "repair_owner": "A11"
+ },
+ {
+  "id": "CURRENT-FULL-SUITE-STALE-SNAPSHOTS",
+  "owner": "A00/A18",
+  "status": "blocked",
+  "text": "Current isolated full suite has stale expected snapshots after repairs; see test_summary current_failures; not to be used as regressions proof.",
+  "repair_owner": "A00/A18"
+ },
+ {
+  "id": "REAL-DEVICE-A19",
+  "owner": "all",
+  "status": "not_run",
+  "text": "real device/camera/video/audio/MDC not run; A19 not included.",
+  "repair_owner": "future"
+ }
+]

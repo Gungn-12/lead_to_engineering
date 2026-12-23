@@ -1,0 +1,178 @@
+{
+  "a11_changed_paths": [
+    {
+      "mtime": "2026-12-22T08:00:57.177084+08:00",
+      "path": "docs/modules/A11.md",
+      "size": 30492
+    },
+    {
+      "mtime": "2026-12-22T08:01:43.106498+08:00",
+      "path": "experiments/A11/batch7_06/README.md",
+      "size": 3330
+    },
+    {
+      "mtime": "2026-12-22T07:57:03.181854+08:00",
+      "path": "experiments/A11/batch7_06/before_fix_a11_group.log",
+      "size": 115
+    },
+    {
+      "mtime": "2026-12-22T08:00:43.226485+08:00",
+      "path": "experiments/A11/batch7_06/compatibility_evidence.json",
+      "size": 20174
+    },
+    {
+      "mtime": "2026-12-22T08:02:07.292240+08:00",
+      "path": "experiments/A11/batch7_06/file_manifest.sha256",
+      "size": 10082
+    },
+    {
+      "mtime": "2026-12-22T08:02:07.307734+08:00",
+      "path": "experiments/A11/batch7_06/manifest_check.log",
+      "size": 4208
+    },
+    {
+      "mtime": "2026-12-22T08:01:06.028799+08:00",
+      "path": "experiments/A11/batch7_06/pytest.log",
+      "size": 332
+    },
+    {
+      "mtime": "2026-12-22T08:01:05.866024+08:00",
+      "path": "experiments/A11/batch7_06/pytest_results.xml",
+      "size": 11607
+    },
+    {
+      "mtime": "2026-12-22T08:01:06.532415+08:00",
+      "path": "experiments/A11/batch7_06/related_integration.log",
+      "size": 115
+    },
+    {
+      "mtime": "2026-12-22T08:00:43.295400+08:00",
+      "path": "experiments/A11/batch7_06/reproduce_upstream_compat.log",
+      "size": 341
+    },
+    {
+      "mtime": "2026-12-22T08:00:38.890171+08:00",
+      "path": "experiments/A11/batch7_06/reproduce_upstream_compat.py",
+      "size": 14270
+    },
+    {
+      "mtime": "2026-12-22T08:01:16.448402+08:00",
+      "path": "experiments/A11/batch7_06/result_for_a00.json",
+      "size": 4739
+    },
+    {
+      "mtime": "2026-12-22T08:01:06.559888+08:00",
+      "path": "experiments/A11/batch7_06/ruff.log",
+      "size": 35
+    },
+    {
+      "mtime": "2026-12-22T08:01:58.195266+08:00",
+      "path": "experiments/A11/batch7_06/scope_audit.json",
+      "size": 5077
+    },
+    {
+      "mtime": "2026-12-22T08:01:16.447731+08:00",
+      "path": "experiments/A11/batch7_06/snapshot_diff_from_batch7_01.json",
+      "size": 449
+    },
+    {
+      "mtime": "2026-12-22T08:00:43.227904+08:00",
+      "path": "experiments/A11/batch7_06/upstream_snapshot.json",
+      "size": 7511
+    },
+    {
+      "mtime": "2026-12-22T07:58:56.718820+08:00",
+      "path": "experiments/A11/batch7_06/upstream_snapshot_start.json",
+      "size": 7719
+    },
+    {
+      "mtime": "2026-12-22T08:02:04.958554+08:00",
+      "path": "reports/handoff/A11_交接报告.md",
+      "size": 74181
+    },
+    {
+      "mtime": "2026-12-22T08:00:21.326566+08:00",
+      "path": "smartmuscle/phase/config.py",
+      "size": 7136
+    },
+    {
+      "mtime": "2026-12-22T07:58:43.047584+08:00",
+      "path": "smartmuscle/phase/resolver.py",
+      "size": 31230
+    },
+    {
+      "mtime": "2026-12-22T07:58:34.618289+08:00",
+      "path": "smartmuscle/phase/signals.py",
+      "size": 14685
+    },
+    {
+      "mtime": "2026-12-22T07:58:46.916082+08:00",
+      "path": "smartmuscle/phase/state.py",
+      "size": 19591
+    },
+    {
+      "mtime": "2026-12-22T07:58:35.916070+08:00",
+      "path": "smartmuscle/phase/types.py",
+      "size": 13591
+    },
+    {
+      "mtime": "2026-12-22T08:00:48.902997+08:00",
+      "path": "tests/unit/A11/a11_batch7_06_helpers.py",
+      "size": 1911
+    },
+    {
+      "mtime": "2026-12-22T08:00:48.908373+08:00",
+      "path": "tests/unit/A11/test_a11_batch7_06_upstream.py",
+      "size": 13131
+    },
+    {
+      "mtime": "2026-12-22T08:00:21.332378+08:00",
+      "path": "tests/unit/A11/test_a11_state_contract.py",
+      "size": 16409
+    }
+  ],
+  "a11_outside_scope_writes": [],
+  "authorized_paths": [
+    "smartmuscle/phase/",
+    "tests/unit/A11/",
+    "docs/modules/A11.md",
+    "experiments/A11/",
+    "reports/handoff/A11_交接报告.md",
+    "configs/A11/"
+  ],
+  "bytecode_cache_cleanup": {
+    "created_by": "manual py_compile during local inspection",
+    "note": "No Python bytecode remains; all official runs used -B and PYTHONDONTWRITEBYTECODE=1.",
+    "path": "smartmuscle/phase/__pycache__",
+    "removed": true
+  },
+  "notes": [
+    "A11 只改 smartmuscle/phase、tests/unit/A11、experiments/A11/batch7_06、docs/modules/A11.md、reports/handoff/A11_交接报告.md；config 未改。",
+    "reports/parallel06 与 reports/codex_review 只读；未改上游 A09/A10/A13、A00、原 App、任务书、公共契约或验收基线。",
+    "未联网、未安装、未登录、未起代理、未提交 Git、未运行生产接管。"
+  ],
+  "observed_concurrent_other_roles": {
+    "count": 96,
+    "groups": {
+      "configs/A16": 2,
+      "configs/A17": 1,
+      "configs/runtime": 1,
+      "deployment": 3,
+      "docs/modules": 2,
+      "experiments/A00": 3,
+      "experiments/A16": 19,
+      "experiments/A17": 54,
+      "reports/handoff": 2,
+      "smartmuscle": 4,
+      "tests/pipeline": 1,
+      "tests/unit": 4
+    },
+    "note": "同一目录并行其他角色/评审/A17 等改动；A11 未修改、未回滚，不归属 A11。"
+  },
+  "review_dir_readonly": true,
+  "role": "A11",
+  "schema_version": "a11.batch7_06.scope_audit.v1",
+  "scope_ok": true,
+  "session_start_cutoff": "2026-12-22T07:56:00+08:00",
+  "task": "第二轮接口兼容回归 batch7_06"
+}

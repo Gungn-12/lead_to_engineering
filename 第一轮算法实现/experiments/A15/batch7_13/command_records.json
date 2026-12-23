@@ -1,0 +1,163 @@
+{
+  "schema_version": "a15.batch7_13.commands.v1",
+  "role": "A15",
+  "batch": "batch7_13",
+  "started_at": "2026-12-23T09:24:49.902+08:00",
+  "ended_at": "2026-12-23T09:24:51.020+08:00",
+  "outer_invocation": {
+    "argv": [
+      "/opt/anaconda3/bin/python3",
+      "-B",
+      "experiments/A15/batch7_13/run_validation.py"
+    ],
+    "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+    "env_overrides": {
+      "TMPDIR": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A15/batch7_13/tmp",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "note": "outer stdout/stderr are logs/run_validation.stdout.txt and .stderr.txt; this record is written inside runner"
+  },
+  "readonly_inputs": [
+    "reports/codex_review/batch7_13/A00集成复核验收.md",
+    "reports/codex_review/batch7_13/history_probe.py",
+    "reports/codex_review/batch7_13/history_probe.json",
+    "experiments/A00/batch7_12/historical_failures.json",
+    "00_任务管理/DeepSeek任务书/A15_同侧协同与双侧配对.md",
+    "smartmuscle/coordination/__init__.py",
+    "smartmuscle/coordination/config.py",
+    "smartmuscle/coordination/errors.py",
+    "smartmuscle/coordination/inputs.py",
+    "smartmuscle/coordination/models.py",
+    "smartmuscle/coordination/pairing.py",
+    "smartmuscle/coordination/synergy.py",
+    "smartmuscle/coordination/delays.py",
+    "smartmuscle/coordination/state.py",
+    "smartmuscle/repetitions/__init__.py",
+    "smartmuscle/repetitions/ledger.py",
+    "smartmuscle/repetitions/evidence.py",
+    "smartmuscle/repetitions/models.py",
+    "smartmuscle/repetitions/config.py",
+    "smartmuscle/repetitions/grouping.py",
+    "smartmuscle/repetitions/errors.py",
+    "smartmuscle/repetitions/splitting.py",
+    "tests/unit/A15/a15_helpers.py",
+    "tests/unit/A15/test_stateful_ledger.py",
+    "tests/unit/A15/test_a09_receipts.py",
+    "tests/unit/A15/test_pairing_required.py",
+    "tests/unit/A09/test_pairing_revision.py",
+    "tests/integration/a18_acceptance/batch6.py",
+    "experiments/A15/reproduce_a09_integration.py",
+    "experiments/A15/unresolved_interface_gap.json",
+    "configs/A15/coordination.v1.json",
+    "configs/A15/README.md",
+    "docs/modules/A09.md",
+    "docs/modules/A15.md",
+    "contracts/v1/INTERFACES.md",
+    "contracts/v1/OBJECT_DICTIONARY.md"
+  ],
+  "input_sha256_before_path": "experiments/A15/batch7_13/input_sha256_before.json",
+  "input_sha256_after_path": "experiments/A15/batch7_13/input_sha256_after.json",
+  "readonly_inputs_unchanged": true,
+  "commands": [
+    {
+      "id": "pytest_a15_required_three_files",
+      "description": "Task-required A15 stateful/receipt/pairing tests, no cacheprovider, no bytecode",
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "--junitxml",
+        "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A15/batch7_13/logs/pytest_a15_required.xml",
+        "tests/unit/A15/test_stateful_ledger.py",
+        "tests/unit/A15/test_a09_receipts.py",
+        "tests/unit/A15/test_pairing_required.py"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "env_overrides": {
+        "TMPDIR": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A15/batch7_13/tmp",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "started_at": "2026-12-23T09:24:49.904+08:00",
+      "ended_at": "2026-12-23T09:24:50.303+08:00",
+      "exit_code": 0,
+      "stdout_path": "experiments/A15/batch7_13/logs/pytest_a15_required.stdout.txt",
+      "stderr_path": "experiments/A15/batch7_13/logs/pytest_a15_required.stderr.txt",
+      "stdout_sha256": "5207605b42ba581dfe80315bc840ec778ce5814bb1e43f7cf06ae530fc38329a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "pytest_a09_pairing_revision_targeted",
+      "description": "Read-related A09-B7-R5 pairing revision tests only (targeted, not full suite or formal acceptance)",
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "--junitxml",
+        "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A15/batch7_13/logs/pytest_a09_pairing_revision.xml",
+        "tests/unit/A09/test_pairing_revision.py"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "env_overrides": {
+        "TMPDIR": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A15/batch7_13/tmp",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "started_at": "2026-12-23T09:24:50.304+08:00",
+      "ended_at": "2026-12-23T09:24:50.783+08:00",
+      "exit_code": 0,
+      "stdout_path": "experiments/A15/batch7_13/logs/pytest_a09_pairing_revision.stdout.txt",
+      "stderr_path": "experiments/A15/batch7_13/logs/pytest_a09_pairing_revision.stderr.txt",
+      "stdout_sha256": "81108a92bcc52f41180f3cf3a65af08f91f01b9f5c90e72e48dfb28107b64320",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "a15_batch7_13_probe",
+      "description": "Synthetic in-memory A15 production snapshot vs real A09-B7-R5 pairing trace",
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "experiments/A15/batch7_13/probe_pairing_production.py"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "env_overrides": {
+        "TMPDIR": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A15/batch7_13/tmp",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "started_at": "2026-12-23T09:24:50.784+08:00",
+      "ended_at": "2026-12-23T09:24:50.993+08:00",
+      "exit_code": 2,
+      "stdout_path": "experiments/A15/batch7_13/logs/probe.stdout.txt",
+      "stderr_path": "experiments/A15/batch7_13/logs/probe.stderr.txt",
+      "stdout_sha256": "10b041b521118fe9bec832d03064690630106c08af6c30edc13aea6504cb478c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "verify_artifact_structure",
+      "description": "Validate trace schema/null reasons/check counts/probe failure set and focused pytest XML counts",
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "experiments/A15/batch7_13/verify_evidence.py"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "env_overrides": {
+        "TMPDIR": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A15/batch7_13/tmp",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "started_at": "2026-12-23T09:24:50.997+08:00",
+      "ended_at": "2026-12-23T09:24:51.020+08:00",
+      "exit_code": 0,
+      "stdout_path": "experiments/A15/batch7_13/logs/verify_evidence.stdout.txt",
+      "stderr_path": "experiments/A15/batch7_13/logs/verify_evidence.stderr.txt",
+      "stdout_sha256": "3f3aa19399fab167463e97c3be1530b36294f517a2d2ea58eabcfbabdfc51289",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+ "schema_version": "a18.acceptance.batch7_overall.evidence_index.v1",
+ "by_id": {
+  "A17-01": {
+   "evidence": [
+    {
+     "path": "experiments/A18/batch7_7a/node_parity_7a_result.json",
+     "sha256": "2116790ff40ad47f82c104e76a5d3519f21d2390821db3b49f45e08fbeebab6a"
+    },
+    {
+     "path": "experiments/A18/batch7_7b/parity_7b_result_from_A18_mirror.json",
+     "sha256": "21bb7d304e8bdb94cb05bbe511957ee338947e0139a41eae7b253cbef0ce5a44"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/parity_7c_result_from_A18_mirror.json",
+     "sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0"
+    },
+    {
+     "path": "docs/modules/A17.md",
+     "sha256": "3d638b08ea62365468e1666fca2d34d6f760c76834cd16e268b9d56d0349bc38"
+    },
+    {
+     "path": "reports/handoff/A17_交接报告.md",
+     "sha256": "dbb46a9d82af17ad157e03b279ad4553e3433bc53d43c9a8ba1e58f83d821c54"
+    }
+   ]
+  },
+  "A17-02": {
+   "evidence": [
+    {
+     "path": "experiments/A18/batch7_7a/node_facts_7a.json",
+     "sha256": "43f22548463a37889d01666bc70132d300200b6ff48be0715b189f1a208ca75b"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/independent_7c_probe.json",
+     "sha256": "3e38cf226685655b31c98e7b7f732f8bcf6fe24b0991d5935ccfa8d0271f92bc"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/node_7c_prompt_result_from_A18_mirror.json",
+     "sha256": "59fb812379c3b6a11ffe3957b5aafc976df8fdc3f42dbbfd4d758c9f254ee95f"
+    },
+    {
+     "path": "experiments/A17/7a/failure_inputs_7a.json",
+     "sha256": "3bd5aaf4767a5f8af3c6bdff81a1ac2f2f149a26d6a40e404f464347801e9dce"
+    }
+   ]
+  },
+  "A17-03": {
+   "evidence": [
+    {
+     "path": "experiments/A17/7a/source_audit_7a.json",
+     "sha256": "57c25bef3915c9165e9dc62bb1e95bbb158461d3c240720f8ef40992137538d0"
+    },
+    {
+     "path": "experiments/A17/7a/source_audit_7a.json",
+     "sha256": "57c25bef3915c9165e9dc62bb1e95bbb158461d3c240720f8ef40992137538d0"
+    },
+    {
+     "path": "experiments/A17/7c/w_unchanged_7c.json",
+     "sha256": "dee641fea796f2d23017b7eeb5720af67ed6e43b5579aaf56ebeeaa3523b582a"
+    },
+    {
+     "path": "docs/modules/A17.md",
+     "sha256": "3d638b08ea62365468e1666fca2d34d6f760c76834cd16e268b9d56d0349bc38"
+    }
+   ]
+  },
+  "A17-04": {
+   "evidence": [
+    {
+     "path": "experiments/A18/batch7_7a/summary.md",
+     "sha256": null,
+     "missing": true
+    },
+    {
+     "path": "experiments/A18/batch7_7b/node_test_7b_mirror.log",
+     "sha256": "a9f4ca4107d140f7cbac32ea1e8deef0a5a4e3d7083f7d49ce76eb6b8704e3b6"
+    },
+    {
+     "path": "experiments/A18/batch7_7c/pytest_A18_all.log",
+     "sha256": "ba717e4c76bef1906f50a39880cf645ac92cf708ffc1720e2571186283113379"
+    },
+    {
+     "path": "docs/modules/A17.md",
+     "sha256": "3d638b08ea62365468e1666fca2d34d6f760c76834cd16e268b9d56d0349bc38"
+    }
+   ]
+  }
+ },
+ "key_paths": {
+  "summary": "reports/acceptance/A18_batch7_overall_round1/summary.md",
+  "7A": "reports/acceptance/A18_batch7_7a_round1/summary.md",
+  "7B": "reports/acceptance/A18_batch7_7b_round1/summary.md",
+  "7C": "reports/acceptance/A18_batch7_7c_round1/summary.md",
+  "A00_integration": "docs/integration/batch7_integration.md",
+  "A00_baseline": "experiments/A00/batch7_integration/batch8_baseline_digest.v1.json",
+  "A00_no_scale": "experiments/A00/batch7_integration/no_scale_chain_audit.json",
+  "checklist": "00_任务管理/02_验收清单.md",
+  "algorithm_inventory": "reports/acceptance/A18_batch6_round1/algorithm_inventory.json",
+  "tests": "experiments/A18/batch7_overall/test_summary.json"
+ }
+}

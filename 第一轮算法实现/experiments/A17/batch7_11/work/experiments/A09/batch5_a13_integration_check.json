@@ -1,0 +1,121 @@
+{
+ "schema_version": "a09.batch5.a13_integration_check.v1",
+ "module_version": "A09-B5-R1",
+ "a13_module_version": "A13-B5-R1",
+ "contract_version": "1.0.0",
+ "evidence_level": "synthetic_a13_keypoints_through_real_a13_and_real_a09",
+ "note": "A13 synthetic keypoint frames; no real video/keypoint data exists. A09 is the only count writer.",
+ "checks_total": 21,
+ "checks_passed": 21,
+ "checks": [
+  {
+   "name": "a13_single_candidate_count_is_one",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "a13_candidate_is_tentative_uncountable",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "a13_candidate_is_a01_valid",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "a09_event_is_a01_valid",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "a09_event_source_is_a13_camera",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "a13_candidate_replay_is_idempotent",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "two_a13_cameras_plus_arm_ring_is_one_event",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "three_sources_are_distinct_provenance_sources",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "three_source_candidate_ids_include_both_a13_candidates",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "three_source_dedupe_not_same_source_copy",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "two_vision_sources_only_still_one_event",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "a13_full_occlusion_emits_no_candidate",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "a13_occlusion_evidence_is_explicit_unavailable",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "occlusion_does_not_block_independent_main_path",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "a13_partial_occlusion_emits_only_visible_cycle_candidate",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "occluded_cycle_main_plus_visible_cycle_vision_are_two_events",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "no_vision_input_main_path_counts_independently",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "a13_exports_no_count_owner_entry",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "a13_pure_candidate_generation_does_not_mutate_a09_counts",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "a00_notice_carries_full_fields",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "a00_b4_adapter_accepts_to_a00_notice",
+   "ok": true,
+   "detail": null
+  }
+ ],
+ "commands": [
+  "PYTHONDONTWRITEBYTECODE=1 python3 -B experiments/A09/run_a13_integration_check.py",
+  "PYTHONDONTWRITEBYTECODE=1 python3 -B -m pytest -p no:cacheprovider tests/unit/A09/ -q"
+ ]
+}

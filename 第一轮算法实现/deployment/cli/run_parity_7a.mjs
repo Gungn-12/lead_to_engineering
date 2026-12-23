@@ -25,7 +25,9 @@ const E = path.resolve(HERE, "../..");
 
 const FIXED_INPUT = "experiments/A00/batch7_prepare/fixed_replay_input.v1.json";
 const PY_EXPECTED = "experiments/A00/batch7_prepare/python_expected_outputs.v1.json";
-const DEFAULT_OUT = "experiments/A17/7a/node_parity_7a_result.json";
+const DEFAULT_OUT = process.env.A17_EVIDENCE_DIR
+  ? path.join(path.resolve(E, process.env.A17_EVIDENCE_DIR), "node_parity_7a_result.json")
+  : "experiments/A17/7a/node_parity_7a_result.json";
 
 function sha256(buf) {
   return crypto.createHash("sha256").update(buf).digest("hex");

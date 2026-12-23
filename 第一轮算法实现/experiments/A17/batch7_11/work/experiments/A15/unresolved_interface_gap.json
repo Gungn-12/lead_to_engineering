@@ -1,0 +1,180 @@
+{
+  "id": "A15-B6-GAP-01",
+  "severity": "medium",
+  "owner": "A09 (receipt revision/retract API); A15 state already recomputes",
+  "task_claim": "T4 can revise pairing; A09 is the sole writer",
+  "minimal_synthetic_input": {
+    "right": [
+      [
+        1000.0,
+        2200.0,
+        "rep-R1"
+      ],
+      [
+        3000.0,
+        4200.0,
+        "rep-R2"
+      ]
+    ],
+    "left_revision_1": [
+      1020.0,
+      2220.0,
+      "rep-L1",
+      1
+    ],
+    "left_revision_2": [
+      3020.0,
+      4220.0,
+      "rep-L1",
+      2
+    ]
+  },
+  "a15_revision_result": {
+    "action": "revision_updated",
+    "new_matches": [
+      [
+        "rep-L1",
+        2,
+        "rep-R2",
+        1
+      ]
+    ],
+    "notes": [
+      "newer revision replaced older event; full history re-evaluated",
+      "requires_replay: prior matched receipt membership changed",
+      "new_finalized_receipts_available"
+    ]
+  },
+  "a09_first_written_counts": {
+    "completed_roundtrip": 3,
+    "event_units": 2,
+    "attempts": 0,
+    "non_target": 0,
+    "pending": 0,
+    "refused": 0,
+    "bilateral_groups": 1,
+    "by_side": {
+      "left": {
+        "completed_roundtrip": 1,
+        "attempts": 0,
+        "non_target": 0,
+        "pending": 0,
+        "refused": 0
+      },
+      "right": {
+        "completed_roundtrip": 2,
+        "attempts": 0,
+        "non_target": 0,
+        "pending": 0,
+        "refused": 0
+      },
+      "midline": {
+        "completed_roundtrip": 0,
+        "attempts": 0,
+        "non_target": 0,
+        "pending": 0,
+        "refused": 0
+      },
+      "unknown": {
+        "completed_roundtrip": 0,
+        "attempts": 0,
+        "non_target": 0,
+        "pending": 0,
+        "refused": 0
+      },
+      "not_applicable": {
+        "completed_roundtrip": 0,
+        "attempts": 0,
+        "non_target": 0,
+        "pending": 0,
+        "refused": 0
+      }
+    }
+  },
+  "a09_after_revision_ingest_counts": {
+    "completed_roundtrip": 3,
+    "event_units": 2,
+    "attempts": 0,
+    "non_target": 0,
+    "pending": 0,
+    "refused": 0,
+    "bilateral_groups": 1,
+    "by_side": {
+      "left": {
+        "completed_roundtrip": 1,
+        "attempts": 0,
+        "non_target": 0,
+        "pending": 0,
+        "refused": 0
+      },
+      "right": {
+        "completed_roundtrip": 2,
+        "attempts": 0,
+        "non_target": 0,
+        "pending": 0,
+        "refused": 0
+      },
+      "midline": {
+        "completed_roundtrip": 0,
+        "attempts": 0,
+        "non_target": 0,
+        "pending": 0,
+        "refused": 0
+      },
+      "unknown": {
+        "completed_roundtrip": 0,
+        "attempts": 0,
+        "non_target": 0,
+        "pending": 0,
+        "refused": 0
+      },
+      "not_applicable": {
+        "completed_roundtrip": 0,
+        "attempts": 0,
+        "non_target": 0,
+        "pending": 0,
+        "refused": 0
+      }
+    }
+  },
+  "a09_after_revision_receipt_results": [
+    {
+      "receipt_id": "ev-a15-bil-23e3aea52dd91d26a701c074",
+      "status": "unpaired",
+      "reason": "no_compatible_counterpart_within_limits",
+      "member_ids": [
+        "rep-R1"
+      ]
+    },
+    {
+      "receipt_id": "ev-a15-bil-6f9e99a2c5161e175cac5cbd",
+      "status": "grouped",
+      "group_id": "bil-bg-a15-6f9e99a2c5161e175cac5cbd",
+      "group_event_id": "bg-a15-6f9e99a2c5161e175cac5cbd",
+      "member_ids": [
+        "rep-L1",
+        "rep-R2"
+      ]
+    },
+    {
+      "receipt_id": "ev-a15-bil-72d584b471db8a008d1ffb15",
+      "status": "rejected",
+      "reason": "member_already_grouped",
+      "member_ids": [
+        "rep-L1",
+        "rep-R1"
+      ]
+    },
+    {
+      "receipt_id": "ev-a15-bil-a4b3168c5527ac371f4e4660",
+      "status": "unpaired",
+      "reason": "no_compatible_counterpart_within_limits",
+      "member_ids": [
+        "rep-R2"
+      ]
+    }
+  ],
+  "first_diff": "The A09 ledger still has the old rep-L1+rep-R1 group; the new rep-L1(rev2)+rep-R2 receipt is rejected member_already_grouped. Counts remain those of the old pairing.",
+  "workaround": "A15 emits a new pairing_version/receipt id and marks requires_replay.  Rebuild a fresh A09 ledger from the complete full-history side candidates/evidence, then ingest only the new final receipt set; do not patch A09 files or manually ungroup.",
+  "required_followup": "A09 to accept receipt revision/supersedes or offer an atomic set rebuild API for changed bilateral relation membership."
+}

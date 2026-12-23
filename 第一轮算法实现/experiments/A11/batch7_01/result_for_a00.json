@@ -1,0 +1,44 @@
+{
+  "after": {
+    "a11_group": "69 passed in 0.92s",
+    "evidence": "experiments/A11/batch7_01/a11_group_after.log",
+    "result_xml": {
+      "errors": "0",
+      "failures": "0",
+      "hostname": "huanglerandeMacBook-Pro.local",
+      "name": "pytest",
+      "skipped": "0",
+      "tests": "69",
+      "time": "0.924",
+      "timestamp": "2026-12-21T20:00:46.437167+08:00"
+    },
+    "targeted_p6": "1 passed in 0.86s"
+  },
+  "before": {
+    "evidence": "experiments/A11/batch7_01/p6_before.log",
+    "first_deviation": "assert A09_VERSION == A09-B5-R1; actual A09-B6-R1",
+    "result": "1 failed in 0.84s",
+    "target": "tests/unit/A11/test_a11_batch5_integration.py::test_real_a09_b5_events_a10_b5_class_and_a13_minimum_drive_a11_curl_route"
+  },
+  "changed_test": "tests/unit/A11/test_a11_batch5_integration.py",
+  "contract_version": "1.0.0",
+  "full_repo_this_round": "not_run (instruction limits this repair to A11 whole-group regression)",
+  "issue": "P6",
+  "module_version": "A11-B5-R1",
+  "requires_rerun": {
+    "now": "No further A11 rerun is needed for the recorded A09-B6-R1 snapshot; the entire A11 group was rerun after the fix.",
+    "when": "If A09 (or A10/A13) changes its public contract/capability surface or its source tree hash from upstream_snapshot.json, rerun the entire A11 group before accepting."
+  },
+  "role": "A11",
+  "schema_version": "a11.batch7.p6_result_for_a00.v1",
+  "test_change": "Removed duplicate hard-coded A09-B5-R1 assertions. Added A01 contract-version checks, A09 public capability + actual event.to_record() validate_record checks, A10 class vocabulary/payload capability checks, A13 public capability and a11_elbow/actual visual behavior checks. Kept all routing/behavior assertions; no skip/xfail/deselect.",
+  "title": "Restore real A11 regression: replace stale A09 patch pin with contract/capability checks",
+  "upstream_snapshot": "experiments/A11/batch7_01/upstream_snapshot.json",
+  "versions_measured": {
+    "A09": "A09-B6-R1",
+    "A10": "A10-B5-R1",
+    "A11": "A11-B5-R1",
+    "A13": "A13-B5-R1",
+    "contract": "1.0.0"
+  }
+}

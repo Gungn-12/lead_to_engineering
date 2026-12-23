@@ -1,0 +1,24 @@
+{
+  "validation_valid": true,
+  "records_checked": 58,
+  "roundtrip_equal": true,
+  "metric": {
+    "id": "metric-mdf-rep1",
+    "value": null,
+    "unit": "Hz",
+    "quality": 0.0,
+    "status": "unavailable",
+    "reason": "window_too_short",
+    "source_ids": [
+      "stream-emg-1"
+    ]
+  },
+  "coverage_example": {
+    "sample_rate_hz": 500.0,
+    "sample_count": 5,
+    "coverage_right_ms": 10.0,
+    "last_sample_ms": 8.0,
+    "available_at_ms_of_base_coverage": 510.0
+  },
+  "null_and_zero_are_distinct": true
+}

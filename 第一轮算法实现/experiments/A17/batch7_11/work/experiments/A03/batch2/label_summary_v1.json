@@ -1,0 +1,16 @@
+{
+  "artifact_flagged_reps": 57,
+  "artifact_rows": 57,
+  "exercises": {
+    "bench": 632,
+    "curl": 645,
+    "fly": 643,
+    "lateral_raise": 626,
+    "shoulder_press": 627
+  },
+  "phase_rows": 9519,
+  "reference_end_rule": "end_ms = pause_start_ms (NOT raw end_ms)",
+  "rep_rows": 3173,
+  "subjects": 20,
+  "turn_rule": "turn_ms = ecc_start_ms (turn scoring only)"
+}

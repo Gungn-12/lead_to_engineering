@@ -1,0 +1,95 @@
+{
+  "written": [
+    "models/bundles/a10_emg_flex_ws_full/manifest.json",
+    "models/bundles/a10_emg_flex_ws_full/forest.json",
+    "models/bundles/a10_emg_flex_ws_full/manifest.sha256",
+    "models/bundles/a08_causal_streaming_emg/manifest.json",
+    "models/bundles/a08_causal_streaming_emg/forest.json",
+    "models/bundles/a08_causal_streaming_emg/manifest.sha256",
+    "models/bundles/a08_causal_streaming_imu/manifest.json",
+    "models/bundles/a08_causal_streaming_imu/forest.json",
+    "models/bundles/a08_causal_streaming_imu/manifest.sha256",
+    "models/bundles/a08_causal_streaming_flex/manifest.json",
+    "models/bundles/a08_causal_streaming_flex/forest.json",
+    "models/bundles/a08_causal_streaming_flex/manifest.sha256",
+    "models/bundles/a08_causal_streaming_emg_imu/manifest.json",
+    "models/bundles/a08_causal_streaming_emg_imu/forest.json",
+    "models/bundles/a08_causal_streaming_emg_imu/manifest.sha256",
+    "models/bundles/a08_causal_streaming_emg_flex/manifest.json",
+    "models/bundles/a08_causal_streaming_emg_flex/forest.json",
+    "models/bundles/a08_causal_streaming_emg_flex/manifest.sha256",
+    "models/bundles/a08_causal_streaming_imu_flex/manifest.json",
+    "models/bundles/a08_causal_streaming_imu_flex/forest.json",
+    "models/bundles/a08_causal_streaming_imu_flex/manifest.sha256",
+    "models/bundles/a08_causal_streaming_emg_imu_flex/manifest.json",
+    "models/bundles/a08_causal_streaming_emg_imu_flex/forest.json",
+    "models/bundles/a08_causal_streaming_emg_imu_flex/manifest.sha256",
+    "models/bundles/bundle_index.json"
+  ],
+  "bundles": [
+    {
+      "bundle_id": "a10_emg_flex_ws_full",
+      "n_trees": 100,
+      "n_nodes": 89404,
+      "n_leaves": 44752,
+      "forest_sha256": "0e274fb63f99d89f0d05eb56da6d6249e764f63b148081644b4df78fb5b6d964",
+      "forest_bytes": 6587799
+    },
+    {
+      "bundle_id": "a08_causal_streaming_emg",
+      "n_trees": 36,
+      "n_nodes": 9996,
+      "n_leaves": 5016,
+      "forest_sha256": "ae763ee1a82a7ae87369c187e84513c0646f30059f29ebb1742ad8e94e216501",
+      "forest_bytes": 546446
+    },
+    {
+      "bundle_id": "a08_causal_streaming_imu",
+      "n_trees": 36,
+      "n_nodes": 8986,
+      "n_leaves": 4511,
+      "forest_sha256": "35f3c154e8d2547eeded8a995eb5aafe80cbb22ee17d60f07836485ad7ffaeed",
+      "forest_bytes": 496373
+    },
+    {
+      "bundle_id": "a08_causal_streaming_flex",
+      "n_trees": 36,
+      "n_nodes": 6148,
+      "n_leaves": 3092,
+      "forest_sha256": "8c7d3b89da09de0af3a16447aeb1302f9c756c96a51b3b9c1f38e97f54c8ab1c",
+      "forest_bytes": 338691
+    },
+    {
+      "bundle_id": "a08_causal_streaming_emg_imu",
+      "n_trees": 36,
+      "n_nodes": 6444,
+      "n_leaves": 3240,
+      "forest_sha256": "7c688018c6a881b2315ec0408775a884f167f14a733c6617377c07616d6fa43c",
+      "forest_bytes": 353433
+    },
+    {
+      "bundle_id": "a08_causal_streaming_emg_flex",
+      "n_trees": 36,
+      "n_nodes": 6790,
+      "n_leaves": 3413,
+      "forest_sha256": "9b21c841b2f59c51d422fc5e240969cb3d11a2d95137fc1137f592a49181fc3d",
+      "forest_bytes": 370621
+    },
+    {
+      "bundle_id": "a08_causal_streaming_imu_flex",
+      "n_trees": 36,
+      "n_nodes": 5530,
+      "n_leaves": 2783,
+      "forest_sha256": "184644c3ba6d49d727d24ad9f884951344e95daeb5b37cffc80cd302b1fd935c",
+      "forest_bytes": 303541
+    },
+    {
+      "bundle_id": "a08_causal_streaming_emg_imu_flex",
+      "n_trees": 36,
+      "n_nodes": 5148,
+      "n_leaves": 2592,
+      "forest_sha256": "52cdf33aa4d2b6524b384309ca8a492d37116e550beb66d3086c9752b757fb50",
+      "forest_bytes": 281831
+    }
+  ]
+}

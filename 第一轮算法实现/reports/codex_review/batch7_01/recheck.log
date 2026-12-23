@@ -1,0 +1,80 @@
+...........................................................F............ [  5%]
+........................................................................ [ 10%]
+........................................................................ [ 16%]
+........................................................................ [ 21%]
+........................................................................ [ 27%]
+........................................................................ [ 32%]
+........................................................................ [ 38%]
+........................................................................ [ 43%]
+........................................................................ [ 49%]
+.................................................................F...... [ 54%]
+........................................................................ [ 60%]
+........................................................................ [ 65%]
+........................................................................ [ 71%]
+........................................................................ [ 76%]
+........................................................................ [ 82%]
+........................................................................ [ 87%]
+........................................................................ [ 93%]
+..........................F......F.F..F................................. [ 98%]
+....................                                                     [100%]
+=================================== FAILURES ===================================
+_______________ test_expected_values_regenerate_byte_identically _______________
+tests/regression/test_a18_acceptance_regression.py:33: in test_expected_values_regenerate_byte_identically
+    assert proc.returncode == 0, (proc.stdout[-2000:], proc.stderr[-2000:])
+E   AssertionError: ('OK tests/fixtures/acceptance/expected/coverage_cases.v1.json
+E     OK tests/fixtures/acceptance/expected/box_closure_case...usal/future_tamper_case.v1.json
+E     OK tests/fixtures/acceptance/counterexamples/causal/label_shuffle_case.v1.json
+E     ', '')
+E   assert 1 == 0
+E    +  where 1 = CompletedProcess(args=['/opt/anaconda3/bin/python3', '-B', 'experiments/A18/batch2_round1/build_expected.py'], returnc...ture_tamper_case.v1.json\nOK tests/fixtures/acceptance/counterexamples/causal/label_shuffle_case.v1.json\n', stderr='').returncode
+__ test_real_a09_b5_events_a10_b5_class_and_a13_minimum_drive_a11_curl_route ___
+tests/unit/A11/test_a11_batch5_integration.py:83: in test_real_a09_b5_events_a10_b5_class_and_a13_minimum_drive_a11_curl_route
+    assert A09_VERSION == "A09-B5-R1"
+E   AssertionError: assert 'A09-B6-R1' == 'A09-B5-R1'
+E     
+E     - A09-B5-R1
+E     ?      ^
+E     + A09-B6-R1
+E     ?      ^
+______________ test_batch7c_summary_scope_and_no_false_end_to_end ______________
+tests/unit/A18/test_batch7_7c_acceptance.py:22: in test_batch7c_summary_scope_and_no_false_end_to_end
+    assert result["summary"] == {"total": 11, "pass": 8, "fail": 0, "blocked": 1, "not_run": 2, "not_applicable": 0}
+E   AssertionError: assert {'blocked': 1..._run': 2, ...} == {'blocked': 1..._run': 2, ...}
+E     
+E     Omitting 4 identical items, use -vv to show
+E     Differing items:
+E     {'pass': 7} != {'pass': 8}
+E     {'fail': 1} != {'fail': 0}
+E     Use -v to get more diff
+___________________ test_batch7c_regressions_and_W_unchanged ___________________
+tests/unit/A18/test_batch7_7c_acceptance.py:140: in test_batch7c_regressions_and_W_unchanged
+    assert w == {"w_files_checked": 5, "w_hashes_match_7a": True, "w_record_all_unchanged": True,
+E   AssertionError: assert {'patch_promp...a': True, ...} == {'patch_promp...a': True, ...}
+E     
+E     Omitting 3 identical items, use -vv to show
+E     Differing items:
+E     {'patch_shadow_dryrun_exit': 1} != {'patch_shadow_dryrun_exit': 0}
+E     {'patch_prompt_dryrun_exit': 1} != {'patch_prompt_dryrun_exit': 0}
+E     Use -v to get more diff
+___________________ test_batch7c_tampered_expected_detected ____________________
+tests/unit/A18/test_batch7_7c_acceptance.py:168: in test_batch7c_tampered_expected_detected
+    assert r["summary"]["fail"] == 1
+E   assert 2 == 1
+_____________________ test_batch7_overall_round_summaries ______________________
+tests/unit/A18/test_batch7_overall_acceptance.py:33: in test_batch7_overall_round_summaries
+    assert result["round_summaries"]["7C"]["summary"] == {"total": 11, "pass": 8, "fail": 0, "blocked": 1, "not_run": 2, "not_applicable": 0}
+E   AssertionError: assert {'blocked': 1..._run': 2, ...} == {'blocked': 1..._run': 2, ...}
+E     
+E     Omitting 4 identical items, use -vv to show
+E     Differing items:
+E     {'pass': 7} != {'pass': 8}
+E     {'fail': 1} != {'fail': 0}
+E     Use -v to get more diff
+=========================== short test summary info ============================
+FAILED tests/regression/test_a18_acceptance_regression.py::test_expected_values_regenerate_byte_identically
+FAILED tests/unit/A11/test_a11_batch5_integration.py::test_real_a09_b5_events_a10_b5_class_and_a13_minimum_drive_a11_curl_route
+FAILED tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_summary_scope_and_no_false_end_to_end
+FAILED tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_regressions_and_W_unchanged
+FAILED tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_tampered_expected_detected
+FAILED tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_round_summaries
+6 failed, 1310 passed in 39.99s

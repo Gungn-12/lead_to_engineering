@@ -1,0 +1,17 @@
+.....................F                                                   [100%]
+=================================== FAILURES ===================================
+______________ test_7c_production_has_no_qualified_takeover_path _______________
+
+    def test_7c_production_has_no_qualified_takeover_path():
+        cfg = read_json(CFG)
+        assert cfg["qualified_takeover_paths"] == []
+        assert cfg["modes"]["takeover"].startswith("present in RuntimeModeController")
+>       assert "not implemented" in " ".join(cfg["capability_classification"]["not_implemented"])
+E       AssertionError: assert 'not implemented' in 'production takeover (qualified_takeover_paths empty; no JS A09/A16 end-to-end outlet) W App actual wiring (two un-app.../WebView bundle of deployment/src audio device output (only speak-once scheduling decision; no audio call) A19 / scale'
+E        +  where 'production takeover (qualified_takeover_paths empty; no JS A09/A16 end-to-end outlet) W App actual wiring (two un-app.../WebView bundle of deployment/src audio device output (only speak-once scheduling decision; no audio call) A19 / scale' = <built-in method join of str object at 0x100bb4fa8>(['production takeover (qualified_takeover_paths empty; no JS A09/A16 end-to-end outlet)', 'W App actual wiring (two un...w bundle of deployment/src', 'audio device output (only speak-once scheduling decision; no audio call)', 'A19 / scale'])
+E        +    where <built-in method join of str object at 0x100bb4fa8> = ' '.join
+
+tests/unit/A17/test_a17_7c.py:109: AssertionError
+=========================== short test summary info ============================
+FAILED tests/unit/A17/test_a17_7c.py::test_7c_production_has_no_qualified_takeover_path
+1 failed, 21 passed in 2.32s

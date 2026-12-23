@@ -1,0 +1,65 @@
+{
+  "note": "negative controls = expected refusals, not defects; minimal input -> first divergence (null + reason)",
+  "cases": [
+    {
+      "id": "near_zero_reference",
+      "minimal_input": {
+        "reference_velocity_mps": 0.001,
+        "current_velocity_mps": 0.4
+      },
+      "expected": "null velocity_loss_pct with invalid_ref_velocity",
+      "actual_status": "unavailable",
+      "first_divergence_or_reason": "invalid_ref_velocity",
+      "actual_vl": null
+    },
+    {
+      "id": "insufficient_reference",
+      "minimal_input": "experiments/A16/round1/reference_insufficient.snapshot.json + current 0.4 m/s",
+      "expected": "pending, no back-filled reference",
+      "actual_status": "pending",
+      "first_divergence_or_reason": "insufficient_valid_repetitions",
+      "actual_reference_velocity": null
+    },
+    {
+      "id": "time_angle_only",
+      "minimal_input": "real A13 Trajectory (elbow angle + t_ms, no position_m)",
+      "expected": "no m/s",
+      "actual_status": "unavailable",
+      "first_divergence_or_reason": "linear_displacement_unavailable",
+      "actual_current_velocity": null
+    },
+    {
+      "id": "uncalibrated_pixel_scale",
+      "minimal_input": "pixel COM + elbow + gravity_direction, no meters_per_pixel",
+      "expected": "absolute moment null; relative lever review only",
+      "actual_status": "unavailable",
+      "first_divergence_or_reason": "uncalibrated_scale",
+      "actual_moment_nm": null
+    },
+    {
+      "id": "wrist_only_com",
+      "minimal_input": "wrist_px only (no dumbbell_center_px) + elbow + scale",
+      "expected": "no absolute moment; wrist point is not COM",
+      "actual_status": "unavailable",
+      "first_divergence_or_reason": "com_unavailable_wrist_not_com",
+      "actual_moment_nm": null
+    },
+    {
+      "id": "missing_load",
+      "minimal_input": "load=None with valid 0.3 m lever geometry",
+      "expected": "no absolute moment",
+      "actual_status": "unavailable",
+      "first_divergence_or_reason": "load_missing",
+      "actual_moment_nm": null
+    },
+    {
+      "id": "bare_tetrad_without_order",
+      "minimal_input": {
+        "target_tempo": "2-1-3-0"
+      },
+      "expected": "no phase assignment guessed",
+      "actual_status": "unavailable",
+      "first_divergence_or_reason": "tempo_order_missing"
+    }
+  ]
+}

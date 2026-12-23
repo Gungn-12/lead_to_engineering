@@ -1,0 +1,83 @@
+{
+  "removed": [
+    "tests.pipeline.test_offline_assembly::test_nonfinite_or_missing_coverage_metadata_rejected[available_at_ms-None]",
+    "tests.pipeline.test_offline_assembly::test_nonfinite_or_missing_coverage_metadata_rejected[available_at_ms-nan]",
+    "tests.pipeline.test_offline_assembly::test_nonfinite_or_missing_coverage_metadata_rejected[coverage_right_ms-None]",
+    "tests.pipeline.test_offline_assembly::test_nonfinite_or_missing_coverage_metadata_rejected[coverage_right_ms-nan]",
+    "tests.pipeline.test_offline_assembly::test_nonfinite_or_missing_coverage_metadata_rejected[sample_count-None]",
+    "tests.pipeline.test_offline_assembly::test_nonfinite_or_missing_coverage_metadata_rejected[sample_count-nan]"
+  ],
+  "added": [
+    "tests.pipeline.test_offline_assembly::test_delayed_available_time_is_still_rejected_both_entries[chunks]",
+    "tests.pipeline.test_offline_assembly::test_delayed_available_time_is_still_rejected_both_entries[offline]",
+    "tests.pipeline.test_offline_assembly::test_missing_or_none_timestamps_report_the_actual_channel[chunks-bad_item-emg]",
+    "tests.pipeline.test_offline_assembly::test_missing_or_none_timestamps_report_the_actual_channel[chunks-bad_item-flex]",
+    "tests.pipeline.test_offline_assembly::test_missing_or_none_timestamps_report_the_actual_channel[chunks-bad_item-imu]",
+    "tests.pipeline.test_offline_assembly::test_missing_or_none_timestamps_report_the_actual_channel[chunks-none-emg]",
+    "tests.pipeline.test_offline_assembly::test_missing_or_none_timestamps_report_the_actual_channel[chunks-none-flex]",
+    "tests.pipeline.test_offline_assembly::test_missing_or_none_timestamps_report_the_actual_channel[chunks-none-imu]",
+    "tests.pipeline.test_offline_assembly::test_missing_or_none_timestamps_report_the_actual_channel[offline-bad_item-emg]",
+    "tests.pipeline.test_offline_assembly::test_missing_or_none_timestamps_report_the_actual_channel[offline-bad_item-flex]",
+    "tests.pipeline.test_offline_assembly::test_missing_or_none_timestamps_report_the_actual_channel[offline-bad_item-imu]",
+    "tests.pipeline.test_offline_assembly::test_missing_or_none_timestamps_report_the_actual_channel[offline-none-emg]",
+    "tests.pipeline.test_offline_assembly::test_missing_or_none_timestamps_report_the_actual_channel[offline-none-flex]",
+    "tests.pipeline.test_offline_assembly::test_missing_or_none_timestamps_report_the_actual_channel[offline-none-imu]",
+    "tests.pipeline.test_offline_assembly::test_nonfinite_or_missing_coverage_metadata_rejected[chunks-available_at_ms-None]",
+    "tests.pipeline.test_offline_assembly::test_nonfinite_or_missing_coverage_metadata_rejected[chunks-available_at_ms-nan]",
+    "tests.pipeline.test_offline_assembly::test_nonfinite_or_missing_coverage_metadata_rejected[chunks-coverage_right_ms-None]",
+    "tests.pipeline.test_offline_assembly::test_nonfinite_or_missing_coverage_metadata_rejected[chunks-coverage_right_ms-nan]",
+    "tests.pipeline.test_offline_assembly::test_nonfinite_or_missing_coverage_metadata_rejected[chunks-sample_count-None]",
+    "tests.pipeline.test_offline_assembly::test_nonfinite_or_missing_coverage_metadata_rejected[chunks-sample_count-nan]",
+    "tests.pipeline.test_offline_assembly::test_nonfinite_or_missing_coverage_metadata_rejected[offline-available_at_ms-None]",
+    "tests.pipeline.test_offline_assembly::test_nonfinite_or_missing_coverage_metadata_rejected[offline-available_at_ms-nan]",
+    "tests.pipeline.test_offline_assembly::test_nonfinite_or_missing_coverage_metadata_rejected[offline-coverage_right_ms-None]",
+    "tests.pipeline.test_offline_assembly::test_nonfinite_or_missing_coverage_metadata_rejected[offline-coverage_right_ms-nan]",
+    "tests.pipeline.test_offline_assembly::test_nonfinite_or_missing_coverage_metadata_rejected[offline-sample_count-None]",
+    "tests.pipeline.test_offline_assembly::test_nonfinite_or_missing_coverage_metadata_rejected[offline-sample_count-nan]",
+    "tests.pipeline.test_offline_assembly::test_normal_native_session_reaches_detection_both_entries[chunks]",
+    "tests.pipeline.test_offline_assembly::test_normal_native_session_reaches_detection_both_entries[offline]"
+  ],
+  "changed_status": [],
+  "all_added_pass": true,
+  "error_lines_unchanged": true,
+  "anchor_equal": true,
+  "failures_match_agent": true,
+  "single_links_ok": true,
+  "chunks_links_ok": true,
+  "run_parity_7a": {
+    "total_checks": 86,
+    "passed": 86,
+    "failed": 0,
+    "ok": true
+  },
+  "run_7b_parity": {
+    "total_checks": 29,
+    "passed": 29,
+    "failed": 0,
+    "ok": true
+  },
+  "run_7c_parity": {
+    "total_checks": 23,
+    "passed": 23,
+    "failed": 0,
+    "ok": true
+  },
+  "run_7c_mode_check": {
+    "total_checks": 30,
+    "passed": 30,
+    "failed": 0,
+    "ok": true
+  },
+  "run_round2_parity": {
+    "total_checks": 33,
+    "passed": 33,
+    "failed": 0,
+    "ok": true
+  },
+  "run_round3_chain": {
+    "total_checks": 18,
+    "passed": 18,
+    "failed": 0,
+    "ok": true
+  }
+}

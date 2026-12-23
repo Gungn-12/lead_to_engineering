@@ -1,0 +1,48 @@
+{
+ "schema_version": "a18.batch7_13.h6_tamper_setdiff.v1",
+ "injection_in_memory_only": {
+  "7C-02.decision_deep_equal_count": 0
+ },
+ "baseline_summary": {
+  "total": 11,
+  "pass": 7,
+  "fail": 1,
+  "blocked": 1,
+  "not_run": 2,
+  "not_applicable": 0
+ },
+ "tampered_summary": {
+  "total": 11,
+  "pass": 6,
+  "fail": 2,
+  "blocked": 1,
+  "not_run": 2,
+  "not_applicable": 0
+ },
+ "baseline_failure_set": [
+  "7C-01"
+ ],
+ "tampered_failure_set": [
+  "7C-01",
+  "7C-02"
+ ],
+ "added_failure_set": [
+  "7C-02"
+ ],
+ "removed_failure_set": [],
+ "retained_failure_set": [
+  "7C-01"
+ ],
+ "7C-02_status_before": "pass",
+ "7C-02_status_after": "fail",
+ "baseline_failure_7C01_retained": true,
+ "tamper_detected_7C02": true,
+ "7C-02_first_deviation_from_tampered_result": {
+  "path": "7C-02.decision_deep_equal_count",
+  "expected": 0,
+  "actual": 14
+ },
+ "summary_fail_count_before": 1,
+ "summary_fail_count_after": 2,
+ "note": "Not only count: original 7C-01 stays fail; tamper adds 7C-02 only. No expected file outside memory was changed."
+}

@@ -1,0 +1,33 @@
+{
+  "checks": {
+    "control.0": true,
+    "control.1000": true,
+    "A17.-5": false,
+    "A17.-100": false,
+    "A17.reset": false,
+    "control.interrupted": true,
+    "control.retracted": true,
+    "control.prompted": true,
+    "A16.status_withdrawn": false,
+    "A16.status_cancelled": false,
+    "control.local.True": true,
+    "A16.other_session.True": false,
+    "control.local.False": true,
+    "A16.other_session.False": false,
+    "A09.replan.conflict": true,
+    "A09.replan.conflict_reverse": true,
+    "A09.replace.conflict": true,
+    "A09.replace.conflict_reverse": true
+  },
+  "failed": [
+    "A17.-5",
+    "A17.-100",
+    "A17.reset",
+    "A16.status_withdrawn",
+    "A16.status_cancelled",
+    "A16.other_session.True",
+    "A16.other_session.False"
+  ],
+  "clock_pairs": 30,
+  "clock_equal": 12
+}

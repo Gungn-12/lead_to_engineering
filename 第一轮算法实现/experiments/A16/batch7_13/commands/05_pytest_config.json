@@ -1,0 +1,24 @@
+{
+  "id": "05_pytest_config",
+  "argv": [
+    "/opt/anaconda3/bin/python3",
+    "-B",
+    "-m",
+    "pytest",
+    "-p",
+    "no:cacheprovider",
+    "-q",
+    "tests/unit/A16/test_a16_config_conditions.py"
+  ],
+  "command": "cd /Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现 && TMPDIR=/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A16/batch7_13/tmp PYTHONDONTWRITEBYTECODE=1 /opt/anaconda3/bin/python3 -B -m pytest -p no:cacheprovider -q tests/unit/A16/test_a16_config_conditions.py",
+  "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+  "started_at": "2026-12-23T09:19:12+08:00",
+  "ended_at": "2026-12-23T09:19:12+08:00",
+  "exit_code": 0,
+  "expected_exit": 0,
+  "ok": true,
+  "stdout_path": "experiments/A16/batch7_13/commands/05_pytest_config.stdout",
+  "stderr_path": "experiments/A16/batch7_13/commands/05_pytest_config.stderr",
+  "stdout_bytes": 99,
+  "stderr_bytes": 0
+}

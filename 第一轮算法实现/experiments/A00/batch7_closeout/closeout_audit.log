@@ -1,0 +1,17 @@
+{
+  "all_checks_ok": true,
+  "verdict": "blocked_not_all_passed",
+  "base_sha": "1f96240e93dfbfd3643e86613a13ad9b8c0ea198a5036b4f23c59f7dff76168e",
+  "checks": {
+    "a18_overall_not_pass": true,
+    "a18_7c_available": true,
+    "baseline_digest_sha_matches_a18": true,
+    "baseline_reference_source_matches": true,
+    "baseline_all_refs_checked": true,
+    "full_suite_rerun": true,
+    "excluding_stale_all_pass": true,
+    "no_scale_not_claimed_complete": true,
+    "a19_not_included": true,
+    "w_unchanged": true
+  }
+}

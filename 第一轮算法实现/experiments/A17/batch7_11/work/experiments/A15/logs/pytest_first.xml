@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="6" skipped="0" tests="50" time="0.204" timestamp="2026-12-21T10:07:18.983830+08:00" hostname="huanglerandeMacBook-Pro.local"><testcase classname="tests.unit.A15.test_a09_receipts" name="test_real_a09_ten_right_left_missing_fifth_writes_nine_groups_once_and_replay_does_not_recount" time="0.003"><failure message="AssertionError: assert ['rep-L1', 'r...'rep-L6', ...] == ['rep-L1', 'r...'rep-L6', ...]&#10;  &#10;  At index 1 diff: 'rep-L2' != 'rep-L10'&#10;  Use -v to get more diff">def test_real_a09_ten_right_left_missing_fifth_writes_nine_groups_once_and_replay_does_not_recount():
+        left, right = ten_right_missing_left_fifth()
+        left_starts = [event["start_ms"] for event in left]
+        right_starts = [event["start_ms"] for event in right]
+        ledger, enriched = a09_ledger_and_enriched_leaves(left_starts, right_starts)
+        view_before = ledger.active_reps()
+        assert len(view_before.side_leaves) == 19
+        assert view_before.counts.event_units == 19
+        assert view_before.counts.bilateral_groups == 0
+        boundaries_before = {
+            event.id: (event.start_ms, event.end_ms, event.revision)
+            for event in view_before.side_leaves
+        }
+    
+        left_events, right_events = split_for_pairing(enriched)
+        pairing = pair_bilateral(left_events, right_events, "synchronous", None)
+        assert pairing.status == "partial"
+        assert len(pairing.matches) == 9 and len(pairing.unpaired) == 1
+        assert all(member.startswith("rep-") for member in
+                   [m.left_id for m in pairing.matches] + [m.right_id for m in pairing.matches])
+        assert all(validate_record(receipt).valid for receipt in pairing.receipts)
+    
+        # A15 only returned Evidence; nothing was counted until the real A09 call.
+        assert ledger.counts().event_units == 19
+        result = ledger.ingest_pairing_receipts(pairing.receipts)
+        assert result.changed is True
+        assert result.counts.completed_roundtrip == 19
+        assert result.counts.bilateral_groups == 9
+        assert result.counts.event_units == 10  # 9 aggregate parents + the unpaired right leaf
+        statuses = [item["status"] for item in result.receipt_results]
+        assert statuses.count("grouped") == 9
+        assert statuses.count("unpaired") == 1
+        unpaired_result = next(item for item in result.receipt_results if item["status"] == "unpaired")
+        assert unpaired_result["reason"] == "no_compatible_counterpart_within_limits"
+        assert unpaired_result["member_ids"] == ["rep-R5"]
+    
+        groups = {group.group_event_id: group for group in result.bilateral_groups}
+        assert len(groups) == 9
+        assert {m.group_event_id for m in pairing.matches} == set(groups)
+        for match in pairing.matches:
+            group = groups[match.group_event_id]
+            assert group.member_ids == (match.left_id, match.right_id)
+            assert group.member_roles == ((match.left_id, "left"), (match.right_id, "right"))
+            assert group.counts_as_single_event is True
+            assert group.status == "confirmed"
+    
+        # Both member leaves stay active, countable and retain their own boundaries;
+        # the parent stores only the envelope and is not a replacement parent.
+        after_events = {event.id: event for event in result.events}
+        assert len(after_events) == 19
+        assert boundaries_before == {
+            event_id: (event.start_ms, event.end_ms, event.revision)
+            for event_id, event in after_events.items()
+        }
+        assert all(event.countable for event in after_events.values())
+        assert result.replacement_records == ()
+        # Ten right leaves remain; left has nine; the missing left 5th was never fabricated.
+        assert sorted(e.id for e in after_events.values() if e.side == "right") == sorted(
+            f"rep-R{i}" for i in range(1, 11)
+        )
+&gt;       assert sorted(e.id for e in after_events.values() if e.side == "left") == sorted(
+            [f"rep-L{i}" for i in range(1, 11) if i != 5]
+        )
+E       AssertionError: assert ['rep-L1', 'r...'rep-L6', ...] == ['rep-L1', 'r...'rep-L6', ...]
+E         
+E         At index 1 diff: 'rep-L2' != 'rep-L10'
+E         Use -v to get more diff
+
+tests/unit/A15/test_a09_receipts.py:94: AssertionError</failure></testcase><testcase classname="tests.unit.A15.test_a09_receipts" name="test_real_a09_ambiguous_pairing_receipts_create_zero_groups_and_keep_three_independent_leaves" time="0.001" /><testcase classname="tests.unit.A15.test_a09_receipts" name="test_paired_receipt_carries_both_revisions_pairing_version_and_summary_suggestion" time="0.001" /><testcase classname="tests.unit.A15.test_delays_required" name="test_required_plus120_plus40_crossing_up_duration_only_confirms_left_start_later" time="0.000" /><testcase classname="tests.unit.A15.test_delays_required" name="test_swapping_left_and_right_negates_every_difference_and_flips_claim" time="0.000" /><testcase classname="tests.unit.A15.test_delays_required" name="test_top_hold_entry_and_exit_are_explicit_and_down_and_hold_are_not_conflated" time="0.000" /><testcase classname="tests.unit.A15.test_delays_required" name="test_missing_top_exit_keeps_hold_and_down_null_but_keeps_top_entry_and_up" time="0.000" /><testcase classname="tests.unit.A15.test_delays_required" name="test_uncertainty_interval_touching_zero_is_uncertain_and_has_no_claim" time="0.000" /><testcase classname="tests.unit.A15.test_delays_required" name="test_missing_uncertainty_reports_point_values_but_never_an_order" time="0.000" /><testcase classname="tests.unit.A15.test_delays_required" name="test_conservative_boundary_uncertainty_propagates_by_sums_for_up_duration" time="0.000" /><testcase classname="tests.unit.A15.test_delays_required" name="test_component_bounds_and_rss_combiner_are_explicit" time="0.000"><failure message="assert 7.0 == 5.0 ± 5.0e-06&#10;  &#10;  comparison failed&#10;  Obtained: 7.0&#10;  Expected: 5.0 ± 5.0e-06">def test_component_bounds_and_rss_combiner_are_explicit():
+        pair = delay_pair()
+        rss = {
+            "left": {"onset_ms": {"sync_ms": 3.0, "sampling_ms": 4.0}},
+            "right": {"onset_ms": {"sync_ms": 0.0}},
+            "combine": "rss",
+        }
+        result = decompose_delays(pair, rss)
+&gt;       assert result.onset.uncertainty == pytest.approx(5.0)
+E       assert 7.0 == 5.0 ± 5.0e-06
+E         
+E         comparison failed
+E         Obtained: 7.0
+E         Expected: 5.0 ± 5.0e-06
+
+tests/unit/A15/test_delays_required.py:162: AssertionError</failure></testcase><testcase classname="tests.unit.A15.test_delays_required" name="test_direct_difference_uncertainty_overrides_component_bounds" time="0.000" /><testcase classname="tests.unit.A15.test_delays_required" name="test_rom_left_minus_right_and_unit_mismatch_is_unavailable_not_converted" time="0.000" /><testcase classname="tests.unit.A15.test_delays_required" name="test_empty_ambiguous_and_unpaired_pairs_have_no_numeric_differences" time="0.000" /><testcase classname="tests.unit.A15.test_delays_required" name="test_bilateral_paired_match_flows_directly_into_decomposition" time="0.000" /><testcase classname="tests.unit.A15.test_delays_required" name="test_pairing_result_with_many_matches_is_not_silently_decomposed" time="0.001" /><testcase classname="tests.unit.A15.test_modes_and_config" name="test_alternating_uses_chronological_turn_rule_not_synchronous_lag_or_iou" time="0.000" /><testcase classname="tests.unit.A15.test_modes_and_config" name="test_alternating_missing_counterpart_is_ambiguous_not_ordinal_hard_pair" time="0.000" /><testcase classname="tests.unit.A15.test_modes_and_config" name="test_alternating_overlap_or_wrong_declared_mode_blocks_instead_of_guessing" time="0.000" /><testcase classname="tests.unit.A15.test_modes_and_config" name="test_match_cost_combines_normalized_time_deviation_and_interval_iou" time="0.000" /><testcase classname="tests.unit.A15.test_modes_and_config" name="test_overlap_and_match_cost_caps_reject_even_when_onset_lag_is_short" time="0.000"><failure message="AssertionError: assert 'matched' == 'unpaired'&#10;  &#10;  - unpaired&#10;  + matched">def test_overlap_and_match_cost_caps_reject_even_when_onset_lag_is_short():
+        left = side_event("left", 1, 1_000.0, length_ms=100.0)
+        right = side_event("right", 1, 1_000.0, length_ms=10_000.0)
+        # Lag is 0 but overlap IoU is 0.01, below the config proposal 0.15.
+        default = pair_bilateral([left], [right])
+        assert default.status == "unpaired"
+        assert default.unpaired[0].reason == "no_compatible_counterpart_within_limits"
+        relaxed = pair_bilateral([left], [right], limits={"min_overlap_iou": 0.0})
+        assert relaxed.status == "matched"
+        assert relaxed.matches[0].iou == pytest.approx(0.01)
+        # The same low-overlap match can also be removed by the explicit cost cap.
+        capped = pair_bilateral(
+            [left], [right], limits={"min_overlap_iou": 0.0, "max_match_cost": 0.5}
+        )
+&gt;       assert capped.status == "unpaired"
+E       AssertionError: assert 'matched' == 'unpaired'
+E         
+E         - unpaired
+E         + matched
+
+tests/unit/A15/test_modes_and_config.py:117: AssertionError</failure></testcase><testcase classname="tests.unit.A15.test_modes_and_config" name="test_shipped_config_is_versioned_unfrozen_and_every_parameter_has_provenance" time="0.000" /><testcase classname="tests.unit.A15.test_modes_and_config" name="test_bad_limit_types_values_and_unknown_mode_raise_machine_readable_errors" time="0.000" /><testcase classname="tests.unit.A15.test_pairing_required" name="test_right_ten_left_missing_fifth_gives_nine_pairs_one_right_unpaired" time="0.001" /><testcase classname="tests.unit.A15.test_pairing_required" name="test_reversed_arrival_order_gives_same_version_and_same_pairs" time="0.001" /><testcase classname="tests.unit.A15.test_pairing_required" name="test_two_equal_cost_alignments_are_ambiguous_and_not_silently_chosen" time="0.000" /><testcase classname="tests.unit.A15.test_pairing_required" name="test_zero_ambiguity_margin_still_rejects_exact_tie" time="0.000" /><testcase classname="tests.unit.A15.test_pairing_required" name="test_same_events_replayed_twice_in_one_pure_input_are_deduplicated" time="0.001" /><testcase classname="tests.unit.A15.test_pairing_required" name="test_limits_are_not_hidden_constants_and_unknown_limit_is_rejected" time="0.001" /><testcase classname="tests.unit.A15.test_pairing_required" name="test_negative_sequence_axis_and_invalid_intervals_are_structural_errors" time="0.000" /><testcase classname="tests.unit.A15.test_pairing_required" name="test_eligibility_requires_independent_calibration_clock_site_and_countable_leaf" time="0.001" /><testcase classname="tests.unit.A15.test_pairing_required" name="test_default_context_is_echoed_and_valid_receipts_are_schema_valid" time="0.000" /><testcase classname="tests.unit.A15.test_stateful_ledger" name="test_duplicate_message_is_idempotent_conflict_raises_and_same_content_other_message_is_duplicate" time="0.000" /><testcase classname="tests.unit.A15.test_stateful_ledger" name="test_t3_wait_is_bounded_then_event_finalizes_unpaired_and_repeat_is_idempotent" time="0.001"><failure message="AssertionError: assert (True is False)&#10; +  where True = CoordinationUpdate(action='finalize_set', changed=True, duplicate_message=False, out_of_order=False, revision_updated=...receipts=(), new_receipt_ids=(), pending_event_ids=(), generation=0, notes=('set end: all accepted events finalized',)).changed">def test_t3_wait_is_bounded_then_event_finalizes_unpaired_and_repeat_is_idempotent():
+        ledger = _ledger()
+        right = side_event("right", 1, 1_000.0)  # end 2200 ms, deadline 2700 ms
+        ledger.ingest(right, message_id="right-1", seq=1)
+        before = ledger.advance_watermark(2_699.0)
+        assert before.action == "watermark"
+        assert before.new_receipts == ()
+        assert before.pending_event_ids == ("R1",)
+        assert ledger.snapshot().finalized_receipts == ()
+    
+        at_deadline = ledger.advance_watermark(2_700.0)
+        assert at_deadline.pending_event_ids == ()
+        assert len(at_deadline.new_receipts) == 1
+        receipt = at_deadline.new_receipts[0]
+        assert receipt["payload"]["pairing_status"] == "unpaired"
+        assert receipt["payload"]["member_ids"] == ["R1"]
+        assert receipt["payload"]["reason"] == "counterpart_side_empty"
+        assert receipt["status"] == "available"
+    
+        repeated = ledger.advance_watermark(2_700.0)
+        assert repeated.changed is False
+        assert repeated.new_receipts == ()
+        assert len(repeated.new_receipt_ids) == 0
+        with pytest.raises(CoordinationWatermarkError):
+            ledger.advance_watermark(2_699.0)
+    
+        final = ledger.finalize_set()
+&gt;       assert final.changed is False and final.new_receipts == ()
+E       AssertionError: assert (True is False)
+E        +  where True = CoordinationUpdate(action='finalize_set', changed=True, duplicate_message=False, out_of_order=False, revision_updated=...receipts=(), new_receipt_ids=(), pending_event_ids=(), generation=0, notes=('set end: all accepted events finalized',)).changed
+
+tests/unit/A15/test_stateful_ledger.py:82: AssertionError</failure></testcase><testcase classname="tests.unit.A15.test_stateful_ledger" name="test_out_of_order_late_left_event_recomputes_by_time_not_sequence_and_finalizes_match" time="0.001" /><testcase classname="tests.unit.A15.test_stateful_ledger" name="test_t4_newer_revision_rematches_and_marks_a09_replay_requirement" time="0.001"><failure message="AssertionError: assert 2 == 3&#10; +  where 2 = len(({'available_at_ms': 2220.0, 'event_time_ms': 2220.0, 'id': 'ev-a15-bil-d067fd6e002e7c88a1fe86e6', 'interval': {'end_m...ime_ms': 4200.0, 'id': 'ev-a15-bil-60859d53bf0a2de4ab601dbb', 'interval': {'end_ms': 4200.0, 'start_ms': 3000.0}, ...}))&#10; +    where ({'available_at_ms': 2220.0, 'event_time_ms': 2220.0, 'id': 'ev-a15-bil-d067fd6e002e7c88a1fe86e6', 'interval': {'end_m...ime_ms': 4200.0, 'id': 'ev-a15-bil-60859d53bf0a2de4ab601dbb', 'interval': {'end_ms': 4200.0, 'start_ms': 3000.0}, ...}) = CoordinationUpdate(action='watermark', changed=True, duplicate_message=False, out_of_order=False, revision_updated=Fal...4ab601dbb'), pending_event_ids=(), generation=0, notes=('T3 bounded wait evaluated at supplied session ms watermark',)).new_receipts">def test_t4_newer_revision_rematches_and_marks_a09_replay_requirement():
+        ledger = _ledger()
+        ledger.ingest(side_event("right", 1, 1_000.0), message_id="r1", seq=1)
+        ledger.ingest(side_event("right", 2, 3_000.0), message_id="r2", seq=2)
+        ledger.ingest(side_event("left", 1, 1_020.0), message_id="l1", seq=3)
+        first = ledger.advance_watermark(5_000.0)
+&gt;       assert len(first.new_receipts) == 3
+E       AssertionError: assert 2 == 3
+E        +  where 2 = len(({'available_at_ms': 2220.0, 'event_time_ms': 2220.0, 'id': 'ev-a15-bil-d067fd6e002e7c88a1fe86e6', 'interval': {'end_m...ime_ms': 4200.0, 'id': 'ev-a15-bil-60859d53bf0a2de4ab601dbb', 'interval': {'end_ms': 4200.0, 'start_ms': 3000.0}, ...}))
+E        +    where ({'available_at_ms': 2220.0, 'event_time_ms': 2220.0, 'id': 'ev-a15-bil-d067fd6e002e7c88a1fe86e6', 'interval': {'end_m...ime_ms': 4200.0, 'id': 'ev-a15-bil-60859d53bf0a2de4ab601dbb', 'interval': {'end_ms': 4200.0, 'start_ms': 3000.0}, ...}) = CoordinationUpdate(action='watermark', changed=True, duplicate_message=False, out_of_order=False, revision_updated=Fal...4ab601dbb'), pending_event_ids=(), generation=0, notes=('T3 bounded wait evaluated at supplied session ms watermark',)).new_receipts
+
+tests/unit/A15/test_stateful_ledger.py:122: AssertionError</failure></testcase><testcase classname="tests.unit.A15.test_stateful_ledger" name="test_reset_stream_drops_watermark_keeps_complete_history_dedupe_and_does_not_recount" time="0.001" /><testcase classname="tests.unit.A15.test_stateful_ledger" name="test_session_and_set_switches_clear_state_and_reject_old_session_messages" time="0.000" /><testcase classname="tests.unit.A15.test_stateful_ledger" name="test_start_earlier_but_higher_sequence_event_is_still_reported_out_of_order" time="0.000" /><testcase classname="tests.unit.A15.test_synergy_required" name="test_required_iou_is_one_third_and_coverage_is_reported_separately" time="0.000" /><testcase classname="tests.unit.A15.test_synergy_required" name="test_common_valid_intersection_clips_activity_before_iou_and_coverage" time="0.000"><failure message="assert ((25.0, 100.0),) == ((25.0, 75.0),)&#10;  &#10;  At index 0 diff: (25.0, 100.0) != (25.0, 75.0)&#10;  Use -v to get more diff">def test_common_valid_intersection_clips_activity_before_iou_and_coverage():
+        metrics = shoulder_arm_metrics(
+            _pair([[0, 100]], [[50, 150]], valid_interval_ms=[25, 125])
+        )
+        assert metrics.valid_intersection == (25.0, 125.0)
+        assert metrics.valid_intersection_duration_ms == pytest.approx(100.0)
+&gt;       assert metrics.shoulder_clipped_ms == ((25.0, 75.0),)
+E       assert ((25.0, 100.0),) == ((25.0, 75.0),)
+E         
+E         At index 0 diff: (25.0, 100.0) != (25.0, 75.0)
+E         Use -v to get more diff
+
+tests/unit/A15/test_synergy_required.py:46: AssertionError</failure></testcase><testcase classname="tests.unit.A15.test_synergy_required" name="test_both_empty_activity_gives_null_iou_not_zero_and_union_is_empty" time="0.000" /><testcase classname="tests.unit.A15.test_synergy_required" name="test_two_nonempty_disjoint_windows_give_iou_zero_and_nonempty_union" time="0.000" /><testcase classname="tests.unit.A15.test_synergy_required" name="test_empty_union_without_explicit_valid_window_is_still_null_not_exception" time="0.000" /><testcase classname="tests.unit.A15.test_synergy_required" name="test_halo_touching_half_open_boundaries_do_not_overlap" time="0.000" /><testcase classname="tests.unit.A15.test_synergy_required" name="test_two_upper_arms_do_not_trigger_shoulder_arm_comparison" time="0.000" /><testcase classname="tests.unit.A15.test_synergy_required" name="test_different_sides_or_missing_calibration_or_shared_reference_are_unavailable" time="0.000" /><testcase classname="tests.unit.A15.test_synergy_required" name="test_onset_and_peak_orders_require_zero_excluding_uncertainty_bounds" time="0.000" /><testcase classname="tests.unit.A15.test_synergy_required" name="test_per_node_onset_uncertainties_are_conservatively_summed" time="0.000" /><testcase classname="tests.unit.A15.test_synergy_required" name="test_no_comparable_visual_trajectory_never_produces_trajectory_drift" time="0.000" /></testsuite></testsuites>

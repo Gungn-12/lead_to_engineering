@@ -1,4 +1,4 @@
-# experiments/A09 — 证据与复现（A09-B6-R1；第 4 批基线 + 第 5 批 A13 回接 + 第 6 批 A15 回接）
+# experiments/A09 — 证据与复现（A09-B7-R5；第 4 批基线 + 第 5 批 A13 + 第 6 批 A15 + 第 7 批返修/复核 02/03/04/06）
 
 > 全部为合成接口样例 + 保存预测复核；没有真实传感器、重训、端侧或独立实测。
 
@@ -52,6 +52,67 @@ revision_time_ms`），该用例需 A18 下一轮刷新（A09 未越权改 A18�
 `full_repo_pytest_b6_excluding_stale_a11.log`。上一轮 A18 旧缺陷用例已由 A18
 自行刷新（closure probe），本轮不再失败。
 
+**第七批返修第一轮（P4 · T4 双侧改配）**：先复现（`batch7_01/p4_reproduction_before_fix.json`，
+B6：旧 L1-R1 组留、新 L1-R2 回执 `member_already_grouped`/changed=false）→
+修复（成员 revision 校验 + `replan_pairing_receipts` 原子快照重配 + superseded
+group 历史 + `pairing_replan` RecomputeNotice）→ 回放
+（`batch7_01/p4_after_fix.json` status=pass）：旧组移除，新组 L1(rev2)-R2，
+event_units 2 / completed 3 / groups 1，重放 changed=False，fresh rebuild 计数相等。
+A09 单测 **99 passed**（0.45 s，新增 `test_pairing_revision.py` 5 条）；A13 回接
+21/21、A15 回接 26/26 仍通过。全库回归 **1349 passed, 8 failed**（38.76 s）：
+失败为并行 A11/A16/A17/A18 修复后的历史快照/期望未刷（含 A18 batch6 仍记
+`A09-B6-R1`）；无 A09 单测失败，日志 `full_repo_pytest_b7_01.log`。
+
+**第 7 批复核 02 · phase 1（P4a）**：先复现（`batch7_02/p4a_before_fix.json`：经
+replan 得 L1-R2 units=2 后，把原始旧快照再 replan → units 3、groups=[]、history/notice
+各增 1）→ 修复（`replan_pairing_receipts`/`replace_existing=True` 在任何撤配前
+验证快照新旧/成员 revision，失败原子返回 `changed=False`, notes 含
+`stale_pairing_snapshot_rejected:*`，不清 active 组、不写 history/notice）→
+回放 `batch7_02/p4a_after_fix.json` 10/10 checks：old_after_new changed=False
+units=2 group=L1-R2，history=1/notice=4 不变；官方 `edge.py` A09 四步结果同
+（`edge_py_a09_after_fix.json`）。A09 单测 **103 passed**（0.45 s，新增 4 条 P4a
+测试，test_pairing_revision.py 共 9 条）。全库 1383 passed / 9 failed（40.73 s，
+并行 A17/A16/A18 快照过期，无 A09 失败；`full_repo_pytest_b7_02.log`）。
+
+**第 7 批第一阶段 followup（A09.1a/1b）**：先复现（`batch7_03/a09_1_before_fix.json`：
+给 paired 回执换新 id、删 group_event_id，或声明 paired 只剩一个成员，两 API
+均把有效 L1-R2 组撤掉、units 2→3、history 1→2、notice 4→5）→ 修复
+（`_invalid_snapshot_reason` 补齐 paired 成员数/group_event_id/role 校验，全部
+在任何状态变更前整份拒绝）→ 回放 `batch7_03/a09_1_after_fix.json`
+（12/12 checks，status=pass）：四 case×API 均 before==after（units2，组
+L1-R2，history/notice/evidence/receipt_results 不变）；官方 business.py A09
+子集 `business_a09_after_fix.json` 同。A09 单测 **106 passed**（0.47 s，新增 3
+条，test_pairing_revision.py 共 12 条；官方 `business.py` 的 A16 反例不在本角色
+范围）。全库 1387 passed / 8 failed（39.25 s，并行 A16/A18 快照过期，无 A09
+失败；`full_repo_pytest_b7_03.log`）。官方 `verify.py`：A09.1a=true、A09.1b=true，
+control.stale/withdraw_restore=true（`batch7_03/verify_after_a09_1.json`）。
+
+**第 7 批第一阶段补修 04（A09 Spec1）**：先复现（`batch7_04/a09_conflict_before_fix.json`：
+在 L1/R2 上补 L2，新 L2/R1 回执沿用同一 `group_event_id` → 两 API × 两顺序
+均 changed=True，组变 L2/R1，units 3 不变但 history 1→2、evidence 4→5、
+notice 5→6）→ 修复（抽出与重建共用的 canonical
+`bil-{sanitize_id_token(group_event_id)}`；新增 `_snapshot_group_conflict_reason`
+在写入前模拟 rebuild 的组键/成员冲突，含不同原始键规范化碰撞 → 整份 atomic
+拒绝）→ 回放 `batch7_04/a09_conflict_after_fix.json`（12/12 checks，status=pass）：
+conflict 4 例 changed=False、before==after、notes 含 group_event_id_conflict；
+control 4 例两组可建且重复幂等。`batch7_04/verify.py` exit0，`batch7_03/verify.py`
+仍 exit0。A09 单测 **118 passed**（0.49 s，新增 12 参数化用例）；A13 21/21、
+A15 26/26、tests/unit/A15/test_a09_receipts 3 passed；全库 1432 passed/8 failed
+（并行 A16/A18 旧快照；`full_repo_pytest_b7_04.log`）。
+
+**第 7 批追加补修 06（A09 Spec3 混合模式同号）**：先复现
+（`batch7_06/a09_mixed_before_fix.json`：同步 L1/R2 + L2 后，新 L2/R1 取同
+group_event_id 改 alternating+keep_side_counts → 两 API 两顺序都 changed=True
+并写入 alt 关系，evidence4→5 notice5→6）→ 修复（`_group_identity_aliases`
+统一 raw / sanitize / bil- 实际存储键别名，跨 sync+alternating 统一身份冲突
+前置校验）→ 回放 `batch7_06/a09_mixed_after_fix.json`（12/12 checks，status=pass）：
+conflict 4 例 changed=False、before==after（units3、只同步组、无 alt、历史1、
+证据4、通知5）；control 4 例不同组号仍合法，alt 关系建立、units3、重复幂等。
+A09 单测 **134 passed**（0.53 s，16 新增参数化用例）；A13 21/21、A15 26/26、
+test_a09_receipts 3 passed；官方 batch7_06 verify 的 A09 四项全 true
+（`verify_batch7_06_after.json`；其余失败为并行 A17/A16），batch7_03/04 verify
+仍 exit0。按指令未在共享目录跑全库。
+
 ## 文件
 
 | 文件 | 内容 |
@@ -61,13 +122,21 @@ revision_time_ms`），该用例需 A18 下一轮刷新（A09 未越权改 A18�
 | `historical_split_check.json` | 保存预测复算结果：before 3079 → after 3139；双边界 TP 3106（before 2995）；FN 34 / FP 0；双边界 FN 67 / FP 33；F1 0.994613 / 0.984157 |
 | `run_historical_check.py` | 复算脚本（只读 `../05_训练数据…/评估/事件匹配明细.csv`、`../06_算法研究与复算/长段拆分对照.csv`） |
 | `minimal_failures.json` | 失败列表为空 + 边界反例（预期拒判/边界通过，不是失败） |
-| `pytest.log` / `pytest_results.xml` | 本轮 A09 命令输出（94 passed）与 JUnit |
+| `pytest.log` / `pytest_results.xml` | 本轮 A09 命令输出（134 passed）与 JUnit |
 | `full_repo_pytest.log` / `full_repo_pytest_excluding_stale_a18.log` | B5 全库回归历史日志 |
 | `full_repo_pytest_b6.log` / `full_repo_pytest_b6_excluding_stale_a11.log` | B6 全库回归（含 A11 版本 pin 失败 / 排除后 1226 passed） |
 | `batch5_a13_integration_check.json` / `run_a13_integration_check.py` | 第五批 A13→A09 回接 21/21 checks |
 | `batch6_a15_integration_check.json` / `run_a15_integration_check.py` | 第六批 A15→A09 回接 26/26 checks |
-| `make_manifest.py` / `file_manifest.sha256` | 本角色 69 个文件的 SHA-256 |
-| `acceptance_map.json` | A09-01..04 + B5 A13 回接 → 测试/样例/状态的机器可读映射 |
+| `make_manifest.py` / `file_manifest.sha256` | 本角色 116 个文件的 SHA-256 |
+| `acceptance_map.json` | A09-01..04 + B5 A13 + B6 A15 + B7 P4 → 测试/样例/状态的机器可读映射 |
+| `batch7_01/p4_reproduction_before_fix.json` / `p4_after_fix.json` / `reproduce_p4.py` / `run_p4_after_fix.py` | P4 先复现→修复回放证据 |
+| `batch7_02/p4a_before_fix.json` / `p4a_after_fix.json` / `reproduce_p4a.py` / `run_p4a_after_fix.py` / `edge_py_a09_after_fix.json` | 复核 02 P4a 陈旧完整快照先复现→修复证据 |
+| `full_repo_pytest_b7_02.log` | B7-R2 全库回归日志（9 并行快照失败） |
+| `batch7_03/a09_1_before_fix.json` / `a09_1_after_fix.json` / `business_a09_after_fix.json` / `reproduce_a09_1.py` / `run_a09_1_after_fix.py` | 复核 03 A09.1a/1b 先复现→修复证据 |
+| `full_repo_pytest_b7_03.log` | B7-R3 全库回归日志（8 并行快照失败） |
+| `batch7_04/a09_conflict_before_fix.json` / `a09_conflict_after_fix.json` / `reproduce_a09_conflict.py` / `run_a09_conflict_after_fix.py` / `verify_batch7_04_after.json` / `verify_batch7_03_after.json` | 补修 04 Spec1 组号冲突先复现→修复证据 |
+| `full_repo_pytest_b7_04.log` | B7-R4 全库回归日志（8 并行快照失败；历史） |
+| `batch7_06/a09_mixed_before_fix.json` / `a09_mixed_after_fix.json` / `reproduce_mixed_conflict.py` / `run_a09_mixed_after_fix.py` / `verify_batch7_06_after.json` / `source_sha256.txt` | 补修 06 Spec3 混合模式同号先复现→修复证据与源码摘要 |
 
 ## 必交用例位置
 
@@ -92,6 +161,10 @@ revision_time_ms`），该用例需 A18 下一轮刷新（A09 未越权改 A18�
 * 第五批：已接 **A13-B5-R1 真实代码输出**（确定性合成关键点帧，不是真实视频）。
 * 第六批：已接 **A15-B6-R1 真实 `pair_bilateral` 输出**（`bilateral_relation_receipt`）：
   同步 group 一览；交替关系 `AlternatingRelation` 不折成汇总；`receipt_results`
-  持久留痕；重放幂等。仍未关闭 A15-B6-GAP-01（receipt 改配/撤回）、GAP-02
-  （A09 leaf 缺校准/参考/clock context）、A00 runtime 注册、未冻结阈值；无真实设备/视频。
-  详见 `docs/modules/A09.md` §9–11 与交接报告。
+  持久留痕；重放幂等。
+* 第七批返修 1：P4 T4 改配已修（`replan_pairing_receipts` + member revision
+  校验 + 历史/通知）。
+* 第 7 批复核 02 phase 1：P4a 陈旧完整快照已改为原子拒绝（保留新配对/计数，
+  不写历史/通知）。仍剩 **A15-B6-GAP-02**（A09 leaf 缺校准/参考/clock
+  context，交 A00/A04/A15）、A00 runtime 注册、未冻结阈值、无真实设备/视频。
+  详见 `docs/modules/A09.md` §9–13 与交接报告。

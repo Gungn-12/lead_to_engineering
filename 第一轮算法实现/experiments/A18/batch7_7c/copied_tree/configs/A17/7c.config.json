@@ -1,0 +1,79 @@
+{
+  "schema_version": "a17.7c.config.v1",
+  "role": "A17",
+  "round": "7C",
+  "delivery_version": "A17-B7C-R1",
+  "contract_version": "1.0.0",
+  "owner": "A17",
+  "purpose": "7C prompt suppression / audio dedupe / read-only history / explicit takeover + rollback adaptation layer (no production takeover).",
+  "upstream": {
+    "a16_config_version": "A16-CFG-B6-R2",
+    "a16_algorithm_version": "A16-B6-R2",
+    "a16_config_path": "configs/A16/coaching.v1.json",
+    "a16_feedback_reference": "experiments/A17/7c/python_reference_7c.v1.json"
+  },
+  "thresholds_from_a16": {
+    "feedback_min_evidence_quality": 0.6,
+    "feedback_cooldown_ms": 8000.0,
+    "feedback_cooldown_min_rep_gap": 1,
+    "compensation_trunk_lean_deg": 15.0,
+    "compensation_arm_forward_deg": 25.0,
+    "fast_lowering_ratio_max": 0.8
+  },
+  "parity_check_count": 23,
+  "mode_controller_check_count": 30,
+  "fixed_case_ids": [
+    "priority_select_rom",
+    "duplicate_dedupe_key",
+    "suppressed_cooldown_only_rom",
+    "cooldown_fallback_to_lowering_fast",
+    "after_cooldown_issued_rom",
+    "frozen_suspected_merge",
+    "pending_confirmation",
+    "invalid_rep",
+    "tempo_only_lowering_fast",
+    "no_evidence_missing_amplitude",
+    "message_id_first",
+    "duplicate_message_id",
+    "quality_below_threshold",
+    "evidence_forward_copy_dedupe"
+  ],
+  "qualified_takeover_paths": [],
+  "qualified_takeover_paths_reason": "empty: 7B JS ends at candidate; A09 repetition ledger and A16 prompt outlet are Python-only. Only actual ported + end-to-end tested paths may enable takeover.",
+  "test_only_qualification_path": "fixture:test-only-qualified",
+  "test_only_qualification_note": "used ONLY by testOnly:true harness in deployment/tests/08_mode_7c.test.mjs and deployment/cli/run_7c_mode_check.mjs; never a production qualification",
+  "modes": {
+    "closed": "default; no processing; processBlock/finalizeSet unconfigured throw; emits nothing",
+    "shadow": "configureShadowRuntime / ShadowSession read-only; zero ledger/count/prompt/audio writes",
+    "takeover": "present in RuntimeModeController state machine but production requestTakeover fails closed because qualified_takeover_paths=[] and no JS A09/A16 end-to-end outlets exist"
+  },
+  "capability_classification": {
+    "device_capable_node_tested": [
+      "decideFeedback JS port (14 fixed A16 cases deep-equal; gates/priorities/cooldown/dedupe/freeze)",
+      "PromptLedger history archive + decision/feedback logs (read-only deep copies, session switch keeps archive)",
+      "AudioPromptScheduler speak-once dedupe (pure decision, no audio API calls)",
+      "RuntimeModeController closed/shadow/takeover state machine with explicit takeover + rollback (testOnly harness only)",
+      "7A/7B shadow pipeline (SMB1 decode, ingest watermark, A08 streaming candidate, model inference)"
+    ],
+    "offline_only_python": [
+      "A09 RepetitionLedger (JS not ported)",
+      "A11 turn_candidates/resolve_phases (JS not ported)",
+      "A16 reference snapshot / review_response / reference update (JS not ported)",
+      "A02 ClockFit (JS not ported)"
+    ],
+    "not_implemented": [
+      "production takeover (qualified_takeover_paths empty; no JS A09/A16 end-to-end outlet)",
+      "W App actual wiring (two un-applied proposal patches only)",
+      "browser/WebView bundle of deployment/src",
+      "audio device output (only speak-once scheduling decision; no audio call)",
+      "A19 / scale"
+    ],
+    "needs_real_device_measurement": [
+      "browser/WebView execution",
+      "real serial/WebSocket arrival timing",
+      "real sensor/calibration/video",
+      "latency/memory/thermal",
+      "A18 independent 7C acceptance"
+    ]
+  }
+}

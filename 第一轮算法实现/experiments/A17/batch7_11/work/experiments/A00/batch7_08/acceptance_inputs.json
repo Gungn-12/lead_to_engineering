@@ -1,0 +1,99 @@
+{
+  "authority": "A18 independent revalidation only; A00 not accept/freeze itself",
+  "candidate_id": "A00-B7-08-REPAIR-1",
+  "changed_code": [
+    {
+      "path": "smartmuscle/pipeline/offline_assembly.py",
+      "sha256": "85415325b78f685784b856315a4fd7e369c60cd15422757a05af23c008c22e02"
+    },
+    {
+      "path": "smartmuscle/pipeline/__init__.py",
+      "sha256": "76048222d774514658b43af1076c61d8e48ffef3a048655c7e7ca73523814d2c"
+    },
+    {
+      "path": "tests/pipeline/test_offline_assembly.py",
+      "sha256": "27c0a54e39338d5ec74768e7b7d02a3ce5be1d8ade81ab49e0fa33a5ec342dc2"
+    }
+  ],
+  "entry": "smartmuscle.pipeline.build_offline_assembly",
+  "evidence_files": [
+    {
+      "path": "experiments/A00/batch7_08/verify_after.json",
+      "sha256": "6a8d47b1eaccd335ccdea3b96933607e000a2e8d0d82753abb3f872f58b1bf8e"
+    },
+    {
+      "path": "experiments/A00/batch7_08/verify_before.json",
+      "sha256": "fbe738fd68f4e46824d9a6033d4e4e9ddb6b26dcf37f5dbd3ed65ee324c3e547"
+    },
+    {
+      "path": "experiments/A00/batch7_08/verify7_after.json",
+      "sha256": "1de3ef197fd7cdd1bebb222e80869f7fbe4d3ae980a38b7b26f0b273b70987f3"
+    },
+    {
+      "path": "experiments/A00/batch7_08/boundaries_after.json",
+      "sha256": "afcb56a2b43e8f6cde7486dfaf911d1396f107aac1538ea070f9e5cdc9ec7a24"
+    },
+    {
+      "path": "experiments/A00/batch7_08/boundaries_before_saved.json",
+      "sha256": "1f17cd3308d7db8677df764619ac75038b0e0e69ab6e4e34554249bc45fd119d"
+    },
+    {
+      "path": "experiments/A00/batch7_08/negative_guard_audit.json",
+      "sha256": "b51a3000c325c555a7ae70c57e86e31a5f9635d2eb67d8b16d68a3189cf4611d"
+    },
+    {
+      "path": "experiments/A00/batch7_08/run_summary.json",
+      "sha256": "4f9d7e99fbc49d06dae36ebc92d068e75f6e6ff0d2dfcd686f1e0deecc791e2b"
+    },
+    {
+      "path": "experiments/A00/batch7_08/single_session_result.json",
+      "sha256": "721f2d9fc1048bd7d0aff4a95d505293ef988e179fa53e464bd799224d54bdcd"
+    },
+    {
+      "path": "experiments/A00/batch7_08/chunks_session_result.json",
+      "sha256": "7b143e6d2906e17e1ecc9658acc2e9a0120e365eb1223e2869a08dcd13cb77e8"
+    },
+    {
+      "path": "experiments/A00/batch7_08/chunk_comparison.json",
+      "sha256": "052fddce6b242447b6337944210dd91031d6eb70e595013b827ecc2ab594aeb5"
+    },
+    {
+      "path": "experiments/A00/batch7_08/previous_round_comparison.json",
+      "sha256": "4c1c8e8740317e4f5f820a0530a608ab238fd0523fad75999cb9a6ab3cf5992d"
+    },
+    {
+      "path": "experiments/A00/batch7_08/hundred_sessions_summary.json",
+      "sha256": "4e9f86e5acc020e66ece9da4bd9b3ba96f9fef3db6fd47747fa14772c2529c4b"
+    },
+    {
+      "path": "experiments/A00/batch7_08/hundred_sessions_classifications.json",
+      "sha256": "f3ae669f05895f6d50e082ff0fc089881f748f691b9adc84e91776d1dbeb011b"
+    },
+    {
+      "path": "experiments/A00/batch7_08/a11_source_snapshot_compare.json",
+      "sha256": "908b16329fd0465a950fd674f6a723e92fc9137f0215ad064a9ac0177b3ae97f"
+    }
+  ],
+  "limits": [
+    "A02-A08-A09-A10-A11 partial chain only",
+    "A04/A05/A06/A13/A14/A15/A16/A17 blocked; prompt 0; no complete chain",
+    "positive clock jumps/cross-channel origin shift rejected before A08/A09; no segmented replay",
+    "A10/A11 visible_time unknown; no revision/reset/prompt persistence coverage",
+    "old A16 anchor kept; no shared full suite; no overall acceptance/freeze/A18/A19"
+  ],
+  "report": "docs/integration/batch7_08_a00_boundary_repair2.md",
+  "schema_version": "a00.batch7_08.acceptance_inputs.v1",
+  "status": "offline_partial_chain_boundary_repair_only_not_final_acceptance",
+  "test_summary": {
+    "offline_assembly": "14 passed",
+    "pipeline": "77 passed / 1 historical A16-anchor failed",
+    "pipeline_excluding_historical_anchor": "74 passed",
+    "verify7_after": {
+      "exit": 0
+    },
+    "verify8_after": {
+      "checks": "16/16 true",
+      "exit": 0
+    }
+  }
+}

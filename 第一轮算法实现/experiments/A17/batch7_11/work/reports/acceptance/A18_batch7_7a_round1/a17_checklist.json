@@ -1,0 +1,40 @@
+{
+ "A17-01": {
+  "full_status": "not_run",
+  "7a_subset": "pass",
+  "7a_verified": "A10/A08 特征、概率、类别 86/86 Python↔Node parity",
+  "not_in_7a": [
+   "decode",
+   "event boundary",
+   "revision",
+   "prompt"
+  ]
+ },
+ "A17-02": {
+  "full_status": "not_run",
+  "7a_subset": "pass",
+  "7a_verified": "threshold equal, float32 adjacent, class tie, missing channel, wrong feature order, truncated forest reject",
+  "not_in_7a": [
+   "failure fallback",
+   "no duplicate prompt"
+  ]
+ },
+ "A17-03": {
+  "full_status": "not_run",
+  "7a_subset": "not_run",
+  "7a_verified": null,
+  "not_in_7a": [
+   "short <800ms / <20deg candidate reaches new detection",
+   "145deg gate removal",
+   "W before/after full behavioral"
+  ]
+ },
+ "A17-04": {
+  "full_status": "not_run",
+  "7a_subset": "pass",
+  "7a_verified": "7A Node v24.15.0 command/output; wrong MDF rejected; 7B/7C still not enabled",
+  "not_in_7a": [
+   "7B and 7C Node commands/output"
+  ]
+ }
+}

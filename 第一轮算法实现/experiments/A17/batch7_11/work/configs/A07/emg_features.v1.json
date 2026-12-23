@@ -1,0 +1,192 @@
+{
+  "config_version": "A07-CFG-B5-R1",
+  "module_version": "A07-B5-R1",
+  "contract_version": "1.0.0",
+  "owner": "A07",
+  "purpose": "Versioned parameters for smartmuscle.emg_features (batch 5). No parameter is tuned on held-out outcomes.",
+  "parameters": {
+    "config_version": "A07-CFG-B5-R1",
+    "sampling_rate_hz": 500.0,
+    "sample_period_ms": 2.0,
+    "filter_notch": "50",
+    "filter_initial_state": "zeros",
+    "warmup_samples": 125,
+    "envelope_window_samples": 25,
+    "envelope_hop_samples": 5,
+    "envelope_energy_floor_uv2": 1e-12,
+    "envelope_rest_sigma_k": 3.0,
+    "envelope_peak_fraction": 0.2,
+    "top_fraction": 0.1,
+    "decay_fraction": 0.5,
+    "welch_window_samples": 256,
+    "welch_step_samples": 128,
+    "welch_overlap_samples": 128,
+    "welch_band_hz": [
+      20.0,
+      210.0
+    ],
+    "welch_band_edges_hz": [
+      20.0,
+      60.0,
+      120.0,
+      210.0
+    ],
+    "welch_power_floor_uv2": 1e-12,
+    "wavelet_name": "db4",
+    "wavelet_max_level": 4,
+    "wavelet_boundary_extension": "periodic",
+    "wavelet_trim_coefficients": 7,
+    "trend_min_points": 3,
+    "trend_low_band": "20_60",
+    "default_phase_branch": "filtered",
+    "whole_session_branch": "raw"
+  },
+  "parameter_registry": {
+    "sampling_rate_hz": {
+      "unit": "Hz",
+      "source": "frozen native EMG rate (contracts/v1/INTERFACES.md §4)",
+      "validation_status": "frozen"
+    },
+    "sample_period_ms": {
+      "unit": "ms",
+      "source": "1000/sampling_rate_hz",
+      "validation_status": "derived_frozen"
+    },
+    "filter_notch": {
+      "unit": "Hz / off",
+      "source": "engine.js DEFAULT.notch='50' and Session.add('emg')",
+      "validation_status": "copied_from_app_for_comparison; not audited as a new deployment choice"
+    },
+    "filter_initial_state": {
+      "unit": "-",
+      "source": "engine.js Filter constructor z=0",
+      "validation_status": "copied_from_app"
+    },
+    "warmup_samples": {
+      "unit": "samples (2 ms each)",
+      "source": "A07 explicit 25% of 500 Hz; engine.js actually marks 124 samples due to warmup++<125",
+      "validation_status": "unvalidated_proposal_not_from_frozen_design"
+    },
+    "envelope_window_samples": {
+      "unit": "samples (50 ms)",
+      "source": "v0.4 design §3.5 '50 ms RMS envelope'; task says 25-point RMS",
+      "validation_status": "frozen_design"
+    },
+    "envelope_hop_samples": {
+      "unit": "samples (10 ms)",
+      "source": "A07 proposal for overlapping sliding RMS",
+      "validation_status": "unvalidated_proposal"
+    },
+    "envelope_energy_floor_uv2": {
+      "unit": "uV^2",
+      "source": "A07 proposal (denominator guard)",
+      "validation_status": "unvalidated_proposal"
+    },
+    "envelope_rest_sigma_k": {
+      "unit": "1",
+      "source": "v0.4 design §3.5 '+3 sigma'",
+      "validation_status": "frozen_design"
+    },
+    "envelope_peak_fraction": {
+      "unit": "1",
+      "source": "v0.4 design §3.5 '20% peak'",
+      "validation_status": "frozen_design"
+    },
+    "top_fraction": {
+      "unit": "1",
+      "source": "v0.4 design §3.5 'Top-10%'",
+      "validation_status": "frozen_design"
+    },
+    "decay_fraction": {
+      "unit": "1",
+      "source": "v0.4 design §3.5 'decay to 50%'",
+      "validation_status": "frozen_design"
+    },
+    "welch_window_samples": {
+      "unit": "samples",
+      "source": "contracts/v1/mdf_profiles.json welch_v04",
+      "validation_status": "frozen"
+    },
+    "welch_step_samples": {
+      "unit": "samples",
+      "source": "contracts/v1/mdf_profiles.json welch_v04 (overlap 128)",
+      "validation_status": "frozen"
+    },
+    "welch_overlap_samples": {
+      "unit": "samples",
+      "source": "contracts/v1/mdf_profiles.json welch_v04",
+      "validation_status": "frozen"
+    },
+    "welch_band_hz": {
+      "unit": "Hz",
+      "source": "contracts/v1/mdf_profiles.json welch_v04",
+      "validation_status": "frozen"
+    },
+    "welch_band_edges_hz": {
+      "unit": "Hz",
+      "source": "contracts/v1/mdf_profiles.json welch_v04 interpolation_endpoints_hz",
+      "validation_status": "frozen"
+    },
+    "welch_power_floor_uv2": {
+      "unit": "uV^2",
+      "source": "A07 proposal for low_power rejection; not a frozen number",
+      "validation_status": "unvalidated_proposal"
+    },
+    "wavelet_name": {
+      "unit": "-",
+      "source": "v0.4 design §3.6 example 'db4'",
+      "validation_status": "example_from_design"
+    },
+    "wavelet_max_level": {
+      "unit": "levels",
+      "source": "v0.4 design §3.6 lists D1-D4 at 500 Hz",
+      "validation_status": "example_from_design"
+    },
+    "wavelet_boundary_extension": {
+      "unit": "-",
+      "source": "A07 proposal",
+      "validation_status": "unvalidated_proposal"
+    },
+    "wavelet_trim_coefficients": {
+      "unit": "coefficients per level",
+      "source": "A07 proposal L-1 for db4",
+      "validation_status": "unvalidated_proposal"
+    },
+    "trend_min_points": {
+      "unit": "reps",
+      "source": "A07 proposal (at least 3 points for a robust slope)",
+      "validation_status": "unvalidated_proposal"
+    },
+    "trend_low_band": {
+      "unit": "band name",
+      "source": "A07 proposal: 20-60 Hz share",
+      "validation_status": "unvalidated_proposal"
+    },
+    "default_phase_branch": {
+      "unit": "-",
+      "source": "A07: phase spectrum/envelope uses the causal filtered branch by default; A10 whole-session spec freezes raw",
+      "validation_status": "unvalidated_proposal"
+    },
+    "whole_session_branch": {
+      "unit": "-",
+      "source": "A10 frozen FeatureSpec EMG_FLEX_WS branch='raw'",
+      "validation_status": "frozen_by_A10"
+    },
+    "config_version": {
+      "unit": "-",
+      "source": "A07",
+      "validation_status": "version_id"
+    }
+  },
+  "mdf_profile_contract": {
+    "path": "contracts/v1/mdf_profiles.json",
+    "sha256": "9299ade24c20f0b9581e20611191fe190412fd565b679a02de8c1c27342f7d71",
+    "rule": "use the contract's three profile ids verbatim; never interchange them"
+  },
+  "notes": [
+    "No plan label, exercise name, file path or future sample is read by any A07 predictor.",
+    "welch_v04 is the only new-deployment phase/whole-session profile; history_bin256 and app_legacy are read-only comparisons.",
+    "The envelope hop, warm-up length, power floor, wavelet trim and trend minimum are explicit unvalidated proposals recorded here, not frozen design values.",
+    "The envelope amplitude threshold uses max(rest_mean + 3*sigma, 0.20*peak) when a same-scale rest baseline is supplied; otherwise 0.20*peak with threshold_source recorded."
+  ]
+}

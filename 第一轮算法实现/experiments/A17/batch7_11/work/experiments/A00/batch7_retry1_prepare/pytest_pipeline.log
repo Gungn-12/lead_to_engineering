@@ -1,0 +1,17 @@
+......F.........................................................         [100%]
+=================================== FAILURES ===================================
+_____________ test_python_expected_nodes_reproduce_on_this_machine _____________
+
+    def test_python_expected_nodes_reproduce_on_this_machine():
+        import verify_batch7_prepare
+    
+        result = verify_batch7_prepare.verify_all()
+>       assert result["all_checks_ok"] is True, result
+E       AssertionError: {'a08_modes': 7, 'all_checks_ok': False, 'checks': {'a07_filter_matches_current_python': True, 'a08_7_modes_match_curr...sification_match': True, ...}, 'input_sha256': '2de1a327644a59836459bd6934f0e543a1f1c4e23e4a3f040cfa6370842589d1', ...}
+E       assert False is True
+
+tests/pipeline/test_batch7_prepare.py:91: AssertionError
+- generated xml file: /Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A00/batch7_retry1_prepare/test_results_pipeline.xml -
+=========================== short test summary info ============================
+FAILED tests/pipeline/test_batch7_prepare.py::test_python_expected_nodes_reproduce_on_this_machine
+1 failed, 63 passed in 1.46s

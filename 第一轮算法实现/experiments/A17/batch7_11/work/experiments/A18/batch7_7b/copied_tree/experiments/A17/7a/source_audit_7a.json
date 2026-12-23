@@ -1,0 +1,222 @@
+{
+  "schema_version": "a17.7a.source_audit.v1",
+  "owner": "A17",
+  "generated_at_utc": "2026-12-21T09:49:30+00:00",
+  "contract": {
+    "path": "contracts/v1/INTERFACES.md",
+    "sha256": "cb114e0f801e0cdbc5b241fb6568e0f03cae5d51fb9e75dedf412103f3134246",
+    "mdf_profiles_sha256": "9299ade24c20f0b9581e20611191fe190412fd565b679a02de8c1c27342f7d71",
+    "contract_version": "1.0.0",
+    "a17_public_names": [
+      "export_model",
+      "loadModel",
+      "processBlock",
+      "finalizeSet"
+    ]
+  },
+  "file_hashes": {
+    "contracts/v1/INTERFACES.md": "cb114e0f801e0cdbc5b241fb6568e0f03cae5d51fb9e75dedf412103f3134246",
+    "contracts/v1/mdf_profiles.json": "9299ade24c20f0b9581e20611191fe190412fd565b679a02de8c1c27342f7d71",
+    "models/A05/given_segment/1.0.0/manifest.json": "78df05ac5242b90c5be5288e0d2350b5430c201ee682179ab26beadef3372f78",
+    "models/A05/auto_segment/1.0.0/manifest.json": "5729ac36049e830b5c937b24c05f7ad092b76cc14100982fa9ab18eb85edbe46",
+    "models/A08/causal_streaming/1.0.0/manifest.json": "15fceb1e2ebb14a6dc8a930af6dd8ac62129cbbcbc9a600f8dd2ecec3b4fbe1c",
+    "models/A08/offline_baseline/1.0.0/manifest.json": "73521c78fa639b0c1306530c026c70793e4ee47630eceb1b7aa03b516723f7c4",
+    "models/A10/manifest.v2.json": "6b736bdd4672867507a80a45c8b3a615447577fed8f1e96c92aadb7f1aa93bd7",
+    "models/A10/deployment_backup/2.0.0/manifest.json": "4f72d7b3ca99cb8e2b6648fc28b0c70de7914d1ed4853385f569521386bb2323",
+    "models/A10/FREEZE-B5-R1.json": "b7f3396feccb4d88b12abf002c9d1bf50660d73a9e86f68f037deac24b33d998",
+    "models/A10/deployment_backup/2.0.0/full/EMG_FLEX_WS/card.json": "30512ff63d553f7a84828fb6241611ca4f0b8476e5dca137824ede2b90648a84",
+    "models/A10/deployment_backup/2.0.0/full/EMG_FLEX_WS/model.joblib": "8ba92140e5c8f61f50afbbe81397954c817c91a9c5a33a216796e60ecc25b75d",
+    "experiments/A00/batch7_prepare/fixed_replay_input.v1.json": "2de1a327644a59836459bd6934f0e543a1f1c4e23e4a3f040cfa6370842589d1",
+    "experiments/A00/batch7_prepare/python_expected_outputs.v1.json": "0bb338be86c135896443c362e0d786538b386458c44a85913f78988add410a11",
+    "experiments/A00/batch7_prepare/frozen_source_models.v1.json": "1e0401317d8758f8d996904e9de6d703cf1eab9072ac5d4080834de2d3ed4575",
+    "W/assets/studio/filters.js": "b68ac1ffcd597cca023dc4d8390e865dd6ff3cf89f57c97074045c4f59f8d3b4",
+    "W/assets/studio/engine.js": "0736fa3df1a181133c3a2b1504a0babf528967b6135d6520cd8d733bb669d002",
+    "W/assets/studio/camera.js": "cd79bee8790e74dfa444fcf4d3c25068a7cd665e5ad752d1a53b9817872a8f48",
+    "W/assets/studio/index.src.html": "666cdac5f7c5a77ca4613667d1075238d4483392d1f8c2f2749076398de8ff48",
+    "W/assets/studio/smartmuscle-protocol.js": "28f5909d3f73440dadee05c8ebd8a2b1c155a09cce7b136e769c42e2773beb37"
+  },
+  "frozen_snapshot": {
+    "path": "experiments/A00/batch7_prepare/frozen_source_models.v1.json",
+    "sha256": "1e0401317d8758f8d996904e9de6d703cf1eab9072ac5d4080834de2d3ed4575",
+    "classification_summary": {
+      "offline_research_model": 231,
+      "real_causal_streaming_model": 147,
+      "offline_lookahead_model": 147,
+      "real_frozen_deployment_backup_model": 21
+    },
+    "verification": {
+      "families": 7,
+      "total_model_entries": 546,
+      "weights_checked": 546,
+      "cards_checked": 546,
+      "weight_sha256_mismatches": [],
+      "card_sha256_mismatches": [],
+      "missing_files": [],
+      "all_weight_hashes_match": true,
+      "all_card_hashes_match": true,
+      "all_refs_found": true
+    },
+    "classification_note": "copied read-only from the A00 snapshot; not recomputed here except sha above"
+  },
+  "a10": {
+    "root_manifest": "models/A10/manifest.v2.json",
+    "root_manifest_sha256": "6b736bdd4672867507a80a45c8b3a615447577fed8f1e96c92aadb7f1aa93bd7",
+    "root_model_count": 126,
+    "deployment_backup_family": "models/A10/deployment_backup/2.0.0",
+    "full_card": "models/A10/deployment_backup/2.0.0/full/EMG_FLEX_WS/card.json",
+    "card_sha256": "30512ff63d553f7a84828fb6241611ca4f0b8476e5dca137824ede2b90648a84",
+    "weights": "models/A10/deployment_backup/2.0.0/full/EMG_FLEX_WS/model.joblib",
+    "weights_sha256": "8ba92140e5c8f61f50afbbe81397954c817c91a9c5a33a216796e60ecc25b75d",
+    "weights_sha256_actual": "8ba92140e5c8f61f50afbbe81397954c817c91a9c5a33a216796e60ecc25b75d",
+    "model_id": "a10_emg_flex_ws_full",
+    "model_version": "2.0.0",
+    "module_version": "A10-B5-R1",
+    "feature_version": "2.0.0+welch-v04",
+    "mdf_profile": "welch_v04",
+    "feature_scope": "whole_session",
+    "classes": [
+      "bench",
+      "curl",
+      "fly",
+      "lateral_raise",
+      "shoulder_press"
+    ],
+    "freeze_id": "A10-FREEZE-B5-R1",
+    "freeze_status": "FROZEN_BATCH5",
+    "weights_sha_matches_card": true
+  },
+  "a08": {
+    "manifest": "models/A08/causal_streaming/1.0.0/manifest.json",
+    "manifest_sha256": "15fceb1e2ebb14a6dc8a930af6dd8ac62129cbbcbc9a600f8dd2ecec3b4fbe1c",
+    "model_count": 147,
+    "deployment_full_model_count": 7,
+    "modes": [
+      "emg",
+      "imu",
+      "flex",
+      "emg_imu",
+      "emg_flex",
+      "imu_flex",
+      "emg_imu_flex"
+    ],
+    "sha256_validation": {
+      "checked": 147,
+      "failed": 0
+    },
+    "streaming_feature_version": "a08.causal_trailing5.v1.0.0",
+    "causal_offsets_bins": [
+      -8,
+      -6,
+      -4,
+      -2,
+      0
+    ],
+    "warmup_bins": 50,
+    "offline_baseline_note": "147 offline_baseline models have future_feature_offsets_present=true; permanently banned from T1/A17 real-time"
+  },
+  "a05": {
+    "given_segment_manifest_sha256": "78df05ac5242b90c5be5288e0d2350b5430c201ee682179ab26beadef3372f78",
+    "auto_segment_manifest_sha256": "5729ac36049e830b5c937b24c05f7ad092b76cc14100982fa9ab18eb85edbe46",
+    "exportable_for_end_side": false,
+    "reason": "no frozen deployment model: all A05 models are offline research / historical saved-boundary backtests"
+  },
+  "w_filters_js": {
+    "path": "工程文档/1. 软件部分/SmartMuscle-source/assets/studio/filters.js",
+    "sha256": "b68ac1ffcd597cca023dc4d8390e865dd6ff3cf89f57c97074045c4f59f8d3b4",
+    "fs_keys": [
+      "500",
+      "1000",
+      "2000"
+    ],
+    "band_500_equals_a07_BAND_SOS_500": true,
+    "notch50_500_equals_a07_NOTCH50_SOS_500": true,
+    "notch60_500_equals_a07_NOTCH60_SOS_500": true,
+    "note": "7A only verifies coefficients; causal filter state / streaming use is not part of 7A"
+  },
+  "w_loading_order_readonly_audit": {
+    "index_src_html_sha256": "666cdac5f7c5a77ca4613667d1075238d4483392d1f8c2f2749076398de8ff48",
+    "script_src_order": [
+      "smartmuscle-protocol.js",
+      "filters.js",
+      "engine.js",
+      "insights.js",
+      "quality.js",
+      "features.js",
+      "monitor.js",
+      "report-core.js",
+      "report.js",
+      "study.js",
+      "people.js",
+      "storage.js",
+      "app.js",
+      "transport.js",
+      "camera.js",
+      "persistence.js",
+      "research.js",
+      "workspace.js",
+      "flow.js",
+      "monitor-ui.js",
+      "guide.js",
+      "data.js",
+      "stability.js",
+      "quality-ui.js",
+      "compare.js",
+      "methods.js",
+      "hero.js",
+      "features-ui.js",
+      "mode.js",
+      "advice.js",
+      "db.js",
+      "workspace-mode.js",
+      "analysis-text.js",
+      "live-hint.js",
+      "pose3d.js",
+      "annotate.js",
+      "capture-workflow.js"
+    ],
+    "globals": {
+      "filters.js": "globalThis.SignalFilters (keys 500,1000,2000)",
+      "engine.js": "root.Muscle = {Session,restoreSession,Filter,powerSpectrum,features,packet,DEFAULT,average,median}",
+      "smartmuscle-protocol.js": "root.SmartMuscleProtocol",
+      "camera.js": "top-level browser script functions (angle, infer, resetPose, ...); no module export"
+    },
+    "note": "script order = smartmuscle-protocol.js in <head>; filters.js, engine.js then the rest of the body scripts; camera.js after transport.js",
+    "threshold_locations": [
+      {
+        "file": "W/assets/studio/engine.js",
+        "line": 120,
+        "text": "if(dur<800||dur>15000||rom<this.config.minRom){this.event('incomplete',c.t0,t,'幅度或时长不足，未计为完整重复');return}"
+      },
+      {
+        "file": "W/assets/studio/engine.js",
+        "line": 51,
+        "text": "r.value=value;r.clipped=Math.abs(value)>=this.config.emgLimit;r.filtered=this.band?this.band.next(this.notch?this.notch.next(value):value):value;this.warmup++;r.warm=this.warmup<this.config.emgFs*.25;"
+      },
+      {
+        "file": "W/assets/studio/filters.js",
+        "line": 1,
+        "text": "globalThis.SignalFilters = ... (coeffs compared above)"
+      },
+      {
+        "file": "W/assets/studio/camera.js",
+        "line": 58,
+        "text": "if(phase===0&&a>=145){phase=1;begin=t;min=a;max=a}"
+      },
+      {
+        "file": "W/assets/studio/camera.js",
+        "line": 59,
+        "text": "if(phase===1&&a>=145){begin=t;max=a}"
+      },
+      {
+        "file": "W/assets/studio/camera.js",
+        "line": 63,
+        "text": "if(a>=145&&t-begin>=.8&&max-min>=45){"
+      },
+      {
+        "file": "W/assets/studio/engine.js",
+        "line": 209,
+        "text": "root.Muscle={Session,restoreSession,Filter,powerSpectrum,features,packet,DEFAULT,average,median};if(typeof module!=='undefined')module.exports=root.Muscle;"
+      }
+    ]
+  }
+}

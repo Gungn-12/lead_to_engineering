@@ -1,0 +1,502 @@
+{
+ "schema_version": "a17.round3.python_reference.v1",
+ "owner": "A17",
+ "delivery_version": "A17-B7-ROUND3-R1",
+ "versions": {
+  "contract": "1.0.0",
+  "a09": "A09-B7-R1",
+  "a11": "A11-B5-R1",
+  "a16": "A16-B7FIX-R1",
+  "a10": "A10-B5-R1",
+  "a07": "A07-B5-R1"
+ },
+ "decode": {
+  "n_lines": 75,
+  "n_decoded": 75,
+  "n_emg": 3750,
+  "n_imu": 750,
+  "n_flex": 375
+ },
+ "candidate": {
+  "candidate_id": "a08:emg_imu:a17-7b-demo:c1",
+  "path_id": "a08:causal_streaming:emg_imu",
+  "mode": "emg_imu",
+  "profile": "causal_streaming",
+  "source_path": "a08:causal_streaming:emg_imu",
+  "start_ms": 5000.0,
+  "end_ms": 5700.0,
+  "score": 0.6856902356902358,
+  "status": "closed",
+  "complete": true,
+  "reason": "hysteresis_exit_confirmed",
+  "event_time_ms": 5000.0,
+  "available_at_ms": 5800.0,
+  "onset_available_at_ms": 5100.0,
+  "n_bins": 7,
+  "segment_id": 0,
+  "session_id": "a17-7b-demo",
+  "source_ids": [
+   "arm-ring-1"
+  ],
+  "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+ },
+ "whole_session": {
+  "status": "available",
+  "values": [
+   52.11562980596439,
+   119.62173206881656,
+   -25.799999999999997,
+   -2.0,
+   13.0,
+   28.0,
+   1.3481821873209625,
+   1.3249835837662252,
+   1.0521161617595562,
+   0.18405782459895575,
+   -0.29766803815153514,
+   -1.1138545943734863,
+   -0.33607681726786226,
+   0.075617283885269
+  ],
+  "names": [
+   "emg_rms_uV",
+   "emg_mdf_Hz",
+   "flex_delta_p10_ADC",
+   "flex_delta_p50_ADC",
+   "flex_delta_p90_ADC",
+   "flex_delta_p100_ADC",
+   "emg_rel_mean_q1",
+   "emg_rel_mean_q2",
+   "emg_rel_mean_q3",
+   "emg_rel_mean_q4",
+   "flex_rel_mean_q1",
+   "flex_rel_mean_q2",
+   "flex_rel_mean_q3",
+   "flex_rel_mean_q4"
+  ],
+  "units": [
+   "uV",
+   "Hz",
+   "ADC",
+   "ADC",
+   "ADC",
+   "ADC",
+   "1",
+   "1",
+   "1",
+   "1",
+   "1",
+   "1",
+   "1",
+   "1"
+  ],
+  "n_windows": 1,
+  "window_start_ms": [
+   5000.0
+  ],
+  "feature_version": "2.0.0+welch-v04"
+ },
+ "classification": {
+  "status": "available",
+  "reason": null,
+  "predicted_class": "lateral_raise",
+  "probabilities": {
+   "bench": 0.23030349174969664,
+   "curl": 0.0,
+   "fly": 0.06685765549864389,
+   "lateral_raise": 0.5237688490303216,
+   "shoulder_press": 0.17907000372133794
+  },
+  "class_order": [
+   "bench",
+   "curl",
+   "fly",
+   "lateral_raise",
+   "shoulder_press"
+  ],
+  "confidence": 0.5237688490303216,
+  "feature_version": "2.0.0+welch-v04",
+  "model_id": "a10_emg_flex_ws_full",
+  "model_version": "2.0.0"
+ },
+ "a09": {
+  "rev1": {
+   "id": "rep-a08:emg_imu:a17-7b-demo:c1",
+   "revision": 1,
+   "session_id": "a17-7b-demo",
+   "set_id": "set-1",
+   "ordinal": 1,
+   "start_ms": 5000.0,
+   "end_ms": 5700.0,
+   "side": "right",
+   "status": "confirmed",
+   "countable": true,
+   "count_class": "completed_roundtrip",
+   "candidate_ids": [
+    "a08:emg_imu:a17-7b-demo:c1"
+   ]
+  },
+  "rev2": {
+   "id": "rep-a08:emg_imu:a17-7b-demo:c1",
+   "revision": 2,
+   "session_id": "a17-7b-demo",
+   "set_id": "set-1",
+   "ordinal": 1,
+   "start_ms": 5000.0,
+   "end_ms": 5650.0,
+   "side": "right",
+   "status": "confirmed",
+   "countable": true,
+   "count_class": "completed_roundtrip",
+   "candidate_ids": [
+    "a08:emg_imu:a17-7b-demo:c1"
+   ]
+  },
+  "counts": {
+   "completed_roundtrip": 1,
+   "event_units": 1
+  }
+ },
+ "a11": {
+  "turn_candidates": {
+   "strategy": "historical",
+   "rep_id": "rep-a08:emg_imu:a17-7b-demo:c1",
+   "session_id": "a17-7b-demo",
+   "set_id": "set-1",
+   "revision": 2,
+   "start_ms": 5000,
+   "end_ms": 5650,
+   "grid": {
+    "rep_start_ms": 5000,
+    "rep_end_ms": 5650,
+    "denominator_ms": 650.0,
+    "sample_count": 65,
+    "first_t_ms": 5000.0,
+    "last_t_ms": 5640.0,
+    "first_phase": 0.0,
+    "last_phase": 0.9846153846153847,
+    "imu_first_index": 500,
+    "imu_last_index": 564,
+    "imu_sample_count": 65,
+    "imu_status": "available",
+    "imu_reason": null,
+    "flex_anchor_first_ms": 5000.0,
+    "flex_anchor_last_ms": 5640.0,
+    "flex_anchor_count": 33,
+    "flex_last_source_index": 282,
+    "flex_status": "available",
+    "flex_reason": null,
+    "flex_right_clamped_count": 0,
+    "flex_interrupts": 0,
+    "smoothing_window_samples": 7,
+    "normalization_floor": 1e-09,
+    "config_version": "A11-CFG-B5-R1"
+   },
+   "axis": {
+    "vector_rad_s": [
+     0.22580645572044078,
+     0.49084438752211645,
+     0.08023595251828304
+    ],
+    "norm_rad_s": 0.5462184327569926,
+    "epsilon_rad_s": 1e-06,
+    "early_sample_count": 13,
+    "late_sample_count": 13,
+    "status": "available",
+    "reason": null
+   },
+   "candidates": [
+    {
+     "name": "flex_only",
+     "method": "historical_flex_only",
+     "time_ms": 5450.0,
+     "phase": 0.6923076923076923,
+     "cost": 0.0,
+     "confidence": 1.0,
+     "available": true,
+     "reason": null,
+     "search_low_phase": 0.2,
+     "search_high_phase": 0.8
+    },
+    {
+     "name": "magnitude",
+     "method": "historical_magnitude",
+     "time_ms": 5520.0,
+     "phase": 0.8,
+     "cost": 0.0,
+     "confidence": 1.0,
+     "available": true,
+     "reason": null,
+     "search_low_phase": 0.2,
+     "search_high_phase": 0.8
+    },
+    {
+     "name": "magnitude_plus_flex",
+     "method": "historical_magnitude_plus_flex",
+     "time_ms": 5520.0,
+     "phase": 0.8,
+     "cost": 0.19710144927535933,
+     "confidence": 1.0,
+     "available": true,
+     "reason": null,
+     "search_low_phase": 0.2,
+     "search_high_phase": 0.8
+    },
+    {
+     "name": "axis",
+     "method": "historical_axis",
+     "time_ms": 5490.0,
+     "phase": 0.7538461538461538,
+     "cost": 0.0,
+     "confidence": 1.0,
+     "available": true,
+     "reason": null,
+     "search_low_phase": 0.2,
+     "search_high_phase": 0.8
+    },
+    {
+     "name": "axis_plus_flex",
+     "method": "historical_axis_plus_flex",
+     "time_ms": 5520.0,
+     "phase": 0.8,
+     "cost": 0.23187883941283505,
+     "confidence": 1.0,
+     "available": true,
+     "reason": null,
+     "search_low_phase": 0.2,
+     "search_high_phase": 0.8
+    }
+   ],
+   "preferred": "axis_plus_flex",
+   "status": "available",
+   "reason": null,
+   "reasons": [],
+   "search_low_phase": 0.2,
+   "search_high_phase": 0.8,
+   "extended": {},
+   "module_version": "A11-B5-R1",
+   "config_version": "A11-CFG-B5-R1"
+  },
+  "resolution": {
+   "strategy": "historical",
+   "rep_id": "rep-a08:emg_imu:a17-7b-demo:c1",
+   "session_id": "a17-7b-demo",
+   "set_id": "set-1",
+   "revision": 1,
+   "supersedes_revision": null,
+   "start_ms": 5000,
+   "end_ms": 5650,
+   "status": "available",
+   "reason": null,
+   "reasons": [],
+   "method": "historical_axis_plus_flex",
+   "confidence": 1.0,
+   "turn_time_ms": 5520.0,
+   "turn_candidate": "axis_plus_flex",
+   "boundaries": [
+    {
+     "name": "turn",
+     "time_ms": 5520.0,
+     "status": "available",
+     "reason": null,
+     "error_ms": 35.0,
+     "confidence": 1.0,
+     "method": "historical_axis_plus_flex"
+    }
+   ],
+   "phases": [
+    {
+     "phase_type": "concentric",
+     "start_ms": 5000.0,
+     "end_ms": 5520.0,
+     "start_error_ms": 35.0,
+     "end_error_ms": 35.0,
+     "status": "pending",
+     "reason": "historical_phase_awaiting_confirmation",
+     "start_boundary": "rep_start",
+     "end_boundary": "turn",
+     "confidence": 1.0,
+     "method": "historical_axis_plus_flex"
+    },
+    {
+     "phase_type": "eccentric",
+     "start_ms": 5520.0,
+     "end_ms": 5650.0,
+     "start_error_ms": 35.0,
+     "end_error_ms": 35.0,
+     "status": "pending",
+     "reason": "historical_phase_awaiting_confirmation",
+     "start_boundary": "turn",
+     "end_boundary": "rep_end",
+     "confidence": 1.0,
+     "method": "historical_axis_plus_flex"
+    }
+   ],
+   "rest_interval": null,
+   "four_stage_complete": false,
+   "diagnostics": {
+    "candidate_status": "available",
+    "candidate_reasons": [],
+    "selected_candidate": {
+     "name": "axis_plus_flex",
+     "method": "historical_axis_plus_flex",
+     "time_ms": 5520.0,
+     "phase": 0.8,
+     "cost": 0.23187883941283505,
+     "confidence": 1.0,
+     "available": true,
+     "reason": null,
+     "search_low_phase": 0.2,
+     "search_high_phase": 0.8
+    },
+    "vision": null,
+    "vision_requested": false,
+    "vision_used": false,
+    "selected_turn_method": "historical_axis_plus_flex",
+    "revision": 1,
+    "supersedes_revision": null,
+    "source_ids": [
+     "arm-ring-1"
+    ],
+    "quality": 1.0,
+    "mode": "historical_single_turn_offline_only"
+   },
+   "module_version": "A11-B5-R1",
+   "config_version": "A11-CFG-B5-R1",
+   "source_ids": [
+    "arm-ring-1"
+   ],
+   "quality": 1.0
+  }
+ },
+ "feedback": {
+  "decision": {
+   "status": "issued",
+   "reason": null,
+   "feedback": {
+    "schema_version": "1.0.0",
+    "record_type": "feedback",
+    "id": "a16fb-522e4997e951e11caa77",
+    "revision": 1,
+    "source_ids": [
+     "chain-rom-e"
+    ],
+    "event_time_ms": 5900.0,
+    "available_at_ms": 5900.0,
+    "revision_time_ms": 5900.0,
+    "feedback_key": "a16.rom_restore.v1",
+    "message": "下一次动作恢复目标幅度，把动作做完整。",
+    "channel": "app",
+    "status": "issued",
+    "priority": 10,
+    "rep_id": "rep-a08:emg_imu:a17-7b-demo:c1",
+    "reference_snapshot_id": null,
+    "basis_evidence_ids": [
+     "chain-rom-e"
+    ],
+    "reason": "rom_short"
+   },
+   "candidates": [
+    {
+     "code": "rom_short",
+     "feedback_key": "a16.rom_restore.v1",
+     "priority": 10,
+     "algorithm_refs": [
+      "16"
+     ],
+     "eligible": true,
+     "suppression_reason": null,
+     "evidence_ids": [
+      "chain-rom-e"
+     ],
+     "quality": 0.9,
+     "considered": [],
+     "selected": true
+    },
+    {
+     "code": "compensation_obvious",
+     "feedback_key": "a16.arm_by_side.v1",
+     "priority": 20,
+     "algorithm_refs": [
+      "17"
+     ],
+     "eligible": false,
+     "suppression_reason": "compensation_evidence_missing",
+     "evidence_ids": [],
+     "quality": null,
+     "considered": [],
+     "selected": false
+    },
+    {
+     "code": "lowering_fast",
+     "feedback_key": "a16.slower_lowering.v1",
+     "priority": 30,
+     "algorithm_refs": [
+      "11",
+      "13",
+      "18"
+     ],
+     "eligible": false,
+     "suppression_reason": "tempo_evidence_missing",
+     "evidence_ids": [],
+     "quality": null,
+     "considered": [],
+     "selected": false
+    },
+    {
+     "code": "bilateral_onset_lag",
+     "feedback_key": "a16.start_together.v1",
+     "priority": 35,
+     "algorithm_refs": [
+      "18"
+     ],
+     "eligible": false,
+     "suppression_reason": "bilateral_onset_evidence_missing",
+     "evidence_ids": [],
+     "quality": null,
+     "considered": [],
+     "selected": false
+    },
+    {
+     "code": "emg_local_clue",
+     "feedback_key": "a16.emg_cue.v1",
+     "priority": 40,
+     "algorithm_refs": [
+      "01",
+      "06",
+      "08",
+      "15"
+     ],
+     "eligible": false,
+     "suppression_reason": "emg_evidence_missing",
+     "evidence_ids": [],
+     "quality": null,
+     "considered": [],
+     "selected": false
+    }
+   ],
+   "selected": "rom_short",
+   "selected_evidence_ids": [
+    "chain-rom-e"
+   ],
+   "cooldown": {
+    "config": {
+     "window_ms": 8000.0,
+     "min_rep_gap": 1
+    },
+    "active": false,
+    "hits": []
+   },
+   "evaluated_at_ms": 5900.0,
+   "dedupe_key": "a17-7b-demo|set-1|rep-a08:emg_imu:a17-7b-demo:c1|r2|a16.rom_restore.v1",
+   "review_prompt": null,
+   "duplicate": false,
+   "snapshot_id": null,
+   "message_id": null,
+   "session_id": "a17-7b-demo",
+   "set_id": "set-1",
+   "rep_ordinal": 1,
+   "input_digest": "6922f65ca5d77ce9f014"
+  }
+ }
+}

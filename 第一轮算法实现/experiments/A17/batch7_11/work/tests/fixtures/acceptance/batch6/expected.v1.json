@@ -1,0 +1,684 @@
+{
+ "schema_version": "a18.acceptance.batch6_expected.v1",
+ "acceptance_version": "A18-B6-R1",
+ "rule_version": "A18-RULES-B6-R1",
+ "contract_version": "1.0.0",
+ "source": "00_任务管理/02_验收清单.md A14/A15/A16 + A09-04；A18 任务书 §10 场景A/B；A00-B6-I1；A14/A15/A16/A09-B6 实际交付；期望由 A18 按公式/固定输入独立复核。",
+ "checklist": {
+  "A14-01": {
+   "reference_median_mps": 0.5,
+   "reference_contributor_count": 3,
+   "vl_at_0_4_pct": 20.0,
+   "vl_at_0_6_pct": -20.0,
+   "signed_delta_at_0_4": -0.1,
+   "signed_delta_at_0_6": 0.1,
+   "near_zero_status": "unavailable",
+   "near_zero_reason": "invalid_ref_velocity",
+   "near_zero_vl": null,
+   "near_zero_ref": 0.001
+  },
+  "A14-02": {
+   "max_moment_nm": 29.41995,
+   "absolute_status": "available",
+   "gravity_m_s2": 9.80665,
+   "uncalibrated_status": "unavailable",
+   "uncalibrated_reason": "uncalibrated_scale",
+   "uncalibrated_basis": "relative_lever",
+   "uncalibrated_max_moment_nm": null,
+   "wrist_only_status": "unavailable",
+   "wrist_only_reason": "com_unavailable_wrist_not_com",
+   "no_load_status": "unavailable",
+   "no_load_reason": "load_missing"
+  },
+  "A14-03": {
+   "slow_cycle_active_slowdown": true,
+   "slow_cycle_total_deviation_ms": 4000.0,
+   "slow_cycle_velocity_loss_pct": 0.0,
+   "slow_cycle_candidate_status": "evidence_conflict",
+   "slow_cycle_candidate_reason": "mdf_decline_without_velocity_loss",
+   "artifact_velocity_status": "available",
+   "artifact_velocity_loss_pct": 20.0,
+   "moment_high_peak_times": [
+    300.0
+   ],
+   "deceleration_peak_times": [
+    500.0
+   ],
+   "emg_peak_times": [
+    700.0
+   ],
+   "peak_separation_ms": [
+    [
+     "moment_high",
+     "deceleration",
+     200.0
+    ],
+    [
+     "moment_high",
+     "emg_activity",
+     400.0
+    ],
+    [
+     "deceleration",
+     "emg_activity",
+     200.0
+    ]
+   ]
+  },
+  "A15-01": {
+   "missing_fifth_status": "partial",
+   "missing_fifth_match_count": 9,
+   "missing_fifth_pairs": [
+    [
+     "L1",
+     "R1"
+    ],
+    [
+     "L2",
+     "R2"
+    ],
+    [
+     "L3",
+     "R3"
+    ],
+    [
+     "L4",
+     "R4"
+    ],
+    [
+     "L6",
+     "R6"
+    ],
+    [
+     "L7",
+     "R7"
+    ],
+    [
+     "L8",
+     "R8"
+    ],
+    [
+     "L9",
+     "R9"
+    ],
+    [
+     "L10",
+     "R10"
+    ]
+   ],
+   "missing_fifth_unpaired": [
+    {
+     "id": "R5",
+     "side": "right",
+     "reason": "no_compatible_counterpart_within_limits"
+    }
+   ],
+   "tie_status": "ambiguous",
+   "tie_match_count": 0,
+   "tie_unpaired_count": 3,
+   "tie_unpaired_reasons": [
+    "ambiguous_pairing_near_tie"
+   ],
+   "tie_cost_gap": 0.0,
+   "tie_best_alignment": [
+    [
+     "L1",
+     "R9"
+    ]
+   ],
+   "tie_runner_up_alignment": [
+    [
+     "L2",
+     "R9"
+    ]
+   ]
+  },
+  "A15-02": {
+   "onset_value": 120.0,
+   "onset_uncertainty": 40.0,
+   "onset_lower": 80.0,
+   "onset_upper": 160.0,
+   "onset_includes_zero": false,
+   "onset_relation": "left_later",
+   "onset_claim": "left_started_later",
+   "top_entry_value": 150.0,
+   "top_entry_status": "undetermined",
+   "top_entry_claim": null,
+   "up_duration_value": 30.0,
+   "up_duration_uncertainty": 60.0,
+   "up_duration_lower": -30.0,
+   "up_duration_upper": 90.0,
+   "up_duration_includes_zero": true,
+   "up_duration_relation": "uncertain",
+   "up_duration_claim": null,
+   "confirmed_claims": [
+    "left_started_later"
+   ],
+   "swapped_onset_value": -120.0,
+   "swapped_onset_lower": -160.0,
+   "swapped_onset_upper": -80.0,
+   "swapped_onset_claim": "right_started_later",
+   "swapped_up_value": -30.0,
+   "swapped_up_lower": -90.0,
+   "swapped_up_upper": 30.0,
+   "swapped_confirmed_claims": [
+    "right_started_later"
+   ]
+  },
+  "A15-03": {
+   "iou": 0.3333333333333333,
+   "intersection_ms": 50.0,
+   "union_ms": 150.0,
+   "coverage_shoulder": 0.6666666666666666,
+   "coverage_arm": 0.6666666666666666,
+   "empty_iou": null,
+   "empty_iou_reason": "no_active_overlap",
+   "empty_union": true,
+   "empty_union_ms": 0.0,
+   "disjoint_iou": 0.0,
+   "disjoint_union_ms": 150.0,
+   "disjoint_active_disjoint": true,
+   "two_arms_status": "unavailable",
+   "two_arms_reason": "not_shoulder_arm_pair",
+   "two_arms_iou": null
+  },
+  "A16-01": {
+   "selected": "rom_short",
+   "feedback_message": "下一次动作恢复目标幅度，把动作做完整。",
+   "feedback_priority": 10,
+   "feedback_count": 1,
+   "compensation_eligible": true,
+   "lowering_eligible": true,
+   "compensation_suppression": "lower_priority_than_selected",
+   "lowering_suppression": "lower_priority_than_selected",
+   "missing_amp_selected": "compensation_obvious",
+   "missing_amp_rom_eligible": false,
+   "missing_amp_rom_reason": "amplitude_evidence_missing",
+   "unknown_amp_selected": "compensation_obvious",
+   "unknown_amp_rom_eligible": false,
+   "unknown_amp_rom_reason": "amplitude_evidence_missing"
+  },
+  "A16-02": {
+   "good_status": "short_term_improvement_observed",
+   "good_improved": true,
+   "good_delta_forward": 6.0,
+   "good_delta_lean": 0.0,
+   "good_delta_rom": 0.0,
+   "good_reasons": [],
+   "good_mdc": 4.0,
+   "lean_status": "not_confirmed",
+   "lean_reasons": [
+    "lean_back_increased"
+   ],
+   "shrink_status": "not_confirmed",
+   "shrink_reasons": [
+    "rom_shrunk"
+   ],
+   "equal_status": "not_confirmed",
+   "equal_reasons": [
+    "delta_not_above_mdc"
+   ],
+   "equal_delta_forward": 4.0
+  },
+  "A16-03": {
+   "one_post_status": "pending",
+   "one_post_improved": null,
+   "one_post_reasons": [
+    "insufficient_followup_valid_reps"
+   ],
+   "hip_status": "pending",
+   "hip_improved": null,
+   "hip_reasons": [
+    "compensation_evidence_unavailable",
+    "compensation:hip_landmark_occluded"
+   ],
+   "prompt_count_before": 1,
+   "prompt_count_after": 1,
+   "prompt_content_unchanged": true,
+   "prompt_time_unchanged": true,
+   "prompt_id_unchanged": true,
+   "prompt_time_ms": 9000.0,
+   "children_statuses": [
+    "suppressed_cooldown",
+    "suppressed_cooldown"
+   ],
+   "reupload_duplicate": true
+  },
+  "A09-04": {
+   "before_event_units": 19,
+   "before_completed_roundtrip": 19,
+   "a15_pairing_status": "partial",
+   "a15_match_count": 9,
+   "a15_unpaired_count": 1,
+   "a15_unpaired_id": "rep-R5",
+   "a15_unpaired_reason": "no_compatible_counterpart_within_limits",
+   "a15_receipt_count": 10,
+   "a15_all_receipts_valid": true,
+   "after_changed": true,
+   "after_completed_roundtrip": 19,
+   "after_event_units": 10,
+   "after_bilateral_groups": 9,
+   "after_by_side_left": 9,
+   "after_by_side_right": 10,
+   "after_alternating_relations": 0,
+   "receipt_grouped_count": 9,
+   "receipt_unpaired_count": 1,
+   "boundaries_preserved": true,
+   "replacement_records_count": 0,
+   "members_all_countable": true,
+   "all_groups_valid": true,
+   "group_members_match_pairs": true,
+   "replay_changed": false,
+   "reversed_replay_changed": false,
+   "replay_duplicate_evidence_count": 10,
+   "replay_new_group_ids": 0,
+   "persisted_unpaired_count": 1,
+   "alternating_pairing_status": "matched",
+   "alternating_match_count": 2,
+   "alternating_after_event_units": 4,
+   "alternating_after_completed_roundtrip": 4,
+   "alternating_groups": 0,
+   "alternating_relations": 2,
+   "alternating_by_side_left": 2,
+   "alternating_by_side_right": 2,
+   "alternating_replay_changed": false
+  }
+ },
+ "write_order": {
+  "cycle_equals_saved": true,
+  "frozen_equals_saved": true,
+  "calls": [
+   "get_reference",
+   "decide_feedback",
+   "update_reference"
+  ],
+  "order": [
+   "get_reference",
+   "decide_feedback",
+   "update_reference"
+  ],
+  "selected": "rom_short",
+  "feedback_count": 1,
+  "decision_snapshot_matches_frozen_snapshot": true,
+  "decision_feedback_reference_snapshot_matches": true,
+  "old_snapshot_unchanged": true,
+  "feedback_log_unchanged_after_read_and_review": true,
+  "snapshot_before": {
+   "revision": 1,
+   "value_mps": 0.5,
+   "n_valid": 3,
+   "snapshot_id": "a16ref-31b5ca1b721049320df7"
+  },
+  "snapshot_after": {
+   "revision": 2,
+   "value_mps": 0.5,
+   "n_valid": 4,
+   "snapshot_id": "a16ref-31b5ca1b721049320df7"
+  },
+  "a14_velocity_loss_pct": 20.0,
+  "frozen_order": [
+   "get_reference",
+   "decide_feedback",
+   "update_reference_skipped"
+  ],
+  "frozen_decision_status": "frozen_suspected_merge",
+  "frozen_feedback_count": 0,
+  "frozen_n_observations": 0,
+  "frozen_skipped_update_reason": "suspected_merge_frozen"
+ },
+ "scenarios": {
+  "A": {
+   "expected_ids": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "16",
+    "17"
+   ],
+   "expected_count": 16,
+   "description": "单臂环 + 固定标定侧拍；12次右侧坐姿哑铃弯举；覆盖01–14、16、17"
+  },
+  "B": {
+   "expected_ids": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18"
+   ],
+   "expected_count": 18,
+   "description": "三同步节点（右肩+左右上臂）+ 双侧可见相机；10次双臂坐姿推肩；补全15、18"
+  }
+ },
+ "inventory": [
+  {
+   "id": "01",
+   "name": "分阶段频谱",
+   "owner": "A07",
+   "entry": [
+    "emg_features.phase_features",
+    "emg_features.welch_v04",
+    "emg_features.trend_by_phase"
+   ],
+   "tests": [
+    "tests/unit/A07"
+   ],
+   "suite_tests": 73,
+   "validated": "三 MDF 固定向量、阶段谱/包络趋势、history_bin256 3173行只读复现",
+   "missing": "真实 T1 流/阈值标定；真实 EMG 阶段真值；未接 runtime"
+  },
+  {
+   "id": "02",
+   "name": "重力轨迹",
+   "owner": "A06",
+   "entry": [
+    "orientation.update_imu",
+    "orientation.describe_orientation",
+    "orientation.review_class"
+   ],
+   "tests": [
+    "tests/unit/A06"
+   ],
+   "suite_tests": 73,
+   "validated": "四元数几何、重力参考、状态机、复判接口；gravity_reference 历史 1239 段可用",
+   "missing": "官方 vqf 未安装；真实安装参考/三维姿态；真实起止倾角；复判正增益(0/20)"
+  },
+  {
+   "id": "03",
+   "name": "佩戴校准",
+   "owner": "A04",
+   "entry": [
+    "calibration.calibrate",
+    "calibration.summarize_rest",
+    "calibration.update_calibration"
+   ],
+   "tests": [
+    "tests/unit/A04"
+   ],
+   "suite_tests": 74,
+   "validated": "合成静息/三次试做/极性/重新佩戴样例；FLEX gate 与状态机",
+   "missing": "真实重戴/安装旋转/跨日复测；阈值与真实受试者"
+  },
+  {
+   "id": "04",
+   "name": "运动分类",
+   "owner": "A10",
+   "entry": [
+    "classification.extract_features",
+    "classification.train_classifier",
+    "classification.classify_rep",
+    "classification.classify_for_a11"
+   ],
+   "tests": [
+    "tests/unit/A10"
+   ],
+   "suite_tests": 71,
+   "validated": "H04 B/BP/SP 保存边界重训（BP 3052/3106）；B5 无 IMU EMG+FLEX 3125 段 LOSO 66.816%",
+   "missing": "真实端侧在线；A08 外层边界嵌套重训；A06 正增益复判；真实设备"
+  },
+  {
+   "id": "05",
+   "name": "回落特征",
+   "owner": "A04",
+   "entry": [
+    "calibration.analyze_flex",
+    "calibration.Calibration.flex_gate",
+    "calibration.FlexTracker"
+   ],
+   "tests": [
+    "tests/unit/A04"
+   ],
+   "suite_tests": 74,
+   "validated": "bottom_release/top_hold/pending/low_snr 样例；未标定 A08 只留无 FLEX 路径",
+   "missing": "真实 FLEX 重戴/漂移；真实顶端保持及低信噪比独立标签"
+  },
+  {
+   "id": "06",
+   "name": "肌电活动形状",
+   "owner": "A07",
+   "entry": [
+    "emg_features.phase_features",
+    "emg_features.envelope_metrics",
+    "emg_features.trend_by_phase"
+   ],
+   "tests": [
+    "tests/unit/A07"
+   ],
+   "suite_tests": 73,
+   "validated": "25点 RMS 包络、21 阶段指标、causal process_emg 固定向量；合成",
+   "missing": "真实阶段 EMG、短冲/持续对照实测、T1 装配"
+  },
+  {
+   "id": "07",
+   "name": "电活动与动作起点",
+   "owner": "A12",
+   "entry": [
+    "alignment.estimate_onsets",
+    "alignment.time_difference"
+   ],
+   "tests": [
+    "tests/unit/A12"
+   ],
+   "suite_tests": 86,
+   "validated": "C1 合成 observed/corrected/delta、误差区间跨零→uncertain；三通道分开",
+   "missing": "真实同步时差/采样定位误差；阈值未冻结；无在线 T2"
+  },
+  {
+   "id": "08",
+   "name": "同进度比较",
+   "owner": "A12",
+   "entry": [
+    "alignment.fit_progress",
+    "alignment.project_features"
+   ],
+   "tests": [
+    "tests/unit/A12"
+   ],
+   "suite_tests": 86,
+   "validated": "2s/4s 同进度 12.5%、逆映射；A07 样例仅附 progress、不改时间/数值/MDF",
+   "missing": "真实变速/时移对齐独立验证；复杂 08 映射；真实进度参考"
+  },
+  {
+   "id": "09",
+   "name": "肌电质量",
+   "owner": "A05",
+   "entry": [
+    "emg_quality.screen_stream",
+    "emg_quality.assess_rep",
+    "emg_quality.assess_auto_rep"
+   ],
+   "tests": [
+    "tests/unit/A05"
+   ],
+   "suite_tests": 29,
+   "validated": "H06 given 6D/9D AP .92336/.93874；A05-B4 auto AP .86888/.87840；T1合成异常",
+   "missing": "真实 T1 群体 AP/误报、窗口真值、阈值校准；真实设备"
+  },
+  {
+   "id": "10",
+   "name": "连做拆分",
+   "owner": "A09",
+   "entry": [
+    "repetitions.RepetitionLedger.ingest_candidates",
+    "repetitions.RepetitionLedger.resolve_pending",
+    "repetitions.RepetitionLedger.active_reps"
+   ],
+   "tests": [
+    "tests/unit/A09"
+   ],
+   "suite_tests": 94,
+   "validated": "H03 3079→3139/双边界3106保存预测复核；真实 A15 同步/交替回执；A13视觉回接",
+   "missing": "真实视频/到达流；A15 T4 改配撤回 API（A15-B6-GAP-01）；A00 runtime 注册"
+  },
+  {
+   "id": "11",
+   "name": "举起与下放分相",
+   "owner": "A11",
+   "entry": [
+    "phase.turn_candidates",
+    "phase.resolve_phases",
+    "phase.PhaseLedger"
+   ],
+   "tests": [
+    "tests/unit/A11"
+   ],
+   "suite_tests": 68,
+   "validated": "H05 3106段 MAE 13.4578/7.3842/37.4236 ms；真实 A13 vision 600ms 路径；合成四阶段",
+   "missing": "完整四阶段独立标签；真实视频/A04对象联调；A11 的 A09 版本 pin 已过期需修；T1/runtime"
+  },
+  {
+   "id": "12",
+   "name": "电活动与形变轮廓",
+   "owner": "A10",
+   "entry": [
+    "classification.classify_historical_given",
+    "classification.extract_features",
+    "emg_features.whole_session_features"
+   ],
+   "tests": [
+    "tests/unit/A10"
+   ],
+   "suite_tests": 71,
+   "validated": "H07给定 L/LR 66.72%/73.34% 消融；B5 no-IMU EMG_FLEX_WS 3125 段 66.816%",
+   "missing": "真实无 IMU 部署/端侧；冻结阈值；外层边界嵌套重训；A07 provider 真实实时流"
+  },
+  {
+   "id": "13",
+   "name": "区分节奏变化和速度损失",
+   "owner": "A14",
+   "entry": [
+    "performance.assess_tempo",
+    "performance.estimate_velocity_loss"
+   ],
+   "tests": [
+    "tests/unit/A14"
+   ],
+   "suite_tests": 94,
+   "validated": "合成 VL 20%/−20%、near-zero ref 拒判、四阶段 tempo、主动慢放门控；A16 回接",
+   "missing": "真实编码器/标尺视频/负重；独立真值与阈值；A14 无顶层 quality 供 A16 保守取 min"
+  },
+  {
+   "id": "14",
+   "name": "减速位置与重力矩",
+   "owner": "A14",
+   "entry": [
+    "performance.review_moment",
+    "performance.build_reference_observation"
+   ],
+   "tests": [
+    "tests/unit/A14"
+   ],
+   "suite_tests": 94,
+   "validated": "10kg×0.3m→29.41995 N·m；三峰 300/500/700ms；未标定→relative_lever",
+   "missing": "真实负重质量/重心/尺度/固定机位；真实 EMG envelope；不报净关节力矩"
+  },
+  {
+   "id": "15",
+   "name": "肩肘协同",
+   "owner": "A15",
+   "entry": [
+    "coordination.shoulder_arm_metrics",
+    "coordination.decompose_delays"
+   ],
+   "tests": [
+    "tests/unit/A15"
+   ],
+   "suite_tests": 50,
+   "validated": "合成 IoU 1/3、覆盖 2/3、空并集、onset ±40/跨零；来源独立标定/参考门控",
+   "missing": "真实肩/臂标定、真实同步时钟、真实活动区间；无 runtime"
+  },
+  {
+   "id": "16",
+   "name": "完成次数与达标次数分开",
+   "owner": "A13",
+   "entry": [
+    "vision.extract_trajectory",
+    "vision.visual_candidates",
+    "vision.assess_rom",
+    "vision.summarize_rom"
+   ],
+   "tests": [
+    "tests/unit/A13"
+   ],
+   "suite_tests": 63,
+   "validated": "12 合成弯举 9/11、11/12、守恒、失败尝试不进分母；真实 A09 候选接口",
+   "missing": "真实视频/关键点、机位泛化、真实目标/遮挡率、A11/A16 实际消费者"
+  },
+  {
+   "id": "17",
+   "name": "检查纠正后是否出现新的代偿",
+   "owner": "A16",
+   "entry": [
+    "coaching.review_response",
+    "coaching.decide_feedback",
+    "coaching.run_coaching_cycle"
+   ],
+   "tests": [
+    "tests/unit/A16"
+   ],
+   "suite_tests": 116,
+   "validated": "Δ6°>MDC4 改善、lean 增加/ROM 缩水不通过、髋遮挡 pending；真实 A13/A14/A15 适配",
+   "missing": "真实 MDC/前后各2次、真实视频代偿标签、阈值冻结；无 runtime/T1–T3"
+  },
+  {
+   "id": "18",
+   "name": "双侧不同步",
+   "owner": "A15+A09",
+   "entry": [
+    "coordination.pair_bilateral",
+    "coordination.decompose_delays",
+    "repetitions.RepetitionLedger.ingest_pairing_receipts"
+   ],
+   "tests": [
+    "tests/unit/A15",
+    "tests/unit/A09"
+   ],
+   "suite_tests": 50,
+   "validated": "合成缺 #5→9 对/1空配、A09 9组/event_units10；alternating按侧不折；near-tie拒绝；A09 26/26",
+   "missing": "真实三节点/双侧相机；A09 改配撤回API与leaf校准上下文包装（A15-B6-GAP-01/02）；runtime"
+  }
+ ],
+ "gaps": {
+  "GAP-01": {
+   "id": "A15-B6-GAP-01",
+   "severity": "medium",
+   "rejected_reason": "member_already_grouped",
+   "after_event_units": 2,
+   "after_bilateral_groups": 1
+  },
+  "GAP-02": {
+   "id": "A15-B6-GAP-02",
+   "missing_leaf_fields": [
+    "body_site",
+    "calibration_id",
+    "calibration_version",
+    "reference_id",
+    "clock_group_id"
+   ]
+  }
+ }
+}

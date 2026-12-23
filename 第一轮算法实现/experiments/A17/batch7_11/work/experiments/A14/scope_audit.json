@@ -1,0 +1,17 @@
+{
+  "module": "A14",
+  "since": "2026-12-21T11:05:00+08:00",
+  "allowed_prefixes": [
+    "smartmuscle/performance/",
+    "tests/unit/A14/",
+    "docs/modules/A14.md",
+    "experiments/A14/",
+    "configs/A14/",
+    "reports/handoff/A14_交接报告.md"
+  ],
+  "manifest_files": 37,
+  "manifest_outside_allowed": [],
+  "manifest_missing": [],
+  "recent_files_outside_scope": [],
+  "note": "Only A14-owned paths were written; A16/A13/A11 files were read-only inputs. Transient __pycache__/.ruff_cache files created during development were removed."
+}

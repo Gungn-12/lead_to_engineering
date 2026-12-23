@@ -1,0 +1,194 @@
+[
+  {
+    "channel": "imu",
+    "case": "absent",
+    "via": "offline",
+    "reason": "imu: stream has no t_session_ms",
+    "detector_calls": 0,
+    "ledger_calls": 0
+  },
+  {
+    "channel": "imu",
+    "case": "absent",
+    "via": "chunks",
+    "reason": "imu: stream has no t_session_ms",
+    "detector_calls": 0,
+    "ledger_calls": 0
+  },
+  {
+    "channel": "imu",
+    "case": "middle",
+    "via": "offline",
+    "reason": "imu: t_session_ms contains a non-numeric/missing value",
+    "detector_calls": 0,
+    "ledger_calls": 0
+  },
+  {
+    "channel": "imu",
+    "case": "middle",
+    "via": "chunks",
+    "reason": "imu: t_session_ms contains a non-numeric/missing value",
+    "detector_calls": 0,
+    "ledger_calls": 0
+  },
+  {
+    "channel": "imu",
+    "case": "last",
+    "via": "offline",
+    "reason": "imu: t_session_ms contains a non-numeric/missing value",
+    "detector_calls": 0,
+    "ledger_calls": 0
+  },
+  {
+    "channel": "imu",
+    "case": "last",
+    "via": "chunks",
+    "reason": "imu: t_session_ms contains a non-numeric/missing value",
+    "detector_calls": 0,
+    "ledger_calls": 0
+  },
+  {
+    "channel": "imu",
+    "case": "invalid",
+    "via": "offline",
+    "reason": "imu: t_session_ms contains a non-numeric/missing value",
+    "detector_calls": 0,
+    "ledger_calls": 0
+  },
+  {
+    "channel": "imu",
+    "case": "invalid",
+    "via": "chunks",
+    "reason": "imu: t_session_ms contains a non-numeric/missing value",
+    "detector_calls": 0,
+    "ledger_calls": 0
+  },
+  {
+    "channel": "emg",
+    "case": "absent",
+    "via": "offline",
+    "reason": "emg: stream has no t_session_ms",
+    "detector_calls": 0,
+    "ledger_calls": 0
+  },
+  {
+    "channel": "emg",
+    "case": "absent",
+    "via": "chunks",
+    "reason": "emg: stream has no t_session_ms",
+    "detector_calls": 0,
+    "ledger_calls": 0
+  },
+  {
+    "channel": "emg",
+    "case": "middle",
+    "via": "offline",
+    "reason": "emg: t_session_ms contains a non-numeric/missing value",
+    "detector_calls": 0,
+    "ledger_calls": 0
+  },
+  {
+    "channel": "emg",
+    "case": "middle",
+    "via": "chunks",
+    "reason": "emg: t_session_ms contains a non-numeric/missing value",
+    "detector_calls": 0,
+    "ledger_calls": 0
+  },
+  {
+    "channel": "emg",
+    "case": "last",
+    "via": "offline",
+    "reason": "emg: t_session_ms contains a non-numeric/missing value",
+    "detector_calls": 0,
+    "ledger_calls": 0
+  },
+  {
+    "channel": "emg",
+    "case": "last",
+    "via": "chunks",
+    "reason": "emg: t_session_ms contains a non-numeric/missing value",
+    "detector_calls": 0,
+    "ledger_calls": 0
+  },
+  {
+    "channel": "emg",
+    "case": "invalid",
+    "via": "offline",
+    "reason": "emg: t_session_ms contains a non-numeric/missing value",
+    "detector_calls": 0,
+    "ledger_calls": 0
+  },
+  {
+    "channel": "emg",
+    "case": "invalid",
+    "via": "chunks",
+    "reason": "emg: t_session_ms contains a non-numeric/missing value",
+    "detector_calls": 0,
+    "ledger_calls": 0
+  },
+  {
+    "channel": "flex",
+    "case": "absent",
+    "via": "offline",
+    "reason": "flex: stream has no t_session_ms",
+    "detector_calls": 0,
+    "ledger_calls": 0
+  },
+  {
+    "channel": "flex",
+    "case": "absent",
+    "via": "chunks",
+    "reason": "flex: stream has no t_session_ms",
+    "detector_calls": 0,
+    "ledger_calls": 0
+  },
+  {
+    "channel": "flex",
+    "case": "middle",
+    "via": "offline",
+    "reason": "flex: t_session_ms contains a non-numeric/missing value",
+    "detector_calls": 0,
+    "ledger_calls": 0
+  },
+  {
+    "channel": "flex",
+    "case": "middle",
+    "via": "chunks",
+    "reason": "flex: t_session_ms contains a non-numeric/missing value",
+    "detector_calls": 0,
+    "ledger_calls": 0
+  },
+  {
+    "channel": "flex",
+    "case": "last",
+    "via": "offline",
+    "reason": "flex: t_session_ms contains a non-numeric/missing value",
+    "detector_calls": 0,
+    "ledger_calls": 0
+  },
+  {
+    "channel": "flex",
+    "case": "last",
+    "via": "chunks",
+    "reason": "flex: t_session_ms contains a non-numeric/missing value",
+    "detector_calls": 0,
+    "ledger_calls": 0
+  },
+  {
+    "channel": "flex",
+    "case": "invalid",
+    "via": "offline",
+    "reason": "flex: t_session_ms contains a non-numeric/missing value",
+    "detector_calls": 0,
+    "ledger_calls": 0
+  },
+  {
+    "channel": "flex",
+    "case": "invalid",
+    "via": "chunks",
+    "reason": "flex: t_session_ms contains a non-numeric/missing value",
+    "detector_calls": 0,
+    "ledger_calls": 0
+  }
+]

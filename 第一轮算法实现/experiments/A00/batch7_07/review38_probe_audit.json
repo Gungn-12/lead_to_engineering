@@ -1,0 +1,95 @@
+{
+  "after_fix_new_detail": "experiments/A00/batch7_07/hundred_sessions_classifications.json: 100 sessions, 3165 per-event classification items; paths all imu9_bp, statuses all available; labels same aggregate as reviewer; all visible_time status unknown; all have source_ids.",
+  "identity_claim": false,
+  "probe_conclusion": "Across four subprocess replays of sampled indices 24/27/30, labels and statuses were equal; only confidence varied by <=2.22e-16 (4/2/4 distinct hashes). Existing reviewer evidence does not save all per-event old classification floats for all 38; exact full identity is not claimed.",
+  "probes": [
+    {
+      "distinct_hashes": 4,
+      "index": 24,
+      "labels_same": true,
+      "max_confidence_spread": 1.1102230246251565e-16,
+      "sampled_probe_summary": {
+        "apart_from_confidence": true,
+        "distinct_hashes": 4,
+        "index": 24,
+        "max_spread": 1.1102230246251565e-16
+      },
+      "status_same": true
+    },
+    {
+      "distinct_hashes": 2,
+      "index": 27,
+      "labels_same": true,
+      "max_confidence_spread": 1.1102230246251565e-16,
+      "sampled_probe_summary": {
+        "apart_from_confidence": true,
+        "distinct_hashes": 2,
+        "index": 27,
+        "max_spread": 1.1102230246251565e-16
+      },
+      "status_same": true
+    },
+    {
+      "distinct_hashes": 4,
+      "index": 30,
+      "labels_same": true,
+      "max_confidence_spread": 2.220446049250313e-16,
+      "sampled_probe_summary": {
+        "apart_from_confidence": true,
+        "distinct_hashes": 4,
+        "index": 30,
+        "max_spread": 2.220446049250313e-16
+      },
+      "status_same": true
+    }
+  ],
+  "review_38": {
+    "aggregate_equal": true,
+    "apart_from_classification_digest": true,
+    "bytes_equal": false,
+    "changed_ids": [
+      "sess-3c65dc096f480ffd",
+      "sess-a49912294e9baa86",
+      "sess-40a1cb77a53959fa",
+      "sess-8346472fef88e9d3",
+      "sess-690216d9f90abecd",
+      "sess-19252a38fee825d7",
+      "sess-e9e620f28e339b29",
+      "sess-37074fc8c3c0a4d4",
+      "sess-decbd0609fb432d4",
+      "sess-4b0e4e6c23c51125",
+      "sess-dbeb88e432ca1293",
+      "sess-06a18a9873d0f573",
+      "sess-05d12dc97cd62cdb",
+      "sess-34b1ff799159c3a7",
+      "sess-f8b9132eb0923f84",
+      "sess-85eff0dd613c9373",
+      "sess-72b3642efc312e15",
+      "sess-c84c9feb6e3a4781",
+      "sess-9be52a44d42a86ff",
+      "sess-9f501f64a99738b0",
+      "sess-a12160dab2878707",
+      "sess-0a23970644aa5295",
+      "sess-fd844404e4464793",
+      "sess-1927817dbcf557ac",
+      "sess-3ead8da50ae788a3",
+      "sess-4940087633b907aa",
+      "sess-96d1df0a90ccb29f",
+      "sess-f576a7e912ef247a",
+      "sess-1df49d31975b5d85",
+      "sess-ba75c7d6471a7ee5",
+      "sess-15902c6974fcaa05",
+      "sess-cb64494a538564c8",
+      "sess-4848355e5c2988de",
+      "sess-623a6d729fe16f56",
+      "sess-b40ac6e5f8364eee",
+      "sess-9a1fea6b96f1c032",
+      "sess-a922f47e040150e9",
+      "sess-d99e7b7c9c8e3626"
+    ],
+    "json_equal": false,
+    "n_changed": 38
+  },
+  "schema_version": "a00.batch7_07.review38_probe_audit.v1",
+  "source": "reports/codex_review/batch7_07/compare.json + probe1..4.json (reviewer pre-fix)"
+}

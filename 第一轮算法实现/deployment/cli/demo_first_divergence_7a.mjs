@@ -11,13 +11,18 @@ import { fileURLToPath } from "node:url";
 import { numberArrayCheck, discreteCheck } from "../src/compare.mjs";
 
 const E = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
-const out = "experiments/A17/7a/first_divergence_demo.json";
+const EVIDENCE_DIR = process.env.A17_EVIDENCE_DIR
+  ? path.resolve(E, process.env.A17_EVIDENCE_DIR)
+  : path.join(E, "experiments/A17/7a");
+fs.mkdirSync(EVIDENCE_DIR, { recursive: true });
+const outAbs = path.join(EVIDENCE_DIR, "first_divergence_demo.json");
+const out = path.relative(E, outAbs);
 
 const expectedDoc = JSON.parse(
   fs.readFileSync(path.join(E, "experiments/A00/batch7_prepare/python_expected_outputs.v1.json"), "utf8"),
 );
 const parity = JSON.parse(
-  fs.readFileSync(path.join(E, "experiments/A17/7a/node_parity_7a_result.json"), "utf8"),
+  fs.readFileSync(path.join(EVIDENCE_DIR, "node_parity_7a_result.json"), "utf8"),
 );
 const expected = expectedDoc.nodes.a07_whole_session_features_and_a10_classification.feature_node.values;
 const actual = parity.js_outputs.a10.feature_values;
@@ -58,7 +63,7 @@ const demo = {
     check: classCheck,
   },
 };
-fs.writeFileSync(path.join(E, out), JSON.stringify(demo, null, 2) + "\n");
+fs.writeFileSync(outAbs, JSON.stringify(demo, null, 2) + "\n");
 console.log(
   JSON.stringify(
     {

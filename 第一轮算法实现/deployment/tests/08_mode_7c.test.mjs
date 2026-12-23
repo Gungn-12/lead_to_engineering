@@ -135,18 +135,21 @@ test("after rollback a new takeover again requires explicit=true", () => {
 });
 
 test("7C CLIs: prompt parity 23/23 and mode-controller 30/30 results are consistent", () => {
-  const p = spawnSync(process.execPath, ["deployment/cli/run_7c_parity.mjs"], { cwd: E, encoding: "utf8", timeout: 120000 });
+  const scratch = path.join(E, "experiments/A17/repair1/test_scratch/node_08_7c");
+  fs.mkdirSync(scratch, { recursive: true });
+  const env = { ...process.env, A17_EVIDENCE_DIR: path.relative(E, scratch) };
+  const p = spawnSync(process.execPath, ["deployment/cli/run_7c_parity.mjs"], { cwd: E, encoding: "utf8", timeout: 120000, env });
   assert.equal(p.status, 0, p.stderr);
-  const parity = JSON.parse(fs.readFileSync(path.join(E, "experiments/A17/7c/parity_7c_result.json"), "utf8"));
+  const parity = JSON.parse(fs.readFileSync(path.join(scratch, "parity_7c_result.json"), "utf8"));
   assert.equal(parity.summary.ok, true);
   assert.equal(parity.summary.total_checks, 23);
   assert.equal(parity.summary.passed, 23);
   assert.equal(parity.summary.failed, 0);
   assert.equal(parity.summary.first_divergence, null);
 
-  const q = spawnSync(process.execPath, ["deployment/cli/run_7c_mode_check.mjs"], { cwd: E, encoding: "utf8", timeout: 120000 });
+  const q = spawnSync(process.execPath, ["deployment/cli/run_7c_mode_check.mjs"], { cwd: E, encoding: "utf8", timeout: 120000, env });
   assert.equal(q.status, 0, q.stderr);
-  const mode = JSON.parse(fs.readFileSync(path.join(E, "experiments/A17/7c/mode_controller_7c_result.json"), "utf8"));
+  const mode = JSON.parse(fs.readFileSync(path.join(scratch, "mode_controller_7c_result.json"), "utf8"));
   assert.equal(mode.summary.ok, true);
   assert.equal(mode.summary.total_checks, 30);
   assert.deepEqual(mode.production_qualified_paths, []);

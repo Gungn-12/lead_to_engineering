@@ -1,0 +1,122 @@
+{
+ "schema_version": "a17.7b.local_injection.v1",
+ "owner": "A17",
+ "method": "INJECTED_INTERMEDIATE_LOCAL_ONLY",
+ "not_end_to_end": true,
+ "caveat": "candidate(s) from the JS shadow replay were injected into Python A09/A11; this proves only downstream local consistency. A09/A11 are NOT ported to JS and this does NOT enable takeover.",
+ "inputs": {
+  "node_7b_replay_result": "experiments/A17/7b/node_7b_replay_result.json",
+  "python_reference_7b": "experiments/A17/7b/python_reference_7b.v1.json"
+ },
+ "summary": {
+  "total_checks": 18,
+  "passed": 18,
+  "failed": 0,
+  "ok": true
+ },
+ "checks": [
+  {
+   "id": "injected_js_candidate_equals_python_raw_candidate",
+   "ok": true,
+   "detail": {
+    "n_js": 1,
+    "n_py": 1
+   }
+  },
+  {
+   "id": "a09.first.changed",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "id": "a09.first.counts",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "id": "a09.first.events",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "id": "a09.first.accepted_ids",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "id": "a09.duplicate.changed",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "id": "a09.duplicate.ids",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "id": "a09.duplicate.counts",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "id": "a09.duplicate.revision",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "id": "a09.revision2.changed",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "id": "a09.revision2.counts",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "id": "a09.revision2.events",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "id": "a09.conflict_error",
+   "ok": true,
+   "detail": {
+    "type": "CandidateRevisionConflict",
+    "code": "CANDIDATE_REVISION_CONFLICT"
+   }
+  },
+  {
+   "id": "a09.order_error",
+   "ok": true,
+   "detail": {
+    "type": "CandidateRevisionOrderError",
+    "code": "CANDIDATE_REVISION_ORDER"
+   }
+  },
+  {
+   "id": "a09.history_revisions",
+   "ok": true,
+   "detail": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "a11.turn_candidates_equal_python_reference",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "id": "a11.phase_resolution_equal_python_reference",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "id": "a11.phase_boundaries",
+   "ok": true,
+   "detail": null
+  }
+ ],
+ "first_failure": null
+}

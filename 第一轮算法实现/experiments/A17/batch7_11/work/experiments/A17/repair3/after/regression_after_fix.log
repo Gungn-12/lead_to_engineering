@@ -1,0 +1,15 @@
+✔ A17.1 ordered/reordered clock jump: equal candidate boundaries and no candidate across the gap (0.464417ms)
+✔ A17.2 non-required FLEX loss does not reset EMG+IMU: flex50 and flex72 identical to normal (0.062083ms)
+✔ A17.2 control: in the real 3-way emg_imu_flex mode, missing FLEX still degrades (11.09475ms)
+✔ A17.3a finalize pending candidate used for candidate delivery exactly once (0..53,55) (0.04825ms)
+✔ A17.3b repeated finalizeSet keeps the same terminal complete/coverage state (0.059ms)
+✔ A17.3 finalize distinguishes confirmed gaps from partial bins (6.236959ms)
+✔ A17.4 non-boolean FLEX gate is downgraded (not Boolean()-coerced); booleans unchanged (0.0515ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 117.264791

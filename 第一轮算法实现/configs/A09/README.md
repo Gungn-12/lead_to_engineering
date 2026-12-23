@@ -1,4 +1,4 @@
-# configs/A09（模块版本 A09-B6-R1；配置版本 A09-CFG-B4-R1，参数未变）
+# configs/A09（模块版本 A09-B7-R5；配置版本 A09-CFG-B4-R1，参数未变）
 
 `repetition_config.v1.json` 是 A09 连做拆分与统一计次的版本化参数：
 

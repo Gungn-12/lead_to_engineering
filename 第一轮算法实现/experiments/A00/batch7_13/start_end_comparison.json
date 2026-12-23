@@ -1,0 +1,28 @@
+{
+  "all_upstream_actual_trees_match_recorded": {
+    "A09": true,
+    "A10": true,
+    "A11": true,
+    "A13": true
+  },
+  "all_upstream_file_sha_match": {
+    "A09": true,
+    "A10": true,
+    "A11": true,
+    "A13": true
+  },
+  "end_extra_files": {
+    "A09": [],
+    "A10": [],
+    "A11": [],
+    "A13": []
+  },
+  "end_sampled_at": "2026-12-23T09:19:42+08:00",
+  "phase_aggregate_end": "c26f3cfb36836be5f07803ce3aa2e74d9005436cea969acb26f48c15200d790e",
+  "phase_aggregate_start": "c26f3cfb36836be5f07803ce3aa2e74d9005436cea969acb26f48c15200d790e",
+  "phase_equal": true,
+  "phase_files_equal": true,
+  "schema_version": "a00.batch7_13.start_end_comparison.v1",
+  "start_sampled_at": "2026-12-23T09:17:14+08:00",
+  "upstream_roles_equal": true
+}

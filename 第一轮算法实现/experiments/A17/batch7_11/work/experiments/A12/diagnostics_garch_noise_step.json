@@ -1,0 +1,26 @@
+{
+  "schema_version": "a12.garch_experimental_diagnostic.v1",
+  "input": {
+    "seed": 0,
+    "n": 1000,
+    "sigma_first": 5,
+    "sigma_second": 60,
+    "sampling_rate_hz": 500.0,
+    "omega": 1.0,
+    "alpha": 0.02,
+    "beta": 0.9,
+    "threshold": 3.0,
+    "warmup_samples": 100,
+    "sustain_samples": 15
+  },
+  "actual": {
+    "status": "unavailable",
+    "reason": "no_sustained_exceedance_in_search_window",
+    "onset_ms": null,
+    "max_z": 399.4910683292454,
+    "longest_run_over_threshold": 6,
+    "floor_clip_count": 0
+  },
+  "expected": "no sustained exceedance asserted; experimental proxy only",
+  "conclusion": "threshold on pointwise x^2/sigma^2 is not a validated onset detector for this GARCH proxy; the production baseline is the sustained threshold detector and the LCH definition remains pending"
+}

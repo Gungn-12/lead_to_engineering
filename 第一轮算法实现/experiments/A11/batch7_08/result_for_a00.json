@@ -1,0 +1,178 @@
+{
+  "A00_interface_advice": "No signature change. Current A00 does not pass next_rep (review): no behavior change. If A00 starts passing next_rep: use formal A09 active_reps().events to_record (missing session_id accepted by A11), pass same next_rep to PhaseLedger.observe and to_a01_records or omit in serializer; expect new next revisions to update phase revision. Never use history/retracted leaves as next_rep.",
+  "a11_tree_sha256": "8d188dc24cbf272c06a55026a5b6b6a8d119bc5e953a9fd59e925953d101eea3",
+  "behavior": "PhaseLedger validates next_rep before message/content dedupe and fingerprints canonical validated next context. Accepting next rev2 increments phase revision once (1->2), records supersedes_revision=1, active next_rep_ref revision=2, rest_interval available_at_ms=8600. Same next revision with different context -> next_revision_conflict; lower next revision -> stale_next_revision; invalid retracted/replaced/noncountable -> PhaseInputError before dedupe; no state/watermark changes. Reset preserves next source revision high-water and history.",
+  "changed_paths": [
+    "smartmuscle/phase/nextrep.py",
+    "smartmuscle/phase/state.py",
+    "smartmuscle/phase/types.py",
+    "tests/unit/A11/test_a11_batch7_08_ledger_next.py",
+    "docs/modules/A11.md",
+    "reports/handoff/A11_交接报告.md",
+    "experiments/A11/batch7_08/"
+  ],
+  "config_version": "A11-CFG-B5-R1",
+  "contract_version": "1.0.0",
+  "created_local": "2026-12-22T14:06:18.087369+08:00",
+  "ledger_after": [
+    {
+      "active_next_revision": 1,
+      "direct_available": 7600.0,
+      "ledger_rest_available": 7600.0,
+      "next_available": 7600.0,
+      "next_revision": 1,
+      "reason": null,
+      "rest_valid": true
+    },
+    {
+      "active_next_revision": 1,
+      "direct_available": 7600.0,
+      "ledger_rest_available": 7600.0,
+      "next_available": 7600.0,
+      "next_revision": 1,
+      "reason": "duplicate_content",
+      "rest_valid": true
+    },
+    {
+      "active_next_revision": 2,
+      "direct_available": 8600.0,
+      "ledger_rest_available": 8600.0,
+      "next_available": 8600.0,
+      "next_revision": 2,
+      "reason": null,
+      "rest_valid": true
+    }
+  ],
+  "ledger_before": [
+    {
+      "active_next_revision": 1,
+      "direct_available": 7600.0,
+      "ledger_rest_available": 7600.0,
+      "next_available": 7600.0,
+      "next_revision": 1,
+      "reason": null,
+      "rest_valid": true
+    },
+    {
+      "active_next_revision": 1,
+      "direct_available": 7600.0,
+      "ledger_rest_available": 7600.0,
+      "next_available": 7600.0,
+      "next_revision": 1,
+      "reason": "duplicate_content",
+      "rest_valid": true
+    },
+    {
+      "active_next_revision": 1,
+      "direct_available": 8600.0,
+      "ledger_rest_available": 7600.0,
+      "next_available": 8600.0,
+      "next_revision": 2,
+      "reason": "duplicate_content",
+      "rest_valid": true
+    }
+  ],
+  "limitations": [
+    "A11 has no A09 active-view access; caller must pass active leaf (old same-id revision object cannot be identified by pure context alone).",
+    "Next source revision high-water is independent from current source_revision so next-only revisions are not blocked by current-action checks.",
+    "Synthetic A09 events/signals; no real capture/device/online evidence.",
+    "Full repo not run by A11; Codex isolated evaluation."
+  ],
+  "module_version": "A11-B7-R1",
+  "reproducer_integrity": {
+    "boundaries.py": {
+      "copy_sha256": "978555b0b04c30e9a4f99b0e9a67c34c713f2da9f66fdd44c2162d61308b86c5",
+      "original_sha256": "978555b0b04c30e9a4f99b0e9a67c34c713f2da9f66fdd44c2162d61308b86c5",
+      "same": true
+    },
+    "seq.mjs": {
+      "copy_sha256": "c138e9e36c833f4ddfdc29b3cd663245359a2f4ac7471b418b91409a57327b67",
+      "original_sha256": "c138e9e36c833f4ddfdc29b3cd663245359a2f4ac7471b418b91409a57327b67",
+      "same": true
+    },
+    "verify.py": {
+      "copy_sha256": "5acbc3cce75e1455c9ec4b9d4b7d670fecf9ae3bea7b454d489c5cb4f055e1a1",
+      "original_sha256": "5acbc3cce75e1455c9ec4b9d4b7d670fecf9ae3bea7b454d489c5cb4f055e1a1",
+      "same": true
+    }
+  },
+  "rerun_condition": "Rerun if A09/A10/A13/A11 source tree changes or A00 starts next_rep integration/revision replay. Re-run D/review_copy/verify.py without --saved (copy scripts unchanged) and tests/unit/A11 + A09/A10/A13 (+A14 tempo).",
+  "role": "A11",
+  "schema_version": "a11.batch7_08.result_for_a00.v1",
+  "task": "batch7_08 并行补修 · 账本识别下一动作修订",
+  "tests": {
+    "A11_after": {
+      "errors": 0,
+      "failures": 0,
+      "junit": "experiments/A11/batch7_08/pytest_results.xml",
+      "passed": 109,
+      "skipped": 0,
+      "time_s": 1.193
+    },
+    "A11_before": 100,
+    "ruff": "passed",
+    "upstream_regression": {
+      "command": "tests/unit/A09 tests/unit/A10 tests/unit/A13 tests/unit/A14/test_a14_tempo.py",
+      "log": "experiments/A11/batch7_08/after_upstream_regression.log",
+      "result": "286 passed in 1.78s"
+    }
+  },
+  "upstream_changed_vs_batch7_07": {
+    "A09": false,
+    "A10": false,
+    "A11": true,
+    "A13": false
+  },
+  "upstream_snapshot": "experiments/A11/batch7_08/upstream_snapshot.json",
+  "verify_after": {
+    "checks": {
+      "A00.magnetic.chunks": true,
+      "A00.magnetic.offline": true,
+      "A00.origin.chunks": true,
+      "A00.origin.offline": true,
+      "A00.source.chunks": true,
+      "A00.source.offline": true,
+      "A11.revision": true,
+      "A17.emg": true,
+      "A17.imu": true,
+      "A17.wrap_common": true,
+      "A17.wrap_emg": true,
+      "control.direct": true,
+      "control.duplicate": true,
+      "control.no_loss": true,
+      "control.normal": true,
+      "control.seq_aligned": true
+    },
+    "exit": 0,
+    "failed": []
+  },
+  "verify_b7_07_after": {
+    "exit": 0,
+    "failed": []
+  },
+  "verify_before": {
+    "a11_checks": {
+      "A11.revision": false,
+      "control.direct": true,
+      "control.duplicate": true,
+      "control.no_loss": true,
+      "control.normal": true,
+      "control.seq_aligned": true
+    },
+    "exit": 1,
+    "failed": [
+      "A00.source.offline",
+      "A00.magnetic.offline",
+      "A00.origin.offline",
+      "A00.source.chunks",
+      "A00.magnetic.chunks",
+      "A11.revision"
+    ]
+  },
+  "versions_measured": {
+    "A09": "A09-B7-R5",
+    "A10": "A10-B5-R1",
+    "A11": "A11-B7-R1",
+    "A13": "A13-B5-R1"
+  }
+}

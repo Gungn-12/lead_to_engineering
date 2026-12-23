@@ -24,7 +24,7 @@ if str(E) not in sys.path:
 from smartmuscle.repetitions import RepetitionLedger  # noqa: E402
 
 SAMPLES = Path(__file__).resolve().parent / "samples"
-MODULE_VERSION = "A09-B6-R1"
+MODULE_VERSION = "A09-B7-R5"
 CONTRACT_VERSION = "1.0.0"
 
 # ---------------------------------------------------------------------------

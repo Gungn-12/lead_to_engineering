@@ -1,0 +1,32 @@
+{
+  "conclusion": "old A16 anchor records A16-B6-R2 source sha 8c98...; current repaired source is A16-B7FIX-R5 sha 00f5.... All non-version anchor fields match; keep old expectation and do not rewrite to pass.",
+  "diff_fields": [
+    {
+      "current_actual": {
+        "algorithm": "A16-B7FIX-R5",
+        "config": "A16-CFG-B7FIX-R5",
+        "contract": "1.0.0",
+        "module": "A16-B7FIX-R5"
+      },
+      "key": "round2_versions",
+      "old_expected": {
+        "algorithm": "A16-B6-R2",
+        "config": "A16-CFG-B6-R2",
+        "contract": "1.0.0",
+        "module": "A16-B6-R2"
+      }
+    },
+    {
+      "current_actual": "00f5df8bcf23f5a854f5b5abd5826f68b9be48f287a1c2c6a266452ecbc2c606",
+      "key": "source_round2_evidence_sha256",
+      "old_expected": "8c98f55bf91ca948cf62f21df25e0297b6f5732eec4bae8629f0a62fae9a6fca"
+    }
+  ],
+  "new_evidence": "experiments/A16/round2/round2_integration_evidence.json",
+  "new_evidence_sha256": "00f5df8bcf23f5a854f5b5abd5826f68b9be48f287a1c2c6a266452ecbc2c606",
+  "old_expectation_kept": true,
+  "old_expected_path": "experiments/A00/batch7_prepare/python_expected_outputs.v1.json",
+  "old_expected_sha256": "0bb338be86c135896443c362e0d786538b386458c44a85913f78988add410a11",
+  "other_fields_equal": true,
+  "schema_version": "a00.batch7_06.old_a16_anchor_bypass.v1"
+}

@@ -1,0 +1,37 @@
+{
+  "module": "A15",
+  "version": "A15-B6-R1",
+  "config_version": "A15-CFG-B6-R1",
+  "recheck_started_at": "2026-12-21T11:42:16+08:00",
+  "recheck_finished_at": "2026-12-21T11:43:05+08:00",
+  "trigger": "User reissued the sixth-batch A15 request; prior handoff was read and evidence replayed without starting any agent.",
+  "code_or_config_changed_in_this_recheck": false,
+  "before_manifest": {
+    "path": "experiments/A15/file_manifest.sha256",
+    "sha256": "a38570c1eebf12183b5d8e366e1caaac2c313b8530c3f2b221ef174cd9b2589b",
+    "entries": 57,
+    "verification": "57/57 OK (old manifest remained valid after retached replay outputs)"
+  },
+  "readonly_upstream_spot_hashes": {
+    "contracts/v1/INTERFACES.md": "cb114e0f801e0cdbc5b241fb6568e0f03cae5d51fb9e75dedf412103f3134246",
+    "smartmuscle/repetitions/ledger.py": "94c7d5d7cd66ac94daf82cbfbc913e7c33e2b1d6d5069c173ac4f0cc86541069"
+  },
+  "results": {
+    "a15_unit": {"tests": 50, "passed": 50, "failed": 0, "errors": 0, "skipped": 0, "elapsed_s": 0.19},
+    "required_checks": {"cases": 15, "passed": 15, "failed": 0},
+    "minimal_example_byte_identical_to_prior_output": true,
+    "a09_regression": {"tests": 90, "passed": 90, "failed": 0, "errors": 0, "skipped": 0, "elapsed_s": 0.40},
+    "a09_real_receipt_write": {
+      "event_units": 10,
+      "completed_roundtrip": 19,
+      "bilateral_groups": 9,
+      "replay_changed": false,
+      "ambiguous_a09_groups": 0,
+      "t4_gap_rejected_reason": "member_already_grouped"
+    },
+    "full_repo": {"tests": 1223, "passed": 1223, "failed": 0, "errors": 0, "skipped": 0, "elapsed_s": 31.08},
+    "ruff": "All checks passed!"
+  },
+  "unchanged_conclusion": "Only synthetic inputs plus real A09/A01 code offline calls. No independent measurement. A15-B6-GAP-01 (A09 T4 receipt retraction) and GAP-02 (A09 leaf calibration/clock context) remain open; all thresholds remain example_not_frozen.",
+  "logs_directory": "experiments/A15/logs/retest_20261221T1142"
+}

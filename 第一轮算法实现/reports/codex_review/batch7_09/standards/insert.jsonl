@@ -1,0 +1,2 @@
+{"active": ["rep-x"], "next_id": "rep-x", "next_revision": 1, "next_available": 11100.0, "reason": null, "active_next_id": "rep-x", "ledger_rest_end": 8000.0, "direct_rest_end": 8000.0, "rest_valid": true}
+{"active": ["rep-y", "rep-x"], "next_id": "rep-y", "next_revision": 1, "next_available": 7600.0, "reason": "next_revision_conflict", "active_next_id": "rep-x", "ledger_rest_end": 8000.0, "direct_rest_end": 4500.0, "rest_valid": true}

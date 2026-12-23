@@ -1,0 +1,157 @@
+FFFFFFFFFFFFFFFFFFFFFFFF                                                 [100%]
+=================================== FAILURES ===================================
+_ test_batch7_15_clear_member_ids_contradiction_rejected_atomically[stale_revision-False-replan] _
+tests/unit/A09/test_pairing_revision.py:983: in test_batch7_15_clear_member_ids_contradiction_rejected_atomically
+    assert rejected.changed is False
+E   AssertionError: assert True is False
+E    +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-X7', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-678210226b831f4950fdff0b',)).changed
+_ test_batch7_15_clear_member_ids_contradiction_rejected_atomically[stale_revision-False-replace] _
+tests/unit/A09/test_pairing_revision.py:983: in test_batch7_15_clear_member_ids_contradiction_rejected_atomically
+    assert rejected.changed is False
+E   AssertionError: assert True is False
+E    +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-X7', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-678210226b831f4950fdff0b',)).changed
+_ test_batch7_15_clear_member_ids_contradiction_rejected_atomically[stale_revision-True-replan] _
+tests/unit/A09/test_pairing_revision.py:983: in test_batch7_15_clear_member_ids_contradiction_rejected_atomically
+    assert rejected.changed is False
+E   AssertionError: assert True is False
+E    +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-X7', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-678210226b831f4950fdff0b',)).changed
+_ test_batch7_15_clear_member_ids_contradiction_rejected_atomically[stale_revision-True-replace] _
+tests/unit/A09/test_pairing_revision.py:983: in test_batch7_15_clear_member_ids_contradiction_rejected_atomically
+    assert rejected.changed is False
+E   AssertionError: assert True is False
+E    +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-X7', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-678210226b831f4950fdff0b',)).changed
+_ test_batch7_15_clear_member_ids_contradiction_rejected_atomically[matching_revision-False-replan] _
+tests/unit/A09/test_pairing_revision.py:983: in test_batch7_15_clear_member_ids_contradiction_rejected_atomically
+    assert rejected.changed is False
+E   AssertionError: assert True is False
+E    +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-X7', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-678210226b831f4950fdff0b',)).changed
+_ test_batch7_15_clear_member_ids_contradiction_rejected_atomically[matching_revision-False-replace] _
+tests/unit/A09/test_pairing_revision.py:983: in test_batch7_15_clear_member_ids_contradiction_rejected_atomically
+    assert rejected.changed is False
+E   AssertionError: assert True is False
+E    +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-X7', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-678210226b831f4950fdff0b',)).changed
+_ test_batch7_15_clear_member_ids_contradiction_rejected_atomically[matching_revision-True-replan] _
+tests/unit/A09/test_pairing_revision.py:983: in test_batch7_15_clear_member_ids_contradiction_rejected_atomically
+    assert rejected.changed is False
+E   AssertionError: assert True is False
+E    +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-X7', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-678210226b831f4950fdff0b',)).changed
+_ test_batch7_15_clear_member_ids_contradiction_rejected_atomically[matching_revision-True-replace] _
+tests/unit/A09/test_pairing_revision.py:983: in test_batch7_15_clear_member_ids_contradiction_rejected_atomically
+    assert rejected.changed is False
+E   AssertionError: assert True is False
+E    +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-X7', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-678210226b831f4950fdff0b',)).changed
+_ test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[fresh_right_id-False-replan] _
+tests/unit/A09/test_pairing_revision.py:1013: in test_batch7_15_clear_member_ids_fresh_id_rejected_atomically
+    assert rejected.changed is False
+E   AssertionError: assert True is False
+E    +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-X7', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-678210226b831f4950fdff0b',)).changed
+_ test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[fresh_right_id-False-replace] _
+tests/unit/A09/test_pairing_revision.py:1013: in test_batch7_15_clear_member_ids_fresh_id_rejected_atomically
+    assert rejected.changed is False
+E   AssertionError: assert True is False
+E    +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-X7', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-678210226b831f4950fdff0b',)).changed
+_ test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[fresh_right_id-True-replan] _
+tests/unit/A09/test_pairing_revision.py:1013: in test_batch7_15_clear_member_ids_fresh_id_rejected_atomically
+    assert rejected.changed is False
+E   AssertionError: assert True is False
+E    +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-X7', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-678210226b831f4950fdff0b',)).changed
+_ test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[fresh_right_id-True-replace] _
+tests/unit/A09/test_pairing_revision.py:1013: in test_batch7_15_clear_member_ids_fresh_id_rejected_atomically
+    assert rejected.changed is False
+E   AssertionError: assert True is False
+E    +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-X7', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-678210226b831f4950fdff0b',)).changed
+_ test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[left_matching_rev-False-replan] _
+tests/unit/A09/test_pairing_revision.py:1013: in test_batch7_15_clear_member_ids_fresh_id_rejected_atomically
+    assert rejected.changed is False
+E   AssertionError: assert True is False
+E    +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-X7', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-678210226b831f4950fdff0b',)).changed
+_ test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[left_matching_rev-False-replace] _
+tests/unit/A09/test_pairing_revision.py:1013: in test_batch7_15_clear_member_ids_fresh_id_rejected_atomically
+    assert rejected.changed is False
+E   AssertionError: assert True is False
+E    +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-X7', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-678210226b831f4950fdff0b',)).changed
+_ test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[left_matching_rev-True-replan] _
+tests/unit/A09/test_pairing_revision.py:1013: in test_batch7_15_clear_member_ids_fresh_id_rejected_atomically
+    assert rejected.changed is False
+E   AssertionError: assert True is False
+E    +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-X7', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-678210226b831f4950fdff0b',)).changed
+_ test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[left_matching_rev-True-replace] _
+tests/unit/A09/test_pairing_revision.py:1013: in test_batch7_15_clear_member_ids_fresh_id_rejected_atomically
+    assert rejected.changed is False
+E   AssertionError: assert True is False
+E    +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-X7', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-678210226b831f4950fdff0b',)).changed
+_ test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[renamed_roles-False-replan] _
+tests/unit/A09/test_pairing_revision.py:1013: in test_batch7_15_clear_member_ids_fresh_id_rejected_atomically
+    assert rejected.changed is False
+E   AssertionError: assert True is False
+E    +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-X7', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-678210226b831f4950fdff0b',)).changed
+_ test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[renamed_roles-False-replace] _
+tests/unit/A09/test_pairing_revision.py:1013: in test_batch7_15_clear_member_ids_fresh_id_rejected_atomically
+    assert rejected.changed is False
+E   AssertionError: assert True is False
+E    +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-X7', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-678210226b831f4950fdff0b',)).changed
+_ test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[renamed_roles-True-replan] _
+tests/unit/A09/test_pairing_revision.py:1013: in test_batch7_15_clear_member_ids_fresh_id_rejected_atomically
+    assert rejected.changed is False
+E   AssertionError: assert True is False
+E    +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-X7', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-678210226b831f4950fdff0b',)).changed
+_ test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[renamed_roles-True-replace] _
+tests/unit/A09/test_pairing_revision.py:1013: in test_batch7_15_clear_member_ids_fresh_id_rejected_atomically
+    assert rejected.changed is False
+E   AssertionError: assert True is False
+E    +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-X7', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-678210226b831f4950fdff0b',)).changed
+_ test_batch7_15_paired_plus_unpaired_member_mutex_rejected_atomically[False-replan] _
+tests/unit/A09/test_pairing_revision.py:1034: in test_batch7_15_paired_plus_unpaired_member_mutex_rejected_atomically
+    assert rejected.accepted_evidence_ids == ()
+E   AssertionError: assert ('ev-a15-bil-...8dccae55fbd',) == ()
+E     
+E     Left contains one more item: 'ev-a15-bil-1210ec0f674b38dccae55fbd'
+E     Use -v to get more diff
+_ test_batch7_15_paired_plus_unpaired_member_mutex_rejected_atomically[False-replace] _
+tests/unit/A09/test_pairing_revision.py:1034: in test_batch7_15_paired_plus_unpaired_member_mutex_rejected_atomically
+    assert rejected.accepted_evidence_ids == ()
+E   AssertionError: assert ('ev-a15-bil-...8dccae55fbd',) == ()
+E     
+E     Left contains one more item: 'ev-a15-bil-1210ec0f674b38dccae55fbd'
+E     Use -v to get more diff
+_ test_batch7_15_paired_plus_unpaired_member_mutex_rejected_atomically[True-replan] _
+tests/unit/A09/test_pairing_revision.py:1034: in test_batch7_15_paired_plus_unpaired_member_mutex_rejected_atomically
+    assert rejected.accepted_evidence_ids == ()
+E   AssertionError: assert ('ev-a15-bil-...8dccae55fbd',) == ()
+E     
+E     Left contains one more item: 'ev-a15-bil-1210ec0f674b38dccae55fbd'
+E     Use -v to get more diff
+_ test_batch7_15_paired_plus_unpaired_member_mutex_rejected_atomically[True-replace] _
+tests/unit/A09/test_pairing_revision.py:1034: in test_batch7_15_paired_plus_unpaired_member_mutex_rejected_atomically
+    assert rejected.accepted_evidence_ids == ()
+E   AssertionError: assert ('ev-a15-bil-...8dccae55fbd',) == ()
+E     
+E     Left contains one more item: 'ev-a15-bil-1210ec0f674b38dccae55fbd'
+E     Use -v to get more diff
+- generated xml file: /Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_16/negative.xml -
+=========================== short test summary info ============================
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_15_clear_member_ids_contradiction_rejected_atomically[stale_revision-False-replan]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_15_clear_member_ids_contradiction_rejected_atomically[stale_revision-False-replace]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_15_clear_member_ids_contradiction_rejected_atomically[stale_revision-True-replan]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_15_clear_member_ids_contradiction_rejected_atomically[stale_revision-True-replace]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_15_clear_member_ids_contradiction_rejected_atomically[matching_revision-False-replan]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_15_clear_member_ids_contradiction_rejected_atomically[matching_revision-False-replace]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_15_clear_member_ids_contradiction_rejected_atomically[matching_revision-True-replan]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_15_clear_member_ids_contradiction_rejected_atomically[matching_revision-True-replace]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[fresh_right_id-False-replan]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[fresh_right_id-False-replace]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[fresh_right_id-True-replan]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[fresh_right_id-True-replace]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[left_matching_rev-False-replan]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[left_matching_rev-False-replace]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[left_matching_rev-True-replan]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[left_matching_rev-True-replace]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[renamed_roles-False-replan]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[renamed_roles-False-replace]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[renamed_roles-True-replan]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_15_clear_member_ids_fresh_id_rejected_atomically[renamed_roles-True-replace]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_15_paired_plus_unpaired_member_mutex_rejected_atomically[False-replan]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_15_paired_plus_unpaired_member_mutex_rejected_atomically[False-replace]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_15_paired_plus_unpaired_member_mutex_rejected_atomically[True-replan]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_15_paired_plus_unpaired_member_mutex_rejected_atomically[True-replace]
+24 failed, 66 deselected in 0.48s

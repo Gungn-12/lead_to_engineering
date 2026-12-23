@@ -1,0 +1,531 @@
+{
+ "schema_version": "a18.acceptance.batch7_7c_expected.v1",
+ "7C-01": {
+  "delivery_version": "A17-B7C-R1",
+  "contract_version": "1.0.0",
+  "config_sha256": "57f05cf353ab16ffcdaee4f445a1605751b5a572c4c85aaf1252d74f20abb7cc",
+  "a16_config_sha256": "a01aa629761d8fecb34d3b9541e4e1529cae78ed63954e91bb2686156c02773a",
+  "a16_config_version": "A16-CFG-B6-R2",
+  "a16_algorithm_version": "A16-B6-R2",
+  "thresholds": {
+   "feedback_min_evidence_quality": 0.6,
+   "feedback_cooldown_ms": 8000.0,
+   "feedback_cooldown_min_rep_gap": 1,
+   "compensation_trunk_lean_deg": 15.0,
+   "compensation_arm_forward_deg": 25.0,
+   "fast_lowering_ratio_max": 0.8
+  },
+  "thresholds_equal_a16": true,
+  "qualified_takeover_paths": [],
+  "test_only_qualification_path": "fixture:test-only-qualified",
+  "parity_check_count": 23,
+  "mode_controller_check_count": 30
+ },
+ "7C-02": {
+  "decision_count": 14,
+  "case_ids": [
+   "priority_select_rom",
+   "duplicate_dedupe_key",
+   "suppressed_cooldown_only_rom",
+   "cooldown_fallback_to_lowering_fast",
+   "after_cooldown_issued_rom",
+   "frozen_suspected_merge",
+   "pending_confirmation",
+   "invalid_rep",
+   "tempo_only_lowering_fast",
+   "no_evidence_missing_amplitude",
+   "message_id_first",
+   "duplicate_message_id",
+   "quality_below_threshold",
+   "evidence_forward_copy_dedupe"
+  ],
+  "node_equals_python_deep": true,
+  "decision_deep_equal_count": 14,
+  "decision_first_difference": null,
+  "status_counts": {
+   "issued": 6,
+   "duplicate": 2,
+   "suppressed_cooldown": 1,
+   "frozen_suspected_merge": 1,
+   "pending_confirmation": 1,
+   "not_eligible": 1,
+   "no_actionable_candidate": 2
+  },
+  "selected_counts": {
+   "rom_short": 6,
+   "none": 6,
+   "lowering_fast": 2
+  },
+  "parity_summary": {
+   "total_checks": 23,
+   "passed": 23,
+   "failed": 0,
+   "ok": true,
+   "first_divergence": null
+  },
+  "decision_parity_check_count": 14,
+  "non_decision_parity_check_count": 9
+ },
+ "7C-03": {
+  "priority_select_rom": {
+   "status": "issued",
+   "reason": null,
+   "selected": "rom_short",
+   "duplicate": false,
+   "feedback_present": true,
+   "feedback_id": "a16fb-8fc2b348bad8a07f7823",
+   "selected_evidence_ids": [
+    "ev-rom-1"
+   ],
+   "cooldown_active": false,
+   "cooldown_elapsed_ms": null,
+   "cooldown_window_ms": null,
+   "cooldown_hit_count": 0
+  },
+  "duplicate_dedupe_key": {
+   "status": "duplicate",
+   "reason": "duplicate_dedupe_key",
+   "selected": "rom_short",
+   "duplicate": true,
+   "feedback_present": true,
+   "feedback_id": "a16fb-8fc2b348bad8a07f7823",
+   "selected_evidence_ids": [
+    "ev-rom-1"
+   ],
+   "cooldown_active": false,
+   "cooldown_elapsed_ms": null,
+   "cooldown_window_ms": null,
+   "cooldown_hit_count": 0
+  },
+  "suppressed_cooldown_only_rom": {
+   "status": "suppressed_cooldown",
+   "reason": "cooldown_active",
+   "selected": null,
+   "duplicate": false,
+   "feedback_present": false,
+   "feedback_id": null,
+   "selected_evidence_ids": [],
+   "cooldown_active": true,
+   "cooldown_elapsed_ms": 5000.0,
+   "cooldown_window_ms": 8000.0,
+   "cooldown_hit_count": 1
+  },
+  "cooldown_fallback_to_lowering_fast": {
+   "status": "issued",
+   "reason": null,
+   "selected": "lowering_fast",
+   "duplicate": false,
+   "feedback_present": true,
+   "feedback_id": "a16fb-17d73abde58c32a4bfd9",
+   "selected_evidence_ids": [
+    "ev-tempo-2"
+   ],
+   "cooldown_active": true,
+   "cooldown_elapsed_ms": 5000.0,
+   "cooldown_window_ms": 8000.0,
+   "cooldown_hit_count": 1
+  },
+  "after_cooldown_issued_rom": {
+   "status": "issued",
+   "reason": null,
+   "selected": "rom_short",
+   "duplicate": false,
+   "feedback_present": true,
+   "feedback_id": "a16fb-93c80485ffd8d5dbe7fc",
+   "selected_evidence_ids": [
+    "ev-rom-3"
+   ],
+   "cooldown_active": false,
+   "cooldown_elapsed_ms": null,
+   "cooldown_window_ms": null,
+   "cooldown_hit_count": 0
+  },
+  "frozen_suspected_merge": {
+   "status": "frozen_suspected_merge",
+   "reason": "suspected_merge_frozen",
+   "selected": null,
+   "duplicate": false,
+   "feedback_present": false,
+   "feedback_id": null,
+   "selected_evidence_ids": [],
+   "cooldown_active": false,
+   "cooldown_elapsed_ms": null,
+   "cooldown_window_ms": null,
+   "cooldown_hit_count": 0
+  },
+  "pending_confirmation": {
+   "status": "pending_confirmation",
+   "reason": "pending_confirmation",
+   "selected": null,
+   "duplicate": false,
+   "feedback_present": false,
+   "feedback_id": null,
+   "selected_evidence_ids": [],
+   "cooldown_active": false,
+   "cooldown_elapsed_ms": null,
+   "cooldown_window_ms": null,
+   "cooldown_hit_count": 0
+  },
+  "invalid_rep": {
+   "status": "not_eligible",
+   "reason": "invalid_rep",
+   "selected": null,
+   "duplicate": false,
+   "feedback_present": false,
+   "feedback_id": null,
+   "selected_evidence_ids": [],
+   "cooldown_active": false,
+   "cooldown_elapsed_ms": null,
+   "cooldown_window_ms": null,
+   "cooldown_hit_count": 0
+  },
+  "tempo_only_lowering_fast": {
+   "status": "issued",
+   "reason": null,
+   "selected": "lowering_fast",
+   "duplicate": false,
+   "feedback_present": true,
+   "feedback_id": "a16fb-65b70665664569c4ba1b",
+   "selected_evidence_ids": [
+    "ev-tempo-1"
+   ],
+   "cooldown_active": false,
+   "cooldown_elapsed_ms": null,
+   "cooldown_window_ms": null,
+   "cooldown_hit_count": 0
+  },
+  "no_evidence_missing_amplitude": {
+   "status": "no_actionable_candidate",
+   "reason": "amplitude_evidence_missing",
+   "selected": null,
+   "duplicate": false,
+   "feedback_present": false,
+   "feedback_id": null,
+   "selected_evidence_ids": [],
+   "cooldown_active": false,
+   "cooldown_elapsed_ms": null,
+   "cooldown_window_ms": null,
+   "cooldown_hit_count": 0
+  },
+  "message_id_first": {
+   "status": "issued",
+   "reason": null,
+   "selected": "rom_short",
+   "duplicate": false,
+   "feedback_present": true,
+   "feedback_id": "a16fb-8fc2b348bad8a07f7823",
+   "selected_evidence_ids": [
+    "ev-rom-1"
+   ],
+   "cooldown_active": false,
+   "cooldown_elapsed_ms": null,
+   "cooldown_window_ms": null,
+   "cooldown_hit_count": 0
+  },
+  "duplicate_message_id": {
+   "status": "duplicate",
+   "reason": "duplicate_message_id",
+   "selected": "rom_short",
+   "duplicate": true,
+   "feedback_present": true,
+   "feedback_id": "a16fb-8fc2b348bad8a07f7823",
+   "selected_evidence_ids": [
+    "ev-rom-1"
+   ],
+   "cooldown_active": false,
+   "cooldown_elapsed_ms": null,
+   "cooldown_window_ms": null,
+   "cooldown_hit_count": 0
+  },
+  "quality_below_threshold": {
+   "status": "no_actionable_candidate",
+   "reason": "evidence_quality_below_threshold",
+   "selected": null,
+   "duplicate": false,
+   "feedback_present": false,
+   "feedback_id": null,
+   "selected_evidence_ids": [],
+   "cooldown_active": false,
+   "cooldown_elapsed_ms": null,
+   "cooldown_window_ms": null,
+   "cooldown_hit_count": 0
+  },
+  "evidence_forward_copy_dedupe": {
+   "status": "issued",
+   "reason": null,
+   "selected": "rom_short",
+   "duplicate": false,
+   "feedback_present": true,
+   "feedback_id": "a16fb-8fc2b348bad8a07f7823",
+   "selected_evidence_ids": [
+    "ev-rom-1"
+   ],
+   "cooldown_active": false,
+   "cooldown_elapsed_ms": null,
+   "cooldown_window_ms": null,
+   "cooldown_hit_count": 0
+  }
+ },
+ "7C-04": {
+  "ledger_flow_summary": [
+   {
+    "id": "flow_1_issue",
+    "status": "issued",
+    "reason": null,
+    "selected": "rom_short",
+    "duplicate": false,
+    "feedback_id": "a16fb-8fc2b348bad8a07f7823",
+    "decision_log_len": 1,
+    "feedback_log_len": 1
+   },
+   {
+    "id": "flow_2_duplicate",
+    "status": "duplicate",
+    "reason": "duplicate_dedupe_key",
+    "selected": "rom_short",
+    "duplicate": true,
+    "feedback_id": "a16fb-8fc2b348bad8a07f7823",
+    "decision_log_len": 1,
+    "feedback_log_len": 1
+   },
+   {
+    "id": "flow_3_suppressed",
+    "status": "suppressed_cooldown",
+    "reason": "cooldown_active",
+    "selected": null,
+    "duplicate": false,
+    "feedback_id": null,
+    "decision_log_len": 2,
+    "feedback_log_len": 1
+   },
+   {
+    "id": "flow_4_fallback",
+    "status": "issued",
+    "reason": null,
+    "selected": "lowering_fast",
+    "duplicate": false,
+    "feedback_id": "a16fb-17d73abde58c32a4bfd9",
+    "decision_log_len": 3,
+    "feedback_log_len": 2
+   },
+   {
+    "id": "flow_5_after",
+    "status": "issued",
+    "reason": null,
+    "selected": "rom_short",
+    "duplicate": false,
+    "feedback_id": "a16fb-93c80485ffd8d5dbe7fc",
+    "decision_log_len": 4,
+    "feedback_log_len": 3
+   }
+  ],
+  "ledger_flow_equals_reference": true,
+  "ledger_before_switch": {
+   "decision_log_len": 4,
+   "feedback_log_len": 3,
+   "feedback_ids": [
+    "a16fb-8fc2b348bad8a07f7823",
+    "a16fb-17d73abde58c32a4bfd9",
+    "a16fb-93c80485ffd8d5dbe7fc"
+   ]
+  },
+  "ledger_after_switch": {
+   "decision_log_len": 4,
+   "feedback_log_len": 3,
+   "feedback_ids": [
+    "a16fb-8fc2b348bad8a07f7823",
+    "a16fb-17d73abde58c32a4bfd9",
+    "a16fb-93c80485ffd8d5dbe7fc"
+   ]
+  },
+  "archive_survives_session_switch": true,
+  "readonly_message_after_mutate": "下一次动作恢复目标幅度，把动作做完整。",
+  "history_check_ids": [
+   "history_archive_survives_session_switch",
+   "history_read_is_deep_copy",
+   "read_history_old_session_after_switch"
+  ],
+  "history_checks_all_ok": true
+ },
+ "7C-05": {
+  "audio_log": [
+   {
+    "feedback_id": "a16fb-8fc2b348bad8a07f7823",
+    "dedupe_key": "s17|set-1|rep-1|r1|a16.rom_restore.v1",
+    "spoken": true,
+    "reason": null
+   },
+   {
+    "feedback_id": "a16fb-8fc2b348bad8a07f7823",
+    "dedupe_key": "s17|set-1|rep-1|r1|a16.rom_restore.v1",
+    "spoken": false,
+    "reason": "already_spoken"
+   },
+   {
+    "feedback_id": "a16fb-17d73abde58c32a4bfd9",
+    "dedupe_key": "s17|set-1|rep-2|r1|a16.slower_lowering.v1",
+    "spoken": true,
+    "reason": null
+   },
+   {
+    "feedback_id": null,
+    "dedupe_key": null,
+    "spoken": false,
+    "reason": "not_issued_feedback"
+   }
+  ],
+  "spoken_ids": [
+   "a16fb-8fc2b348bad8a07f7823",
+   "a16fb-17d73abde58c32a4bfd9"
+  ],
+  "audio_check_ids": [
+   "audio_first_issue_spoken",
+   "audio_duplicate_same_feedback_suppressed",
+   "audio_different_feedback_key_spoken",
+   "audio_non_issued_decision_not_spoken",
+   "audio_spoken_ids_unique"
+  ],
+  "audio_checks_all_ok": true,
+  "static_audio_api_symbol_hits": 0,
+  "static_file_write_symbol_hits": 0
+ },
+ "7C-06": {
+  "mode_summary": {
+   "total_checks": 30,
+   "passed": 30,
+   "failed": 0,
+   "ok": true
+  },
+  "first_failure": null,
+  "testOnlyHarness": true,
+  "production_qualified_paths": [],
+  "calls": {
+   "repetition": 1,
+   "feedback": 1,
+   "readOldSession": 3,
+   "legacyWrites": 0
+  },
+  "key_checks": {
+   "production_takeover_blocked_no_qualified_path": true,
+   "production_mode_unchanged_after_block": true,
+   "qualification_override_without_testOnly_forbidden": true,
+   "takeover_needs_explicit_true": true,
+   "takeover_needs_outlet_functions": true,
+   "testOnly_explicit_takeover_entered": true,
+   "takeover_emit_uses_only_a09_equiv_outlet": true,
+   "takeover_emit_uses_only_a16_equiv_outlet": true,
+   "legacy_writer_not_called_during_takeover": true,
+   "old_session_still_readable_during_takeover": true,
+   "rollback_returns_to_previous_shadow": true,
+   "after_rollback_outlets_not_called": true,
+   "old_session_readable_after_rollback": true,
+   "rollback_from_shadow_closes": true,
+   "rollback_when_closed_throws": true,
+   "re_takeover_still_requires_explicit": true
+  },
+  "independent": {
+   "production_default_mode": "closed",
+   "production_qualified_paths": [],
+   "production_request_blocked_code": "A17_TAKEOVER_BLOCKED_NO_QUALIFIED_PATH",
+   "production_mode_after": "closed",
+   "override_forbidden_code": "A17_TEST_QUALIFICATION_OVERRIDE_FORBIDDEN",
+   "shadow_mode_after_enable": "shadow",
+   "non_explicit_code": "A17_TAKEOVER_NOT_EXPLICIT",
+   "mode_after_non_explicit": "shadow",
+   "missing_outlets_code": "A17_TAKEOVER_BLOCKED_OUTLET_MISSING",
+   "mode_after_missing_outlets": "shadow",
+   "takeover_mode": "takeover",
+   "emit_repetition": {
+    "emitted": true,
+    "outlet": "a09_equivalent"
+   },
+   "emit_feedback": {
+    "emitted": true,
+    "outlet": "a16_equivalent"
+   },
+   "read_old_session": {
+    "id": "s-old",
+    "readable": true,
+    "source": "mock-old-session"
+   },
+   "outlet_calls_before_rollback": {
+    "repetition": 1,
+    "feedback": 1
+   },
+   "rollback": {
+    "mode_after": "shadow",
+    "rolled_back_from": "takeover",
+    "reason": "a18-probe"
+   },
+   "calls_after_rollback": {
+    "repetition": 1,
+    "feedback": 1,
+    "readOldSession": 1,
+    "legacyWrites": 0
+   },
+   "emit_after_rollback": {
+    "emitted": false,
+    "reason": "not_in_takeover"
+   },
+   "re_takeover_non_explicit_code": "A17_TAKEOVER_NOT_EXPLICIT",
+   "mode_after_re_non_explicit": "shadow",
+   "second_takeover_mode": "takeover",
+   "enable_shadow_in_takeover_code": "A17_MODE_TRANSITION_INVALID",
+   "mode_after_second_rollback": "shadow",
+   "final_rollback_mode": "closed",
+   "final_mode": "closed",
+   "rollback_when_closed_code": "A17_ROLLBACK_NOT_ACTIVE",
+   "calls": {
+    "repetition": 1,
+    "feedback": 1,
+    "readOldSession": 1,
+    "legacyWrites": 0
+   }
+  }
+ },
+ "7C-07": {
+  "node_version": "v24.15.0",
+  "node_tests": {
+   "tests": 65,
+   "pass": 65,
+   "fail": 0,
+   "skipped": 0
+  },
+  "pytest_a17_passed": 22,
+  "7a_parity": {
+   "total_checks": 86,
+   "passed": 86,
+   "failed": 0,
+   "ok": true,
+   "max_abs_diff_any_float": 1.7763568394002505e-15
+  },
+  "7b_parity": {
+   "total_checks": 29,
+   "passed": 29,
+   "failed": 0,
+   "ok": true,
+   "first_divergence": null,
+   "max_abs_diff_any_float": 0
+  },
+  "local_injection_7b": {
+   "total_checks": 18,
+   "passed": 18,
+   "failed": 0,
+   "ok": true
+  },
+  "export_check": {
+   "checked": 16,
+   "problems": 0,
+   "ok": true
+  },
+  "mirror_results_equal_a17_original": true,
+  "rebuilt_python_reference_equals_original": true
+ },
+ "7C-08": {
+  "w_files_checked": 5,
+  "w_hashes_match_7a": true,
+  "w_record_all_unchanged": true,
+  "patch_shadow_dryrun_exit": 0,
+  "patch_prompt_dryrun_exit": 0
+ }
+}

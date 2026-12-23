@@ -1,0 +1,426 @@
+{
+  "passed": 42,
+  "total": 42,
+  "rows": [
+    {
+      "api": "replan",
+      "kind": "empty",
+      "field": "side",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replan",
+      "kind": "empty",
+      "field": "side_revision",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replan",
+      "kind": "empty",
+      "field": "member_roles",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replan",
+      "kind": "empty",
+      "field": "left_id",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replan",
+      "kind": "empty",
+      "field": "left_revision",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replan",
+      "kind": "empty",
+      "field": "right_id",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replan",
+      "kind": "empty",
+      "field": "right_revision",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replan",
+      "kind": "unpaired",
+      "field": "side",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replan",
+      "kind": "unpaired",
+      "field": "side_revision",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replan",
+      "kind": "unpaired",
+      "field": "member_roles",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replan",
+      "kind": "unpaired",
+      "field": "left_id",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replan",
+      "kind": "unpaired",
+      "field": "left_revision",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replan",
+      "kind": "unpaired",
+      "field": "right_id",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replan",
+      "kind": "unpaired",
+      "field": "right_revision",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replan",
+      "kind": "empty_pair",
+      "field": "side",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replan",
+      "kind": "empty_pair",
+      "field": "side_revision",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replan",
+      "kind": "empty_pair",
+      "field": "member_roles",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replan",
+      "kind": "empty_pair",
+      "field": "left_id",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replan",
+      "kind": "empty_pair",
+      "field": "left_revision",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replan",
+      "kind": "empty_pair",
+      "field": "right_id",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replan",
+      "kind": "empty_pair",
+      "field": "right_revision",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replace",
+      "kind": "empty",
+      "field": "side",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replace",
+      "kind": "empty",
+      "field": "side_revision",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replace",
+      "kind": "empty",
+      "field": "member_roles",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replace",
+      "kind": "empty",
+      "field": "left_id",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replace",
+      "kind": "empty",
+      "field": "left_revision",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replace",
+      "kind": "empty",
+      "field": "right_id",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replace",
+      "kind": "empty",
+      "field": "right_revision",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replace",
+      "kind": "unpaired",
+      "field": "side",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replace",
+      "kind": "unpaired",
+      "field": "side_revision",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replace",
+      "kind": "unpaired",
+      "field": "member_roles",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replace",
+      "kind": "unpaired",
+      "field": "left_id",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replace",
+      "kind": "unpaired",
+      "field": "left_revision",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replace",
+      "kind": "unpaired",
+      "field": "right_id",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replace",
+      "kind": "unpaired",
+      "field": "right_revision",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replace",
+      "kind": "empty_pair",
+      "field": "side",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replace",
+      "kind": "empty_pair",
+      "field": "side_revision",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replace",
+      "kind": "empty_pair",
+      "field": "member_roles",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replace",
+      "kind": "empty_pair",
+      "field": "left_id",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replace",
+      "kind": "empty_pair",
+      "field": "left_revision",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replace",
+      "kind": "empty_pair",
+      "field": "right_id",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    },
+    {
+      "api": "replace",
+      "kind": "empty_pair",
+      "field": "right_revision",
+      "units": 1,
+      "reason": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_unpaired_empty_member_declaration_conflict"
+      ],
+      "ok": true
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+✖ batch7_06 all 30 pairs: reversed must equal ordered, and must not fix by dropping data (0.752417ms)
+✖ batch7_06 rollback -5ms retains [5000,5100) interrupted candidate in both orders (0.23825ms)
+✖ batch7_06 all negative rollback groups of cut7/cut51, with and without EMG/IMU loss, are now equal (2.525583ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 0
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 182.137166
+
+✖ failing tests:
+
+test at deployment/tests/15_batch7_06_clock.test.mjs:23:1
+✖ batch7_06 all 30 pairs: reversed must equal ordered, and must not fix by dropping data (0.752417ms)
+  AssertionError [ERR_ASSERTION]: pair 2 cut=7 omit=null delta=-5: {"cut":7,"omit":null,"delta":-5,"ordered":{"count":8,"boxes":[[3,"warmup",0],[4,"warmup",0],[5,"warmup",0],[6,"warmup",0],[7,"warmup",1]],"events":[],"watermark":895,"ingest":895,"detector":895},"reversed":{"count":7,"boxes":[[2,"warmup",0],[3,"warmup",0],[4,"warmup",0],[5,"warmup",0],[6,"unavailable",0]],"events":[],"watermark":895,"ingest":895,"detector":895},"ok":false}
+  
+  false !== true
+  
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/15_batch7_06_clock.test.mjs:25:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.start (node:internal/test_runner/test:1096:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:385:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at deployment/tests/15_batch7_06_clock.test.mjs:34:1
+✖ batch7_06 rollback -5ms retains [5000,5100) interrupted candidate in both orders (0.23825ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+  + []
+  - [
+  -   [
+  -     5000,
+  -     5100,
+  -     'interrupted'
+  -   ]
+  - ]
+  
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/15_batch7_06_clock.test.mjs:37:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:385:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [],
+    expected: [ [ 5000, 5100, 'interrupted' ] ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at deployment/tests/15_batch7_06_clock.test.mjs:48:1
+✖ batch7_06 all negative rollback groups of cut7/cut51, with and without EMG/IMU loss, are now equal (2.525583ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(neg.every((r) => r.ok && JSON.stringify(r.ordered) === JSON.stringify(r.reversed)))
+  
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/15_batch7_06_clock.test.mjs:51:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

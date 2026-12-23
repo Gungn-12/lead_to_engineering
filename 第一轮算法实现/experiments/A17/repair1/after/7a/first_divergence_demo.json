@@ -1,0 +1,103 @@
+{
+  "schema_version": "a17.7a.first_divergence_demo.v1",
+  "purpose": "minimal failing input for the parity comparator: one expected feature value changed by +1e-6 (and one discrete class changed) -> the FIRST divergence is the mutated index, in traversal order",
+  "tolerance": {
+    "rtol": 1e-9,
+    "atol": 1e-12
+  },
+  "float_case": {
+    "base_expected_vector": [
+      14.142135623730946,
+      79.98651575314055,
+      -2.281143732427559,
+      -1.5883081483896966,
+      0.08955507300210369,
+      0.4650335994690531,
+      0.9972334612295979,
+      1.0002579557887281,
+      0.9997205464219608,
+      1.002997082194347,
+      -0.009782871878623962,
+      -0.8190188165833894,
+      -1.4391356949640222,
+      -1.6301409198546468
+    ],
+    "mutated_index": 2,
+    "mutated_expected_vector": [
+      14.142135623730946,
+      79.98651575314055,
+      -2.281142732427559,
+      -1.5883081483896966,
+      0.08955507300210369,
+      0.4650335994690531,
+      0.9972334612295979,
+      1.0002579557887281,
+      0.9997205464219608,
+      1.002997082194347,
+      -0.009782871878623962,
+      -0.8190188165833894,
+      -1.4391356949640222,
+      -1.6301409198546468
+    ],
+    "actual_vector": [
+      14.142135623730944,
+      79.98651575314055,
+      -2.281143732427559,
+      -1.5883081483896966,
+      0.08955507300210369,
+      0.4650335994690531,
+      0.9972334612295978,
+      1.000257955788728,
+      0.9997205464219607,
+      1.0029970821943468,
+      -0.009782871878623964,
+      -0.8190188165833895,
+      -1.4391356949640224,
+      -1.630140919854647
+    ],
+    "actual_at_index": -2.281143732427559,
+    "original_expected_at_index": -2.281143732427559,
+    "first_divergence": {
+      "path": "a10.feature.values[2]",
+      "expected": -2.281142732427559,
+      "actual": -2.281143732427559,
+      "abs_diff": 0.000001000000000139778,
+      "rel_diff": 4.3837677753535065e-7
+    },
+    "check": {
+      "id": "a10.feature.values",
+      "kind": "float_array",
+      "ok": false,
+      "compared": 14,
+      "max_abs_diff": 0.000001000000000139778,
+      "max_rel_diff": 4.3837677753535065e-7,
+      "first_divergence": {
+        "path": "a10.feature.values[2]",
+        "expected": -2.281142732427559,
+        "actual": -2.281143732427559,
+        "abs_diff": 0.000001000000000139778,
+        "rel_diff": 4.3837677753535065e-7
+      }
+    }
+  },
+  "discrete_case": {
+    "expected_class": "lateral_raise",
+    "actual_class": "curl",
+    "first_divergence": {
+      "path": "a10.class.predicted_class",
+      "expected": "lateral_raise",
+      "actual": "curl"
+    },
+    "check": {
+      "id": "a10.class.predicted_class",
+      "kind": "discrete",
+      "ok": false,
+      "compared": 1,
+      "first_divergence": {
+        "path": "a10.class.predicted_class",
+        "expected": "lateral_raise",
+        "actual": "curl"
+      }
+    }
+  }
+}

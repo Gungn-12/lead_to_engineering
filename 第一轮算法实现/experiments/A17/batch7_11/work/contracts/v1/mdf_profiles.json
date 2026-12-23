@@ -1,0 +1,53 @@
+{
+  "contract_version": "1.0.0",
+  "interchangeable": false,
+  "note": "These three MDF definitions are not equivalent. The profile id, feature scope, branch and algorithm version must travel with every MDF value and model manifest. No numerical comparison or tuning is performed by A01.",
+  "profiles": {
+    "history_bin256": {
+      "definition": "H07 给定段消融的肌电统计量直接读取原逐次表的 RMS 与 MDF。500 Hz 原始采样，256 点 Hann 窗，重叠 128 点，逐窗去均值，在 20–210 Hz 内取累计功率首次过半的离散频点。历史表值有小数舍入。",
+      "sampling_rate_hz": 500,
+      "window_type": "hann",
+      "window_samples": 256,
+      "overlap_samples": 128,
+      "per_window_demean": true,
+      "band_hz": [20, 210],
+      "frequency_rule": "first_discrete_bin_at_or_above_half_cumulative_power",
+      "algorithm_version": "history_bin256",
+      "use": ["historical_ablation_read_only"],
+      "does_not_define": ["deployment_welch_psd", "phase_features", "app_legacy_output"]
+    },
+    "app_legacy": {
+      "definition": "仅用于原 App 对照。n 为不超过输入长度的最大二次幂且不超过 512，输入短于 64 点无结果；周期 Hann 窗、半窗步长、逐窗去均值，在 20 至 min(450, 0.45*fs) Hz 内取首次累计达到一半的离散频点。500 Hz 时频带上限为 225 Hz。",
+      "sampling_rate_hz_at_500_reference": 500,
+      "window_samples": "largest_power_of_two_not_greater_than_input_length_capped_at_512_with_minimum_64",
+      "window_type": "hann_periodic",
+      "overlap_samples": "window_samples/2_because_step_is_half_window",
+      "per_window_demean": true,
+      "band_hz": ["20", "min(450,0.45*fs)"],
+      "band_hz_at_500": [20, 225],
+      "frequency_rule": "first_discrete_bin_at_or_above_half_cumulative_power",
+      "algorithm_version": "app_legacy",
+      "use": ["original_app_comparison_only"],
+      "does_not_define": ["history_bin256", "welch_v04"]
+    },
+    "welch_v04": {
+      "definition": "新部署约定由 A07 实现并给固定向量。原生 500 Hz，256 点周期 Hann，步长 128，逐窗去均值，平均单边 PSD；在 20、60、120、210 Hz 线性插入端点并按梯形积分，累计功率首次达到总量一半时在相邻累计积分点间线性插值；短窗与低功率拒判；三带占比共用该谱。",
+      "sampling_rate_hz": 500,
+      "window_type": "hann_periodic",
+      "window_samples": 256,
+      "overlap_samples": 128,
+      "per_window_demean": true,
+      "spectrum": "averaged_one_sided_psd",
+      "band_hz": [20, 210],
+      "interpolation_endpoints_hz": [20, 60, 120, 210],
+      "integration": "trapezoid",
+      "mdf_rule": "linear_interpolation_between_adjacent_cumulative_integral_points_at_half_total",
+      "short_window": "reject",
+      "low_power": "reject",
+      "band_ratio_uses_same_psd": true,
+      "algorithm_version": "welch_v04",
+      "use": ["deployment_v04_reference", "whole_session_features", "phase_features"],
+      "does_not_define": ["history_bin256", "app_legacy"]
+    }
+  }
+}

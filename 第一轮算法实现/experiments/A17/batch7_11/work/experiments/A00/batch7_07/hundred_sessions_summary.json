@@ -1,0 +1,2396 @@
+{
+  "aggregate": {
+    "all_event_snapshot_prompt_empty": true,
+    "candidates": 3165,
+    "class_counts": {
+      "bench": 649,
+      "curl": 659,
+      "fly": 621,
+      "lateral_raise": 630,
+      "shoulder_press": 606
+    },
+    "completed_roundtrip": 3165,
+    "events": 3165,
+    "phase_status_counts": {
+      "available": 2506,
+      "pending": 659
+    },
+    "prompt_count": 0
+  },
+  "rows": [
+    {
+      "candidates": 35,
+      "classification_item_count": 35,
+      "classification_sha256": "72f7f3db16f4eb5cafcec69381e8bfa6d1ed230a3e34343692484819cbff41de",
+      "classifications": {
+        "curl": 35
+      },
+      "completed_roundtrip": 35,
+      "event_snapshot_sha256": "f7c5c5b00af8a253bd4877c96af601c6b7a6c02651922b3a12add9f971d9ac56",
+      "events": 35,
+      "exercise": "curl",
+      "input_sha256": "d0f0182c22c387dd7b9baf1884724d4f9e7088d2da713457fbfbe86ce739fe16",
+      "phase_reasons": {
+        "vision_unavailable": 35
+      },
+      "phase_sha256": "a991a5c4338f96c4e6cf971c96b8f80b2cb68b4bfeb928d015ff52d7ab817f72",
+      "phase_statuses": {
+        "pending": 35
+      },
+      "prompt_count": 0,
+      "session_id": "sess-19dfe165fd5508e1",
+      "subject": "SIM01"
+    },
+    {
+      "candidates": 29,
+      "classification_item_count": 29,
+      "classification_sha256": "9d353ea73e070489904901a323c386a49dd1c8dd48f27718dc7be0bd72de4967",
+      "classifications": {
+        "curl": 29
+      },
+      "completed_roundtrip": 29,
+      "event_snapshot_sha256": "72107de8de01c056f265432bb6e2fd27d82ad234418faed64ad3a5b1db61ff5e",
+      "events": 29,
+      "exercise": "curl",
+      "input_sha256": "9c8533645e2a647de56ba8b6324abdb608cb9b5be8a4e34e3b1b226e1fbe3a55",
+      "phase_reasons": {
+        "vision_unavailable": 29
+      },
+      "phase_sha256": "cc599f59422a1ec90a0162904241ef7ef5a3dc41ca8421547d3310c7874cf8e8",
+      "phase_statuses": {
+        "pending": 29
+      },
+      "prompt_count": 0,
+      "session_id": "sess-0bde220270e5f598",
+      "subject": "SIM02"
+    },
+    {
+      "candidates": 32,
+      "classification_item_count": 32,
+      "classification_sha256": "8191d3d3625da1b8ba920e041c213a8f5c14512c0f0193bccb6ad66c4addeace",
+      "classifications": {
+        "curl": 32
+      },
+      "completed_roundtrip": 32,
+      "event_snapshot_sha256": "676fb8aa18981feed143e62397ae92256a141a4393c9e84d91bb88428ed62d2d",
+      "events": 32,
+      "exercise": "curl",
+      "input_sha256": "3a66539f315a0e8bd33a30197938890ec2cedeacbc7ac3711b90012473d0a3d6",
+      "phase_reasons": {
+        "vision_unavailable": 32
+      },
+      "phase_sha256": "da3fa95d11bbc2d5736c36a05220409fc5bf02d55a17635f8b1b0f18673cccbc",
+      "phase_statuses": {
+        "pending": 32
+      },
+      "prompt_count": 0,
+      "session_id": "sess-05c44fa2195589a1",
+      "subject": "SIM03"
+    },
+    {
+      "candidates": 28,
+      "classification_item_count": 28,
+      "classification_sha256": "c76a64298f902c4dd4a72d1642c7c738b4163476675c5d3891120f1e43889d01",
+      "classifications": {
+        "curl": 28
+      },
+      "completed_roundtrip": 28,
+      "event_snapshot_sha256": "dce58ac99bd88d1868b2979c23df33863dee92371062f114c3bfa4e5184051cb",
+      "events": 28,
+      "exercise": "curl",
+      "input_sha256": "445a9d18548c709ac3b5cf48ea50b809d089e4c50962521221359d69cff89060",
+      "phase_reasons": {
+        "vision_unavailable": 28
+      },
+      "phase_sha256": "c3ba122a3669490baa35f3a47390412dd41c7ec39eb27eebfeb549d8ae103955",
+      "phase_statuses": {
+        "pending": 28
+      },
+      "prompt_count": 0,
+      "session_id": "sess-7ca10d67d2a751fb",
+      "subject": "SIM04"
+    },
+    {
+      "candidates": 32,
+      "classification_item_count": 32,
+      "classification_sha256": "d8c6d29c6c463258da889cd4d29f70c0af81be3967385a8ce88e86bc52a573d3",
+      "classifications": {
+        "curl": 32
+      },
+      "completed_roundtrip": 32,
+      "event_snapshot_sha256": "7f8a70332e9e8fccb396e084cb18feb042d1bde230e9e200b72d33e354206637",
+      "events": 32,
+      "exercise": "curl",
+      "input_sha256": "2274453e6298c4b405158b82290cea51b14523d25ad39f204f92506373e080df",
+      "phase_reasons": {
+        "vision_unavailable": 32
+      },
+      "phase_sha256": "f7cea8cfd7f8b86958a7d88757cb266de1babe53bf9837b7378e61e5cb125a6f",
+      "phase_statuses": {
+        "pending": 32
+      },
+      "prompt_count": 0,
+      "session_id": "sess-122734dbe0c68865",
+      "subject": "SIM05"
+    },
+    {
+      "candidates": 32,
+      "classification_item_count": 32,
+      "classification_sha256": "8191d3d3625da1b8ba920e041c213a8f5c14512c0f0193bccb6ad66c4addeace",
+      "classifications": {
+        "curl": 32
+      },
+      "completed_roundtrip": 32,
+      "event_snapshot_sha256": "4ec78fbca0f9ba0412fcb1ef054531709cfa66bb07d9c9c1695b2b09b9f56457",
+      "events": 32,
+      "exercise": "curl",
+      "input_sha256": "cb94ab33a213dc2c85f96a5deafb77dbd27424710b4dc7b49b19baea9876c1ab",
+      "phase_reasons": {
+        "vision_unavailable": 32
+      },
+      "phase_sha256": "5d282b50759c50d6acab3c347a497810ab3ba72a9b25c75f304a6caff1be0682",
+      "phase_statuses": {
+        "pending": 32
+      },
+      "prompt_count": 0,
+      "session_id": "sess-dced394359f733c1",
+      "subject": "SIM06"
+    },
+    {
+      "candidates": 34,
+      "classification_item_count": 34,
+      "classification_sha256": "28831be9b4186317071e8ed2baba3ef8d9fcd2faa9ed69c06cb21731f16f47ea",
+      "classifications": {
+        "curl": 34
+      },
+      "completed_roundtrip": 34,
+      "event_snapshot_sha256": "b24ac584c3184df79d241d341ca7cb25791a3f9a080c885506e77606f2e0ff9e",
+      "events": 34,
+      "exercise": "curl",
+      "input_sha256": "8490c12c29c2c4e8347d7052b3608a28c55478a51f14701588ef1b6226d7fb58",
+      "phase_reasons": {
+        "vision_unavailable": 34
+      },
+      "phase_sha256": "36b9c224fef68f2355698cf262a6ae256b10076a06b123d4a18fd61d53adc86f",
+      "phase_statuses": {
+        "pending": 34
+      },
+      "prompt_count": 0,
+      "session_id": "sess-cbafd96550557112",
+      "subject": "SIM07"
+    },
+    {
+      "candidates": 31,
+      "classification_item_count": 31,
+      "classification_sha256": "30f6759afa7965320a1eeedfc42d6b742957334fcac2b6bea1a0cb954c36b3d3",
+      "classifications": {
+        "curl": 31
+      },
+      "completed_roundtrip": 31,
+      "event_snapshot_sha256": "ddab6d0506cd22522da77cf4573b79be8a718a66f38078d26ae2ab80ab5daa09",
+      "events": 31,
+      "exercise": "curl",
+      "input_sha256": "073876e2d7ff368a20b1f4cad1c632215623b00b44a473ca8943fa6fa18a19b8",
+      "phase_reasons": {
+        "vision_unavailable": 31
+      },
+      "phase_sha256": "773bd45427d1996da323091af45ba183f26f9a512b593feae186af47ee8558d4",
+      "phase_statuses": {
+        "pending": 31
+      },
+      "prompt_count": 0,
+      "session_id": "sess-4f3f42b2542bbaea",
+      "subject": "SIM08"
+    },
+    {
+      "candidates": 28,
+      "classification_item_count": 28,
+      "classification_sha256": "8e779b7ac5d099ef5dd34ab5d9cb13a1cf9b01539f451566737acce258d76315",
+      "classifications": {
+        "curl": 28
+      },
+      "completed_roundtrip": 28,
+      "event_snapshot_sha256": "9fdc6ce87e27b456a3ba408cf1ebf7a567d1a28280c0f7e35995b8dfd03fbf07",
+      "events": 28,
+      "exercise": "curl",
+      "input_sha256": "3fcf5c8c0774eef366d9282c606dc6600da41f0f0595a2faaa15e7af09d00d19",
+      "phase_reasons": {
+        "vision_unavailable": 28
+      },
+      "phase_sha256": "fe6271c22910e79cc882de80a1939f07068c6c37dfff3bc9c6880d39474bb13f",
+      "phase_statuses": {
+        "pending": 28
+      },
+      "prompt_count": 0,
+      "session_id": "sess-0332e60e0ca9d442",
+      "subject": "SIM09"
+    },
+    {
+      "candidates": 30,
+      "classification_item_count": 30,
+      "classification_sha256": "5f1a9b43abe9490bf615daff7e2b11238f8b479966dc7e73910f6d9437b17956",
+      "classifications": {
+        "curl": 30
+      },
+      "completed_roundtrip": 30,
+      "event_snapshot_sha256": "2b48bea42ef39f522c07795fc07a68264c372a79a557d3a331a78298ab95c143",
+      "events": 30,
+      "exercise": "curl",
+      "input_sha256": "7c41e251065916f34345509a2cb5d9664f23053338d269ba9f0cfff75d55f8b2",
+      "phase_reasons": {
+        "vision_unavailable": 30
+      },
+      "phase_sha256": "bceb02e5cd4f9d2bf454ad85f85a7714af924a9880f86c8d7bdda4b3f194c436",
+      "phase_statuses": {
+        "pending": 30
+      },
+      "prompt_count": 0,
+      "session_id": "sess-12da6bf8e3b0a6bc",
+      "subject": "SIM10"
+    },
+    {
+      "candidates": 33,
+      "classification_item_count": 33,
+      "classification_sha256": "7238be46c92c294c67c08851207c3fa9891c7d80f30e874ff137f99d3fed34e8",
+      "classifications": {
+        "curl": 33
+      },
+      "completed_roundtrip": 33,
+      "event_snapshot_sha256": "83ae9416ce52c9c8ced50f2072c6a4f51117c5c581bf2164f3ad569e62ae83d1",
+      "events": 33,
+      "exercise": "curl",
+      "input_sha256": "478cb7ec82c0581bb4c3c641fedc17f0f5f3eaaa5f4bc3d232b38f80f46b4fe4",
+      "phase_reasons": {
+        "vision_unavailable": 33
+      },
+      "phase_sha256": "dbc1939bb436c95b024591cdfb33ccc54218e8d2f0a5ca1638cdea6a19f1851e",
+      "phase_statuses": {
+        "pending": 33
+      },
+      "prompt_count": 0,
+      "session_id": "sess-acaadf2332b86232",
+      "subject": "SIM11"
+    },
+    {
+      "candidates": 30,
+      "classification_item_count": 30,
+      "classification_sha256": "dd9bdbed833a7014e1f7dd08ea89e19a93feace74cfb7ccfd72cec821504c61d",
+      "classifications": {
+        "curl": 30
+      },
+      "completed_roundtrip": 30,
+      "event_snapshot_sha256": "7ee069a2e479f38db99c97076bdcdeb160bdc103793c9efc659f6af1a6f01568",
+      "events": 30,
+      "exercise": "curl",
+      "input_sha256": "78b54d5307c18846f5a6c4a128da3e5f71fcf84578357d30b85a35e4e7ae5a30",
+      "phase_reasons": {
+        "vision_unavailable": 30
+      },
+      "phase_sha256": "74771b5958d7e241773fae12959bef2f3710ce633363a1b5c1ec9b20af1f4442",
+      "phase_statuses": {
+        "pending": 30
+      },
+      "prompt_count": 0,
+      "session_id": "sess-e1574ea5893660c2",
+      "subject": "SIM12"
+    },
+    {
+      "candidates": 29,
+      "classification_item_count": 29,
+      "classification_sha256": "9d353ea73e070489904901a323c386a49dd1c8dd48f27718dc7be0bd72de4967",
+      "classifications": {
+        "curl": 29
+      },
+      "completed_roundtrip": 29,
+      "event_snapshot_sha256": "6680da7926f923f5c6d91b2366e78965f7cf9eaaa98db24f8a584a8b32eec72c",
+      "events": 29,
+      "exercise": "curl",
+      "input_sha256": "5225d36ec24d14f01c1e3ec2f59f0d298828c19e5dea11883de3639d125a61c0",
+      "phase_reasons": {
+        "vision_unavailable": 29
+      },
+      "phase_sha256": "ef06a3b920bcf5a534711b05e9159459fd551c71ef7ccfbc11edcab122975d97",
+      "phase_statuses": {
+        "pending": 29
+      },
+      "prompt_count": 0,
+      "session_id": "sess-f7c9cd55ab3063a7",
+      "subject": "SIM13"
+    },
+    {
+      "candidates": 33,
+      "classification_item_count": 33,
+      "classification_sha256": "7238be46c92c294c67c08851207c3fa9891c7d80f30e874ff137f99d3fed34e8",
+      "classifications": {
+        "curl": 33
+      },
+      "completed_roundtrip": 33,
+      "event_snapshot_sha256": "c32a5ac715ba635b675b8a1765a1d8092bf44906bdc553f109ec219168b99016",
+      "events": 33,
+      "exercise": "curl",
+      "input_sha256": "88b2d3a1857cb0201cf5b3627ce76d228c6addfd3b1ecd238dbc191824618e43",
+      "phase_reasons": {
+        "vision_unavailable": 33
+      },
+      "phase_sha256": "a9b08ad0dca0f42dfd8837212c347ab759ed78cb60b31e62d8b69cd081a22768",
+      "phase_statuses": {
+        "pending": 33
+      },
+      "prompt_count": 0,
+      "session_id": "sess-0a96e4706b0dc8db",
+      "subject": "SIM14"
+    },
+    {
+      "candidates": 32,
+      "classification_item_count": 32,
+      "classification_sha256": "8191d3d3625da1b8ba920e041c213a8f5c14512c0f0193bccb6ad66c4addeace",
+      "classifications": {
+        "curl": 32
+      },
+      "completed_roundtrip": 32,
+      "event_snapshot_sha256": "cb5c48b4efc12f40280fa75b75ea2a3145d26b4b3c41a80343a19859d1818f03",
+      "events": 32,
+      "exercise": "curl",
+      "input_sha256": "00b7e1ad17e38672c1e18aad616924105b3e21e5a4474135e912a4ac87caabf1",
+      "phase_reasons": {
+        "vision_unavailable": 32
+      },
+      "phase_sha256": "ada93a43286256dda54673fbcbcab8fb0c0c742b029c2a88731eac0f1f7ca26d",
+      "phase_statuses": {
+        "pending": 32
+      },
+      "prompt_count": 0,
+      "session_id": "sess-02c417666dae7b13",
+      "subject": "SIM15"
+    },
+    {
+      "candidates": 32,
+      "classification_item_count": 32,
+      "classification_sha256": "9245fc0a38522320126499a05fead670ffc4796227ea27dfec1d502beba29133",
+      "classifications": {
+        "curl": 32
+      },
+      "completed_roundtrip": 32,
+      "event_snapshot_sha256": "b482a4834080869d926d12e65fb5ca9e190f161028dd17940eee805ba6751f68",
+      "events": 32,
+      "exercise": "curl",
+      "input_sha256": "d47f207534f6ed24a83734649198287a8989eb4ab33771ba8b51bb425778e278",
+      "phase_reasons": {
+        "vision_unavailable": 32
+      },
+      "phase_sha256": "c8ddfcfb2e046ee2595ccd85711ca8a3c04297eacfd877ee9f6b85daa2a1a07f",
+      "phase_statuses": {
+        "pending": 32
+      },
+      "prompt_count": 0,
+      "session_id": "sess-0ff010aaa687d521",
+      "subject": "SIM16"
+    },
+    {
+      "candidates": 36,
+      "classification_item_count": 36,
+      "classification_sha256": "680556a401e4009338668b4e2534540ba9764e4ea6e48eded22fdb68e08ead84",
+      "classifications": {
+        "curl": 36
+      },
+      "completed_roundtrip": 36,
+      "event_snapshot_sha256": "2e7a3c6002a0c792e0a54ebc9dc5daa46f3c0f410d51d90154e2c11103906fa2",
+      "events": 36,
+      "exercise": "curl",
+      "input_sha256": "71c52c2951a380d56f05df0661a90f98eb81c9928ba28937729c18171e2a84ae",
+      "phase_reasons": {
+        "vision_unavailable": 36
+      },
+      "phase_sha256": "3e051f6e3acdb30883bd71a9253499ae7349b08fce2ad284e4723d9e5f46aba7",
+      "phase_statuses": {
+        "pending": 36
+      },
+      "prompt_count": 0,
+      "session_id": "sess-798cb476c4644344",
+      "subject": "SIM17"
+    },
+    {
+      "candidates": 30,
+      "classification_item_count": 30,
+      "classification_sha256": "fe152e30530b1c4fb37792cd64fbcd22d0da49788be7826ebe76682e052a8d90",
+      "classifications": {
+        "curl": 30
+      },
+      "completed_roundtrip": 30,
+      "event_snapshot_sha256": "31045ceb3ada3047fa5c432e8076a4f882b71f51e72187b404389a9286ecb47a",
+      "events": 30,
+      "exercise": "curl",
+      "input_sha256": "639eea436569e30eea93bbb003ff67daa0663f147a026788c441c4278dc5efd9",
+      "phase_reasons": {
+        "vision_unavailable": 30
+      },
+      "phase_sha256": "e69165424d082bd0422d684efcea4a2a98a0b9ca6ba88da1ba06670239da9cd5",
+      "phase_statuses": {
+        "pending": 30
+      },
+      "prompt_count": 0,
+      "session_id": "sess-105bfe082fa39a80",
+      "subject": "SIM18"
+    },
+    {
+      "candidates": 36,
+      "classification_item_count": 36,
+      "classification_sha256": "7f317c43141ef865bb0dbe6dfbf315a2c2c44061fa0ed4fb4c7fe18b5119a69d",
+      "classifications": {
+        "curl": 36
+      },
+      "completed_roundtrip": 36,
+      "event_snapshot_sha256": "9568fda9ca352e42d413f8446ad76834b5dd85c08665a33313226e6eac6f5f11",
+      "events": 36,
+      "exercise": "curl",
+      "input_sha256": "3ad9dcb4f34789f61d4b11b73dc0a23df8588a49fd318c8c76a80421c2c06621",
+      "phase_reasons": {
+        "vision_unavailable": 36
+      },
+      "phase_sha256": "c599e16cdbc44c0512c8852c2d85cc6e4903f18a68f453e654c513b4d8849390",
+      "phase_statuses": {
+        "pending": 36
+      },
+      "prompt_count": 0,
+      "session_id": "sess-a425083e2c6acbbc",
+      "subject": "SIM19"
+    },
+    {
+      "candidates": 34,
+      "classification_item_count": 34,
+      "classification_sha256": "28831be9b4186317071e8ed2baba3ef8d9fcd2faa9ed69c06cb21731f16f47ea",
+      "classifications": {
+        "curl": 34
+      },
+      "completed_roundtrip": 34,
+      "event_snapshot_sha256": "2f292194268d597664243c435225675fd2f3219c3c0893f35bd94dc2630acc13",
+      "events": 34,
+      "exercise": "curl",
+      "input_sha256": "e9a00636856cdb1ad5e8c02d3fc47f42c74d3cf2f2cc8ce768665fd7828e951b",
+      "phase_reasons": {
+        "vision_unavailable": 34
+      },
+      "phase_sha256": "ec564615a030ffcb225156f94bfa8f4636442601d14294eee8fdcd0058d5eeb4",
+      "phase_statuses": {
+        "pending": 34
+      },
+      "prompt_count": 0,
+      "session_id": "sess-3b96dc8e2cbb962b",
+      "subject": "SIM20"
+    },
+    {
+      "candidates": 32,
+      "classification_item_count": 32,
+      "classification_sha256": "62201930b2aa9091e1882953498fc1588da01455af1734650bd31d95ed5a19ea",
+      "classifications": {
+        "fly": 32
+      },
+      "completed_roundtrip": 32,
+      "event_snapshot_sha256": "4c887f0388fa6a217445e332552f47c9ed73a873f9df47c2ca3310cfffd5797e",
+      "events": 32,
+      "exercise": "fly",
+      "input_sha256": "e9f54dab78343bcf37dd112bdc8869b66f06f8e3663756cf9fd194b423a12019",
+      "phase_reasons": {
+        "None": 32
+      },
+      "phase_sha256": "37e4a31b5edd5c474022adba54463774d4dc5ea8a6060ff1afcb635a38ee4aee",
+      "phase_statuses": {
+        "available": 32
+      },
+      "prompt_count": 0,
+      "session_id": "sess-f398bbb25b5314c6",
+      "subject": "SIM01"
+    },
+    {
+      "candidates": 32,
+      "classification_item_count": 32,
+      "classification_sha256": "c8bbdd605f05cd5275419da2f3c90894a5c3c3f4bd5d1fa5f519e9f43b6db789",
+      "classifications": {
+        "curl": 1,
+        "fly": 31
+      },
+      "completed_roundtrip": 32,
+      "event_snapshot_sha256": "9a4b3684c5d32cccab55d5db387d35b5502899f9c377fa5a113c2a34c4c19d4d",
+      "events": 32,
+      "exercise": "fly",
+      "input_sha256": "68a15fc1643fa58b4b3a1224dc7c9a2ef6c17be0385965ee904ed24ef0ea4130",
+      "phase_reasons": {
+        "None": 31,
+        "vision_unavailable": 1
+      },
+      "phase_sha256": "2dd2f5524e3f41d24544a4ddfaf9339614e35ff372f718e6d72d11ebc39c0a56",
+      "phase_statuses": {
+        "available": 31,
+        "pending": 1
+      },
+      "prompt_count": 0,
+      "session_id": "sess-cd2a918ed5f89fb4",
+      "subject": "SIM02"
+    },
+    {
+      "candidates": 31,
+      "classification_item_count": 31,
+      "classification_sha256": "f6cad5482861d47d45b567b358e60cdc358888b8f9ac5fe051cb9574920bf987",
+      "classifications": {
+        "curl": 1,
+        "fly": 30
+      },
+      "completed_roundtrip": 31,
+      "event_snapshot_sha256": "2087fa86ba9aba248056578d2207c4fc26997921e0841cf58bb5c65ba5d94feb",
+      "events": 31,
+      "exercise": "fly",
+      "input_sha256": "04c4515fa1b731ff9f3ffbb0bc4fa4a1fc1d7a8f70e7d8ff22cf0fd2bac47229",
+      "phase_reasons": {
+        "None": 30,
+        "vision_unavailable": 1
+      },
+      "phase_sha256": "c2cd7b0633df8628f962a758dad9303ab9903225832efa97e6d5edea4b25df69",
+      "phase_statuses": {
+        "available": 30,
+        "pending": 1
+      },
+      "prompt_count": 0,
+      "session_id": "sess-bcae762a3f04a469",
+      "subject": "SIM03"
+    },
+    {
+      "candidates": 35,
+      "classification_item_count": 35,
+      "classification_sha256": "a5ae9156b69725c92dc004e1a722b9197a266caffa4a07fa73ebc2117931a11b",
+      "classifications": {
+        "fly": 35
+      },
+      "completed_roundtrip": 35,
+      "event_snapshot_sha256": "f7da48707cc659f2d7ee35fb77534aa56d284a9cb0960700535a358652785213",
+      "events": 35,
+      "exercise": "fly",
+      "input_sha256": "f7c7925c80e19a8bf8abab1388a7e0b2de7e8802ded86a1efbe5aa6cebb14667",
+      "phase_reasons": {
+        "None": 35
+      },
+      "phase_sha256": "a014fac3c43be990a51d5b0d011b4909f39706aee02281ef3cff25b0e1e38b5a",
+      "phase_statuses": {
+        "available": 35
+      },
+      "prompt_count": 0,
+      "session_id": "sess-a042a815999f84f1",
+      "subject": "SIM04"
+    },
+    {
+      "candidates": 14,
+      "classification_item_count": 14,
+      "classification_sha256": "2ad671d0f0b12b86bb5ec8e01a01985575c19c5b55a3dbc9458cc6488c977527",
+      "classifications": {
+        "fly": 14
+      },
+      "completed_roundtrip": 14,
+      "event_snapshot_sha256": "bb180e5841eaf1bb66e505eea67705d76d65f864cd3b79fcde757371e2b7b369",
+      "events": 14,
+      "exercise": "fly",
+      "input_sha256": "f53842125a67e548ec30d93fc673848cf8d995dbfcbb7fb2a72d1fb471a84e0a",
+      "phase_reasons": {
+        "None": 14
+      },
+      "phase_sha256": "dc5027125d29c6d210e821a78714821212f48ab9967ea35f3b4e4db5de79b707",
+      "phase_statuses": {
+        "available": 14
+      },
+      "prompt_count": 0,
+      "session_id": "sess-3c65dc096f480ffd",
+      "subject": "SIM05"
+    },
+    {
+      "candidates": 29,
+      "classification_item_count": 29,
+      "classification_sha256": "f9df90f4e2ee112232d6efd4be846614b4fe24af4618c362982e7122c405eb9e",
+      "classifications": {
+        "fly": 29
+      },
+      "completed_roundtrip": 29,
+      "event_snapshot_sha256": "6260e78671e0aaaf7c9edb74f121bd4c8f82cf1a580cb007ac514e697e6a9b78",
+      "events": 29,
+      "exercise": "fly",
+      "input_sha256": "8b4ae19a3a3b6e2ee179770657b18d75d1ee2e9540329ad99095b566644f456f",
+      "phase_reasons": {
+        "None": 29
+      },
+      "phase_sha256": "b8a604829aab461fc1462251bb0b8ccc5d91225b2e3a928815851c6086d978d7",
+      "phase_statuses": {
+        "available": 29
+      },
+      "prompt_count": 0,
+      "session_id": "sess-2ad2d585ee2ff732",
+      "subject": "SIM06"
+    },
+    {
+      "candidates": 31,
+      "classification_item_count": 31,
+      "classification_sha256": "cfaec3eb40d4b16f6a7d42b23c7418e47016f8bb3cd6ebbff85836dd0f8d8d0d",
+      "classifications": {
+        "curl": 1,
+        "fly": 30
+      },
+      "completed_roundtrip": 31,
+      "event_snapshot_sha256": "600b18806226364420055c4ed262e9272d94c39cd9913c7ae27a06af40116bae",
+      "events": 31,
+      "exercise": "fly",
+      "input_sha256": "6229fd1e903724b8c14588fa5bcc453bf41d9472b880b9a229fa2293990ac4bd",
+      "phase_reasons": {
+        "None": 30,
+        "vision_unavailable": 1
+      },
+      "phase_sha256": "69fd98950fe9e81a2368dc18c4c376f75c179aaa50f9d707674a9fc35f374b4b",
+      "phase_statuses": {
+        "available": 30,
+        "pending": 1
+      },
+      "prompt_count": 0,
+      "session_id": "sess-37d8f68bab869b59",
+      "subject": "SIM07"
+    },
+    {
+      "candidates": 33,
+      "classification_item_count": 33,
+      "classification_sha256": "4ba156866f8b0656b3ee89b2cdce0bc27b2af17f6e7ed133b2cf40aa629ed5e9",
+      "classifications": {
+        "fly": 33
+      },
+      "completed_roundtrip": 33,
+      "event_snapshot_sha256": "01e4a3f15685a662b026b0d60ddb01ce2ad9c0156af8f6364af09970754adfbb",
+      "events": 33,
+      "exercise": "fly",
+      "input_sha256": "b9336625b94da265b592d9f50ef3a94283507d30f8c6e956418c09c55bb7ba12",
+      "phase_reasons": {
+        "None": 33
+      },
+      "phase_sha256": "608f08249c23766e55126ed65bc620af4add67e508cba8e2a2160c69c09dfa0a",
+      "phase_statuses": {
+        "available": 33
+      },
+      "prompt_count": 0,
+      "session_id": "sess-a49912294e9baa86",
+      "subject": "SIM08"
+    },
+    {
+      "candidates": 28,
+      "classification_item_count": 28,
+      "classification_sha256": "0b97c229273bbb9a3ea5b1039d1c45d032adb405bf5dc15d3dcad4511f911a3c",
+      "classifications": {
+        "curl": 1,
+        "fly": 27
+      },
+      "completed_roundtrip": 28,
+      "event_snapshot_sha256": "33a8167c8e37f8ae140b74d6b6a3712727ce96f3e3da51d7241d03b4d9ed85a7",
+      "events": 28,
+      "exercise": "fly",
+      "input_sha256": "41e8a7acbedc3ad8f1c88114e7b21821eb8ab08b5062654cc59587d3cf3fb1d0",
+      "phase_reasons": {
+        "None": 27,
+        "vision_unavailable": 1
+      },
+      "phase_sha256": "b7d2c954e0b3b86e1ff94d091684b21eb93aff582eb8640a2f48d716449b4a62",
+      "phase_statuses": {
+        "available": 27,
+        "pending": 1
+      },
+      "prompt_count": 0,
+      "session_id": "sess-d4ea6208fcb802fa",
+      "subject": "SIM09"
+    },
+    {
+      "candidates": 29,
+      "classification_item_count": 29,
+      "classification_sha256": "d312250e957ce692405091e6da4dbf1b468d202c972640036b50038abbdcef65",
+      "classifications": {
+        "fly": 29
+      },
+      "completed_roundtrip": 29,
+      "event_snapshot_sha256": "2dcc69741530f474af2dbb8601f4655110a7cda130f046aeb5991735841e7df9",
+      "events": 29,
+      "exercise": "fly",
+      "input_sha256": "185e4265015fe931f6dcc935bbd3ea050bc6ab9f4f7055f815d285bd72bc3f68",
+      "phase_reasons": {
+        "None": 29
+      },
+      "phase_sha256": "ef4906c9cf69eacbf46141735eb2854638f1c75baf8144eb5cf185d3593f46d3",
+      "phase_statuses": {
+        "available": 29
+      },
+      "prompt_count": 0,
+      "session_id": "sess-88b8701b18c9bdf5",
+      "subject": "SIM10"
+    },
+    {
+      "candidates": 31,
+      "classification_item_count": 31,
+      "classification_sha256": "5d423846d29ec351589f4c94108ac829140d416f2571dd9b132558a6580e12ac",
+      "classifications": {
+        "fly": 31
+      },
+      "completed_roundtrip": 31,
+      "event_snapshot_sha256": "63c9dd8f766a7716ce3c8979b36b3ba1e43fba33d6d8e4f4450e361b7e235e32",
+      "events": 31,
+      "exercise": "fly",
+      "input_sha256": "b4fb418b098e57467349283d9fa86d0c05d385497ec816f08326d3b00c260258",
+      "phase_reasons": {
+        "None": 31
+      },
+      "phase_sha256": "e73a13d29b8907e56abb21eb88bf1c596cd88fc891a0ebab7dc57c4df8179632",
+      "phase_statuses": {
+        "available": 31
+      },
+      "prompt_count": 0,
+      "session_id": "sess-40a1cb77a53959fa",
+      "subject": "SIM11"
+    },
+    {
+      "candidates": 31,
+      "classification_item_count": 31,
+      "classification_sha256": "27c21052db759fdf5d9c4572acab53eef4b2c6f1df46b11f99e3e8062af8dd55",
+      "classifications": {
+        "fly": 31
+      },
+      "completed_roundtrip": 31,
+      "event_snapshot_sha256": "b53f51ac5a0f2577e70968b09155f65403a6ad2477a8335b9ca6b58ecc43a840",
+      "events": 31,
+      "exercise": "fly",
+      "input_sha256": "18f3594dc64edc93be03ac728a925eee96165e6fc481b434fef7b5a44ce567ff",
+      "phase_reasons": {
+        "None": 31
+      },
+      "phase_sha256": "0c5fe5fc7e2e8b0b61d83711a81262d62299d878985b23557bc98ded37d37f7a",
+      "phase_statuses": {
+        "available": 31
+      },
+      "prompt_count": 0,
+      "session_id": "sess-5b2c64cd74bd7231",
+      "subject": "SIM12"
+    },
+    {
+      "candidates": 33,
+      "classification_item_count": 33,
+      "classification_sha256": "dab017f0f1357382c2a14863cc0a97144a3a7887b47020ddd42c7b239ff8f164",
+      "classifications": {
+        "fly": 33
+      },
+      "completed_roundtrip": 33,
+      "event_snapshot_sha256": "3567473c5317f642eba68d19d99c09640ddd43e362ce386520c8f200f0967dd6",
+      "events": 33,
+      "exercise": "fly",
+      "input_sha256": "925c9075617b7742b201d4a23010cf20f26ff11e78160d88da43748da5b6f3f1",
+      "phase_reasons": {
+        "None": 33
+      },
+      "phase_sha256": "19caca7f4020f6900330577b6427322e96bcfcab5ac84ba893db618ef32f5893",
+      "phase_statuses": {
+        "available": 33
+      },
+      "prompt_count": 0,
+      "session_id": "sess-4ba243c01d34927a",
+      "subject": "SIM13"
+    },
+    {
+      "candidates": 36,
+      "classification_item_count": 36,
+      "classification_sha256": "c207d9afeb657b9dfcffab6e71d0b6be07baec6a44a41895cc47adf3c028b8d3",
+      "classifications": {
+        "fly": 36
+      },
+      "completed_roundtrip": 36,
+      "event_snapshot_sha256": "6ab08b0346fff51a3cf9eed776cbe830602595f7e2845e35877100a00bef6ebb",
+      "events": 36,
+      "exercise": "fly",
+      "input_sha256": "b12ebaffd08e66425c63064e92b5b6871b982455c0655a67c966ed963b4f0403",
+      "phase_reasons": {
+        "None": 36
+      },
+      "phase_sha256": "3f5b66b8b37c266f7c68cd1cedc63829dfa09a10d21f4b8067520992cd86c5cd",
+      "phase_statuses": {
+        "available": 36
+      },
+      "prompt_count": 0,
+      "session_id": "sess-29d7176367784f14",
+      "subject": "SIM14"
+    },
+    {
+      "candidates": 35,
+      "classification_item_count": 35,
+      "classification_sha256": "ff856aa26a66ee0a0cf5b9d68264305382595e00f1c68064fc70b08647e1a834",
+      "classifications": {
+        "curl": 1,
+        "fly": 34
+      },
+      "completed_roundtrip": 35,
+      "event_snapshot_sha256": "db3a3f570b58aa03f6ff036ac0985b6f5cdef9e993425b37c0c996fc3ef13d8a",
+      "events": 35,
+      "exercise": "fly",
+      "input_sha256": "9d3f49b93021583a9be7431249d8b47c49ecaebef3d38562d4d95a2af98d41d5",
+      "phase_reasons": {
+        "None": 34,
+        "vision_unavailable": 1
+      },
+      "phase_sha256": "5de53ab76991178da2ead405826f9b349213830b67143b99774cbeb43f607c1d",
+      "phase_statuses": {
+        "available": 34,
+        "pending": 1
+      },
+      "prompt_count": 0,
+      "session_id": "sess-8346472fef88e9d3",
+      "subject": "SIM15"
+    },
+    {
+      "candidates": 35,
+      "classification_item_count": 35,
+      "classification_sha256": "6c06e9a817d46b48c27cdf7a276c4ca6a423221f28ca231dffe276fb36fe2541",
+      "classifications": {
+        "fly": 35
+      },
+      "completed_roundtrip": 35,
+      "event_snapshot_sha256": "2d7adb16beb5a45190d88089b8481e0c45ba1d568cbfc3b02752894a76e91cf2",
+      "events": 35,
+      "exercise": "fly",
+      "input_sha256": "6c00eb63eea192dd55f6a96947c17be2850f10fd68092a0a9769b40c1c0639e2",
+      "phase_reasons": {
+        "None": 35
+      },
+      "phase_sha256": "d9b3d247f07c562d27815b74011b5b83cb633ff8dbc6716fb410e3c3f554952e",
+      "phase_statuses": {
+        "available": 35
+      },
+      "prompt_count": 0,
+      "session_id": "sess-daf4810687e72fe4",
+      "subject": "SIM16"
+    },
+    {
+      "candidates": 30,
+      "classification_item_count": 30,
+      "classification_sha256": "1c17d7272894411dda3886f6079cb4c957d3794ae6c0638d08a0d322102df4fe",
+      "classifications": {
+        "fly": 30
+      },
+      "completed_roundtrip": 30,
+      "event_snapshot_sha256": "f9d1966404ce688b755af9e5bc4b36b1afa6a4c7c66a451c1a4027befc186001",
+      "events": 30,
+      "exercise": "fly",
+      "input_sha256": "74b36a251af4616dfc59f106bf09c051b7fe39b3138f5c18b9101db7e375933f",
+      "phase_reasons": {
+        "None": 30
+      },
+      "phase_sha256": "3e8105f1624c56c4206ff281b61e6455c3cd63fb3a75889c254b97b475d0ed5d",
+      "phase_statuses": {
+        "available": 30
+      },
+      "prompt_count": 0,
+      "session_id": "sess-36376ee9029fa2b8",
+      "subject": "SIM17"
+    },
+    {
+      "candidates": 33,
+      "classification_item_count": 33,
+      "classification_sha256": "613c415a8c6bf9f17b7fc741cc7e6f6724a27bd787918c91b87c641eebf49b5c",
+      "classifications": {
+        "fly": 33
+      },
+      "completed_roundtrip": 33,
+      "event_snapshot_sha256": "1206d5f8f80360a2bd3f47ce0cbcdd712022c59d0f7d934dfd592aaf4b34857f",
+      "events": 33,
+      "exercise": "fly",
+      "input_sha256": "8e9c43a943e30aeb1e644565082d74a9663ce9748a243355b0569e45b6f3bca6",
+      "phase_reasons": {
+        "None": 33
+      },
+      "phase_sha256": "10fd6c9a9eb51f98f0e5addc11fd6ddab310a0d23372867489fec6fc66e867d5",
+      "phase_statuses": {
+        "available": 33
+      },
+      "prompt_count": 0,
+      "session_id": "sess-690216d9f90abecd",
+      "subject": "SIM18"
+    },
+    {
+      "candidates": 34,
+      "classification_item_count": 34,
+      "classification_sha256": "b8342ecaec390c0915a16cec76b85c60758640f2cf0681ad44e70f86f7b56d68",
+      "classifications": {
+        "fly": 34
+      },
+      "completed_roundtrip": 34,
+      "event_snapshot_sha256": "9c4fcf17eb7216134395e2544878e12d9b27fdfbb5588e0ff49c86810fc1f19a",
+      "events": 34,
+      "exercise": "fly",
+      "input_sha256": "11ba917d06b1e5bb2d4975a97a6a16575a0b2e5f7df8076ce71a544979f97fcb",
+      "phase_reasons": {
+        "None": 34
+      },
+      "phase_sha256": "eebf5bc73e64c1fc762354d37326b5affcde7f108f582e95257d38d33428b44c",
+      "phase_statuses": {
+        "available": 34
+      },
+      "prompt_count": 0,
+      "session_id": "sess-81dc043941dbb2b6",
+      "subject": "SIM19"
+    },
+    {
+      "candidates": 34,
+      "classification_item_count": 34,
+      "classification_sha256": "6abfa054423508e3f09a7be94d8af73c84e4129f7d348a2d4855ca5dfffbf573",
+      "classifications": {
+        "fly": 34
+      },
+      "completed_roundtrip": 34,
+      "event_snapshot_sha256": "1ccfab428367f7410fa87bde7bf4426be2748891defc211a2b1c80e9f5334df0",
+      "events": 34,
+      "exercise": "fly",
+      "input_sha256": "64428bb8e8a041a1147478d65c313dcb42e763a96f440039deacb5bfe6ac89b6",
+      "phase_reasons": {
+        "None": 34
+      },
+      "phase_sha256": "4e6a3843ed4e2990aaf73b1db6808470d5cb56140a12c64c3d8737eff74a1106",
+      "phase_statuses": {
+        "available": 34
+      },
+      "prompt_count": 0,
+      "session_id": "sess-223ca6c349224b23",
+      "subject": "SIM20"
+    },
+    {
+      "candidates": 32,
+      "classification_item_count": 32,
+      "classification_sha256": "32bb859ff93c98a46d624ca733b1efacb4855b3abb937e307e29cc4dd153b17d",
+      "classifications": {
+        "bench": 30,
+        "curl": 2
+      },
+      "completed_roundtrip": 32,
+      "event_snapshot_sha256": "a2cb05871780ffc900d7ab341a262ba38e480cbbcee33e063868a709cf3ffc85",
+      "events": 32,
+      "exercise": "bench",
+      "input_sha256": "5dfc68f82605c117b6db27e3a8a82f53427d81a189cf7177fb18a1bb3a768c06",
+      "phase_reasons": {
+        "None": 30,
+        "vision_unavailable": 2
+      },
+      "phase_sha256": "c307ce82c33385f95a37f6d7b8b587c453653d371a0b6a0c21b0c2eb81706040",
+      "phase_statuses": {
+        "available": 30,
+        "pending": 2
+      },
+      "prompt_count": 0,
+      "session_id": "sess-511af29911aefcdc",
+      "subject": "SIM01"
+    },
+    {
+      "candidates": 31,
+      "classification_item_count": 31,
+      "classification_sha256": "8e94938751dfd5f47ceae080c60ac3ea36e0b6b0377d55938531d57cf94ab450",
+      "classifications": {
+        "bench": 31
+      },
+      "completed_roundtrip": 31,
+      "event_snapshot_sha256": "1ab57cecc206938705c730e3cab1db21839fb642c69d21939d51762c423e356d",
+      "events": 31,
+      "exercise": "bench",
+      "input_sha256": "104f79655dc4c4e0f71594c0db5af42c8de51bf0b1aeed5a33f0194ed1595c8e",
+      "phase_reasons": {
+        "None": 31
+      },
+      "phase_sha256": "da106843278ec4b22c07d21a41eb717e424972991e1d2be1b6a1a356d1bf4a41",
+      "phase_statuses": {
+        "available": 31
+      },
+      "prompt_count": 0,
+      "session_id": "sess-ccfa172edb6792b4",
+      "subject": "SIM02"
+    },
+    {
+      "candidates": 34,
+      "classification_item_count": 34,
+      "classification_sha256": "8bd703cf6934db1e90ea782321bab105ffcef82172c788c167d44fbb94ba2412",
+      "classifications": {
+        "bench": 34
+      },
+      "completed_roundtrip": 34,
+      "event_snapshot_sha256": "60d57e04fffbcf7159b8b25340c4d851a42222b8a967c868232af8fb45caebdb",
+      "events": 34,
+      "exercise": "bench",
+      "input_sha256": "b8f3464142c91f26f97b6fac82d2666b01f82c8be4cf54d551f376c00306740c",
+      "phase_reasons": {
+        "None": 34
+      },
+      "phase_sha256": "5365101b06ff7b46885ea2c4e2baa3b9143c762a76f05ba84d23a2cf4492eaea",
+      "phase_statuses": {
+        "available": 34
+      },
+      "prompt_count": 0,
+      "session_id": "sess-bd1e88adfa29d30a",
+      "subject": "SIM03"
+    },
+    {
+      "candidates": 28,
+      "classification_item_count": 28,
+      "classification_sha256": "cddc1c9051ab9543d652df6b576e371393dc90719f8b03c08d098e9b7856c16c",
+      "classifications": {
+        "bench": 28
+      },
+      "completed_roundtrip": 28,
+      "event_snapshot_sha256": "b52beb5be0c1fdc2343f0cda2648c69fbfa975c65e9761be98414ce33910718a",
+      "events": 28,
+      "exercise": "bench",
+      "input_sha256": "ff180ed1b28540724c1631e542af502d5990095d8b07f1b035adc259010c3f87",
+      "phase_reasons": {
+        "None": 28
+      },
+      "phase_sha256": "3c46bcef628b15f5a5e7e6a3ea4524fe3c2f50246462c5e8395610f556d42207",
+      "phase_statuses": {
+        "available": 28
+      },
+      "prompt_count": 0,
+      "session_id": "sess-19252a38fee825d7",
+      "subject": "SIM04"
+    },
+    {
+      "candidates": 32,
+      "classification_item_count": 32,
+      "classification_sha256": "44121527ea6f33a20a8eb6fc66f8c2e0e2ba5ccb8a85c521caf6b3a94e000386",
+      "classifications": {
+        "bench": 30,
+        "curl": 1,
+        "shoulder_press": 1
+      },
+      "completed_roundtrip": 32,
+      "event_snapshot_sha256": "226a339cb8b0cdc25ccdd6166b3965e736572d97e4564911f468a755dff6d921",
+      "events": 32,
+      "exercise": "bench",
+      "input_sha256": "c35138cc282fce9e2bcbab04ef036641ade6ba4e8280ef88733c8d882f6bacc3",
+      "phase_reasons": {
+        "None": 31,
+        "vision_unavailable": 1
+      },
+      "phase_sha256": "f9b1b281416cd4811bfd17fc7a2d2f7e3ef66fa36b329d36a7c7209d12fe1a36",
+      "phase_statuses": {
+        "available": 31,
+        "pending": 1
+      },
+      "prompt_count": 0,
+      "session_id": "sess-e9e620f28e339b29",
+      "subject": "SIM05"
+    },
+    {
+      "candidates": 31,
+      "classification_item_count": 31,
+      "classification_sha256": "c39e49d6b10a55e1a0e602ade31c4ae7882563d56c3c37809d8d7b752415c908",
+      "classifications": {
+        "bench": 31
+      },
+      "completed_roundtrip": 31,
+      "event_snapshot_sha256": "5b9a9750cba49d9ab8bfe29690216a0b4e19c107e83351b3a9f951cd5bc3ea26",
+      "events": 31,
+      "exercise": "bench",
+      "input_sha256": "32879c434d49b396e2b0944f371b89e4bc451036aa1d01cd5de772892fc4faea",
+      "phase_reasons": {
+        "None": 31
+      },
+      "phase_sha256": "bca9cfaf4c122dd22e3267fe57cb24114634f672621de2b50209cceb93e250f4",
+      "phase_statuses": {
+        "available": 31
+      },
+      "prompt_count": 0,
+      "session_id": "sess-3636ac2f36f853e5",
+      "subject": "SIM06"
+    },
+    {
+      "candidates": 31,
+      "classification_item_count": 31,
+      "classification_sha256": "de3d1d70801137061b966776e17912fc63e6d1bfcdbcf9c1fa4f688741295b25",
+      "classifications": {
+        "bench": 31
+      },
+      "completed_roundtrip": 31,
+      "event_snapshot_sha256": "df17ea6e06f8c752adbefc50c963eec5c3beb8e6b93d7be80139cd16f94c8323",
+      "events": 31,
+      "exercise": "bench",
+      "input_sha256": "677a7b14b44fbed0dadb485484318658ee274d242b9141a3b769a8d6739fe5d1",
+      "phase_reasons": {
+        "None": 31
+      },
+      "phase_sha256": "2dbba3ec62dd2fdc0a17411e1ff9ccef8cc4a942831e9eae9a2cad923bf45991",
+      "phase_statuses": {
+        "available": 31
+      },
+      "prompt_count": 0,
+      "session_id": "sess-37074fc8c3c0a4d4",
+      "subject": "SIM07"
+    },
+    {
+      "candidates": 31,
+      "classification_item_count": 31,
+      "classification_sha256": "deee5e5f9b419372d2bda9d6a1953cdd8ea92462d4db69539acd3b00e717d1cf",
+      "classifications": {
+        "bench": 30,
+        "curl": 1
+      },
+      "completed_roundtrip": 31,
+      "event_snapshot_sha256": "e0a6bcf840bd2c517e9a9afb12b7a4ddec4ba7e80b4f6147671cd48ffce59686",
+      "events": 31,
+      "exercise": "bench",
+      "input_sha256": "cd702a495e73ca1e3d7ab231f9d1d080d04021e6c655ce8a4f82cd1427c0f491",
+      "phase_reasons": {
+        "None": 30,
+        "vision_unavailable": 1
+      },
+      "phase_sha256": "ce51ba83bfd13db148c7d6e3cb0b7e5d24b42952ecfa0e66b0ccbc82c98cc261",
+      "phase_statuses": {
+        "available": 30,
+        "pending": 1
+      },
+      "prompt_count": 0,
+      "session_id": "sess-decbd0609fb432d4",
+      "subject": "SIM08"
+    },
+    {
+      "candidates": 33,
+      "classification_item_count": 33,
+      "classification_sha256": "17b5c8869fbc4c846ec6bc0544fd75bcdd883b85de64d4f341dd18dbb7b7335c",
+      "classifications": {
+        "bench": 32,
+        "curl": 1
+      },
+      "completed_roundtrip": 33,
+      "event_snapshot_sha256": "1d42934c255b45a9b8f5784ed22839a61404e28467cb7038092564481b91e84b",
+      "events": 33,
+      "exercise": "bench",
+      "input_sha256": "7393ba0736e9033dbaa8ee72011b013385ea94716d2d014cf491b41641f53fc7",
+      "phase_reasons": {
+        "None": 32,
+        "vision_unavailable": 1
+      },
+      "phase_sha256": "b89fb1d046be672db3933fed7e94334eb0f7951bcaeed26b506f6f4520a329f8",
+      "phase_statuses": {
+        "available": 32,
+        "pending": 1
+      },
+      "prompt_count": 0,
+      "session_id": "sess-4b0e4e6c23c51125",
+      "subject": "SIM09"
+    },
+    {
+      "candidates": 31,
+      "classification_item_count": 31,
+      "classification_sha256": "eea1ecb3613c7fd7760911699208b985c4230db15d19c484c98215f319c1240d",
+      "classifications": {
+        "bench": 16,
+        "shoulder_press": 15
+      },
+      "completed_roundtrip": 31,
+      "event_snapshot_sha256": "d5fc512910ac9da29ac5a434b54b0b0d457516ae2f14ecc89505e2b5c9202f59",
+      "events": 31,
+      "exercise": "bench",
+      "input_sha256": "8d6f1080259d4e6408302fbbfbb6a121ee0609e2dc6f25dcffe60fe88e35ba97",
+      "phase_reasons": {
+        "None": 31
+      },
+      "phase_sha256": "054aefafc7c26447f7ce1a844cea848e6a254c899abb6769a408f2a45c31127d",
+      "phase_statuses": {
+        "available": 31
+      },
+      "prompt_count": 0,
+      "session_id": "sess-dbeb88e432ca1293",
+      "subject": "SIM10"
+    },
+    {
+      "candidates": 33,
+      "classification_item_count": 33,
+      "classification_sha256": "92c2d2b5b414e8a2a4913933fe57c8f631284eed8102c9db58043cd9ca96ff52",
+      "classifications": {
+        "bench": 32,
+        "curl": 1
+      },
+      "completed_roundtrip": 33,
+      "event_snapshot_sha256": "8cf79dadfafe5fa0e444063f8f81c0071a2cadaa0a48d6583b8a03ce6c55550f",
+      "events": 33,
+      "exercise": "bench",
+      "input_sha256": "7808ecd437a76bce1619ab1511868f977a2b04f60f3a083453003c3e0ecbd8e1",
+      "phase_reasons": {
+        "None": 32,
+        "vision_unavailable": 1
+      },
+      "phase_sha256": "07aa16c61728b9e01fbc7338c24fd22cf6290b9b505ecd0d16aac9c5d077f599",
+      "phase_statuses": {
+        "available": 32,
+        "pending": 1
+      },
+      "prompt_count": 0,
+      "session_id": "sess-06a18a9873d0f573",
+      "subject": "SIM11"
+    },
+    {
+      "candidates": 28,
+      "classification_item_count": 28,
+      "classification_sha256": "3e06cb6972d1d50f5e5b20bb110228604d458f810a8035702b647d6d2f15c0db",
+      "classifications": {
+        "bench": 28
+      },
+      "completed_roundtrip": 28,
+      "event_snapshot_sha256": "de8e67a2a186efc65498ee722a9faec6ba54b9f4a80c506f1cddec4d9940adf1",
+      "events": 28,
+      "exercise": "bench",
+      "input_sha256": "c5f807b9c426a4a4bf8f3145e986a077ac4f87bfd268c66eb7c1cb0ff07f681f",
+      "phase_reasons": {
+        "None": 28
+      },
+      "phase_sha256": "91a0635d6ba77915b46c6975770b85a854c660354c517016027b114602049a8f",
+      "phase_statuses": {
+        "available": 28
+      },
+      "prompt_count": 0,
+      "session_id": "sess-05d12dc97cd62cdb",
+      "subject": "SIM12"
+    },
+    {
+      "candidates": 32,
+      "classification_item_count": 32,
+      "classification_sha256": "e8657883dd563874005e2f0a783addcfea1fc48ce96b8f5287629a262e6ef83d",
+      "classifications": {
+        "bench": 32
+      },
+      "completed_roundtrip": 32,
+      "event_snapshot_sha256": "f8eb5d558b9a4e885c969022cfd769c09bc0591e6bb90b9d4fc94c6b41be7aba",
+      "events": 32,
+      "exercise": "bench",
+      "input_sha256": "a96dffd9550198c6ca3ff0f37b8fc59f8cdf8b361eaf62a33de2eafba1689799",
+      "phase_reasons": {
+        "None": 32
+      },
+      "phase_sha256": "c9720919e929df7b72bad7e60f85b3163399a3fc3d4e53117096f6407fc8948c",
+      "phase_statuses": {
+        "available": 32
+      },
+      "prompt_count": 0,
+      "session_id": "sess-34b1ff799159c3a7",
+      "subject": "SIM13"
+    },
+    {
+      "candidates": 33,
+      "classification_item_count": 33,
+      "classification_sha256": "13dfd49db02ee99796561453b3887bbc9c46b4250431d8fc7f5ae110dda91460",
+      "classifications": {
+        "bench": 32,
+        "curl": 1
+      },
+      "completed_roundtrip": 33,
+      "event_snapshot_sha256": "dc2c0b3b9ae036479a15de2136fbf119f6a6b15409a3f2776ca575288da873e2",
+      "events": 33,
+      "exercise": "bench",
+      "input_sha256": "7d56e0722a757b44949528ecaf2ce5377d1b5725538ee19dc94ae6580a9c6a10",
+      "phase_reasons": {
+        "None": 32,
+        "vision_unavailable": 1
+      },
+      "phase_sha256": "c676552f921628e1572535e891a3d8736b02011fc59510006c97ddc2fad59d45",
+      "phase_statuses": {
+        "available": 32,
+        "pending": 1
+      },
+      "prompt_count": 0,
+      "session_id": "sess-b8d9dbb95b752f19",
+      "subject": "SIM14"
+    },
+    {
+      "candidates": 34,
+      "classification_item_count": 34,
+      "classification_sha256": "a204f117d78dab99a5c3c521a120581bfd459e5638345de4de91effd546b7298",
+      "classifications": {
+        "bench": 34
+      },
+      "completed_roundtrip": 34,
+      "event_snapshot_sha256": "24a9e28c6625bca73c77c635626462841f3cc5fc39ba4eb230b6f18a75e9b45f",
+      "events": 34,
+      "exercise": "bench",
+      "input_sha256": "aef4763d2d8610151b05e922a8d51fecd9c7b3f67b2bbc21d401b86589b079b3",
+      "phase_reasons": {
+        "None": 34
+      },
+      "phase_sha256": "d0b39150cc125a9c9958011d3293520d4a2c009b73ce2829f5b46d248ed1cc0f",
+      "phase_statuses": {
+        "available": 34
+      },
+      "prompt_count": 0,
+      "session_id": "sess-f8b9132eb0923f84",
+      "subject": "SIM15"
+    },
+    {
+      "candidates": 33,
+      "classification_item_count": 33,
+      "classification_sha256": "478acb331755a04e0410777ee8af4c8e986a8ab47d8430b603b0c7f64075b629",
+      "classifications": {
+        "bench": 32,
+        "curl": 1
+      },
+      "completed_roundtrip": 33,
+      "event_snapshot_sha256": "25f1f6f03f7460647cb8b90e77bcf2f73ffb2d1f14a678e83a6b823f97b5a0e7",
+      "events": 33,
+      "exercise": "bench",
+      "input_sha256": "ac907497082177df725c9c517353213713970865033fca172815527df8a5d6e1",
+      "phase_reasons": {
+        "None": 32,
+        "vision_unavailable": 1
+      },
+      "phase_sha256": "cc02cbab38401ea8417269299cf9f79a9bbe768386128378cdf8b8c9cffd03f2",
+      "phase_statuses": {
+        "available": 32,
+        "pending": 1
+      },
+      "prompt_count": 0,
+      "session_id": "sess-85eff0dd613c9373",
+      "subject": "SIM16"
+    },
+    {
+      "candidates": 32,
+      "classification_item_count": 32,
+      "classification_sha256": "7bd8d46530d8ad86002094d395d96c2c61b13463afadd5d2af75fe1ffafdf39f",
+      "classifications": {
+        "bench": 27,
+        "curl": 1,
+        "shoulder_press": 4
+      },
+      "completed_roundtrip": 32,
+      "event_snapshot_sha256": "25c8e102884aa04856a490ca4616a6a3c15872916b9d394b3c2ef3e730a29492",
+      "events": 32,
+      "exercise": "bench",
+      "input_sha256": "8024bebe9fb056f51631d8163307822cd82d5907e94509b7288cf4361a7e1c7d",
+      "phase_reasons": {
+        "None": 31,
+        "vision_unavailable": 1
+      },
+      "phase_sha256": "6bfc1f6e6e053fdde6ed3aaebe75300118ab7c577ace13330e4c9ea56daabf77",
+      "phase_statuses": {
+        "available": 31,
+        "pending": 1
+      },
+      "prompt_count": 0,
+      "session_id": "sess-72b3642efc312e15",
+      "subject": "SIM17"
+    },
+    {
+      "candidates": 32,
+      "classification_item_count": 32,
+      "classification_sha256": "03d318a51aa32e1895bbf928b3fe14756ea042ae5e17d4cb63847e66b7fbf8a5",
+      "classifications": {
+        "bench": 32
+      },
+      "completed_roundtrip": 32,
+      "event_snapshot_sha256": "f05a6816fbdddec1f0d6737c1b3ba5ea023a894f6cf1fd64a208304d86baa57c",
+      "events": 32,
+      "exercise": "bench",
+      "input_sha256": "70631ed37a7dab7eac4c34ad1d8ef24dfc555d4a2761583525eb2a912d5a5a4c",
+      "phase_reasons": {
+        "None": 32
+      },
+      "phase_sha256": "b0976752e4ec76ca13ffbf43445b8fdc50eb0aeab66364576fec77ec69ef9266",
+      "phase_statuses": {
+        "available": 32
+      },
+      "prompt_count": 0,
+      "session_id": "sess-c84c9feb6e3a4781",
+      "subject": "SIM18"
+    },
+    {
+      "candidates": 33,
+      "classification_item_count": 33,
+      "classification_sha256": "f58497cd76cae992a8579d7f6655646d818865be31994591afcca7319acd6c67",
+      "classifications": {
+        "bench": 32,
+        "curl": 1
+      },
+      "completed_roundtrip": 33,
+      "event_snapshot_sha256": "33ed0906abbc7dab6050f6cfb378f2388a1af55e7fac016c998fec574d071802",
+      "events": 33,
+      "exercise": "bench",
+      "input_sha256": "76db34f5c240ae874502f02e75ffe9abb1810ae49226f6643a3bb6bfbcdc466c",
+      "phase_reasons": {
+        "None": 32,
+        "vision_unavailable": 1
+      },
+      "phase_sha256": "dd23643b99b6c954a63bf40e12de9419c020d995008826ce6472e6a600823c6c",
+      "phase_statuses": {
+        "available": 32,
+        "pending": 1
+      },
+      "prompt_count": 0,
+      "session_id": "sess-9be52a44d42a86ff",
+      "subject": "SIM19"
+    },
+    {
+      "candidates": 35,
+      "classification_item_count": 35,
+      "classification_sha256": "beaf6281be2d0a67dfaa8014d99d4cbb69681f2bd5e2b069266b731ca3abc8f4",
+      "classifications": {
+        "bench": 35
+      },
+      "completed_roundtrip": 35,
+      "event_snapshot_sha256": "b87f372228540831ecfde60bf181296b10b773f0a9f2d8c8fd103ef752114dab",
+      "events": 35,
+      "exercise": "bench",
+      "input_sha256": "502c2bfc2f48125ca360c3defaa115235d4344f33a032db0cc0e5bbad75b65fb",
+      "phase_reasons": {
+        "None": 35
+      },
+      "phase_sha256": "398a5717daeebe662b8b0725e4dfd05030a0fac60a7b87e493fa8836b2fbf85d",
+      "phase_statuses": {
+        "available": 35
+      },
+      "prompt_count": 0,
+      "session_id": "sess-9f501f64a99738b0",
+      "subject": "SIM20"
+    },
+    {
+      "candidates": 29,
+      "classification_item_count": 29,
+      "classification_sha256": "8922debb428b8fbd3225406d10e7ffaca81facb17a7dd733441ed546846f9e85",
+      "classifications": {
+        "shoulder_press": 29
+      },
+      "completed_roundtrip": 29,
+      "event_snapshot_sha256": "72bed38ba4566737c07fe37e03688c3332f1ff8a9d1d8dff30f6af4a71b0ce56",
+      "events": 29,
+      "exercise": "shoulder_press",
+      "input_sha256": "cd6478176126b229f7d524e74e19fd200e7573869156c410c7847599647570a4",
+      "phase_reasons": {
+        "None": 29
+      },
+      "phase_sha256": "4550c524d62b586ce59855d49cd45ec7b859a48c8691ae63113bc014fce93a06",
+      "phase_statuses": {
+        "available": 29
+      },
+      "prompt_count": 0,
+      "session_id": "sess-a12160dab2878707",
+      "subject": "SIM01"
+    },
+    {
+      "candidates": 33,
+      "classification_item_count": 33,
+      "classification_sha256": "7b43dd0da81af82f51f153e55067878f483c0a0087c7d232f0c1361322cb93ec",
+      "classifications": {
+        "bench": 20,
+        "shoulder_press": 13
+      },
+      "completed_roundtrip": 33,
+      "event_snapshot_sha256": "45dee3b40f80549a3583f78471ee4300d9e7b3498eff7755f299605131d6e11b",
+      "events": 33,
+      "exercise": "shoulder_press",
+      "input_sha256": "6f92bea89f8cbac9e3eca48769db7802e36e93bb65080c71a5abceb77f88cb60",
+      "phase_reasons": {
+        "None": 33
+      },
+      "phase_sha256": "cf4bfa8d0c95167bceb7c8266470bf50487cc3bc71f68f0fb7313be93306d10e",
+      "phase_statuses": {
+        "available": 33
+      },
+      "prompt_count": 0,
+      "session_id": "sess-0a23970644aa5295",
+      "subject": "SIM02"
+    },
+    {
+      "candidates": 31,
+      "classification_item_count": 31,
+      "classification_sha256": "96e0d75ac3a1c46882888a9409e8731512ec33b84a309b2ec39ca5730a8f81a4",
+      "classifications": {
+        "shoulder_press": 31
+      },
+      "completed_roundtrip": 31,
+      "event_snapshot_sha256": "0108b70640e3bba770e5ee48bb56ae3b616a186303e90c3b09c142c2dc9cb0d7",
+      "events": 31,
+      "exercise": "shoulder_press",
+      "input_sha256": "33a896b39f7892d3fe08c5ffd578fb1359365528c527908eaf42a947f2c18719",
+      "phase_reasons": {
+        "None": 31
+      },
+      "phase_sha256": "fb4d79965fc016cbac15c661d02fa8f48d7cb551020263a8d67df7be871f995e",
+      "phase_statuses": {
+        "available": 31
+      },
+      "prompt_count": 0,
+      "session_id": "sess-fd844404e4464793",
+      "subject": "SIM03"
+    },
+    {
+      "candidates": 29,
+      "classification_item_count": 29,
+      "classification_sha256": "d24524c56b60796fe42aed3ca9550191bdc6a2258840749a137a0779240794bc",
+      "classifications": {
+        "curl": 1,
+        "shoulder_press": 28
+      },
+      "completed_roundtrip": 29,
+      "event_snapshot_sha256": "1c08675c00a3fa771ffb5b6d6f0d6c6df6b8a364de720dae79873160ff9d2c92",
+      "events": 29,
+      "exercise": "shoulder_press",
+      "input_sha256": "716de476f73b98baa56d4a64bdb241209aa174473c9907a48005148ca07ff64b",
+      "phase_reasons": {
+        "None": 28,
+        "vision_unavailable": 1
+      },
+      "phase_sha256": "d5307c0e07b28c3ed9f3b658635962a29961868536aabf1907469509b3215ca5",
+      "phase_statuses": {
+        "available": 28,
+        "pending": 1
+      },
+      "prompt_count": 0,
+      "session_id": "sess-59e8c4fbb91424eb",
+      "subject": "SIM04"
+    },
+    {
+      "candidates": 25,
+      "classification_item_count": 25,
+      "classification_sha256": "6ca6e466ac5cda08572c07d3ca11d92ca3d8a9235f3daa947e2345faacee53b0",
+      "classifications": {
+        "shoulder_press": 25
+      },
+      "completed_roundtrip": 25,
+      "event_snapshot_sha256": "3fea45ec126963f5a511c924a09d696cce7c07ed41353eda0f612617a91effbe",
+      "events": 25,
+      "exercise": "shoulder_press",
+      "input_sha256": "3fbfda7d4948f38dbdd99b32c2c7c050b6eb6edffab367528cbcf17334ae31ff",
+      "phase_reasons": {
+        "None": 25
+      },
+      "phase_sha256": "a163dd8e7929eba209f06e65f19edf93a7e4c1ce9b4aecb4cb76de2d87d4ccf9",
+      "phase_statuses": {
+        "available": 25
+      },
+      "prompt_count": 0,
+      "session_id": "sess-1927817dbcf557ac",
+      "subject": "SIM05"
+    },
+    {
+      "candidates": 31,
+      "classification_item_count": 31,
+      "classification_sha256": "7ce890e788dd952fa515cc0e8a37aafcd5eedb345c57096b46938d38d8bb93fa",
+      "classifications": {
+        "shoulder_press": 31
+      },
+      "completed_roundtrip": 31,
+      "event_snapshot_sha256": "8a0f1996048c30ca31763be03c417ce420d6ab50a3f1df15bda166ac08a851bd",
+      "events": 31,
+      "exercise": "shoulder_press",
+      "input_sha256": "fa0062177f961da850cc2d20c3205b56884cee7ea753c68456183b8e320b6a4d",
+      "phase_reasons": {
+        "None": 31
+      },
+      "phase_sha256": "0df17323c765e65cb12c499035ea614d03a3f3eee01477a1480e53a22e7ea407",
+      "phase_statuses": {
+        "available": 31
+      },
+      "prompt_count": 0,
+      "session_id": "sess-3ead8da50ae788a3",
+      "subject": "SIM06"
+    },
+    {
+      "candidates": 31,
+      "classification_item_count": 31,
+      "classification_sha256": "59e853d3cd9a4c53dbb809fe7a8dea85b82910d9adbed5821f6c72961d3c23bb",
+      "classifications": {
+        "shoulder_press": 31
+      },
+      "completed_roundtrip": 31,
+      "event_snapshot_sha256": "4f5ef9f9feafb7dabcb77287125547fe7fc2282d37f0bcc1fe19b3f4bcef0318",
+      "events": 31,
+      "exercise": "shoulder_press",
+      "input_sha256": "24c7fd66f396f423b8e2c959f06c48047ef1d5a5aab0c93f3557729bd981e8a7",
+      "phase_reasons": {
+        "None": 31
+      },
+      "phase_sha256": "f52b090eced2faa3158e11e11694bba565f3b06803c70ac951e5491244c62e67",
+      "phase_statuses": {
+        "available": 31
+      },
+      "prompt_count": 0,
+      "session_id": "sess-4940087633b907aa",
+      "subject": "SIM07"
+    },
+    {
+      "candidates": 33,
+      "classification_item_count": 33,
+      "classification_sha256": "7c75034cd2cb3845f3f893b9e7932dcd1b6f2b967d123421a93bec1b63b3050d",
+      "classifications": {
+        "curl": 1,
+        "lateral_raise": 1,
+        "shoulder_press": 31
+      },
+      "completed_roundtrip": 33,
+      "event_snapshot_sha256": "ecf4dc2c59493ba02608ba4cbd98d3ad3e41193a89fcae16889e32aaf0bdd5a4",
+      "events": 33,
+      "exercise": "shoulder_press",
+      "input_sha256": "927068f4986f07ce7815fa53c347e3c838b021fd2e35dba2efa3e81170093a57",
+      "phase_reasons": {
+        "None": 32,
+        "vision_unavailable": 1
+      },
+      "phase_sha256": "0a5038346eee03d72b55c2327c27c08df4d132186f7fadee7e9a84b4ade03674",
+      "phase_statuses": {
+        "available": 32,
+        "pending": 1
+      },
+      "prompt_count": 0,
+      "session_id": "sess-96d1df0a90ccb29f",
+      "subject": "SIM08"
+    },
+    {
+      "candidates": 33,
+      "classification_item_count": 33,
+      "classification_sha256": "091966e4db8eec2830355824dc44987cba7b7a4ab60290fe11c74ce3ae7de737",
+      "classifications": {
+        "lateral_raise": 1,
+        "shoulder_press": 32
+      },
+      "completed_roundtrip": 33,
+      "event_snapshot_sha256": "2d86e5436fd0c564fff815fcdb277fc2e1d6d166a1559220dec46613fef5f127",
+      "events": 33,
+      "exercise": "shoulder_press",
+      "input_sha256": "a852c1b238f5e84c388e3bb4785c17a036918dacd08ecb26172deae36b88fc97",
+      "phase_reasons": {
+        "None": 33
+      },
+      "phase_sha256": "c890fbbe0ea2988c64bdb719df8f41bbe82d87d0d06bd70985d889f649a8c679",
+      "phase_statuses": {
+        "available": 33
+      },
+      "prompt_count": 0,
+      "session_id": "sess-f576a7e912ef247a",
+      "subject": "SIM09"
+    },
+    {
+      "candidates": 30,
+      "classification_item_count": 30,
+      "classification_sha256": "f2d938a360da3f0a7d5c21df0eb4cb541b4bd6b168726513ce2539a26e1c93b0",
+      "classifications": {
+        "shoulder_press": 30
+      },
+      "completed_roundtrip": 30,
+      "event_snapshot_sha256": "5c905e1dc1c24acfb831b7528b16b18e1eb540c08b16ff7350cd7234436e7737",
+      "events": 30,
+      "exercise": "shoulder_press",
+      "input_sha256": "027bd3ac9d674d9659e2288fb5b7b49d283e5bebd17a2093767f9e11c8eb4946",
+      "phase_reasons": {
+        "None": 30
+      },
+      "phase_sha256": "af936dd945e3967bd0c789f9191b61beac7da479af882093aa9fa7e8154adcae",
+      "phase_statuses": {
+        "available": 30
+      },
+      "prompt_count": 0,
+      "session_id": "sess-1df49d31975b5d85",
+      "subject": "SIM10"
+    },
+    {
+      "candidates": 34,
+      "classification_item_count": 34,
+      "classification_sha256": "ad1e1e495d4d89499e9dc7ecbc5936e49c03d7c89a1a3c0a7ff59f1ecccd7f85",
+      "classifications": {
+        "shoulder_press": 34
+      },
+      "completed_roundtrip": 34,
+      "event_snapshot_sha256": "11b156c6305eea5479c948c2c26bd120787e620b706948031e049c4866c66447",
+      "events": 34,
+      "exercise": "shoulder_press",
+      "input_sha256": "f94fc599bf8473978092cb5f388ced19ad7e170b5517d7c2a2fc2680189c72a4",
+      "phase_reasons": {
+        "None": 34
+      },
+      "phase_sha256": "7cf48ced1baa8adac3cfcbe1e785e38616c7338a2113c0700dc2bdf6830e7db9",
+      "phase_statuses": {
+        "available": 34
+      },
+      "prompt_count": 0,
+      "session_id": "sess-0e00ddb04e923584",
+      "subject": "SIM11"
+    },
+    {
+      "candidates": 34,
+      "classification_item_count": 34,
+      "classification_sha256": "9b5cd5c18c18b668ad03afde2493aa04d6ad205670c71937339d1146eb46c36a",
+      "classifications": {
+        "bench": 7,
+        "shoulder_press": 27
+      },
+      "completed_roundtrip": 34,
+      "event_snapshot_sha256": "7705f326c227594bb8925bb50ee6cc5ff66b3b55908298b3996278e7abf9a336",
+      "events": 34,
+      "exercise": "shoulder_press",
+      "input_sha256": "214cb2fc9452dae2ed42b61d011ea6af44b5d46d9ded6ee12e155b7f4c65a16b",
+      "phase_reasons": {
+        "None": 34
+      },
+      "phase_sha256": "e3d6c2a39b439dbffacf9172e144562a279d856d0cee9a27f5cdaf793069f2fe",
+      "phase_statuses": {
+        "available": 34
+      },
+      "prompt_count": 0,
+      "session_id": "sess-ba75c7d6471a7ee5",
+      "subject": "SIM12"
+    },
+    {
+      "candidates": 31,
+      "classification_item_count": 31,
+      "classification_sha256": "08835f51855a2a7cc9fa097bc97f9b7af748535ec57234fbf6e9091b47fe7906",
+      "classifications": {
+        "shoulder_press": 31
+      },
+      "completed_roundtrip": 31,
+      "event_snapshot_sha256": "d337d90917e0ff6f6d5dcec48f5f36ae1283fade283437af9084e931cb37cff3",
+      "events": 31,
+      "exercise": "shoulder_press",
+      "input_sha256": "d55f698f2f76eb73ab044820c20aad6e4e4c4de10b97018d9f3109a8fecef0e5",
+      "phase_reasons": {
+        "None": 31
+      },
+      "phase_sha256": "a5b0ae511bbde879a160305124da27a184d8cfc6c6d05a6e1509c89a5e33b66a",
+      "phase_statuses": {
+        "available": 31
+      },
+      "prompt_count": 0,
+      "session_id": "sess-15902c6974fcaa05",
+      "subject": "SIM13"
+    },
+    {
+      "candidates": 36,
+      "classification_item_count": 36,
+      "classification_sha256": "ca3df488a5536ae6e26a801a4d925bb0bc91bbb3eae55b17ece53f0954331978",
+      "classifications": {
+        "lateral_raise": 1,
+        "shoulder_press": 35
+      },
+      "completed_roundtrip": 36,
+      "event_snapshot_sha256": "a793c33d38be6e159fd769b2296b8337d0063e52289f5c9bc5f2bab16bd4557f",
+      "events": 36,
+      "exercise": "shoulder_press",
+      "input_sha256": "a3fbecbbf3e12fbf6df639b2d52d93b844b733003693dca31c0348db98ae6e5a",
+      "phase_reasons": {
+        "None": 36
+      },
+      "phase_sha256": "ba2c5125e08cdd8513103cbf8e1a4c8daf269205c3e56f83fbb63d54415d2540",
+      "phase_statuses": {
+        "available": 36
+      },
+      "prompt_count": 0,
+      "session_id": "sess-cb64494a538564c8",
+      "subject": "SIM14"
+    },
+    {
+      "candidates": 34,
+      "classification_item_count": 34,
+      "classification_sha256": "6349508eae82ba518603d9620079da8837b97c3a2e26e445a30ff377d1d3ae32",
+      "classifications": {
+        "bench": 13,
+        "shoulder_press": 21
+      },
+      "completed_roundtrip": 34,
+      "event_snapshot_sha256": "14cbaaa8b4618819c01090cc1f213c65322921770d97b6e50760a1cb02d5b344",
+      "events": 34,
+      "exercise": "shoulder_press",
+      "input_sha256": "4a76cc4ac47ab72260292450bb54e40080c9f9983f81dd82427785645d0d5d55",
+      "phase_reasons": {
+        "None": 34
+      },
+      "phase_sha256": "ed2f7be2725c25fafe1ae971c1b11f43669cabdfd68799ad2f50b8996f1753d7",
+      "phase_statuses": {
+        "available": 34
+      },
+      "prompt_count": 0,
+      "session_id": "sess-4848355e5c2988de",
+      "subject": "SIM15"
+    },
+    {
+      "candidates": 30,
+      "classification_item_count": 30,
+      "classification_sha256": "f61825ab9a6134d6455bfc406bdc429a624d2ecdfff08c6b0308070d50439185",
+      "classifications": {
+        "shoulder_press": 30
+      },
+      "completed_roundtrip": 30,
+      "event_snapshot_sha256": "bac8880442729b48d5d7c86705285a0f9e1c4e7e920dc3119d77c972793beb18",
+      "events": 30,
+      "exercise": "shoulder_press",
+      "input_sha256": "17da1b9984b6c12eccf56a3a7f73460187928183860e9f268064aa5cce2bad87",
+      "phase_reasons": {
+        "None": 30
+      },
+      "phase_sha256": "e79094bd55eb2ad7901396342dd9ae4e0651700ad2785eb796f0c460042a173d",
+      "phase_statuses": {
+        "available": 30
+      },
+      "prompt_count": 0,
+      "session_id": "sess-623a6d729fe16f56",
+      "subject": "SIM16"
+    },
+    {
+      "candidates": 32,
+      "classification_item_count": 32,
+      "classification_sha256": "a6ea6be9b3186658163d2a071c822b3b3a714057837e0cc582d0a1453466574d",
+      "classifications": {
+        "shoulder_press": 32
+      },
+      "completed_roundtrip": 32,
+      "event_snapshot_sha256": "0b5a6d257958d72c81ec34da079597125f801118425ea68d019ae595cac01752",
+      "events": 32,
+      "exercise": "shoulder_press",
+      "input_sha256": "da3a255f43164d5409c155e08071d2ea1c752aa9bae45b6c38593727654caec0",
+      "phase_reasons": {
+        "None": 32
+      },
+      "phase_sha256": "a54c84b259f3b9d6abaa00c3215e58cbf2977736bfd141be6aee74e38482d988",
+      "phase_statuses": {
+        "available": 32
+      },
+      "prompt_count": 0,
+      "session_id": "sess-b40ac6e5f8364eee",
+      "subject": "SIM17"
+    },
+    {
+      "candidates": 32,
+      "classification_item_count": 32,
+      "classification_sha256": "83e3667e202a158d0a569e9cb85797599495e9880efa25a78ca9e059dcec2427",
+      "classifications": {
+        "shoulder_press": 32
+      },
+      "completed_roundtrip": 32,
+      "event_snapshot_sha256": "002b50428042116ffe51003badf85d6b1fb875043c2d7e1ab3f067060c91fb82",
+      "events": 32,
+      "exercise": "shoulder_press",
+      "input_sha256": "fdb80891f3fbfe68cde2f06b569c830c349e847bfd16c0fc303582a0261c301e",
+      "phase_reasons": {
+        "None": 32
+      },
+      "phase_sha256": "ce8f1258c008d0be6f7d0f18463c8520602c698feeec4c19f2e5de5c4044edd6",
+      "phase_statuses": {
+        "available": 32
+      },
+      "prompt_count": 0,
+      "session_id": "sess-9a1fea6b96f1c032",
+      "subject": "SIM18"
+    },
+    {
+      "candidates": 32,
+      "classification_item_count": 32,
+      "classification_sha256": "f1f58af84e793926883f3df94584122206e2ad9d51d72bbbadd5836f9549a573",
+      "classifications": {
+        "shoulder_press": 32
+      },
+      "completed_roundtrip": 32,
+      "event_snapshot_sha256": "4cebfba1aea61b5ffb6959f8c8df201e1e340310656c8031fcde8845921665bf",
+      "events": 32,
+      "exercise": "shoulder_press",
+      "input_sha256": "949c8199886ff3d5861f37e893b8ec4724b192e8bcd384c448ad8828f446c479",
+      "phase_reasons": {
+        "None": 32
+      },
+      "phase_sha256": "2599c9935bf2bdb453b64b7f51e47240a129b1c9fcad5763dcd3f71423b78c5c",
+      "phase_statuses": {
+        "available": 32
+      },
+      "prompt_count": 0,
+      "session_id": "sess-a922f47e040150e9",
+      "subject": "SIM19"
+    },
+    {
+      "candidates": 31,
+      "classification_item_count": 31,
+      "classification_sha256": "23d2e6d060c8370ae349ee5b953aeb03a119c2baed366bbbfbf3b3d75c6ccfb8",
+      "classifications": {
+        "shoulder_press": 31
+      },
+      "completed_roundtrip": 31,
+      "event_snapshot_sha256": "b1d61730ae0ebf21202ad777c7f5493ccf10bd7f6968fda6c0e6c857ae3fdbc0",
+      "events": 31,
+      "exercise": "shoulder_press",
+      "input_sha256": "0bb8a33b338a4049d53a030504e3c0b60f85f0ed3f65de559e0202475d1bd2ea",
+      "phase_reasons": {
+        "None": 31
+      },
+      "phase_sha256": "bf0336ab1161087e7ea1af7a8d53590c750fa06f2b0cf95fb70ff80aa92fecd5",
+      "phase_statuses": {
+        "available": 31
+      },
+      "prompt_count": 0,
+      "session_id": "sess-d99e7b7c9c8e3626",
+      "subject": "SIM20"
+    },
+    {
+      "candidates": 34,
+      "classification_item_count": 34,
+      "classification_sha256": "fcec283cdf37b861b3f184c137de673040a2409b62209cb2ea2ef142480207dd",
+      "classifications": {
+        "curl": 2,
+        "lateral_raise": 32
+      },
+      "completed_roundtrip": 34,
+      "event_snapshot_sha256": "0b93221b7c74253c7e3f68c732ca7e0d5e66c6e13b1bc40e5870cb84b39eb5b7",
+      "events": 34,
+      "exercise": "lateral_raise",
+      "input_sha256": "e372a4aa02e08822abbd362446701a1d55ede53e6429aa303f1b10594bab60b2",
+      "phase_reasons": {
+        "None": 32,
+        "vision_unavailable": 2
+      },
+      "phase_sha256": "e4a7822fc7e24e3dd1dc8293aad2d5af96132600f6a4394edd26d9d716b6ca28",
+      "phase_statuses": {
+        "available": 32,
+        "pending": 2
+      },
+      "prompt_count": 0,
+      "session_id": "sess-f9947ea6cd2fec33",
+      "subject": "SIM01"
+    },
+    {
+      "candidates": 29,
+      "classification_item_count": 29,
+      "classification_sha256": "66fef3c82f388184191d0492e7b201b774a3dfe8d23f3eaf4b6b519fa54d9cb6",
+      "classifications": {
+        "lateral_raise": 29
+      },
+      "completed_roundtrip": 29,
+      "event_snapshot_sha256": "f0e58d625a4c5924d63270af6cf34bb512881f6ab792ba1480330f61d6e9b000",
+      "events": 29,
+      "exercise": "lateral_raise",
+      "input_sha256": "2cafafb588264c2757bb5b2c17378b30e75a373a32d874beb66cf4a39bbd95c2",
+      "phase_reasons": {
+        "None": 29
+      },
+      "phase_sha256": "fec5a21fda9ee73e794238e17c5bab22fcb9d612b3e2b33d4a7b9790b034a801",
+      "phase_statuses": {
+        "available": 29
+      },
+      "prompt_count": 0,
+      "session_id": "sess-0dd1b9081e9e3b51",
+      "subject": "SIM02"
+    },
+    {
+      "candidates": 33,
+      "classification_item_count": 33,
+      "classification_sha256": "e3a78ff55ebd4d52c101c75d80427e83b1713f12baf6979cda42a9e7a8bd0ada",
+      "classifications": {
+        "lateral_raise": 33
+      },
+      "completed_roundtrip": 33,
+      "event_snapshot_sha256": "4d782e53ded9e44a7feec5637c6418d67fe08d62fc2235c2c8e4a553a382cfe4",
+      "events": 33,
+      "exercise": "lateral_raise",
+      "input_sha256": "dd64824288a6ac897561d5e03e547bc194032b2a16ddb6b222818d6a93a9183b",
+      "phase_reasons": {
+        "None": 33
+      },
+      "phase_sha256": "b333e52d37880c64eeaf0ed04df0e67aab05d88d85cf2709e9ff32e86f7a3490",
+      "phase_statuses": {
+        "available": 33
+      },
+      "prompt_count": 0,
+      "session_id": "sess-b1f5b32c135a352e",
+      "subject": "SIM03"
+    },
+    {
+      "candidates": 35,
+      "classification_item_count": 35,
+      "classification_sha256": "482cd626728577419371ee45974ebc42fcab5763258e7caabe4ed025a941206b",
+      "classifications": {
+        "lateral_raise": 35
+      },
+      "completed_roundtrip": 35,
+      "event_snapshot_sha256": "acd1b4645d53ac847c3934445baf9a96fc12a439b0600cac82187ee7acf37f0b",
+      "events": 35,
+      "exercise": "lateral_raise",
+      "input_sha256": "94e9badff73b125b74dffc56f2cf4d9b910d98338c43104d44bbfd759a685e23",
+      "phase_reasons": {
+        "None": 35
+      },
+      "phase_sha256": "f88479bfb8b40352a85140c95178b7bf128b8ac150688395aa35d68213b1992d",
+      "phase_statuses": {
+        "available": 35
+      },
+      "prompt_count": 0,
+      "session_id": "sess-7ac92a00cd0f067d",
+      "subject": "SIM04"
+    },
+    {
+      "candidates": 33,
+      "classification_item_count": 33,
+      "classification_sha256": "9d96f9439ad732be077a75bb26c85e89f1b46edb1562b5c32e4e1a6b5a93f308",
+      "classifications": {
+        "lateral_raise": 33
+      },
+      "completed_roundtrip": 33,
+      "event_snapshot_sha256": "acb78498bfd509aead350e6c7c2b5ad6298eb478ace44c138e74d9b58cc3573b",
+      "events": 33,
+      "exercise": "lateral_raise",
+      "input_sha256": "763271786655c3b043c5b1cf508f8b8ede74857393d1a5e4f0a92702b90d7c29",
+      "phase_reasons": {
+        "None": 33
+      },
+      "phase_sha256": "fafc2694393d9693f99952394c62abbf1f29aa0486e2704044d068b49f454da1",
+      "phase_statuses": {
+        "available": 33
+      },
+      "prompt_count": 0,
+      "session_id": "sess-8024e8a9034883ea",
+      "subject": "SIM05"
+    },
+    {
+      "candidates": 33,
+      "classification_item_count": 33,
+      "classification_sha256": "c5c393849efa883c37958659bde428f62eb56d892f7d49815640e58020bcf32a",
+      "classifications": {
+        "curl": 1,
+        "lateral_raise": 32
+      },
+      "completed_roundtrip": 33,
+      "event_snapshot_sha256": "f23e2db448518aeb5f9b61d3ec671913d62e1c8aa03c96c7639ee15e9101d5ea",
+      "events": 33,
+      "exercise": "lateral_raise",
+      "input_sha256": "f669aa787d00c06704aa61ff123c9a9c280751ac47cdfa29eb552d87142016f4",
+      "phase_reasons": {
+        "None": 32,
+        "vision_unavailable": 1
+      },
+      "phase_sha256": "62062348c03aee65039a812010b41008f9c6288f544888595bce090bb7f74edc",
+      "phase_statuses": {
+        "available": 32,
+        "pending": 1
+      },
+      "prompt_count": 0,
+      "session_id": "sess-42d9d6e89b3decdb",
+      "subject": "SIM06"
+    },
+    {
+      "candidates": 30,
+      "classification_item_count": 30,
+      "classification_sha256": "163b8ffb8804141bf89ddcdbc2769b8f9a85bea9651b3e5a400fc6050cdfd66b",
+      "classifications": {
+        "lateral_raise": 30
+      },
+      "completed_roundtrip": 30,
+      "event_snapshot_sha256": "4b11b9d0d8797b78def2129703029759de79dbb002e88c3f60442386e3b90828",
+      "events": 30,
+      "exercise": "lateral_raise",
+      "input_sha256": "116f36d1f9bab256f80cecd5d04c0c337472c7b3f862b87d7fecaf9a35893abf",
+      "phase_reasons": {
+        "None": 30
+      },
+      "phase_sha256": "101477b1444e61c1d6e8b57775b65ea8cbb58c1fda11fa67ca2d8c8d51abd992",
+      "phase_statuses": {
+        "available": 30
+      },
+      "prompt_count": 0,
+      "session_id": "sess-0f85e4f484bb8590",
+      "subject": "SIM07"
+    },
+    {
+      "candidates": 32,
+      "classification_item_count": 32,
+      "classification_sha256": "d6e12ff4c2a321c2e82338f1aa0a2aa2acc0eaaae909aa8f12895359597967c9",
+      "classifications": {
+        "lateral_raise": 32
+      },
+      "completed_roundtrip": 32,
+      "event_snapshot_sha256": "94de21f151d65e2c09d6a1395065daab9ab14564b1716c742108dd03cbae53ce",
+      "events": 32,
+      "exercise": "lateral_raise",
+      "input_sha256": "b3079380fd39e3ef9a99043c1e2bf6f2c4151fd85ec61d70541c109803d0fff5",
+      "phase_reasons": {
+        "None": 32
+      },
+      "phase_sha256": "de4ed2ee9fb71615802af85908120c4bc281167feccbffd9ea839af18693fae3",
+      "phase_statuses": {
+        "available": 32
+      },
+      "prompt_count": 0,
+      "session_id": "sess-fd4c130e2af9d0ff",
+      "subject": "SIM08"
+    },
+    {
+      "candidates": 32,
+      "classification_item_count": 32,
+      "classification_sha256": "93b150e3149adeabadb50b400c5fb5a37a57494b84f6cba7ba07e02593c113da",
+      "classifications": {
+        "curl": 1,
+        "lateral_raise": 31
+      },
+      "completed_roundtrip": 32,
+      "event_snapshot_sha256": "b0c6696fe28fadb36e64e1deee31c3c7629a0b6085c52df1f8792c9a6163fb71",
+      "events": 32,
+      "exercise": "lateral_raise",
+      "input_sha256": "d5fa1c20dc4d22cee3a8a6c545438fa1c13589211d0c2eeef42fabd394c1f351",
+      "phase_reasons": {
+        "None": 31,
+        "vision_unavailable": 1
+      },
+      "phase_sha256": "20ef2291b55dcb2d49bc08c9234c8295a808652ca1a64b791046b0fbbb9e582d",
+      "phase_statuses": {
+        "available": 31,
+        "pending": 1
+      },
+      "prompt_count": 0,
+      "session_id": "sess-4a0568c48fadc70c",
+      "subject": "SIM09"
+    },
+    {
+      "candidates": 28,
+      "classification_item_count": 28,
+      "classification_sha256": "dc4ed4f0dda1ef5091b391cf32c906c732cf06a5e3ec13da9bc413c149d8ba4f",
+      "classifications": {
+        "lateral_raise": 28
+      },
+      "completed_roundtrip": 28,
+      "event_snapshot_sha256": "12e430d075f4886776f04d6476968e527558bacf24e1cd3159ed16d1f5189bbc",
+      "events": 28,
+      "exercise": "lateral_raise",
+      "input_sha256": "21191d16eba913c05c0eb368a21faf15b7c916ce5b2603fed74e4efdf0a10f77",
+      "phase_reasons": {
+        "None": 28
+      },
+      "phase_sha256": "97a7461c9671ebdb8009df7dfaed3b99a741600a6da5574f2cb1a9ad59982f09",
+      "phase_statuses": {
+        "available": 28
+      },
+      "prompt_count": 0,
+      "session_id": "sess-91698b2bcdf827a1",
+      "subject": "SIM10"
+    },
+    {
+      "candidates": 31,
+      "classification_item_count": 31,
+      "classification_sha256": "b0390301dae636105cae66892fa618afeda999f8d95a6d6bdcd21945db1f22d0",
+      "classifications": {
+        "lateral_raise": 31
+      },
+      "completed_roundtrip": 31,
+      "event_snapshot_sha256": "49f7d7e567ed0719b93b66d9cb4e5441f87f9b132d5fe0d6f27fb55de4f03755",
+      "events": 31,
+      "exercise": "lateral_raise",
+      "input_sha256": "8ecdd451c3cf95e64d8ee1b654e480653c3b2bcdfd974c9d31767fc9684a68b6",
+      "phase_reasons": {
+        "None": 31
+      },
+      "phase_sha256": "6f14a468952413a8cf833b4a2c74123344c29e6bb9533521168dfdbd1b498ce1",
+      "phase_statuses": {
+        "available": 31
+      },
+      "prompt_count": 0,
+      "session_id": "sess-a1e23755426fdcef",
+      "subject": "SIM11"
+    },
+    {
+      "candidates": 35,
+      "classification_item_count": 35,
+      "classification_sha256": "900f32f02e8d03820ddb27d8d7ed6c4c426f9c69a354b720e5cc25ba2e5dbf58",
+      "classifications": {
+        "lateral_raise": 35
+      },
+      "completed_roundtrip": 35,
+      "event_snapshot_sha256": "3d6329102dfb4182afe1561f304adb651e3b2839eef6d040dd1d91321f846895",
+      "events": 35,
+      "exercise": "lateral_raise",
+      "input_sha256": "c9a9ab208b40656a937e45c0e479453cd6adf099d365dc682f0fc40911775047",
+      "phase_reasons": {
+        "None": 35
+      },
+      "phase_sha256": "c8ed3632b138503ba0b5cef6bc6c3769a1a48577639fed6c5cc134d0ab2a6bac",
+      "phase_statuses": {
+        "available": 35
+      },
+      "prompt_count": 0,
+      "session_id": "sess-ee6aafde192369ae",
+      "subject": "SIM12"
+    },
+    {
+      "candidates": 33,
+      "classification_item_count": 33,
+      "classification_sha256": "e60c64fba95503e89416ecff0d7245daac8979fe3a4c957f26d28d70975419e5",
+      "classifications": {
+        "lateral_raise": 33
+      },
+      "completed_roundtrip": 33,
+      "event_snapshot_sha256": "0332c6f03d33937204e4bf7673723660e5e5eea0fadeaeb4c295e04ca88b4de8",
+      "events": 33,
+      "exercise": "lateral_raise",
+      "input_sha256": "fd224c2f5ab13e9112cfb5923f7ba2d0be1fed47ee73302852e621b3ec1abef7",
+      "phase_reasons": {
+        "None": 33
+      },
+      "phase_sha256": "d7288bc01927915efa0c955bdef522d9a6224723717d7fdf7f927a11b2fb78b2",
+      "phase_statuses": {
+        "available": 33
+      },
+      "prompt_count": 0,
+      "session_id": "sess-31ad24c66f99d828",
+      "subject": "SIM13"
+    },
+    {
+      "candidates": 31,
+      "classification_item_count": 31,
+      "classification_sha256": "272e72badd79c66ebdffd21d0e482204fd1d16d1ad45ada9a8b7bb1238f0cd48",
+      "classifications": {
+        "lateral_raise": 31
+      },
+      "completed_roundtrip": 31,
+      "event_snapshot_sha256": "b33fab23c484269409059f72c4603f4bcb1fc3fbc3c1b3feddc9d60b2169bd64",
+      "events": 31,
+      "exercise": "lateral_raise",
+      "input_sha256": "dde2cfd7b21dfe76608f600d0f17bc11c5ed698465573a4f2514b0684748535e",
+      "phase_reasons": {
+        "None": 31
+      },
+      "phase_sha256": "06e71ea7f82cee1b523d36202e6c2527154121f3476b1d9f8038ecde85cfb586",
+      "phase_statuses": {
+        "available": 31
+      },
+      "prompt_count": 0,
+      "session_id": "sess-a65919c0cd6194a6",
+      "subject": "SIM14"
+    },
+    {
+      "candidates": 30,
+      "classification_item_count": 30,
+      "classification_sha256": "5530b3d49749784d07890356b4695ff0a8903699cf4aafc007bd26d3477c1806",
+      "classifications": {
+        "lateral_raise": 30
+      },
+      "completed_roundtrip": 30,
+      "event_snapshot_sha256": "71db70b241ee5bf21a4a5f53b251c30665f4b9264b8a8691dbfd1336c03f04e0",
+      "events": 30,
+      "exercise": "lateral_raise",
+      "input_sha256": "0cacd54d9d31abaac45d8aaba769618c85b4f093a4d71c805c23d24d00d1f27a",
+      "phase_reasons": {
+        "None": 30
+      },
+      "phase_sha256": "8ed8221ef3a0e6a8850447a1fc786a227f8cfa340d1811c93b3cd6e17c6023d4",
+      "phase_statuses": {
+        "available": 30
+      },
+      "prompt_count": 0,
+      "session_id": "sess-76b65f9534f4b5e8",
+      "subject": "SIM15"
+    },
+    {
+      "candidates": 30,
+      "classification_item_count": 30,
+      "classification_sha256": "5530b3d49749784d07890356b4695ff0a8903699cf4aafc007bd26d3477c1806",
+      "classifications": {
+        "lateral_raise": 30
+      },
+      "completed_roundtrip": 30,
+      "event_snapshot_sha256": "da68d81749847133913a9f67bcd9e191b6668c7c6246d9648386a4875e8229d9",
+      "events": 30,
+      "exercise": "lateral_raise",
+      "input_sha256": "6405f7b6894e8e7affdf1e1d6c34fdeb658a46ac391286cb2e56f4713b934260",
+      "phase_reasons": {
+        "None": 30
+      },
+      "phase_sha256": "8e15985ae8af5241f69434c8ab872bb5d951c6172ec8c0f068ef8f08e91a25be",
+      "phase_statuses": {
+        "available": 30
+      },
+      "prompt_count": 0,
+      "session_id": "sess-2d0194f0a8794999",
+      "subject": "SIM16"
+    },
+    {
+      "candidates": 30,
+      "classification_item_count": 30,
+      "classification_sha256": "fe3805b725945e99172e748730c896651855e05d7625f6aadde89432322e067d",
+      "classifications": {
+        "curl": 1,
+        "lateral_raise": 29
+      },
+      "completed_roundtrip": 30,
+      "event_snapshot_sha256": "986f6c5118fadb0de923b78f2fad6d8eb7001dea243767187a2ef6f828f388ad",
+      "events": 30,
+      "exercise": "lateral_raise",
+      "input_sha256": "6aa15863b3fa30c00adf88c9fa0588cc2f387db8d1c25b2cafedf9f0733e0292",
+      "phase_reasons": {
+        "None": 29,
+        "vision_unavailable": 1
+      },
+      "phase_sha256": "caad54291ac070dc1026ee95e370e8420e29d66a4747ad38d1586e19e254978b",
+      "phase_statuses": {
+        "available": 29,
+        "pending": 1
+      },
+      "prompt_count": 0,
+      "session_id": "sess-279de68b90120b29",
+      "subject": "SIM17"
+    },
+    {
+      "candidates": 30,
+      "classification_item_count": 30,
+      "classification_sha256": "5530b3d49749784d07890356b4695ff0a8903699cf4aafc007bd26d3477c1806",
+      "classifications": {
+        "lateral_raise": 30
+      },
+      "completed_roundtrip": 30,
+      "event_snapshot_sha256": "02425c72809d30458fa97b26dfef894e918599f1ca1775ab057dbc3c010b5482",
+      "events": 30,
+      "exercise": "lateral_raise",
+      "input_sha256": "0524224a0a3b3b5f81961d3ace1411a85a98e10feb691ea1a6b1756c3eb7ce00",
+      "phase_reasons": {
+        "None": 30
+      },
+      "phase_sha256": "5400c5c9d3890bc4dc25635bfaa64c6275649f0ca3e3369d8e79c98b28facd13",
+      "phase_statuses": {
+        "available": 30
+      },
+      "prompt_count": 0,
+      "session_id": "sess-615fa36ffb4f3034",
+      "subject": "SIM18"
+    },
+    {
+      "candidates": 31,
+      "classification_item_count": 31,
+      "classification_sha256": "7db7bc2d5c7c61d1753d136d5d188efdc5ffb36117825136372df23f020954d3",
+      "classifications": {
+        "curl": 1,
+        "lateral_raise": 30
+      },
+      "completed_roundtrip": 31,
+      "event_snapshot_sha256": "e06d4353ef324bbd9d56acc8e468825790a19f5b3406b56e0d74ea2ff26d8a78",
+      "events": 31,
+      "exercise": "lateral_raise",
+      "input_sha256": "c3ef7589f0c588922b0f4363b932cb59dd8791dce56a2791daa1e65ea6c8c235",
+      "phase_reasons": {
+        "None": 30,
+        "vision_unavailable": 1
+      },
+      "phase_sha256": "357633d80b03820c42bb4d48fc962fc8bc13b40ab59ecee8e4ce5e2f8b430fd7",
+      "phase_statuses": {
+        "available": 30,
+        "pending": 1
+      },
+      "prompt_count": 0,
+      "session_id": "sess-5f3dd9d744264c1b",
+      "subject": "SIM19"
+    },
+    {
+      "candidates": 33,
+      "classification_item_count": 33,
+      "classification_sha256": "d54e409f3f4099fb1ed9f88b741c63b158d4fb70dea7a906cf0b050349d41cd1",
+      "classifications": {
+        "lateral_raise": 33
+      },
+      "completed_roundtrip": 33,
+      "event_snapshot_sha256": "e2b1a5f8c96947118fa006dd8bac3782b4e4395af5fd928a0c136d430baadb4b",
+      "events": 33,
+      "exercise": "lateral_raise",
+      "input_sha256": "a05514c105e31f63c88e6b7828755c1248c1a233bbaa933981516885863f243a",
+      "phase_reasons": {
+        "None": 33
+      },
+      "phase_sha256": "234d03ea2abdf774d0d8f7df923295d976ef659f7377598e0a4fb3ec1db455cf",
+      "phase_statuses": {
+        "available": 33
+      },
+      "prompt_count": 0,
+      "session_id": "sess-3574ea95e1612882",
+      "subject": "SIM20"
+    }
+  ],
+  "schema_version": "a00.offline_hundred.v1",
+  "sessions": 100
+}

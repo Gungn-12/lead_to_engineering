@@ -1,0 +1,53 @@
+{
+  "batch": "batch7_13",
+  "created_at": "2026-12-23T09:18:51+08:00",
+  "entries": [
+    {
+      "correction": "start_aggregate was assigned from A11 receipt a11_source_tree_sha256 (script line 12/27), not measured by a live sampling before edits. No independent 07:59 original artifact was found in authorized history (no start file; earliest top-level batch7_12 artifact 08:00:04; a11_version_audit.py/json mtime 08:09:19). The 07:59 opening measurement is unknown/unverified and must not be backfilled. Old start_aggregate is only the expected receipt value.",
+      "evidence": [
+        "experiments/A00/batch7_12/a11_version_audit.py:11-12,27",
+        "experiments/A00/batch7_13/0759_evidence_search.json"
+      ],
+      "id": "A00-B7-13-E1",
+      "old_claim": "start_aggregate c26f... was an independently recorded 07:59 opening measurement",
+      "old_record": "experiments/A00/batch7_12/a11_version_audit.py lines 11-12,27 and a11_version_audit.json.start_aggregate; docs/integration/batch7_12_a00_recheck.md §1; handoff 07:59 sentence",
+      "replacement": "Use newly sampled start.json (09:17:14 +08:00) / end.json as the only live measurements; old start_aggregate not a measurement."
+    },
+    {
+      "correction": "tree_recomputed was computed from the per-file hashes recorded in experiments/A11/batch7_11/upstream_snapshot.json (h from f.sha256) in their path-sorted order; it is a manifest re-aggregation, not a read of current bytes. The script separately compared each recorded h to live sha(path) in all_current_file_sha_match. New sample_sources.py computes actual_tree from freshly read bytes for A09/A10/A11/A13 and compares recorded SHA only as a reference.",
+      "evidence": [
+        "experiments/A00/batch7_12/a11_version_audit.py:18-24",
+        "experiments/A00/batch7_13/start.json"
+      ],
+      "id": "A00-B7-13-E2",
+      "old_claim": "tree_recomputed was a fresh computation from current on-disk files",
+      "old_record": "experiments/A00/batch7_12/a11_version_audit.py lines 18-24; a11_version_audit.json upsteam.*.tree_recomputed",
+      "replacement": "Cite start/end actual_tree for live results; old tree_recomputed is only recorded-manifest arithmetic (values unchanged)."
+    },
+    {
+      "correction": "A03 was never in the upstream_snapshot.json role list or A11 receipt. The receipt roles are exactly A09, A10, A11, A13. A03 upstream tree was not verified in that receipt; this item is withdrawn. A11 phase is included via the A11 role. No A03 source was read/changed this round.",
+      "evidence": [
+        "experiments/A11/batch7_11/upstream_snapshot.json roles == [A09,A10,A11,A13]",
+        "reports/codex_review/batch7_13/audit.json trees"
+      ],
+      "id": "A00-B7-13-E3",
+      "old_claim": "A03/A09/A10/A13 upstream trees match recorded A11 receipt",
+      "old_record": "experiments/A00/batch7_12/result_for_codex.json passed[1] (line 39)",
+      "replacement": "Say only A09/A10/A11/A13."
+    },
+    {
+      "correction": "Those six paths do not exist. Correct paths are reports/codex_review/batch7_09|batch7_10|batch7_11/verify.py. Old stdout/stderr/exit are archival captures only. Four old after JSONs (09-12) equal current correct-path live rerun; old before cannot be reproduced from the corrected path now (source has changed) and must not be called a new pre-fix rerun.",
+      "evidence": [
+        "experiments/A00/batch7_13/invalid_command_paths.json",
+        "experiments/A00/batch7_13/current_verify_summary.json"
+      ],
+      "id": "A00-B7-13-E4",
+      "old_claim": "recorded command paths reports/codex_review/verify09|verify10|verify11/verify.py",
+      "old_record": "experiments/A00/batch7_12/command_records.json six verify09/10/11 before/after entries",
+      "replacement": "Use corrected path in any command; lists all six originals and corrected paths in invalid_command_paths.json."
+    }
+  ],
+  "policy": "append-only correction; old evidence and old manifests remain intact",
+  "role": "A00",
+  "schema_version": "a00.batch7_13.errata.v1"
+}

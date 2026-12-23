@@ -1,0 +1,336 @@
+{
+  "controlOrdered": {
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "boxes": [
+      [
+        0,
+        "warmup",
+        0
+      ],
+      [
+        1,
+        "warmup",
+        0
+      ],
+      [
+        2,
+        "warmup",
+        0
+      ],
+      [
+        3,
+        "warmup",
+        0
+      ],
+      [
+        4,
+        "warmup",
+        0
+      ],
+      [
+        5,
+        "warmup",
+        0
+      ],
+      [
+        6,
+        "warmup",
+        0
+      ],
+      [
+        17,
+        "warmup",
+        1
+      ],
+      [
+        18,
+        "warmup",
+        1
+      ]
+    ],
+    "ingest": {
+      "emg": 1900,
+      "imu": 1900,
+      "flex": 1900
+    },
+    "detector": {
+      "emg": 1900,
+      "imu": 1900,
+      "flex": 1900
+    },
+    "watermark": 1900,
+    "gaps": 0,
+    "has_gaps": false,
+    "pending": {
+      "emg": 0,
+      "imu": 0,
+      "flex": 0
+    }
+  },
+  "controlReversed": {
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      6,
+      8
+    ],
+    "boxes": [
+      [
+        0,
+        "warmup",
+        0
+      ],
+      [
+        1,
+        "warmup",
+        0
+      ],
+      [
+        2,
+        "warmup",
+        0
+      ],
+      [
+        3,
+        "warmup",
+        0
+      ],
+      [
+        4,
+        "warmup",
+        0
+      ],
+      [
+        5,
+        "warmup",
+        0
+      ],
+      [
+        6,
+        "warmup",
+        0
+      ],
+      [
+        17,
+        "warmup",
+        1
+      ],
+      [
+        18,
+        "warmup",
+        1
+      ]
+    ],
+    "ingest": {
+      "emg": 1900,
+      "imu": 1900,
+      "flex": 1900
+    },
+    "detector": {
+      "emg": 1900,
+      "imu": 1900,
+      "flex": 1900
+    },
+    "watermark": 1900,
+    "gaps": 0,
+    "has_gaps": false,
+    "pending": {
+      "emg": 0,
+      "imu": 0,
+      "flex": 0
+    }
+  },
+  "emgGapOrdered": {
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "boxes": [
+      [
+        0,
+        "warmup",
+        0
+      ],
+      [
+        2,
+        "unavailable",
+        1
+      ],
+      [
+        3,
+        "unavailable",
+        1
+      ],
+      [
+        4,
+        "unavailable",
+        1
+      ],
+      [
+        5,
+        "warmup",
+        1
+      ],
+      [
+        6,
+        "warmup",
+        1
+      ],
+      [
+        17,
+        "warmup",
+        2
+      ],
+      [
+        18,
+        "warmup",
+        2
+      ]
+    ],
+    "ingest": {
+      "emg": 1900,
+      "imu": 1900,
+      "flex": 1900
+    },
+    "detector": {
+      "emg": 1900,
+      "imu": 1900,
+      "flex": 1900
+    },
+    "watermark": 1900,
+    "gaps": 1,
+    "has_gaps": true,
+    "pending": {
+      "emg": 0,
+      "imu": 0,
+      "flex": 0
+    }
+  },
+  "emgGapReversed": {
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      6,
+      8
+    ],
+    "boxes": [
+      [
+        0,
+        "warmup",
+        0
+      ],
+      [
+        2,
+        "unavailable",
+        1
+      ],
+      [
+        3,
+        "unavailable",
+        1
+      ],
+      [
+        4,
+        "unavailable",
+        1
+      ],
+      [
+        5,
+        "warmup",
+        1
+      ],
+      [
+        6,
+        "unavailable",
+        2
+      ]
+    ],
+    "ingest": {
+      "emg": 1900,
+      "imu": 1900,
+      "flex": 1900
+    },
+    "detector": {
+      "emg": null,
+      "imu": 1900,
+      "flex": 1900
+    },
+    "watermark": null,
+    "gaps": 1,
+    "has_gaps": true,
+    "pending": {
+      "emg": 0,
+      "imu": 0,
+      "flex": 0
+    }
+  },
+  "flexReset": {
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "boxes": [
+      [
+        0,
+        "warmup",
+        0
+      ],
+      [
+        1,
+        "warmup",
+        0
+      ],
+      [
+        2,
+        "warmup",
+        0
+      ]
+    ],
+    "ingest": {
+      "emg": 300,
+      "imu": 300,
+      "flex": 100
+    },
+    "detector": {
+      "emg": 300,
+      "imu": 300,
+      "flex": 200
+    },
+    "watermark": 300,
+    "gaps": 0,
+    "has_gaps": false,
+    "pending": {
+      "emg": 0,
+      "imu": 0,
+      "flex": 0
+    }
+  }
+}

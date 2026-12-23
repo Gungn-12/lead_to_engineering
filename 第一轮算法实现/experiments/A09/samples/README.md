@@ -33,7 +33,7 @@
 | `23_a15_alternating_side_counts.json` | **第六批**：A15 alternating 回执 → 不折成汇总；event_units=4、alternating_relations=2、by_side 2/2 |
 | `24_a15_unpaired_empty_side.json` | **第六批**：A15 单侧空配 → unpaired 留痕、无 group、独立叶仍 1 |
 
-- 索引：`index.json`（24 份，`module_version=A09-B6-R1`、`contract_version=1.0.0`；18 份 B4 + 3 份 B5 A13 回接 + 3 份 B6 A15 回接）。
+- 索引：`index.json`（24 份，`module_version=A09-B7-R5`、`contract_version=1.0.0`；18 份 B4 + 3 份 B5 A13 回接 + 3 份 B6 A15 回接）。
 - 复建（从 E）：`PYTHONDONTWRITEBYTECODE=1 python3 -B experiments/A09/build_samples.py`。
 - 回归：`tests/unit/A09/test_samples.py` 对拍文件与当前代码重建结果、断言与 A01 校验。
 

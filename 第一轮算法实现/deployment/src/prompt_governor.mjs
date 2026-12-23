@@ -1,13 +1,13 @@
 // A17 7C · JS port of A16 decide_feedback core for prompt suppression / dedupe.
 // Scope: evidence gates + 5 candidate families + priority/cooldown/dedupe/freeze
 // + A16 feedback record shape.  It is an independent JS re-implementation of
-// smartmuscle/coaching/arbitration.py::decide_feedback (A16-CFG-B6-R2).
+// smartmuscle/coaching/arbitration.py::decide_feedback (config values unchanged in A16-CFG-B7FIX-R1).
 // Not ported: reference snapshot/review_response/reference update.
 
 import crypto from "node:crypto";
 
 export const A16_PROMPT_CONFIG = Object.freeze({
-  config_version: "A16-CFG-B6-R2",
+  config_version: "A16-CFG-B7FIX-R1",
   feedback_min_evidence_quality: 0.6,
   feedback_cooldown_ms: 8000,
   feedback_cooldown_min_rep_gap: 1,

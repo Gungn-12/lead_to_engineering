@@ -1,0 +1,435 @@
+{
+ "schema_version": "a18.acceptance.batch4.evidence_index.v1",
+ "by_id": {
+  "A09-01": {
+   "evidence": [
+    {
+     "path": "experiments/A09/historical_split_check.json",
+     "sha256": "3710bde2f8be659fcd0fcf36f32ed7662c0066832209dda06867b8f07b1c2288"
+    },
+    {
+     "path": "docs/modules/A09.md",
+     "sha256": "05e39eef547c59300f22ae55f01d2a23136de29db620a718a516d402b9711aab"
+    },
+    {
+     "path": "experiments/A09/samples/index.json",
+     "sha256": "52b3a4f09582431a83e6cb88aaf001613f8248d3c68a7f8d9efd120804241a77"
+    }
+   ],
+   "subchecks": [
+    "A09_01_historical_split_boundaries_exact"
+   ]
+  },
+  "A09-02": {
+   "evidence": [
+    {
+     "path": "experiments/A09/historical_split_check.json",
+     "sha256": "3710bde2f8be659fcd0fcf36f32ed7662c0066832209dda06867b8f07b1c2288"
+    },
+    {
+     "path": "docs/modules/A09.md",
+     "sha256": "05e39eef547c59300f22ae55f01d2a23136de29db620a718a516d402b9711aab"
+    },
+    {
+     "path": "experiments/A09/samples/index.json",
+     "sha256": "52b3a4f09582431a83e6cb88aaf001613f8248d3c68a7f8d9efd120804241a77"
+    }
+   ],
+   "subchecks": [
+    "top_hold_same_gap_no_split_handoff_A11",
+    "bottom_release_with_direction_roundtrip_splits_two",
+    "repeated_replacement_message_no_accumulation",
+    "uncalibrated_flex_refuses_split_keeps_single"
+   ]
+  },
+  "A09-03": {
+   "evidence": [
+    {
+     "path": "experiments/A09/historical_split_check.json",
+     "sha256": "3710bde2f8be659fcd0fcf36f32ed7662c0066832209dda06867b8f07b1c2288"
+    },
+    {
+     "path": "docs/modules/A09.md",
+     "sha256": "05e39eef547c59300f22ae55f01d2a23136de29db620a718a516d402b9711aab"
+    },
+    {
+     "path": "experiments/A09/samples/index.json",
+     "sha256": "52b3a4f09582431a83e6cb88aaf001613f8248d3c68a7f8d9efd120804241a77"
+    }
+   ],
+   "subchecks": [
+    "two_cameras_plus_arm_ring_one_event",
+    "left_arm_dropout_keeps_independent_right_arm_events",
+    "historical_3079_to_3139_through_A09_split_and_A18_matcher"
+   ]
+  },
+  "A09-04": {
+   "evidence": [
+    {
+     "path": "experiments/A09/historical_split_check.json",
+     "sha256": "3710bde2f8be659fcd0fcf36f32ed7662c0066832209dda06867b8f07b1c2288"
+    },
+    {
+     "path": "docs/modules/A09.md",
+     "sha256": "05e39eef547c59300f22ae55f01d2a23136de29db620a718a516d402b9711aab"
+    },
+    {
+     "path": "experiments/A09/samples/index.json",
+     "sha256": "52b3a4f09582431a83e6cb88aaf001613f8248d3c68a7f8d9efd120804241a77"
+    }
+   ],
+   "subchecks": [
+    "real_A13_A15_retest"
+   ]
+  },
+  "A10-01": {
+   "evidence": [
+    {
+     "path": "experiments/A10/historical_auto_predictions.csv",
+     "sha256": "3c5643b6344c1e0da680086188811cfdc2b7b1be5df700ea32b25492eb5ae19d"
+    },
+    {
+     "path": "experiments/A10/historical_auto_metrics.json",
+     "sha256": "52c1f8e39d9a9670669cc92c4a7200ff2eb37a272b69c92e0bbae7e34f2aee7b"
+    },
+    {
+     "path": "experiments/A10/historical_given_predictions.csv",
+     "sha256": "3c20987e727680449fb1988170b31f874e4a5423e430ed5b9685a50d2fe0ce88"
+    },
+    {
+     "path": "experiments/A10/historical_given_metrics.json",
+     "sha256": "f3782dbf3d8c853e14137caf244360f03d76b89b3ca26a589240294833ae2b66"
+    },
+    {
+     "path": "models/A10/manifest.json",
+     "sha256": "d904f2adad5c8b5c16765ff974c03ef5286c16e7db953640862d5631674b04b6"
+    },
+    {
+     "path": "docs/modules/A10.md",
+     "sha256": "a1e6d1d96dcdd3134fa6d6be34f5c62f81f8393212b66bfdc5d5843e3ba3b86e"
+    }
+   ],
+   "subchecks": [
+    "A10_01_feature_remainders_order_sensitivity_minimum_points"
+   ]
+  },
+  "A10-02": {
+   "evidence": [
+    {
+     "path": "experiments/A10/historical_auto_predictions.csv",
+     "sha256": "3c5643b6344c1e0da680086188811cfdc2b7b1be5df700ea32b25492eb5ae19d"
+    },
+    {
+     "path": "experiments/A10/historical_auto_metrics.json",
+     "sha256": "52c1f8e39d9a9670669cc92c4a7200ff2eb37a272b69c92e0bbae7e34f2aee7b"
+    },
+    {
+     "path": "experiments/A10/historical_given_predictions.csv",
+     "sha256": "3c20987e727680449fb1988170b31f874e4a5423e430ed5b9685a50d2fe0ce88"
+    },
+    {
+     "path": "experiments/A10/historical_given_metrics.json",
+     "sha256": "f3782dbf3d8c853e14137caf244360f03d76b89b3ca26a589240294833ae2b66"
+    },
+    {
+     "path": "models/A10/manifest.json",
+     "sha256": "d904f2adad5c8b5c16765ff974c03ef5286c16e7db953640862d5631674b04b6"
+    },
+    {
+     "path": "docs/modules/A10.md",
+     "sha256": "a1e6d1d96dcdd3134fa6d6be34f5c62f81f8393212b66bfdc5d5843e3ba3b86e"
+    }
+   ],
+   "subchecks": [
+    "A10_02_real_model_routing_nine_six_no_imu",
+    "feature_order_missing_column_and_class_order_tests_rerun"
+   ]
+  },
+  "A10-03": {
+   "evidence": [
+    {
+     "path": "experiments/A10/historical_auto_predictions.csv",
+     "sha256": "3c5643b6344c1e0da680086188811cfdc2b7b1be5df700ea32b25492eb5ae19d"
+    },
+    {
+     "path": "experiments/A10/historical_auto_metrics.json",
+     "sha256": "52c1f8e39d9a9670669cc92c4a7200ff2eb37a272b69c92e0bbae7e34f2aee7b"
+    },
+    {
+     "path": "experiments/A10/historical_given_predictions.csv",
+     "sha256": "3c20987e727680449fb1988170b31f874e4a5423e430ed5b9685a50d2fe0ce88"
+    },
+    {
+     "path": "experiments/A10/historical_given_metrics.json",
+     "sha256": "f3782dbf3d8c853e14137caf244360f03d76b89b3ca26a589240294833ae2b66"
+    },
+    {
+     "path": "models/A10/manifest.json",
+     "sha256": "d904f2adad5c8b5c16765ff974c03ef5286c16e7db953640862d5631674b04b6"
+    },
+    {
+     "path": "docs/modules/A10.md",
+     "sha256": "a1e6d1d96dcdd3134fa6d6be34f5c62f81f8393212b66bfdc5d5843e3ba3b86e"
+    }
+   ],
+   "subchecks": [
+    "A10_03_B_BP_SP_joint_and_denominator_from_saved_A10_predictions"
+   ]
+  },
+  "A10-04": {
+   "evidence": [
+    {
+     "path": "experiments/A10/historical_auto_predictions.csv",
+     "sha256": "3c5643b6344c1e0da680086188811cfdc2b7b1be5df700ea32b25492eb5ae19d"
+    },
+    {
+     "path": "experiments/A10/historical_auto_metrics.json",
+     "sha256": "52c1f8e39d9a9670669cc92c4a7200ff2eb37a272b69c92e0bbae7e34f2aee7b"
+    },
+    {
+     "path": "experiments/A10/historical_given_predictions.csv",
+     "sha256": "3c20987e727680449fb1988170b31f874e4a5423e430ed5b9685a50d2fe0ce88"
+    },
+    {
+     "path": "experiments/A10/historical_given_metrics.json",
+     "sha256": "f3782dbf3d8c853e14137caf244360f03d76b89b3ca26a589240294833ae2b66"
+    },
+    {
+     "path": "models/A10/manifest.json",
+     "sha256": "d904f2adad5c8b5c16765ff974c03ef5286c16e7db953640862d5631674b04b6"
+    },
+    {
+     "path": "docs/modules/A10.md",
+     "sha256": "a1e6d1d96dcdd3134fa6d6be34f5c62f81f8393212b66bfdc5d5843e3ba3b86e"
+    }
+   ],
+   "subchecks": [
+    "old_history_bin256_model_rejects_welch_v04_whole_session_vector",
+    "batch5_A07_whole_session_retrain_and_backup_coverage"
+   ]
+  },
+  "A11-01": {
+   "evidence": [
+    {
+     "path": "experiments/A11/historical_single_turn_predictions.csv",
+     "sha256": "e2373aff550fb03e9585fd8286477536270d685a453a3165769e26ca4269e1d2"
+    },
+    {
+     "path": "experiments/A11/historical_single_turn_metrics.json",
+     "sha256": "16ab0495daf0925245ef44a2d6816f35ddcc80ec9ea1f6cd172a3ddf60f3ef5a"
+    },
+    {
+     "path": "experiments/A11/synthetic_checks.json",
+     "sha256": "a339367dd3cf9d58b4245854cfc1b6a29d30298c1362461f56b6d92f3394daa3"
+    },
+    {
+     "path": "experiments/A11/minimal_example_output.json",
+     "sha256": "d9da6d9a468140c1d53c9b1e78c954123b04a862e0bdacecb468b5cf47062579"
+    },
+    {
+     "path": "docs/modules/A11.md",
+     "sha256": "05c0292dba89cc569745fe97f8cbd2606f27beea252f52e2f02d4779897621d1"
+    }
+   ],
+   "subchecks": [
+    "synthetic_1s_up_5s_down_historical_fixed_vs_extended_target",
+    "synthetic_top_hold_single_phase_no_duplicate_rep"
+   ]
+  },
+  "A11-02": {
+   "evidence": [
+    {
+     "path": "experiments/A11/historical_single_turn_predictions.csv",
+     "sha256": "e2373aff550fb03e9585fd8286477536270d685a453a3165769e26ca4269e1d2"
+    },
+    {
+     "path": "experiments/A11/historical_single_turn_metrics.json",
+     "sha256": "16ab0495daf0925245ef44a2d6816f35ddcc80ec9ea1f6cd172a3ddf60f3ef5a"
+    },
+    {
+     "path": "experiments/A11/synthetic_checks.json",
+     "sha256": "a339367dd3cf9d58b4245854cfc1b6a29d30298c1362461f56b6d92f3394daa3"
+    },
+    {
+     "path": "experiments/A11/minimal_example_output.json",
+     "sha256": "d9da6d9a468140c1d53c9b1e78c954123b04a862e0bdacecb468b5cf47062579"
+    },
+    {
+     "path": "docs/modules/A11.md",
+     "sha256": "05c0292dba89cc569745fe97f8cbd2606f27beea252f52e2f02d4779897621d1"
+    }
+   ],
+   "subchecks": [
+    "axis_degenerate_no_fabricated_phase_direct",
+    "missing_flex_occlusion_bottom_not_closed_upstream_tests_rerun"
+   ]
+  },
+  "A11-03": {
+   "evidence": [
+    {
+     "path": "experiments/A11/historical_single_turn_predictions.csv",
+     "sha256": "e2373aff550fb03e9585fd8286477536270d685a453a3165769e26ca4269e1d2"
+    },
+    {
+     "path": "experiments/A11/historical_single_turn_metrics.json",
+     "sha256": "16ab0495daf0925245ef44a2d6816f35ddcc80ec9ea1f6cd172a3ddf60f3ef5a"
+    },
+    {
+     "path": "experiments/A11/synthetic_checks.json",
+     "sha256": "a339367dd3cf9d58b4245854cfc1b6a29d30298c1362461f56b6d92f3394daa3"
+    },
+    {
+     "path": "experiments/A11/minimal_example_output.json",
+     "sha256": "d9da6d9a468140c1d53c9b1e78c954123b04a862e0bdacecb468b5cf47062579"
+    },
+    {
+     "path": "docs/modules/A11.md",
+     "sha256": "05c0292dba89cc569745fe97f8cbd2606f27beea252f52e2f02d4779897621d1"
+    }
+   ],
+   "subchecks": [
+    "A11_03_historical_single_turn_mae_3106"
+   ]
+  },
+  "A11-04": {
+   "evidence": [
+    {
+     "path": "experiments/A11/historical_single_turn_predictions.csv",
+     "sha256": "e2373aff550fb03e9585fd8286477536270d685a453a3165769e26ca4269e1d2"
+    },
+    {
+     "path": "experiments/A11/historical_single_turn_metrics.json",
+     "sha256": "16ab0495daf0925245ef44a2d6816f35ddcc80ec9ea1f6cd172a3ddf60f3ef5a"
+    },
+    {
+     "path": "experiments/A11/synthetic_checks.json",
+     "sha256": "a339367dd3cf9d58b4245854cfc1b6a29d30298c1362461f56b6d92f3394daa3"
+    },
+    {
+     "path": "experiments/A11/minimal_example_output.json",
+     "sha256": "d9da6d9a468140c1d53c9b1e78c954123b04a862e0bdacecb468b5cf47062579"
+    },
+    {
+     "path": "docs/modules/A11.md",
+     "sha256": "05c0292dba89cc569745fe97f8cbd2606f27beea252f52e2f02d4779897621d1"
+    }
+   ],
+   "subchecks": [
+    "A11_04_phase_grid_denominator_flex_right_clamp_exact"
+   ]
+  },
+  "A05-03": {
+   "evidence": [
+    {
+     "path": "experiments/A05/batch4/auto_backtest_result.json",
+     "sha256": "17fb9220c7987c2fc92b003917e968c107aabf10c135ea2328d437cb397bce16"
+    },
+    {
+     "path": "experiments/A05/batch4/auto_loso_metrics.json",
+     "sha256": "3ecc00caba6eac07702ad3363de39e5eccf10e1de652c8f2cecdc3b3d1863d97"
+    },
+    {
+     "path": "experiments/A05/batch4/auto_loso_predictions.csv",
+     "sha256": "c9b067a0d7031118310e14b03c705e1ff3f9b6a65b831246ad0412c7ac214e80"
+    },
+    {
+     "path": "experiments/A05/batch3/loso_predictions.csv",
+     "sha256": "0fa4240b3d7c29ac4c6f4d33854f2e5a3716deb60fe0c62eab2b868dc9cfbd1a"
+    }
+   ],
+   "subchecks": [
+    "given_segment_AP_from_H06",
+    "auto_boundary_coverage_false_positive_A05_B4",
+    "T1_prefix_snapshot_invariance_batch3_retested"
+   ]
+  }
+ },
+ "historical": {
+  "H01": [
+   {
+    "path": "experiments/A02/batch2/full_audit.json",
+    "sha256": "64f2536adb48045dce2355a22014e0344f1e3ae176996d680342a91e5773e21d"
+   },
+   {
+    "path": "experiments/A02/batch2/full_audit_sessions.csv",
+    "sha256": "999e9e0c39765a69269506ac380e9f678197987a729274b27ba41d1c43451cce"
+   },
+   {
+    "path": "experiments/A03/batch2/manifest_v1.json",
+    "sha256": "7ab1e5245eac1cf40f75ff16866e4603e19c3b47b7ae23c591b0f5e5e2b6db34"
+   },
+   {
+    "path": "experiments/A03/batch2/label_summary_v1.json",
+    "sha256": "d857514f10b4bdda2c0ba3db1e71fa69c8462d04203f45fa515f07f701b5e850"
+   }
+  ],
+  "H02": [
+   {
+    "path": "experiments/A09/historical_split_check.json",
+    "sha256": "3710bde2f8be659fcd0fcf36f32ed7662c0066832209dda06867b8f07b1c2288"
+   }
+  ],
+  "H03": [
+   {
+    "path": "experiments/A09/historical_split_check.json",
+    "sha256": "3710bde2f8be659fcd0fcf36f32ed7662c0066832209dda06867b8f07b1c2288"
+   }
+  ],
+  "H04": [
+   {
+    "path": "experiments/A10/historical_auto_predictions.csv",
+    "sha256": "3c5643b6344c1e0da680086188811cfdc2b7b1be5df700ea32b25492eb5ae19d"
+   },
+   {
+    "path": "experiments/A10/historical_auto_metrics.json",
+    "sha256": "52c1f8e39d9a9670669cc92c4a7200ff2eb37a272b69c92e0bbae7e34f2aee7b"
+   }
+  ],
+  "H05": [
+   {
+    "path": "experiments/A11/historical_single_turn_predictions.csv",
+    "sha256": "e2373aff550fb03e9585fd8286477536270d685a453a3165769e26ca4269e1d2"
+   },
+   {
+    "path": "experiments/A11/historical_single_turn_metrics.json",
+    "sha256": "16ab0495daf0925245ef44a2d6816f35ddcc80ec9ea1f6cd172a3ddf60f3ef5a"
+   }
+  ],
+  "H06": [
+   {
+    "path": "experiments/A05/batch3/loso_predictions.csv",
+    "sha256": "0fa4240b3d7c29ac4c6f4d33854f2e5a3716deb60fe0c62eab2b868dc9cfbd1a"
+   },
+   {
+    "path": "experiments/A05/batch3/loso_metrics.json",
+    "sha256": "a6900c39867fa43bec832cee14e20e7cc9ee090915eda762184584d8c033f999"
+   }
+  ],
+  "H07": [
+   {
+    "path": "experiments/A10/historical_given_predictions.csv",
+    "sha256": "3c20987e727680449fb1988170b31f874e4a5423e430ed5b9685a50d2fe0ce88"
+   },
+   {
+    "path": "experiments/A10/historical_given_metrics.json",
+    "sha256": "f3782dbf3d8c853e14137caf244360f03d76b89b3ca26a589240294833ae2b66"
+   },
+   {
+    "path": "models/A10/given_segment/1.0.0/manifest.json",
+    "sha256": "f4509c7ffe5872f7dc1e04f878614f6b04f243724597ebc13078902d27a8106e"
+   }
+  ]
+ },
+ "important_paths": {
+  "expected_fixture": "tests/fixtures/acceptance/batch4/expected.v1.json",
+  "a00_integration": "docs/integration/batch4_integration.md",
+  "a00_audit": "experiments/A00/batch4_integration/",
+  "a09": "experiments/A09/",
+  "a10": "experiments/A10/",
+  "a11": "experiments/A11/",
+  "a05_batch4": "experiments/A05/batch4/",
+  "models_a10": "models/A10/",
+  "models_a05_auto": "models/A05/auto_segment/1.0.0/",
+  "tests_logs": "experiments/A18/batch4/"
+ }
+}

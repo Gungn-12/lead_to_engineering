@@ -1,0 +1,56 @@
+{
+  "other": {
+    "accepted": true,
+    "reason": null,
+    "ledger_session": "session-1",
+    "next_session": "other-session",
+    "state_unchanged": false,
+    "revision": 1,
+    "watermark": 8000.0,
+    "rest_valid": true
+  },
+  "event_record": [
+    {
+      "accepted": true,
+      "reason": null,
+      "ledger_session": "session-1",
+      "next_session": "session-1",
+      "state_unchanged": false,
+      "revision": 1,
+      "watermark": 8000.0,
+      "rest_valid": true
+    },
+    {
+      "accepted": false,
+      "reason": "next_revision_conflict",
+      "ledger_session": "session-1",
+      "next_session": "session-1",
+      "state_unchanged": true,
+      "revision": 1,
+      "watermark": 8000.0,
+      "rest_valid": true
+    }
+  ],
+  "record_event": [
+    {
+      "accepted": true,
+      "reason": null,
+      "ledger_session": "session-1",
+      "next_session": null,
+      "state_unchanged": false,
+      "revision": 1,
+      "watermark": 8000.0,
+      "rest_valid": true
+    },
+    {
+      "accepted": false,
+      "reason": "next_revision_conflict",
+      "ledger_session": "session-1",
+      "next_session": null,
+      "state_unchanged": true,
+      "revision": 1,
+      "watermark": 8000.0,
+      "rest_valid": true
+    }
+  ]
+}

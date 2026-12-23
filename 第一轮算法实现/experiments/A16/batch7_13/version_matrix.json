@@ -1,0 +1,313 @@
+{
+  "batch": "batch7_13",
+  "behaviour_change_evidence": [
+    {
+      "after": "control still improves; load/time not_comparable; unit pending",
+      "before": "load/time/unit probes returned improved=true",
+      "change": "review_response rejects pre-window load mismatch, post availability before prompt, and non-deg lean/ROM evidence instead of showing improvement",
+      "evidence": "experiments/A16/batch7_fix/probe_diff_summary.json",
+      "round": "batch7_fix (B7FIX-R1)"
+    },
+    {
+      "after": "pending/not_comparable/observed_change_only with controls preserved",
+      "before": "missing set id / duplicate evidence / stale key cases could pass",
+      "change": "requires prompt set_id; rejects same-version conflicts and duplicated evidence IDs; rebuilds condition_key before MDC validation",
+      "evidence": "experiments/A16/batch7_02/edge_diff_summary.json",
+      "round": "batch7_02"
+    },
+    {
+      "after": "all A16 edge checks true (verify batch7_03 exit 0 after repair)",
+      "before": "4 A16 edge assertions failed",
+      "change": "normalizes flat vs nested metrics for evidence checks; refuses ambiguous revisions; validates MDC details; requires boolean next-set prompt flag",
+      "evidence": "experiments/A16/batch7_03/business_diff_summary.json",
+      "round": "batch7_03"
+    },
+    {
+      "after": "both true with controls preserved",
+      "before": "2 A16 assertions failed",
+      "change": "group-level prompt facts survive valid=False action; malformed MDC conditions types are invalid",
+      "evidence": "experiments/A16/batch7_04/business_diff_summary.json",
+      "round": "batch7_04"
+    },
+    {
+      "after": "both orders and controls handled; batch7_06 verify exit 0",
+      "before": "withdrawn/cancelled and cross-session same-rep-id cases could confirm no-prompt maintenance",
+      "change": "withdrawn/cancelled are excluded from measurement like retracted/superseded; dedupe is scoped by session+set+rep_id; missing session in target group is pending",
+      "evidence": "experiments/A16/batch7_06/extra_diff_summary.json",
+      "round": "batch7_06"
+    }
+  ],
+  "checked_at": "2026-12-23T09:19:12+08:00",
+  "comparison": {
+    "changed_versions": {
+      "algorithm": {
+        "new": "A16-B7FIX-R5",
+        "old": "A16-B6-R2"
+      },
+      "config": {
+        "new": "A16-CFG-B7FIX-R5",
+        "old": "A16-CFG-B6-R2"
+      },
+      "module": {
+        "new": "A16-B7FIX-R5",
+        "old": "A16-B6-R2"
+      }
+    },
+    "config_sha_changed": true,
+    "contract_unchanged": true,
+    "full_config_field_by_field_equality": "not_determined",
+    "interpretation": "Six threshold literals referenced by 7C-01 are equal to the old expected values; versions/config sha and round2 evidence sha differ. The old full config/evidence bytes are unavailable, so no full field-by-field or all-behaviour equivalence claim is made. Six-threshold equality does not imply behavioural equivalence.",
+    "other_seven_config_values_old_known": false,
+    "round2_evidence_sha_changed": true,
+    "thresholds_six_differences": {},
+    "thresholds_six_equal": true
+  },
+  "current_b7fix_r5": {
+    "algorithm_version": "A16-B7FIX-R5",
+    "all_config_values": {
+      "compensation_arm_forward_deg": 25.0,
+      "compensation_trunk_lean_deg": 15.0,
+      "fast_lowering_ratio_max": 0.8,
+      "feedback_cooldown_min_rep_gap": 1,
+      "feedback_cooldown_ms": 8000.0,
+      "feedback_min_evidence_quality": 0.6,
+      "reference_aggregate": "median",
+      "reference_min_quality": 0.5,
+      "reference_take_first_n": 3,
+      "review_aggregation": "mean",
+      "review_lean_increase_tolerance_deg": 3.0,
+      "review_min_metric_quality": 0.5,
+      "review_rom_shrink_tolerance_deg": 3.0
+    },
+    "candidate_codes": [
+      "rom_short",
+      "compensation_obvious",
+      "lowering_fast",
+      "bilateral_onset_lag",
+      "emg_local_clue"
+    ],
+    "condition_profiles": {
+      "standard": [
+        "action_variant",
+        "load_kg",
+        "camera_position",
+        "side",
+        "wear_orientation",
+        "strap_tightness",
+        "calibration_version"
+      ],
+      "support": [
+        "platform_calibration",
+        "foot_position_orientation",
+        "support_condition",
+        "support_task",
+        "action_variant",
+        "loaded_side",
+        "load_kg",
+        "time_window",
+        "filter_version"
+      ],
+      "tempo": [
+        "action_variant",
+        "load_kg",
+        "camera_position",
+        "side",
+        "wear_orientation",
+        "strap_tightness",
+        "calibration_version",
+        "target_tempo",
+        "rom_band",
+        "measurement_method"
+      ]
+    },
+    "config_sha256": "12821412e8601a95d99b6ba54be8ab0ed3ccd258bd30e664273c9f5bbf534d18",
+    "config_version": "A16-CFG-B7FIX-R5",
+    "contract_version": "1.0.0",
+    "evidence_versions": {
+      "algorithm": "A16-B7FIX-R5",
+      "config": "A16-CFG-B7FIX-R5",
+      "contract": "1.0.0",
+      "module": "A16-B7FIX-R5"
+    },
+    "label": "A16-B7FIX-R5",
+    "module_exports": {
+      "ALGORITHM_VERSION": "A16-B7FIX-R5",
+      "CONFIG_VERSION": "A16-CFG-B7FIX-R5",
+      "MODULE_VERSION": "A16-B7FIX-R5"
+    },
+    "module_version": "A16-B7FIX-R5",
+    "parameter_registry_count": 13,
+    "referenced_thresholds_six": {
+      "compensation_arm_forward_deg": 25.0,
+      "compensation_trunk_lean_deg": 15.0,
+      "fast_lowering_ratio_max": 0.8,
+      "feedback_cooldown_min_rep_gap": 1,
+      "feedback_cooldown_ms": 8000.0,
+      "feedback_min_evidence_quality": 0.6
+    },
+    "round2_evidence_sha256": "00f5df8bcf23f5a854f5b5abd5826f68b9be48f287a1c2c6a266452ecbc2c606"
+  },
+  "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+  "old_b6_r2": {
+    "algorithm_version": "A16-B6-R2",
+    "config_full_file_available": false,
+    "config_sha256": "a01aa629761d8fecb34d3b9541e4e1529cae78ed63954e91bb2686156c02773a",
+    "config_version": "A16-CFG-B6-R2",
+    "contract_version": "1.0.0",
+    "label": "A16-B6-R2",
+    "limits": [
+      "Old B6-R2 full coaching.v1.json content is not present in the current worktree (only sha references and six 7C-referenced threshold literals are available).",
+      "Old round2 evidence full content is not present; only its expected sha256 and anchor fields are recorded.",
+      "Do not reconstruct old config from the current file; conclusions are limited to recorded digests/versions and the six referenced thresholds."
+    ],
+    "module_version": "A16-B6-R2",
+    "provenance": [
+      "experiments/A00/batch7_prepare/python_expected_outputs.v1.json nodes.downstream_anchors.a16_prompt_reference_write_order.round2_versions",
+      "tests/fixtures/acceptance/batch7_7c/expected.v1.json 7C-01.a16_* fields and thresholds",
+      "experiments/A16/round2/file_manifest.sha256 (old config sha entry; a01aa... line)",
+      "experiments/A16/round2/environment.txt (module/config A16-B6-R2 / A16-CFG-B6-R2)",
+      "experiments/A00/batch7_integration/batch8_baseline_digest.v1.json parameters.A16_threshold_source (old config sha entry)"
+    ],
+    "referenced_thresholds_six": {
+      "compensation_arm_forward_deg": 25.0,
+      "compensation_trunk_lean_deg": 15.0,
+      "fast_lowering_ratio_max": 0.8,
+      "feedback_cooldown_min_rep_gap": 1,
+      "feedback_cooldown_ms": 8000.0,
+      "feedback_min_evidence_quality": 0.6
+    },
+    "round2_evidence_sha256": "8c98f55bf91ca948cf62f21df25e0297b6f5732eec4bae8629f0a62fae9a6fca"
+  },
+  "proposed_new_baseline_fields_for_review": {
+    "a16_algorithm_version": "A16-B7FIX-R5",
+    "a16_config_sha256": "12821412e8601a95d99b6ba54be8ab0ed3ccd258bd30e664273c9f5bbf534d18",
+    "a16_config_version": "A16-CFG-B7FIX-R5",
+    "a16_module_version": "A16-B7FIX-R5",
+    "a16_round2_evidence_sha256": "00f5df8bcf23f5a854f5b5abd5826f68b9be48f287a1c2c6a266452ecbc2c606",
+    "a16_thresholds_six": {
+      "compensation_arm_forward_deg": 25.0,
+      "compensation_trunk_lean_deg": 15.0,
+      "fast_lowering_ratio_max": 0.8,
+      "feedback_cooldown_min_rep_gap": 1,
+      "feedback_cooldown_ms": 8000.0,
+      "feedback_min_evidence_quality": 0.6
+    },
+    "note": "Candidate values only; not written to any formal baseline. A18/A00 must review and version them."
+  },
+  "role": "A16",
+  "schema_version": "a16.batch7_13.version_matrix.v1",
+  "source_integrity": {
+    "coaching_json_candidate_hashes": {
+      "configs/A16/coaching.v1.json": "12821412e8601a95d99b6ba54be8ab0ed3ccd258bd30e664273c9f5bbf534d18",
+      "experiments/A17/batch7_11/work/configs/A16/coaching.v1.json": "12821412e8601a95d99b6ba54be8ab0ed3ccd258bd30e664273c9f5bbf534d18"
+    },
+    "coaching_json_candidates": [
+      "configs/A16/coaching.v1.json",
+      "experiments/A17/batch7_11/work/configs/A16/coaching.v1.json"
+    ],
+    "input_hashes": [
+      {
+        "exists": true,
+        "path": "configs/A16/coaching.v1.json",
+        "sha256": "12821412e8601a95d99b6ba54be8ab0ed3ccd258bd30e664273c9f5bbf534d18"
+      },
+      {
+        "exists": true,
+        "path": "smartmuscle/coaching/config.py",
+        "sha256": "5ece7b4af56a1e6f676d253af4ca67c6bd67ad1d5ce528d0f1e66155d9c66af4"
+      },
+      {
+        "exists": true,
+        "path": "experiments/A16/round2/round2_integration_evidence.json",
+        "sha256": "00f5df8bcf23f5a854f5b5abd5826f68b9be48f287a1c2c6a266452ecbc2c606"
+      },
+      {
+        "exists": true,
+        "path": "experiments/A16/round2/environment.txt",
+        "sha256": "10b07358b533910ca0ab7f65f26a13253b79e6c57a0f76633ffc9f7a7eb6fcb1"
+      },
+      {
+        "exists": true,
+        "path": "experiments/A16/round2/file_manifest.sha256",
+        "sha256": "d9f592d1dd1fbdf3cf3f222c0df0f4679b6ecefc19a13942db35e7aa3c37f6cd"
+      },
+      {
+        "exists": true,
+        "path": "experiments/A00/batch7_prepare/python_expected_outputs.v1.json",
+        "sha256": "0bb338be86c135896443c362e0d786538b386458c44a85913f78988add410a11"
+      },
+      {
+        "exists": true,
+        "path": "experiments/A00/batch7_integration/batch8_baseline_digest.v1.json",
+        "sha256": "1f96240e93dfbfd3643e86613a13ad9b8c0ea198a5036b4f23c59f7dff76168e"
+      },
+      {
+        "exists": true,
+        "path": "tests/fixtures/acceptance/batch7_7c/expected.v1.json",
+        "sha256": "8d83f094b936e8e2746e200698f1c7cfde1750ae0460497724c5f3cd010a8067"
+      },
+      {
+        "exists": true,
+        "path": "configs/A17/7c.config.json",
+        "sha256": "57f05cf353ab16ffcdaee4f445a1605751b5a572c4c85aaf1252d74f20abb7cc"
+      },
+      {
+        "exists": true,
+        "path": "experiments/A16/batch7_fix/probe_diff_summary.json",
+        "sha256": "eab7dabd28026efe05496a08f048b752a7fa48ceeab52fb473dfdcfd74476b2e"
+      },
+      {
+        "exists": true,
+        "path": "experiments/A16/batch7_02/edge_diff_summary.json",
+        "sha256": "a3e54ba3bacac1a5d85f6e431a631da092ec951d84b37a5f3247dceb61612a04"
+      },
+      {
+        "exists": true,
+        "path": "experiments/A16/batch7_03/business_diff_summary.json",
+        "sha256": "4afacb3e57a5d349e4fb1ac5dc295bea3b1583b3c4089bc0eb3ae9d518302cfd"
+      },
+      {
+        "exists": true,
+        "path": "experiments/A16/batch7_04/business_diff_summary.json",
+        "sha256": "e3fc4d65bd958f0178f216ef468a7c950b40452928ff0c92270b51452123a04f"
+      },
+      {
+        "exists": true,
+        "path": "experiments/A16/batch7_06/extra_diff_summary.json",
+        "sha256": "5023c0ede5a280861e401e615b9e8db8485f027adb33a5cc0ae95d5a763b3759"
+      },
+      {
+        "exists": true,
+        "path": "reports/codex_review/batch7_13/anchor.log",
+        "sha256": "29748096dfd8a67624e5e51a42fbbf31a412bd7100c7bdcd7a22aef857f4aced"
+      },
+      {
+        "exists": true,
+        "path": "reports/codex_review/batch7_13/audit.json",
+        "sha256": "d3f55f534d5d6b4995595b1a6dff46bbce45db701ba1dfdf03dc43c997e6b218"
+      },
+      {
+        "exists": true,
+        "path": "experiments/A00/batch7_12/historical_failures.json",
+        "sha256": "b4ff3cd80c17bcfe56077fc8a4b23a209991e5969f7c0326e93ab13ebec957cf"
+      }
+    ],
+    "only_current_config_hash_present": true
+  },
+  "tests_to_rerun": [
+    "tests/unit/A16/test_a16_config_conditions.py",
+    "tests/unit/A16/test_a16_batch7_06_review_repair.py",
+    "tests/unit/A16/ (190 tests)",
+    "tests/unit/A14/ tests/unit/A13/ tests/unit/A15/ (207 tests)"
+  ],
+  "uncovered": [
+    "No old full B6-R2 config/round2 evidence bytes; cannot perform full old/new field-by-field comparison.",
+    "No A18 formal rerun, no replacement of expected fixtures, no A00 baseline update, no A00/A18 full-suite rerun in this task.",
+    "No real device, audio, video, measured MDC, freeze, production takeover or A19."
+  ],
+  "what_to_preserve": [
+    "Historical expected vectors H-1 (A00 anchor), H-4..H-8 (A18 historical baseline) remain frozen for historical records.",
+    "Do not replace old golden files or expectations; create a new versioned baseline after A00/A18 review.",
+    "Re-run current A16 targeted configuration/feedback/reference/B7 tests before accepting a new baseline."
+  ]
+}

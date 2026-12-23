@@ -1,0 +1,196 @@
+{
+  "all_checks_ok": true,
+  "basis": {
+    "a18_7c": "reports/acceptance/A18_batch7_7c_round1/batch7_7c_result.json",
+    "a18_7c_sha256": "e15d24ba02799e7386b7d82addf0dc8f5c121cf2ea6b4b9cc1e3851903c78248",
+    "a18_acceptance_version": "A18-B7-ALL-R1",
+    "a18_overall": "reports/acceptance/A18_batch7_overall_round1/batch7_overall_result.json",
+    "a18_overall_sha256": "b9633124a7ca9102481e9393ee94e9c1ea6ca4955d1e57169093499718920f5f",
+    "a18_overall_summary_sha256": "98b267dba33acdec23b26b4e7c498acf601c956448968a3589a5e4a318d065d5",
+    "a18_rule_version": "A18-RULES-B7-ALL-R1",
+    "generated_at_utc": "2026-12-21T11:36:35+00:00"
+  },
+  "checks": {
+    "a18_7c_available": true,
+    "a18_overall_not_pass": true,
+    "a19_not_included": true,
+    "baseline_all_refs_checked": true,
+    "baseline_digest_sha_matches_a18": true,
+    "baseline_reference_source_matches": true,
+    "excluding_stale_all_pass": true,
+    "full_suite_rerun": true,
+    "no_scale_not_claimed_complete": true,
+    "w_unchanged": true
+  },
+  "closeout_id": "A00-B7-CLOSE-1",
+  "date": "2026-12-21",
+  "no_scale_snapshot": {
+    "a00_no_scale_audit": "experiments/A00/batch7_integration/no_scale_chain_audit.json",
+    "a00_no_scale_audit_sha256": "804236e7d3925ccc119bd754417c1f705334f77d354b137c281dad2e400274ed",
+    "a18_mismatched": [],
+    "a18_missing": [],
+    "a18_reference_path": "reports/acceptance/A18_batch7_overall_round1/batch8_baseline_reference.v1.json",
+    "a18_reference_sha256": "8f7537d474530222534b3c840e209797d81625fcadc34303ba300aa54aa46590",
+    "a18_validated_path_refs": 21,
+    "a19_included": false,
+    "actual_path": "experiments/A00/batch7_integration/batch8_baseline_digest.v1.json",
+    "all_refs_ok": true,
+    "anchor_inputs": {
+      "bundle_index": "models/bundles/bundle_index.json",
+      "fixed_replay_input": "experiments/A00/batch7_prepare/fixed_replay_input.v1.json",
+      "frozen_source_models": "experiments/A00/batch7_prepare/frozen_source_models.v1.json",
+      "python_expected_outputs": "experiments/A00/batch7_prepare/python_expected_outputs.v1.json"
+    },
+    "full_no_scale_chain_complete": false,
+    "scale_input_present": false,
+    "sha256": "1f96240e93dfbfd3643e86613a13ad9b8c0ea198a5036b4f23c59f7dff76168e"
+  },
+  "official_a17_checklist": {
+    "A17-01": "blocked",
+    "A17-02": "pass",
+    "A17-03": "blocked",
+    "A17-04": "pass"
+  },
+  "owner": "A00",
+  "passed_scope": [
+    "7A 模型/推理：10/10；8 真 bundle +2 fixture；阈值/平票/错配 MDF/拒绝/缺通道；7A parity 86/86",
+    "7B 只读影子到 A08 candidate：29/29；75 SMB1/75 boxes/1 candidate/零 ledger-count-prompt-audio writes；B-11 未运行",
+    "7C prompt 抑制/优先级/账本/历史/audio speak-once 14 decisions、23/23 parity；testOnly 接管/rollback 30/30",
+    "A17-02、A17-04 通过；拒绝/阈值/平票/缺通道/错列序/截断；Node/Python 命令与错配MDF拒绝",
+    "W 5文件未改、两提案patch未应用；Python 18算法入口 51/51 callable；无 A19/scale 模块"
+  ],
+  "repair_order": [
+    {
+      "high": true,
+      "item": "A18-B6-D01 stale A09 version pin",
+      "owner": "A11"
+    },
+    {
+      "high": true,
+      "item": "OVERALL-B7-JS-FULL-CHAIN (A17-01)",
+      "owner": "A17"
+    },
+    {
+      "high": true,
+      "item": "OVERALL-B7-A17-03 (候选过滤链)",
+      "owner": "A17"
+    },
+    {
+      "high": true,
+      "item": "OVERALL-B7-PRODUCTION-TAKEOVER",
+      "owner": "A17"
+    },
+    {
+      "high": false,
+      "item": "CARRYOVER-7",
+      "owner": "A05/A06/A15/A16/A00/etc"
+    }
+  ],
+  "rerun_tests": {
+    "a18_reported_combined": {
+      "failed": 1,
+      "note": "1293 passed non-A17 + 22 passed A17 mirror; 1 failed A11 stale pin. Not one single pytest command; partition run.",
+      "passed": 1315,
+      "tests": 1316
+    },
+    "full_all": {
+      "errors": 0,
+      "failures": 1,
+      "skipped": 0,
+      "tests": 1316,
+      "time_s": 42.061
+    },
+    "full_all_excluding_a11_stale": {
+      "errors": 0,
+      "failures": 0,
+      "skipped": 0,
+      "tests": 1315,
+      "time_s": 40.204
+    },
+    "full_failure": "tests.unit.A11.test_a11_batch5_integration::test_real_a09_b5_events_a10_b5_class_and_a13_minimum_drive_a11_curl_route"
+  },
+  "rounds": {
+    "7A": {
+      "acceptance_version": "A18-B7A-R1",
+      "blocked": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "not_run": 0,
+      "pass": 10,
+      "total": 10
+    },
+    "7B": {
+      "acceptance_version": "A18-B7B-R1",
+      "blocked": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "not_run": 1,
+      "pass": 10,
+      "total": 11
+    },
+    "7C": {
+      "acceptance_version": "A18-B7C-R1",
+      "blocked": 1,
+      "fail": 0,
+      "not_applicable": 0,
+      "not_run": 2,
+      "pass": 8,
+      "total": 11
+    },
+    "7C_summary": {
+      "blocked": 1,
+      "fail": 0,
+      "not_applicable": 0,
+      "not_run": 2,
+      "pass": 8,
+      "total": 11
+    }
+  },
+  "schema_version": "a00.batch7.closeout.v1",
+  "still_disabled_or_blocked": [
+    {
+      "id": "OVERALL-B7-JS-FULL-CHAIN",
+      "owner": "A17",
+      "severity": "blocking-A17-01",
+      "text": "JS A09 RepetitionLedger/revision + A11 phases + A16 reference/review/update 未移植；7A/7B/7C 是分层/影子/testOnly，不是一条端到端链"
+    },
+    {
+      "id": "OVERALL-B7-A17-03",
+      "owner": "A17",
+      "severity": "blocking-A17-03",
+      "text": "短于800ms/低于20°候选、145°视觉候选过滤链无实现/测试证据"
+    },
+    {
+      "id": "OVERALL-B7-PRODUCTION-TAKEOVER",
+      "owner": "A17",
+      "severity": "blocking-production",
+      "text": "production takeover 未开放；qualifiedPaths=[]；只能 testOnly，不能算资格"
+    },
+    {
+      "id": "A18-B6-D01",
+      "owner": "A11",
+      "severity": "high",
+      "text": "A11-B5 旧 A09 pin：tests/unit/A11/test_a11_batch5_integration.py:83-84 断言 A09-B5-R1，实得 A09-B6-R1"
+    },
+    {
+      "id": "OVERALL-B7-REAL-DEVICE",
+      "owner": "all",
+      "severity": "medium",
+      "text": "无真实设备/浏览器/audio/视频/到达时延/内存/热；仅合成固定向量"
+    },
+    {
+      "id": "CARRYOVER-7",
+      "owner": "A05/A06/A15/etc",
+      "severity": "medium",
+      "text": "A05 无 deployable streaming model；A06 vqf 缺失；A15-B6-GAP-01/02；A16 真 MDC；A00 runtime ModuleBinding；A19 未接"
+    }
+  ],
+  "verdict": {
+    "first_divergence": null,
+    "mark_pass": false,
+    "overall_decision": "blocked_not_all_passed",
+    "overall_pass": false,
+    "round_parities_first_divergence_null": true,
+    "statement": "A18-B7-ALL-R1 判 blocked_not_all_passed；A00 不标记第七批整体通过。模块级通过范围保留，JS A09/A11/A16 主链、A17-03、生产接管仍阻塞。"
+  }
+}

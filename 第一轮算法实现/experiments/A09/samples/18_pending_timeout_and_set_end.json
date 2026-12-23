@@ -2,7 +2,7 @@
  "sample_id": "A09-B4-SAMPLE-18",
  "title": "待定→拒判：水位超时或组末无更多证据时 pending 转 retracted，不计次",
  "purpose": "resolve_pending(watermark) 使用会话 ms 水位；resolve_pending(None) 是组末拒判。",
- "module_version": "A09-B6-R1",
+ "module_version": "A09-B7-R5",
  "contract_version": "1.0.0",
  "evidence_level": "synthetic_interface_sample",
  "branch": "deployment",

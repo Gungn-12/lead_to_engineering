@@ -1,0 +1,235 @@
+{
+  "new": [
+    "configs/A17/repair7.config.json",
+    "deployment/tests/16_batch7_07_start.test.mjs",
+    "smartmuscle/phase/nextrep.py",
+    "tests/unit/A11/test_a11_batch7_07_next_rep.py",
+    "tests/unit/A17/test_a17_batch7_07.py"
+  ],
+  "deleted": [],
+  "changed": [
+    "deployment/README.md",
+    "deployment/src/detector_stream.mjs",
+    "reports/handoff/A00_交接报告.md",
+    "reports/handoff/A11_交接报告.md",
+    "reports/handoff/A17_交接报告.md",
+    "smartmuscle/phase/resolver.py",
+    "smartmuscle/phase/types.py",
+    "smartmuscle/pipeline/__init__.py",
+    "smartmuscle/pipeline/offline_assembly.py",
+    "tests/pipeline/test_offline_assembly.py",
+    "tests/unit/A17/test_a17_7a.py"
+  ],
+  "failed_same": true,
+  "failed": [
+    "FAILED tests/pipeline/test_batch7_prepare.py::test_python_expected_nodes_reproduce_on_this_machine",
+    "FAILED tests/unit/A18/test_batch6_acceptance.py::test_batch6_known_defects_and_minimal_examples",
+    "FAILED tests/unit/A18/test_batch6_acceptance.py::test_batch6_summary_10_pass_no_checklist_fail",
+    "FAILED tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_summary_scope_and_no_false_end_to_end",
+    "FAILED tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_tampered_expected_detected",
+    "FAILED tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_versions_thresholds_and_config",
+    "FAILED tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_baseline_digest_verified",
+    "FAILED tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_round_summaries"
+  ],
+  "shadow_same": true,
+  "tests": {
+    "tests.integration.test_a18_acceptance_entry": 5,
+    "tests.performance.test_a18_baseline_scan_budget": 1,
+    "tests.pipeline.test_a09_notice_adapter": 3,
+    "tests.pipeline.test_batch7_prepare": 4,
+    "tests.pipeline.test_bootstrap": 12,
+    "tests.pipeline.test_candidate_assembly": 12,
+    "tests.pipeline.test_contract_integration": 10,
+    "tests.pipeline.test_diagnostics": 7,
+    "tests.pipeline.test_dispatch": 11,
+    "tests.pipeline.test_identity_and_order": 1,
+    "tests.pipeline.test_offline_assembly": 10,
+    "tests.pipeline.test_reference_snapshot": 2,
+    "tests.pipeline.test_revision_replay": 2,
+    "tests.regression.test_a18_acceptance_regression": 4,
+    "tests.unit.A01": 46,
+    "tests.unit.A02": 60,
+    "tests.unit.A03": 58,
+    "tests.unit.A04": 74,
+    "tests.unit.A05": 29,
+    "tests.unit.A06": 73,
+    "tests.unit.A07": 73,
+    "tests.unit.A08": 51,
+    "tests.unit.A09": 134,
+    "tests.unit.A10": 71,
+    "tests.unit.A11": 100,
+    "tests.unit.A12": 86,
+    "tests.unit.A13": 63,
+    "tests.unit.A14": 94,
+    "tests.unit.A15": 50,
+    "tests.unit.A16": 190,
+    "tests.unit.A17": 44,
+    "tests.unit.A18": 137
+  },
+  "A11": {
+    "A09": {
+      "n": 9,
+      "same_as_batch7_06": true,
+      "mismatched": [],
+      "extra_py": []
+    },
+    "A10": {
+      "n": 7,
+      "same_as_batch7_06": true,
+      "mismatched": [],
+      "extra_py": []
+    },
+    "A11": {
+      "n": 10,
+      "same_as_batch7_06": false,
+      "mismatched": [],
+      "extra_py": []
+    },
+    "A13": {
+      "n": 9,
+      "same_as_batch7_06": true,
+      "mismatched": [],
+      "extra_py": []
+    }
+  },
+  "A00": {
+    "hundred_sessions_summary.json": {
+      "bytes_equal": false,
+      "json_equal": false,
+      "aggregate_equal": true,
+      "apart_from_classification_digest": true,
+      "n_changed": 38,
+      "changed_ids": [
+        "sess-cd2a918ed5f89fb4",
+        "sess-3c65dc096f480ffd",
+        "sess-a49912294e9baa86",
+        "sess-40a1cb77a53959fa",
+        "sess-5b2c64cd74bd7231",
+        "sess-8346472fef88e9d3",
+        "sess-690216d9f90abecd",
+        "sess-511af29911aefcdc",
+        "sess-19252a38fee825d7",
+        "sess-e9e620f28e339b29",
+        "sess-37074fc8c3c0a4d4",
+        "sess-dbeb88e432ca1293",
+        "sess-06a18a9873d0f573",
+        "sess-05d12dc97cd62cdb",
+        "sess-34b1ff799159c3a7",
+        "sess-b8d9dbb95b752f19",
+        "sess-f8b9132eb0923f84",
+        "sess-85eff0dd613c9373",
+        "sess-72b3642efc312e15",
+        "sess-c84c9feb6e3a4781",
+        "sess-9f501f64a99738b0",
+        "sess-a12160dab2878707",
+        "sess-0a23970644aa5295",
+        "sess-fd844404e4464793",
+        "sess-59e8c4fbb91424eb",
+        "sess-1927817dbcf557ac",
+        "sess-4940087633b907aa",
+        "sess-96d1df0a90ccb29f",
+        "sess-f576a7e912ef247a",
+        "sess-0e00ddb04e923584",
+        "sess-ba75c7d6471a7ee5",
+        "sess-15902c6974fcaa05",
+        "sess-cb64494a538564c8",
+        "sess-4848355e5c2988de",
+        "sess-623a6d729fe16f56",
+        "sess-b40ac6e5f8364eee",
+        "sess-9a1fea6b96f1c032",
+        "sess-fd4c130e2af9d0ff"
+      ]
+    },
+    "hundred_sessions_classifications.json": {
+      "bytes_equal": false,
+      "json_equal": false
+    },
+    "run_summary.json": {
+      "bytes_equal": true,
+      "json_equal": true
+    },
+    "hundred_sessions_prompts.json": {
+      "bytes_equal": true,
+      "json_equal": true
+    },
+    "chunks_session_result.json": {
+      "bytes_equal": false,
+      "json_equal": false,
+      "normalized_project_root_equal": true
+    },
+    "hundred_sessions_events_snapshot.json": {
+      "bytes_equal": true,
+      "json_equal": true
+    },
+    "single_session_result.json": {
+      "bytes_equal": false,
+      "json_equal": false,
+      "normalized_project_root_equal": true
+    }
+  },
+  "chunks": {
+    "classification": false,
+    "digest_same": false,
+    "candidate_times_both_exported": false,
+    "events": {
+      "same": false,
+      "apart_from_id": true,
+      "diff_ids": 29
+    },
+    "phase": {
+      "same": false,
+      "apart_from_id": true,
+      "diff_ids": 29
+    },
+    "offline_phase_links": true,
+    "chunks_phase_links": true,
+    "classes": {
+      "n": 29,
+      "diff_fields": {
+        "rep_id": 29
+      },
+      "max_abs_confidence_delta": 0.0
+    }
+  },
+  "A00_on_A11": {
+    "smartmuscle/phase/__init__.py": true,
+    "smartmuscle/phase/config.py": true,
+    "smartmuscle/phase/core.py": true,
+    "smartmuscle/phase/errors.py": true,
+    "smartmuscle/phase/nextrep.py": true,
+    "smartmuscle/phase/resolver.py": true,
+    "smartmuscle/phase/signals.py": true,
+    "smartmuscle/phase/state.py": true,
+    "smartmuscle/phase/types.py": true,
+    "smartmuscle/phase/vision.py": true
+  },
+  "classes": {
+    "n": 3165,
+    "diff_fields": {
+      "confidence": 95
+    },
+    "max_abs_confidence_delta": 3.3306690738754696e-16
+  },
+  "current_vs_prior_events": true,
+  "start_order_preserved": true,
+  "control_tests": {
+    "v03": 18,
+    "v04": 14,
+    "v06": 18,
+    "v07": 13
+  },
+  "js": {
+    "sessions": 100,
+    "complete": 100,
+    "packets": 450000,
+    "acceptedSteps": 450000,
+    "decodeErrors": 0,
+    "boxes": 360000,
+    "candidates": 3165,
+    "writes": 0
+  },
+  "independent_seq": {
+    "different": 20,
+    "n": 36
+  }
+}

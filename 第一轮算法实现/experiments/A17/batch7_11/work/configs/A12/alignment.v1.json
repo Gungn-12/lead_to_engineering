@@ -1,0 +1,129 @@
+{
+  "config_version": "A12-CFG-B5-R1",
+  "module_version": "A12-B5-R1",
+  "contract_version": "1.0.0",
+  "values": {
+    "emg_envelope_window_ms": 50.0,
+    "emg_threshold_uv": 20.0,
+    "emg_baseline_k_sigma": 3.0,
+    "emg_sustain_ms": 30.0,
+    "imu_threshold_rad_s": 0.2,
+    "imu_baseline_k_sigma": 3.0,
+    "imu_sustain_ms": 30.0,
+    "flex_slope_threshold_adc_per_s": 50.0,
+    "flex_baseline_k_sigma": 3.0,
+    "flex_sustain_ms": 40.0,
+    "rest_context_ms": 200.0,
+    "min_rest_context_ms": 50.0,
+    "garch_omega_uv2": 1.0,
+    "garch_alpha": 0.02,
+    "garch_beta": 0.9,
+    "garch_variance_floor_uv2": 1e-06,
+    "garch_warmup_samples": 100,
+    "garch_lch_threshold": 3.0,
+    "garch_sustain_samples": 15,
+    "template_rep_count": 3
+  },
+  "parameters": {
+    "emg_envelope_window_ms": {
+      "unit": "ms",
+      "source": "A12 engineering proposal: trailing RMS, 25 samples at 500 Hz",
+      "validation_status": "unfrozen_proposal"
+    },
+    "emg_threshold_uv": {
+      "unit": "uV",
+      "source": "A12 engineering proposal; absolute amplitude floor on the RMS envelope",
+      "validation_status": "unfrozen_proposal"
+    },
+    "emg_baseline_k_sigma": {
+      "unit": "1",
+      "source": "A12 engineering proposal: rest median + k * 1.4826*MAD",
+      "validation_status": "unfrozen_proposal"
+    },
+    "emg_sustain_ms": {
+      "unit": "ms",
+      "source": "A12 engineering proposal: consecutive above-threshold duration",
+      "validation_status": "unfrozen_proposal"
+    },
+    "imu_threshold_rad_s": {
+      "unit": "rad/s",
+      "source": "A12 engineering proposal: absolute floor on ||gyro||",
+      "validation_status": "unfrozen_proposal"
+    },
+    "imu_baseline_k_sigma": {
+      "unit": "1",
+      "source": "A12 engineering proposal: rest median + k * 1.4826*MAD",
+      "validation_status": "unfrozen_proposal"
+    },
+    "imu_sustain_ms": {
+      "unit": "ms",
+      "source": "A12 engineering proposal: consecutive above-threshold duration",
+      "validation_status": "unfrozen_proposal"
+    },
+    "flex_slope_threshold_adc_per_s": {
+      "unit": "ADC/s",
+      "source": "A12 engineering proposal: backward-difference slope of polarity-corrected FLEX",
+      "validation_status": "unfrozen_proposal"
+    },
+    "flex_baseline_k_sigma": {
+      "unit": "1",
+      "source": "A12 engineering proposal: rest median + k * 1.4826*MAD",
+      "validation_status": "unfrozen_proposal"
+    },
+    "flex_sustain_ms": {
+      "unit": "ms",
+      "source": "A12 engineering proposal: consecutive above-threshold duration",
+      "validation_status": "unfrozen_proposal"
+    },
+    "rest_context_ms": {
+      "unit": "ms",
+      "source": "A12 engineering proposal: preferred pre-boundary baseline span",
+      "validation_status": "unfrozen_proposal"
+    },
+    "min_rest_context_ms": {
+      "unit": "ms",
+      "source": "A12 engineering proposal: refuse onset without this much rest context",
+      "validation_status": "unfrozen_proposal"
+    },
+    "garch_omega_uv2": {
+      "unit": "uV^2",
+      "source": "A12 example GARCH(1,1) constant (experimental LCH proxy only)",
+      "validation_status": "unfrozen_proposal"
+    },
+    "garch_alpha": {
+      "unit": "1",
+      "source": "A12 example GARCH(1,1) ARCH coefficient (experimental only)",
+      "validation_status": "unfrozen_proposal"
+    },
+    "garch_beta": {
+      "unit": "1",
+      "source": "A12 example GARCH(1,1) GARCH coefficient (experimental only)",
+      "validation_status": "unfrozen_proposal"
+    },
+    "garch_variance_floor_uv2": {
+      "unit": "uV^2",
+      "source": "A12 proposal: lower clamp of the conditional variance recursion",
+      "validation_status": "unfrozen_proposal"
+    },
+    "garch_warmup_samples": {
+      "unit": "count",
+      "source": "A12 proposal: fixed-parameter recursion warmup, excluded from onset search",
+      "validation_status": "unfrozen_proposal"
+    },
+    "garch_lch_threshold": {
+      "unit": "1",
+      "source": "A12 proposal: threshold on squared standardised residual x^2/sigma^2",
+      "validation_status": "unfrozen_proposal"
+    },
+    "garch_sustain_samples": {
+      "unit": "count",
+      "source": "A12 proposal: consecutive exceedance length for the experimental path",
+      "validation_status": "unfrozen_proposal"
+    },
+    "template_rep_count": {
+      "unit": "count",
+      "source": "task book 5.3: template from the first three qualified repetitions",
+      "validation_status": "design_defined"
+    }
+  }
+}

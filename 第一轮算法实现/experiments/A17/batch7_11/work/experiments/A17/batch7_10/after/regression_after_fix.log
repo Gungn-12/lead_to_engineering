@@ -1,0 +1,13 @@
+✔ batch7_10 all 12 wrap pairs: u32 nearest pending selection restores complete gaps and watermarks (0.617625ms)
+✔ batch7_10 single-channel IMU/FLEX wrap, pending end clear and repeat finalize (14.634334ms)
+✔ batch7_10 visibility: every interrupted candidate is available only at its triggering arrival (0.2085ms)
+✔ batch7_10 visibility preserves physical boundaries, event_time, onset time and trigger reason (0.159042ms)
+✔ batch7_10 visibility is not a fixed +100ms: different arrival intervals gate each candidate (4.425375ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 371.466792

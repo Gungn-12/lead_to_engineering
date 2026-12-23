@@ -1,0 +1,990 @@
+{
+  "schema_version": "a09.batch7_14.delayed_contrast.v2",
+  "generated_at": "2026-12-23T03:13:14.699031+00:00",
+  "role": "A09",
+  "batch": "batch7_14",
+  "revision_delayed_rows": [
+    {
+      "key": "replan|seen=False|reverse=False",
+      "api": "replan",
+      "seen": false,
+      "reverse": false,
+      "before_fix": {
+        "before": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [],
+          "notices": 3
+        },
+        "after": {
+          "groups": [],
+          "ids": [],
+          "old": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 2,
+          "complete": 2,
+          "retired": [
+            "ev-a15-bil-c1e788ec33e873beb76b33f0"
+          ],
+          "notices": 4
+        },
+        "unchanged": false,
+        "late_changed": true,
+        "accepted": [
+          "ev-a15-bil-71e8ec6e1ac80029c65ba352",
+          "ev-a15-bil-2a6c3e6d53fc69c018320d79"
+        ],
+        "late_notes": []
+      },
+      "after_fix": {
+        "before": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [],
+          "notices": 3
+        },
+        "after": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [],
+          "notices": 3
+        },
+        "unchanged": true,
+        "late_changed": false,
+        "accepted": [],
+        "late_notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_unpaired_member_revision_mismatch"
+        ]
+      },
+      "was_unchanged_after_fix": true
+    },
+    {
+      "key": "replan|seen=False|reverse=True",
+      "api": "replan",
+      "seen": false,
+      "reverse": true,
+      "before_fix": {
+        "before": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [],
+          "notices": 3
+        },
+        "after": {
+          "groups": [],
+          "ids": [],
+          "old": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 2,
+          "complete": 2,
+          "retired": [
+            "ev-a15-bil-c1e788ec33e873beb76b33f0"
+          ],
+          "notices": 4
+        },
+        "unchanged": false,
+        "late_changed": true,
+        "accepted": [
+          "ev-a15-bil-2a6c3e6d53fc69c018320d79",
+          "ev-a15-bil-71e8ec6e1ac80029c65ba352"
+        ],
+        "late_notes": []
+      },
+      "after_fix": {
+        "before": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [],
+          "notices": 3
+        },
+        "after": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [],
+          "notices": 3
+        },
+        "unchanged": true,
+        "late_changed": false,
+        "accepted": [],
+        "late_notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_unpaired_member_revision_mismatch"
+        ]
+      },
+      "was_unchanged_after_fix": true
+    },
+    {
+      "key": "replan|seen=True|reverse=False",
+      "api": "replan",
+      "seen": true,
+      "reverse": false,
+      "before_fix": {
+        "before": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [
+            "ev-a15-bil-2a6c3e6d53fc69c018320d79",
+            "ev-a15-bil-71e8ec6e1ac80029c65ba352"
+          ],
+          "notices": 3
+        },
+        "after": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [
+            "ev-a15-bil-2a6c3e6d53fc69c018320d79",
+            "ev-a15-bil-71e8ec6e1ac80029c65ba352"
+          ],
+          "notices": 3
+        },
+        "unchanged": true,
+        "late_changed": false,
+        "accepted": [],
+        "late_notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ]
+      },
+      "after_fix": {
+        "before": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [
+            "ev-a15-bil-2a6c3e6d53fc69c018320d79",
+            "ev-a15-bil-71e8ec6e1ac80029c65ba352"
+          ],
+          "notices": 3
+        },
+        "after": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [
+            "ev-a15-bil-2a6c3e6d53fc69c018320d79",
+            "ev-a15-bil-71e8ec6e1ac80029c65ba352"
+          ],
+          "notices": 3
+        },
+        "unchanged": true,
+        "late_changed": false,
+        "accepted": [],
+        "late_notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ]
+      },
+      "was_unchanged_after_fix": true
+    },
+    {
+      "key": "replan|seen=True|reverse=True",
+      "api": "replan",
+      "seen": true,
+      "reverse": true,
+      "before_fix": {
+        "before": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [
+            "ev-a15-bil-2a6c3e6d53fc69c018320d79",
+            "ev-a15-bil-71e8ec6e1ac80029c65ba352"
+          ],
+          "notices": 3
+        },
+        "after": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [
+            "ev-a15-bil-2a6c3e6d53fc69c018320d79",
+            "ev-a15-bil-71e8ec6e1ac80029c65ba352"
+          ],
+          "notices": 3
+        },
+        "unchanged": true,
+        "late_changed": false,
+        "accepted": [],
+        "late_notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ]
+      },
+      "after_fix": {
+        "before": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [
+            "ev-a15-bil-2a6c3e6d53fc69c018320d79",
+            "ev-a15-bil-71e8ec6e1ac80029c65ba352"
+          ],
+          "notices": 3
+        },
+        "after": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [
+            "ev-a15-bil-2a6c3e6d53fc69c018320d79",
+            "ev-a15-bil-71e8ec6e1ac80029c65ba352"
+          ],
+          "notices": 3
+        },
+        "unchanged": true,
+        "late_changed": false,
+        "accepted": [],
+        "late_notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ]
+      },
+      "was_unchanged_after_fix": true
+    },
+    {
+      "key": "replace|seen=False|reverse=False",
+      "api": "replace",
+      "seen": false,
+      "reverse": false,
+      "before_fix": {
+        "before": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [],
+          "notices": 3
+        },
+        "after": {
+          "groups": [],
+          "ids": [],
+          "old": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 2,
+          "complete": 2,
+          "retired": [
+            "ev-a15-bil-c1e788ec33e873beb76b33f0"
+          ],
+          "notices": 4
+        },
+        "unchanged": false,
+        "late_changed": true,
+        "accepted": [
+          "ev-a15-bil-71e8ec6e1ac80029c65ba352",
+          "ev-a15-bil-2a6c3e6d53fc69c018320d79"
+        ],
+        "late_notes": []
+      },
+      "after_fix": {
+        "before": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [],
+          "notices": 3
+        },
+        "after": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [],
+          "notices": 3
+        },
+        "unchanged": true,
+        "late_changed": false,
+        "accepted": [],
+        "late_notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_unpaired_member_revision_mismatch"
+        ]
+      },
+      "was_unchanged_after_fix": true
+    },
+    {
+      "key": "replace|seen=False|reverse=True",
+      "api": "replace",
+      "seen": false,
+      "reverse": true,
+      "before_fix": {
+        "before": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [],
+          "notices": 3
+        },
+        "after": {
+          "groups": [],
+          "ids": [],
+          "old": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 2,
+          "complete": 2,
+          "retired": [
+            "ev-a15-bil-c1e788ec33e873beb76b33f0"
+          ],
+          "notices": 4
+        },
+        "unchanged": false,
+        "late_changed": true,
+        "accepted": [
+          "ev-a15-bil-2a6c3e6d53fc69c018320d79",
+          "ev-a15-bil-71e8ec6e1ac80029c65ba352"
+        ],
+        "late_notes": []
+      },
+      "after_fix": {
+        "before": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [],
+          "notices": 3
+        },
+        "after": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [],
+          "notices": 3
+        },
+        "unchanged": true,
+        "late_changed": false,
+        "accepted": [],
+        "late_notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_unpaired_member_revision_mismatch"
+        ]
+      },
+      "was_unchanged_after_fix": true
+    },
+    {
+      "key": "replace|seen=True|reverse=False",
+      "api": "replace",
+      "seen": true,
+      "reverse": false,
+      "before_fix": {
+        "before": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [
+            "ev-a15-bil-2a6c3e6d53fc69c018320d79",
+            "ev-a15-bil-71e8ec6e1ac80029c65ba352"
+          ],
+          "notices": 3
+        },
+        "after": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [
+            "ev-a15-bil-2a6c3e6d53fc69c018320d79",
+            "ev-a15-bil-71e8ec6e1ac80029c65ba352"
+          ],
+          "notices": 3
+        },
+        "unchanged": true,
+        "late_changed": false,
+        "accepted": [],
+        "late_notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ]
+      },
+      "after_fix": {
+        "before": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [
+            "ev-a15-bil-2a6c3e6d53fc69c018320d79",
+            "ev-a15-bil-71e8ec6e1ac80029c65ba352"
+          ],
+          "notices": 3
+        },
+        "after": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [
+            "ev-a15-bil-2a6c3e6d53fc69c018320d79",
+            "ev-a15-bil-71e8ec6e1ac80029c65ba352"
+          ],
+          "notices": 3
+        },
+        "unchanged": true,
+        "late_changed": false,
+        "accepted": [],
+        "late_notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ]
+      },
+      "was_unchanged_after_fix": true
+    },
+    {
+      "key": "replace|seen=True|reverse=True",
+      "api": "replace",
+      "seen": true,
+      "reverse": true,
+      "before_fix": {
+        "before": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [
+            "ev-a15-bil-2a6c3e6d53fc69c018320d79",
+            "ev-a15-bil-71e8ec6e1ac80029c65ba352"
+          ],
+          "notices": 3
+        },
+        "after": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [
+            "ev-a15-bil-2a6c3e6d53fc69c018320d79",
+            "ev-a15-bil-71e8ec6e1ac80029c65ba352"
+          ],
+          "notices": 3
+        },
+        "unchanged": true,
+        "late_changed": false,
+        "accepted": [],
+        "late_notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ]
+      },
+      "after_fix": {
+        "before": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [
+            "ev-a15-bil-2a6c3e6d53fc69c018320d79",
+            "ev-a15-bil-71e8ec6e1ac80029c65ba352"
+          ],
+          "notices": 3
+        },
+        "after": {
+          "groups": [
+            [
+              "rep-L1",
+              "rep-R1"
+            ]
+          ],
+          "ids": [
+            "bil-bg-a15-c1e788ec33e873beb76b33f0"
+          ],
+          "old": [],
+          "revs": {
+            "rep-R1": 1,
+            "rep-L1": 2
+          },
+          "units": 1,
+          "complete": 2,
+          "retired": [
+            "ev-a15-bil-2a6c3e6d53fc69c018320d79",
+            "ev-a15-bil-71e8ec6e1ac80029c65ba352"
+          ],
+          "notices": 3
+        },
+        "unchanged": true,
+        "late_changed": false,
+        "accepted": [],
+        "late_notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ]
+      },
+      "was_unchanged_after_fix": true
+    }
+  ],
+  "watermark_observation_only": [
+    {
+      "api": "replan",
+      "seen": false,
+      "units": [
+        2,
+        3
+      ]
+    },
+    {
+      "api": "replan",
+      "seen": true,
+      "units": [
+        2,
+        2
+      ]
+    },
+    {
+      "api": "replace",
+      "seen": false,
+      "units": [
+        2,
+        3
+      ]
+    },
+    {
+      "api": "replace",
+      "seen": true,
+      "units": [
+        2,
+        2
+      ]
+    }
+  ],
+  "verify_checks": {
+    "A09.normal": {
+      "before": true,
+      "after": true
+    },
+    "A09.replace.known_unpaired": {
+      "before": true,
+      "after": true
+    },
+    "A09.replace.unseen_unpaired": {
+      "before": false,
+      "after": true
+    },
+    "A09.replan.known_unpaired": {
+      "before": true,
+      "after": true
+    },
+    "A09.replan.unseen_unpaired": {
+      "before": false,
+      "after": true
+    },
+    "A15.no_repeat_alert.duplicate_event": {
+      "before": false,
+      "after": true
+    },
+    "A15.no_repeat_alert.duplicate_message": {
+      "before": false,
+      "after": true
+    },
+    "A15.no_repeat_alert.same_watermark": {
+      "before": false,
+      "after": true
+    },
+    "A15.no_repeat_alert.stale_revision": {
+      "before": false,
+      "after": true
+    },
+    "A15.revision_alert": {
+      "before": true,
+      "after": true
+    },
+    "A15.unchanged.duplicate_event": {
+      "before": true,
+      "after": true
+    },
+    "A15.unchanged.duplicate_message": {
+      "before": true,
+      "after": true
+    },
+    "A15.unchanged.same_watermark": {
+      "before": true,
+      "after": true
+    },
+    "A15.unchanged.stale_revision": {
+      "before": true,
+      "after": true
+    },
+    "legacy.rejected": {
+      "before": true,
+      "after": true
+    }
+  },
+  "verify_failed_before": [
+    "A15.no_repeat_alert.duplicate_message",
+    "A15.no_repeat_alert.duplicate_event",
+    "A15.no_repeat_alert.same_watermark",
+    "A15.no_repeat_alert.stale_revision",
+    "A09.replace.unseen_unpaired",
+    "A09.replan.unseen_unpaired"
+  ],
+  "verify_failed_after": [],
+  "verify_after_a09_all_true": true
+}

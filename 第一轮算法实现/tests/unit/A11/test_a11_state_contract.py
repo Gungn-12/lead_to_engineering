@@ -45,7 +45,7 @@ def test_frozen_public_names_signatures_and_module_version():
     ]
     assert resolve_sig.parameters["predicted_class"].default is None
     assert resolve_sig.parameters["vision"].default is None
-    assert MODULE_VERSION == "A11-B5-R1"
+    assert MODULE_VERSION == "A11-B7-R1"
     assert phase.__contract_version__ == "1.0.0"
 
 

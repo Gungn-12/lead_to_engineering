@@ -1,0 +1,107 @@
+{
+  "batch": "batch7_13",
+  "blocked": [
+    "No A00 source/algorithm change requested; full no-scale chain remains blocked at A04/A05/A06/A13-A17; feedback/GAP-02/A15 ordering not integrated. No overall/full-chain acceptance."
+  ],
+  "commands": [
+    {
+      "command": "/opt/anaconda3/bin/python3 -B reports/codex_review/batch7_09/verify.py",
+      "cwd": "E",
+      "exit": 0,
+      "name": "verify09",
+      "stdout": "current_verify09.json"
+    },
+    {
+      "command": "/opt/anaconda3/bin/python3 -B reports/codex_review/batch7_10/verify.py",
+      "cwd": "E",
+      "exit": 0,
+      "name": "verify10",
+      "stdout": "current_verify10.json"
+    },
+    {
+      "command": "/opt/anaconda3/bin/python3 -B reports/codex_review/batch7_11/verify.py",
+      "cwd": "E",
+      "exit": 0,
+      "name": "verify11",
+      "stdout": "current_verify11.json"
+    },
+    {
+      "command": "/opt/anaconda3/bin/python3 -B reports/codex_review/batch7_12/verify.py",
+      "cwd": "E",
+      "exit": 0,
+      "name": "verify12",
+      "stdout": "current_verify12.json"
+    },
+    {
+      "command": "/opt/anaconda3/bin/python3 -B reports/codex_review/batch7_13/verify.py",
+      "cwd": "E",
+      "exit": 0,
+      "name": "verify13",
+      "stdout": "current_verify13.json"
+    },
+    {
+      "command": "/opt/anaconda3/bin/python3 -B experiments/A00/batch7_13/sample_sources.py start",
+      "cwd": "E",
+      "exit": 0,
+      "name": "sample_start",
+      "stdout": "start.json"
+    },
+    {
+      "command": "/opt/anaconda3/bin/python3 -B experiments/A00/batch7_13/sample_sources.py end",
+      "cwd": "E",
+      "exit": 0,
+      "name": "sample_end",
+      "stdout": "end.json"
+    }
+  ],
+  "evidence": [
+    "errata.md",
+    "errata_mapping.json",
+    "start.json",
+    "end.json",
+    "start_end_comparison.json",
+    "a11_delivery_delta.json",
+    "0759_evidence_search.json",
+    "invalid_command_paths.json",
+    "current_verify09.json",
+    "current_verify10.json",
+    "current_verify11.json",
+    "current_verify12.json",
+    "current_verify13.json",
+    "current_verify_summary.json",
+    "command_records.json",
+    "h1_h8_handoff.json",
+    "old_batch7_12_manifest_check.log",
+    "reviewed_snapshot_delta.json",
+    "file_manifest.sha256"
+  ],
+  "failed": [
+    "No new targeted verification failure. 8 historical failures remain unchanged and were not fixed: H-1, H-2..H-8 from experiments/A00/batch7_12/historical_failures.json; R/compare.json failed_same=true. Historical expectations were not changed."
+  ],
+  "next_owner": {
+    "A11 source receipt": "A00 evidence confirmed; independent recheck by Codex",
+    "H-1": "A00/A16 (A18 versioned baseline)",
+    "H-8": "A00/A16/A18",
+    "historical 8": "A18/A16/A09/A11 as listed in historical_failures.json"
+  },
+  "next_stage_recommendation": [
+    "A00/A16/A18 reconcile H-1/H-8 versioned historical baselines using h1_h8_handoff.json; do not refresh golden.",
+    "Codex independent revalidation with corrected paths; no overall acceptance/freeze/D2/A19 without new instruction."
+  ],
+  "passed": [
+    "errata.md and errata_mapping.json record four append-only corrections (start provenance, tree_recomputed, A03 scope, six bad verify paths).",
+    "live start.json sampled 2026-12-23T09:17:14+08:00 and end.json 2026-12-23T09:19:42+08:00: 10 phase regular files aggregate c26f3cfb36836be5f07803ce3aa2e74d9005436cea969acb26f48c15200d790e; start==end; vs batch7_09 delivery only state.py changed.",
+    "live BYTE READ of A09/A10/A11/A13 trees via upstream_snapshot scope: file counts 9/7/10/9, actual_tree == recorded_tree, all file hashes match, no extra files. A03 explicitly not in scope.",
+    "current verify09 15/15 true exit0, synthetic_A00_rejected six expected keys true; verify10 17/17 true exit0 advisories.A00.channel_named true; verify11 17/17 true exit0; verify12 7/7 true exit0; verify13 7/7 true exit0.",
+    "current verify09..12 JSON byte-identical to batch7_12 old after artifacts; current verify13 == reports/codex_review/batch7_13/new.json. Old before artifacts retained but cannot be reproduced from bad recorded path and are not relabelled as new pre-fix.",
+    "old_batch7_12/file_manifest.sha256 checked before handoff append: all entries OK; no source/test/config edits this round.",
+    "H-1 and H-8 read-only references confirmed in h1_h8_handoff.json: H1 old A00 A16-B6-R2 expected anchor vs current round2 evidence A16-B7FIX-R5, 4 fields; H8 21 refs, only configs/A16/coaching.v1.json mismatch 12821412... vs a01aa629... at parameters.A16_threshold_source."
+  ],
+  "role": "A00",
+  "schema_version": "a00.batch7_13.result_for_codex.v1",
+  "status": "complete_recheck_and_errata_only_no_source_changes",
+  "uncovered": [
+    "No fresh full-suite pytest, 100-session replay, A17 full suite, or official A18 acceptance in batch7_13 (only the five live verifiers per task). Existing R/pytest.log (1600 pass/8 fail) and R/a00 are read-only reviewer records.",
+    "No claims about per-event cross-end identity from equal 3165 counts; no D2/freeze/production takeover/A19."
+  ]
+}

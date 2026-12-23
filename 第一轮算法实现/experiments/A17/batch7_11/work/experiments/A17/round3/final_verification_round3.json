@@ -1,0 +1,239 @@
+{
+  "schema_version": "a17.round3.final_verification.v1",
+  "delivery_version": "A17-B7-ROUND3-R1",
+  "date": "2026-12-21",
+  "owner": "A17",
+  "all_exit_zero": true,
+  "steps": [
+    {
+      "name": "build_reference",
+      "cmd": [
+        "python3",
+        "-B",
+        "experiments/A17/round3/build_round3_reference.py"
+      ],
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 1.193,
+      "log": "experiments/A17/round3/build_round3_reference.log",
+      "stdout_tail": "{\n \"whole_status\": null,\n \"pred\": \"lateral_raise\",\n \"class_conf\": 0.5237688490303216,\n \"a11_preferred\": \"axis_plus_flex\",\n \"a11_turn\": 5520.0,\n \"feedback\": \"issued\",\n \"selected\": \"rom_short\",\n \"feedback_id\": \"a16fb-522e4997e951e11caa77\"\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "single_chain_parity",
+      "cmd": [
+        "node",
+        "deployment/cli/run_round3_chain.mjs"
+      ],
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 0.073,
+      "log": "experiments/A17/round3/run_round3_chain.log",
+      "stdout_tail": "l_checks\": 18,\n    \"passed\": 18,\n    \"failed\": 0,\n    \"ok\": true,\n    \"first_divergence\": null\n  },\n  \"candidate\": \"a08:emg_imu:a17-7b-demo:c1\",\n  \"predicted\": \"lateral_raise\",\n  \"turn_time\": 5520,\n  \"feedback\": \"issued\",\n  \"selected\": \"rom_short\"\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "node_test_suite",
+      "cmd": [
+        "node",
+        "--test",
+        "deployment/tests/01_bundle_loader.test.mjs",
+        "deployment/tests/02_parity.test.mjs",
+        "deployment/tests/03_numerics.test.mjs",
+        "deployment/tests/04_smb1_stream.test.mjs",
+        "deployment/tests/05_ingest_state.test.mjs",
+        "deployment/tests/06_detector_stream_7b.test.mjs",
+        "deployment/tests/07_prompt_7c.test.mjs",
+        "deployment/tests/08_mode_7c.test.mjs",
+        "deployment/tests/09_repair1_regression.test.mjs",
+        "deployment/tests/10_round2_ports.test.mjs",
+        "deployment/tests/11_round3_chain.test.mjs"
+      ],
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 0.295,
+      "log": "experiments/A17/round3/node_test_round3.log",
+      "stdout_tail": "9525ms)\n✔ round3 non-zero rep start: FLEX anchors and IMU first index use the session index base (regression for discovered divergence) (3.696458ms)\nℹ tests 86\nℹ suites 0\nℹ pass 86\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 269.084417\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "pytest_a17",
+      "cmd": [
+        "python3",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "tests/unit/A17/",
+        "-q",
+        "--junitxml=experiments/A17/round3/pytest_round3.xml"
+      ],
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 2.873,
+      "log": "experiments/A17/round3/pytest_round3.log",
+      "stdout_tail": ".............................                                            [100%]\n- generated xml file: /Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A17/round3/pytest_round3.xml -\n29 passed in 2.46s\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "regression_round2",
+      "cmd": [
+        "node",
+        "deployment/cli/run_round2_parity.mjs"
+      ],
+      "env_extra": {
+        "A17_EVIDENCE_DIR": "experiments/A17/round3/regression/round2"
+      },
+      "exit_code": 0,
+      "seconds": 0.043,
+      "log": "experiments/A17/round3/regression/round2/run_round2_parity.log",
+      "stdout_tail": "\": true\n      },\n      \"a13\": {\n        \"visual_status\": \"available\",\n        \"candidate_count\": 1,\n        \"assess_rom_status\": \"achieved\",\n        \"assess_rom_reason\": \"ok\",\n        \"assess_rom_rom\": 70\n      },\n      \"reachable\": true\n    }\n  ]\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "regression_7a",
+      "cmd": [
+        "node",
+        "deployment/cli/run_parity_7a.mjs",
+        "--quiet"
+      ],
+      "env_extra": {
+        "A17_EVIDENCE_DIR": "experiments/A17/round3/regression/7a"
+      },
+      "exit_code": 0,
+      "seconds": 0.076,
+      "log": "experiments/A17/round3/regression/7a/run_parity_7a.log",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "name": "regression_7b",
+      "cmd": [
+        "node",
+        "deployment/cli/run_7b_parity.mjs"
+      ],
+      "env_extra": {
+        "A17_EVIDENCE_DIR": "experiments/A17/round3/regression/7b"
+      },
+      "exit_code": 0,
+      "seconds": 0.044,
+      "log": "experiments/A17/round3/regression/7b/run_7b_parity.log",
+      "stdout_tail": "5,\n    \"duplicateSteps\": 0,\n    \"sessionMismatchSteps\": 0,\n    \"boxes\": 75,\n    \"candidates\": 1,\n    \"ledgerWrites\": 0,\n    \"countWrites\": 0,\n    \"promptWrites\": 0,\n    \"audioCalls\": 0\n  },\n  \"ingest_ok\": true,\n  \"n_boxes\": 75,\n  \"n_candidates\": 1\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "regression_7c",
+      "cmd": [
+        "node",
+        "deployment/cli/run_7c_parity.mjs"
+      ],
+      "env_extra": {
+        "A17_EVIDENCE_DIR": "experiments/A17/round3/regression/7c"
+      },
+      "exit_code": 0,
+      "seconds": 0.031,
+      "log": "experiments/A17/round3/regression/7c/run_7c_parity.log",
+      "stdout_tail": "{\n  \"out\": \"experiments/A17/round3/regression/7c/parity_7c_result.json\",\n  \"node_version\": \"v24.15.0\",\n  \"total_checks\": 23,\n  \"passed\": 23,\n  \"failed\": 0,\n  \"ok\": true,\n  \"first_divergence\": null,\n  \"n_decisions\": 14,\n  \"ledger_flow\": 5\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "regression_mode",
+      "cmd": [
+        "node",
+        "deployment/cli/run_7c_mode_check.mjs"
+      ],
+      "env_extra": {
+        "A17_EVIDENCE_DIR": "experiments/A17/round3/regression/7c"
+      },
+      "exit_code": 0,
+      "seconds": 0.031,
+      "log": "experiments/A17/round3/regression/7c/run_7c_mode_check.log",
+      "stdout_tail": "{\n  \"out\": \"experiments/A17/round3/regression/7c/mode_controller_7c_result.json\",\n  \"summary\": {\n    \"total_checks\": 30,\n    \"passed\": 30,\n    \"failed\": 0,\n    \"ok\": true\n  },\n  \"first_failure\": null\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "export_check",
+      "cmd": [
+        "python3",
+        "-B",
+        "deployment/export_model.py",
+        "--check"
+      ],
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 1.349,
+      "log": "experiments/A17/round3/export_check.log",
+      "stdout_tail": "{\"checked\": 16, \"problems\": [], \"ok\": true}\n",
+      "stderr_tail": ""
+    }
+  ],
+  "counts": {
+    "single_chain_parity": {
+      "total_checks": 18,
+      "passed": 18,
+      "failed": 0,
+      "ok": true,
+      "first_divergence": null
+    },
+    "node_tests": "ℹ tests 86 / ℹ pass 86 / ℹ fail 0",
+    "pytest": "29 passed",
+    "round2_regression": {
+      "total_checks": 33,
+      "passed": 33,
+      "failed": 0,
+      "ok": true,
+      "first_divergence": null
+    },
+    "7a": {
+      "total_checks": 86,
+      "passed": 86,
+      "failed": 0,
+      "ok": true,
+      "max_abs_diff_any_float": 1.7763568394002505e-15
+    },
+    "7b": {
+      "total_checks": 29,
+      "passed": 29,
+      "failed": 0,
+      "ok": true,
+      "first_divergence": null,
+      "max_abs_diff_any_float": 0
+    },
+    "7c": {
+      "total_checks": 23,
+      "passed": 23,
+      "failed": 0,
+      "ok": true,
+      "first_divergence": null
+    },
+    "mode": {
+      "total_checks": 30,
+      "passed": 30,
+      "failed": 0,
+      "ok": true
+    }
+  },
+  "single_chain": {
+    "description": "ONE fixed 7B SMB1 stream: decode -> ShadowSession candidate -> wholeSessionFeatures -> classifyWholeSession (A10) -> A09 event rev1/rev2 -> A11 historical phase -> A16 decideFeedback (synthetic ROM evidence fixture) -> PromptLedger -> AudioPromptScheduler.",
+    "comparison_mode": "single fixed-vector chain; stage projections (plus A11 full to_dict deep-equal); numeric tolerance 1e-9",
+    "first_divergence": null,
+    "candidate_id": "a08:emg_imu:a17-7b-demo:c1",
+    "predicted_class": "lateral_raise",
+    "turn_time_ms": 5520,
+    "feedback_status": "issued",
+    "feedback_selected": "rom_short",
+    "prompt_feedback_id": "a16fb-522e4997e951e11caa77",
+    "audio_spoken_once": true,
+    "corrected_divergence_found_while_building": [
+      "a11.turn_candidates.grid.imu_first_index: expected 500, got 0",
+      "a16.feedback_decision.input_digest: float-vs-int canonicalization; fixed by using int decision_time_ms 5900"
+    ]
+  },
+  "notes": [
+    "independent A17 adapter on the 7B fixed stream; A00 is still A00-B7-RETRY1-PREP-1 candidate (ready=false dispatch_enabled=false) and A00-B7-RETRY1-FREEZE-1 did not close A17-01/A17-03.",
+    "production takeover remains disabled: qualified_takeover_paths=[]",
+    "feedback_evidence is a synthetic A16 ROM evidence fixture used only for chain wiring, not a measured ROM result.",
+    "A11/A16/A09 ports remain narrow; see docs/modules/A17.md §23–27 and round3 README."
+  ]
+}

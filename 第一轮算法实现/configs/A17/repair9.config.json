@@ -1,0 +1,46 @@
+{
+ "schema_version": "a17.batch7_09.repair9.config.v1",
+ "role": "A17",
+ "delivery_version": "A17-B7C-REPAIR9-R1",
+ "date": "2026-12-23",
+ "scope": "batch7_09 Standards 1 only: first-packet loss + initial jump + delta + swap; D2 deferred",
+ "review": "reports/codex_review/batch7_09/三角色补修验收.md",
+ "changed": [
+  "deployment/src/ingest_state.mjs",
+  "deployment/src/detector_stream.mjs"
+ ],
+ "fix": {
+  "Standards1": "IngestState adds source_block_id shared per pushBlock (WeakMap persists pending). DetectorState does not infer origin from t0: calibrates seq origin only from a source_block containing all required channels (origin=that block seq_start per channel, u32); sourceOrderMs=u32(seq-origin)*1000/fs. Uncalibrated multi-source-block batch throws source_order_unresolvable + diagnostics."
+ },
+ "checks": {
+  "new_regressions": "7/7",
+  "node_tests": "124/124",
+  "pytest": "51 passed",
+  "order_equal": "36/36",
+  "verify_exit_before": 1,
+  "verify_exit_after": 0,
+  "verify_failed": [],
+  "verify08_failed": [],
+  "verify07_failed": [],
+  "clock_equal": "30/30",
+  "start_equal": "45/45",
+  "seq08_equal": "36/36",
+  "replay100": "100/100 450000 packets 360000 boxes 3165 candidates 0 err/write",
+  "rollback_mode": "30/30",
+  "round3": "18/18",
+  "round2": "33/33",
+  "7a": "86/86",
+  "7b": "29/29",
+  "7c": "23/23",
+  "export": "16/16"
+ },
+ "evidence": "experiments/A17/batch7_09",
+ "qualified_takeover_paths": [],
+ "production_takeover_enabled": false,
+ "deferred": [
+  "D2 chain integration",
+  "A17-01 full chain",
+  "A18/A19",
+  "real device/video/audio"
+ ]
+}

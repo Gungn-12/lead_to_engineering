@@ -1,0 +1,20 @@
+{
+  "allowed_prefixes": [
+    "smartmuscle/classification/",
+    "models/A10/",
+    "tests/unit/A10/",
+    "docs/modules/A10.md",
+    "experiments/A10/",
+    "configs/A10/",
+    "reports/handoff/A10_交接报告.md"
+  ],
+  "batch5_start_local": "2026-12-21T06:54:00+08:00",
+  "checked_local": "2026-12-21T07:08:25.434884+08:00",
+  "delivered_files_count_before_manifest": 343,
+  "module_version": "A10-B5-R1",
+  "note": "All writes in this turn are in the A10 task-authorised paths. Old batch-4 models and root manifest/config are preserved. This mtime audit does not attribute pre-existing/parallel writes outside A10.",
+  "outside_allowed_prefixes": [],
+  "own_cache_files_found": [],
+  "owned_files_modified_since_batch5_start": 93,
+  "schema_version": "a10.batch5.scope_audit.v1"
+}

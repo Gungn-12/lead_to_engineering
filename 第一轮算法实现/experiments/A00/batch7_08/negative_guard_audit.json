@@ -1,0 +1,57 @@
+{
+  "all_rejected_before_downstream": true,
+  "named_copy_chunks": {
+    "a08_or_a09_called": false,
+    "hit": {
+      "detector": 0,
+      "ledger": 0
+    },
+    "reason": "A03 manifest binding mismatch: resolved_source_paths(raw_emg, raw_imu, raw_flex, sessions_dir); refusing before A02/A08/A09 state",
+    "rejected": true
+  },
+  "named_copy_offline": {
+    "a08_or_a09_called": false,
+    "hit": {
+      "detector": 0,
+      "ledger": 0
+    },
+    "reason": "A03 manifest binding mismatch: resolved_source_paths(raw_emg, raw_imu, raw_flex, sessions_dir); refusing before A02/A08/A09 state",
+    "rejected": true
+  },
+  "other_symlink_chunks": {
+    "a08_or_a09_called": false,
+    "hit": {
+      "detector": 0,
+      "ledger": 0
+    },
+    "reason": "A03 manifest binding mismatch: resolved_source_paths(raw_emg, raw_imu, raw_flex, sessions_dir); refusing before A02/A08/A09 state",
+    "rejected": true
+  },
+  "other_symlink_offline": {
+    "a08_or_a09_called": false,
+    "hit": {
+      "detector": 0,
+      "ledger": 0
+    },
+    "reason": "A03 manifest binding mismatch: resolved_source_paths(raw_emg, raw_imu, raw_flex, sessions_dir); refusing before A02/A08/A09 state",
+    "rejected": true
+  },
+  "shifted_origin_chunks": {
+    "a08_or_a09_called": false,
+    "hit": {
+      "detector": 0,
+      "ledger": 0
+    },
+    "reason": "channel alignment unsupported: imu: channel origin 40000.0 ms is not the common zero origin; imu: coverage_right 360000.0 != derived actual end 400000.0; channel origins differ: {'emg': 0.0, 'imu': 40000.0, 'flex': 0.0}; channel coverage rights differ: {'emg': 360000.0, 'imu': 400000.0, 'flex': 360000.0}; refusing before A08/A09 (no numeric-only re-zeroing)",
+    "rejected": true
+  },
+  "shifted_origin_offline": {
+    "a08_or_a09_called": false,
+    "hit": {
+      "detector": 0,
+      "ledger": 0
+    },
+    "reason": "channel alignment unsupported: imu: channel origin 40000.0 ms is not the common zero origin; imu: coverage_right 360000.0 != derived actual end 400000.0; channel origins differ: {'emg': 0.0, 'imu': 40000.0, 'flex': 0.0}; channel coverage rights differ: {'emg': 360000.0, 'imu': 400000.0, 'flex': 360000.0}; refusing before A08/A09 (no numeric-only re-zeroing)",
+    "rejected": true
+  }
+}

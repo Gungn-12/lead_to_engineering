@@ -1,0 +1,30 @@
+{
+  "checks": {
+    "control.insert": true,
+    "A11.insert": true,
+    "control.replace": true,
+    "A11.replace": true,
+    "A11.session": true,
+    "control.event_record": true,
+    "A11.event_record": true,
+    "control.record_event": true,
+    "A11.record_event": true,
+    "control.decode": true,
+    "control.order": true,
+    "control.signal": true,
+    "A17.cut52": true,
+    "A17.cut53": true,
+    "control.native": true
+  },
+  "failed": [],
+  "synthetic_A00_rejected": {
+    "half_offline": true,
+    "half_chunks": true,
+    "nonfinite_offline": true,
+    "nonfinite_chunks": true,
+    "right_nan_offline": true,
+    "right_nan_chunks": true
+  },
+  "matched": 36,
+  "candidate_matches": 36
+}

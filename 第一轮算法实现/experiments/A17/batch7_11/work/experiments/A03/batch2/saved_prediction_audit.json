@@ -1,0 +1,3637 @@
+{
+  "auto_segment": {
+    "boundary_flag_agreement": {
+      "checked_predictions": 9310,
+      "first_mismatches": [],
+      "mismatches": 0,
+      "missing_in_recompute": 0
+    },
+    "detectors": [
+      "三路",
+      "FLEX",
+      "三路加FLEX拆分"
+    ],
+    "results": [
+      {
+        "by_exercise": [
+          {
+            "count_mae_per_session": 1.25,
+            "double_boundary_f1": 0.9443099273607748,
+            "double_boundary_tp": 585,
+            "exercise": "bench",
+            "joint_f1": 0.9233252623083131,
+            "joint_tp": 572,
+            "n_pred": 607,
+            "n_ref": 632
+          },
+          {
+            "count_mae_per_session": 0.75,
+            "double_boundary_f1": 0.967843137254902,
+            "double_boundary_tp": 617,
+            "exercise": "curl",
+            "joint_f1": 0.967843137254902,
+            "joint_tp": 617,
+            "n_pred": 630,
+            "n_ref": 645
+          },
+          {
+            "count_mae_per_session": 0.95,
+            "double_boundary_f1": 0.9581689029202841,
+            "double_boundary_tp": 607,
+            "exercise": "fly",
+            "joint_f1": 0.9581689029202841,
+            "joint_tp": 607,
+            "n_pred": 624,
+            "n_ref": 643
+          },
+          {
+            "count_mae_per_session": 0.5,
+            "double_boundary_f1": 0.9774557165861514,
+            "double_boundary_tp": 607,
+            "exercise": "lateral_raise",
+            "joint_f1": 0.9774557165861514,
+            "joint_tp": 607,
+            "n_pred": 616,
+            "n_ref": 626
+          },
+          {
+            "count_mae_per_session": 1.25,
+            "double_boundary_f1": 0.9422294548413345,
+            "double_boundary_tp": 579,
+            "exercise": "shoulder_press",
+            "joint_f1": 0.8624898291293734,
+            "joint_tp": 530,
+            "n_pred": 602,
+            "n_ref": 627
+          }
+        ],
+        "code": "B",
+        "count_mae_per_session": 0.94,
+        "counts": {
+          "class_scored": true,
+          "double_boundary_fn": 178,
+          "double_boundary_fp": 84,
+          "double_boundary_tp": 2995,
+          "joint_fn": 240,
+          "joint_fp": 146,
+          "joint_tp": 2933,
+          "n_pred": 3079,
+          "n_pred_raw": 3079,
+          "n_pred_rejected": 0,
+          "n_ref": 3173,
+          "start_fn": 94,
+          "start_fp": 0,
+          "start_matched": 3079,
+          "start_tp": 3079,
+          "tail": 84
+        },
+        "detector": "三路",
+        "double_boundary_f1": 0.9580934101087651,
+        "double_boundary_tp": 2995,
+        "joint_f1": 0.9382597568777991,
+        "joint_precision": 0.952582007145177,
+        "joint_recall": 0.9243618027103687,
+        "joint_tp": 2933,
+        "n_pred": 3079,
+        "n_pred_raw": 3079,
+        "n_ref": 3173,
+        "rejection_rate": {
+          "definition": "rejected predictions / all raw predictions",
+          "denominator": 3079,
+          "numerator": 0,
+          "reason": null,
+          "value": 0.0
+        },
+        "start_f1": 0.9849648112603967,
+        "start_matched": 3079,
+        "subject_counts": {
+          "SIM01": {
+            "n_pred": 156,
+            "n_ref": 158,
+            "tp": 154
+          },
+          "SIM02": {
+            "n_pred": 149,
+            "n_ref": 154,
+            "tp": 123
+          },
+          "SIM03": {
+            "n_pred": 159,
+            "n_ref": 161,
+            "tp": 157
+          },
+          "SIM04": {
+            "n_pred": 151,
+            "n_ref": 156,
+            "tp": 146
+          },
+          "SIM05": {
+            "n_pred": 142,
+            "n_ref": 159,
+            "tp": 132
+          },
+          "SIM06": {
+            "n_pred": 152,
+            "n_ref": 154,
+            "tp": 150
+          },
+          "SIM07": {
+            "n_pred": 152,
+            "n_ref": 157,
+            "tp": 147
+          },
+          "SIM08": {
+            "n_pred": 149,
+            "n_ref": 160,
+            "tp": 140
+          },
+          "SIM09": {
+            "n_pred": 148,
+            "n_ref": 151,
+            "tp": 145
+          },
+          "SIM10": {
+            "n_pred": 144,
+            "n_ref": 148,
+            "tp": 127
+          },
+          "SIM11": {
+            "n_pred": 156,
+            "n_ref": 163,
+            "tp": 149
+          },
+          "SIM12": {
+            "n_pred": 154,
+            "n_ref": 158,
+            "tp": 139
+          },
+          "SIM13": {
+            "n_pred": 155,
+            "n_ref": 158,
+            "tp": 152
+          },
+          "SIM14": {
+            "n_pred": 164,
+            "n_ref": 167,
+            "tp": 161
+          },
+          "SIM15": {
+            "n_pred": 157,
+            "n_ref": 165,
+            "tp": 132
+          },
+          "SIM16": {
+            "n_pred": 159,
+            "n_ref": 159,
+            "tp": 159
+          },
+          "SIM17": {
+            "n_pred": 155,
+            "n_ref": 158,
+            "tp": 152
+          },
+          "SIM18": {
+            "n_pred": 155,
+            "n_ref": 157,
+            "tp": 153
+          },
+          "SIM19": {
+            "n_pred": 159,
+            "n_ref": 164,
+            "tp": 155
+          },
+          "SIM20": {
+            "n_pred": 163,
+            "n_ref": 166,
+            "tp": 160
+          }
+        },
+        "tail": 84,
+        "timing_ms": {
+          "offset": {
+            "bias_ms": 88.90808704124716,
+            "mae_ms": 125.58103280285808,
+            "max_abs_ms": 9408.0,
+            "n": 3079,
+            "p95_abs_ms": 112.0
+          },
+          "onset": {
+            "bias_ms": -1.2003897369275738,
+            "mae_ms": 29.543358233192595,
+            "max_abs_ms": 222.0,
+            "n": 3079,
+            "p95_abs_ms": 76.0
+          },
+          "turn": {
+            "bias_ms": null,
+            "mae_ms": null,
+            "max_abs_ms": null,
+            "n": 0,
+            "p95_abs_ms": null,
+            "reason": "turn_timestamp_not_provided"
+          }
+        }
+      },
+      {
+        "by_exercise": [
+          {
+            "count_mae_per_session": 1.25,
+            "double_boundary_f1": 0.9443099273607748,
+            "double_boundary_tp": 585,
+            "exercise": "bench",
+            "joint_f1": 0.9249394673123487,
+            "joint_tp": 573,
+            "n_pred": 607,
+            "n_ref": 632
+          },
+          {
+            "count_mae_per_session": 0.75,
+            "double_boundary_f1": 0.967843137254902,
+            "double_boundary_tp": 617,
+            "exercise": "curl",
+            "joint_f1": 0.967843137254902,
+            "joint_tp": 617,
+            "n_pred": 630,
+            "n_ref": 645
+          },
+          {
+            "count_mae_per_session": 0.95,
+            "double_boundary_f1": 0.9581689029202841,
+            "double_boundary_tp": 607,
+            "exercise": "fly",
+            "joint_f1": 0.9581689029202841,
+            "joint_tp": 607,
+            "n_pred": 624,
+            "n_ref": 643
+          },
+          {
+            "count_mae_per_session": 0.5,
+            "double_boundary_f1": 0.9774557165861514,
+            "double_boundary_tp": 607,
+            "exercise": "lateral_raise",
+            "joint_f1": 0.9774557165861514,
+            "joint_tp": 607,
+            "n_pred": 616,
+            "n_ref": 626
+          },
+          {
+            "count_mae_per_session": 1.25,
+            "double_boundary_f1": 0.9422294548413345,
+            "double_boundary_tp": 579,
+            "exercise": "shoulder_press",
+            "joint_f1": 0.8771358828315704,
+            "joint_tp": 539,
+            "n_pred": 602,
+            "n_ref": 627
+          }
+        ],
+        "code": "BP",
+        "count_mae_per_session": 0.94,
+        "counts": {
+          "class_scored": true,
+          "double_boundary_fn": 178,
+          "double_boundary_fp": 84,
+          "double_boundary_tp": 2995,
+          "joint_fn": 230,
+          "joint_fp": 136,
+          "joint_tp": 2943,
+          "n_pred": 3079,
+          "n_pred_raw": 3079,
+          "n_pred_rejected": 0,
+          "n_ref": 3173,
+          "start_fn": 94,
+          "start_fp": 0,
+          "start_matched": 3079,
+          "start_tp": 3079,
+          "tail": 84
+        },
+        "detector": "三路",
+        "double_boundary_f1": 0.9580934101087651,
+        "double_boundary_tp": 2995,
+        "joint_f1": 0.9414587332053743,
+        "joint_precision": 0.9558298148749594,
+        "joint_recall": 0.9275133942641034,
+        "joint_tp": 2943,
+        "n_pred": 3079,
+        "n_pred_raw": 3079,
+        "n_ref": 3173,
+        "rejection_rate": {
+          "definition": "rejected predictions / all raw predictions",
+          "denominator": 3079,
+          "numerator": 0,
+          "reason": null,
+          "value": 0.0
+        },
+        "start_f1": 0.9849648112603967,
+        "start_matched": 3079,
+        "subject_counts": {
+          "SIM01": {
+            "n_pred": 156,
+            "n_ref": 158,
+            "tp": 154
+          },
+          "SIM02": {
+            "n_pred": 149,
+            "n_ref": 154,
+            "tp": 124
+          },
+          "SIM03": {
+            "n_pred": 159,
+            "n_ref": 161,
+            "tp": 157
+          },
+          "SIM04": {
+            "n_pred": 151,
+            "n_ref": 156,
+            "tp": 146
+          },
+          "SIM05": {
+            "n_pred": 142,
+            "n_ref": 159,
+            "tp": 132
+          },
+          "SIM06": {
+            "n_pred": 152,
+            "n_ref": 154,
+            "tp": 150
+          },
+          "SIM07": {
+            "n_pred": 152,
+            "n_ref": 157,
+            "tp": 147
+          },
+          "SIM08": {
+            "n_pred": 149,
+            "n_ref": 160,
+            "tp": 140
+          },
+          "SIM09": {
+            "n_pred": 148,
+            "n_ref": 151,
+            "tp": 145
+          },
+          "SIM10": {
+            "n_pred": 144,
+            "n_ref": 148,
+            "tp": 132
+          },
+          "SIM11": {
+            "n_pred": 156,
+            "n_ref": 163,
+            "tp": 149
+          },
+          "SIM12": {
+            "n_pred": 154,
+            "n_ref": 158,
+            "tp": 143
+          },
+          "SIM13": {
+            "n_pred": 155,
+            "n_ref": 158,
+            "tp": 152
+          },
+          "SIM14": {
+            "n_pred": 164,
+            "n_ref": 167,
+            "tp": 161
+          },
+          "SIM15": {
+            "n_pred": 157,
+            "n_ref": 165,
+            "tp": 136
+          },
+          "SIM16": {
+            "n_pred": 159,
+            "n_ref": 159,
+            "tp": 159
+          },
+          "SIM17": {
+            "n_pred": 155,
+            "n_ref": 158,
+            "tp": 148
+          },
+          "SIM18": {
+            "n_pred": 155,
+            "n_ref": 157,
+            "tp": 153
+          },
+          "SIM19": {
+            "n_pred": 159,
+            "n_ref": 164,
+            "tp": 155
+          },
+          "SIM20": {
+            "n_pred": 163,
+            "n_ref": 166,
+            "tp": 160
+          }
+        },
+        "tail": 84,
+        "timing_ms": {
+          "offset": {
+            "bias_ms": 88.90808704124716,
+            "mae_ms": 125.58103280285808,
+            "max_abs_ms": 9408.0,
+            "n": 3079,
+            "p95_abs_ms": 112.0
+          },
+          "onset": {
+            "bias_ms": -1.2003897369275738,
+            "mae_ms": 29.543358233192595,
+            "max_abs_ms": 222.0,
+            "n": 3079,
+            "p95_abs_ms": 76.0
+          },
+          "turn": {
+            "bias_ms": null,
+            "mae_ms": null,
+            "max_abs_ms": null,
+            "n": 0,
+            "p95_abs_ms": null,
+            "reason": "turn_timestamp_not_provided"
+          }
+        }
+      },
+      {
+        "by_exercise": [
+          {
+            "count_mae_per_session": 1.25,
+            "double_boundary_f1": 0.9443099273607748,
+            "double_boundary_tp": 585,
+            "exercise": "bench",
+            "joint_f1": 0.9136400322841001,
+            "joint_tp": 566,
+            "n_pred": 607,
+            "n_ref": 632
+          },
+          {
+            "count_mae_per_session": 0.75,
+            "double_boundary_f1": 0.967843137254902,
+            "double_boundary_tp": 617,
+            "exercise": "curl",
+            "joint_f1": 0.967843137254902,
+            "joint_tp": 617,
+            "n_pred": 630,
+            "n_ref": 645
+          },
+          {
+            "count_mae_per_session": 0.95,
+            "double_boundary_f1": 0.9581689029202841,
+            "double_boundary_tp": 607,
+            "exercise": "fly",
+            "joint_f1": 0.9123914759273876,
+            "joint_tp": 578,
+            "n_pred": 624,
+            "n_ref": 643
+          },
+          {
+            "count_mae_per_session": 0.5,
+            "double_boundary_f1": 0.9774557165861514,
+            "double_boundary_tp": 607,
+            "exercise": "lateral_raise",
+            "joint_f1": 0.9774557165861514,
+            "joint_tp": 607,
+            "n_pred": 616,
+            "n_ref": 626
+          },
+          {
+            "count_mae_per_session": 1.25,
+            "double_boundary_f1": 0.9422294548413345,
+            "double_boundary_tp": 579,
+            "exercise": "shoulder_press",
+            "joint_f1": 0.9096826688364524,
+            "joint_tp": 559,
+            "n_pred": 602,
+            "n_ref": 627
+          }
+        ],
+        "code": "SP",
+        "count_mae_per_session": 0.94,
+        "counts": {
+          "class_scored": true,
+          "double_boundary_fn": 178,
+          "double_boundary_fp": 84,
+          "double_boundary_tp": 2995,
+          "joint_fn": 246,
+          "joint_fp": 152,
+          "joint_tp": 2927,
+          "n_pred": 3079,
+          "n_pred_raw": 3079,
+          "n_pred_rejected": 0,
+          "n_ref": 3173,
+          "start_fn": 94,
+          "start_fp": 0,
+          "start_matched": 3079,
+          "start_tp": 3079,
+          "tail": 84
+        },
+        "detector": "三路",
+        "double_boundary_f1": 0.9580934101087651,
+        "double_boundary_tp": 2995,
+        "joint_f1": 0.936340371081254,
+        "joint_precision": 0.9506333225073076,
+        "joint_recall": 0.9224708477781279,
+        "joint_tp": 2927,
+        "n_pred": 3079,
+        "n_pred_raw": 3079,
+        "n_ref": 3173,
+        "rejection_rate": {
+          "definition": "rejected predictions / all raw predictions",
+          "denominator": 3079,
+          "numerator": 0,
+          "reason": null,
+          "value": 0.0
+        },
+        "start_f1": 0.9849648112603967,
+        "start_matched": 3079,
+        "subject_counts": {
+          "SIM01": {
+            "n_pred": 156,
+            "n_ref": 158,
+            "tp": 154
+          },
+          "SIM02": {
+            "n_pred": 149,
+            "n_ref": 154,
+            "tp": 144
+          },
+          "SIM03": {
+            "n_pred": 159,
+            "n_ref": 161,
+            "tp": 157
+          },
+          "SIM04": {
+            "n_pred": 151,
+            "n_ref": 156,
+            "tp": 145
+          },
+          "SIM05": {
+            "n_pred": 142,
+            "n_ref": 159,
+            "tp": 131
+          },
+          "SIM06": {
+            "n_pred": 152,
+            "n_ref": 154,
+            "tp": 149
+          },
+          "SIM07": {
+            "n_pred": 152,
+            "n_ref": 157,
+            "tp": 147
+          },
+          "SIM08": {
+            "n_pred": 149,
+            "n_ref": 160,
+            "tp": 140
+          },
+          "SIM09": {
+            "n_pred": 148,
+            "n_ref": 151,
+            "tp": 145
+          },
+          "SIM10": {
+            "n_pred": 144,
+            "n_ref": 148,
+            "tp": 140
+          },
+          "SIM11": {
+            "n_pred": 156,
+            "n_ref": 163,
+            "tp": 124
+          },
+          "SIM12": {
+            "n_pred": 154,
+            "n_ref": 158,
+            "tp": 149
+          },
+          "SIM13": {
+            "n_pred": 155,
+            "n_ref": 158,
+            "tp": 151
+          },
+          "SIM14": {
+            "n_pred": 164,
+            "n_ref": 167,
+            "tp": 161
+          },
+          "SIM15": {
+            "n_pred": 157,
+            "n_ref": 165,
+            "tp": 146
+          },
+          "SIM16": {
+            "n_pred": 159,
+            "n_ref": 159,
+            "tp": 150
+          },
+          "SIM17": {
+            "n_pred": 155,
+            "n_ref": 158,
+            "tp": 131
+          },
+          "SIM18": {
+            "n_pred": 155,
+            "n_ref": 157,
+            "tp": 153
+          },
+          "SIM19": {
+            "n_pred": 159,
+            "n_ref": 164,
+            "tp": 155
+          },
+          "SIM20": {
+            "n_pred": 163,
+            "n_ref": 166,
+            "tp": 155
+          }
+        },
+        "tail": 84,
+        "timing_ms": {
+          "offset": {
+            "bias_ms": 88.90808704124716,
+            "mae_ms": 125.58103280285808,
+            "max_abs_ms": 9408.0,
+            "n": 3079,
+            "p95_abs_ms": 112.0
+          },
+          "onset": {
+            "bias_ms": -1.2003897369275738,
+            "mae_ms": 29.543358233192595,
+            "max_abs_ms": 222.0,
+            "n": 3079,
+            "p95_abs_ms": 76.0
+          },
+          "turn": {
+            "bias_ms": null,
+            "mae_ms": null,
+            "max_abs_ms": null,
+            "n": 0,
+            "p95_abs_ms": null,
+            "reason": "turn_timestamp_not_provided"
+          }
+        }
+      },
+      {
+        "by_exercise": [
+          {
+            "count_mae_per_session": 1.05,
+            "double_boundary_f1": 0.9509251810136766,
+            "double_boundary_tp": 591,
+            "exercise": "bench",
+            "joint_f1": 0.9267900241351569,
+            "joint_tp": 576,
+            "n_pred": 611,
+            "n_ref": 632
+          },
+          {
+            "count_mae_per_session": 1.1,
+            "double_boundary_f1": 0.9511041009463722,
+            "double_boundary_tp": 603,
+            "exercise": "curl",
+            "joint_f1": 0.9511041009463722,
+            "joint_tp": 603,
+            "n_pred": 623,
+            "n_ref": 645
+          },
+          {
+            "count_mae_per_session": 1.1,
+            "double_boundary_f1": 0.9477848101265823,
+            "double_boundary_tp": 599,
+            "exercise": "fly",
+            "joint_f1": 0.9477848101265823,
+            "joint_tp": 599,
+            "n_pred": 621,
+            "n_ref": 643
+          },
+          {
+            "count_mae_per_session": 0.0,
+            "double_boundary_f1": 1.0,
+            "double_boundary_tp": 626,
+            "exercise": "lateral_raise",
+            "joint_f1": 1.0,
+            "joint_tp": 626,
+            "n_pred": 626,
+            "n_ref": 626
+          },
+          {
+            "count_mae_per_session": 0.8,
+            "double_boundary_f1": 0.962843295638126,
+            "double_boundary_tp": 596,
+            "exercise": "shoulder_press",
+            "joint_f1": 0.8820678513731826,
+            "joint_tp": 546,
+            "n_pred": 611,
+            "n_ref": 627
+          }
+        ],
+        "code": "B",
+        "count_mae_per_session": 0.81,
+        "counts": {
+          "class_scored": true,
+          "double_boundary_fn": 158,
+          "double_boundary_fp": 77,
+          "double_boundary_tp": 3015,
+          "joint_fn": 223,
+          "joint_fp": 142,
+          "joint_tp": 2950,
+          "n_pred": 3092,
+          "n_pred_raw": 3092,
+          "n_pred_rejected": 0,
+          "n_ref": 3173,
+          "start_fn": 81,
+          "start_fp": 0,
+          "start_matched": 3092,
+          "start_tp": 3092,
+          "tail": 77
+        },
+        "detector": "FLEX",
+        "double_boundary_f1": 0.9624900239425379,
+        "double_boundary_tp": 3015,
+        "joint_f1": 0.9417398244213887,
+        "joint_precision": 0.9540750323415266,
+        "joint_recall": 0.9297195083517176,
+        "joint_tp": 2950,
+        "n_pred": 3092,
+        "n_pred_raw": 3092,
+        "n_ref": 3173,
+        "rejection_rate": {
+          "definition": "rejected predictions / all raw predictions",
+          "denominator": 3092,
+          "numerator": 0,
+          "reason": null,
+          "value": 0.0
+        },
+        "start_f1": 0.9870710295291301,
+        "start_matched": 3092,
+        "subject_counts": {
+          "SIM01": {
+            "n_pred": 158,
+            "n_ref": 158,
+            "tp": 158
+          },
+          "SIM02": {
+            "n_pred": 148,
+            "n_ref": 154,
+            "tp": 122
+          },
+          "SIM03": {
+            "n_pred": 161,
+            "n_ref": 161,
+            "tp": 161
+          },
+          "SIM04": {
+            "n_pred": 155,
+            "n_ref": 156,
+            "tp": 154
+          },
+          "SIM05": {
+            "n_pred": 156,
+            "n_ref": 159,
+            "tp": 153
+          },
+          "SIM06": {
+            "n_pred": 153,
+            "n_ref": 154,
+            "tp": 152
+          },
+          "SIM07": {
+            "n_pred": 151,
+            "n_ref": 157,
+            "tp": 145
+          },
+          "SIM08": {
+            "n_pred": 154,
+            "n_ref": 160,
+            "tp": 150
+          },
+          "SIM09": {
+            "n_pred": 146,
+            "n_ref": 151,
+            "tp": 141
+          },
+          "SIM10": {
+            "n_pred": 139,
+            "n_ref": 148,
+            "tp": 116
+          },
+          "SIM11": {
+            "n_pred": 158,
+            "n_ref": 163,
+            "tp": 154
+          },
+          "SIM12": {
+            "n_pred": 150,
+            "n_ref": 158,
+            "tp": 129
+          },
+          "SIM13": {
+            "n_pred": 157,
+            "n_ref": 158,
+            "tp": 156
+          },
+          "SIM14": {
+            "n_pred": 165,
+            "n_ref": 167,
+            "tp": 163
+          },
+          "SIM15": {
+            "n_pred": 157,
+            "n_ref": 165,
+            "tp": 132
+          },
+          "SIM16": {
+            "n_pred": 157,
+            "n_ref": 159,
+            "tp": 155
+          },
+          "SIM17": {
+            "n_pred": 152,
+            "n_ref": 158,
+            "tp": 146
+          },
+          "SIM18": {
+            "n_pred": 156,
+            "n_ref": 157,
+            "tp": 155
+          },
+          "SIM19": {
+            "n_pred": 154,
+            "n_ref": 164,
+            "tp": 144
+          },
+          "SIM20": {
+            "n_pred": 165,
+            "n_ref": 166,
+            "tp": 164
+          }
+        },
+        "tail": 77,
+        "timing_ms": {
+          "offset": {
+            "bias_ms": 74.51487710219922,
+            "mae_ms": 117.85899094437258,
+            "max_abs_ms": 6538.0,
+            "n": 3092,
+            "p95_abs_ms": 114.0
+          },
+          "onset": {
+            "bias_ms": -1.1455368693402328,
+            "mae_ms": 35.57503234152652,
+            "max_abs_ms": 298.0,
+            "n": 3092,
+            "p95_abs_ms": 94.0
+          },
+          "turn": {
+            "bias_ms": null,
+            "mae_ms": null,
+            "max_abs_ms": null,
+            "n": 0,
+            "p95_abs_ms": null,
+            "reason": "turn_timestamp_not_provided"
+          }
+        }
+      },
+      {
+        "by_exercise": [
+          {
+            "count_mae_per_session": 1.05,
+            "double_boundary_f1": 0.9509251810136766,
+            "double_boundary_tp": 591,
+            "exercise": "bench",
+            "joint_f1": 0.9348350764279968,
+            "joint_tp": 581,
+            "n_pred": 611,
+            "n_ref": 632
+          },
+          {
+            "count_mae_per_session": 1.1,
+            "double_boundary_f1": 0.9511041009463722,
+            "double_boundary_tp": 603,
+            "exercise": "curl",
+            "joint_f1": 0.9511041009463722,
+            "joint_tp": 603,
+            "n_pred": 623,
+            "n_ref": 645
+          },
+          {
+            "count_mae_per_session": 1.1,
+            "double_boundary_f1": 0.9477848101265823,
+            "double_boundary_tp": 599,
+            "exercise": "fly",
+            "joint_f1": 0.9477848101265823,
+            "joint_tp": 599,
+            "n_pred": 621,
+            "n_ref": 643
+          },
+          {
+            "count_mae_per_session": 0.0,
+            "double_boundary_f1": 1.0,
+            "double_boundary_tp": 626,
+            "exercise": "lateral_raise",
+            "joint_f1": 1.0,
+            "joint_tp": 626,
+            "n_pred": 626,
+            "n_ref": 626
+          },
+          {
+            "count_mae_per_session": 0.8,
+            "double_boundary_f1": 0.962843295638126,
+            "double_boundary_tp": 596,
+            "exercise": "shoulder_press",
+            "joint_f1": 0.8949919224555735,
+            "joint_tp": 554,
+            "n_pred": 611,
+            "n_ref": 627
+          }
+        ],
+        "code": "BP",
+        "count_mae_per_session": 0.81,
+        "counts": {
+          "class_scored": true,
+          "double_boundary_fn": 158,
+          "double_boundary_fp": 77,
+          "double_boundary_tp": 3015,
+          "joint_fn": 210,
+          "joint_fp": 129,
+          "joint_tp": 2963,
+          "n_pred": 3092,
+          "n_pred_raw": 3092,
+          "n_pred_rejected": 0,
+          "n_ref": 3173,
+          "start_fn": 81,
+          "start_fp": 0,
+          "start_matched": 3092,
+          "start_tp": 3092,
+          "tail": 77
+        },
+        "detector": "FLEX",
+        "double_boundary_f1": 0.9624900239425379,
+        "double_boundary_tp": 3015,
+        "joint_f1": 0.9458898643256185,
+        "joint_precision": 0.9582794307891332,
+        "joint_recall": 0.9338165773715726,
+        "joint_tp": 2963,
+        "n_pred": 3092,
+        "n_pred_raw": 3092,
+        "n_ref": 3173,
+        "rejection_rate": {
+          "definition": "rejected predictions / all raw predictions",
+          "denominator": 3092,
+          "numerator": 0,
+          "reason": null,
+          "value": 0.0
+        },
+        "start_f1": 0.9870710295291301,
+        "start_matched": 3092,
+        "subject_counts": {
+          "SIM01": {
+            "n_pred": 158,
+            "n_ref": 158,
+            "tp": 158
+          },
+          "SIM02": {
+            "n_pred": 148,
+            "n_ref": 154,
+            "tp": 122
+          },
+          "SIM03": {
+            "n_pred": 161,
+            "n_ref": 161,
+            "tp": 161
+          },
+          "SIM04": {
+            "n_pred": 155,
+            "n_ref": 156,
+            "tp": 154
+          },
+          "SIM05": {
+            "n_pred": 156,
+            "n_ref": 159,
+            "tp": 153
+          },
+          "SIM06": {
+            "n_pred": 153,
+            "n_ref": 154,
+            "tp": 152
+          },
+          "SIM07": {
+            "n_pred": 151,
+            "n_ref": 157,
+            "tp": 145
+          },
+          "SIM08": {
+            "n_pred": 154,
+            "n_ref": 160,
+            "tp": 150
+          },
+          "SIM09": {
+            "n_pred": 146,
+            "n_ref": 151,
+            "tp": 141
+          },
+          "SIM10": {
+            "n_pred": 139,
+            "n_ref": 148,
+            "tp": 125
+          },
+          "SIM11": {
+            "n_pred": 158,
+            "n_ref": 163,
+            "tp": 154
+          },
+          "SIM12": {
+            "n_pred": 150,
+            "n_ref": 158,
+            "tp": 134
+          },
+          "SIM13": {
+            "n_pred": 157,
+            "n_ref": 158,
+            "tp": 156
+          },
+          "SIM14": {
+            "n_pred": 165,
+            "n_ref": 167,
+            "tp": 163
+          },
+          "SIM15": {
+            "n_pred": 157,
+            "n_ref": 165,
+            "tp": 135
+          },
+          "SIM16": {
+            "n_pred": 157,
+            "n_ref": 159,
+            "tp": 155
+          },
+          "SIM17": {
+            "n_pred": 152,
+            "n_ref": 158,
+            "tp": 142
+          },
+          "SIM18": {
+            "n_pred": 156,
+            "n_ref": 157,
+            "tp": 155
+          },
+          "SIM19": {
+            "n_pred": 154,
+            "n_ref": 164,
+            "tp": 144
+          },
+          "SIM20": {
+            "n_pred": 165,
+            "n_ref": 166,
+            "tp": 164
+          }
+        },
+        "tail": 77,
+        "timing_ms": {
+          "offset": {
+            "bias_ms": 74.51487710219922,
+            "mae_ms": 117.85899094437258,
+            "max_abs_ms": 6538.0,
+            "n": 3092,
+            "p95_abs_ms": 114.0
+          },
+          "onset": {
+            "bias_ms": -1.1455368693402328,
+            "mae_ms": 35.57503234152652,
+            "max_abs_ms": 298.0,
+            "n": 3092,
+            "p95_abs_ms": 94.0
+          },
+          "turn": {
+            "bias_ms": null,
+            "mae_ms": null,
+            "max_abs_ms": null,
+            "n": 0,
+            "p95_abs_ms": null,
+            "reason": "turn_timestamp_not_provided"
+          }
+        }
+      },
+      {
+        "by_exercise": [
+          {
+            "count_mae_per_session": 1.05,
+            "double_boundary_f1": 0.9509251810136766,
+            "double_boundary_tp": 591,
+            "exercise": "bench",
+            "joint_f1": 0.9203539823008849,
+            "joint_tp": 572,
+            "n_pred": 611,
+            "n_ref": 632
+          },
+          {
+            "count_mae_per_session": 1.1,
+            "double_boundary_f1": 0.9511041009463722,
+            "double_boundary_tp": 603,
+            "exercise": "curl",
+            "joint_f1": 0.9511041009463722,
+            "joint_tp": 603,
+            "n_pred": 623,
+            "n_ref": 645
+          },
+          {
+            "count_mae_per_session": 1.1,
+            "double_boundary_f1": 0.9477848101265823,
+            "double_boundary_tp": 599,
+            "exercise": "fly",
+            "joint_f1": 0.9018987341772152,
+            "joint_tp": 570,
+            "n_pred": 621,
+            "n_ref": 643
+          },
+          {
+            "count_mae_per_session": 0.0,
+            "double_boundary_f1": 1.0,
+            "double_boundary_tp": 626,
+            "exercise": "lateral_raise",
+            "joint_f1": 1.0,
+            "joint_tp": 626,
+            "n_pred": 626,
+            "n_ref": 626
+          },
+          {
+            "count_mae_per_session": 0.8,
+            "double_boundary_f1": 0.962843295638126,
+            "double_boundary_tp": 596,
+            "exercise": "shoulder_press",
+            "joint_f1": 0.9273021001615509,
+            "joint_tp": 574,
+            "n_pred": 611,
+            "n_ref": 627
+          }
+        ],
+        "code": "SP",
+        "count_mae_per_session": 0.81,
+        "counts": {
+          "class_scored": true,
+          "double_boundary_fn": 158,
+          "double_boundary_fp": 77,
+          "double_boundary_tp": 3015,
+          "joint_fn": 228,
+          "joint_fp": 147,
+          "joint_tp": 2945,
+          "n_pred": 3092,
+          "n_pred_raw": 3092,
+          "n_pred_rejected": 0,
+          "n_ref": 3173,
+          "start_fn": 81,
+          "start_fp": 0,
+          "start_matched": 3092,
+          "start_tp": 3092,
+          "tail": 77
+        },
+        "detector": "FLEX",
+        "double_boundary_f1": 0.9624900239425379,
+        "double_boundary_tp": 3015,
+        "joint_f1": 0.9401436552274541,
+        "joint_precision": 0.952457956015524,
+        "joint_recall": 0.9281437125748503,
+        "joint_tp": 2945,
+        "n_pred": 3092,
+        "n_pred_raw": 3092,
+        "n_ref": 3173,
+        "rejection_rate": {
+          "definition": "rejected predictions / all raw predictions",
+          "denominator": 3092,
+          "numerator": 0,
+          "reason": null,
+          "value": 0.0
+        },
+        "start_f1": 0.9870710295291301,
+        "start_matched": 3092,
+        "subject_counts": {
+          "SIM01": {
+            "n_pred": 158,
+            "n_ref": 158,
+            "tp": 158
+          },
+          "SIM02": {
+            "n_pred": 148,
+            "n_ref": 154,
+            "tp": 142
+          },
+          "SIM03": {
+            "n_pred": 161,
+            "n_ref": 161,
+            "tp": 161
+          },
+          "SIM04": {
+            "n_pred": 155,
+            "n_ref": 156,
+            "tp": 153
+          },
+          "SIM05": {
+            "n_pred": 156,
+            "n_ref": 159,
+            "tp": 153
+          },
+          "SIM06": {
+            "n_pred": 153,
+            "n_ref": 154,
+            "tp": 151
+          },
+          "SIM07": {
+            "n_pred": 151,
+            "n_ref": 157,
+            "tp": 143
+          },
+          "SIM08": {
+            "n_pred": 154,
+            "n_ref": 160,
+            "tp": 150
+          },
+          "SIM09": {
+            "n_pred": 146,
+            "n_ref": 151,
+            "tp": 141
+          },
+          "SIM10": {
+            "n_pred": 139,
+            "n_ref": 148,
+            "tp": 131
+          },
+          "SIM11": {
+            "n_pred": 158,
+            "n_ref": 163,
+            "tp": 127
+          },
+          "SIM12": {
+            "n_pred": 150,
+            "n_ref": 158,
+            "tp": 140
+          },
+          "SIM13": {
+            "n_pred": 157,
+            "n_ref": 158,
+            "tp": 156
+          },
+          "SIM14": {
+            "n_pred": 165,
+            "n_ref": 167,
+            "tp": 163
+          },
+          "SIM15": {
+            "n_pred": 157,
+            "n_ref": 165,
+            "tp": 148
+          },
+          "SIM16": {
+            "n_pred": 157,
+            "n_ref": 159,
+            "tp": 145
+          },
+          "SIM17": {
+            "n_pred": 152,
+            "n_ref": 158,
+            "tp": 124
+          },
+          "SIM18": {
+            "n_pred": 156,
+            "n_ref": 157,
+            "tp": 155
+          },
+          "SIM19": {
+            "n_pred": 154,
+            "n_ref": 164,
+            "tp": 144
+          },
+          "SIM20": {
+            "n_pred": 165,
+            "n_ref": 166,
+            "tp": 160
+          }
+        },
+        "tail": 77,
+        "timing_ms": {
+          "offset": {
+            "bias_ms": 74.51487710219922,
+            "mae_ms": 117.85899094437258,
+            "max_abs_ms": 6538.0,
+            "n": 3092,
+            "p95_abs_ms": 114.0
+          },
+          "onset": {
+            "bias_ms": -1.1455368693402328,
+            "mae_ms": 35.57503234152652,
+            "max_abs_ms": 298.0,
+            "n": 3092,
+            "p95_abs_ms": 94.0
+          },
+          "turn": {
+            "bias_ms": null,
+            "mae_ms": null,
+            "max_abs_ms": null,
+            "n": 0,
+            "p95_abs_ms": null,
+            "reason": "turn_timestamp_not_provided"
+          }
+        }
+      },
+      {
+        "by_exercise": [
+          {
+            "count_mae_per_session": 0.55,
+            "double_boundary_f1": 0.9736632083000798,
+            "double_boundary_tp": 610,
+            "exercise": "bench",
+            "joint_f1": 0.9497206703910615,
+            "joint_tp": 595,
+            "n_pred": 621,
+            "n_ref": 632
+          },
+          {
+            "count_mae_per_session": 0.45,
+            "double_boundary_f1": 0.9804839968774395,
+            "double_boundary_tp": 628,
+            "exercise": "curl",
+            "joint_f1": 0.9804839968774395,
+            "joint_tp": 628,
+            "n_pred": 636,
+            "n_ref": 645
+          },
+          {
+            "count_mae_per_session": 0.25,
+            "double_boundary_f1": 0.9882903981264637,
+            "double_boundary_tp": 633,
+            "exercise": "fly",
+            "joint_f1": 0.9882903981264637,
+            "joint_tp": 633,
+            "n_pred": 638,
+            "n_ref": 643
+          },
+          {
+            "count_mae_per_session": 0.0,
+            "double_boundary_f1": 1.0,
+            "double_boundary_tp": 626,
+            "exercise": "lateral_raise",
+            "joint_f1": 1.0,
+            "joint_tp": 626,
+            "n_pred": 626,
+            "n_ref": 626
+          },
+          {
+            "count_mae_per_session": 0.45,
+            "double_boundary_f1": 0.9783132530120482,
+            "double_boundary_tp": 609,
+            "exercise": "shoulder_press",
+            "joint_f1": 0.8979919678714859,
+            "joint_tp": 559,
+            "n_pred": 618,
+            "n_ref": 627
+          }
+        ],
+        "code": "B",
+        "count_mae_per_session": 0.34,
+        "counts": {
+          "class_scored": true,
+          "double_boundary_fn": 67,
+          "double_boundary_fp": 33,
+          "double_boundary_tp": 3106,
+          "joint_fn": 132,
+          "joint_fp": 98,
+          "joint_tp": 3041,
+          "n_pred": 3139,
+          "n_pred_raw": 3139,
+          "n_pred_rejected": 0,
+          "n_ref": 3173,
+          "start_fn": 34,
+          "start_fp": 0,
+          "start_matched": 3139,
+          "start_tp": 3139,
+          "tail": 33
+        },
+        "detector": "三路加FLEX拆分",
+        "double_boundary_f1": 0.9841571609632446,
+        "double_boundary_tp": 3106,
+        "joint_f1": 0.9635614702154626,
+        "joint_precision": 0.9687798661994266,
+        "joint_recall": 0.9583989914907028,
+        "joint_tp": 3041,
+        "n_pred": 3139,
+        "n_pred_raw": 3139,
+        "n_ref": 3173,
+        "rejection_rate": {
+          "definition": "rejected predictions / all raw predictions",
+          "denominator": 3139,
+          "numerator": 0,
+          "reason": null,
+          "value": 0.0
+        },
+        "start_f1": 0.9946134347275032,
+        "start_matched": 3139,
+        "subject_counts": {
+          "SIM01": {
+            "n_pred": 158,
+            "n_ref": 158,
+            "tp": 158
+          },
+          "SIM02": {
+            "n_pred": 152,
+            "n_ref": 154,
+            "tp": 129
+          },
+          "SIM03": {
+            "n_pred": 161,
+            "n_ref": 161,
+            "tp": 161
+          },
+          "SIM04": {
+            "n_pred": 155,
+            "n_ref": 156,
+            "tp": 154
+          },
+          "SIM05": {
+            "n_pred": 156,
+            "n_ref": 159,
+            "tp": 153
+          },
+          "SIM06": {
+            "n_pred": 154,
+            "n_ref": 154,
+            "tp": 154
+          },
+          "SIM07": {
+            "n_pred": 155,
+            "n_ref": 157,
+            "tp": 153
+          },
+          "SIM08": {
+            "n_pred": 156,
+            "n_ref": 160,
+            "tp": 153
+          },
+          "SIM09": {
+            "n_pred": 148,
+            "n_ref": 151,
+            "tp": 145
+          },
+          "SIM10": {
+            "n_pred": 145,
+            "n_ref": 148,
+            "tp": 127
+          },
+          "SIM11": {
+            "n_pred": 160,
+            "n_ref": 163,
+            "tp": 157
+          },
+          "SIM12": {
+            "n_pred": 155,
+            "n_ref": 158,
+            "tp": 140
+          },
+          "SIM13": {
+            "n_pred": 157,
+            "n_ref": 158,
+            "tp": 156
+          },
+          "SIM14": {
+            "n_pred": 165,
+            "n_ref": 167,
+            "tp": 163
+          },
+          "SIM15": {
+            "n_pred": 160,
+            "n_ref": 165,
+            "tp": 138
+          },
+          "SIM16": {
+            "n_pred": 159,
+            "n_ref": 159,
+            "tp": 159
+          },
+          "SIM17": {
+            "n_pred": 158,
+            "n_ref": 158,
+            "tp": 158
+          },
+          "SIM18": {
+            "n_pred": 157,
+            "n_ref": 157,
+            "tp": 157
+          },
+          "SIM19": {
+            "n_pred": 162,
+            "n_ref": 164,
+            "tp": 160
+          },
+          "SIM20": {
+            "n_pred": 166,
+            "n_ref": 166,
+            "tp": 166
+          }
+        },
+        "tail": 33,
+        "timing_ms": {
+          "offset": {
+            "bias_ms": 28.44855049378783,
+            "mae_ms": 66.3357757247531,
+            "max_abs_ms": 4828.0,
+            "n": 3139,
+            "p95_abs_ms": 96.0
+          },
+          "onset": {
+            "bias_ms": -0.6830200700860146,
+            "mae_ms": 29.813316342784326,
+            "max_abs_ms": 222.0,
+            "n": 3139,
+            "p95_abs_ms": 76.0
+          },
+          "turn": {
+            "bias_ms": null,
+            "mae_ms": null,
+            "max_abs_ms": null,
+            "n": 0,
+            "p95_abs_ms": null,
+            "reason": "turn_timestamp_not_provided"
+          }
+        }
+      },
+      {
+        "by_exercise": [
+          {
+            "count_mae_per_session": 0.55,
+            "double_boundary_f1": 0.9736632083000798,
+            "double_boundary_tp": 610,
+            "exercise": "bench",
+            "joint_f1": 0.9529130087789306,
+            "joint_tp": 597,
+            "n_pred": 621,
+            "n_ref": 632
+          },
+          {
+            "count_mae_per_session": 0.45,
+            "double_boundary_f1": 0.9804839968774395,
+            "double_boundary_tp": 628,
+            "exercise": "curl",
+            "joint_f1": 0.9804839968774395,
+            "joint_tp": 628,
+            "n_pred": 636,
+            "n_ref": 645
+          },
+          {
+            "count_mae_per_session": 0.25,
+            "double_boundary_f1": 0.9882903981264637,
+            "double_boundary_tp": 633,
+            "exercise": "fly",
+            "joint_f1": 0.9882903981264637,
+            "joint_tp": 633,
+            "n_pred": 638,
+            "n_ref": 643
+          },
+          {
+            "count_mae_per_session": 0.0,
+            "double_boundary_f1": 1.0,
+            "double_boundary_tp": 626,
+            "exercise": "lateral_raise",
+            "joint_f1": 1.0,
+            "joint_tp": 626,
+            "n_pred": 626,
+            "n_ref": 626
+          },
+          {
+            "count_mae_per_session": 0.45,
+            "double_boundary_f1": 0.9783132530120482,
+            "double_boundary_tp": 609,
+            "exercise": "shoulder_press",
+            "joint_f1": 0.9124497991967871,
+            "joint_tp": 568,
+            "n_pred": 618,
+            "n_ref": 627
+          }
+        ],
+        "code": "BP",
+        "count_mae_per_session": 0.34,
+        "counts": {
+          "class_scored": true,
+          "double_boundary_fn": 67,
+          "double_boundary_fp": 33,
+          "double_boundary_tp": 3106,
+          "joint_fn": 121,
+          "joint_fp": 87,
+          "joint_tp": 3052,
+          "n_pred": 3139,
+          "n_pred_raw": 3139,
+          "n_pred_rejected": 0,
+          "n_ref": 3173,
+          "start_fn": 34,
+          "start_fp": 0,
+          "start_matched": 3139,
+          "start_tp": 3139,
+          "tail": 33
+        },
+        "detector": "三路加FLEX拆分",
+        "double_boundary_f1": 0.9841571609632446,
+        "double_boundary_tp": 3106,
+        "joint_f1": 0.9670468948035488,
+        "joint_precision": 0.972284166932144,
+        "joint_recall": 0.9618657421998109,
+        "joint_tp": 3052,
+        "n_pred": 3139,
+        "n_pred_raw": 3139,
+        "n_ref": 3173,
+        "rejection_rate": {
+          "definition": "rejected predictions / all raw predictions",
+          "denominator": 3139,
+          "numerator": 0,
+          "reason": null,
+          "value": 0.0
+        },
+        "start_f1": 0.9946134347275032,
+        "start_matched": 3139,
+        "subject_counts": {
+          "SIM01": {
+            "n_pred": 158,
+            "n_ref": 158,
+            "tp": 158
+          },
+          "SIM02": {
+            "n_pred": 152,
+            "n_ref": 154,
+            "tp": 130
+          },
+          "SIM03": {
+            "n_pred": 161,
+            "n_ref": 161,
+            "tp": 161
+          },
+          "SIM04": {
+            "n_pred": 155,
+            "n_ref": 156,
+            "tp": 154
+          },
+          "SIM05": {
+            "n_pred": 156,
+            "n_ref": 159,
+            "tp": 153
+          },
+          "SIM06": {
+            "n_pred": 154,
+            "n_ref": 154,
+            "tp": 154
+          },
+          "SIM07": {
+            "n_pred": 155,
+            "n_ref": 157,
+            "tp": 153
+          },
+          "SIM08": {
+            "n_pred": 156,
+            "n_ref": 160,
+            "tp": 153
+          },
+          "SIM09": {
+            "n_pred": 148,
+            "n_ref": 151,
+            "tp": 145
+          },
+          "SIM10": {
+            "n_pred": 145,
+            "n_ref": 148,
+            "tp": 133
+          },
+          "SIM11": {
+            "n_pred": 160,
+            "n_ref": 163,
+            "tp": 157
+          },
+          "SIM12": {
+            "n_pred": 155,
+            "n_ref": 158,
+            "tp": 144
+          },
+          "SIM13": {
+            "n_pred": 157,
+            "n_ref": 158,
+            "tp": 156
+          },
+          "SIM14": {
+            "n_pred": 165,
+            "n_ref": 167,
+            "tp": 163
+          },
+          "SIM15": {
+            "n_pred": 160,
+            "n_ref": 165,
+            "tp": 142
+          },
+          "SIM16": {
+            "n_pred": 159,
+            "n_ref": 159,
+            "tp": 159
+          },
+          "SIM17": {
+            "n_pred": 158,
+            "n_ref": 158,
+            "tp": 154
+          },
+          "SIM18": {
+            "n_pred": 157,
+            "n_ref": 157,
+            "tp": 157
+          },
+          "SIM19": {
+            "n_pred": 162,
+            "n_ref": 164,
+            "tp": 160
+          },
+          "SIM20": {
+            "n_pred": 166,
+            "n_ref": 166,
+            "tp": 166
+          }
+        },
+        "tail": 33,
+        "timing_ms": {
+          "offset": {
+            "bias_ms": 28.44855049378783,
+            "mae_ms": 66.3357757247531,
+            "max_abs_ms": 4828.0,
+            "n": 3139,
+            "p95_abs_ms": 96.0
+          },
+          "onset": {
+            "bias_ms": -0.6830200700860146,
+            "mae_ms": 29.813316342784326,
+            "max_abs_ms": 222.0,
+            "n": 3139,
+            "p95_abs_ms": 76.0
+          },
+          "turn": {
+            "bias_ms": null,
+            "mae_ms": null,
+            "max_abs_ms": null,
+            "n": 0,
+            "p95_abs_ms": null,
+            "reason": "turn_timestamp_not_provided"
+          }
+        }
+      },
+      {
+        "by_exercise": [
+          {
+            "count_mae_per_session": 0.55,
+            "double_boundary_f1": 0.9736632083000798,
+            "double_boundary_tp": 610,
+            "exercise": "bench",
+            "joint_f1": 0.9433359936153233,
+            "joint_tp": 591,
+            "n_pred": 621,
+            "n_ref": 632
+          },
+          {
+            "count_mae_per_session": 0.45,
+            "double_boundary_f1": 0.9804839968774395,
+            "double_boundary_tp": 628,
+            "exercise": "curl",
+            "joint_f1": 0.9804839968774395,
+            "joint_tp": 628,
+            "n_pred": 636,
+            "n_ref": 645
+          },
+          {
+            "count_mae_per_session": 0.25,
+            "double_boundary_f1": 0.9882903981264637,
+            "double_boundary_tp": 633,
+            "exercise": "fly",
+            "joint_f1": 0.9398907103825137,
+            "joint_tp": 602,
+            "n_pred": 638,
+            "n_ref": 643
+          },
+          {
+            "count_mae_per_session": 0.0,
+            "double_boundary_f1": 1.0,
+            "double_boundary_tp": 626,
+            "exercise": "lateral_raise",
+            "joint_f1": 1.0,
+            "joint_tp": 626,
+            "n_pred": 626,
+            "n_ref": 626
+          },
+          {
+            "count_mae_per_session": 0.45,
+            "double_boundary_f1": 0.9783132530120482,
+            "double_boundary_tp": 609,
+            "exercise": "shoulder_press",
+            "joint_f1": 0.9461847389558233,
+            "joint_tp": 589,
+            "n_pred": 618,
+            "n_ref": 627
+          }
+        ],
+        "code": "SP",
+        "count_mae_per_session": 0.34,
+        "counts": {
+          "class_scored": true,
+          "double_boundary_fn": 67,
+          "double_boundary_fp": 33,
+          "double_boundary_tp": 3106,
+          "joint_fn": 137,
+          "joint_fp": 103,
+          "joint_tp": 3036,
+          "n_pred": 3139,
+          "n_pred_raw": 3139,
+          "n_pred_rejected": 0,
+          "n_ref": 3173,
+          "start_fn": 34,
+          "start_fp": 0,
+          "start_matched": 3139,
+          "start_tp": 3139,
+          "tail": 33
+        },
+        "detector": "三路加FLEX拆分",
+        "double_boundary_f1": 0.9841571609632446,
+        "double_boundary_tp": 3106,
+        "joint_f1": 0.9619771863117871,
+        "joint_precision": 0.9671870022300095,
+        "joint_recall": 0.9568231957138355,
+        "joint_tp": 3036,
+        "n_pred": 3139,
+        "n_pred_raw": 3139,
+        "n_ref": 3173,
+        "rejection_rate": {
+          "definition": "rejected predictions / all raw predictions",
+          "denominator": 3139,
+          "numerator": 0,
+          "reason": null,
+          "value": 0.0
+        },
+        "start_f1": 0.9946134347275032,
+        "start_matched": 3139,
+        "subject_counts": {
+          "SIM01": {
+            "n_pred": 158,
+            "n_ref": 158,
+            "tp": 158
+          },
+          "SIM02": {
+            "n_pred": 152,
+            "n_ref": 154,
+            "tp": 150
+          },
+          "SIM03": {
+            "n_pred": 161,
+            "n_ref": 161,
+            "tp": 161
+          },
+          "SIM04": {
+            "n_pred": 155,
+            "n_ref": 156,
+            "tp": 153
+          },
+          "SIM05": {
+            "n_pred": 156,
+            "n_ref": 159,
+            "tp": 151
+          },
+          "SIM06": {
+            "n_pred": 154,
+            "n_ref": 154,
+            "tp": 153
+          },
+          "SIM07": {
+            "n_pred": 155,
+            "n_ref": 157,
+            "tp": 153
+          },
+          "SIM08": {
+            "n_pred": 156,
+            "n_ref": 160,
+            "tp": 153
+          },
+          "SIM09": {
+            "n_pred": 148,
+            "n_ref": 151,
+            "tp": 145
+          },
+          "SIM10": {
+            "n_pred": 145,
+            "n_ref": 148,
+            "tp": 142
+          },
+          "SIM11": {
+            "n_pred": 160,
+            "n_ref": 163,
+            "tp": 131
+          },
+          "SIM12": {
+            "n_pred": 155,
+            "n_ref": 158,
+            "tp": 151
+          },
+          "SIM13": {
+            "n_pred": 157,
+            "n_ref": 158,
+            "tp": 155
+          },
+          "SIM14": {
+            "n_pred": 165,
+            "n_ref": 167,
+            "tp": 163
+          },
+          "SIM15": {
+            "n_pred": 160,
+            "n_ref": 165,
+            "tp": 152
+          },
+          "SIM16": {
+            "n_pred": 159,
+            "n_ref": 159,
+            "tp": 150
+          },
+          "SIM17": {
+            "n_pred": 158,
+            "n_ref": 158,
+            "tp": 137
+          },
+          "SIM18": {
+            "n_pred": 157,
+            "n_ref": 157,
+            "tp": 157
+          },
+          "SIM19": {
+            "n_pred": 162,
+            "n_ref": 164,
+            "tp": 160
+          },
+          "SIM20": {
+            "n_pred": 166,
+            "n_ref": 166,
+            "tp": 161
+          }
+        },
+        "tail": 33,
+        "timing_ms": {
+          "offset": {
+            "bias_ms": 28.44855049378783,
+            "mae_ms": 66.3357757247531,
+            "max_abs_ms": 4828.0,
+            "n": 3139,
+            "p95_abs_ms": 96.0
+          },
+          "onset": {
+            "bias_ms": -0.6830200700860146,
+            "mae_ms": 29.813316342784326,
+            "max_abs_ms": 222.0,
+            "n": 3139,
+            "p95_abs_ms": 76.0
+          },
+          "turn": {
+            "bias_ms": null,
+            "mae_ms": null,
+            "max_abs_ms": null,
+            "n": 0,
+            "p95_abs_ms": null,
+            "reason": "turn_timestamp_not_provided"
+          }
+        }
+      }
+    ]
+  },
+  "bootstrap": {
+    "base_joint_f1_interval": {
+      "ci_high": 0.9839815060342262,
+      "ci_low": 0.9469306920074007,
+      "draws": 10000,
+      "engine": "numpy_pcg64",
+      "n_subjects": 20,
+      "point": 0.9670468948035488,
+      "resampling": "subjects with replacement, all rows of a subject retained",
+      "retraining_performed": false,
+      "scope": "fixed_model_saved_predictions",
+      "seed": 20261219,
+      "undefined_draws": 0,
+      "unit": "subject",
+      "valid_draws": 10000
+    },
+    "draws": 10000,
+    "paired_comparisons": [
+      {
+        "base": {
+          "code": "BP",
+          "detector": "三路加FLEX拆分"
+        },
+        "compared": {
+          "code": "B",
+          "detector": "三路"
+        },
+        "historical_interval": {
+          "ci_high": 0.03914592635746544,
+          "ci_low": 0.01974985686519389,
+          "matches": true
+        },
+        "interval": {
+          "ci_high": 0.03914592635746544,
+          "ci_low": 0.01974985686519389,
+          "draws": 10000,
+          "engine": "numpy_pcg64",
+          "n_subjects": 20,
+          "paired": true,
+          "point": 0.028787137925749717,
+          "point_a": 0.9670468948035488,
+          "point_b": 0.9382597568777991,
+          "resampling": "same subject indices for A and B; all rows of a subject retained",
+          "retraining_performed": false,
+          "scope": "fixed_model_saved_predictions",
+          "seed": 20261219,
+          "undefined_draws": 0,
+          "unit": "subject",
+          "valid_draws": 10000
+        },
+        "numpy_pcg64": {
+          "ci_high": 0.03914592635746544,
+          "ci_low": 0.01974985686519389,
+          "draws": 10000,
+          "engine": "numpy_pcg64",
+          "n_subjects": 20,
+          "paired": true,
+          "point": 0.028787137925749717,
+          "point_a": 0.9670468948035488,
+          "point_b": 0.9382597568777991,
+          "resampling": "same subject indices for A and B; all rows of a subject retained",
+          "retraining_performed": false,
+          "scope": "fixed_model_saved_predictions",
+          "seed": 20261219,
+          "undefined_draws": 0,
+          "unit": "subject",
+          "valid_draws": 10000
+        },
+        "retraining_performed": false,
+        "scope": "fixed_model_saved_predictions",
+        "stdlib": {
+          "ci_high": 0.038745602805357444,
+          "ci_low": 0.019968464399798276,
+          "draws": 10000,
+          "engine": "stdlib",
+          "n_subjects": 20,
+          "paired": true,
+          "point": 0.028787137925749717,
+          "point_a": 0.9670468948035488,
+          "point_b": 0.9382597568777991,
+          "resampling": "same subject indices for A and B; all rows of a subject retained",
+          "retraining_performed": false,
+          "scope": "fixed_model_saved_predictions",
+          "seed": 20261219,
+          "undefined_draws": 0,
+          "unit": "subject",
+          "valid_draws": 10000
+        }
+      },
+      {
+        "base": {
+          "code": "BP",
+          "detector": "三路加FLEX拆分"
+        },
+        "compared": {
+          "code": "B",
+          "detector": "三路加FLEX拆分"
+        },
+        "historical_interval": {
+          "ci_high": 0.009215492127023495,
+          "ci_low": -0.0018945448959447775,
+          "matches": true
+        },
+        "interval": {
+          "ci_high": 0.009215492127023495,
+          "ci_low": -0.0018945448959447775,
+          "draws": 10000,
+          "engine": "numpy_pcg64",
+          "n_subjects": 20,
+          "paired": true,
+          "point": 0.0034854245880862056,
+          "point_a": 0.9670468948035488,
+          "point_b": 0.9635614702154626,
+          "resampling": "same subject indices for A and B; all rows of a subject retained",
+          "retraining_performed": false,
+          "scope": "fixed_model_saved_predictions",
+          "seed": 20261219,
+          "undefined_draws": 0,
+          "unit": "subject",
+          "valid_draws": 10000
+        },
+        "numpy_pcg64": {
+          "ci_high": 0.009215492127023495,
+          "ci_low": -0.0018945448959447775,
+          "draws": 10000,
+          "engine": "numpy_pcg64",
+          "n_subjects": 20,
+          "paired": true,
+          "point": 0.0034854245880862056,
+          "point_a": 0.9670468948035488,
+          "point_b": 0.9635614702154626,
+          "resampling": "same subject indices for A and B; all rows of a subject retained",
+          "retraining_performed": false,
+          "scope": "fixed_model_saved_predictions",
+          "seed": 20261219,
+          "undefined_draws": 0,
+          "unit": "subject",
+          "valid_draws": 10000
+        },
+        "retraining_performed": false,
+        "scope": "fixed_model_saved_predictions",
+        "stdlib": {
+          "ci_high": 0.009272656079518304,
+          "ci_low": -0.001887118859521006,
+          "draws": 10000,
+          "engine": "stdlib",
+          "n_subjects": 20,
+          "paired": true,
+          "point": 0.0034854245880862056,
+          "point_a": 0.9670468948035488,
+          "point_b": 0.9635614702154626,
+          "resampling": "same subject indices for A and B; all rows of a subject retained",
+          "retraining_performed": false,
+          "scope": "fixed_model_saved_predictions",
+          "seed": 20261219,
+          "undefined_draws": 0,
+          "unit": "subject",
+          "valid_draws": 10000
+        }
+      },
+      {
+        "base": {
+          "code": "BP",
+          "detector": "三路加FLEX拆分"
+        },
+        "compared": {
+          "code": "BP",
+          "detector": "FLEX"
+        },
+        "historical_interval": {
+          "ci_high": 0.03129516446310705,
+          "ci_low": 0.012047866858155277,
+          "matches": true
+        },
+        "interval": {
+          "ci_high": 0.03129516446310705,
+          "ci_low": 0.012047866858155277,
+          "draws": 10000,
+          "engine": "numpy_pcg64",
+          "n_subjects": 20,
+          "paired": true,
+          "point": 0.021157030477930272,
+          "point_a": 0.9670468948035488,
+          "point_b": 0.9458898643256185,
+          "resampling": "same subject indices for A and B; all rows of a subject retained",
+          "retraining_performed": false,
+          "scope": "fixed_model_saved_predictions",
+          "seed": 20261219,
+          "undefined_draws": 0,
+          "unit": "subject",
+          "valid_draws": 10000
+        },
+        "numpy_pcg64": {
+          "ci_high": 0.03129516446310705,
+          "ci_low": 0.012047866858155277,
+          "draws": 10000,
+          "engine": "numpy_pcg64",
+          "n_subjects": 20,
+          "paired": true,
+          "point": 0.021157030477930272,
+          "point_a": 0.9670468948035488,
+          "point_b": 0.9458898643256185,
+          "resampling": "same subject indices for A and B; all rows of a subject retained",
+          "retraining_performed": false,
+          "scope": "fixed_model_saved_predictions",
+          "seed": 20261219,
+          "undefined_draws": 0,
+          "unit": "subject",
+          "valid_draws": 10000
+        },
+        "retraining_performed": false,
+        "scope": "fixed_model_saved_predictions",
+        "stdlib": {
+          "ci_high": 0.03132766419764608,
+          "ci_low": 0.012113616222908883,
+          "draws": 10000,
+          "engine": "stdlib",
+          "n_subjects": 20,
+          "paired": true,
+          "point": 0.021157030477930272,
+          "point_a": 0.9670468948035488,
+          "point_b": 0.9458898643256185,
+          "resampling": "same subject indices for A and B; all rows of a subject retained",
+          "retraining_performed": false,
+          "scope": "fixed_model_saved_predictions",
+          "seed": 20261219,
+          "undefined_draws": 0,
+          "unit": "subject",
+          "valid_draws": 10000
+        }
+      }
+    ],
+    "retraining_interval": {
+      "performed": false,
+      "reason": "本批只做已有逐次记录的离线复核；重训练需逐次重拟合 A08/A10，本批未执行，不把固定模型区间当作重训区间",
+      "scope": "retraining_not_run"
+    },
+    "retraining_performed": false,
+    "scope": "fixed_model_saved_predictions",
+    "seed": 20261219,
+    "unit": "subject"
+  },
+  "bootstrap_scope": "fixed_model_saved_predictions",
+  "checks": [
+    {
+      "check": "auto_segment_summary[三路,B]",
+      "detail": {
+        "count_diffs": {
+          "双边界及类别正确": 0,
+          "双边界正确": 0,
+          "边界正确但类别错": 0,
+          "预测次数": 0
+        },
+        "f1_abs_diff": 2.4312220092692627e-07,
+        "recomputed_joint_f1": 0.9382597568777991,
+        "saved_joint_f1": 0.93826
+      },
+      "pass": true
+    },
+    {
+      "check": "auto_segment_summary[三路,BP]",
+      "detail": {
+        "count_diffs": {
+          "双边界及类别正确": 0,
+          "双边界正确": 0,
+          "边界正确但类别错": 0,
+          "预测次数": 0
+        },
+        "f1_abs_diff": 2.667946257250975e-07,
+        "recomputed_joint_f1": 0.9414587332053743,
+        "saved_joint_f1": 0.941459
+      },
+      "pass": true
+    },
+    {
+      "check": "auto_segment_summary[三路,SP]",
+      "detail": {
+        "count_diffs": {
+          "双边界及类别正确": 0,
+          "双边界正确": 0,
+          "边界正确但类别错": 0,
+          "预测次数": 0
+        },
+        "f1_abs_diff": 3.710812540580477e-07,
+        "recomputed_joint_f1": 0.936340371081254,
+        "saved_joint_f1": 0.93634
+      },
+      "pass": true
+    },
+    {
+      "check": "auto_segment_summary[FLEX,B]",
+      "detail": {
+        "count_diffs": {
+          "双边界及类别正确": 0,
+          "双边界正确": 0,
+          "边界正确但类别错": 0,
+          "预测次数": 0
+        },
+        "f1_abs_diff": 1.7557861131667352e-07,
+        "recomputed_joint_f1": 0.9417398244213887,
+        "saved_joint_f1": 0.94174
+      },
+      "pass": true
+    },
+    {
+      "check": "auto_segment_summary[FLEX,BP]",
+      "detail": {
+        "count_diffs": {
+          "双边界及类别正确": 0,
+          "双边界正确": 0,
+          "边界正确但类别错": 0,
+          "预测次数": 0
+        },
+        "f1_abs_diff": 1.3567438150730027e-07,
+        "recomputed_joint_f1": 0.9458898643256185,
+        "saved_joint_f1": 0.94589
+      },
+      "pass": true
+    },
+    {
+      "check": "auto_segment_summary[FLEX,SP]",
+      "detail": {
+        "count_diffs": {
+          "双边界及类别正确": 0,
+          "双边界正确": 0,
+          "边界正确但类别错": 0,
+          "预测次数": 0
+        },
+        "f1_abs_diff": 3.4477254584608374e-07,
+        "recomputed_joint_f1": 0.9401436552274541,
+        "saved_joint_f1": 0.940144
+      },
+      "pass": true
+    },
+    {
+      "check": "auto_segment_summary[三路加FLEX拆分,B]",
+      "detail": {
+        "count_diffs": {
+          "双边界及类别正确": 0,
+          "双边界正确": 0,
+          "边界正确但类别错": 0,
+          "预测次数": 0
+        },
+        "f1_abs_diff": 4.7021546256686975e-07,
+        "recomputed_joint_f1": 0.9635614702154626,
+        "saved_joint_f1": 0.963561
+      },
+      "pass": true
+    },
+    {
+      "check": "auto_segment_summary[三路加FLEX拆分,BP]",
+      "detail": {
+        "count_diffs": {
+          "双边界及类别正确": 0,
+          "双边界正确": 0,
+          "边界正确但类别错": 0,
+          "预测次数": 0
+        },
+        "f1_abs_diff": 1.0519645121664922e-07,
+        "recomputed_joint_f1": 0.9670468948035488,
+        "saved_joint_f1": 0.967047
+      },
+      "pass": true
+    },
+    {
+      "check": "auto_segment_summary[三路加FLEX拆分,SP]",
+      "detail": {
+        "count_diffs": {
+          "双边界及类别正确": 0,
+          "双边界正确": 0,
+          "边界正确但类别错": 0,
+          "预测次数": 0
+        },
+        "f1_abs_diff": 1.8631178710926122e-07,
+        "recomputed_joint_f1": 0.9619771863117871,
+        "saved_joint_f1": 0.961977
+      },
+      "pass": true
+    },
+    {
+      "check": "saved_boundary_ok_vs_recomputed",
+      "detail": {
+        "checked_predictions": 9310,
+        "first_mismatches": [],
+        "mismatches": 0,
+        "missing_in_recompute": 0
+      },
+      "pass": true
+    },
+    {
+      "check": "required_numbers_relation",
+      "detail": {
+        "3052": 3052,
+        "3106": 3106,
+        "3139": 3139,
+        "3173": 3173
+      },
+      "pass": true
+    },
+    {
+      "check": "required_f1_formulas",
+      "detail": {
+        "double_boundary": 0.9841571609632446,
+        "joint": 0.9670468948035488,
+        "start": 0.9946134347275032
+      },
+      "pass": true
+    },
+    {
+      "check": "given_segment[EMG]",
+      "detail": {
+        "confusion_matrix_matches": true,
+        "confusion_mismatches": [],
+        "recomputed_accuracy": 0.402458241411913,
+        "recomputed_macro_f1": 0.3962519677574349,
+        "saved_accuracy": 0.40245824,
+        "saved_macro_f1": 0.39625197
+      },
+      "pass": true
+    },
+    {
+      "check": "given_segment[IMU]",
+      "detail": {
+        "confusion_matrix_matches": true,
+        "confusion_mismatches": [],
+        "recomputed_accuracy": 0.9763630633469902,
+        "recomputed_macro_f1": 0.9761541739665704,
+        "saved_accuracy": 0.97636306,
+        "saved_macro_f1": 0.97615417
+      },
+      "pass": true
+    },
+    {
+      "check": "given_segment[FLEX]",
+      "detail": {
+        "confusion_matrix_matches": true,
+        "confusion_mismatches": [],
+        "recomputed_accuracy": 0.7053261897258115,
+        "recomputed_macro_f1": 0.6996229724567342,
+        "saved_accuracy": 0.70532619,
+        "saved_macro_f1": 0.69962297
+      },
+      "pass": true
+    },
+    {
+      "check": "given_segment[EMG+IMU]",
+      "detail": {
+        "confusion_matrix_matches": true,
+        "confusion_mismatches": [],
+        "recomputed_accuracy": 0.9760479041916168,
+        "recomputed_macro_f1": 0.9758372517032914,
+        "saved_accuracy": 0.9760479,
+        "saved_macro_f1": 0.97583725
+      },
+      "pass": true
+    },
+    {
+      "check": "given_segment[EMG+FLEX]",
+      "detail": {
+        "confusion_matrix_matches": true,
+        "confusion_mismatches": [],
+        "recomputed_accuracy": 0.6463914276709738,
+        "recomputed_macro_f1": 0.6418780698994357,
+        "saved_accuracy": 0.64639143,
+        "saved_macro_f1": 0.64187807
+      },
+      "pass": true
+    },
+    {
+      "check": "given_segment[IMU+FLEX]",
+      "detail": {
+        "confusion_matrix_matches": true,
+        "confusion_mismatches": [],
+        "recomputed_accuracy": 0.9760479041916168,
+        "recomputed_macro_f1": 0.9758351769352769,
+        "saved_accuracy": 0.9760479,
+        "saved_macro_f1": 0.97583518
+      },
+      "pass": true
+    },
+    {
+      "check": "given_segment[EMG+IMU+FLEX]",
+      "detail": {
+        "confusion_matrix_matches": true,
+        "confusion_mismatches": [],
+        "recomputed_accuracy": 0.9744721084147494,
+        "recomputed_macro_f1": 0.974246507883896,
+        "saved_accuracy": 0.97447211,
+        "saved_macro_f1": 0.97424651
+      },
+      "pass": true
+    },
+    {
+      "check": "given_segment_ap_unavailable_without_probabilities",
+      "detail": {
+        "note": "保存的随机森林逐次预测.csv 只有硬类别，无概率列；AP 不伪造",
+        "reason": "no_probability_scores"
+      },
+      "pass": true
+    },
+    {
+      "check": "historical_event_detail[EMG]",
+      "detail": {
+        "event_fn": 0,
+        "event_fp": 0,
+        "event_tp": 0
+      },
+      "pass": true
+    },
+    {
+      "check": "historical_event_detail[IMU]",
+      "detail": {
+        "event_fn": 0,
+        "event_fp": 0,
+        "event_tp": 0
+      },
+      "pass": true
+    },
+    {
+      "check": "historical_event_detail[FLEX]",
+      "detail": {
+        "event_fn": 0,
+        "event_fp": 0,
+        "event_tp": 0
+      },
+      "pass": true
+    },
+    {
+      "check": "historical_event_detail[EMG+IMU]",
+      "detail": {
+        "event_fn": 0,
+        "event_fp": 0,
+        "event_tp": 0
+      },
+      "pass": true
+    },
+    {
+      "check": "historical_event_detail[EMG+FLEX]",
+      "detail": {
+        "event_fn": 0,
+        "event_fp": 0,
+        "event_tp": 0
+      },
+      "pass": true
+    },
+    {
+      "check": "historical_event_detail[IMU+FLEX]",
+      "detail": {
+        "event_fn": 0,
+        "event_fp": 0,
+        "event_tp": 0
+      },
+      "pass": true
+    },
+    {
+      "check": "historical_event_detail[EMG+IMU+FLEX]",
+      "detail": {
+        "event_fn": 0,
+        "event_fp": 0,
+        "event_tp": 0
+      },
+      "pass": true
+    },
+    {
+      "check": "bootstrap_history_match[三路,B]",
+      "detail": {
+        "historical": [
+          0.01974985686519389,
+          0.03914592635746544
+        ],
+        "recomputed": [
+          0.01974985686519389,
+          0.03914592635746544
+        ]
+      },
+      "pass": true
+    },
+    {
+      "check": "bootstrap_history_match[三路加FLEX拆分,B]",
+      "detail": {
+        "historical": [
+          -0.0018945448959447775,
+          0.009215492127023495
+        ],
+        "recomputed": [
+          -0.0018945448959447775,
+          0.009215492127023495
+        ]
+      },
+      "pass": true
+    },
+    {
+      "check": "bootstrap_history_match[FLEX,BP]",
+      "detail": {
+        "historical": [
+          0.012047866858155277,
+          0.03129516446310705
+        ],
+        "recomputed": [
+          0.012047866858155277,
+          0.03129516446310705
+        ]
+      },
+      "pass": true
+    },
+    {
+      "check": "reference_row_count",
+      "detail": {
+        "n_ref": 3173
+      },
+      "pass": true
+    },
+    {
+      "check": "artifact_flag_count",
+      "detail": {
+        "flagged": 57
+      },
+      "pass": true
+    },
+    {
+      "check": "auto_prediction_total_rows",
+      "detail": {
+        "rows": 9310
+      },
+      "pass": true
+    },
+    {
+      "check": "given_prediction_total_rows",
+      "detail": {
+        "rows": 22211
+      },
+      "pass": true
+    },
+    {
+      "check": "given_prediction_rows_per_mode",
+      "detail": {
+        "EMG": 3173,
+        "EMG+FLEX": 3173,
+        "EMG+IMU": 3173,
+        "EMG+IMU+FLEX": 3173,
+        "FLEX": 3173,
+        "IMU": 3173,
+        "IMU+FLEX": 3173
+      },
+      "pass": true
+    }
+  ],
+  "checks_summary": {
+    "failed": 0,
+    "passed": 35,
+    "total": 35
+  },
+  "evidence_level": "saved_prediction_offline_audit",
+  "evidence_statement": "已有逐次保存预测的离线复核；不是重训、不是因果实时回放、不是端侧、不是独立实测",
+  "given_segment": {
+    "classes": [
+      "bench",
+      "curl",
+      "fly",
+      "lateral_raise",
+      "shoulder_press"
+    ],
+    "overall_macro_f1_ap_unavailable": true,
+    "results": [
+      {
+        "accuracy": 0.402458241411913,
+        "ap_macro": null,
+        "ap_macro_reason": "no_probability_scores",
+        "confusion_matrix": {
+          "labels": [
+            "bench",
+            "curl",
+            "fly",
+            "lateral_raise",
+            "shoulder_press"
+          ],
+          "matrix": [
+            [
+              194,
+              60,
+              68,
+              175,
+              135
+            ],
+            [
+              15,
+              463,
+              86,
+              12,
+              69
+            ],
+            [
+              82,
+              139,
+              219,
+              99,
+              104
+            ],
+            [
+              199,
+              16,
+              50,
+              214,
+              147
+            ],
+            [
+              130,
+              82,
+              89,
+              139,
+              187
+            ]
+          ]
+        },
+        "coverage": {
+          "definition": "non-rejected predictions with a predicted class / all records",
+          "denominator": 3173,
+          "numerator": 3173,
+          "reason": null,
+          "value": 1.0
+        },
+        "macro_f1": 0.3962519677574349,
+        "mode": "EMG",
+        "n": 3173,
+        "per_class": {
+          "bench": {
+            "f1": 0.30990415335463256,
+            "fn": 438,
+            "fp": 426,
+            "precision": 0.31290322580645163,
+            "predicted": 620,
+            "recall": 0.3069620253164557,
+            "support": 632,
+            "tp": 194
+          },
+          "curl": {
+            "f1": 0.6590747330960854,
+            "fn": 182,
+            "fp": 297,
+            "precision": 0.6092105263157894,
+            "predicted": 760,
+            "recall": 0.7178294573643411,
+            "support": 645,
+            "tp": 463
+          },
+          "fly": {
+            "f1": 0.37922077922077924,
+            "fn": 424,
+            "fp": 293,
+            "precision": 0.427734375,
+            "predicted": 512,
+            "recall": 0.3405909797822706,
+            "support": 643,
+            "tp": 219
+          },
+          "lateral_raise": {
+            "f1": 0.3383399209486166,
+            "fn": 412,
+            "fp": 425,
+            "precision": 0.3348982785602504,
+            "predicted": 639,
+            "recall": 0.34185303514376997,
+            "support": 626,
+            "tp": 214
+          },
+          "shoulder_press": {
+            "f1": 0.29472025216706066,
+            "fn": 440,
+            "fp": 455,
+            "precision": 0.29127725856697817,
+            "predicted": 642,
+            "recall": 0.2982456140350877,
+            "support": 627,
+            "tp": 187
+          }
+        }
+      },
+      {
+        "accuracy": 0.9763630633469902,
+        "ap_macro": null,
+        "ap_macro_reason": "no_probability_scores",
+        "confusion_matrix": {
+          "labels": [
+            "bench",
+            "curl",
+            "fly",
+            "lateral_raise",
+            "shoulder_press"
+          ],
+          "matrix": [
+            [
+              609,
+              0,
+              0,
+              0,
+              23
+            ],
+            [
+              0,
+              645,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              643,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              626,
+              0
+            ],
+            [
+              52,
+              0,
+              0,
+              0,
+              575
+            ]
+          ]
+        },
+        "coverage": {
+          "definition": "non-rejected predictions with a predicted class / all records",
+          "denominator": 3173,
+          "numerator": 3173,
+          "reason": null,
+          "value": 1.0
+        },
+        "macro_f1": 0.9761541739665704,
+        "mode": "IMU",
+        "n": 3173,
+        "per_class": {
+          "bench": {
+            "f1": 0.9419953596287703,
+            "fn": 23,
+            "fp": 52,
+            "precision": 0.9213313161875946,
+            "predicted": 661,
+            "recall": 0.9636075949367089,
+            "support": 632,
+            "tp": 609
+          },
+          "curl": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "predicted": 645,
+            "recall": 1.0,
+            "support": 645,
+            "tp": 645
+          },
+          "fly": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "predicted": 643,
+            "recall": 1.0,
+            "support": 643,
+            "tp": 643
+          },
+          "lateral_raise": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "predicted": 626,
+            "recall": 1.0,
+            "support": 626,
+            "tp": 626
+          },
+          "shoulder_press": {
+            "f1": 0.9387755102040817,
+            "fn": 52,
+            "fp": 23,
+            "precision": 0.9615384615384616,
+            "predicted": 598,
+            "recall": 0.9170653907496013,
+            "support": 627,
+            "tp": 575
+          }
+        }
+      },
+      {
+        "accuracy": 0.7053261897258115,
+        "ap_macro": null,
+        "ap_macro_reason": "no_probability_scores",
+        "confusion_matrix": {
+          "labels": [
+            "bench",
+            "curl",
+            "fly",
+            "lateral_raise",
+            "shoulder_press"
+          ],
+          "matrix": [
+            [
+              398,
+              0,
+              25,
+              42,
+              167
+            ],
+            [
+              0,
+              638,
+              7,
+              0,
+              0
+            ],
+            [
+              25,
+              20,
+              409,
+              61,
+              128
+            ],
+            [
+              27,
+              0,
+              53,
+              532,
+              14
+            ],
+            [
+              180,
+              0,
+              113,
+              73,
+              261
+            ]
+          ]
+        },
+        "coverage": {
+          "definition": "non-rejected predictions with a predicted class / all records",
+          "denominator": 3173,
+          "numerator": 3173,
+          "reason": null,
+          "value": 1.0
+        },
+        "macro_f1": 0.6996229724567342,
+        "mode": "FLEX",
+        "n": 3173,
+        "per_class": {
+          "bench": {
+            "f1": 0.6307448494453248,
+            "fn": 234,
+            "fp": 232,
+            "precision": 0.6317460317460317,
+            "predicted": 630,
+            "recall": 0.629746835443038,
+            "support": 632,
+            "tp": 398
+          },
+          "curl": {
+            "f1": 0.9792785878741366,
+            "fn": 7,
+            "fp": 20,
+            "precision": 0.9696048632218845,
+            "predicted": 658,
+            "recall": 0.9891472868217054,
+            "support": 645,
+            "tp": 638
+          },
+          "fly": {
+            "f1": 0.6544,
+            "fn": 234,
+            "fp": 198,
+            "precision": 0.6738056013179572,
+            "predicted": 607,
+            "recall": 0.6360808709175739,
+            "support": 643,
+            "tp": 409
+          },
+          "lateral_raise": {
+            "f1": 0.7976011994002998,
+            "fn": 94,
+            "fp": 176,
+            "precision": 0.751412429378531,
+            "predicted": 708,
+            "recall": 0.8498402555910544,
+            "support": 626,
+            "tp": 532
+          },
+          "shoulder_press": {
+            "f1": 0.43609022556390975,
+            "fn": 366,
+            "fp": 309,
+            "precision": 0.45789473684210524,
+            "predicted": 570,
+            "recall": 0.41626794258373206,
+            "support": 627,
+            "tp": 261
+          }
+        }
+      },
+      {
+        "accuracy": 0.9760479041916168,
+        "ap_macro": null,
+        "ap_macro_reason": "no_probability_scores",
+        "confusion_matrix": {
+          "labels": [
+            "bench",
+            "curl",
+            "fly",
+            "lateral_raise",
+            "shoulder_press"
+          ],
+          "matrix": [
+            [
+              608,
+              0,
+              0,
+              0,
+              24
+            ],
+            [
+              0,
+              645,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              643,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              626,
+              0
+            ],
+            [
+              52,
+              0,
+              0,
+              0,
+              575
+            ]
+          ]
+        },
+        "coverage": {
+          "definition": "non-rejected predictions with a predicted class / all records",
+          "denominator": 3173,
+          "numerator": 3173,
+          "reason": null,
+          "value": 1.0
+        },
+        "macro_f1": 0.9758372517032914,
+        "mode": "EMG+IMU",
+        "n": 3173,
+        "per_class": {
+          "bench": {
+            "f1": 0.9411764705882353,
+            "fn": 24,
+            "fp": 52,
+            "precision": 0.9212121212121213,
+            "predicted": 660,
+            "recall": 0.9620253164556962,
+            "support": 632,
+            "tp": 608
+          },
+          "curl": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "predicted": 645,
+            "recall": 1.0,
+            "support": 645,
+            "tp": 645
+          },
+          "fly": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "predicted": 643,
+            "recall": 1.0,
+            "support": 643,
+            "tp": 643
+          },
+          "lateral_raise": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "predicted": 626,
+            "recall": 1.0,
+            "support": 626,
+            "tp": 626
+          },
+          "shoulder_press": {
+            "f1": 0.9380097879282219,
+            "fn": 52,
+            "fp": 24,
+            "precision": 0.9599332220367279,
+            "predicted": 599,
+            "recall": 0.9170653907496013,
+            "support": 627,
+            "tp": 575
+          }
+        }
+      },
+      {
+        "accuracy": 0.6463914276709738,
+        "ap_macro": null,
+        "ap_macro_reason": "no_probability_scores",
+        "confusion_matrix": {
+          "labels": [
+            "bench",
+            "curl",
+            "fly",
+            "lateral_raise",
+            "shoulder_press"
+          ],
+          "matrix": [
+            [
+              289,
+              0,
+              66,
+              113,
+              164
+            ],
+            [
+              0,
+              623,
+              20,
+              2,
+              0
+            ],
+            [
+              52,
+              31,
+              382,
+              51,
+              127
+            ],
+            [
+              71,
+              0,
+              26,
+              471,
+              58
+            ],
+            [
+              138,
+              0,
+              127,
+              76,
+              286
+            ]
+          ]
+        },
+        "coverage": {
+          "definition": "non-rejected predictions with a predicted class / all records",
+          "denominator": 3173,
+          "numerator": 3173,
+          "reason": null,
+          "value": 1.0
+        },
+        "macro_f1": 0.6418780698994357,
+        "mode": "EMG+FLEX",
+        "n": 3173,
+        "per_class": {
+          "bench": {
+            "f1": 0.4890016920473773,
+            "fn": 343,
+            "fp": 261,
+            "precision": 0.5254545454545455,
+            "predicted": 550,
+            "recall": 0.4572784810126582,
+            "support": 632,
+            "tp": 289
+          },
+          "curl": {
+            "f1": 0.9591993841416474,
+            "fn": 22,
+            "fp": 31,
+            "precision": 0.9525993883792049,
+            "predicted": 654,
+            "recall": 0.9658914728682171,
+            "support": 645,
+            "tp": 623
+          },
+          "fly": {
+            "f1": 0.6044303797468354,
+            "fn": 261,
+            "fp": 239,
+            "precision": 0.6151368760064412,
+            "predicted": 621,
+            "recall": 0.5940902021772939,
+            "support": 643,
+            "tp": 382
+          },
+          "lateral_raise": {
+            "f1": 0.7035100821508589,
+            "fn": 155,
+            "fp": 242,
+            "precision": 0.6605890603085554,
+            "predicted": 713,
+            "recall": 0.7523961661341853,
+            "support": 626,
+            "tp": 471
+          },
+          "shoulder_press": {
+            "f1": 0.4532488114104596,
+            "fn": 341,
+            "fp": 349,
+            "precision": 0.4503937007874016,
+            "predicted": 635,
+            "recall": 0.45614035087719296,
+            "support": 627,
+            "tp": 286
+          }
+        }
+      },
+      {
+        "accuracy": 0.9760479041916168,
+        "ap_macro": null,
+        "ap_macro_reason": "no_probability_scores",
+        "confusion_matrix": {
+          "labels": [
+            "bench",
+            "curl",
+            "fly",
+            "lateral_raise",
+            "shoulder_press"
+          ],
+          "matrix": [
+            [
+              609,
+              0,
+              0,
+              0,
+              23
+            ],
+            [
+              0,
+              645,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              643,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              626,
+              0
+            ],
+            [
+              53,
+              0,
+              0,
+              0,
+              574
+            ]
+          ]
+        },
+        "coverage": {
+          "definition": "non-rejected predictions with a predicted class / all records",
+          "denominator": 3173,
+          "numerator": 3173,
+          "reason": null,
+          "value": 1.0
+        },
+        "macro_f1": 0.9758351769352769,
+        "mode": "IMU+FLEX",
+        "n": 3173,
+        "per_class": {
+          "bench": {
+            "f1": 0.9412673879443586,
+            "fn": 23,
+            "fp": 53,
+            "precision": 0.9199395770392749,
+            "predicted": 662,
+            "recall": 0.9636075949367089,
+            "support": 632,
+            "tp": 609
+          },
+          "curl": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "predicted": 645,
+            "recall": 1.0,
+            "support": 645,
+            "tp": 645
+          },
+          "fly": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "predicted": 643,
+            "recall": 1.0,
+            "support": 643,
+            "tp": 643
+          },
+          "lateral_raise": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "predicted": 626,
+            "recall": 1.0,
+            "support": 626,
+            "tp": 626
+          },
+          "shoulder_press": {
+            "f1": 0.9379084967320261,
+            "fn": 53,
+            "fp": 23,
+            "precision": 0.9614740368509213,
+            "predicted": 597,
+            "recall": 0.9154704944178629,
+            "support": 627,
+            "tp": 574
+          }
+        }
+      },
+      {
+        "accuracy": 0.9744721084147494,
+        "ap_macro": null,
+        "ap_macro_reason": "no_probability_scores",
+        "confusion_matrix": {
+          "labels": [
+            "bench",
+            "curl",
+            "fly",
+            "lateral_raise",
+            "shoulder_press"
+          ],
+          "matrix": [
+            [
+              606,
+              0,
+              0,
+              0,
+              26
+            ],
+            [
+              0,
+              645,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              643,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              626,
+              0
+            ],
+            [
+              55,
+              0,
+              0,
+              0,
+              572
+            ]
+          ]
+        },
+        "coverage": {
+          "definition": "non-rejected predictions with a predicted class / all records",
+          "denominator": 3173,
+          "numerator": 3173,
+          "reason": null,
+          "value": 1.0
+        },
+        "macro_f1": 0.974246507883896,
+        "mode": "EMG+IMU+FLEX",
+        "n": 3173,
+        "per_class": {
+          "bench": {
+            "f1": 0.9373549883990719,
+            "fn": 26,
+            "fp": 55,
+            "precision": 0.9167927382753404,
+            "predicted": 661,
+            "recall": 0.9588607594936709,
+            "support": 632,
+            "tp": 606
+          },
+          "curl": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "predicted": 645,
+            "recall": 1.0,
+            "support": 645,
+            "tp": 645
+          },
+          "fly": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "predicted": 643,
+            "recall": 1.0,
+            "support": 643,
+            "tp": 643
+          },
+          "lateral_raise": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "predicted": 626,
+            "recall": 1.0,
+            "support": 626,
+            "tp": 626
+          },
+          "shoulder_press": {
+            "f1": 0.9338775510204081,
+            "fn": 55,
+            "fp": 26,
+            "precision": 0.9565217391304348,
+            "predicted": 598,
+            "recall": 0.9122807017543859,
+            "support": 627,
+            "tp": 572
+          }
+        }
+      }
+    ]
+  },
+  "historical_event_detail_check": {
+    "results": [
+      {
+        "count_mae_per_session": 1.45,
+        "double_boundary_f1": 0.9437912707360283,
+        "double_boundary_tp": 2930,
+        "mode": "EMG",
+        "n_pred": 3036,
+        "n_ref": 3173,
+        "off_mae_ms": 250.64528925619834,
+        "ok": true,
+        "on_mae_ms": 50.205619834710745,
+        "start_f1": 0.9743920115960703,
+        "start_tp": 3025,
+        "tail": 95
+      },
+      {
+        "count_mae_per_session": 1.19,
+        "double_boundary_f1": 0.9336920398797278,
+        "double_boundary_tp": 2950,
+        "mode": "IMU",
+        "n_pred": 3146,
+        "n_ref": 3173,
+        "off_mae_ms": 142.27408854166666,
+        "ok": true,
+        "on_mae_ms": 37.788411458333336,
+        "start_f1": 0.9723057445798385,
+        "start_tp": 3072,
+        "tail": 122
+      },
+      {
+        "count_mae_per_session": 0.81,
+        "double_boundary_f1": 0.9624900239425379,
+        "double_boundary_tp": 3015,
+        "mode": "FLEX",
+        "n_pred": 3092,
+        "n_ref": 3173,
+        "off_mae_ms": 117.85899094437258,
+        "ok": true,
+        "on_mae_ms": 35.57503234152652,
+        "start_f1": 0.9870710295291301,
+        "start_tp": 3092,
+        "tail": 77
+      },
+      {
+        "count_mae_per_session": 1.23,
+        "double_boundary_f1": 0.9506985707403244,
+        "double_boundary_tp": 2960,
+        "mode": "EMG+IMU",
+        "n_pred": 3054,
+        "n_ref": 3173,
+        "off_mae_ms": 159.8766808789767,
+        "ok": true,
+        "on_mae_ms": 31.30075434568711,
+        "start_f1": 0.979283764252449,
+        "start_tp": 3049,
+        "tail": 89
+      },
+      {
+        "count_mae_per_session": 0.88,
+        "double_boundary_f1": 0.9600511345477788,
+        "double_boundary_tp": 3004,
+        "mode": "EMG+FLEX",
+        "n_pred": 3085,
+        "n_ref": 3173,
+        "off_mae_ms": 135.41782820097245,
+        "ok": true,
+        "on_mae_ms": 37.6,
+        "start_f1": 0.9859379993608182,
+        "start_tp": 3085,
+        "tail": 81
+      },
+      {
+        "count_mae_per_session": 0.98,
+        "double_boundary_f1": 0.954225352112676,
+        "double_boundary_tp": 2981,
+        "mode": "IMU+FLEX",
+        "n_pred": 3075,
+        "n_ref": 3173,
+        "off_mae_ms": 125.15186991869919,
+        "ok": true,
+        "on_mae_ms": 28.47219512195122,
+        "start_f1": 0.984314980793854,
+        "start_tp": 3075,
+        "tail": 94
+      },
+      {
+        "count_mae_per_session": 0.94,
+        "double_boundary_f1": 0.9580934101087651,
+        "double_boundary_tp": 2995,
+        "mode": "EMG+IMU+FLEX",
+        "n_pred": 3079,
+        "n_ref": 3173,
+        "off_mae_ms": 125.58103280285808,
+        "ok": true,
+        "on_mae_ms": 29.543358233192595,
+        "start_f1": 0.9849648112603967,
+        "start_tp": 3079,
+        "tail": 84
+      }
+    ]
+  },
+  "inputs": {
+    "auto_predictions": "/Users/huangleran/Desktop/lead_to_engineering/06_算法研究与复算/自动分段逐次预测.csv",
+    "auto_predictions_sha256": "484ed7ed344183de08b62cbf1b128fdb18c021ada08ebc9231990550c74f9e01",
+    "data_root": "/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估",
+    "given_predictions": "/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估/评估/随机森林逐次预测.csv",
+    "given_predictions_sha256": "5e4e56f3f60960fba1dae2e4306774bca8c83d1a3af3afb1ee83510d9b19fd7c",
+    "historical_summaries_are_compared_not_used_as_predictions": true,
+    "reps_csv": "/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_分析结果/逐次动作指标.csv",
+    "reps_csv_sha256": "475199f88b20ed55954a2734634b15d571e8b67d90083b1b25ffd04ca4dd5958",
+    "research_root": "/Users/huangleran/Desktop/lead_to_engineering/06_算法研究与复算",
+    "sessions_csv": "/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_时序与标签/sessions.csv",
+    "sessions_csv_sha256": "1e44a136e3b7df314f52f35ae6c00ae90edc5de83b5d1d76d76a7e8e1515c4c4"
+  },
+  "module_version": "A03-B2-R1",
+  "ok": true,
+  "required_numbers": {
+    "f1": {
+      "double_boundary": {
+        "denominator": 6312,
+        "f1": 0.9841571609632446,
+        "note": "起终点均 ≤500ms；历史 98.42%",
+        "numerator": 6212,
+        "tp": 3106
+      },
+      "joint_BP": {
+        "denominator": 6312,
+        "f1": 0.9670468948035488,
+        "note": "双边界 + BP 类别正确；历史 96.70%",
+        "numerator": 6104,
+        "tp": 3052
+      },
+      "start_match": {
+        "denominator": 6312,
+        "f1": 0.9946134347275032,
+        "note": "起点配对成功即 TP（含 tail）；历史 99.46%",
+        "numerator": 6278,
+        "tp": 3139
+      }
+    },
+    "numbers": {
+      "3052": {
+        "f1": 0.9670468948035488,
+        "formula": "2*3052/(3173+3139) = 6104/6312",
+        "is_tp": true,
+        "meaning": "双边界 TP 中且 BP 分类器预测类别正确的联合 TP（三路加FLEX拆分+BP）",
+        "source": "独立 match_events + score_predictions 复核",
+        "tp_level": "joint_BP",
+        "value": 3052
+      },
+      "3106": {
+        "f1": 0.9841571609632446,
+        "formula": "2*3106/(3173+3139) = 6212/6312",
+        "is_tp": true,
+        "meaning": "起点 ≤500ms 已配对且终点 ≤500ms 的双边界 TP（不要求类别正确）",
+        "source": "独立 match_events + score_predictions 复核",
+        "tp_level": "double_boundary",
+        "value": 3106
+      },
+      "3139": {
+        "f1": null,
+        "is_tp": false,
+        "meaning": "三路加FLEX拆分 detector 的预测段数 Npred（全部进入配对；F1 分母项）",
+        "source": "自动分段逐次预测.csv detector=三路加FLEX拆分",
+        "value": 3139
+      },
+      "3173": {
+        "f1": null,
+        "is_tp": false,
+        "meaning": "计划参照重复总数 Nref（逐次动作指标.csv 的 3,173 行；F1 分母项）",
+        "source": "逐次动作指标.csv",
+        "value": 3173
+      }
+    }
+  },
+  "retraining": {
+    "performed": false,
+    "reason": "本批只复核已有逐次记录；未重新拟合 A08/A10 模型，固定模型区间不能当作重训区间",
+    "scope": "retraining_not_run"
+  },
+  "retraining_scope": "retraining_not_run",
+  "schema_version": "a03.saved_prediction_audit.v1"
+}

@@ -1,0 +1,275 @@
+{
+  "all_ok": true,
+  "audit": "A00-B4-I1 one-session raw-data historical integration probe",
+  "evidence_class": "saved_A08_prediction_replay_plus_raw_waveform_LOSO_models",
+  "not_claims": {
+    "deployment": false,
+    "four_stage_validated": false,
+    "independent_measurement": false,
+    "online_causal": false
+  },
+  "stages": {
+    "A00_revision_adapter": {
+      "active_count": 30,
+      "note": "A00-B4 adapter accepts set_revision/affected_ids, empty creates, retraction and late re-split.",
+      "notices_applied": 1,
+      "ok": true,
+      "statuses": [
+        "applied"
+      ],
+      "uses_real_A09_to_dict": true
+    },
+    "candidates_A08_saved": {
+      "evidence_level": "saved_prediction_replay_no_retraining",
+      "flex_candidates": 30,
+      "main_candidates": 29,
+      "ok": true,
+      "source": "experiments/A08/historical_predictions.csv",
+      "source_sha256": "97e17beac6184ef8f4ead52f07f9f3555b68e2954e4141b938af90fcd6f113a6"
+    },
+    "classification_A10": {
+      "evidence_class": "raw_waveform_retrained_loso_on_saved_prediction_boundaries",
+      "fold_id": "LOSO-SIM02",
+      "max_abs_confidence_delta": 0.0,
+      "mismatches_vs_saved_9310_row_file": 0,
+      "ok": true,
+      "paths": {
+        "imu9_bp": 30
+      },
+      "predicted_counts": {
+        "curl": 30
+      },
+      "statuses": {
+        "available": 30
+      }
+    },
+    "phase_A11": {
+      "candidate_status_counts": {
+        "available": 30
+      },
+      "chosen_a01_phase_records_valid": [
+        true,
+        true
+      ],
+      "chosen_phase": {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_boundary": "turn",
+            "end_error_ms": 35.0,
+            "end_ms": 253980.0,
+            "method": "historical_axis_plus_flex",
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_boundary": "rep_start",
+            "start_error_ms": 35.0,
+            "start_ms": 252900.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_boundary": "rep_end",
+            "end_error_ms": 35.0,
+            "end_ms": 255400.0,
+            "method": "historical_axis_plus_flex",
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_boundary": "turn",
+            "start_error_ms": 35.0,
+            "start_ms": 253980.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "status": "pending",
+        "turn_time_ms": 253980.0
+      },
+      "chosen_saved_H05": {
+        "absolute_error_ms": "48.0",
+        "end_ms": "255400",
+        "exercise": "curl",
+        "predicted_turn_ms": "253980.0",
+        "reference_ecc_start_ms": "254028.0",
+        "rep": "7",
+        "set": "3",
+        "start_ms": "252900",
+        "subject": "SIM02"
+      },
+      "evidence_class": "saved_prediction_select_plus_raw_waveform_offline_recomputation",
+      "four_stage_complete_count": 0,
+      "mismatches_vs_saved_H05_prediction_file": 0,
+      "ok": true,
+      "preferred_counts": {
+        "axis_plus_flex": 30
+      },
+      "reason_counts": {
+        "vision_unavailable": 30
+      },
+      "status_counts": {
+        "pending": 30
+      }
+    },
+    "quality_A05_auto": {
+      "boundary_source": "a09_auto",
+      "evidence_class": "raw_waveform_retrained_loso_with_saved_A09_automatic_boundaries",
+      "feature_set": 9,
+      "flagged_results": [
+        {
+          "end_ms": 44700.0,
+          "flag": true,
+          "id": "rep-a08-b4-activity-2",
+          "probability": 0.7844783421932657,
+          "reference_id": "sess-0bde220270e5f598:set1:rep3",
+          "start_ms": 42000.0,
+          "status": "contaminated"
+        }
+      ],
+      "given_segment_ap_reused": false,
+      "highest_probability": {
+        "end_ms": 44700.0,
+        "id": "rep-a08-b4-activity-2",
+        "probability": 0.7844783421932657,
+        "start_ms": 42000.0,
+        "status": "contaminated"
+      },
+      "max_abs_probability_delta": 0.0,
+      "model_id": "A05-a09_auto-LOSO-SIM02-d09-1.0.0",
+      "ok": true,
+      "probability_mismatches": 0,
+      "status_counts": {
+        "clean": 29,
+        "contaminated": 1
+      }
+    },
+    "raw_A02": {
+      "actual": {
+        "exercise": "curl",
+        "filtered": {
+          "emg": false,
+          "flex": false,
+          "imu": false
+        },
+        "rates_hz": {
+          "emg": 500.0,
+          "flex": 50.0,
+          "imu": 100.0
+        },
+        "samples": {
+          "emg": 180000,
+          "flex": 18000,
+          "imu": 36000
+        },
+        "session_id": "sess-0bde220270e5f598",
+        "shapes": {
+          "emg": [
+            180000
+          ],
+          "flex": [
+            18000
+          ],
+          "imu": [
+            36000,
+            9
+          ]
+        },
+        "start_ms": {
+          "emg": 0.0,
+          "flex": 0.0,
+          "imu": 0.0
+        },
+        "subject": "SIM02"
+      },
+      "expected": {
+        "emg": 180000,
+        "flex": 18000,
+        "imu": 36000
+      },
+      "ok": true,
+      "session": "sess-0bde220270e5f598"
+    },
+    "split_count_A09": {
+      "branch": "historical",
+      "counts": {
+        "attempts": 0,
+        "bilateral_groups": 0,
+        "by_side": {
+          "left": {
+            "attempts": 0,
+            "completed_roundtrip": 0,
+            "non_target": 0,
+            "pending": 0,
+            "refused": 0
+          },
+          "midline": {
+            "attempts": 0,
+            "completed_roundtrip": 0,
+            "non_target": 0,
+            "pending": 0,
+            "refused": 0
+          },
+          "not_applicable": {
+            "attempts": 0,
+            "completed_roundtrip": 0,
+            "non_target": 0,
+            "pending": 0,
+            "refused": 0
+          },
+          "right": {
+            "attempts": 0,
+            "completed_roundtrip": 30,
+            "non_target": 0,
+            "pending": 0,
+            "refused": 0
+          },
+          "unknown": {
+            "attempts": 0,
+            "completed_roundtrip": 0,
+            "non_target": 0,
+            "pending": 0,
+            "refused": 0
+          }
+        },
+        "completed_roundtrip": 30,
+        "event_units": 30,
+        "non_target": 0,
+        "pending": 0,
+        "refused": 0
+      },
+      "leaf_count": 30,
+      "materialized_intervals_equal": true,
+      "materialized_source": "experiments/A10/a09_actual_prediction_segments.json",
+      "ok": true,
+      "reference_count": 30,
+      "reference_flag_count": 1,
+      "split_detail": {
+        "children": [
+          {
+            "end_ms": 255400.0,
+            "id": "rep-a08-b4-activity-27-s1",
+            "start_ms": 252900.0
+          },
+          {
+            "end_ms": 258700.0,
+            "id": "rep-a08-b4-activity-27-s2",
+            "start_ms": 255700.0
+          }
+        ],
+        "parent_countable": false,
+        "parent_id": "rep-a08-b4-activity-27",
+        "parent_status": "superseded",
+        "rest_intervals": [
+          [
+            255400.0,
+            255700.0
+          ]
+        ]
+      }
+    }
+  }
+}

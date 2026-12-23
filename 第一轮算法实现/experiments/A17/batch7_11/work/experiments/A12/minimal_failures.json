@@ -1,0 +1,84 @@
+{
+  "schema_version": "a12.minimal_failures.v1",
+  "producer": "A12-B5-R1",
+  "note": "Minimum failing inputs and first deviations found while implementing and verifying A12. None is hidden by changing a label or dropping a sample; each has a resolution or an explicit experimental-only status.",
+  "entries": [
+    {
+      "id": "A12-MF-01",
+      "area": "garch_default_alpha_cannot_supply_a_sustained_exceedance",
+      "status": "resolved_as_config_proposal_change",
+      "minimal_input": {
+        "x": "x[0:500] ~ N(0, 5) seeded RNG(0), x[500:1000] = 100.0 constant; sampling_rate_hz=500",
+        "omega": 1.0,
+        "alpha": 0.05,
+        "beta": 0.9,
+        "initial_variance": "var(x[0:100])",
+        "threshold": 3.0,
+        "warmup_samples": 100,
+        "sustain_samples": 15
+      },
+      "expected": "a sustained squared-standardised-residual exceedance for the large constant amplitude",
+      "actual": "status=unavailable, reason=no_sustained_exceedance_in_search_window; steady-state statistic bounded by (1-beta)/alpha = 2.0 < threshold 3.0",
+      "first_deviation": "alpha=0.05, beta=0.90: max steady-state z = (1-beta)/alpha = 2.0; a sustained z > 3 is impossible for any constant amplitude",
+      "resolution": "default proposal changed to garch_alpha=0.02 (steady-state ceiling 5.0); with the same input the experimental path now reports onset 1000.0 ms. The path is still experimental and paper_reproduction=false.",
+      "evidence": "tests/unit/A12/test_a12_garch.py::test_garch_onset_detected_on_a_sustained_amplitude_step"
+    },
+    {
+      "id": "A12-MF-02",
+      "area": "a11_historical_turn_is_20ms_later_than_the_a07_phase_end",
+      "status": "resolved_for_integration_sample",
+      "minimal_input": {
+        "recording": "rep [10300,14800) ms, 100 Hz gyro, transition at 11200 ms",
+        "signal": "gyro x = 1.0 rad/s from 10300 to 11200 then -0.2 rad/s; FLEX linear interp anchors [0,10300,11200,12000,14800] -> [50,50,100,80,55] ADC"
+      },
+      "expected": "A11 historical turn at the A07 phase end 11200 ms so the A07 concentric [10300,11200) is the A11 concentric phase",
+      "actual": "A11 turn 11220 ms (first deviation +20 ms); concentric=[10300,11220), eccentric=[11220,14800)",
+      "first_deviation": "turn_time_ms 11220.0 vs 11200.0 (+20 ms)",
+      "resolution": "integration sample moves the gyro transition earlier by 20 ms to 11180 ms; actual A11 then returns turn 11200 ms. This is a synthetic alignment precondition, not a change to A11.",
+      "evidence": "experiments/A12/integration_sample.v1.json"
+    },
+    {
+      "id": "A12-MF-03",
+      "area": "gaussian_noise_step_is_not_a_sustained_z_crossing",
+      "status": "experimental_limitation_documented",
+      "minimal_input": {
+        "x": "N(0,5) for 500 samples then N(0,60) for 500 samples, RNG(0), 500 Hz",
+        "omega": 1.0, "alpha": 0.02, "beta": 0.9, "threshold": 3.0,
+        "warmup_samples": 100, "sustain_samples": 15
+      },
+      "expected": "not asserted: the proxy statistic is not the missing paper LCH definition",
+      "actual": "status=unavailable, reason=no_sustained_exceedance_in_search_window (pointwise x^2/sigma^2 is heavy-tailed and the variance adapts)",
+      "first_deviation": "pointwise exceedances exist (max z around 399) but no run of 15 consecutive samples for Gaussian noise",
+      "resolution": "kept as a diagnosed experimental path only; the production-facing onset baseline is the sustained threshold detector. A real-data frozen LCH definition is required before claiming paper consistency.",
+      "evidence": "experiments/A12/diagnostics_garch_noise_step.json"
+    },
+    {
+      "id": "A12-MF-04",
+      "area": "a07_envelope_first_time_is_not_the_phase_start",
+      "status": "expectation_corrected",
+      "minimal_input": {"a07_envelope_time_ms_first": 10325.0, "a07_phase_start_ms": 10300.0, "rep_domain_ms": [10300.0, 12100.0]},
+      "expected": "initial draft asserted progress_pct[0] == 0.0",
+      "actual": "progress_pct[0] == 1.3888888888888888 (synthetic template) / 0.6216931216931217 (A11 template)",
+      "first_deviation": "the 25 ms midpoint offset from the phase start is real; the assertion was wrong, not the projection",
+      "resolution": "the test compares progress_pct[0] with mapping.to_progress(rep_id, envelope.time_ms[0]) instead of hard-coding 0",
+      "evidence": "tests/unit/A12/test_a12_projection.py"
+    },
+    {
+      "id": "A12-MF-05",
+      "area": "two_valid_reps_do_not_establish_a_three_rep_template",
+      "status": "expected_refusal_kept",
+      "minimal_input": {
+        "valid_reps": [
+          {"rep_id": "rep-2s", "concentric_ms": 1000.0, "eccentric_ms": 1000.0},
+          {"rep_id": "rep-4s", "concentric_ms": 2000.0, "eccentric_ms": 2000.0}
+        ],
+        "qualified": true, "sync_ok": true
+      },
+      "expected": "unavailable with insufficient_qualified_reps and template_established=false",
+      "actual": "status=unavailable, reason=insufficient_qualified_reps, template_established=false, project_features -> mapping_unavailable:insufficient_qualified_reps",
+      "first_deviation": "none (refusal is the required outcome)",
+      "resolution": "no provisional two-rep template is produced",
+      "evidence": "experiments/A12/required_checks.v1.json C3"
+    }
+  ]
+}

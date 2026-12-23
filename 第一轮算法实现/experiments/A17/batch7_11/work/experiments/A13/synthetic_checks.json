@@ -1,0 +1,228 @@
+{
+  "module": "A13",
+  "algorithm_version": "A13-B5-R1",
+  "config_version": "A13-CFG-B5-R1",
+  "contract_version": "1.0.0",
+  "evidence_grade": "deterministic_synthetic_only",
+  "note": "No real keypoint/video data exists in E or read-only R/D; these are synthetic cosine cycles, not measurements.",
+  "checks": [
+    {
+      "check": "A13-01 opposite vectors == 180",
+      "pass": true,
+      "observed": 180.0
+    },
+    {
+      "check": "A13-01 orthogonal vectors == 90",
+      "pass": true,
+      "observed": 90.0
+    },
+    {
+      "check": "A13-01 resolution invariance",
+      "pass": true,
+      "observed": 0.0
+    },
+    {
+      "check": "A13-01 mirror invariance",
+      "pass": true,
+      "observed": 0.0
+    },
+    {
+      "check": "A13-01 normalized-vs-pixel invariance",
+      "pass": true,
+      "observed": 0.0
+    },
+    {
+      "check": "A13-01 zero vector unavailable",
+      "pass": true,
+      "observed": {
+        "angle": null,
+        "reason": "degenerate_upper_arm"
+      }
+    },
+    {
+      "check": "A13-03 hip occlusion keeps elbow",
+      "pass": true,
+      "observed": {
+        "elbow_visible": 37,
+        "trunk_null": 37
+      }
+    },
+    {
+      "check": "A13-02 12 reps -> 9 achieved / 2 below / 1 unknown",
+      "pass": true,
+      "observed": [
+        9,
+        2,
+        1
+      ]
+    },
+    {
+      "check": "A13-02 achieved rate 9/11",
+      "pass": true,
+      "observed": {
+        "value": 0.8181818181818182,
+        "fraction": "9/11"
+      }
+    },
+    {
+      "check": "A13-02 coverage 11/12",
+      "pass": true,
+      "observed": {
+        "value": 0.9166666666666666,
+        "fraction": "11/12"
+      }
+    },
+    {
+      "check": "A13-02 conservation total=achieved+below+unknown",
+      "pass": true,
+      "observed": 12
+    },
+    {
+      "check": "A13-02 failed attempts do not change denominator",
+      "pass": true,
+      "observed": {
+        "total": 12,
+        "judgeable": 11,
+        "failed_attempts": 2
+      }
+    },
+    {
+      "check": "A13-02 all occluded -> coverage 0, rate null",
+      "pass": true,
+      "observed": {
+        "coverage": 0.0,
+        "achieved_rate": null,
+        "reason": "no_judgable_reps"
+      }
+    },
+    {
+      "check": "A13-02 no roundtrip -> both null",
+      "pass": true,
+      "observed": {
+        "coverage": null,
+        "achieved_rate": null,
+        "reason": "no_reps"
+      }
+    },
+    {
+      "check": "A13-03 deliberate half-ROM matches its own target",
+      "pass": true,
+      "observed": {
+        "status": "achieved",
+        "rom": 59.999999999999986,
+        "against_full_target": "unknown"
+      }
+    },
+    {
+      "check": "A13-03 same definite rep from two sources counted once",
+      "pass": true,
+      "observed": {
+        "total": 12,
+        "achieved": 9,
+        "duplicates_merged": 1
+      }
+    },
+    {
+      "check": "A13-03 hip-occluded curl ROM still achieved via elbow",
+      "pass": true,
+      "observed": {
+        "status": "achieved",
+        "rom": 119.99999999999997
+      }
+    },
+    {
+      "check": "extra partial occlusion -> unknown (not below_target)",
+      "pass": true,
+      "observed": {
+        "status": "unknown",
+        "reason": "partial_occlusion",
+        "coverage": 0.8888888888888888
+      }
+    },
+    {
+      "check": "extra curl front projection -> unknown",
+      "pass": true,
+      "observed": {
+        "status": "unknown",
+        "reason": "projection_insufficient"
+      }
+    },
+    {
+      "check": "extra bench/fly have no validated camera position",
+      "pass": true,
+      "observed": "action_view_unvalidated"
+    },
+    {
+      "check": "candidates count == 12 event-independent",
+      "pass": true,
+      "observed": {
+        "status": "available",
+        "signal": "elbow_angle_deg",
+        "n": 12
+      }
+    },
+    {
+      "check": "occluded cycle yields no candidate (11 of 12 visible cycles)",
+      "pass": true,
+      "observed": 11
+    },
+    {
+      "check": "A01 validate_record + validate_records",
+      "pass": true,
+      "observed": {
+        "records": 24
+      }
+    },
+    {
+      "check": "A09 main+vision same interval -> event_units 1",
+      "pass": true,
+      "observed": {
+        "event_units": 1,
+        "candidate_ids": [
+          "main-candidate-1",
+          "vc-r-elb-0-1200000-7168581f"
+        ]
+      }
+    },
+    {
+      "check": "A09 repeated visual candidate idempotent",
+      "pass": true,
+      "observed": {
+        "event_units": 1
+      }
+    },
+    {
+      "check": "A11 elbow adapter: turn time and confidence",
+      "pass": true,
+      "observed": {
+        "status": "available",
+        "turn_time_ms": 600.0,
+        "confidence": 0.95
+      }
+    },
+    {
+      "check": "VisionLedger duplicate/session/reset/out-of-order",
+      "pass": true,
+      "observed": {
+        "duplicate": "duplicate_message",
+        "duplicate_content": "duplicate_content",
+        "late": "out_of_order_arrival",
+        "before_reset": 2,
+        "after_reset": 0,
+        "reset": "stream_reset",
+        "switch": "session_switched",
+        "old_session": "session_mismatch"
+      }
+    },
+    {
+      "check": "regression: terminal extension closes the last candidate",
+      "pass": true,
+      "observed": 1
+    }
+  ],
+  "summary": {
+    "total": 28,
+    "passed": 28,
+    "failed": 0
+  }
+}

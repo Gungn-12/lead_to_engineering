@@ -1,0 +1,238 @@
+/* Training workflow surfaces share the dashboard's ink, paper and mint palette. */
+:is(#device, #live, #analysis, #personal) {
+  --session-ink: #10291b;
+  --session-faint: #eff4e9;
+  --session-border: #dce5d7;
+  --session-mint: #e2f5d7;
+  --session-lime: #77ef55;
+  --session-dim: #506451;
+  color: var(--session-ink);
+}
+:is(#device, #live, #analysis, #personal) .panel {
+  --text: var(--session-ink);
+  --ice: #215b35;
+  --muted: var(--session-dim);
+  --inset: #f2f6ed;
+  --panel: #fffefa;
+  --line: var(--session-border);
+  --warm: #8a5428;
+  --focus-line: #709e70;
+  --accent: #245c36;
+  color-scheme: light;
+  min-width: 0;
+  border: 1px solid var(--session-border);
+  border-radius: 17px;
+  background: #fffefa;
+}
+:is(#device, #live, #analysis, #personal) .panel > h2,
+:is(#device, #live, #analysis) .section-label h2 {
+  color: var(--session-ink);
+  font-size: 1.28rem;
+  line-height: 1.45;
+}
+:is(#device, #live, #analysis, #personal) button { border-radius: 999px; }
+:is(#device, #live, #analysis, #personal) button.primary {
+  background: var(--session-lime);
+  border-color: var(--session-lime);
+  box-shadow: none;
+  color: #102b15;
+}
+:is(#device, #live, #analysis, #personal) button.primary:hover { background: #8df46d; }
+:is(#device, #live, #analysis) details.panel > summary { min-height: 52px; }
+:is(#device, #live, #analysis) details.panel > summary::after {
+  width: 23px;
+  height: 23px;
+  padding: 0;
+  flex: 0 0 23px;
+  background: var(--session-faint);
+  color: #38513d;
+  font: 500 17px/21px system-ui, sans-serif;
+  text-align: center;
+}
+body:has(:is(#device, #live):not(.hidden)) #pageGuide {
+  border: 1px solid #dce5d7;
+  background: #fbfcf6;
+  border-radius: 17px;
+  padding: 16px 20px;
+}
+
+/* Link controls and live per-channel diagnostics remain visible together. */
+#device .connection-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(255px, .77fr);
+  grid-template-areas: "heading status" "tabs status" "choice status" "footer footer";
+  align-items: start;
+  gap: 14px clamp(17px, 2vw, 32px);
+  background: linear-gradient(112deg, #f1f7e9 0%, #f8faf1 65%, #ffffff 100%);
+}
+#device .connection-panel > .section-label { grid-area: heading; margin: 0; }
+#device .connection-panel > .section-label h2 { font-size: 1.55rem; margin: 0; }
+#device .connection-panel > .section-label p { margin: 4px 0 0; color: var(--session-dim); }
+#device .connection-tabs { grid-area: tabs; margin: 0; }
+#device #connectionPanels { grid-area: choice; min-width: 0; }
+#device .connection-content { max-width: none; padding: 0; }
+#device .connection-content > h2 { display: block; margin: 0 0 5px; font-size: 1.1rem; }
+#device .connection-content > p { color: var(--session-dim); font-size: 14px; }
+#device .board-photo { width: clamp(88px, 9vw, 140px); height: 150px; border-radius: 13px; }
+#device .connection-content input { background: #fff; max-width: 100%; }
+#device .connection-content #baud { width: 12em; }
+#device .wire-panel {
+  align-self: stretch;
+  grid-area: status;
+  padding: 18px;
+  margin: 0;
+  border: none;
+  border-radius: 14px;
+  background: #10281a;
+  color: #f5faf0;
+}
+#device .wire-heading h3 { font-size: 1.15rem; color: #f5faf0; }
+#device #wireState { color: #b2d3b9; font-size: 12px; }
+#device .wire-channels { display: block; margin: 14px 0 0; }
+#device .wire-channels > div {
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 2px 8px;
+  padding: 9px 0;
+  border: none;
+  border-top: 1px solid #36513c;
+}
+#device .wire-channels small { grid-column: 1; color: #b6d0ba; font: 12px/1.4 ui-monospace, monospace; }
+#device .wire-channels strong { grid-column: 1; color: #f5faf0; font-size: 15px; }
+#device .wire-channels span { grid-area: 1 / 2 / span 2; color: #b5f8a8; font-size: 12px; text-align: right; }
+#device #wireDetail { padding-top: 11px; margin: 0; border-top: 1px solid #36513c; color: #cedfd0; font-size: 12px; }
+#device .connection-footer { grid-area: footer; gap: 12px; justify-content: flex-start; flex-wrap: wrap; }
+#device .connection-footer #disconnect { margin-inline-start: auto; }
+#device .connection-tabs, #analysis .analysis-tabs {
+  display: inline-flex;
+  gap: 3px;
+  max-width: 100%;
+  padding: 4px;
+  border: 1px solid var(--session-border);
+  border-radius: 999px;
+  background: #eff3e9;
+}
+#device .connection-tabs { justify-self: start; }
+#device .connection-tabs button, #analysis .analysis-tabs button {
+  background: transparent;
+  color: #415945;
+  padding: 6px 13px;
+  white-space: nowrap;
+}
+#device .connection-tabs button.active, #analysis .analysis-tabs button.active {
+  background: #173723;
+  border-color: #173723;
+  color: #f6ffef;
+  box-shadow: none;
+}
+
+/* Main capture actions are adjacent to the shared-clock signal view. */
+#live .session-signal-board {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(285px, .8fr);
+  align-items: start;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+#live .session-signal-view { display: grid; min-width: 0; gap: 10px; }
+#live #liveScope { margin: 0; min-width: 0; border-radius: 17px; }
+#live .signal-strip {
+  background: #fffefa;
+  border: 1px solid var(--session-border);
+  border-radius: 15px;
+  margin: 0;
+  padding: 13px 16px;
+}
+#live .signal-title { gap: 8px; }
+#live .signal-title h2 { font-size: 1rem; color: var(--session-ink); }
+#live .signal-title span { font-size: 12px; text-align: end; color: var(--session-dim); }
+#live .signal-metrics { margin-top: 9px; gap: 9px; }
+#live .signal-metrics > div { padding: 0; border: none; }
+#live .signal-metrics > div + div { padding-inline-start: 10px; border-inline-start: 1px solid var(--session-border); }
+#live .signal-metrics small { color: var(--session-dim); font-size: 12px; }
+#live .signal-metrics strong { color: var(--session-ink); font-size: clamp(16px, 2.15vw, 28px); }
+#live .live-hint { margin: 0; padding: 9px 13px; border-radius: 9px; font-size: 13px; }
+#live .capture-bar { padding: 18px; margin: 0; background: var(--session-mint); border-color: #d3e7c8; }
+#live .capture-bar h2 { margin: 0 0 6px; font-size: 1.25rem; }
+#live .capture-primary { flex-direction: column; align-items: stretch; gap: 8px; }
+#live #captureState { width: fit-content; color: #345339; font-size: 13px; }
+#live #recordButtons, #live #phaseControls { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+#live .capture-tools { padding: 12px 0 0; margin: 12px 0 0; border-color: #c8dec1; flex-wrap: wrap; gap: 7px; }
+#live .capture-bar :is(select, input) { min-width: 0; background: #fbfff7; border-color: #c8d9c1; }
+#live .capture-bar button { padding: 6px 12px; font-size: 13px; }
+#live .capture-bar button:disabled { color: #536350; background: #e4ebde; border-color: #c7d6c2; opacity: .8; }
+#live .score-control { align-items: end; gap: 8px; margin: 9px 0 0; }
+#live .score-control label { flex: 1; min-width: 0; flex-direction: column; align-items: flex-start; gap: 3px; font-size: 12px; color: var(--session-dim); }
+#live .score-control input, #live .score-control select { width: 100%; font-size: 13px; padding: 6px 10px; }
+#live #phaseState { margin: 10px 0 0; font-size: 13px; color: var(--session-dim); }
+
+/* Results remain navigable when evidence expands to multiple tables. */
+#analysis .analysis-brief {
+  padding: clamp(16px, 2vw, 28px);
+  background: #e2f5d7;
+  border-color: #d3e7c8;
+}
+#analysis .analysis-brief h2 { font-size: 1.4rem; margin: 0; }
+#analysis .analysis-brief p { max-width: 78ch; margin: 8px 0 15px; color: #294731; }
+#analysis .analysis-tabs { margin: 0 0 16px; }
+#analysis .advice-panel { margin-top: 15px; }
+#analysis .monitor-card, #live .monitor-card, #analysis .advice-row { background: #f4f8ee; border-color: #e1e8db; border-radius: 12px; }
+#analysis .advice-row { border-left-color: #8dbd86; }
+:is(#live, #analysis) .monitor-card strong, #analysis .advice-row strong { color: #173e26; }
+:is(#live, #analysis) :is(.tablewrap, .detail-body) { max-width: 100%; overflow: auto; }
+
+#personal #reportEmpty { background: var(--session-mint); padding: clamp(18px, 3vw, 38px); }
+#personal #reportEmpty h2 { margin-top: 0; font-size: clamp(20px, 2.4vw, 32px); }
+#personal #reportEmpty p { max-width: 60ch; color: var(--session-dim); }
+#personal .report-toolbar { display: grid; grid-template-columns: minmax(215px, .8fr) minmax(0, 1.65fr); align-items: center; gap: 13px 20px; padding: 18px 20px; }
+#personal .report-toolbar-title { min-width: 0; }
+#personal .report-toolbar-title h2 { margin: 0; color: var(--session-ink); font-size: 1.15rem; }
+#personal .report-toolbar-title p { margin: 5px 0 0; color: var(--session-dim); font-size: 13px; }
+#personal .report-primary-actions, #personal .report-review-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
+#personal .report-primary-actions { justify-content: flex-end; }
+#personal .report-review-actions { grid-column: 1/-1; border-top: 1px solid var(--session-border); padding-top: 9px; }
+#personal .report-primary-actions button, #personal .report-review-actions button { font-size: 13px; padding: 6px 12px; }
+#personal .report-review-actions button { background: transparent; border-color: transparent; text-decoration: underline; text-underline-offset: 3px; color: #326448; }
+#personal .report-replay-picker { grid-column: 1/-1; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+#personal .report-replay-picker[hidden] { display: none; }
+#personal .report-replay-picker label { color: var(--session-ink); font-size: 13px; font-weight: 600; }
+#personal .report-replay-picker :is(select,button) { max-width: 100%; font-size: 13px; padding: 6px 12px; }
+#personal #reportPreview { border-radius: 17px; background: #f5f6ee !important; }
+@media (max-width: 900px) {
+  #device .connection-panel { grid-template-columns: minmax(0, 1.1fr) minmax(220px, .8fr); }
+  #live .session-signal-board { grid-template-columns: minmax(0, 1.15fr) minmax(255px, .85fr); }
+  #live .capture-bar { padding: 14px; }
+  #personal .report-toolbar { grid-template-columns: 1fr; }
+  #personal .report-primary-actions { justify-content: flex-start; }
+}
+@media (max-width: 700px) {
+  #device .connection-panel { grid-template-columns: minmax(0, 1fr); grid-template-areas: "heading" "tabs" "choice" "status" "footer"; }
+  #live .session-signal-board { grid-template-columns: minmax(0, 1fr); }
+  #live .capture-tools, #live .capture-primary .controls { flex-direction: row; align-items: center; }
+  #device .board-photo { height: 116px; }
+}
+@media (max-width: 450px) {
+  #device .connection-panel { padding: 15px; }
+  #device .connection-tabs button, #analysis .analysis-tabs button { padding: 7px 10px; font-size: 13px; }
+  #personal .report-toolbar { padding: 15px; }
+}
+
+#personal .report-ai-panel {grid-column:1/-1;min-width:0;border:1px solid var(--session-border);border-radius:12px;padding:9px 14px}
+#personal .report-ai-panel summary {cursor:pointer;font-weight:600;color:var(--session-ink)}
+#personal .report-ai-content {padding-top:8px}
+#personal .report-ai-content p,#personal .report-ai-content small {font-size:13px;color:var(--session-dim);margin:6px 0}
+#personal .report-ai-evidence {margin:8px 0 12px}
+#personal .report-ai-evidence summary {font-size:13px;color:#326448}
+#personal .report-ai-evidence ul {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,175px),1fr));gap:4px 18px;padding-left:16px;font-size:13px}
+#personal .report-ai-controls {display:flex;align-items:flex-start;flex-wrap:wrap;gap:10px 16px}
+#personal .report-ai-controls label {display:block;color:var(--session-ink);font-size:13px;font-weight:600}
+#personal .report-ai-controls :is(select,input) {display:block;margin-top:4px;width:100%;min-width:0;font-size:14px}
+#personal :is(#reportAICredential,#reportAIAccessGroup) {max-width:100%;width:min(350px,100%)}
+#personal .report-ai-actions {display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+#personal .report-ai-panel [hidden],#personal .report-ai-panel[hidden] {display:none}
+#personal #reportAIStatus:empty {display:none}
+
+#personal .report-ai-source {border:0;padding:0;margin:10px 0 12px;display:flex;flex-wrap:wrap;gap:7px 16px}
+#personal .report-ai-source legend {font-size:13px;font-weight:600;margin-bottom:4px;padding:0}
+#personal .report-ai-source label {display:inline-flex;align-items:center;gap:6px;font-size:14px}
+#personal .report-ai-source input {accent-color:var(--session-ink);margin:0;width:auto}

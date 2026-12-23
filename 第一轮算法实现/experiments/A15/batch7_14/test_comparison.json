@@ -1,0 +1,43 @@
+{
+  "role": "A15",
+  "batch": "batch7_14",
+  "generated_at": "2026-12-23T11:15:15+08:00",
+  "new_regression": {
+    "file": "tests/unit/A15/test_stateful_replay_alert.py",
+    "before": {
+      "exit_code": 1,
+      "summary": "10 failed, 5 passed in 0.16s",
+      "failed": [
+        "FAILED tests/unit/A15/test_stateful_replay_alert.py::test_each_noop_after_real_reassignment_does_not_repeat_replay[duplicate_message]",
+        "FAILED tests/unit/A15/test_stateful_replay_alert.py::test_each_noop_after_real_reassignment_does_not_repeat_replay[duplicate_event]",
+        "FAILED tests/unit/A15/test_stateful_replay_alert.py::test_each_noop_after_real_reassignment_does_not_repeat_replay[same_watermark]",
+        "FAILED tests/unit/A15/test_stateful_replay_alert.py::test_each_noop_after_real_reassignment_does_not_repeat_replay[stale_revision]",
+        "FAILED tests/unit/A15/test_stateful_replay_alert.py::test_consecutive_noops_after_real_reassignment_stay_silent",
+        "FAILED tests/unit/A15/test_stateful_replay_alert.py::test_watermark_advance_without_new_maturity_does_not_replay",
+        "FAILED tests/unit/A15/test_stateful_replay_alert.py::test_first_finalize_set_after_revision_is_silent_and_repeat_is_noop",
+        "FAILED tests/unit/A15/test_stateful_replay_alert.py::test_reassignment_chain_alert_follows_current_settled_members_and_withdrawal",
+        "FAILED tests/unit/A15/test_stateful_replay_alert.py::test_version_only_change_keeps_settled_members_and_does_not_replay",
+        "FAILED tests/unit/A15/test_stateful_replay_alert.py::test_reset_stream_same_membership_replans_silently_without_duplicate_receipts"
+      ],
+      "failed_count": 10,
+      "passed_count": 5
+    },
+    "after": {
+      "exit_code": 0,
+      "summary": "15 passed in 0.15s",
+      "failed": []
+    }
+  },
+  "after_full_a15": {
+    "exit_code": 0,
+    "summary": "65 passed in 0.30s"
+  },
+  "after_a09_pairing_revision": {
+    "exit_code": 0,
+    "summary": "66 passed in 0.31s"
+  },
+  "ruff": {
+    "exit_code": 0,
+    "output": "All checks passed!"
+  }
+}

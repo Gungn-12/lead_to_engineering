@@ -1,0 +1,124 @@
+{
+  "module": "A14",
+  "config_version": "A14-CFG-B6-R1",
+  "algorithm_version": "A14-B6-R1",
+  "contract_version": "1.0.0",
+  "values": {
+    "gravity_m_s2": 9.80665,
+    "velocity_epsilon_mps": 0.02,
+    "min_velocity_coverage": 0.8,
+    "max_velocity_gap_ms": 250.0,
+    "exclusion_start_fraction": 0.15,
+    "exclusion_end_fraction": 0.15,
+    "high_moment_fraction": 0.8,
+    "min_high_moment_duration_ms": 60.0,
+    "deceleration_speed_drop_fraction": 0.3,
+    "deceleration_min_duration_ms": 80.0,
+    "deceleration_smoothing_samples": 3,
+    "emg_activity_fraction": 0.5,
+    "emg_min_duration_ms": 50.0,
+    "fatigue_candidate_min_velocity_loss_pct": 5.0,
+    "zero_duration_epsilon_ms": 1e-09
+  },
+  "parameter_registry": {
+    "gravity_m_s2": {
+      "unit": "m/s^2",
+      "source": "标准重力约定值（任务书 A14 第 2 条给 g=9.80665）",
+      "validation_status": "conventional_constant"
+    },
+    "velocity_epsilon_mps": {
+      "unit": "m/s",
+      "source": "A14 提案：|v_ref|<此值分母退化 -> null(invalid_ref_velocity)；示例未校准",
+      "validation_status": "example_not_frozen"
+    },
+    "min_velocity_coverage": {
+      "unit": "fraction_of_concentric_phase",
+      "source": "A14 提案：覆盖的实际时间跨度/向心阶段时长；低覆盖不给 m/s",
+      "validation_status": "example_not_frozen"
+    },
+    "max_velocity_gap_ms": {
+      "unit": "ms",
+      "source": "A14 提案：有效样本最大连续间隔（30 Hz 约 7.5 帧）",
+      "validation_status": "example_not_frozen"
+    },
+    "exclusion_start_fraction": {
+      "unit": "fraction_of_concentric_phase",
+      "source": "A14 提案：中途减速搜索窗排除向心起动段比例",
+      "validation_status": "example_not_frozen"
+    },
+    "exclusion_end_fraction": {
+      "unit": "fraction_of_concentric_phase",
+      "source": "A14 提案：中途减速搜索窗排除顶端/减速收尾段比例",
+      "validation_status": "example_not_frozen"
+    },
+    "high_moment_fraction": {
+      "unit": "fraction_of_max_moment_in_concentric_phase",
+      "source": "A14 提案：M_ext(t) >= 阈值×向心段峰值 记为高位；不是文献冻结阈值",
+      "validation_status": "example_not_frozen"
+    },
+    "min_high_moment_duration_ms": {
+      "unit": "ms",
+      "source": "A14 提案：高位区间最短持续时间",
+      "validation_status": "example_not_frozen"
+    },
+    "deceleration_speed_drop_fraction": {
+      "unit": "fraction_of_local_peak_speed",
+      "source": "A14 提案：持续减速判据的最小速度降幅",
+      "validation_status": "example_not_frozen"
+    },
+    "deceleration_min_duration_ms": {
+      "unit": "ms",
+      "source": "A14 提案：持续减速判据的峰→谷最短时长",
+      "validation_status": "example_not_frozen"
+    },
+    "deceleration_smoothing_samples": {
+      "unit": "sample",
+      "source": "A14 提案：速度信号居中滑动平均样本数",
+      "validation_status": "example_not_frozen"
+    },
+    "emg_activity_fraction": {
+      "unit": "fraction_of_max_envelope_in_concentric_phase",
+      "source": "A14 提案：EMG 活跃峰区阈值（占向心段最大值比例）",
+      "validation_status": "example_not_frozen"
+    },
+    "emg_min_duration_ms": {
+      "unit": "ms",
+      "source": "A14 提案：EMG 活跃峰区最短持续时间",
+      "validation_status": "example_not_frozen"
+    },
+    "fatigue_candidate_min_velocity_loss_pct": {
+      "unit": "%",
+      "source": "A14 提案：有符号速度损失达到该值才算“上升”；仅候选门控，不是疲劳百分比",
+      "validation_status": "example_not_frozen"
+    },
+    "zero_duration_epsilon_ms": {
+      "unit": "ms",
+      "source": "A14 分母保护：目标阶段时长为 0 时不给百分比偏差",
+      "validation_status": "example_not_frozen"
+    }
+  },
+  "condition_gate": {
+    "profile": "tempo",
+    "required_keys": [
+      "action_variant",
+      "load_kg",
+      "camera_position",
+      "side",
+      "wear_orientation",
+      "strap_tightness",
+      "calibration_version",
+      "target_tempo",
+      "rom_band",
+      "measurement_method"
+    ],
+    "note": "A16 的 comparability.comparable 是唯一可比性门控；A14 不重新估计条件。A16 的 standard profile 快照（7 键）也可用但 output 带 warning tempo_condition_profile_not_checked。"
+  },
+  "assumptions": [
+    "全部阈值为本轮示例提案 (example_not_frozen)，不是文献冻结值；改值必须换 config_version。",
+    "绝对力矩 M_ext = m*g*d 只做外部哑铃重力矩模长：不含前臂自重，不含角加速度惯性项，不是净关节力矩/肌肉力量。",
+    "d(t) 是肘轴到通过哑铃重心的重力作用线的垂直距离（米）；不允许把腕关节像素点直接当哑铃重心。",
+    "仅有时间与角度（无标尺/编码器）时只输出 tempo 偏差，绝不给 m/s。",
+    "速度损失 = (v_ref - v_cur)/v_ref*100%，保留符号；v_ref 为 A16 冻结的历史前三次有效同阶段中位数。",
+    "A14 只读传入的 A16 as-of 快照；返回本次结果，不调用 update_reference，不修改快照。"
+  ]
+}

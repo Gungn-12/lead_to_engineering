@@ -1,0 +1,64 @@
+{
+  "control": {
+    "status": "short_term_improvement_observed",
+    "improved": true,
+    "reasons": [],
+    "changes": {
+      "target_metric": "upper_arm_forward_deg",
+      "unit": "deg",
+      "target_deviation_delta": 6.0,
+      "trunk_lean_back_delta_deg": 0.0,
+      "elbow_rom_delta_deg": 0.0
+    }
+  },
+  "load": {
+    "status": "short_term_improvement_observed",
+    "improved": true,
+    "reasons": [],
+    "changes": {
+      "target_metric": "upper_arm_forward_deg",
+      "unit": "deg",
+      "target_deviation_delta": 6.0,
+      "trunk_lean_back_delta_deg": 0.0,
+      "elbow_rom_delta_deg": 0.0
+    }
+  },
+  "time": {
+    "status": "short_term_improvement_observed",
+    "improved": true,
+    "reasons": [],
+    "changes": {
+      "target_metric": "upper_arm_forward_deg",
+      "unit": "deg",
+      "target_deviation_delta": 6.0,
+      "trunk_lean_back_delta_deg": 0.0,
+      "elbow_rom_delta_deg": 0.0
+    }
+  },
+  "unit": {
+    "status": "short_term_improvement_observed",
+    "improved": true,
+    "reasons": [],
+    "changes": {
+      "target_metric": "upper_arm_forward_deg",
+      "unit": "deg",
+      "target_deviation_delta": 6.0,
+      "trunk_lean_back_delta_deg": -7.6,
+      "elbow_rom_delta_deg": 0.0
+    }
+  },
+  "duplicate": {
+    "status": "pending",
+    "improved": null,
+    "reasons": [
+      "insufficient_followup_valid_reps"
+    ],
+    "changes": {
+      "target_metric": "upper_arm_forward_deg",
+      "unit": "deg",
+      "target_deviation_delta": null,
+      "trunk_lean_back_delta_deg": null,
+      "elbow_rom_delta_deg": null
+    }
+  }
+}

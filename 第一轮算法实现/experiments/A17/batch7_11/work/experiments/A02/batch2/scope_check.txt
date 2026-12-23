@@ -1,0 +1,42 @@
+A02-B2-R1 scope check (E): files modified since 2026-12-20 12:57:00 +08:00
+Expected write roots: smartmuscle/acquisition/, tests/unit/A02/, docs/modules/A02.md, experiments/A02/, configs/A02/, reports/handoff/A02_交接报告.md
+--- modified files ---
+./configs/A02/README.md
+./configs/A02/acquisition.json
+./docs/modules/A02.md
+./experiments/A02/batch2/README.md
+./experiments/A02/batch2/a03_single_session_example.py
+./experiments/A02/batch2/a03_single_session_example_output.txt
+./experiments/A02/batch2/file_manifest.sha256
+./experiments/A02/batch2/full_audit.json
+./experiments/A02/batch2/full_audit_run.log
+./experiments/A02/batch2/full_audit_sessions.csv
+./experiments/A02/batch2/manifest_check.log
+./experiments/A02/batch2/minimal_example.py
+./experiments/A02/batch2/minimal_example_output.json
+./experiments/A02/batch2/pytest_a02.log
+./experiments/A02/batch2/pytest_combined.log
+./experiments/A02/batch2/run_full_audit.py
+./experiments/A02/batch2/scope_check.txt
+./experiments/A02/batch2/sim01_three_path.json
+./experiments/A02/batch2/sim01_three_path.py
+./experiments/A02/batch2/test_results_a02.xml
+./experiments/A02/batch2/test_results_combined.xml
+./reports/handoff/A02_交接报告.md
+./smartmuscle/acquisition/__init__.py
+./smartmuscle/acquisition/clock.py
+./smartmuscle/acquisition/errors.py
+./smartmuscle/acquisition/loader.py
+./smartmuscle/acquisition/protocol.py
+./smartmuscle/acquisition/records.py
+./smartmuscle/acquisition/state.py
+./tests/unit/A02/_smb1_fixture.py
+./tests/unit/A02/conftest.py
+./tests/unit/A02/test_clock.py
+./tests/unit/A02/test_full_audit.py
+./tests/unit/A02/test_loader.py
+./tests/unit/A02/test_protocol.py
+./tests/unit/A02/test_records_and_contract.py
+./tests/unit/A02/test_state.py
+--- outside authorized roots (must be empty) ---
+--- pycache/pytest cache under E ---

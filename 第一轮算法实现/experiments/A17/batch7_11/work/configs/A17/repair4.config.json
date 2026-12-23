@@ -1,0 +1,46 @@
+{
+ "schema_version": "a17.batch7_04.repair4.config.v1",
+ "role": "A17",
+ "delivery_version": "A17-B7C-REPAIR4-R1",
+ "date": "2026-12-22",
+ "scope": "batch7_04 Standards 1-2 only; D2 deferred",
+ "review": "reports/codex_review/batch7_04/补修独立核验.md",
+ "changed": [
+  "deployment/src/detector_stream.mjs"
+ ],
+ "fixes": {
+  "Standards1": "pushIngest groups accepted chunks by overlapping actual t_session intervals (time cohorts) sorted chronologically, not by per-channel continuity suffix; per-channel continuity/t0 checks; consume each cohort separately.",
+  "Standards2": "_applyOptionalCoverage tracks optional continuity locally, clears coverage on boundary and applies new-segment coverage (FLEX t0 rollback 200→100); required watermark unchanged."
+ },
+ "checks": {
+  "new_regressions": "6/6",
+  "node_tests": "105/105",
+  "pytest": "38 passed",
+  "verify03_failed": [],
+  "verify04_A17_required": true,
+  "verify04_diagnostic": true,
+  "verify04_other_fail": [
+   "A09.replan.conflict",
+   "A09.replan.conflict_reverse",
+   "A09.replace.conflict",
+   "A09.replace.conflict_reverse"
+  ],
+  "replay100": "100/100",
+  "rollback_mode": "30/30",
+  "round3": "18/18",
+  "round2": "33/33",
+  "7a": "86/86",
+  "7b": "29/29",
+  "7c": "23/23",
+  "export": "16/16"
+ },
+ "evidence": "experiments/A17/batch7_04",
+ "qualified_takeover_paths": [],
+ "production_takeover_enabled": false,
+ "deferred": [
+  "D2 chain integration",
+  "A17-01 full chain",
+  "A18/A19",
+  "real device/video/audio"
+ ]
+}

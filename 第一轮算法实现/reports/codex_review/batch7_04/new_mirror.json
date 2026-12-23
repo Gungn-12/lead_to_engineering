@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "control.stream": true,
+    "A17.required": false,
+    "control.replan": true,
+    "A09.replan.conflict": false,
+    "A09.replan.conflict_reverse": false,
+    "control.replace": true,
+    "A09.replace.conflict": false,
+    "A09.replace.conflict_reverse": false,
+    "control.unprompted.True": true,
+    "control.prompted": true,
+    "control.unprompted.False": true,
+    "A16.prompted": false,
+    "control.mdc": true,
+    "A16.mdc_type": false
+  },
+  "failed": [
+    "A17.required",
+    "A09.replan.conflict",
+    "A09.replan.conflict_reverse",
+    "A09.replace.conflict",
+    "A09.replace.conflict_reverse",
+    "A16.prompted",
+    "A16.mdc_type"
+  ],
+  "diagnostic_flex_coverage_matches": false
+}

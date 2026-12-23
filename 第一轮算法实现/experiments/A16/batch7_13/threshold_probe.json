@@ -1,0 +1,77 @@
+{
+  "a17_7c_thresholds_from_a16": {
+    "compensation_arm_forward_deg": 25.0,
+    "compensation_trunk_lean_deg": 15.0,
+    "fast_lowering_ratio_max": 0.8,
+    "feedback_cooldown_min_rep_gap": 1,
+    "feedback_cooldown_ms": 8000.0,
+    "feedback_min_evidence_quality": 0.6
+  },
+  "batch": "batch7_13",
+  "checked_at": "2026-12-23T09:19:11+08:00",
+  "current_values": {
+    "compensation_arm_forward_deg": 25.0,
+    "compensation_trunk_lean_deg": 15.0,
+    "fast_lowering_ratio_max": 0.8,
+    "feedback_cooldown_min_rep_gap": 1,
+    "feedback_cooldown_ms": 8000.0,
+    "feedback_min_evidence_quality": 0.6
+  },
+  "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+  "disk_config_sha256_after": "12821412e8601a95d99b6ba54be8ab0ed3ccd258bd30e664273c9f5bbf534d18",
+  "disk_config_sha256_before": "12821412e8601a95d99b6ba54be8ab0ed3ccd258bd30e664273c9f5bbf534d18",
+  "disk_config_unchanged": true,
+  "expected_values": {
+    "compensation_arm_forward_deg": 25.0,
+    "compensation_trunk_lean_deg": 15.0,
+    "fast_lowering_ratio_max": 0.8,
+    "feedback_cooldown_min_rep_gap": 1,
+    "feedback_cooldown_ms": 8000.0,
+    "feedback_min_evidence_quality": 0.6
+  },
+  "keys_matching_a17_7c": [
+    "compensation_arm_forward_deg",
+    "compensation_trunk_lean_deg",
+    "fast_lowering_ratio_max",
+    "feedback_cooldown_min_rep_gap",
+    "feedback_cooldown_ms",
+    "feedback_min_evidence_quality"
+  ],
+  "keys_matching_expected": [
+    "compensation_arm_forward_deg",
+    "compensation_trunk_lean_deg",
+    "fast_lowering_ratio_max",
+    "feedback_cooldown_min_rep_gap",
+    "feedback_cooldown_ms",
+    "feedback_min_evidence_quality"
+  ],
+  "negative_control": {
+    "after": 0.61,
+    "any_change_detected": true,
+    "before": 0.6,
+    "changed_keys_detected": [
+      "feedback_min_evidence_quality"
+    ],
+    "expected_detected": true,
+    "in_memory_only": true,
+    "injected_key": "feedback_min_evidence_quality"
+  },
+  "role": "A16",
+  "schema_version": "a16.batch7_13.threshold_probe.v1",
+  "source_hashes": {
+    "configs/A16/coaching.v1.json": "12821412e8601a95d99b6ba54be8ab0ed3ccd258bd30e664273c9f5bbf534d18",
+    "configs/A17/7c.config.json": "57f05cf353ab16ffcdaee4f445a1605751b5a572c4c85aaf1252d74f20abb7cc",
+    "tests/fixtures/acceptance/batch7_7c/expected.v1.json": "8d83f094b936e8e2746e200698f1c7cfde1750ae0460497724c5f3cd010a8067"
+  },
+  "threshold_keys": [
+    "compensation_arm_forward_deg",
+    "compensation_trunk_lean_deg",
+    "fast_lowering_ratio_max",
+    "feedback_cooldown_min_rep_gap",
+    "feedback_cooldown_ms",
+    "feedback_min_evidence_quality"
+  ],
+  "thresholds_equal_a16_recomputed": true,
+  "thresholds_equal_a17_7c": true,
+  "thresholds_equal_expected": true
+}

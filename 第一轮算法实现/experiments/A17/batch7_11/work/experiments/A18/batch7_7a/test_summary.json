@@ -1,0 +1,46 @@
+{
+ "A18_batch7a": {
+  "tests": 12,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "log": "experiments/A18/batch7_7a/pytest_A18_batch7a.log"
+ },
+ "A17_from_own_xml": {
+  "tests": 11,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "source": "experiments/A17/7a/pytest_7a.xml; also included in full suite"
+ },
+ "all": {
+  "tests": 1272,
+  "failures": 1,
+  "errors": 0,
+  "skipped": 0,
+  "log": "experiments/A18/batch7_7a/pytest_all.log",
+  "junit": "experiments/A18/batch7_7a/pytest_all.xml"
+ },
+ "all_excluding_a11_stale": {
+  "tests": 1271,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "deselected": 1,
+  "log": "experiments/A18/batch7_7a/pytest_all_excluding_a11_stale.log",
+  "junit": "experiments/A18/batch7_7a/pytest_all_excluding_a11_stale.xml"
+ },
+ "node_test_copy": {
+  "tests": 31,
+  "pass": 31,
+  "fail": 0,
+  "skipped": 0,
+  "log": "experiments/A18/batch7_7a/node_test_copied_tree.log"
+ },
+ "node_parity": {
+  "checks": 86,
+  "passed": 86,
+  "failed": 0,
+  "log": "experiments/A18/batch7_7a/node_parity_7a_run.log"
+ }
+}

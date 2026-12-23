@@ -1,0 +1,161 @@
+{
+ "status": "pass",
+ "expected": {
+  "n_ref": 3173,
+  "n_auto": 3139,
+  "match_status": {
+   "tp": 3106,
+   "tail": 33
+  },
+  "primary": {
+   "n": 3106,
+   "positive": 56,
+   "negative": 3050,
+   "average_precision": {
+    "2": 0.5076208690827314,
+    "6": 0.8688773540092015,
+    "9": 0.8783966287217114
+   },
+   "detected": {
+    "2": 25,
+    "6": 44,
+    "9": 42
+   },
+   "false_positives": {
+    "2": 9,
+    "6": 10,
+    "9": 9
+   },
+   "missed": {
+    "2": 31,
+    "6": 12,
+    "9": 14
+   }
+  },
+  "sensitivity": {
+   "n": 3139,
+   "average_precision": {
+    "2": 0.5042423583445207,
+    "6": 0.8577775657571262,
+    "9": 0.8656143595422184
+   },
+   "detected": {
+    "2": 25,
+    "6": 44,
+    "9": 42
+   },
+   "false_positives": {
+    "2": 9,
+    "6": 12,
+    "9": 12
+   },
+   "missed": {
+    "2": 31,
+    "6": 12,
+    "9": 14
+   }
+  },
+  "coverage": {
+   "auto_start_link": 1.0,
+   "auto_strict_double_boundary": 0.9894870978018477,
+   "reference_start_link": 0.9892845887173022,
+   "reference_strict_double_boundary": 0.978884336589978
+  },
+  "reference_without_any_auto_prediction": 34,
+  "reference_positive_without_any_auto_prediction": 1,
+  "given_segment_ap_reused": false,
+  "features_available": 3139
+ },
+ "actual": {
+  "n_ref": 3173,
+  "n_auto": 3139,
+  "match_status": {
+   "tp": 3106,
+   "tail": 33
+  },
+  "primary": {
+   "n": 3106,
+   "positive": 56,
+   "negative": 3050,
+   "average_precision": {
+    "2": 0.5076208690827314,
+    "6": 0.8688773540092015,
+    "9": 0.8783966287217114
+   },
+   "detected": {
+    "2": 25,
+    "6": 44,
+    "9": 42
+   },
+   "false_positives": {
+    "2": 9,
+    "6": 10,
+    "9": 9
+   },
+   "missed": {
+    "2": 31,
+    "6": 12,
+    "9": 14
+   }
+  },
+  "sensitivity": {
+   "n": 3139,
+   "average_precision": {
+    "2": 0.5042423583445207,
+    "6": 0.8577775657571262,
+    "9": 0.8656143595422184
+   },
+   "detected": {
+    "2": 25,
+    "6": 44,
+    "9": 42
+   },
+   "false_positives": {
+    "2": 9,
+    "6": 12,
+    "9": 12
+   },
+   "missed": {
+    "2": 31,
+    "6": 12,
+    "9": 14
+   }
+  },
+  "coverage": {
+   "auto_start_link": 1.0,
+   "auto_strict_double_boundary": 0.9894870978018477,
+   "reference_start_link": 0.9892845887173022,
+   "reference_strict_double_boundary": 0.978884336589978
+  },
+  "reference_without_any_auto_prediction": 34,
+  "reference_positive_without_any_auto_prediction": 1,
+  "given_segment_ap_reused": false,
+  "features_available": 3139
+ },
+ "evidence": [
+  {
+   "path": "experiments/A05/batch4/auto_loso_predictions.csv",
+   "sha256": "c9b067a0d7031118310e14b03c705e1ff3f9b6a65b831246ad0412c7ac214e80"
+  },
+  {
+   "path": "experiments/A05/batch4/auto_loso_metrics.json",
+   "sha256": "3ecc00caba6eac07702ad3363de39e5eccf10e1de652c8f2cecdc3b3d1863d97"
+  },
+  {
+   "path": "experiments/A05/batch4/auto_matching_summary.json",
+   "sha256": "ff08fa49bd028bd104637f7ce7939e748635286886c4a4b7154934bdaaea7e91"
+  },
+  {
+   "path": "experiments/A05/batch4/auto_unjudgeable_summary.json",
+   "sha256": "ec317600432bf791081722d484b9ad468c158fe9cf2936f77b6232ca1e72e8fd"
+  },
+  {
+   "path": "experiments/A05/batch4/auto_backtest_result.json",
+   "sha256": "17fb9220c7987c2fc92b003917e968c107aabf10c135ea2328d437cb397bce16"
+  },
+  {
+   "path": "experiments/A05/batch4/auto_features_audit.csv",
+   "sha256": "ff5646240f5585735e80bdd1ad53a19a5756446a7140dfda0681988ef913338a"
+  }
+ ]
+}

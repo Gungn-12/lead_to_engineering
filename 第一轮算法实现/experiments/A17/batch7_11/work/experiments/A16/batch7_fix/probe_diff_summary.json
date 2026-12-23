@@ -1,0 +1,153 @@
+{
+  "after_file": "probe_after.json",
+  "all_three_counterexamples_closed": true,
+  "before_file": "probe_before.json",
+  "cases": {
+    "control": {
+      "after": {
+        "changes": {
+          "elbow_rom_delta_deg": 0.0,
+          "target_deviation_delta": 6.0,
+          "target_metric": "upper_arm_forward_deg",
+          "trunk_lean_back_delta_deg": 0.0,
+          "unit": "deg"
+        },
+        "improved": true,
+        "reasons": [],
+        "status": "short_term_improvement_observed"
+      },
+      "before": {
+        "changes": {
+          "elbow_rom_delta_deg": 0.0,
+          "target_deviation_delta": 6.0,
+          "target_metric": "upper_arm_forward_deg",
+          "trunk_lean_back_delta_deg": 0.0,
+          "unit": "deg"
+        },
+        "improved": true,
+        "reasons": [],
+        "status": "short_term_improvement_observed"
+      }
+    },
+    "duplicate": {
+      "after": {
+        "changes": {
+          "elbow_rom_delta_deg": null,
+          "target_deviation_delta": null,
+          "target_metric": "upper_arm_forward_deg",
+          "trunk_lean_back_delta_deg": null,
+          "unit": "deg"
+        },
+        "improved": null,
+        "reasons": [
+          "insufficient_followup_valid_reps"
+        ],
+        "status": "pending"
+      },
+      "before": {
+        "changes": {
+          "elbow_rom_delta_deg": null,
+          "target_deviation_delta": null,
+          "target_metric": "upper_arm_forward_deg",
+          "trunk_lean_back_delta_deg": null,
+          "unit": "deg"
+        },
+        "improved": null,
+        "reasons": [
+          "insufficient_followup_valid_reps"
+        ],
+        "status": "pending"
+      }
+    },
+    "load": {
+      "after": {
+        "changes": {
+          "elbow_rom_delta_deg": null,
+          "target_deviation_delta": null,
+          "target_metric": "upper_arm_forward_deg",
+          "trunk_lean_back_delta_deg": null,
+          "unit": "deg"
+        },
+        "improved": null,
+        "reasons": [
+          "condition_mismatch",
+          "pre_window_condition_check_failed"
+        ],
+        "status": "not_comparable"
+      },
+      "before": {
+        "changes": {
+          "elbow_rom_delta_deg": 0.0,
+          "target_deviation_delta": 6.0,
+          "target_metric": "upper_arm_forward_deg",
+          "trunk_lean_back_delta_deg": 0.0,
+          "unit": "deg"
+        },
+        "improved": true,
+        "reasons": [],
+        "status": "short_term_improvement_observed"
+      }
+    },
+    "time": {
+      "after": {
+        "changes": {
+          "elbow_rom_delta_deg": null,
+          "target_deviation_delta": null,
+          "target_metric": "upper_arm_forward_deg",
+          "trunk_lean_back_delta_deg": null,
+          "unit": "deg"
+        },
+        "improved": null,
+        "reasons": [
+          "post_available_before_event_time",
+          "post_available_before_prompt"
+        ],
+        "status": "not_comparable"
+      },
+      "before": {
+        "changes": {
+          "elbow_rom_delta_deg": 0.0,
+          "target_deviation_delta": 6.0,
+          "target_metric": "upper_arm_forward_deg",
+          "trunk_lean_back_delta_deg": 0.0,
+          "unit": "deg"
+        },
+        "improved": true,
+        "reasons": [],
+        "status": "short_term_improvement_observed"
+      }
+    },
+    "unit": {
+      "after": {
+        "changes": {
+          "elbow_rom_delta_deg": null,
+          "target_deviation_delta": null,
+          "target_metric": "upper_arm_forward_deg",
+          "trunk_lean_back_delta_deg": null,
+          "unit": "deg"
+        },
+        "improved": null,
+        "reasons": [
+          "compensation_evidence_unavailable",
+          "compensation:metric_unit_mismatch"
+        ],
+        "status": "pending"
+      },
+      "before": {
+        "changes": {
+          "elbow_rom_delta_deg": 0.0,
+          "target_deviation_delta": 6.0,
+          "target_metric": "upper_arm_forward_deg",
+          "trunk_lean_back_delta_deg": -7.6,
+          "unit": "deg"
+        },
+        "improved": true,
+        "reasons": [],
+        "status": "short_term_improvement_observed"
+      }
+    }
+  },
+  "original_duplicate_control_preserved": true,
+  "source": "reports/codex_review/batch7_01/probes.py (read-only; outputs in this directory only)",
+  "valid_positive_control_preserved": true
+}

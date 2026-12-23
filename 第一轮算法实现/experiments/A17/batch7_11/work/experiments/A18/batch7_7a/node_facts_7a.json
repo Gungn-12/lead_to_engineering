@@ -1,0 +1,216 @@
+{
+  "schema_version": "a18.batch7_7a.node_facts.v1",
+  "node_version": "v24.15.0",
+  "node_platform": "darwin-arm64",
+  "index": {
+    "bundle_count": 8,
+    "fixture_count": 2,
+    "exported_len": 10,
+    "real_ids": [
+      "a08_causal_streaming_emg",
+      "a08_causal_streaming_emg_flex",
+      "a08_causal_streaming_emg_imu",
+      "a08_causal_streaming_emg_imu_flex",
+      "a08_causal_streaming_flex",
+      "a08_causal_streaming_imu",
+      "a08_causal_streaming_imu_flex",
+      "a10_emg_flex_ws_full"
+    ],
+    "fixture_ids": [
+      "a17_fixed_tree_fixture_v1",
+      "a17_tie_fixture_v1"
+    ],
+    "a05_unavailable": {
+      "family": "A05",
+      "exportable_for_end_side": false,
+      "no_bundle_written": true,
+      "reason_code": "no_deployable_frozen_model",
+      "reason": "A05 has no frozen deployment model: given_segment models use full-segment demean + global peak window (streaming_eligible=false, research_full_fit_not_deploy); auto_segment models are historical A09 saved-boundary backtests (streaming_eligible=false, production_deployed=false, boundary_source=a09_auto). Their feature profile is not a deployable MDF profile in contracts/v1/mdf_profiles.json.",
+      "given_segment_manifest": "models/A05/given_segment/1.0.0/manifest.json",
+      "given_segment_manifest_sha256": "78df05ac5242b90c5be5288e0d2350b5430c201ee682179ab26beadef3372f78",
+      "auto_segment_manifest": "models/A05/auto_segment/1.0.0/manifest.json",
+      "auto_segment_manifest_sha256": "5729ac36049e830b5c937b24c05f7ad092b76cc14100982fa9ab18eb85edbe46",
+      "given_segment_applicable_path": {
+        "auto_segment_eligible_without_refit": false,
+        "name": "offline_given_segment_research_only",
+        "note": "Historical whole-segment demeaning and global low-frequency peak are not causal. These are research/offline models, not T1 or end-side deployment models.",
+        "streaming_eligible": false
+      },
+      "auto_segment_applicable_path": {
+        "allowed": "offline A05 quality recheck on A09 saved-prediction automatic segments with separately fitted auto models",
+        "name": "a09_auto_segment_historical_backtest_only",
+        "note": "Trained on A09 historical saved-prediction automatic boundaries, not on a live A09 stream and not end-side. Not a given-segment T1/T2 model. The 33 boundary-tail A09 segments were excluded from training and primary scoring.",
+        "production_deployed": false,
+        "streaming_eligible": false
+      },
+      "given_segment_feature_version": "a05_given_segment.v1.0.0",
+      "auto_segment_feature_version": null,
+      "auto_segment_boundary_source": "a09_auto",
+      "counts": {
+        "given_segment": 63,
+        "auto_segment": 63
+      },
+      "banned_paths": [
+        "A05 given_segment research/full/LOSO models (offline given-segment only)",
+        "A05 auto_segment historical saved-boundary backtest models (not streaming)"
+      ],
+      "future_work": "A05 would need an explicitly frozen causal/streaming quality model with a versioned feature profile before an A17 bundle can exist; no such model is on disk in this round."
+    },
+    "not_exported_reasons": [
+      "offline_lookahead_model_permanently_banned_from_t1",
+      "loso_evaluation_fold_not_deployment",
+      "loso_evaluation_fold_not_deployment",
+      "offline_research_history_bin256_not_deployable",
+      "no_deployable_frozen_model"
+    ]
+  },
+  "fixture_default_rejected": {
+    "threw": true,
+    "name": "BundleValidationError",
+    "code": "bundle_not_deployable",
+    "message": "[bundle_not_deployable] bundle a17_fixed_tree_fixture_v1 is deployable=false (synthetic_fixture_not_a_source_model); pass allowFixture:true only for fixture tests",
+    "issues": null
+  },
+  "fixed_fixture": {
+    "equality_predicted_class": "alpha",
+    "equality_probabilities": [
+      0.5,
+      0.16666666666666666,
+      0.3333333333333333
+    ],
+    "equality_tie": false,
+    "equality_top_gap": 0.16666666666666669,
+    "next_float32_up_class": "gamma",
+    "next_float32_up_probabilities": [
+      0.08333333333333333,
+      0.4166666666666667,
+      0.5
+    ],
+    "next_float32_down_class": "alpha",
+    "next_float32_down_same_as_equal": true,
+    "float64_next_same_as_equal": true,
+    "beta_eq_predicted_class": "beta",
+    "beta_eq_probability": 0.5833333333333334,
+    "y_next_up_class": "gamma",
+    "y_next_up_changed": true
+  },
+  "tie_fixture": {
+    "x_eq_1_predicted": "alpha",
+    "x_eq_1_index": 0,
+    "x_eq_1_probabilities": [
+      0.5,
+      0.5
+    ],
+    "x_eq_1_tie": true,
+    "x_eq_1_top_gap": 0,
+    "x_eq_2_predicted": "alpha",
+    "x_eq_2_probabilities": [
+      1,
+      0
+    ],
+    "x_eq_2_tie": false,
+    "argmax_gap_exact_tie_true": true,
+    "argmax_gap_2e12_true": false,
+    "argmax_equal_first_class": "a"
+  },
+  "real_threshold_cases": [
+    {
+      "id": "a10_emg_flex_ws_full.tree0.root_feature5",
+      "bundle_id": "a10_emg_flex_ws_full",
+      "threshold": 218086,
+      "threshold_is_float32_exact": true,
+      "variants": {
+        "equal": {
+          "predicted_class": "lateral_raise",
+          "predicted_class_matches_python": true,
+          "max_abs_probability_diff_vs_python": 0,
+          "probabilities": [
+            0.25103495938590964,
+            0.04560971100155126,
+            0.09963403148608158,
+            0.4505350113765725,
+            0.15318628674988505
+          ]
+        },
+        "next_float32_up": {
+          "predicted_class": "lateral_raise",
+          "predicted_class_matches_python": true,
+          "max_abs_probability_diff_vs_python": 1.1102230246251565e-16,
+          "probabilities": [
+            0.25103495938590964,
+            0.04560971100155126,
+            0.10963403148608158,
+            0.4505350113765725,
+            0.14318628674988504
+          ]
+        },
+        "next_float32_down": {
+          "predicted_class": "lateral_raise",
+          "predicted_class_matches_python": true,
+          "max_abs_probability_diff_vs_python": 0,
+          "probabilities": [
+            0.25103495938590964,
+            0.04560971100155126,
+            0.09963403148608158,
+            0.4505350113765725,
+            0.15318628674988505
+          ]
+        }
+      },
+      "equal_equals_down": true,
+      "up_changed": true
+    },
+    {
+      "id": "a08_causal_streaming_emg_imu.tree0.node3_feature18",
+      "bundle_id": "a08_causal_streaming_emg_imu",
+      "threshold": 0.0005119999987073243,
+      "threshold_is_float32_exact": true,
+      "variants": {
+        "equal": {
+          "positive_probability": 0.03439021275505406,
+          "abs_diff_vs_python": 0
+        },
+        "next_float32_up": {
+          "positive_probability": 0.06216799053283184,
+          "abs_diff_vs_python": 0
+        },
+        "next_float32_down": {
+          "positive_probability": 0.03439021275505406,
+          "abs_diff_vs_python": 0
+        }
+      },
+      "equal_equals_down": true,
+      "up_changed": true
+    }
+  ],
+  "mdf_expect_mismatch": {
+    "threw": true,
+    "name": "ModelCompatibilityError",
+    "code": "model_compatibility_mismatch",
+    "message": "[model_compatibility_mismatch] model/feature compatibility check failed",
+    "issues": [
+      {
+        "field": "feature_spec.mdf_profile",
+        "expected": "history_bin256",
+        "actual": "welch_v04"
+      }
+    ]
+  },
+  "mdf_expect_correct": {
+    "threw": false
+  },
+  "process_block": {
+    "threw": true,
+    "name": "A17NotImplementedError",
+    "code": "A17_7B_NOT_IMPLEMENTED",
+    "message": "[A17_7B_NOT_IMPLEMENTED] processBlock belongs to the 7B streaming/event delivery and is intentionally absent from 7A",
+    "issues": null
+  },
+  "finalize_set": {
+    "threw": true,
+    "name": "A17NotImplementedError",
+    "code": "A17_7B_NOT_IMPLEMENTED",
+    "message": "[A17_7B_NOT_IMPLEMENTED] finalizeSet belongs to the 7B streaming/event delivery and is intentionally absent from 7A",
+    "issues": null
+  }
+}

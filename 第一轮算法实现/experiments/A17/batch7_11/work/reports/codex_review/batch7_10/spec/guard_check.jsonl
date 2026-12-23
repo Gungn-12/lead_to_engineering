@@ -1,0 +1,5 @@
+{"half_offline": true, "half_chunks": true, "nonfinite_offline": true, "nonfinite_chunks": true, "right_nan_offline": true, "right_nan_chunks": true}
+{"key": "none", "mode": "offline", "rejected": true, "reason": "stream has no t_session_ms", "channel_named": false}
+{"key": "none", "mode": "chunks", "rejected": true, "reason": "stream has no t_session_ms", "channel_named": false}
+{"key": "bad_item", "mode": "offline", "rejected": true, "reason": "t_session_ms contains a non-numeric/missing value", "channel_named": false}
+{"key": "bad_item", "mode": "chunks", "rejected": true, "reason": "t_session_ms contains a non-numeric/missing value", "channel_named": false}

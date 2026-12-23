@@ -1,0 +1,51 @@
+{
+ "main_mode": "EMG+IMU+FLEX",
+ "helper_modes": [
+  "FLEX"
+ ],
+ "tolerance_ms": 500,
+ "min_subsegment_ms": 500.0,
+ "n_sessions": 100,
+ "before": {
+  "n_ref": 3173,
+  "n_pred": 3079,
+  "start_tp": 3079,
+  "start_fn": 94,
+  "start_fp": 0,
+  "double_boundary_tp": 2995,
+  "double_boundary_fn": 178,
+  "double_boundary_fp": 84,
+  "end_error_gt_1000": 84,
+  "count_err": 94,
+  "start_f1": 0.9849648112603967,
+  "double_boundary_f1": 0.9580934101087651,
+  "count_mae": 0.94
+ },
+ "after": {
+  "n_ref": 3173,
+  "n_pred": 3139,
+  "start_tp": 3139,
+  "start_fn": 34,
+  "start_fp": 0,
+  "double_boundary_tp": 3106,
+  "double_boundary_fn": 67,
+  "double_boundary_fp": 33,
+  "end_error_gt_1000": 33,
+  "count_err": 34,
+  "start_f1": 0.9946134347275032,
+  "double_boundary_f1": 0.9841571609632446,
+  "count_mae": 0.34
+ },
+ "expected": {
+  "before_n_pred": 3079,
+  "after_n_pred": 3139,
+  "after_double_boundary_tp": 3106
+ },
+ "status": "pass",
+ "evidence_level": "saved_prediction_replay_no_retraining",
+ "source_csv": "05_训练数据与评估/五动作成品数据与评估/评估/事件匹配明细.csv",
+ "source_csv_sha256": "a5b1fd87a2d0bf4621f7fc26d2c2fc2ce4176a709550016859ec7d1a3e534b75",
+ "comparison_csv": "06_算法研究与复算/长段拆分对照.csv",
+ "comparison_csv_sha256": "597b4bef6582a37d7e38589641a732ef19487be348dffeda56b5799496bf65ac",
+ "command": "PYTHONDONTWRITEBYTECODE=1 python3 -B experiments/A09/run_historical_check.py"
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": "a17.7a.config.v1",
+  "role": "A17",
+  "round": "7A",
+  "delivery_version": "A17-B7A-R1",
+  "contract_version": "1.0.0",
+  "owner": "A17",
+  "purpose": "7A model export + Node inference parity configuration (no App modification).",
+  "exported_at_utc": "2026-12-21T18:00:00+08:00",
+  "bundle_schema_version": "a17.model_bundle.v1",
+  "forest_schema_version": "a17.forest_flat.v1",
+  "bundle_index_schema_version": "a17.bundle_index.v1",
+  "index_path": "models/bundles/bundle_index.json",
+  "comparison": {
+    "discrete": "exact equality",
+    "floating_rtol": 1e-09,
+    "floating_atol": 1e-12,
+    "class_tie_epsilon": 1e-12,
+    "first_divergence": "first field in a fixed traversal order whose value is unequal"
+  },
+  "inference_numerics": {
+    "input_feature_precision": "float32 (Math.fround / numpy float32 cast before tree traversal)",
+    "threshold_precision": "float64 (as stored in sklearn tree_.threshold)",
+    "threshold_rule": "feature <= threshold -> children_left, else children_right",
+    "leaf_distribution": "sklearn tree_.value[:, 0, :] class proportions (float64, already normalized to sum 1)",
+    "aggregation": "arithmetic mean over trees in estimator order, float64",
+    "class_decision": "argmax in class order; exact tie -> first class in class_order; tie flag when top1-top2 <= 1e-12",
+    "a08_positive_class_column": "index of class label 1 in the model classes (classes=[0,1] -> index 1)"
+  },
+  "a08_threshold_rule": {
+    "enter": "p >= enter",
+    "exit": "p < exit",
+    "confirm_frames": "consecutive frames required",
+    "warmup_bins": 50,
+    "scope": "7A compares the pure fixed-array hysteresis active mask only; streaming state, availability and Candidate events are 7B"
+  },
+  "export_candidates": {
+    "a10": [
+      "models/A10/deployment_backup/2.0.0/full/EMG_FLEX_WS"
+    ],
+    "a08": [
+      "models/A08/causal_streaming/1.0.0/deployment_full/emg",
+      "models/A08/causal_streaming/1.0.0/deployment_full/imu",
+      "models/A08/causal_streaming/1.0.0/deployment_full/flex",
+      "models/A08/causal_streaming/1.0.0/deployment_full/emg_imu",
+      "models/A08/causal_streaming/1.0.0/deployment_full/emg_flex",
+      "models/A08/causal_streaming/1.0.0/deployment_full/imu_flex",
+      "models/A08/causal_streaming/1.0.0/deployment_full/emg_imu_flex"
+    ],
+    "a05": []
+  },
+  "a08_mode_components": {
+    "emg": ["emg"],
+    "imu": ["imu"],
+    "flex": ["flex"],
+    "emg_imu": ["emg", "imu"],
+    "emg_flex": ["emg", "flex"],
+    "imu_flex": ["imu", "flex"],
+    "emg_imu_flex": ["emg", "imu", "flex"]
+  },
+  "a08_causal_offsets_bins": [-8, -6, -4, -2, 0],
+  "a08_base_feature_order": {
+    "emg": ["emg_log1p_rms_uv", "emg_log_ratio_to_rest"],
+    "imu": [
+      "imu_log1p_gyro_norm_deg_s",
+      "imu_gx_mean_rad_s",
+      "imu_gy_mean_rad_s",
+      "imu_gz_mean_rad_s",
+      "imu_ax_rest_centered_m_s2",
+      "imu_ay_rest_centered_m_s2",
+      "imu_az_rest_centered_m_s2"
+    ],
+    "flex": ["flex_delta_scaled_adc", "flex_delta_diff_scaled_adc"]
+  },
+  "source_paths": {
+    "fixed_replay_input": "experiments/A00/batch7_prepare/fixed_replay_input.v1.json",
+    "python_expected_outputs": "experiments/A00/batch7_prepare/python_expected_outputs.v1.json",
+    "frozen_source_models": "experiments/A00/batch7_prepare/frozen_source_models.v1.json",
+    "a10_card": "models/A10/deployment_backup/2.0.0/full/EMG_FLEX_WS/card.json",
+    "a10_weights": "models/A10/deployment_backup/2.0.0/full/EMG_FLEX_WS/model.joblib",
+    "a10_whole_session_sample": "experiments/A07/samples/a10_whole_session_feature_sample.v1.json",
+    "w_filters_js": "/Users/huangleran/Desktop/lead_to_engineering/工程文档/1. 软件部分/SmartMuscle-source/assets/studio/filters.js"
+  }
+}

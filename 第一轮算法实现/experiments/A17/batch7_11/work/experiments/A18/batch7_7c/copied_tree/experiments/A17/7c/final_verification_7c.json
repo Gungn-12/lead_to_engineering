@@ -1,0 +1,143 @@
+{
+  "schema_version": "a17.7c.final_verification.v1",
+  "owner": "A17",
+  "delivery_version": "A17-B7C-R1",
+  "node_version": "v24.15.0",
+  "python_version": "3.13.9",
+  "all_exit_zero": true,
+  "steps": [
+    {
+      "name": "build_reference",
+      "cmd": [
+        "python3",
+        "-B",
+        "experiments/A17/7c/build_7c_reference.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.127,
+      "log": "experiments/A17/7c/build_7c_reference.log",
+      "stdout_tail": "  }\n ],\n \"before_switch\": {\n  \"decision_log_len\": 4,\n  \"feedback_log_len\": 3,\n  \"feedback_ids\": [\n   \"a16fb-8fc2b348bad8a07f7823\",\n   \"a16fb-17d73abde58c32a4bfd9\",\n   \"a16fb-93c80485ffd8d5dbe7fc\"\n  ]\n },\n \"after_switch\": {\n  \"decision_log_len\": 4,\n  \"feedback_log_len\": 3,\n  \"feedback_ids\": [\n   \"a16fb-8fc2b348bad8a07f7823\",\n   \"a16fb-17d73abde58c32a4bfd9\",\n   \"a16fb-93c80485ffd8d5dbe7fc\"\n  ]\n }\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "node_7c_prompt_parity",
+      "cmd": [
+        "node",
+        "deployment/cli/run_7c_parity.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.034,
+      "log": "experiments/A17/7c/run_7c_parity.log",
+      "stdout_tail": "{\n  \"out\": \"experiments/A17/7c/parity_7c_result.json\",\n  \"node_version\": \"v24.15.0\",\n  \"total_checks\": 23,\n  \"passed\": 23,\n  \"failed\": 0,\n  \"ok\": true,\n  \"first_divergence\": null,\n  \"n_decisions\": 14,\n  \"ledger_flow\": 5\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "node_7c_mode_check",
+      "cmd": [
+        "node",
+        "deployment/cli/run_7c_mode_check.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.031,
+      "log": "experiments/A17/7c/run_7c_mode_check.log",
+      "stdout_tail": "{\n  \"out\": \"experiments/A17/7c/mode_controller_7c_result.json\",\n  \"summary\": {\n    \"total_checks\": 30,\n    \"passed\": 30,\n    \"failed\": 0,\n    \"ok\": true\n  },\n  \"first_failure\": null\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "regression_7b_parity",
+      "cmd": [
+        "node",
+        "deployment/cli/run_7b_parity.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.045,
+      "log": "experiments/A17/7c/regression_7b_parity_7c.log",
+      "stdout_tail": "\n  \"max_abs_diff_any_float\": 0,\n  \"first_divergence\": null,\n  \"shadow_stats\": {\n    \"blocksDecoded\": 75,\n    \"decodeErrors\": 0,\n    \"acceptedSteps\": 75,\n    \"duplicateSteps\": 0,\n    \"sessionMismatchSteps\": 0,\n    \"boxes\": 75,\n    \"candidates\": 1,\n    \"ledgerWrites\": 0,\n    \"countWrites\": 0,\n    \"promptWrites\": 0,\n    \"audioCalls\": 0\n  },\n  \"ingest_ok\": true,\n  \"n_boxes\": 75,\n  \"n_candidates\": 1\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "regression_7b_local_injection",
+      "cmd": [
+        "python3",
+        "-B",
+        "experiments/A17/7b/verify_local_injection_7b.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.263,
+      "log": "experiments/A17/7c/regression_local_injection_7b_7c.log",
+      "stdout_tail": "{\"total_checks\": 18, \"passed\": 18, \"failed\": 0, \"ok\": true}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "regression_7a_parity",
+      "cmd": [
+        "node",
+        "deployment/cli/run_parity_7a.mjs",
+        "--quiet"
+      ],
+      "exit_code": 0,
+      "seconds": 0.077,
+      "log": "experiments/A17/7c/regression_7a_parity_7c.log",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "name": "regression_export_check",
+      "cmd": [
+        "python3",
+        "-B",
+        "deployment/export_model.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "seconds": 1.554,
+      "log": "experiments/A17/7c/regression_export_check_7c.log",
+      "stdout_tail": "{\"checked\": 16, \"problems\": [], \"ok\": true}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "node_test_7c",
+      "cmd": [
+        "node",
+        "--test",
+        "deployment/tests/01_bundle_loader.test.mjs",
+        "deployment/tests/02_parity.test.mjs",
+        "deployment/tests/03_numerics.test.mjs",
+        "deployment/tests/04_smb1_stream.test.mjs",
+        "deployment/tests/05_ingest_state.test.mjs",
+        "deployment/tests/06_detector_stream_7b.test.mjs",
+        "deployment/tests/07_prompt_7c.test.mjs",
+        "deployment/tests/08_mode_7c.test.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.314,
+      "log": "experiments/A17/7c/node_test_7c.log",
+      "stdout_tail": "83167ms)\n✔ testOnly explicit takeover: only A09/A16 equivalent outlets, old session readable; rollback restores shadow (0.248625ms)\n✔ after rollback a new takeover again requires explicit=true (0.100958ms)\n✔ 7C CLIs: prompt parity 23/23 and mode-controller 30/30 results are consistent (89.507958ms)\nℹ tests 65\nℹ suites 0\nℹ pass 65\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 288.14775\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "pytest_7c",
+      "cmd": [
+        "python3",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "tests/unit/A17/",
+        "-q",
+        "--junitxml=experiments/A17/7c/pytest_7c.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 2.6,
+      "log": "experiments/A17/7c/pytest_7c.log",
+      "stdout_tail": "......................                                                   [100%]\n- generated xml file: /Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A17/7c/pytest_7c.xml -\n22 passed in 2.29s\n",
+      "stderr_tail": ""
+    }
+  ],
+  "w_unchanged": true,
+  "patch_dry_run_exit_codes": {
+    "w_shadow_wiring.proposed.patch": 0,
+    "w_prompt_takeover_wiring.proposed.patch": 0
+  }
+}

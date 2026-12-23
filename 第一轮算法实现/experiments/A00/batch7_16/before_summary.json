@@ -1,0 +1,104 @@
+{
+  "pre_fix_counterexample_rows": [
+    {
+      "accepted": [
+        "ev-a15-bil-3dc15f81999f5f8837c6885d"
+      ],
+      "after_units": 3,
+      "api": "replan",
+      "before_units": 2,
+      "late_changed": true,
+      "reverse": false,
+      "seen": false,
+      "unchanged": false,
+      "vector": "watermark"
+    },
+    {
+      "accepted": [
+        "ev-a15-bil-3dc15f81999f5f8837c6885d"
+      ],
+      "after_units": 3,
+      "api": "replan",
+      "before_units": 2,
+      "late_changed": true,
+      "reverse": true,
+      "seen": false,
+      "unchanged": false,
+      "vector": "watermark"
+    },
+    {
+      "accepted": [
+        "ev-a15-bil-3dc15f81999f5f8837c6885d"
+      ],
+      "after_units": 3,
+      "api": "replace",
+      "before_units": 2,
+      "late_changed": true,
+      "reverse": false,
+      "seen": false,
+      "unchanged": false,
+      "vector": "watermark"
+    },
+    {
+      "accepted": [
+        "ev-a15-bil-3dc15f81999f5f8837c6885d"
+      ],
+      "after_units": 3,
+      "api": "replace",
+      "before_units": 2,
+      "late_changed": true,
+      "reverse": true,
+      "seen": false,
+      "unchanged": false,
+      "vector": "watermark"
+    }
+  ],
+  "pre_fix_pair_exit": 0,
+  "pre_fix_verify15_exit": 0,
+  "recorded_at": "2026-12-23T16:25:29+08:00",
+  "role": "A00",
+  "round": "repair16",
+  "scope": "synthetic in-memory A15/A09; no source change yet at this sample",
+  "source_before_sha256": {
+    "reports/codex_review/batch7_14/pair.py": "d95ba01cdefb8eaeeb3ccbb4318e594e7469f311bd7494a128cf436ada3a43b9",
+    "reports/codex_review/batch7_15/verify.py": "3f603428c026670f119e6e6a0c1ae36aa7056b27fe54d2b2d92fc667be5086f5",
+    "smartmuscle/coordination/state.py": "9e88a93136fe2be71426132852955deb1c266cdda163e0def36ff31eadb5bd35",
+    "smartmuscle/repetitions/ledger.py": "1ab5e20b90669ace058fd1193832f60e60c832bdbcadb9bf60ee69741bf43244"
+  },
+  "verify15_checks_total": 19,
+  "verify15_checks_true": 19,
+  "watermark_observation_only": [
+    {
+      "api": "replan",
+      "seen": false,
+      "units": [
+        2,
+        3
+      ]
+    },
+    {
+      "api": "replan",
+      "seen": true,
+      "units": [
+        2,
+        2
+      ]
+    },
+    {
+      "api": "replace",
+      "seen": false,
+      "units": [
+        2,
+        3
+      ]
+    },
+    {
+      "api": "replace",
+      "seen": true,
+      "units": [
+        2,
+        2
+      ]
+    }
+  ]
+}

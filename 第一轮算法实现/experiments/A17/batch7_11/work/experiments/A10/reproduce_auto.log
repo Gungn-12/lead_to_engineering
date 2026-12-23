@@ -1,0 +1,82 @@
+B SIM01: fitted, predicted 472 segments
+B SIM02: fitted, predicted 449 segments
+B SIM03: fitted, predicted 481 segments
+B SIM04: fitted, predicted 461 segments
+B SIM05: fitted, predicted 454 segments
+B SIM06: fitted, predicted 459 segments
+B SIM07: fitted, predicted 458 segments
+B SIM08: fitted, predicted 459 segments
+B SIM09: fitted, predicted 442 segments
+B SIM10: fitted, predicted 428 segments
+B SIM11: fitted, predicted 474 segments
+B SIM12: fitted, predicted 459 segments
+B SIM13: fitted, predicted 469 segments
+B SIM14: fitted, predicted 494 segments
+B SIM15: fitted, predicted 474 segments
+B SIM16: fitted, predicted 475 segments
+B SIM17: fitted, predicted 465 segments
+B SIM18: fitted, predicted 468 segments
+B SIM19: fitted, predicted 475 segments
+B SIM20: fitted, predicted 494 segments
+BP SIM01: fitted, predicted 472 segments
+BP SIM02: fitted, predicted 449 segments
+BP SIM03: fitted, predicted 481 segments
+BP SIM04: fitted, predicted 461 segments
+BP SIM05: fitted, predicted 454 segments
+BP SIM06: fitted, predicted 459 segments
+BP SIM07: fitted, predicted 458 segments
+BP SIM08: fitted, predicted 459 segments
+BP SIM09: fitted, predicted 442 segments
+BP SIM10: fitted, predicted 428 segments
+BP SIM11: fitted, predicted 474 segments
+BP SIM12: fitted, predicted 459 segments
+BP SIM13: fitted, predicted 469 segments
+BP SIM14: fitted, predicted 494 segments
+BP SIM15: fitted, predicted 474 segments
+BP SIM16: fitted, predicted 475 segments
+BP SIM17: fitted, predicted 465 segments
+BP SIM18: fitted, predicted 468 segments
+BP SIM19: fitted, predicted 475 segments
+BP SIM20: fitted, predicted 494 segments
+SP SIM01: fitted, predicted 472 segments
+SP SIM02: fitted, predicted 449 segments
+SP SIM03: fitted, predicted 481 segments
+SP SIM04: fitted, predicted 461 segments
+SP SIM05: fitted, predicted 454 segments
+SP SIM06: fitted, predicted 459 segments
+SP SIM07: fitted, predicted 458 segments
+SP SIM08: fitted, predicted 459 segments
+SP SIM09: fitted, predicted 442 segments
+SP SIM10: fitted, predicted 428 segments
+SP SIM11: fitted, predicted 474 segments
+SP SIM12: fitted, predicted 459 segments
+SP SIM13: fitted, predicted 469 segments
+SP SIM14: fitted, predicted 494 segments
+SP SIM15: fitted, predicted 474 segments
+SP SIM16: fitted, predicted 475 segments
+SP SIM17: fitted, predicted 465 segments
+SP SIM18: fitted, predicted 468 segments
+SP SIM19: fitted, predicted 475 segments
+SP SIM20: fitted, predicted 494 segments
+{
+  "bp_split_joint_correct": 3052,
+  "bp_split_double_boundary_correct": 3106,
+  "bp_split_category_accuracy_among_double_boundary": 0.9826142949130715,
+  "bp_split_joint_f1_denominator": 6312,
+  "reference_expected_joint_correct": 3052,
+  "reference_expected_double_boundary_correct": 3106,
+  "reference_expected_denominator": 6312,
+  "joint_correct_matches_reference": true,
+  "double_boundary_matches_reference": true,
+  "denominator_matches_reference": true
+}
+三路 B 2933 2995 0.9382597568777991
+三路 BP 2943 2995 0.9414587332053743
+三路 SP 2927 2995 0.936340371081254
+FLEX B 2950 3015 0.9417398244213887
+FLEX BP 2963 3015 0.9458898643256185
+FLEX SP 2945 3015 0.9401436552274541
+三路加FLEX拆分 B 3041 3106 0.9635614702154626
+三路加FLEX拆分 BP 3052 3106 0.9670468948035488
+三路加FLEX拆分 SP 3036 3106 0.9619771863117871
+runtime_seconds 417.182 models 63

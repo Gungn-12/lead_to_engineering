@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -32,10 +33,20 @@ def read_json(rel: str):
     return json.loads((E / rel).read_text(encoding="utf-8"))
 
 
+SCRATCH = E / "experiments/A17/repair1/test_scratch/pytest_7a"
+SCRATCH.mkdir(parents=True, exist_ok=True)
+
+
+def scratch_json(name: str):
+    return json.loads((SCRATCH / name).read_text(encoding="utf-8"))
+
+
 def run_node(*args: str, cwd: Path | None = None) -> subprocess.CompletedProcess:
     assert NODE is not None
+    env = dict(os.environ)
+    env["A17_EVIDENCE_DIR"] = str(SCRATCH)  # isolate CLI evidence writes
     return subprocess.run(
-        [NODE, *args], cwd=str(cwd or E), capture_output=True, text=True, timeout=300
+        [NODE, *args], cwd=str(cwd or E), capture_output=True, text=True, timeout=300, env=env
     )
 
 
@@ -216,15 +227,15 @@ def test_node_test_suite_passes():
     assert p.returncode == 0, p.stdout[-4000:] + p.stderr[-2000:]
     combined = p.stdout + p.stderr
     assert "fail 0" in combined
-    # 65 node:test cases after 7C (31 7A + 20 7B + 14 7C)
-    assert "ℹ pass 65" in combined or "# pass 65" in combined
+    # 134 node:test cases after batch7_11: 129 after batch7_10 + 5 time-boundary regressions
+    assert "ℹ pass 134" in combined or "# pass 134" in combined
 
 
 @needs_node
 def test_node_parity_86_checks_pass():
     p = run_node("deployment/cli/run_parity_7a.mjs", "--quiet")
     assert p.returncode == 0, p.stderr[-2000:]
-    r = read_json("experiments/A17/7a/node_parity_7a_result.json")
+    r = scratch_json("node_parity_7a_result.json")
     assert r["schema_version"] == "a17.7a.node_parity.v1"
     assert r["summary"]["ok"] is True
     assert r["summary"]["total_checks"] == 86
@@ -243,7 +254,7 @@ def test_node_parity_86_checks_pass():
 def test_real_threshold_parity_and_first_divergence_demo():
     p = run_node("deployment/cli/real_threshold_parity_7a.mjs")
     assert p.returncode == 0, p.stderr
-    r = read_json("experiments/A17/7a/real_threshold_parity_7a_result.json")
+    r = scratch_json("real_threshold_parity_7a_result.json")
     assert r["summary"]["ok"] is True
     assert r["summary"]["total_checks"] == 9
     assert r["summary"]["failed"] == 0
@@ -252,7 +263,7 @@ def test_real_threshold_parity_and_first_divergence_demo():
 
     q = run_node("deployment/cli/demo_first_divergence_7a.mjs")
     assert q.returncode == 0
-    demo = read_json("experiments/A17/7a/first_divergence_demo.json")
+    demo = scratch_json("first_divergence_demo.json")
     fd = demo["float_case"]["first_divergence"]
     assert fd["path"] == "a10.feature.values[2]"
     assert fd["abs_diff"] > 1e-12

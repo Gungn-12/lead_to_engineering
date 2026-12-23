@@ -1,0 +1,357 @@
+{
+  "schema_version": "a09.batch7_14.result_for_codex.v1",
+  "role": "A09",
+  "batch": "batch7_14",
+  "status": "passed",
+  "status_detail": "A09 repair for delayed unseen unpaired snapshot: official batch7_14 verify_after failed=[]; A09 160 passed; 26 new regressions passed. A15 state.py changed in parallel during the run; its four no_repeat_alert checks became true after that change, not by A09 edits.",
+  "generated_at_utc": "2026-12-23T03:14:22.795522+00:00",
+  "task": "reports/repair14/a09.md",
+  "module_version": "A09-B7-R5",
+  "repair_label": "batch7_14",
+  "passed": {
+    "count": 160,
+    "definition": "tests/unit/A09 full suite passed; plus official verify_after all checks true and 26 new regression cases passed",
+    "ids": [
+      "pytest_a09_after:160 passed",
+      "new_regression_after_fix:26 passed",
+      "verify_after:15/15 true"
+    ]
+  },
+  "failed": {
+    "count": 0,
+    "ids": []
+  },
+  "blocked": {
+    "count": 0,
+    "ids": [],
+    "detail": [
+      "No blocked work for the assigned fix. Parallel A15 state.py changed concurrently; recorded as dependency, not A09 blocker."
+    ]
+  },
+  "uncovered": [
+    "watermark_observation_only: unseen 2700 ms mature subset after 5000 ms snapshot still units 2->3 (seen 2->2); not fixed, not judged by revision logic; needs A00/A15/A09 snapshot ordering/reset contract. No dict-order guess, no public interface change.",
+    "GAP-02 context (body_site/calibration_id/calibration_version/reference_id/clock_group_id) still absent from A09 leaf; probe context synthetic only, A00/A04/A15 adapter not built.",
+    "8 historical failures in reports/codex_review/batch7_14/pytest.log remain (1600 pass/8 fail); no full-suite run per instruction, no claim of end-to-end pass.",
+    "No real device/video/audio/independent calibration, no A18 formal acceptance, D2, freeze, production takeover or A19.",
+    "Parallel A15 changed smartmuscle/coordination/state.py during this window (hash 884b2272... -> 818ba434...); not by A09; its no_repeat_alert tests changed false->true and verify_after exit became 0. A15 version constant stayed A15-B6-R1 / A15-CFG-B6-R1."
+  ],
+  "counts": {
+    "a09_suite_passed_after": 160,
+    "new_regression_before_fix_failed": 22,
+    "new_regression_before_fix_passed": 4,
+    "new_regression_after_fix_passed": 26,
+    "a15_receipt_tests_passed": 3,
+    "a13_integration": "21/21",
+    "a15_integration": "26/26",
+    "verify_before_failed": 6,
+    "verify_after_failed": 0,
+    "verify_after_a09_all_true": true,
+    "source_files_before_after_compared": 22,
+    "source_changed": 4
+  },
+  "before_after": {
+    "revision_delayed_rows": 8,
+    "before_fix_unseen_units": "1->2",
+    "before_fix_seen_units": "1->1 (stale version already rejected)",
+    "after_fix_all_8_unchanged": true,
+    "after_fix_all_accepted_empty": true,
+    "reason_unseen": "stale_pairing_snapshot_unpaired_member_revision_mismatch",
+    "reason_seen": "stale_pairing_snapshot_version",
+    "verify_before_failed": [
+      "A15.no_repeat_alert.duplicate_message",
+      "A15.no_repeat_alert.duplicate_event",
+      "A15.no_repeat_alert.same_watermark",
+      "A15.no_repeat_alert.stale_revision",
+      "A09.replace.unseen_unpaired",
+      "A09.replan.unseen_unpaired"
+    ],
+    "verify_after_failed": [],
+    "watermark_observation_only": [
+      {
+        "api": "replan",
+        "seen": false,
+        "units": [
+          2,
+          3
+        ]
+      },
+      {
+        "api": "replan",
+        "seen": true,
+        "units": [
+          2,
+          2
+        ]
+      },
+      {
+        "api": "replace",
+        "seen": false,
+        "units": [
+          2,
+          3
+        ]
+      },
+      {
+        "api": "replace",
+        "seen": true,
+        "units": [
+          2,
+          2
+        ]
+      }
+    ]
+  },
+  "changed_files": [
+    {
+      "path": "smartmuscle/repetitions/ledger.py",
+      "change": "added _invalid_unpaired_snapshot_reason; wired unpaired/legacy unpaired branches; hardened paired revision fields when present",
+      "sha256_before": "2a13e49b84c40369fa1934e3272680817ab1514250e32ca4a79e92952f58385e",
+      "sha256_after": "1ba1593289faa02775118121c7cbffb6b887d19626048d95cbfe320b2b825325"
+    },
+    {
+      "path": "tests/unit/A09/test_pairing_revision.py",
+      "change": "added 26 batch7_14 delayed/malformed unpaired regression cases",
+      "sha256_before": "29fa53ebb79e137ccddd8660268f10aa908f4efdd52160ef6ff16dfb84320d99",
+      "sha256_after": "0f25abbaac63cfac8ceb8e12dd903f3f6f3ec35387f7b2047bb116f68b32d0c8"
+    },
+    {
+      "path": "docs/modules/A09.md",
+      "change": "appended section 17",
+      "sha256_before": "7b2cce85bb64389b43552cdbd8fbbe49dbb71572e1f370099f8a42b1f0574da7",
+      "sha256_after": "64fd34565c3f5fe473ddcb203aa7987d734e1a4885970fa3d8d15ca3832ebf3c"
+    },
+    {
+      "path": "reports/handoff/A09_交接报告.md",
+      "change": "append only"
+    },
+    {
+      "path": "experiments/A09/batch7_14/",
+      "change": "new evidence only"
+    }
+  ],
+  "parallel_dependency": {
+    "path": "smartmuscle/coordination/state.py",
+    "before_sha256": "884b22722616f5be2fcb3c08386c8fd1e763e4ae1c4b20492dc9ff065c7ba2df",
+    "after_sha256": "818ba434a5362e5b6a8769845247cec48829f178cc2bf7944f6757bcdbadc68e",
+    "changed_by": "parallel A15, not A09",
+    "observed_mtime": "2026-12-23T11:12:59+0800",
+    "version_constants_unchanged": "A15-B6-R1 / A15-CFG-B6-R1"
+  },
+  "evidence": {
+    "dir": "experiments/A09/batch7_14",
+    "readme": "experiments/A09/batch7_14/README.md",
+    "source_sha_before": "experiments/A09/batch7_14/source_sha_before.json",
+    "source_sha_after": "experiments/A09/batch7_14/source_sha_after.json",
+    "source_sha_compare": "experiments/A09/batch7_14/source_sha_compare.json",
+    "pair_before": "experiments/A09/batch7_14/pair_before.stdout.json",
+    "verify_before": "experiments/A09/batch7_14/verify_before.stdout.json",
+    "pair_after": "experiments/A09/batch7_14/pair_after.stdout.json",
+    "verify_after": "experiments/A09/batch7_14/verify_after.stdout.json",
+    "before_after_contrast": "experiments/A09/batch7_14/before_after_contrast.json",
+    "new_regression_before_fix": "experiments/A09/batch7_14/new_regression_before_fix.stdout.txt",
+    "new_regression_after_fix": "experiments/A09/batch7_14/new_regression_after_fix.stdout.txt",
+    "pytest_a09_after": "experiments/A09/batch7_14/pytest_a09_after.stdout.txt",
+    "pytest_a15_a09_receipts": "experiments/A09/batch7_14/pytest_a15_a09_receipts.stdout.txt",
+    "commands": "experiments/A09/batch7_14/commands.json",
+    "manifest": "experiments/A09/batch7_14/file_manifest.sha256"
+  },
+  "next_owner": {
+    "A00/A15/A09": [
+      "watermark_observation_only: define same-session/set/continuity snapshot ordering/reset contract for 2700ms subset after 5000ms snapshot; no code change in this repair; do not compare dict hashes for age."
+    ],
+    "A00/A04/A15": [
+      "GAP-02 context wrapper (body_site/calibration_id/calibration_version/reference_id/clock_group_id) still pending."
+    ],
+    "A18/A00": [
+      "8 historical failures remain; preserve old assertions; no formal acceptance decided here."
+    ],
+    "A09": "修复已完成；下一步需 A00/A11 在隔离环境复核，并处理 ordering/GAP-02 后才谈整体放行。"
+  },
+  "commands": [
+    {
+      "id": "pair_before",
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "reports/codex_review/batch7_14/pair.py"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "exit_code": 0,
+      "stdout": "pair_before.stdout.json",
+      "stderr": "pair_before.stderr.txt",
+      "exit_code_path": "pair_before.exitcode",
+      "note": "before fix official pair.py"
+    },
+    {
+      "id": "verify_before",
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "reports/codex_review/batch7_14/verify.py"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "exit_code": 1,
+      "stdout": "verify_before.stdout.json",
+      "stderr": "verify_before.stderr.txt",
+      "exit_code_path": "verify_before.exitcode",
+      "note": "before fix official verify.py"
+    },
+    {
+      "id": "new_regression_before_fix",
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests/unit/A09/test_pairing_revision.py",
+        "-k",
+        "batch7_14"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "exit_code": 1,
+      "stdout": "new_regression_before_fix.stdout.txt",
+      "stderr": "new_regression_before_fix.stderr.txt",
+      "exit_code_path": "new_regression_before_fix.exitcode",
+      "note": "before fix new batch7_14 regression"
+    },
+    {
+      "id": "pair_after",
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "reports/codex_review/batch7_14/pair.py"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "exit_code": 0,
+      "stdout": "pair_after.stdout.json",
+      "stderr": "pair_after.stderr.txt",
+      "exit_code_path": "pair_after.exitcode",
+      "note": "after fix official pair.py"
+    },
+    {
+      "id": "verify_after",
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "reports/codex_review/batch7_14/verify.py"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "exit_code": 0,
+      "stdout": "verify_after.stdout.json",
+      "stderr": "verify_after.stderr.txt",
+      "exit_code_path": "verify_after.exitcode",
+      "note": "after fix official verify.py"
+    },
+    {
+      "id": "pytest_a09_after",
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests/unit/A09"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "exit_code": 0,
+      "stdout": "pytest_a09_after.stdout.txt",
+      "stderr": "pytest_a09_after.stderr.txt",
+      "exit_code_path": "pytest_a09_after.exitcode",
+      "note": "A09 full suite"
+    },
+    {
+      "id": "pytest_a15_a09_receipts",
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests/unit/A15/test_a09_receipts.py"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "exit_code": 0,
+      "stdout": "pytest_a15_a09_receipts.stdout.txt",
+      "stderr": "pytest_a15_a09_receipts.stderr.txt",
+      "exit_code_path": "pytest_a15_a09_receipts.exitcode",
+      "note": "A15 receipt regression"
+    },
+    {
+      "id": "new_regression_after_fix",
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "tests/unit/A09/test_pairing_revision.py",
+        "-k",
+        "batch7_14"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "exit_code": 0,
+      "stdout": "new_regression_after_fix.stdout.txt",
+      "stderr": "new_regression_after_fix.stderr.txt",
+      "exit_code_path": "new_regression_after_fix.exitcode",
+      "note": "after fix new batch7_14 regression"
+    },
+    {
+      "id": "a13_integration_check",
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "experiments/A09/run_a13_integration_check.py"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "exit_code": 0,
+      "stdout": "a13_integration_check.stdout.txt",
+      "stderr": "a13_integration_check.stderr.txt",
+      "exit_code_path": "a13_integration_check.exitcode",
+      "note": ""
+    },
+    {
+      "id": "a15_integration_check",
+      "argv": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "experiments/A09/run_a15_integration_check.py"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "exit_code": 0,
+      "stdout": "a15_integration_check.stdout.txt",
+      "stderr": "a15_integration_check.stderr.txt",
+      "exit_code_path": "a15_integration_check.exitcode",
+      "note": ""
+    },
+    {
+      "id": "ruff_after",
+      "argv": [
+        "ruff",
+        "check",
+        "--no-cache",
+        "smartmuscle/repetitions",
+        "tests/unit/A09"
+      ],
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "exit_code": 0,
+      "stdout": "ruff_after.stdout.txt",
+      "stderr": "ruff_after.stderr.txt",
+      "exit_code_path": "ruff_after.exitcode",
+      "note": ""
+    }
+  ],
+  "limits": [
+    "Only A09 authorized implementation/test/docs/D/handoff paths written.",
+    "No full suite run; no A18/D2/freeze/production/A19.",
+    "Watermark ordering observation not fixed by revision validation."
+  ]
+}

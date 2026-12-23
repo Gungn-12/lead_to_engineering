@@ -1,0 +1,185 @@
+{
+  "normal01": {
+    "rejected": false,
+    "business": "sess-19dfe165fd5508e1",
+    "alias": "SIM01:curl",
+    "sha": "d0f0182c22c387dd7b9baf1884724d4f9e7088d2da713457fbfbe86ce739fe16",
+    "n": 35,
+    "starts": {
+      "emg": 0.0,
+      "flex": 0.0,
+      "imu": 0.0
+    },
+    "first": {
+      "id": "rep-a08-causal-emg_imu-0000",
+      "revision": 1,
+      "session_id": "sess-19dfe165fd5508e1",
+      "set_id": "offline-sess-19dfe165fd5508e1",
+      "ordinal": 1,
+      "start_ms": 35100.0,
+      "end_ms": 37500.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "event_time_ms": 37500.0,
+      "available_at_ms": 37600.0,
+      "revision_time_ms": 267200.0,
+      "source_ids": [
+        "a08:causal_streaming:emg_imu"
+      ]
+    },
+    "first_path": "imu9_bp",
+    "paths": {
+      "imu9_bp": 35
+    }
+  },
+  "normal02": {
+    "rejected": false,
+    "business": "sess-0bde220270e5f598",
+    "alias": "SIM02:curl",
+    "sha": "9c8533645e2a647de56ba8b6324abdb608cb9b5be8a4e34e3b1b226e1fbe3a55",
+    "n": 29,
+    "starts": {
+      "emg": 0.0,
+      "flex": 0.0,
+      "imu": 0.0
+    },
+    "first": {
+      "id": "rep-a08-causal-emg_imu-0000",
+      "revision": 1,
+      "session_id": "sess-0bde220270e5f598",
+      "set_id": "offline-sess-0bde220270e5f598",
+      "ordinal": 1,
+      "start_ms": 36000.0,
+      "end_ms": 38800.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "event_time_ms": 38800.0,
+      "available_at_ms": 38900.0,
+      "revision_time_ms": 262200.0,
+      "source_ids": [
+        "a08:causal_streaming:emg_imu"
+      ]
+    },
+    "first_path": "imu9_bp",
+    "paths": {
+      "imu9_bp": 29
+    }
+  },
+  "rebound_offline": {
+    "rejected": true,
+    "reason": "A03 manifest binding mismatch: resolved_source_paths(raw_emg, raw_imu, raw_flex, sessions_dir); refusing before A02/A08/A09 state"
+  },
+  "rebound_chunks": {
+    "rejected": true,
+    "reason": "A03 manifest binding mismatch: resolved_source_paths(raw_emg, raw_imu, raw_flex, sessions_dir); refusing before A02/A08/A09 state"
+  },
+  "local_zero_offline": {
+    "rejected": false,
+    "business": "sess-0bde220270e5f598",
+    "alias": "SIM02:curl",
+    "sha": "3ce199e6d347a30fc8b11c25ad7379b288fbab84d28483f9810fef22d6de700c",
+    "n": 29,
+    "starts": {
+      "emg": 0.0,
+      "flex": 0.0,
+      "imu": 0.0
+    },
+    "first": {
+      "id": "rep-a08-causal-emg_imu-0000",
+      "revision": 1,
+      "session_id": "sess-0bde220270e5f598",
+      "set_id": "offline-sess-0bde220270e5f598",
+      "ordinal": 1,
+      "start_ms": 36000.0,
+      "end_ms": 38800.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "event_time_ms": 38800.0,
+      "available_at_ms": 38900.0,
+      "revision_time_ms": 262200.0,
+      "source_ids": [
+        "a08:causal_streaming:emg_imu"
+      ]
+    },
+    "first_path": "imu6_sp",
+    "paths": {
+      "imu6_sp": 2,
+      "imu9_bp": 27
+    }
+  },
+  "local_zero_chunks": {
+    "rejected": false,
+    "business": "sess-0bde220270e5f598",
+    "alias": "SIM02:curl",
+    "sha": "3ce199e6d347a30fc8b11c25ad7379b288fbab84d28483f9810fef22d6de700c",
+    "n": 29,
+    "starts": {
+      "emg": 0.0,
+      "flex": 0.0,
+      "imu": 0.0
+    },
+    "first": {
+      "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c1",
+      "revision": 1,
+      "session_id": "sess-0bde220270e5f598",
+      "set_id": "offline-sess-0bde220270e5f598",
+      "ordinal": 1,
+      "start_ms": 36000.0,
+      "end_ms": 38800.0,
+      "side": "right",
+      "status": "confirmed",
+      "countable": true,
+      "event_time_ms": 38800.0,
+      "available_at_ms": 38900.0,
+      "revision_time_ms": 262200.0,
+      "source_ids": [
+        "a08:causal_streaming:emg_imu"
+      ]
+    },
+    "first_path": "imu6_sp",
+    "paths": {
+      "imu6_sp": 2,
+      "imu9_bp": 27
+    }
+  },
+  "shift_offline": {
+    "rejected": true,
+    "reason": "channel alignment unsupported: imu: channel origin 40000.0 ms is not the common zero origin; imu: coverage_right 360000.0 != derived actual end 400000.0; channel origins differ: {'emg': 0.0, 'imu': 40000.0, 'flex': 0.0}; channel coverage rights differ: {'emg': 360000.0, 'imu': 400000.0, 'flex': 360000.0}; refusing before A08/A09 (no numeric-only re-zeroing)"
+  },
+  "shift_chunks": {
+    "rejected": true,
+    "reason": "channel alignment unsupported: imu: channel origin 40000.0 ms is not the common zero origin; imu: coverage_right 360000.0 != derived actual end 400000.0; channel origins differ: {'emg': 0.0, 'imu': 40000.0, 'flex': 0.0}; channel coverage rights differ: {'emg': 360000.0, 'imu': 400000.0, 'flex': 360000.0}; refusing before A08/A09 (no numeric-only re-zeroing)"
+  },
+  "revisions": [
+    {
+      "next_revision": 1,
+      "next_available": 7600.0,
+      "reason": null,
+      "active_next_revision": 1,
+      "ledger_rest_available": 7600.0,
+      "direct_available": 7600.0,
+      "rest_valid": true
+    },
+    {
+      "next_revision": 1,
+      "next_available": 7600.0,
+      "reason": "duplicate_content",
+      "active_next_revision": 1,
+      "ledger_rest_available": 7600.0,
+      "direct_available": 7600.0,
+      "rest_valid": true
+    },
+    {
+      "next_revision": 2,
+      "next_available": 8600.0,
+      "reason": "duplicate_content",
+      "active_next_revision": 1,
+      "ledger_rest_available": 7600.0,
+      "direct_available": 8600.0,
+      "rest_valid": true
+    }
+  ]
+}

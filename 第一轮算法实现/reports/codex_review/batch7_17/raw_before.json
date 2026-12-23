@@ -1,0 +1,8262 @@
+{
+  "total": 64,
+  "passed": 32,
+  "rows": [
+    {
+      "flip": false,
+      "api": "replan",
+      "seen": false,
+      "reverse": false,
+      "stage": "solo",
+      "wire": false,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2",
+          "ev-a15-bil-b9e86f66aeb047f1a414284f"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-fc222219d9c0e0a7e65f32c6"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 6
+        },
+        "different": [
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 1
+      }
+    },
+    {
+      "flip": false,
+      "api": "replan",
+      "seen": false,
+      "reverse": false,
+      "stage": "solo",
+      "wire": true,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2",
+          "ev-a15-bil-b9e86f66aeb047f1a414284f"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-fc222219d9c0e0a7e65f32c6"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 6
+        },
+        "different": [
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 1
+      }
+    },
+    {
+      "flip": false,
+      "api": "replan",
+      "seen": false,
+      "reverse": false,
+      "stage": "pair",
+      "wire": false,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2",
+          "ev-a15-bil-b9e86f66aeb047f1a414284f"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-1e008aa2cd1a469da1f7c770"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": false,
+      "api": "replan",
+      "seen": false,
+      "reverse": false,
+      "stage": "pair",
+      "wire": true,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2",
+          "ev-a15-bil-b9e86f66aeb047f1a414284f"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-1e008aa2cd1a469da1f7c770"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": false,
+      "api": "replan",
+      "seen": false,
+      "reverse": true,
+      "stage": "solo",
+      "wire": false,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-b9e86f66aeb047f1a414284f",
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-fc222219d9c0e0a7e65f32c6"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 6
+        },
+        "different": [
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 1
+      }
+    },
+    {
+      "flip": false,
+      "api": "replan",
+      "seen": false,
+      "reverse": true,
+      "stage": "solo",
+      "wire": true,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-b9e86f66aeb047f1a414284f",
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-fc222219d9c0e0a7e65f32c6"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 6
+        },
+        "different": [
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 1
+      }
+    },
+    {
+      "flip": false,
+      "api": "replan",
+      "seen": false,
+      "reverse": true,
+      "stage": "pair",
+      "wire": false,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-b9e86f66aeb047f1a414284f",
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-1e008aa2cd1a469da1f7c770"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": false,
+      "api": "replan",
+      "seen": false,
+      "reverse": true,
+      "stage": "pair",
+      "wire": true,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-b9e86f66aeb047f1a414284f",
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-1e008aa2cd1a469da1f7c770"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": false,
+      "api": "replan",
+      "seen": true,
+      "reverse": false,
+      "stage": "solo",
+      "wire": false,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "different": [
+          "_evidence",
+          "_receipt_results"
+        ],
+        "changed": false,
+        "accepted": [
+          "ev-a15-bil-fc222219d9c0e0a7e65f32c6"
+        ],
+        "notes": [],
+        "new_notices": 0
+      },
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2",
+          "ev-a15-bil-b9e86f66aeb047f1a414284f"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": false,
+      "api": "replan",
+      "seen": true,
+      "reverse": false,
+      "stage": "solo",
+      "wire": true,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "different": [
+          "_evidence",
+          "_receipt_results"
+        ],
+        "changed": false,
+        "accepted": [
+          "ev-a15-bil-fc222219d9c0e0a7e65f32c6"
+        ],
+        "notes": [],
+        "new_notices": 0
+      },
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2",
+          "ev-a15-bil-b9e86f66aeb047f1a414284f"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": false,
+      "api": "replan",
+      "seen": true,
+      "reverse": false,
+      "stage": "pair",
+      "wire": false,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-1e008aa2cd1a469da1f7c770"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "live": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2",
+          "ev-a15-bil-b9e86f66aeb047f1a414284f"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": false,
+      "api": "replan",
+      "seen": true,
+      "reverse": false,
+      "stage": "pair",
+      "wire": true,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-1e008aa2cd1a469da1f7c770"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "live": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2",
+          "ev-a15-bil-b9e86f66aeb047f1a414284f"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": false,
+      "api": "replan",
+      "seen": true,
+      "reverse": true,
+      "stage": "solo",
+      "wire": false,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "different": [
+          "_evidence",
+          "_receipt_results"
+        ],
+        "changed": false,
+        "accepted": [
+          "ev-a15-bil-fc222219d9c0e0a7e65f32c6"
+        ],
+        "notes": [],
+        "new_notices": 0
+      },
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-b9e86f66aeb047f1a414284f",
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": false,
+      "api": "replan",
+      "seen": true,
+      "reverse": true,
+      "stage": "solo",
+      "wire": true,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "different": [
+          "_evidence",
+          "_receipt_results"
+        ],
+        "changed": false,
+        "accepted": [
+          "ev-a15-bil-fc222219d9c0e0a7e65f32c6"
+        ],
+        "notes": [],
+        "new_notices": 0
+      },
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-b9e86f66aeb047f1a414284f",
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": false,
+      "api": "replan",
+      "seen": true,
+      "reverse": true,
+      "stage": "pair",
+      "wire": false,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-1e008aa2cd1a469da1f7c770"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "live": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-b9e86f66aeb047f1a414284f",
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": false,
+      "api": "replan",
+      "seen": true,
+      "reverse": true,
+      "stage": "pair",
+      "wire": true,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-1e008aa2cd1a469da1f7c770"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "live": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-b9e86f66aeb047f1a414284f",
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": false,
+      "api": "replace",
+      "seen": false,
+      "reverse": false,
+      "stage": "solo",
+      "wire": false,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2",
+          "ev-a15-bil-b9e86f66aeb047f1a414284f"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-fc222219d9c0e0a7e65f32c6"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 6
+        },
+        "different": [
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 1
+      }
+    },
+    {
+      "flip": false,
+      "api": "replace",
+      "seen": false,
+      "reverse": false,
+      "stage": "solo",
+      "wire": true,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2",
+          "ev-a15-bil-b9e86f66aeb047f1a414284f"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-fc222219d9c0e0a7e65f32c6"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 6
+        },
+        "different": [
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 1
+      }
+    },
+    {
+      "flip": false,
+      "api": "replace",
+      "seen": false,
+      "reverse": false,
+      "stage": "pair",
+      "wire": false,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2",
+          "ev-a15-bil-b9e86f66aeb047f1a414284f"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-1e008aa2cd1a469da1f7c770"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": false,
+      "api": "replace",
+      "seen": false,
+      "reverse": false,
+      "stage": "pair",
+      "wire": true,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2",
+          "ev-a15-bil-b9e86f66aeb047f1a414284f"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-1e008aa2cd1a469da1f7c770"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": false,
+      "api": "replace",
+      "seen": false,
+      "reverse": true,
+      "stage": "solo",
+      "wire": false,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-b9e86f66aeb047f1a414284f",
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-fc222219d9c0e0a7e65f32c6"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 6
+        },
+        "different": [
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 1
+      }
+    },
+    {
+      "flip": false,
+      "api": "replace",
+      "seen": false,
+      "reverse": true,
+      "stage": "solo",
+      "wire": true,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-b9e86f66aeb047f1a414284f",
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-fc222219d9c0e0a7e65f32c6"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 6
+        },
+        "different": [
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 1
+      }
+    },
+    {
+      "flip": false,
+      "api": "replace",
+      "seen": false,
+      "reverse": true,
+      "stage": "pair",
+      "wire": false,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-b9e86f66aeb047f1a414284f",
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-1e008aa2cd1a469da1f7c770"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": false,
+      "api": "replace",
+      "seen": false,
+      "reverse": true,
+      "stage": "pair",
+      "wire": true,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-b9e86f66aeb047f1a414284f",
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-1e008aa2cd1a469da1f7c770"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": false,
+      "api": "replace",
+      "seen": true,
+      "reverse": false,
+      "stage": "solo",
+      "wire": false,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "different": [
+          "_evidence",
+          "_receipt_results"
+        ],
+        "changed": false,
+        "accepted": [
+          "ev-a15-bil-fc222219d9c0e0a7e65f32c6"
+        ],
+        "notes": [],
+        "new_notices": 0
+      },
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2",
+          "ev-a15-bil-b9e86f66aeb047f1a414284f"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": false,
+      "api": "replace",
+      "seen": true,
+      "reverse": false,
+      "stage": "solo",
+      "wire": true,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "different": [
+          "_evidence",
+          "_receipt_results"
+        ],
+        "changed": false,
+        "accepted": [
+          "ev-a15-bil-fc222219d9c0e0a7e65f32c6"
+        ],
+        "notes": [],
+        "new_notices": 0
+      },
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2",
+          "ev-a15-bil-b9e86f66aeb047f1a414284f"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": false,
+      "api": "replace",
+      "seen": true,
+      "reverse": false,
+      "stage": "pair",
+      "wire": false,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-1e008aa2cd1a469da1f7c770"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "live": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2",
+          "ev-a15-bil-b9e86f66aeb047f1a414284f"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": false,
+      "api": "replace",
+      "seen": true,
+      "reverse": false,
+      "stage": "pair",
+      "wire": true,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-1e008aa2cd1a469da1f7c770"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "live": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2",
+          "ev-a15-bil-b9e86f66aeb047f1a414284f"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": false,
+      "api": "replace",
+      "seen": true,
+      "reverse": true,
+      "stage": "solo",
+      "wire": false,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "different": [
+          "_evidence",
+          "_receipt_results"
+        ],
+        "changed": false,
+        "accepted": [
+          "ev-a15-bil-fc222219d9c0e0a7e65f32c6"
+        ],
+        "notes": [],
+        "new_notices": 0
+      },
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-b9e86f66aeb047f1a414284f",
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": false,
+      "api": "replace",
+      "seen": true,
+      "reverse": true,
+      "stage": "solo",
+      "wire": true,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "different": [
+          "_evidence",
+          "_receipt_results"
+        ],
+        "changed": false,
+        "accepted": [
+          "ev-a15-bil-fc222219d9c0e0a7e65f32c6"
+        ],
+        "notes": [],
+        "new_notices": 0
+      },
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-b9e86f66aeb047f1a414284f",
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": false,
+      "api": "replace",
+      "seen": true,
+      "reverse": true,
+      "stage": "pair",
+      "wire": false,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-1e008aa2cd1a469da1f7c770"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "live": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-b9e86f66aeb047f1a414284f",
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": false,
+      "api": "replace",
+      "seen": true,
+      "reverse": true,
+      "stage": "pair",
+      "wire": true,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-1e008aa2cd1a469da1f7c770"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "live": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-b9e86f66aeb047f1a414284f",
+          "ev-a15-bil-90c950acfbf5e923d89ea5b2"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Beech94",
+              "rep-Ash18"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": true,
+      "api": "replan",
+      "seen": false,
+      "reverse": false,
+      "stage": "solo",
+      "wire": false,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-2a950f55cef812cebcbbef3a",
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-a19dd22e613dde026c0e2d13"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 6
+        },
+        "different": [
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 1
+      }
+    },
+    {
+      "flip": true,
+      "api": "replan",
+      "seen": false,
+      "reverse": false,
+      "stage": "solo",
+      "wire": true,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-2a950f55cef812cebcbbef3a",
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-a19dd22e613dde026c0e2d13"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 6
+        },
+        "different": [
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 1
+      }
+    },
+    {
+      "flip": true,
+      "api": "replan",
+      "seen": false,
+      "reverse": false,
+      "stage": "pair",
+      "wire": false,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-2a950f55cef812cebcbbef3a",
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-735727fcb20d5c1c1fece7fe"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": true,
+      "api": "replan",
+      "seen": false,
+      "reverse": false,
+      "stage": "pair",
+      "wire": true,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-2a950f55cef812cebcbbef3a",
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-735727fcb20d5c1c1fece7fe"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": true,
+      "api": "replan",
+      "seen": false,
+      "reverse": true,
+      "stage": "solo",
+      "wire": false,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df",
+          "ev-a15-bil-2a950f55cef812cebcbbef3a"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-a19dd22e613dde026c0e2d13"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 6
+        },
+        "different": [
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 1
+      }
+    },
+    {
+      "flip": true,
+      "api": "replan",
+      "seen": false,
+      "reverse": true,
+      "stage": "solo",
+      "wire": true,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df",
+          "ev-a15-bil-2a950f55cef812cebcbbef3a"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-a19dd22e613dde026c0e2d13"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 6
+        },
+        "different": [
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 1
+      }
+    },
+    {
+      "flip": true,
+      "api": "replan",
+      "seen": false,
+      "reverse": true,
+      "stage": "pair",
+      "wire": false,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df",
+          "ev-a15-bil-2a950f55cef812cebcbbef3a"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-735727fcb20d5c1c1fece7fe"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": true,
+      "api": "replan",
+      "seen": false,
+      "reverse": true,
+      "stage": "pair",
+      "wire": true,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df",
+          "ev-a15-bil-2a950f55cef812cebcbbef3a"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-735727fcb20d5c1c1fece7fe"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": true,
+      "api": "replan",
+      "seen": true,
+      "reverse": false,
+      "stage": "solo",
+      "wire": false,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "different": [
+          "_evidence",
+          "_receipt_results"
+        ],
+        "changed": false,
+        "accepted": [
+          "ev-a15-bil-a19dd22e613dde026c0e2d13"
+        ],
+        "notes": [],
+        "new_notices": 0
+      },
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-2a950f55cef812cebcbbef3a",
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": true,
+      "api": "replan",
+      "seen": true,
+      "reverse": false,
+      "stage": "solo",
+      "wire": true,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "different": [
+          "_evidence",
+          "_receipt_results"
+        ],
+        "changed": false,
+        "accepted": [
+          "ev-a15-bil-a19dd22e613dde026c0e2d13"
+        ],
+        "notes": [],
+        "new_notices": 0
+      },
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-2a950f55cef812cebcbbef3a",
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": true,
+      "api": "replan",
+      "seen": true,
+      "reverse": false,
+      "stage": "pair",
+      "wire": false,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-735727fcb20d5c1c1fece7fe"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "live": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-2a950f55cef812cebcbbef3a",
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": true,
+      "api": "replan",
+      "seen": true,
+      "reverse": false,
+      "stage": "pair",
+      "wire": true,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-735727fcb20d5c1c1fece7fe"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "live": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-2a950f55cef812cebcbbef3a",
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": true,
+      "api": "replan",
+      "seen": true,
+      "reverse": true,
+      "stage": "solo",
+      "wire": false,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "different": [
+          "_evidence",
+          "_receipt_results"
+        ],
+        "changed": false,
+        "accepted": [
+          "ev-a15-bil-a19dd22e613dde026c0e2d13"
+        ],
+        "notes": [],
+        "new_notices": 0
+      },
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df",
+          "ev-a15-bil-2a950f55cef812cebcbbef3a"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": true,
+      "api": "replan",
+      "seen": true,
+      "reverse": true,
+      "stage": "solo",
+      "wire": true,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "different": [
+          "_evidence",
+          "_receipt_results"
+        ],
+        "changed": false,
+        "accepted": [
+          "ev-a15-bil-a19dd22e613dde026c0e2d13"
+        ],
+        "notes": [],
+        "new_notices": 0
+      },
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df",
+          "ev-a15-bil-2a950f55cef812cebcbbef3a"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": true,
+      "api": "replan",
+      "seen": true,
+      "reverse": true,
+      "stage": "pair",
+      "wire": false,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-735727fcb20d5c1c1fece7fe"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "live": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df",
+          "ev-a15-bil-2a950f55cef812cebcbbef3a"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": true,
+      "api": "replan",
+      "seen": true,
+      "reverse": true,
+      "stage": "pair",
+      "wire": true,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-735727fcb20d5c1c1fece7fe"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "live": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df",
+          "ev-a15-bil-2a950f55cef812cebcbbef3a"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": true,
+      "api": "replace",
+      "seen": false,
+      "reverse": false,
+      "stage": "solo",
+      "wire": false,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-2a950f55cef812cebcbbef3a",
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-a19dd22e613dde026c0e2d13"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 6
+        },
+        "different": [
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 1
+      }
+    },
+    {
+      "flip": true,
+      "api": "replace",
+      "seen": false,
+      "reverse": false,
+      "stage": "solo",
+      "wire": true,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-2a950f55cef812cebcbbef3a",
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-a19dd22e613dde026c0e2d13"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 6
+        },
+        "different": [
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 1
+      }
+    },
+    {
+      "flip": true,
+      "api": "replace",
+      "seen": false,
+      "reverse": false,
+      "stage": "pair",
+      "wire": false,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-2a950f55cef812cebcbbef3a",
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-735727fcb20d5c1c1fece7fe"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": true,
+      "api": "replace",
+      "seen": false,
+      "reverse": false,
+      "stage": "pair",
+      "wire": true,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-2a950f55cef812cebcbbef3a",
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-735727fcb20d5c1c1fece7fe"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": true,
+      "api": "replace",
+      "seen": false,
+      "reverse": true,
+      "stage": "solo",
+      "wire": false,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df",
+          "ev-a15-bil-2a950f55cef812cebcbbef3a"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-a19dd22e613dde026c0e2d13"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 6
+        },
+        "different": [
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 1
+      }
+    },
+    {
+      "flip": true,
+      "api": "replace",
+      "seen": false,
+      "reverse": true,
+      "stage": "solo",
+      "wire": true,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df",
+          "ev-a15-bil-2a950f55cef812cebcbbef3a"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-a19dd22e613dde026c0e2d13"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 6
+        },
+        "different": [
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 1
+      }
+    },
+    {
+      "flip": true,
+      "api": "replace",
+      "seen": false,
+      "reverse": true,
+      "stage": "pair",
+      "wire": false,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df",
+          "ev-a15-bil-2a950f55cef812cebcbbef3a"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-735727fcb20d5c1c1fece7fe"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": true,
+      "api": "replace",
+      "seen": false,
+      "reverse": true,
+      "stage": "pair",
+      "wire": true,
+      "ok": false,
+      "first": null,
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df",
+          "ev-a15-bil-2a950f55cef812cebcbbef3a"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 2,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-735727fcb20d5c1c1fece7fe"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 2,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": true,
+      "api": "replace",
+      "seen": true,
+      "reverse": false,
+      "stage": "solo",
+      "wire": false,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "different": [
+          "_evidence",
+          "_receipt_results"
+        ],
+        "changed": false,
+        "accepted": [
+          "ev-a15-bil-a19dd22e613dde026c0e2d13"
+        ],
+        "notes": [],
+        "new_notices": 0
+      },
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-2a950f55cef812cebcbbef3a",
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": true,
+      "api": "replace",
+      "seen": true,
+      "reverse": false,
+      "stage": "solo",
+      "wire": true,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "different": [
+          "_evidence",
+          "_receipt_results"
+        ],
+        "changed": false,
+        "accepted": [
+          "ev-a15-bil-a19dd22e613dde026c0e2d13"
+        ],
+        "notes": [],
+        "new_notices": 0
+      },
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-2a950f55cef812cebcbbef3a",
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": true,
+      "api": "replace",
+      "seen": true,
+      "reverse": false,
+      "stage": "pair",
+      "wire": false,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-735727fcb20d5c1c1fece7fe"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "live": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-2a950f55cef812cebcbbef3a",
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": true,
+      "api": "replace",
+      "seen": true,
+      "reverse": false,
+      "stage": "pair",
+      "wire": true,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-735727fcb20d5c1c1fece7fe"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "live": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-2a950f55cef812cebcbbef3a",
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": true,
+      "api": "replace",
+      "seen": true,
+      "reverse": true,
+      "stage": "solo",
+      "wire": false,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "different": [
+          "_evidence",
+          "_receipt_results"
+        ],
+        "changed": false,
+        "accepted": [
+          "ev-a15-bil-a19dd22e613dde026c0e2d13"
+        ],
+        "notes": [],
+        "new_notices": 0
+      },
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df",
+          "ev-a15-bil-2a950f55cef812cebcbbef3a"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": true,
+      "api": "replace",
+      "seen": true,
+      "reverse": true,
+      "stage": "solo",
+      "wire": true,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "different": [
+          "_evidence",
+          "_receipt_results"
+        ],
+        "changed": false,
+        "accepted": [
+          "ev-a15-bil-a19dd22e613dde026c0e2d13"
+        ],
+        "notes": [],
+        "new_notices": 0
+      },
+      "live": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df",
+          "ev-a15-bil-2a950f55cef812cebcbbef3a"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 4
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": true,
+      "api": "replace",
+      "seen": true,
+      "reverse": true,
+      "stage": "pair",
+      "wire": false,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-735727fcb20d5c1c1fece7fe"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "live": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df",
+          "ev-a15-bil-2a950f55cef812cebcbbef3a"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    },
+    {
+      "flip": true,
+      "api": "replace",
+      "seen": true,
+      "reverse": true,
+      "stage": "pair",
+      "wire": true,
+      "ok": true,
+      "first": {
+        "before": {
+          "units": 3,
+          "groups": [],
+          "evidence": 0,
+          "retired": 0,
+          "notices": 3
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-735727fcb20d5c1c1fece7fe"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "live": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 1,
+          "retired": 0,
+          "notices": 4
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [
+          "_evidence",
+          "_groups",
+          "_notices",
+          "_receipt_results",
+          "_set_revision_counter",
+          "_superseded_groups",
+          "_superseded_receipt_ids"
+        ],
+        "changed": true,
+        "accepted": [
+          "ev-a15-bil-3f2e8e52d09aef97818cb1df",
+          "ev-a15-bil-2a950f55cef812cebcbbef3a"
+        ],
+        "notes": [],
+        "new_notices": 1
+      },
+      "late": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [
+          "stale_pairing_snapshot_rejected:stale_pairing_snapshot_version"
+        ],
+        "new_notices": 0
+      },
+      "replay": {
+        "before": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "after": {
+          "units": 2,
+          "groups": [
+            [
+              "rep-Ash18",
+              "rep-Beech94"
+            ]
+          ],
+          "evidence": 3,
+          "retired": 1,
+          "notices": 5
+        },
+        "different": [],
+        "changed": false,
+        "accepted": [],
+        "notes": [],
+        "new_notices": 0
+      }
+    }
+  ]
+}

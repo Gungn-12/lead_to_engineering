@@ -14,8 +14,14 @@ import { isClose, numberArrayCheck, discreteCheck } from "../src/compare.mjs";
 const E = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const STREAM_REL = "experiments/A17/7b/fixed_smb1_stream_7b.v1.json";
 const REF_REL = "experiments/A17/7b/python_reference_7b.v1.json";
-const OUT_REL = "experiments/A17/7b/node_7b_replay_result.json";
-const PARITY_REL = "experiments/A17/7b/parity_7b_result.json";
+const EVIDENCE_DIR = process.env.A17_EVIDENCE_DIR
+  ? path.resolve(E, process.env.A17_EVIDENCE_DIR)
+  : path.join(E, "experiments/A17/7b");
+fs.mkdirSync(EVIDENCE_DIR, { recursive: true });
+const OUT_ABS = path.join(EVIDENCE_DIR, "node_7b_replay_result.json");
+const PARITY_ABS = path.join(EVIDENCE_DIR, "parity_7b_result.json");
+const OUT_REL = path.relative(E, OUT_ABS);
+const PARITY_REL = path.relative(E, PARITY_ABS);
 
 const stream = JSON.parse(fs.readFileSync(path.join(E, STREAM_REL), "utf8"));
 const ref = JSON.parse(fs.readFileSync(path.join(E, REF_REL), "utf8"));
@@ -268,7 +274,7 @@ const nodeResult = {
   final_snapshot: replay.session.snapshot(),
   routing: routingOut,
 };
-fs.writeFileSync(path.join(E, OUT_REL), JSON.stringify(nodeResult, null, 2) + "\n");
+fs.writeFileSync(OUT_ABS, JSON.stringify(nodeResult, null, 2) + "\n");
 
 const parity = {
   schema_version: "a17.7b.parity.v1",
@@ -290,7 +296,7 @@ const parity = {
     "A16 prompt/feedback, takeover/rollback = 7C, not implemented",
   ],
 };
-fs.writeFileSync(path.join(E, PARITY_REL), JSON.stringify(parity, null, 2) + "\n");
+fs.writeFileSync(PARITY_ABS, JSON.stringify(parity, null, 2) + "\n");
 
 console.log(
   JSON.stringify(

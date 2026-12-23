@@ -27,8 +27,8 @@ from smartmuscle.coaching.config import CONFIG_VERSION as CONFIG_VERSION_CONST
 
 def test_versioned_config_file_matches_dataclass_defaults() -> None:
     cfg = load_config()
-    assert CONFIG_VERSION == CONFIG_VERSION_CONST == "A16-CFG-B6-R2"
-    assert ALGORITHM_VERSION == "A16-B6-R2"
+    assert CONFIG_VERSION == CONFIG_VERSION_CONST == "A16-CFG-B7FIX-R5"
+    assert ALGORITHM_VERSION == "A16-B7FIX-R5"
     assert cfg.reference_aggregate == "median"
     assert cfg.reference_take_first_n == 3
     assert cfg == CoachingConfig()

@@ -1,0 +1,32 @@
+{
+  "a01_envelope_valid": true,
+  "diagnostics": {
+    "available_tasks": [],
+    "blocked_tasks": [],
+    "module_issues": [],
+    "ok": true,
+    "profile": "bootstrap",
+    "registered_modules": [],
+    "runtime_schema_version": "runtime.v1",
+    "schema_version": "a00.diagnostics.v1",
+    "state": "empty",
+    "tasks": [],
+    "usable_capabilities": [],
+    "usable_modules": []
+  },
+  "duplicate_dispatch": {
+    "invoked_modules": [],
+    "operation": "process_stream",
+    "outputs": [],
+    "reason": "duplicate dedupe_key within session",
+    "status": "duplicate"
+  },
+  "first_dispatch": {
+    "invoked_modules": [],
+    "operation": "process_stream",
+    "outputs": [],
+    "reason": "no eligible modules for this time scale or task",
+    "status": "no_handlers"
+  },
+  "latest_available_at_ms_diagnostic_only": 1260.0
+}

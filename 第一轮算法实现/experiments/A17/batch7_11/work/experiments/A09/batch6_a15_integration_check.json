@@ -1,0 +1,142 @@
+{
+ "schema_version": "a09.batch6.a15_integration_check.v1",
+ "module_version": "A09-B6-R1",
+ "a15_module_version": "A15-B6-R1",
+ "contract_version": "1.0.0",
+ "evidence_level": "synthetic_records_with_real_a15_and_real_a09",
+ "note": "A15 receives enriched copies of real A09 side leaves (caller supplies body_site/calibration/reference/clock). All outputs are synthetic, no real device/video.",
+ "checks_total": 26,
+ "checks_passed": 26,
+ "checks": [
+  {
+   "name": "before_19_leaves_event_units_19",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "a15_missing_fifth_partial_9_pairs_1_unpaired",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "a15_receipts_are_a01_valid",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "a15_only_returns_evidence_a09_not_yet_written",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "a09_writes_9_sync_groups_event_units_10",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "a09_side_counts_9_left_10_right",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "member_boundaries_and_revisions_preserved",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "all_19_leaves_still_countable_and_no_replacement_record",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "no_member_reused_rep_R5_unpaired",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "receipt_results_9_grouped_1_unpaired",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "unpaired_receipt_reason_and_member_kept",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "snapshot_persists_receipt_results",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "group_pairing_version_and_members_match_a15",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "sync_replay_changed_false_no_new_group",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "sync_replay_reversed_order_idempotent",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "a15_ambiguity_near_tie_zero_matches",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "ambiguous_receipts_create_zero_groups_and_keep_3_units",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "ambiguous_unpaired_reason_is_kept",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "synchronous_mode_cannot_pair_alternating_turns",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "a15_alternating_matched_2",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "alternating_keeps_side_counts_event_units_4",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "alternating_by_side_2_2",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "alternating_relations_are_not_single_event_groups",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "alternating_replay_not_rewritten",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "a15_empty_side_unpaired_single_receipt",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "empty_side_receipt_leaves_independent_leaf_1_and_no_group",
+   "ok": true,
+   "detail": null
+  }
+ ]
+}

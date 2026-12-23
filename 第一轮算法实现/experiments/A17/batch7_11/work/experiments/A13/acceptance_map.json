@@ -1,0 +1,163 @@
+{
+  "module": "A13",
+  "algorithm_version": "A13-B5-R1",
+  "config_version": "A13-CFG-B5-R1",
+  "contract_version": "1.0.0",
+  "evidence_grade": "deterministic_synthetic_only",
+  "acceptance": [
+    {
+      "id": "A13-01",
+      "requirement": "直线相反向量应得 180°，正交向量 90°；同一骨架调换分辨率与镜像后结果在容差内一致；零向量不可用",
+      "mode": "deterministic_synthetic",
+      "expected": "180/90 exact (atol 1e-9); resolution x2, mirror, pixel/normalized all equal (atol 1e-9); zero vector -> None + degenerate_upper_arm",
+      "actual": "all passed; test_a13_angles evidence in synthetic_checks.json",
+      "status": "pass",
+      "tests": [
+        "tests/unit/A13/test_a13_extract.py::test_opposite_vectors_give_180_and_orthogonal_give_90",
+        "tests/unit/A13/test_a13_extract.py::test_resolution_and_mirror_invariance_are_within_tolerance",
+        "tests/unit/A13/test_a13_extract.py::test_zero_length_bone_is_unavailable_not_zero",
+        "tests/unit/A13/test_a13_extract.py::test_normalized_coordinates_use_isotropic_image_pixels"
+      ]
+    },
+    {
+      "id": "A13-02",
+      "requirement": "12 次中 9 达标、2 偏短、1 遮挡，输出 9/11 和 11/12；另加失败尝试不改变分母；全遮挡 coverage 0 达标率空；无往返两项空",
+      "mode": "deterministic_synthetic",
+      "expected": "achieved_rate=9/11=0.818181..., coverage=11/12=0.916666...; failed attempts excluded; all occluded coverage=0/rate=null; no rep -> both null",
+      "actual": "exact match; fractions {'achieved_rate':'9/11','coverage':'11/12'}; conservation_ok=True",
+      "status": "pass",
+      "tests": [
+        "tests/unit/A13/test_a13_summary.py::test_12_reps_9_achieved_2_short_1_occluded_gives_9_11_and_11_12",
+        "tests/unit/A13/test_a13_summary.py::test_failed_attempts_do_not_change_the_denominator",
+        "tests/unit/A13/test_a13_summary.py::test_all_occluded_gives_coverage_zero_and_null_achieved_rate",
+        "tests/unit/A13/test_a13_summary.py::test_no_roundtrips_gives_null_for_both_rates",
+        "tests/unit/A13/test_a13_rom.py::test_partial_occlusion_is_unknown_not_below_target",
+        "tests/unit/A13/test_a13_rom.py::test_full_occlusion_is_unknown_with_zero_coverage_and_no_zero_rom"
+      ]
+    },
+    {
+      "id": "A13-03",
+      "requirement": "刻意半程匹配自身目标可达标；同一段两来源只标一次；遮髋时可保留可信肘角",
+      "mode": "deterministic_synthetic",
+      "expected": "half target (variant=half) achieved with ROM 60 deg; duplicate source merged to one count; hip-occluded curl achieved from elbow angle while trunk is null",
+      "actual": "all passed; half vs full variant mismatch is unknown; dedupe total stays 12/achieved 9",
+      "status": "pass",
+      "tests": [
+        "tests/unit/A13/test_a13_rom.py::test_deliberate_half_rom_matches_its_own_target_and_not_the_full_target",
+        "tests/unit/A13/test_a13_summary.py::test_same_definite_rep_from_two_sources_is_counted_once",
+        "tests/unit/A13/test_a13_summary.py::test_conflicting_two_source_outcomes_become_one_conservative_unknown",
+        "tests/unit/A13/test_a13_rom.py::test_hip_occlusion_keeps_trusted_elbow_assessment"
+      ]
+    },
+    {
+      "id": "A13-stateful",
+      "requirement": "对有状态入口覆盖重复消息、切换场次、断流重置和乱序到达；不适用须注明",
+      "mode": "deterministic_synthetic",
+      "expected": "duplicate_message / duplicate_content / duplicate_conflict idempotent; start_session clears and rejects old session; reset_stream clears active/watermark and keeps seen; out_of_order_arrival no state change",
+      "actual": "all passed in VisionLedger tests; the four frozen entries are pure (stateless) so those checks are not applicable to them and are covered by deterministic replay tests",
+      "status": "pass",
+      "tests": [
+        "tests/unit/A13/test_a13_ledger.py::test_duplicate_message_id_same_content_is_idempotent",
+        "tests/unit/A13/test_a13_ledger.py::test_same_content_with_another_message_id_is_duplicate_content",
+        "tests/unit/A13/test_a13_ledger.py::test_same_message_id_with_different_content_is_a_conflict",
+        "tests/unit/A13/test_a13_ledger.py::test_session_switch_clears_state_and_rejects_old_session_messages",
+        "tests/unit/A13/test_a13_ledger.py::test_reset_stream_clears_active_state_and_keeps_seen_messages",
+        "tests/unit/A13/test_a13_ledger.py::test_out_of_order_arrival_is_rejected_without_state_change",
+        "tests/unit/A13/test_a13_candidates.py::test_repeated_call_is_deterministic_and_input_not_mutated",
+        "tests/unit/A13/test_a13_rom.py::test_window_is_half_open_and_result_is_pure"
+      ]
+    },
+    {
+      "id": "A13-contract",
+      "requirement": "A01 合同记录可验证；A09 候选可去重；A11 拿到肘角和置信；遮挡为 unavailable 不编候选",
+      "mode": "deterministic_synthetic (real A01/A09/A11 modules, synthetic frames)",
+      "expected": "validate_record/validate_records valid; A09 main+vision same interval -> event_units 1; repeated candidate idempotent; A11 elbow minimum 600 ms confidence 0.95; occluded evidence counts 0",
+      "actual": "all passed",
+      "status": "pass",
+      "tests": [
+        "tests/unit/A13/test_a13_candidates.py::test_candidates_and_evidence_validate_against_a01_contract",
+        "tests/unit/A13/test_a13_candidates.py::test_elbow_turn_angles_confidence_and_a11_handoff",
+        "tests/unit/A13/test_a13_integration.py::test_a09_accepts_visual_candidates_and_dedupes_with_main_path",
+        "tests/unit/A13/test_a13_integration.py::test_occluded_evidence_is_explicit_unavailable_and_never_counts",
+        "tests/unit/A13/test_a13_integration.py::test_candidate_and_evidence_are_a01_valid_and_reference_each_other"
+      ]
+    },
+    {
+      "id": "A13-view-gates",
+      "requirement": "仅支持已验证机位；侧平举须能看到外展平面；卧推/飞鸟无已验证机位；推肩补腕高",
+      "mode": "deterministic_synthetic",
+      "expected": "curl only sagittal; lateral_raise only frontal; shoulder_press wrist height frontal/sagittal; bench/fly action_view_unvalidated; wrong view -> projection_insufficient unknown",
+      "actual": "all passed",
+      "status": "pass",
+      "tests": [
+        "tests/unit/A13/test_a13_rom.py::test_projection_insufficient_views_return_unknown",
+        "tests/unit/A13/test_a13_rom.py::test_lateral_raise_needs_the_frontal_abduction_plane_and_is_achieved_there",
+        "tests/unit/A13/test_a13_rom.py::test_shoulder_press_uses_wrist_above_shoulder_height",
+        "tests/unit/A13/test_a13_rom.py::test_bench_and_fly_have_no_validated_camera_position_in_batch5",
+        "tests/unit/A13/test_a13_candidates.py::test_view_qualification_gates_auto_signal_choice"
+      ]
+    },
+    {
+      "id": "A13-old-filters",
+      "requirement": "不得沿用旧 145°/0.8 s 过滤；短动作、未回 145° 仍可判",
+      "mode": "deterministic_synthetic",
+      "expected": "400 ms rep assessed; custom 130 deg extension target achieved",
+      "actual": "passed",
+      "status": "pass",
+      "tests": [
+        "tests/unit/A13/test_a13_rom.py::test_short_rep_is_not_filtered_by_old_800ms_rule",
+        "tests/unit/A13/test_a13_rom.py::test_custom_target_below_the_old_145_degree_gate_can_be_achieved"
+      ]
+    },
+    {
+      "id": "A13-conventions",
+      "requirement": "归一化变换、镜像、左右侧、肘角、上臂相对躯干、躯干相对竖直、腕相对肩高度与符号约定；髋不可见不判后仰",
+      "mode": "deterministic_synthetic",
+      "expected": "documented formulas; left/right anatomical; signed trunk convention; hip missing -> trunk null, elbow preserved",
+      "actual": "extract tests passed; docs/modules/A13.md sections 2-3",
+      "status": "pass",
+      "tests": [
+        "tests/unit/A13/test_a13_extract.py::test_side_selects_anatomical_landmarks_not_screen_side",
+        "tests/unit/A13/test_a13_extract.py::test_hip_occlusion_keeps_trusted_elbow_but_withholds_trunk",
+        "tests/unit/A13/test_a13_extract.py::test_upper_arm_trunk_trunk_vertical_and_wrist_height_conventions",
+        "tests/unit/A13/test_a13_extract.py::test_long_gap_position_change_and_mirror_change_split_segments",
+        "tests/unit/A13/test_a13_extract.py::test_sort_deduplicate_duplicate_timestamps_and_strictly_increasing_time"
+      ]
+    },
+    {
+      "id": "A13-errors",
+      "requirement": "最小失败输入与首个偏差留档；错误行为与最小调用",
+      "mode": "deterministic_synthetic",
+      "expected": "stable VisionInputError codes; minimal_failures.json records dev finding and negative controls; docs minimal calls",
+      "actual": "passed; experiments/A13/minimal_failures.json; docs/modules/A13.md §1,§8",
+      "status": "pass",
+      "tests": [
+        "tests/unit/A13/test_a13_extract.py::test_bad_inputs_raise_stable_codes",
+        "tests/unit/A13/test_a13_rom.py::test_invalid_target_and_rep_raise_vision_input_error",
+        "tests/unit/A13/test_a13_summary.py::test_bad_results_raise_stable_codes"
+      ]
+    }
+  ],
+  "not_run": [
+    {
+      "item": "真实视频/关键点数据端到端",
+      "reason": "E、只读 R/D 中未发现关键点或轨迹文件；本轮只有合成数据"
+    },
+    {
+      "item": "真实姿态模型/遮挡检测/跨人泛化/阈值敏感性/性能时延",
+      "reason": "无真实数据与相机，任务书禁止访问相机"
+    },
+    {
+      "item": "bench / fly 幅度评估",
+      "reason": "无已验证机位，按设计返回 action_view_unvalidated"
+    },
+    {
+      "item": "A00 运行时注册/在线 T1/T2 集成",
+      "reason": "A00 未接入 A13；纯函数和显式 VisionLedger 已可测"
+    },
+    {
+      "item": "A16 真实目标输入",
+      "reason": "A16 第六批尚未交付；目标和确认契约以本批输入约定+合成样例验证"
+    }
+  ]
+}

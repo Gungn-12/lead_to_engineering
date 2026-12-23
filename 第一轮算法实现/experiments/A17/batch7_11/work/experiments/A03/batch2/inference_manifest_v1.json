@@ -1,0 +1,3410 @@
+{
+  "contains_identity_or_label_fields": false,
+  "descriptor_digest": "fdc180a0710b83fb3cfa571f0659f0abe52aee3c12c74fb368f58d3de69a8fec",
+  "input_count": 100,
+  "inputs": [
+    {
+      "input_id": "sess-02c417666dae7b13",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-0332e60e0ca9d442",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-05c44fa2195589a1",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-05d12dc97cd62cdb",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-06a18a9873d0f573",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-0a23970644aa5295",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-0a96e4706b0dc8db",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-0bde220270e5f598",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-0dd1b9081e9e3b51",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-0e00ddb04e923584",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-0f85e4f484bb8590",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-0ff010aaa687d521",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-105bfe082fa39a80",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-122734dbe0c68865",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-12da6bf8e3b0a6bc",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-15902c6974fcaa05",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-19252a38fee825d7",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-1927817dbcf557ac",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-19dfe165fd5508e1",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-1df49d31975b5d85",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-223ca6c349224b23",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-279de68b90120b29",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-29d7176367784f14",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-2ad2d585ee2ff732",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-2d0194f0a8794999",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-31ad24c66f99d828",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-34b1ff799159c3a7",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-3574ea95e1612882",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-3636ac2f36f853e5",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-36376ee9029fa2b8",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-37074fc8c3c0a4d4",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-37d8f68bab869b59",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-3b96dc8e2cbb962b",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-3c65dc096f480ffd",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-3ead8da50ae788a3",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-40a1cb77a53959fa",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-42d9d6e89b3decdb",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-4848355e5c2988de",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-4940087633b907aa",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-4a0568c48fadc70c",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-4b0e4e6c23c51125",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-4ba243c01d34927a",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-4f3f42b2542bbaea",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-511af29911aefcdc",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-59e8c4fbb91424eb",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-5b2c64cd74bd7231",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-5f3dd9d744264c1b",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-615fa36ffb4f3034",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-623a6d729fe16f56",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-690216d9f90abecd",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-72b3642efc312e15",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-76b65f9534f4b5e8",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-798cb476c4644344",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-7ac92a00cd0f067d",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-7ca10d67d2a751fb",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-8024e8a9034883ea",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-81dc043941dbb2b6",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-8346472fef88e9d3",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-85eff0dd613c9373",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-88b8701b18c9bdf5",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-91698b2bcdf827a1",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-96d1df0a90ccb29f",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-9a1fea6b96f1c032",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-9be52a44d42a86ff",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-9f501f64a99738b0",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-a042a815999f84f1",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-a12160dab2878707",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-a1e23755426fdcef",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-a425083e2c6acbbc",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-a49912294e9baa86",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-a65919c0cd6194a6",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-a922f47e040150e9",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-acaadf2332b86232",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-b1f5b32c135a352e",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-b40ac6e5f8364eee",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-b8d9dbb95b752f19",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-ba75c7d6471a7ee5",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-bcae762a3f04a469",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-bd1e88adfa29d30a",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-c84c9feb6e3a4781",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-cb64494a538564c8",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-cbafd96550557112",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-ccfa172edb6792b4",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-cd2a918ed5f89fb4",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-d4ea6208fcb802fa",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-d99e7b7c9c8e3626",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-daf4810687e72fe4",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-dbeb88e432ca1293",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-dced394359f733c1",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-decbd0609fb432d4",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-e1574ea5893660c2",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-e9e620f28e339b29",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-ee6aafde192369ae",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-f398bbb25b5314c6",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-f576a7e912ef247a",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-f7c9cd55ab3063a7",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-f8b9132eb0923f84",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-f9947ea6cd2fec33",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-fd4c130e2af9d0ff",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    },
+    {
+      "input_id": "sess-fd844404e4464793",
+      "streams": {
+        "emg": {
+          "axes": 1,
+          "nominal_rate_hz": 500.0,
+          "units": [
+            "uV"
+          ]
+        },
+        "flex": {
+          "axes": 1,
+          "nominal_rate_hz": 50.0,
+          "units": [
+            "ADC"
+          ]
+        },
+        "imu": {
+          "axes": 9,
+          "nominal_rate_hz": 100.0,
+          "units": [
+            "m/s^2",
+            "m/s^2",
+            "m/s^2",
+            "rad/s",
+            "rad/s",
+            "rad/s",
+            "uT",
+            "uT",
+            "uT"
+          ]
+        }
+      }
+    }
+  ],
+  "module_version": "A03-B2-R1",
+  "ordering": "sorted by opaque input_id (NOT sessions.csv order)",
+  "schema_version": "a03.inference_manifest.v1"
+}

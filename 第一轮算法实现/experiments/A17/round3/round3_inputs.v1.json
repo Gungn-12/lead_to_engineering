@@ -1,0 +1,58 @@
+{
+ "schema_version": "a17.round3.inputs.v1",
+ "delivery_version": "A17-B7-ROUND3-R1",
+ "stream_path": "experiments/A17/7b/fixed_smb1_stream_7b.v1.json",
+ "stream_sha256": "c67febb016fd0e23c57ccd53c0f6e204f0bba60c5bdf46a8816661fb7308cddf",
+ "n_lines": 75,
+ "a10_model": "models/bundles/a10_emg_flex_ws_full",
+ "rev2": {
+  "candidate_id": "a08:emg_imu:a17-7b-demo:c1",
+  "path_id": "a08:causal_streaming:emg_imu",
+  "mode": "emg_imu",
+  "profile": "causal_streaming",
+  "source_path": "a08:causal_streaming:emg_imu",
+  "start_ms": 5000,
+  "end_ms": 5650.0,
+  "score": 0.6856902356902358,
+  "status": "closed",
+  "complete": true,
+  "reason": "hysteresis_exit_confirmed",
+  "event_time_ms": 5650.0,
+  "available_at_ms": 5900.0,
+  "onset_available_at_ms": 5100,
+  "n_bins": 7,
+  "segment_id": 0,
+  "session_id": "a17-7b-demo",
+  "source_ids": [
+   "arm-ring-1"
+  ],
+  "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0",
+  "side": "right",
+  "kind": "activity",
+  "revision": 2
+ },
+ "feedback_rep": {
+  "rep_id": "rep-a08:emg_imu:a17-7b-demo:c1",
+  "revision": 2,
+  "session_id": "a17-7b-demo",
+  "set_id": "set-1",
+  "ordinal": 1,
+  "decision_time_ms": 5900
+ },
+ "feedback_evidence": {
+  "evidence_id": "chain-rom-e",
+  "kind": "rom_assessment",
+  "status": "available",
+  "quality": 0.9,
+  "available_at_ms": 5800,
+  "rep_id": "rep-a08:emg_imu:a17-7b-demo:c1",
+  "payload": {
+   "rom_class": "below_target"
+  }
+ },
+ "a09_ledger": {
+  "session_id": "a17-7b-demo",
+  "set_id": "set-1"
+ },
+ "note": "one fixed 7B synthetic stream. feedback_evidence is a synthetic A16 evidence fixture for wiring only, not a measured ROM result."
+}

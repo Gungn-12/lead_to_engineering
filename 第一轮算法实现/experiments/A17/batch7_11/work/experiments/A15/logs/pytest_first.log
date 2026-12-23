@@ -1,0 +1,186 @@
+F.........F.........F............F.F....F.........                       [100%]
+=================================== FAILURES ===================================
+_ test_real_a09_ten_right_left_missing_fifth_writes_nine_groups_once_and_replay_does_not_recount _
+
+    def test_real_a09_ten_right_left_missing_fifth_writes_nine_groups_once_and_replay_does_not_recount():
+        left, right = ten_right_missing_left_fifth()
+        left_starts = [event["start_ms"] for event in left]
+        right_starts = [event["start_ms"] for event in right]
+        ledger, enriched = a09_ledger_and_enriched_leaves(left_starts, right_starts)
+        view_before = ledger.active_reps()
+        assert len(view_before.side_leaves) == 19
+        assert view_before.counts.event_units == 19
+        assert view_before.counts.bilateral_groups == 0
+        boundaries_before = {
+            event.id: (event.start_ms, event.end_ms, event.revision)
+            for event in view_before.side_leaves
+        }
+    
+        left_events, right_events = split_for_pairing(enriched)
+        pairing = pair_bilateral(left_events, right_events, "synchronous", None)
+        assert pairing.status == "partial"
+        assert len(pairing.matches) == 9 and len(pairing.unpaired) == 1
+        assert all(member.startswith("rep-") for member in
+                   [m.left_id for m in pairing.matches] + [m.right_id for m in pairing.matches])
+        assert all(validate_record(receipt).valid for receipt in pairing.receipts)
+    
+        # A15 only returned Evidence; nothing was counted until the real A09 call.
+        assert ledger.counts().event_units == 19
+        result = ledger.ingest_pairing_receipts(pairing.receipts)
+        assert result.changed is True
+        assert result.counts.completed_roundtrip == 19
+        assert result.counts.bilateral_groups == 9
+        assert result.counts.event_units == 10  # 9 aggregate parents + the unpaired right leaf
+        statuses = [item["status"] for item in result.receipt_results]
+        assert statuses.count("grouped") == 9
+        assert statuses.count("unpaired") == 1
+        unpaired_result = next(item for item in result.receipt_results if item["status"] == "unpaired")
+        assert unpaired_result["reason"] == "no_compatible_counterpart_within_limits"
+        assert unpaired_result["member_ids"] == ["rep-R5"]
+    
+        groups = {group.group_event_id: group for group in result.bilateral_groups}
+        assert len(groups) == 9
+        assert {m.group_event_id for m in pairing.matches} == set(groups)
+        for match in pairing.matches:
+            group = groups[match.group_event_id]
+            assert group.member_ids == (match.left_id, match.right_id)
+            assert group.member_roles == ((match.left_id, "left"), (match.right_id, "right"))
+            assert group.counts_as_single_event is True
+            assert group.status == "confirmed"
+    
+        # Both member leaves stay active, countable and retain their own boundaries;
+        # the parent stores only the envelope and is not a replacement parent.
+        after_events = {event.id: event for event in result.events}
+        assert len(after_events) == 19
+        assert boundaries_before == {
+            event_id: (event.start_ms, event.end_ms, event.revision)
+            for event_id, event in after_events.items()
+        }
+        assert all(event.countable for event in after_events.values())
+        assert result.replacement_records == ()
+        # Ten right leaves remain; left has nine; the missing left 5th was never fabricated.
+        assert sorted(e.id for e in after_events.values() if e.side == "right") == sorted(
+            f"rep-R{i}" for i in range(1, 11)
+        )
+>       assert sorted(e.id for e in after_events.values() if e.side == "left") == sorted(
+            [f"rep-L{i}" for i in range(1, 11) if i != 5]
+        )
+E       AssertionError: assert ['rep-L1', 'r...'rep-L6', ...] == ['rep-L1', 'r...'rep-L6', ...]
+E         
+E         At index 1 diff: 'rep-L2' != 'rep-L10'
+E         Use -v to get more diff
+
+tests/unit/A15/test_a09_receipts.py:94: AssertionError
+_____________ test_component_bounds_and_rss_combiner_are_explicit ______________
+
+    def test_component_bounds_and_rss_combiner_are_explicit():
+        pair = delay_pair()
+        rss = {
+            "left": {"onset_ms": {"sync_ms": 3.0, "sampling_ms": 4.0}},
+            "right": {"onset_ms": {"sync_ms": 0.0}},
+            "combine": "rss",
+        }
+        result = decompose_delays(pair, rss)
+>       assert result.onset.uncertainty == pytest.approx(5.0)
+E       assert 7.0 == 5.0 ± 5.0e-06
+E         
+E         comparison failed
+E         Obtained: 7.0
+E         Expected: 5.0 ± 5.0e-06
+
+tests/unit/A15/test_delays_required.py:162: AssertionError
+_____ test_overlap_and_match_cost_caps_reject_even_when_onset_lag_is_short _____
+
+    def test_overlap_and_match_cost_caps_reject_even_when_onset_lag_is_short():
+        left = side_event("left", 1, 1_000.0, length_ms=100.0)
+        right = side_event("right", 1, 1_000.0, length_ms=10_000.0)
+        # Lag is 0 but overlap IoU is 0.01, below the config proposal 0.15.
+        default = pair_bilateral([left], [right])
+        assert default.status == "unpaired"
+        assert default.unpaired[0].reason == "no_compatible_counterpart_within_limits"
+        relaxed = pair_bilateral([left], [right], limits={"min_overlap_iou": 0.0})
+        assert relaxed.status == "matched"
+        assert relaxed.matches[0].iou == pytest.approx(0.01)
+        # The same low-overlap match can also be removed by the explicit cost cap.
+        capped = pair_bilateral(
+            [left], [right], limits={"min_overlap_iou": 0.0, "max_match_cost": 0.5}
+        )
+>       assert capped.status == "unpaired"
+E       AssertionError: assert 'matched' == 'unpaired'
+E         
+E         - unpaired
+E         + matched
+
+tests/unit/A15/test_modes_and_config.py:117: AssertionError
+_ test_t3_wait_is_bounded_then_event_finalizes_unpaired_and_repeat_is_idempotent _
+
+    def test_t3_wait_is_bounded_then_event_finalizes_unpaired_and_repeat_is_idempotent():
+        ledger = _ledger()
+        right = side_event("right", 1, 1_000.0)  # end 2200 ms, deadline 2700 ms
+        ledger.ingest(right, message_id="right-1", seq=1)
+        before = ledger.advance_watermark(2_699.0)
+        assert before.action == "watermark"
+        assert before.new_receipts == ()
+        assert before.pending_event_ids == ("R1",)
+        assert ledger.snapshot().finalized_receipts == ()
+    
+        at_deadline = ledger.advance_watermark(2_700.0)
+        assert at_deadline.pending_event_ids == ()
+        assert len(at_deadline.new_receipts) == 1
+        receipt = at_deadline.new_receipts[0]
+        assert receipt["payload"]["pairing_status"] == "unpaired"
+        assert receipt["payload"]["member_ids"] == ["R1"]
+        assert receipt["payload"]["reason"] == "counterpart_side_empty"
+        assert receipt["status"] == "available"
+    
+        repeated = ledger.advance_watermark(2_700.0)
+        assert repeated.changed is False
+        assert repeated.new_receipts == ()
+        assert len(repeated.new_receipt_ids) == 0
+        with pytest.raises(CoordinationWatermarkError):
+            ledger.advance_watermark(2_699.0)
+    
+        final = ledger.finalize_set()
+>       assert final.changed is False and final.new_receipts == ()
+E       AssertionError: assert (True is False)
+E        +  where True = CoordinationUpdate(action='finalize_set', changed=True, duplicate_message=False, out_of_order=False, revision_updated=...receipts=(), new_receipt_ids=(), pending_event_ids=(), generation=0, notes=('set end: all accepted events finalized',)).changed
+
+tests/unit/A15/test_stateful_ledger.py:82: AssertionError
+______ test_t4_newer_revision_rematches_and_marks_a09_replay_requirement _______
+
+    def test_t4_newer_revision_rematches_and_marks_a09_replay_requirement():
+        ledger = _ledger()
+        ledger.ingest(side_event("right", 1, 1_000.0), message_id="r1", seq=1)
+        ledger.ingest(side_event("right", 2, 3_000.0), message_id="r2", seq=2)
+        ledger.ingest(side_event("left", 1, 1_020.0), message_id="l1", seq=3)
+        first = ledger.advance_watermark(5_000.0)
+>       assert len(first.new_receipts) == 3
+E       AssertionError: assert 2 == 3
+E        +  where 2 = len(({'available_at_ms': 2220.0, 'event_time_ms': 2220.0, 'id': 'ev-a15-bil-d067fd6e002e7c88a1fe86e6', 'interval': {'end_m...ime_ms': 4200.0, 'id': 'ev-a15-bil-60859d53bf0a2de4ab601dbb', 'interval': {'end_ms': 4200.0, 'start_ms': 3000.0}, ...}))
+E        +    where ({'available_at_ms': 2220.0, 'event_time_ms': 2220.0, 'id': 'ev-a15-bil-d067fd6e002e7c88a1fe86e6', 'interval': {'end_m...ime_ms': 4200.0, 'id': 'ev-a15-bil-60859d53bf0a2de4ab601dbb', 'interval': {'end_ms': 4200.0, 'start_ms': 3000.0}, ...}) = CoordinationUpdate(action='watermark', changed=True, duplicate_message=False, out_of_order=False, revision_updated=Fal...4ab601dbb'), pending_event_ids=(), generation=0, notes=('T3 bounded wait evaluated at supplied session ms watermark',)).new_receipts
+
+tests/unit/A15/test_stateful_ledger.py:122: AssertionError
+____ test_common_valid_intersection_clips_activity_before_iou_and_coverage _____
+
+    def test_common_valid_intersection_clips_activity_before_iou_and_coverage():
+        metrics = shoulder_arm_metrics(
+            _pair([[0, 100]], [[50, 150]], valid_interval_ms=[25, 125])
+        )
+        assert metrics.valid_intersection == (25.0, 125.0)
+        assert metrics.valid_intersection_duration_ms == pytest.approx(100.0)
+>       assert metrics.shoulder_clipped_ms == ((25.0, 75.0),)
+E       assert ((25.0, 100.0),) == ((25.0, 75.0),)
+E         
+E         At index 0 diff: (25.0, 100.0) != (25.0, 75.0)
+E         Use -v to get more diff
+
+tests/unit/A15/test_synergy_required.py:46: AssertionError
+- generated xml file: /Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A15/logs/pytest_first.xml -
+=========================== short test summary info ============================
+FAILED tests/unit/A15/test_a09_receipts.py::test_real_a09_ten_right_left_missing_fifth_writes_nine_groups_once_and_replay_does_not_recount
+FAILED tests/unit/A15/test_delays_required.py::test_component_bounds_and_rss_combiner_are_explicit
+FAILED tests/unit/A15/test_modes_and_config.py::test_overlap_and_match_cost_caps_reject_even_when_onset_lag_is_short
+FAILED tests/unit/A15/test_stateful_ledger.py::test_t3_wait_is_bounded_then_event_finalizes_unpaired_and_repeat_is_idempotent
+FAILED tests/unit/A15/test_stateful_ledger.py::test_t4_newer_revision_rematches_and_marks_a09_replay_requirement
+FAILED tests/unit/A15/test_synergy_required.py::test_common_valid_intersection_clips_activity_before_iou_and_coverage
+6 failed, 44 passed in 0.20s

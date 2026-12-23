@@ -1,0 +1,209 @@
+{
+  "schema_version": "a17.7c.mode_controller_result.v1",
+  "delivery_version": "A17-B7C-R1",
+  "node_version": "v24.15.0",
+  "testOnlyHarness": true,
+  "production_qualified_paths": [],
+  "note": "The only successful takeover uses the testOnly fixture path and mock outlets. It is NOT a production qualification; production requestTakeover always fails closed because no end-to-end JS A09/A16 path exists.",
+  "summary": {
+    "total_checks": 30,
+    "passed": 30,
+    "failed": 0,
+    "ok": true
+  },
+  "checks": [
+    {
+      "id": "production_default_mode_is_closed",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "production_qualified_paths_empty",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "production_takeover_blocked_no_qualified_path",
+      "ok": true,
+      "detail": {
+        "name": "RuntimeModeError",
+        "code": "A17_TAKEOVER_BLOCKED_NO_QUALIFIED_PATH",
+        "message": "[A17_TAKEOVER_BLOCKED_NO_QUALIFIED_PATH] path \"a17:candidate-only\" is not qualified (production qualifiedPaths is empty in 7C)"
+      }
+    },
+    {
+      "id": "production_mode_unchanged_after_block",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "qualification_override_without_testOnly_forbidden",
+      "ok": true,
+      "detail": {
+        "name": "RuntimeModeError",
+        "code": "A17_TEST_QUALIFICATION_OVERRIDE_FORBIDDEN",
+        "message": "[A17_TEST_QUALIFICATION_OVERRIDE_FORBIDDEN] production qualification is empty; qualifiedPaths may only be supplied by a testOnly harness"
+      }
+    },
+    {
+      "id": "closed_emit_repetition_is_noop",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "closed_without_reader_throws",
+      "ok": true,
+      "detail": {
+        "name": "RuntimeModeError",
+        "code": "A17_OLD_SESSION_READER_MISSING",
+        "message": "[A17_OLD_SESSION_READER_MISSING] no read-only old-session reader installed"
+      }
+    },
+    {
+      "id": "shadow_entered_from_closed",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "shadow_emit_repetition_noop",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "shadow_emit_feedback_noop",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "takeover_needs_explicit_true",
+      "ok": true,
+      "detail": {
+        "name": "RuntimeModeError",
+        "code": "A17_TAKEOVER_NOT_EXPLICIT",
+        "message": "[A17_TAKEOVER_NOT_EXPLICIT] takeover requires explicit===true; no implicit takeover"
+      }
+    },
+    {
+      "id": "mode_shadow_after_non_explicit_attempt",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "takeover_needs_outlet_functions",
+      "ok": true,
+      "detail": {
+        "name": "RuntimeModeError",
+        "code": "A17_TAKEOVER_BLOCKED_OUTLET_MISSING",
+        "message": "[A17_TAKEOVER_BLOCKED_OUTLET_MISSING] takeover needs A09-equivalent emitRepetition + A16-equivalent emitFeedback + readOldSession"
+      }
+    },
+    {
+      "id": "mode_shadow_after_missing_outlet_attempt",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "unqualified_path_blocked",
+      "ok": true,
+      "detail": {
+        "name": "RuntimeModeError",
+        "code": "A17_TAKEOVER_BLOCKED_NO_QUALIFIED_PATH",
+        "message": "[A17_TAKEOVER_BLOCKED_NO_QUALIFIED_PATH] path \"not-qualified\" is not qualified (production qualifiedPaths is empty in 7C)"
+      }
+    },
+    {
+      "id": "testOnly_explicit_takeover_entered",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "takeover_prev_mode_is_shadow",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "enableShadow_in_takeover_rejected",
+      "ok": true,
+      "detail": {
+        "name": "RuntimeModeError",
+        "code": "A17_MODE_TRANSITION_INVALID",
+        "message": "[A17_MODE_TRANSITION_INVALID] rollback before leaving takeover"
+      }
+    },
+    {
+      "id": "takeover_emit_uses_only_a09_equiv_outlet",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "takeover_emit_uses_only_a16_equiv_outlet",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "legacy_writer_not_called_during_takeover",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "old_session_still_readable_during_takeover",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "old_session_read_is_a_copy_not_a_write",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "rollback_returns_to_previous_shadow",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "after_rollback_outlets_not_called",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "old_session_readable_after_rollback",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "rollback_from_shadow_closes",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "rollback_when_closed_throws",
+      "ok": true,
+      "detail": {
+        "name": "RuntimeModeError",
+        "code": "A17_ROLLBACK_NOT_ACTIVE",
+        "message": "[A17_ROLLBACK_NOT_ACTIVE] already closed"
+      }
+    },
+    {
+      "id": "re_takeover_still_requires_explicit",
+      "ok": true,
+      "detail": {
+        "name": "RuntimeModeError",
+        "code": "A17_TAKEOVER_NOT_EXPLICIT",
+        "message": "[A17_TAKEOVER_NOT_EXPLICIT] takeover requires explicit===true; no implicit takeover"
+      }
+    },
+    {
+      "id": "re_takeover_with_explicit_ok",
+      "ok": true,
+      "detail": null
+    }
+  ],
+  "calls": {
+    "repetition": 1,
+    "feedback": 1,
+    "readOldSession": 3,
+    "legacyWrites": 0
+  },
+  "first_failure": null
+}

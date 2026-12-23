@@ -111,6 +111,25 @@ export {
   RuntimeModeController,
 } from "./runtime_mode.mjs";
 
+// --------------------------------------------------------- round-2 narrow ports
+export { RepetitionLedger, createRepetitionLedger } from "./repetition_ledger.mjs";
+export {
+  A11_HISTORICAL_CONFIG,
+  turnCandidates,
+  resolvePhases,
+  turn_candidates,
+  resolve_phases,
+} from "./phase_stage.mjs";
+export {
+  A16_REVIEW_CONFIG,
+  getReference,
+  updateReference,
+  reviewResponse,
+  get_reference,
+  update_reference,
+  review_response,
+} from "./coaching_reference.mjs";
+
 import { A17Error } from "./errors.mjs";
 import { ShadowSession } from "./shadow_session.mjs";
 

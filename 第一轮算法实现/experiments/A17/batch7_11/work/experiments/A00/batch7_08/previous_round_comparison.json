@@ -1,0 +1,44 @@
+{
+  "classification_items": {
+    "new": 3165,
+    "old": 3165
+  },
+  "confidence": {
+    "changed_event_count": 92,
+    "changed_session_count": 39,
+    "first": {
+      "abs_diff": 2.220446049250313e-16,
+      "new": 0.9498781869176416,
+      "old": 0.9498781869176418,
+      "ordinal": 4,
+      "session_id": "sess-05d12dc97cd62cdb"
+    },
+    "max_abs_diff": 2.220446049250313e-16
+  },
+  "current_round": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A00/batch7_08",
+  "current_round_id": "A00-B7-08-REPAIR-1",
+  "events_snapshot_equal": true,
+  "exact_label_status_path_rep_id_source_visible_diff_counts": {
+    "path": 0,
+    "predicted_class": 0,
+    "rep_id": 0,
+    "source_ids": 0,
+    "status": 0,
+    "visible_time": 0
+  },
+  "first_difference_note": "Expected additive evidence only: input.alignment and classification.items[].magnetic_evidence are new. No label/status/path/id difference; 92 confidence values differ <=2.22e-16. classification sha changed all 100 because of the added evidence field, not a label change.",
+  "hundred_summary": {
+    "classification_sha_changed": 100,
+    "event_snapshot_sha_changed": 0,
+    "input_sha_changed": 0,
+    "phase_sha_changed": 0
+  },
+  "item_added_fields": [
+    "magnetic_evidence"
+  ],
+  "item_removed_fields": [],
+  "previous_round": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A00/batch7_07",
+  "previous_round_id": "A00-B7-07-REPAIR-1",
+  "prompts_equal": true,
+  "schema_version": "a00.batch7_08.previous_round_comparison.v1"
+}

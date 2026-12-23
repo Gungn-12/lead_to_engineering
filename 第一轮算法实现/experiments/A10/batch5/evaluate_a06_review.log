@@ -1,0 +1,27 @@
+{"n_reviewable": 1239, "base_a10_correct": 1184, "base_a10_errors": 55, "a06_folds_with_training_positive_gain": 0}
+{
+  "n_candidate_conflicts_from_pose_class": 428,
+  "n_a06_review_conflict_flags": 428,
+  "n_override_enabled_reviews": 0,
+  "n_a10_override_applied": 0,
+  "corrected": 0,
+  "new_wrong": 0,
+  "net_gain": 0,
+  "switched": 0,
+  "coverage_of_override": 0.0,
+  "after_errors": 55,
+  "after_accuracy": 0.9556093623890234,
+  "note": "All candidate pose conflicts are flagged as evidence; A10's frozen policy keeps its primary class because A06's same-fold training gain is negative and no independent positive-gain acceptance exists."
+}
+{
+  "review_status_counts": {
+    "advisory": 1239
+  },
+  "review_reason_counts": {
+    "review_rule_not_frozen": 1239
+  },
+  "eligible": 1239,
+  "override_enabled": 0,
+  "a10_override_applied": 0,
+  "a06_review_conflict_flags": 0
+}

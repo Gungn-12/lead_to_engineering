@@ -1,0 +1,56 @@
+{
+ "A04": {
+  "suite": "tests/unit/A04/",
+  "command": "PYTHONDONTWRITEBYTECODE=1 python3 -B -m pytest -p no:cacheprovider -q tests/unit/A04/ --junitxml=experiments/A18/batch3/pytest_A04.xml",
+  "exit_code": 0,
+  "tests": 74,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "log": "experiments/A18/batch3/pytest_A04.log",
+  "junit": "experiments/A18/batch3/pytest_A04.xml"
+ },
+ "A05": {
+  "suite": "tests/unit/A05/",
+  "command": "PYTHONDONTWRITEBYTECODE=1 python3 -B -m pytest -p no:cacheprovider -q tests/unit/A05/ --junitxml=experiments/A18/batch3/pytest_A05.xml",
+  "exit_code": 0,
+  "tests": 25,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "log": "experiments/A18/batch3/pytest_A05.log",
+  "junit": "experiments/A18/batch3/pytest_A05.xml"
+ },
+ "A08": {
+  "suite": "tests/unit/A08/",
+  "command": "PYTHONDONTWRITEBYTECODE=1 python3 -B -m pytest -p no:cacheprovider -q tests/unit/A08/ --junitxml=experiments/A18/batch3/pytest_A08.xml",
+  "exit_code": 0,
+  "tests": 51,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "log": "experiments/A18/batch3/pytest_A08.log",
+  "junit": "experiments/A18/batch3/pytest_A08.xml"
+ },
+ "all": {
+  "suite": "whole E",
+  "command": "PYTHONDONTWRITEBYTECODE=1 python3 -B -m pytest -p no:cacheprovider -q --junitxml=experiments/A18/batch3/pytest_all.xml",
+  "exit_code": 0,
+  "tests": 420,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "log": "experiments/A18/batch3/pytest_all.log",
+  "junit": "experiments/A18/batch3/pytest_all.xml"
+ },
+ "A18_batch3": {
+  "suite": "tests/unit/A18/test_batch3_acceptance.py",
+  "command": "PYTHONDONTWRITEBYTECODE=1 python3 -B -m pytest -p no:cacheprovider -q tests/unit/A18/test_batch3_acceptance.py",
+  "exit_code": 0,
+  "tests": 6,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "log": "experiments/A18/batch3/pytest_A18_batch3.log"
+ }
+}

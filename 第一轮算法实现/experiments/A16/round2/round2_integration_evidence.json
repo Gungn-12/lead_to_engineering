@@ -405,24 +405,48 @@
           "target": 7.54084409738355
         },
         "aggregation": "mean",
+        "available_at_ms": [
+          12700.0,
+          14700.0
+        ],
+        "event_time_ms": [
+          12200.0,
+          14200.0
+        ],
+        "event_versions": [
+          "rep-post-1@1",
+          "rep-post-2@1"
+        ],
         "evidence_ids": {
           "elbow_rom": [
             "a13rom-rep-post-1",
             "a13rom-rep-post-2"
           ],
           "lean_back": [
-            "a13-traj-r-35d1b2a22d-trunk",
-            "a13-traj-r-35d1b2a22d-trunk"
+            "a13-traj-r-c22daaa1f2-trunk",
+            "a13-traj-r-12dbaf549e-trunk"
           ],
           "target": [
-            "a13-traj-r-35d1b2a22d-arm",
-            "a13-traj-r-35d1b2a22d-arm"
+            "a13-traj-r-c22daaa1f2-arm",
+            "a13-traj-r-12dbaf549e-arm"
           ]
         },
         "n_valid": 2,
         "rep_ids": [
           "rep-post-1",
           "rep-post-2"
+        ],
+        "session_ids": [
+          "sess-1",
+          "sess-1"
+        ],
+        "set_ids": [
+          "set-1",
+          "set-1"
+        ],
+        "subject_ids": [
+          "subject-1",
+          "subject-1"
         ],
         "values": {
           "elbow_rom": [
@@ -446,24 +470,48 @@
           "target": 13.540844097383497
         },
         "aggregation": "mean",
+        "available_at_ms": [
+          6700.0,
+          8700.0
+        ],
+        "event_time_ms": [
+          6200.0,
+          8200.0
+        ],
+        "event_versions": [
+          "rep-pre-1@1",
+          "rep-pre-2@1"
+        ],
         "evidence_ids": {
           "elbow_rom": [
             "a13rom-rep-pre-1",
             "a13rom-rep-pre-2"
           ],
           "lean_back": [
-            "a13-traj-r-35d1b2a22d-trunk",
-            "a13-traj-r-35d1b2a22d-trunk"
+            "a13-traj-r-e73c8d1ec0-trunk",
+            "a13-traj-r-4b5a06ed32-trunk"
           ],
           "target": [
-            "a13-traj-r-35d1b2a22d-arm",
-            "a13-traj-r-35d1b2a22d-arm"
+            "a13-traj-r-e73c8d1ec0-arm",
+            "a13-traj-r-4b5a06ed32-arm"
           ]
         },
         "n_valid": 2,
         "rep_ids": [
           "rep-pre-1",
           "rep-pre-2"
+        ],
+        "session_ids": [
+          "sess-1",
+          "sess-1"
+        ],
+        "set_ids": [
+          "set-1",
+          "set-1"
+        ],
+        "subject_ids": [
+          "subject-1",
+          "subject-1"
         ],
         "values": {
           "elbow_rom": [
@@ -716,9 +764,9 @@
     }
   },
   "versions": {
-    "algorithm": "A16-B6-R2",
-    "config": "A16-CFG-B6-R2",
+    "algorithm": "A16-B7FIX-R5",
+    "config": "A16-CFG-B7FIX-R5",
     "contract": "1.0.0",
-    "module": "A16-B6-R2"
+    "module": "A16-B7FIX-R5"
   }
 }

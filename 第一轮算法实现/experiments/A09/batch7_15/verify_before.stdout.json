@@ -1,0 +1,62 @@
+{
+  "checks": {
+    "prior_15": true,
+    "A09.bool_revision": true,
+    "A09.clear_member_ids": false,
+    "A09.clear_member_ids_fresh_id": false,
+    "A09.clear_roles_only": true,
+    "A09.current_unpaired": true,
+    "A09.empty_memberless": true,
+    "A09.empty_withdraw": true,
+    "A09.legacy_stale": true,
+    "A09.legit_empty_trace": true,
+    "A09.no_side_revision": true,
+    "A09.paired_plus_unpaired": false,
+    "A09.replay": true,
+    "A09.right_revision": true,
+    "A09.roles_conflict": true,
+    "A09.stale_plus_fresh": true,
+    "A09.valid_unpaired": true,
+    "A15.chain": true,
+    "A15.reset": true
+  },
+  "failed": [
+    "A09.clear_member_ids",
+    "A09.clear_member_ids_fresh_id",
+    "A09.paired_plus_unpaired"
+  ],
+  "watermark_observation_only": [
+    {
+      "api": "replan",
+      "seen": false,
+      "units": [
+        2,
+        3
+      ]
+    },
+    {
+      "api": "replan",
+      "seen": true,
+      "units": [
+        2,
+        2
+      ]
+    },
+    {
+      "api": "replace",
+      "seen": false,
+      "units": [
+        2,
+        3
+      ]
+    },
+    {
+      "api": "replace",
+      "seen": true,
+      "units": [
+        2,
+        2
+      ]
+    }
+  ]
+}

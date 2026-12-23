@@ -1,0 +1,26 @@
+{
+  "out": "experiments/A17/7b/parity_7b_result.json",
+  "node_version": "v24.15.0",
+  "total_checks": 29,
+  "passed": 29,
+  "failed": 0,
+  "ok": true,
+  "max_abs_diff_any_float": 0,
+  "first_divergence": null,
+  "shadow_stats": {
+    "blocksDecoded": 75,
+    "decodeErrors": 0,
+    "acceptedSteps": 75,
+    "duplicateSteps": 0,
+    "sessionMismatchSteps": 0,
+    "boxes": 75,
+    "candidates": 1,
+    "ledgerWrites": 0,
+    "countWrites": 0,
+    "promptWrites": 0,
+    "audioCalls": 0
+  },
+  "ingest_ok": true,
+  "n_boxes": 75,
+  "n_candidates": 1
+}

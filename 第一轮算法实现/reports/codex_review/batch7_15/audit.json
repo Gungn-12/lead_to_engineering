@@ -1,0 +1,83 @@
+{
+  "added_files": [
+    "tests/unit/A15/test_stateful_replay_alert.py"
+  ],
+  "removed_files": [],
+  "changed": [
+    "reports/handoff/A09_交接报告.md",
+    "reports/handoff/A15_交接报告.md",
+    "smartmuscle/coordination/state.py",
+    "smartmuscle/repetitions/ledger.py",
+    "tests/unit/A09/test_pairing_revision.py"
+  ],
+  "test_outcomes": {
+    "pass": 1641,
+    "fail": 8
+  },
+  "added": {
+    "tests.unit.A09.test_pairing_revision": 26,
+    "tests.unit.A15.test_stateful_replay_alert": 15
+  },
+  "removed": [],
+  "new_nonpass": [],
+  "changed_status": [],
+  "failures": [
+    "tests.pipeline.test_batch7_prepare::test_python_expected_nodes_reproduce_on_this_machine",
+    "tests.unit.A18.test_batch6_acceptance::test_batch6_known_defects_and_minimal_examples",
+    "tests.unit.A18.test_batch6_acceptance::test_batch6_summary_10_pass_no_checklist_fail",
+    "tests.unit.A18.test_batch7_7c_acceptance::test_batch7c_summary_scope_and_no_false_end_to_end",
+    "tests.unit.A18.test_batch7_7c_acceptance::test_batch7c_tampered_expected_detected",
+    "tests.unit.A18.test_batch7_7c_acceptance::test_batch7c_versions_thresholds_and_config",
+    "tests.unit.A18.test_batch7_overall_acceptance::test_batch7_overall_baseline_digest_verified",
+    "tests.unit.A18.test_batch7_overall_acceptance::test_batch7_overall_round_summaries"
+  ],
+  "error_lines_same": true,
+  "target": {
+    "A09": 160,
+    "A15": 65,
+    "A16": 190,
+    "A11": 8
+  },
+  "anchor_same": true,
+  "history_same": true,
+  "checks": {
+    "9": 15,
+    "10": 17,
+    "11": 17,
+    "12": 7,
+    "13": 7,
+    "14": 15
+  },
+  "artifacts": {
+    "A09": {
+      "entries": 43,
+      "not_listed": [],
+      "mismatches": [],
+      "prior_handoff_preserved": true,
+      "start_diff_from_codex": [],
+      "end_diff_from_current": [
+        "smartmuscle/coordination/state.py"
+      ],
+      "verify_equal": true,
+      "pair_equal": true
+    },
+    "A15": {
+      "entries": 39,
+      "not_listed": [],
+      "mismatches": [],
+      "prior_handoff_preserved": true,
+      "start_diff_from_codex": [
+        "smartmuscle/repetitions/ledger.py"
+      ],
+      "end_diff_from_current": [],
+      "verify_equal": true,
+      "pair_equal": true
+    }
+  },
+  "prior_A09_tests_preserved": true,
+  "extra_failures": {
+    "clear_member_ids": 4,
+    "clear_member_ids_fresh_id": 4,
+    "paired_plus_unpaired": 4
+  }
+}

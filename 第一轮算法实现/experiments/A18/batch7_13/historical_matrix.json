@@ -1,0 +1,229 @@
+{
+ "schema_version": "a18.batch7_13.historical_matrix.v1",
+ "role": "A18",
+ "batch": "batch7_13",
+ "generated_at_utc": "2026-12-23T01:16:30+00:00",
+ "scope": "historical baseline special audit; not formal A18 acceptance, no D2/freeze/production/A19",
+ "status": "audit_completed_with_blocked_closure",
+ "baseline_reference": {
+  "pytest_log": {
+   "failed": 8,
+   "passed": 1600,
+   "skipped": 0,
+   "failed_nodeids": [
+    "tests/pipeline/test_batch7_prepare.py::test_python_expected_nodes_reproduce_on_this_machine",
+    "tests/unit/A18/test_batch6_acceptance.py::test_batch6_known_defects_and_minimal_examples",
+    "tests/unit/A18/test_batch6_acceptance.py::test_batch6_summary_10_pass_no_checklist_fail",
+    "tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_summary_scope_and_no_false_end_to_end",
+    "tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_tampered_expected_detected",
+    "tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_versions_thresholds_and_config",
+    "tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_baseline_digest_verified",
+    "tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_round_summaries"
+   ],
+   "summary_line": "8 failed, 1600 passed in 114.69s (0:01:54)"
+  },
+  "new_this_round_failures": [],
+  "no_longer_failing": [],
+  "failed_names_same_as_previous": true
+ },
+ "current_versions": {
+  "A09": "A09-B7-R5",
+  "A10": "A10-B5-R1",
+  "A13": "A13-B5-R1"
+ },
+ "rows": [
+  {
+   "id": "H-1",
+   "family": "A16 prepare vector (1)",
+   "test": "tests/pipeline/test_batch7_prepare.py::test_python_expected_nodes_reproduce_on_this_machine",
+   "original_test_status": "fail (current full-suite preserved)",
+   "reproduced": true,
+   "root_cause": "A16 version drift from B6-R2 to B7FIX-R5 / config cfg; exactly 4 anchor leaf differences; original expected untouched.",
+   "new_this_round": false,
+   "collateral": [],
+   "risk": "old prepare anchor misclassified as current algorithm failure; baseline cannot seed batch8.",
+   "owner": "A00/A16",
+   "still_missing": [
+    "A00/A16 confirm whether to establish a new versioned golden; do not mutate old expected."
+   ],
+   "evidence": [
+    "h1_prepare_anchor_audit.json",
+    "h1_prepare_expected_nodes_test.log"
+   ],
+   "linked_chain": [],
+   "first_deviation": ".a16_prompt_reference_write_order.round2_versions.algorithm"
+  },
+  {
+   "id": "H-2",
+   "family": "A18 historical assertion (1/7)",
+   "test": "tests/unit/A18/test_batch6_acceptance.py::test_batch6_summary_10_pass_no_checklist_fail",
+   "original_test_status": "fail",
+   "reproduced": true,
+   "root_cause": "A18 history expects GAP-01 open; probe status turns not_reproduced because A09 now rejects member_revision_mismatch. Old probe never delivered revised leaf; corrected delivery yields correct 2 units/1 group.",
+   "new_this_round": false,
+   "collateral": [],
+   "risk": "false 'not reproduced' could be mistaken for GAP-01 closure without same-ledger evidence.",
+   "owner": "A18 + A09/A15",
+   "still_missing": [
+    "A09/A15 independently accept corrected flow (revised leaf delivery + full snapshot/incremental) and versioned decision; GAP-01 continuation evidence."
+   ],
+   "evidence": [
+    "h2_gap01_probe.json"
+   ],
+   "linked_chain": [],
+   "first_deviation": "old rep-L1(rev1)+rep-R1 group remains after the A15 T4 revision; new rep-L1(rev2)+rep-R2 receipt is rejected 'member_already_grouped'."
+  },
+  {
+   "id": "H-3",
+   "family": "A18 historical assertion (2/7)",
+   "test": "tests/unit/A18/test_batch6_acceptance.py::test_batch6_known_defects_and_minimal_examples",
+   "original_test_status": "fail",
+   "reproduced": true,
+   "root_cause": "A18 defect metadata pins A09-B5-R1/B6-R1; current B7-R5, A11 old pin gone; A11 uses version-series regex and current test passes.",
+   "new_this_round": false,
+   "collateral": [],
+   "risk": "version history confused with capability; historical record must stay separate from current probe.",
+   "owner": "A18/A11",
+   "still_missing": [
+    "Versioned historical baseline separation (not a single overwritten expected)."
+   ],
+   "evidence": [
+    "h3_version_series_audit.json",
+    "h3_a11_version_target_test.log"
+   ],
+   "linked_chain": [],
+   "first_deviation": "assert 'A09-B7-R5' == 'A09-B5-R1'"
+  },
+  {
+   "id": "H-4",
+   "family": "A18 historical assertion (3/7)",
+   "test": "tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_summary_scope_and_no_false_end_to_end",
+   "original_test_status": "fail",
+   "reproduced": true,
+   "root_cause": "7C summary is 7 pass/1 fail/1 blocked/2 not_run because 7C-01 sees A16 version drift; not new product failure.",
+   "new_this_round": false,
+   "collateral": [
+    "H-5",
+    "H-7"
+   ],
+   "risk": "summary red mistaken as new gating defect; old baseline expectation not updated.",
+   "owner": "A18/A16",
+   "still_missing": [
+    "Versioned 7C baseline / A16 approved new version anchor."
+   ],
+   "evidence": [
+    "h45_7c_audit.json",
+    "h7_overall_propagation.json"
+   ],
+   "linked_chain": [
+    "H-5",
+    "H-7"
+   ],
+   "first_deviation": "7C summary expected pass8/fail0 vs actual pass7/fail1"
+  },
+  {
+   "id": "H-5",
+   "family": "A18 historical assertion (4/7)",
+   "test": "tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_versions_thresholds_and_config",
+   "original_test_status": "fail",
+   "reproduced": true,
+   "root_cause": "7C-01 expected old A16 cfg/algorithm/config; actual B7FIX-R5; 6 threshold constants equal and qualified_takeover_paths=[]. Exactly 3 field diffs.",
+   "new_this_round": false,
+   "collateral": [
+    "H-4",
+    "H-7"
+   ],
+   "risk": "configuration digest mismatch could mask threshold change; here six thresholds same, takeover empty.",
+   "owner": "A18/A16",
+   "still_missing": [
+    "A16 provide current patch version rationale/digest for a new versioned baseline (do not edit old expectation)."
+   ],
+   "evidence": [
+    "h45_7c_audit.json"
+   ],
+   "linked_chain": [
+    "H-4",
+    "H-7"
+   ],
+   "first_deviation": "7C-01.a16_config_sha256"
+  },
+  {
+   "id": "H-6",
+   "family": "A18 historical assertion (5/7)",
+   "test": "tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_tampered_expected_detected",
+   "original_test_status": "fail",
+   "reproduced": true,
+   "root_cause": "Test assert summary.fail==1 assumes baseline has 0 fails; current baseline has genuine 7C-01 fail, 7C-02 tamper adds one -> summary.fail 2; failure set diff {7C-02}.",
+   "new_this_round": false,
+   "collateral": [
+    "H-5"
+   ],
+   "risk": "tamper detection is intact but expected count mismatch hides baseline fail; need set difference assertion.",
+   "owner": "A18",
+   "still_missing": [
+    "Future baseline should assert failure set diff and keep 7C-01."
+   ],
+   "evidence": [
+    "h6_tamper_setdiff.json"
+   ],
+   "linked_chain": [
+    "H-5"
+   ],
+   "first_deviation": "added failure set: 7C-02 (baseline 7C-01 retained)"
+  },
+  {
+   "id": "H-7",
+   "family": "A18 historical assertion (6/7)",
+   "test": "tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_round_summaries",
+   "original_test_status": "fail",
+   "reproduced": true,
+   "root_cause": "Overall round_summaries['7C'] propagates direct 7C 7 pass/1 fail exactly; expected 8/0 from old baseline -> same H-4/H-5.",
+   "new_this_round": false,
+   "collateral": [
+    "H-4",
+    "H-5"
+   ],
+   "risk": "overall rollup cannot be interpreted as current pass; only transitive metadata.",
+   "owner": "A18/A16",
+   "still_missing": [
+    "Recompute after versioned 7C baseline; do not alter old acceptance."
+   ],
+   "evidence": [
+    "h7_overall_propagation.json"
+   ],
+   "linked_chain": [
+    "H-4",
+    "H-5"
+   ],
+   "first_deviation": "round_summaries['7C'].summary actual 7 pass/1 fail vs historical expected 8 pass/0 fail"
+  },
+  {
+   "id": "H-8",
+   "family": "A18 historical assertion (7/7)",
+   "test": "tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_baseline_digest_verified",
+   "original_test_status": "fail",
+   "reproduced": true,
+   "root_cause": "Independent recursive re-hash: 21 baseline refs, 20 match, exactly configs/A16/coaching.v1.json mismatch a01aa629… -> 12821412…; all else match; independent of code path.",
+   "new_this_round": false,
+   "collateral": [],
+   "risk": "old digest points to historical A16 config; cannot be used as current batch8 pass condition; new baseline needs approved versioned record.",
+   "owner": "A18/A00/A16",
+   "still_missing": [
+    "Approved new versioned baseline; keep old baseline immutable; no auto-update of golden."
+   ],
+   "evidence": [
+    "h8_baseline_recalc.json"
+   ],
+   "linked_chain": [],
+   "first_deviation": "configs/A16/coaching.v1.json"
+  }
+ ],
+ "summary": {
+  "total": 8,
+  "reproduced": 8,
+  "new_this_round": 0,
+  "explained_metadata_or_historical": 7,
+  "blocked_closure": 1
+ },
+ "conclusion": "Eight existing failures match H-1..H-8 names; all are historical baseline/assertion drift, not new failures. H-2 is not closed: old probe's not_reproduced is an artifact of not delivering revised leaf. No original test is counted as passed; no historical expectation changed."
+}

@@ -1,0 +1,44 @@
+{
+ "schema_version": "a17.batch7_08.repair8.config.v1",
+ "role": "A17",
+ "delivery_version": "A17-B7C-REPAIR8-R1",
+ "date": "2026-12-22",
+ "scope": "batch7_08 Standards 1 only: independent per-channel u32 seq origins/wrap + reorder; D2 deferred",
+ "review": "reports/codex_review/batch7_08/三角色返修验收.md",
+ "changed": [
+  "deployment/src/detector_stream.mjs"
+ ],
+ "fix": {
+  "Standards1": "DetectorState calibrates per-channel source origin from first seen t0 anchor: origin=u32(seq_start-round(t0_us*fs/1e6)); sourceOrderMs=u32(seq_start-origin)*1000/fs. Source-order cohorts old-segment first then reset/warmup. Missing => source_order_unresolvable."
+ },
+ "checks": {
+  "new_regressions": "5/5",
+  "node_tests": "117/117",
+  "pytest": "48 passed",
+  "seq_equal": "36/36",
+  "verify_live_exit_before": 1,
+  "verify_live_exit_after": 0,
+  "verify_live_failed": [],
+  "verify07_failed": [],
+  "verify06_failed": [],
+  "verify04_failed": [],
+  "verify03_failed": [],
+  "replay100": "100/100",
+  "rollback_mode": "30/30",
+  "round3": "18/18",
+  "round2": "33/33",
+  "7a": "86/86",
+  "7b": "29/29",
+  "7c": "23/23",
+  "export": "16/16"
+ },
+ "evidence": "experiments/A17/batch7_08",
+ "qualified_takeover_paths": [],
+ "production_takeover_enabled": false,
+ "deferred": [
+  "D2 chain integration",
+  "A17-01 full chain",
+  "A18/A19",
+  "real device/video/audio"
+ ]
+}

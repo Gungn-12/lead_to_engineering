@@ -1,0 +1,91 @@
+{
+  "all_exit_zero": true,
+  "batch": "batch7_13",
+  "full_a16_passed": 190,
+  "junit_full_a16": {
+    "errors": "0",
+    "failures": "0",
+    "hostname": "huanglerandeMacBook-Pro.local",
+    "name": "pytest",
+    "skipped": "0",
+    "tests": "190",
+    "time": "0.579",
+    "timestamp": "2026-12-23T09:19:13.607385+08:00"
+  },
+  "overlap_note": "05/06/07/08 overlap with 08; counts must not be summed. 08 is the full A16 group; 09 is upstream related regression.",
+  "role": "A16",
+  "schema_version": "a16.batch7_13.test_summary.v1",
+  "test_runs": [
+    {
+      "command": "cd /Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现 && TMPDIR=/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A16/batch7_13/tmp PYTHONDONTWRITEBYTECODE=1 /opt/anaconda3/bin/python3 -B -m pytest -p no:cacheprovider -q tests/unit/A16/test_a16_config_conditions.py",
+      "counts": {
+        "failed": 0,
+        "passed": 10,
+        "seconds": 0.15,
+        "skipped": 0
+      },
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "exit_code": 0,
+      "id": "05_pytest_config",
+      "stderr_path": "experiments/A16/batch7_13/commands/05_pytest_config.stderr",
+      "stdout_path": "experiments/A16/batch7_13/commands/05_pytest_config.stdout"
+    },
+    {
+      "command": "cd /Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现 && TMPDIR=/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A16/batch7_13/tmp PYTHONDONTWRITEBYTECODE=1 /opt/anaconda3/bin/python3 -B -m pytest -p no:cacheprovider -q tests/unit/A16/test_a16_feedback.py tests/unit/A16/test_a16_reference.py tests/unit/A16/test_a16_reference_ledger.py tests/unit/A16/test_a16_ledger_flow.py",
+      "counts": {
+        "failed": 0,
+        "passed": 58,
+        "seconds": 0.28,
+        "skipped": 0
+      },
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "exit_code": 0,
+      "id": "06_pytest_feedback_reference",
+      "stderr_path": "experiments/A16/batch7_13/commands/06_pytest_feedback_reference.stderr",
+      "stdout_path": "experiments/A16/batch7_13/commands/06_pytest_feedback_reference.stdout"
+    },
+    {
+      "command": "cd /Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现 && TMPDIR=/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A16/batch7_13/tmp PYTHONDONTWRITEBYTECODE=1 /opt/anaconda3/bin/python3 -B -m pytest -p no:cacheprovider -q tests/unit/A16/test_a16_batch7_06_review_repair.py tests/unit/A16/test_a16_batch7_04_review_repair.py tests/unit/A16/test_a16_batch7_03_review_repair.py tests/unit/A16/test_a16_batch7_02_review_repair.py tests/unit/A16/test_a16_batch7_review_hardening.py tests/unit/A16/test_a16_round2_integration.py",
+      "counts": {
+        "failed": 0,
+        "passed": 82,
+        "seconds": 0.43,
+        "skipped": 0
+      },
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "exit_code": 0,
+      "id": "07_pytest_b7_repairs",
+      "stderr_path": "experiments/A16/batch7_13/commands/07_pytest_b7_repairs.stderr",
+      "stdout_path": "experiments/A16/batch7_13/commands/07_pytest_b7_repairs.stdout"
+    },
+    {
+      "command": "cd /Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现 && TMPDIR=/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A16/batch7_13/tmp PYTHONDONTWRITEBYTECODE=1 /opt/anaconda3/bin/python3 -B -m pytest -p no:cacheprovider -q tests/unit/A16/ --junitxml=experiments/A16/batch7_13/pytest_junit.xml",
+      "counts": {
+        "failed": 0,
+        "passed": 190,
+        "seconds": 0.58,
+        "skipped": 0
+      },
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "exit_code": 0,
+      "id": "08_pytest_a16_full",
+      "stderr_path": "experiments/A16/batch7_13/commands/08_pytest_a16_full.stderr",
+      "stdout_path": "experiments/A16/batch7_13/commands/08_pytest_a16_full.stdout"
+    },
+    {
+      "command": "cd /Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现 && TMPDIR=/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A16/batch7_13/tmp PYTHONDONTWRITEBYTECODE=1 /opt/anaconda3/bin/python3 -B -m pytest -p no:cacheprovider -q tests/unit/A14/ tests/unit/A13/ tests/unit/A15/",
+      "counts": {
+        "failed": 0,
+        "passed": 207,
+        "seconds": 0.77,
+        "skipped": 0
+      },
+      "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+      "exit_code": 0,
+      "id": "09_pytest_upstream_related",
+      "stderr_path": "experiments/A16/batch7_13/commands/09_pytest_upstream_related.stderr",
+      "stdout_path": "experiments/A16/batch7_13/commands/09_pytest_upstream_related.stdout"
+    }
+  ],
+  "upstream_related_passed": 207
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": "a17.7a.final_verification.v1",
+  "owner": "A17",
+  "delivery_version": "A17-B7A-R1",
+  "node_version": "v24.15.0",
+  "python_version": "3.13.9",
+  "all_exit_zero": true,
+  "steps": [
+    {
+      "name": "export_check",
+      "cmd": [
+        "python3",
+        "-B",
+        "deployment/export_model.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "seconds": 1.498,
+      "log": "experiments/A17/7a/export_check_7a.log",
+      "stdout_tail": "{\"checked\": 16, \"problems\": [], \"ok\": true}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "node_parity",
+      "cmd": [
+        "node",
+        "deployment/cli/run_parity_7a.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.074,
+      "log": "experiments/A17/7a/node_parity_7a_run.log",
+      "stdout_tail": "{\n  \"out\": \"experiments/A17/7a/node_parity_7a_result.json\",\n  \"node_version\": \"v24.15.0\",\n  \"total_checks\": 86,\n  \"passed\": 86,\n  \"failed\": 0,\n  \"ok\": true,\n  \"max_abs_diff_any_float\": 1.7763568394002505e-15,\n  \"first_divergence\": null\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "real_threshold",
+      "cmd": [
+        "node",
+        "deployment/cli/real_threshold_parity_7a.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.059,
+      "log": "experiments/A17/7a/real_threshold_parity_7a.log",
+      "stdout_tail": "{\"out\":\"experiments/A17/7a/real_threshold_parity_7a_result.json\",\"total_checks\":9,\"passed\":9,\"failed\":0,\"ok\":true,\"max_abs_diff\":1.1102230246251565e-16,\"first_divergence\":null}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "demo_first_divergence",
+      "cmd": [
+        "node",
+        "deployment/cli/demo_first_divergence_7a.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.026,
+      "log": "experiments/A17/7a/first_divergence_demo.log",
+      "stdout_tail": "{\n  \"out\": \"experiments/A17/7a/first_divergence_demo.json\",\n  \"float_first_divergence\": {\n    \"path\": \"a10.feature.values[2]\",\n    \"expected\": -2.281142732427559,\n    \"actual\": -2.281143732427559,\n    \"abs_diff\": 0.000001000000000139778,\n    \"rel_diff\": 4.3837677753535065e-7\n  },\n  \"discrete_first_divergence\": {\n    \"path\": \"a10.class.predicted_class\",\n    \"expected\": \"lateral_raise\",\n    \"actual\": \"curl\"\n  }\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "node_test",
+      "cmd": [
+        "node",
+        "--test",
+        "deployment/tests/01_bundle_loader.test.mjs",
+        "deployment/tests/02_parity.test.mjs",
+        "deployment/tests/03_numerics.test.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.276,
+      "log": "experiments/A17/7a/node_test_7a.log",
+      "stdout_tail": "_short and zero_power; no silent value (0.608917ms)\n✔ welch_v04 available: MDF in band, band ratios sum to 1, n_windows correct (0.311458ms)\n✔ whole-session refusal for short/out-of-bounds/zero-power input keeps values null (2.316167ms)\n✔ percentile linear (numpy default) and A08 feature-name generator (0.778875ms)\n✔ missing modalities are rejected: buildBaseFeatures never zero-fills (0.40875ms)\nℹ tests 31\nℹ suites 0\nℹ pass 31\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 249.527792\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "pytest",
+      "cmd": [
+        "python3",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "tests/unit/A17/",
+        "-q",
+        "--junitxml=experiments/A17/7a/pytest_7a.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 2.372,
+      "log": "experiments/A17/7a/pytest_7a.log",
+      "stdout_tail": "...........                                                              [100%]\n- generated xml file: /Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A17/7a/pytest_7a.xml -\n11 passed in 2.08s\n",
+      "stderr_tail": ""
+    }
+  ]
+}

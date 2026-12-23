@@ -1,0 +1,63 @@
+{
+  "role": "A15",
+  "batch": "batch7_14",
+  "generated_at": "2026-12-23T11:16:06+08:00",
+  "before_snapshot": "input_sha256_before.json",
+  "after_snapshot": "input_sha256_after.json",
+  "snapshot_before_count": 35,
+  "snapshot_after_count": 36,
+  "unchanged_count": 31,
+  "changed_files": [
+    {
+      "path": "docs/modules/A15.md",
+      "before_sha256": "a9c8bcaeaf8316c3275da6dbe16c5321ecf42f12ac422ef82f18b4fe0d1f7500",
+      "after_sha256": "50076f7aa76ad8c412c3d2ea69eb2954a89f9210f6ddfeecbca1546cf21e454a",
+      "change": "modified",
+      "category": "A15_authorized_fix"
+    },
+    {
+      "path": "reports/handoff/A15_交接报告.md",
+      "before_sha256": "fc62d91ea290319814542f766abab3de798b4a845c89d0ef51b50f64381fa247",
+      "after_sha256": "fe71dd6bca3dd0525550ca8c06a22cb783b90e3ae7f49306432932d4685711c9",
+      "change": "modified",
+      "category": "A15_authorized_fix"
+    },
+    {
+      "path": "smartmuscle/coordination/state.py",
+      "before_sha256": "884b22722616f5be2fcb3c08386c8fd1e763e4ae1c4b20492dc9ff065c7ba2df",
+      "after_sha256": "9e88a93136fe2be71426132852955deb1c266cdda163e0def36ff31eadb5bd35",
+      "change": "modified",
+      "category": "A15_authorized_fix"
+    },
+    {
+      "path": "smartmuscle/repetitions/ledger.py",
+      "before_sha256": "ea6acccf19a16fd620675aeffc5ebce53c05ac7227947cf7e0b2311a70130d0e",
+      "after_sha256": "1ba1593289faa02775118121c7cbffb6b887d19626048d95cbfe320b2b825325",
+      "change": "modified",
+      "category": "parallel_A09_dependency_not_changed_by_A15"
+    },
+    {
+      "path": "tests/unit/A15/test_stateful_replay_alert.py",
+      "before_sha256": null,
+      "after_sha256": "fa421c824a0e92a26906d92de0ae11c3bbd32360d3e84e1bb839c1ee43d26bf6",
+      "change": "added",
+      "category": "A15_new_regression_test"
+    }
+  ],
+  "A15_authorized_writes": [
+    "smartmuscle/coordination/state.py",
+    "tests/unit/A15/test_stateful_replay_alert.py",
+    "docs/modules/A15.md",
+    "reports/handoff/A15_交接报告.md",
+    "experiments/A15/batch7_14/**"
+  ],
+  "parallel_dependency_changes": {
+    "a15_version": "A15-B6-R1 (unchanged)",
+    "a09_version": "A09-B7-R5 (unchanged label)",
+    "a09_ledger_sha256_before": "ea6acccf19a16fd620675aeffc5ebce53c05ac7227947cf7e0b2311a70130d0e",
+    "a09_ledger_sha256_after": "1ba1593289faa02775118121c7cbffb6b887d19626048d95cbfe320b2b825325",
+    "a09_test_file_mtime_note": "tests/unit/A09/test_pairing_revision.py mtime 2026-12-23 11:11:59 +08 is after this A15 work started; it was not in before hash snapshot; after sha256 0f25abbaac63cfac8ceb8e12dd903f3f6f3ec35387f7b2047bb116f68b32d0c8",
+    "changed_by_A15": false
+  },
+  "note": "Only A15-owned implementation/test/docs/report plus D outputs were changed by A15. A09 ledger parallel change is recorded, not touched or interpreted."
+}

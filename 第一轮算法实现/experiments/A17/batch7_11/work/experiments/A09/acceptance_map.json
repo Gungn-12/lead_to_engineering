@@ -1,0 +1,173 @@
+{
+  "module_version": "A09-B7-R5",
+  "contract_version": "1.0.0",
+  "test_command": "PYTHONDONTWRITEBYTECODE=1 python3 -B -m pytest -p no:cacheprovider tests/unit/A09/ -q --junitxml=experiments/A09/pytest_results.xml",
+  "result": {
+    "passed": 134,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+  },
+  "items": {
+    "A09-01": {
+      "tests": [
+        "tests/unit/A09/test_historical_split.py"
+      ],
+      "samples": [
+        "experiments/A09/samples/02_merged_split_historical.json"
+      ],
+      "status": "pass",
+      "evidence_level": "synthetic_interface_sample"
+    },
+    "A09-02": {
+      "tests": [
+        "tests/unit/A09/test_deployment_split.py"
+      ],
+      "samples": [
+        "experiments/A09/samples/03_merged_split_deployment.json",
+        "experiments/A09/samples/06_top_hold_route_a11.json",
+        "experiments/A09/samples/07_flex_uncalibrated.json",
+        "experiments/A09/samples/08_conflict_pending.json"
+      ],
+      "status": "pass",
+      "evidence_level": "synthetic_interface_sample"
+    },
+    "A09-03": {
+      "tests": [
+        "tests/unit/A09/test_multisource_counting.py",
+        "tests/unit/A09/test_historical_reproduction.py"
+      ],
+      "samples": [
+        "experiments/A09/samples/11_left_dropout_right_event.json",
+        "experiments/A09/samples/12_vision_optional_candidate.json",
+        "experiments/A09/samples/16_one_long_two_short_review.json"
+      ],
+      "historical_check": "experiments/A09/historical_split_check.json",
+      "status": "pass",
+      "evidence_level": "synthetic_interface_sample + saved_prediction_replay_no_retraining"
+    },
+    "A09-04": {
+      "tests": [
+        "tests/unit/A09/test_reserved_entries.py",
+        "tests/unit/A09/test_bilateral_receipt.py"
+      ],
+      "samples": [
+        "experiments/A09/samples/12_vision_optional_candidate.json",
+        "experiments/A09/samples/13_vision_occluded.json",
+        "experiments/A09/samples/14_pairing_receipt_replay.json",
+        "experiments/A09/samples/15_single_side_empty_pair.json"
+      ],
+      "status": "pass_synthetic_only",
+      "evidence_level": "synthetic_interface_sample; real A13/A15 pending batch 5/6"
+    }
+  },
+  "batch5_a13_integration": {
+    "tests": [
+      "tests/unit/A09/test_a13_vision_integration.py",
+      "tests/unit/A09/test_revision_pending_and_state.py"
+    ],
+    "samples": [
+      "experiments/A09/samples/19_a13_vision_multisource_dedupe.json",
+      "experiments/A09/samples/20_a13_occlusion_main_independent.json",
+      "experiments/A09/samples/21_a13_no_vision_and_vision_only.json"
+    ],
+    "evidence": "experiments/A09/batch5_a13_integration_check.json",
+    "checks": "21/21 passed",
+    "status": "pass_synthetic_a13_keypoints_through_real_a13_and_real_a09",
+    "evidence_level": "synthetic_a13_keypoints; no real video data",
+    "remaining": [
+      "A13 real video/keypoint data not available (A13 itself synthetic)",
+      "A15 real pairing receipt not yet connected (batch 6)",
+      "A00 runtime ModuleBinding registration not done",
+      "pending_window_ms/evidence_interval_tolerance_ms still example_not_frozen"
+    ]
+  },
+  "batch6_a15_integration": {
+    "tests": [
+      "tests/unit/A09/test_a15_pairing_integration.py"
+    ],
+    "samples": [
+      "experiments/A09/samples/22_a15_sync_pairs.json",
+      "experiments/A09/samples/23_a15_alternating_side_counts.json",
+      "experiments/A09/samples/24_a15_unpaired_empty_side.json"
+    ],
+    "evidence": "experiments/A09/batch6_a15_integration_check.json",
+    "checks": "26/26 passed",
+    "status": "pass_synthetic_records_with_real_a15_and_real_a09",
+    "evidence_level": "synthetic_records_with_real_a15_and_real_a09; no real device/video",
+    "remaining": [
+      "A15-B6-GAP-01: no receipt replan/revoke supersedes API in A09",
+      "A15-B6-GAP-02: A09 leaf lacks calibration/reference/clock metadata (caller wrapper only)",
+      "A00 runtime ModuleBinding registration not done",
+      "pending_window_ms/evidence_interval_tolerance_ms still example_not_frozen"
+    ]
+  },
+  "batch7_01_p4_repair": {
+    "issue": "Codex batch7_01 P4 / A15-B6-GAP-01: T4 bilateral replan (L1-R1 -> L1-R2)",
+    "before_fix_reproduction": "experiments/A09/batch7_01/p4_reproduction_before_fix.json",
+    "after_fix_replay": "experiments/A09/batch7_01/p4_after_fix.json",
+    "tests": "tests/unit/A09/test_pairing_revision.py (5 tests)",
+    "state": "fixed: member revision mismatch invalidates stale receipt; atomic replan_pairing_receipts + history + RecomputeNotice reason pairing_replan; replay idempotent; equivalent fresh rebuild counts equal",
+    "remaining": [
+      "A15-B6-GAP-02 leaf context wrapper remains A00/A04/A15",
+      "A00 runtime registration",
+      "thresholds example_not_frozen",
+      "real device/video"
+    ]
+  },
+  "batch7_02_p4a": {
+    "issue": "Codex batch7_02 P4a: stale full snapshot retires newer valid pair",
+    "before_fix_reproduction": "experiments/A09/batch7_02/p4a_before_fix.json",
+    "after_fix_replay": "experiments/A09/batch7_02/p4a_after_fix.json",
+    "official_edge_a09_after_fix": "experiments/A09/batch7_02/edge_py_a09_after_fix.json",
+    "tests": [
+      "tests/unit/A09/test_pairing_revision.py (9 tests total; 4 new P4a tests)"
+    ],
+    "state": "fixed: stale snapshot rejection before retiring active receipts; changed=False units=2 active pair kept; no new history/notices; both replan and replace_existing reject; reordered/repeated snapshot accepted; mixed invalid snapshot rejected atomically; valid withdrawal equivalent to fresh rebuild",
+    "upstream_needs_only": [
+      "A15 confirm complete finalized snapshot + pairing_version semantics or provide previous/supersedes fields",
+      "A00/A04 GAP-02 context wrapper",
+      "A00 runtime registration (not in this phase)"
+    ]
+  },
+  "batch7_03_a09_1_followup": {
+    "issue": "Codex batch7_03 phase1 A09.1a/1b: invalid full snapshot (missing group_event_id; paired receipt with one member) must reject atomically before mutation both APIs",
+    "before_fix_reproduction": "experiments/A09/batch7_03/a09_1_before_fix.json",
+    "after_fix_replay": "experiments/A09/batch7_03/a09_1_after_fix.json",
+    "official_business_a09_after_fix": "experiments/A09/batch7_03/business_a09_after_fix.json",
+    "tests": "tests/unit/A09/test_pairing_revision.py (12 total, 3 new)",
+    "state": "fixed: stale/invalid snapshot guard rejects missing group_event_id and paired-one-member snapshots atomically before mutation (both APIs); units 2 and active pair/history/notices/evidence unchanged; valid unpaired withdrawal and restoration preserved; stale replay protection preserved",
+    "upstream_needs_only": [
+      "A15/A00 ordering/supersedes metadata for never-seen old snapshots",
+      "A00/A04 GAP-02 context wrapper",
+      "A00 runtime registration"
+    ]
+  },
+  "batch7_04_group_conflict": {
+    "issue": "Codex batch7_04 Spec1: group_event_id conflict with new L2/R1 receipt after L1/R2 must reject atomically both replacement APIs and both orders",
+    "before_fix_reproduction": "experiments/A09/batch7_04/a09_conflict_before_fix.json",
+    "after_fix_replay": "experiments/A09/batch7_04/a09_conflict_after_fix.json",
+    "verify_batch7_04_after": "experiments/A09/batch7_04/verify_batch7_04_after.json",
+    "tests": "tests/unit/A09/test_pairing_revision.py (118 total; 12 new parametrized batch7_04 cases)",
+    "state": "fixed: canonical bilateral group key (bil-{sanitize_id_token}) shared by precheck and rebuild; conflict/member reuse prevalidated before evidence write, receipt retirement, history, notice; normalized raw-key collision detected; distinct group keys control passes with two groups and repeat idempotent; stale/unpaired/withdraw/restore controls preserved",
+    "upstream_needs_only": [
+      "A15 guarantees unique group_event_id in complete snapshot",
+      "A15/A00 ordering or supersedes metadata for never-seen old snapshots",
+      "A00/A04 GAP-02 context wrapper",
+      "A00 runtime registration"
+    ]
+  },
+  "batch7_06_mixed_mode": {
+    "issue": "Codex batch7_06 Spec3: sync L1/R2 group and alternating L2/R1 relation sharing group_event_id were both accepted; both replacement APIs/orders must reject atomically",
+    "before_fix_reproduction": "experiments/A09/batch7_06/a09_mixed_before_fix.json",
+    "after_fix_replay": "experiments/A09/batch7_06/a09_mixed_after_fix.json",
+    "verify_batch7_06_after": "experiments/A09/batch7_06/verify_batch7_06_after.json",
+    "tests": "tests/unit/A09/test_pairing_revision.py (134 total; 16 new parametrized batch7_06 cases)",
+    "state": "fixed: unified group identity aliases (raw, sanitize token, bil- canonical id) checked across sync and alternating; conflict rejected before evidence write/retire/history/notice; control independent group id cross-mode semantics preserved; repeat idempotent; earlier atomic/stale/unpaired/withdraw/restore preserved",
+    "upstream_needs_only": [
+      "A15 must keep group_event_id unique across sync and alternating in complete snapshots",
+      "A15/A00 ordering or supersedes metadata for unseen old snapshots",
+      "A00/A04 GAP-02 context wrapper"
+    ]
+  }
+}

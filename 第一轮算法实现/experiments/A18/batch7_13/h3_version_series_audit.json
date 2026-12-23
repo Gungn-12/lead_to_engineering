@@ -1,0 +1,32 @@
+{
+ "schema_version": "a18.batch7_13.h3_version_series_audit.v1",
+ "module_versions_current": {
+  "A09": "A09-B7-R5",
+  "A10": "A10-B5-R1",
+  "A13": "A13-B5-R1"
+ },
+ "historical_versions": {
+  "A09-B5-R1": "old A11 pin in A18 historical defect fixture",
+  "A09-B6-R1": "old batch6 actual expectation recorded in A18 expected assertion",
+  "A09-B7-R5": "current actual"
+ },
+ "old_pin_string_in_current_A11_test_count": 0,
+ "old_pin_string_lines": [],
+ "version_series_helper_lines": [
+  53
+ ],
+ "version_series_call_lines_for_A09": [
+  157,
+  401
+ ],
+ "version_series_accepts_current": true,
+ "historical_actual_in_defect_probe": [
+  "A09-B7-R5"
+ ],
+ "historical_expected_by_test": [
+  "A09-B5-R1"
+ ],
+ "historical_first_deviation": [
+  "assert 'A09-B7-R5' == 'A09-B5-R1'"
+ ]
+}

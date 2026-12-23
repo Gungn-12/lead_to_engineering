@@ -1,0 +1,1827 @@
+{
+  "blocked_nodes": [
+    {
+      "node": "A04.calibration",
+      "reason": "no authoritative calibration or binding context in the saved session input; FLEX-gated route is not enabled",
+      "status": "blocked"
+    },
+    {
+      "node": "A05.quality",
+      "reason": "no authoritative quality-model selection for this offline input in the minimal path; no quality claim",
+      "status": "blocked"
+    },
+    {
+      "node": "A06.orientation",
+      "reason": "vqf is unavailable; gravity-only orientation cannot feed the validated nine-axis path",
+      "status": "blocked"
+    },
+    {
+      "node": "A13.vision",
+      "reason": "no real video/keypoints or calibrated target for this offline session",
+      "status": "blocked"
+    },
+    {
+      "node": "A14.performance",
+      "reason": "no authoritative user goal, load, scale or as-of reference for this input",
+      "status": "blocked"
+    },
+    {
+      "node": "A15.coordination",
+      "reason": "single-side path only; no paired second side or versioned calibration/clock context",
+      "status": "blocked"
+    },
+    {
+      "node": "A16.feedback",
+      "reason": "no authoritative conditions, goal, as-of reference or independent evidence; no prompt/update is issued",
+      "status": "blocked"
+    },
+    {
+      "node": "A17.edge",
+      "reason": "JS/App path is out of this Python offline entry; production takeover remains closed",
+      "status": "blocked"
+    }
+  ],
+  "call_trace": [
+    {
+      "actual_calls": [
+        "smartmuscle.acquisition.load_session",
+        "validate_offline_clock"
+      ],
+      "event_time_range_ms": [
+        0.0,
+        359998.0
+      ],
+      "input": {
+        "dataset_session_id": "sess-0bde220270e5f598",
+        "source": "SessionSource(subject='SIM02', exercise='curl', raw_emg=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_时序与标签/curl/SIM02/emg.csv'), raw_imu=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_时序与标签/curl/SIM02/imu.csv'), raw_flex=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_时序与标签/curl/SIM02/flex.csv'), device_reencoded=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估/成品输出/curl/SIM02/device_reencoded.log'), replay=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估/成品输出/curl/SIM02/replay.json'), index_row=1, index_meta={'subject': 'SIM02', 'exercise': 'curl', 'exercise_zh': '坐姿屈肘', 'duration_s': '360', 'sets': '3', 'reps': '30', 'flagged_reps': '1', 'rest_median_adc': '24218.0', 'rpe_set1': '10', 'rpe_set2': '13', 'rpe_set3': '12', 'raw_emg': '右大臂五动作训练记录/五动作_时序与标签/curl/SIM02/emg.csv', 'raw_imu': '右大臂五动作训练记录/五动作_时序与标签/curl/SIM02/imu.csv', 'raw_flex': '右大臂五动作训练记录/五动作_时序与标签/curl/SIM02/flex.csv', 'flex_estimate': '成品输出/curl/SIM02/flex_estimate.csv', 'windows': '成品输出/curl/SIM02/windows.csv', 'device_reencoded': '成品输出/curl/SIM02/device_reencoded.log', 'replay': '成品输出/curl/SIM02/replay.json'})"
+      },
+      "order": 1,
+      "output": {
+        "a02_loaded_session_id": "SIM02:curl",
+        "clock_mode": "continuous",
+        "sample_counts": {
+          "emg": 180000,
+          "flex": 18000,
+          "imu": 36000
+        }
+      },
+      "owner": "A02",
+      "stage": "a00.offline.a02_input",
+      "status": "called",
+      "version": "A02-B2-R1"
+    },
+    {
+      "actual_calls": [
+        "smartmuscle.detection.push_samples",
+        "smartmuscle.detection.flush"
+      ],
+      "available_at_ms_range": [
+        38900.0,
+        262200.0
+      ],
+      "event_time_range_ms": [
+        36000.0,
+        259000.0
+      ],
+      "input": {
+        "mode": "emg_imu",
+        "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0",
+        "warmup_bins": 50
+      },
+      "order": 2,
+      "output": {
+        "n_bins": 3600,
+        "n_candidates": 29
+      },
+      "owner": "A08",
+      "stage": "a00.offline.a08_detection",
+      "status": "called",
+      "version": "A08-B3-R1"
+    },
+    {
+      "actual_calls": [
+        "smartmuscle.repetitions.RepetitionLedger.ingest_candidates"
+      ],
+      "available_at_ms_range": [
+        38900.0,
+        262200.0
+      ],
+      "event_time_range_ms": [
+        36000.0,
+        262100.0
+      ],
+      "input": {
+        "n_candidates": 29
+      },
+      "order": 3,
+      "output": {
+        "counts": {
+          "alternating_relations": 0,
+          "attempts": 0,
+          "bilateral_groups": 0,
+          "by_side": {
+            "left": {
+              "attempts": 0,
+              "completed_roundtrip": 0,
+              "non_target": 0,
+              "pending": 0,
+              "refused": 0
+            },
+            "midline": {
+              "attempts": 0,
+              "completed_roundtrip": 0,
+              "non_target": 0,
+              "pending": 0,
+              "refused": 0
+            },
+            "not_applicable": {
+              "attempts": 0,
+              "completed_roundtrip": 0,
+              "non_target": 0,
+              "pending": 0,
+              "refused": 0
+            },
+            "right": {
+              "attempts": 0,
+              "completed_roundtrip": 29,
+              "non_target": 0,
+              "pending": 0,
+              "refused": 0
+            },
+            "unknown": {
+              "attempts": 0,
+              "completed_roundtrip": 0,
+              "non_target": 0,
+              "pending": 0,
+              "refused": 0
+            }
+          },
+          "completed_roundtrip": 29,
+          "event_units": 29,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "event_ids": [
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c1",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c2",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c3",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c4",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c5",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c6",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c7",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c8",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c9",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c10",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c11",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c12",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c13",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c14",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c15",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c16",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c17",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c18",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c19",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c20",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c21",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c22",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c23",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c24",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c25",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c26",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c27",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c28",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c29"
+        ]
+      },
+      "owner": "A09",
+      "stage": "a00.offline.a09_events",
+      "status": "called",
+      "version": "A09-B7-R5"
+    },
+    {
+      "actual_calls": [
+        "smartmuscle.classification.classify_for_a11"
+      ],
+      "event_time_range_ms": [
+        36000.0,
+        262100.0
+      ],
+      "input": {
+        "n_events": 29
+      },
+      "order": 4,
+      "output": {
+        "n_classifications": 29,
+        "paths": {
+          "imu9_bp": 29
+        },
+        "predicted_classes": {
+          "curl": 29
+        }
+      },
+      "owner": "A10",
+      "stage": "a00.offline.a10_classification",
+      "status": "called",
+      "version": "A10-B5-R1"
+    },
+    {
+      "actual_calls": [
+        "smartmuscle.phase.turn_candidates",
+        "smartmuscle.phase.resolve_phases"
+      ],
+      "available_at_ms_range": [
+        38900.0,
+        262200.0
+      ],
+      "event_time_range_ms": [
+        36000.0,
+        262100.0
+      ],
+      "input": {
+        "n_events": 29,
+        "use_vision": false
+      },
+      "order": 5,
+      "output": {
+        "four_stage_complete": 0,
+        "reasons": {
+          "vision_unavailable": 29
+        },
+        "statuses": {
+          "pending": 29
+        }
+      },
+      "owner": "A11",
+      "stage": "a00.offline.a11_phase",
+      "status": "called",
+      "version": "A11-B7-R1"
+    }
+  ],
+  "candidates": {
+    "available_at_ms_range": [
+      38900.0,
+      262200.0
+    ],
+    "count": 29,
+    "event_time_ms_range": [
+      36000.0,
+      259000.0
+    ],
+    "sha256": "ed725a896dc3203ae0e3d1d5a9883527f9bc77ea0ccb233ab87c80e92e50fd8b",
+    "summary": {
+      "accepted_before_a09": 29,
+      "duplicate_ids": 0
+    }
+  },
+  "classification": {
+    "count": 29,
+    "paths": {
+      "imu9_bp": 29
+    },
+    "predicted_classes": {
+      "curl": 29
+    },
+    "sha256": "64291a727b73e5f684402664a2c5518bff8f224e27ceac10aa362fdff13cc106",
+    "statuses": {
+      "available": 29
+    }
+  },
+  "detector": {
+    "boxes": 3600,
+    "complete": true,
+    "mode": "emg_imu",
+    "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0",
+    "n_bins": 3600,
+    "n_candidates": 29,
+    "profile": "causal_streaming",
+    "warmup_bins": 50
+  },
+  "events": {
+    "counts": {
+      "alternating_relations": 0,
+      "attempts": 0,
+      "bilateral_groups": 0,
+      "by_side": {
+        "left": {
+          "attempts": 0,
+          "completed_roundtrip": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "midline": {
+          "attempts": 0,
+          "completed_roundtrip": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "not_applicable": {
+          "attempts": 0,
+          "completed_roundtrip": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "right": {
+          "attempts": 0,
+          "completed_roundtrip": 29,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "unknown": {
+          "attempts": 0,
+          "completed_roundtrip": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        }
+      },
+      "completed_roundtrip": 29,
+      "event_units": 29,
+      "non_target": 0,
+      "pending": 0,
+      "refused": 0
+    },
+    "snapshot": [
+      {
+        "available_at_ms": 38900.0,
+        "countable": true,
+        "end_ms": 38800.0,
+        "event_time_ms": 38800.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c1",
+        "ordinal": 1,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 36000.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 41600.0,
+        "countable": true,
+        "end_ms": 41500.0,
+        "event_time_ms": 41500.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c2",
+        "ordinal": 2,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 39000.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 44800.0,
+        "countable": true,
+        "end_ms": 44700.0,
+        "event_time_ms": 44700.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c3",
+        "ordinal": 3,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 42000.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 48500.0,
+        "countable": true,
+        "end_ms": 48400.0,
+        "event_time_ms": 48400.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c4",
+        "ordinal": 4,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 45200.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 52100.0,
+        "countable": true,
+        "end_ms": 52000.0,
+        "event_time_ms": 52000.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c5",
+        "ordinal": 5,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 49100.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 55400.0,
+        "countable": true,
+        "end_ms": 55300.0,
+        "event_time_ms": 55300.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c6",
+        "ordinal": 6,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 52500.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 58800.0,
+        "countable": true,
+        "end_ms": 58700.0,
+        "event_time_ms": 58700.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c7",
+        "ordinal": 7,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 55900.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 62500.0,
+        "countable": true,
+        "end_ms": 62400.0,
+        "event_time_ms": 62400.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c8",
+        "ordinal": 8,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 59000.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 65800.0,
+        "countable": true,
+        "end_ms": 65700.0,
+        "event_time_ms": 65700.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c9",
+        "ordinal": 9,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 63000.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 68800.0,
+        "countable": true,
+        "end_ms": 68700.0,
+        "event_time_ms": 68700.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c10",
+        "ordinal": 10,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 65900.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 134700.0,
+        "countable": true,
+        "end_ms": 134600.0,
+        "event_time_ms": 134600.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c11",
+        "ordinal": 11,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 131400.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 138500.0,
+        "countable": true,
+        "end_ms": 138400.0,
+        "event_time_ms": 138400.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c12",
+        "ordinal": 12,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 135100.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 142500.0,
+        "countable": true,
+        "end_ms": 142400.0,
+        "event_time_ms": 142400.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c13",
+        "ordinal": 13,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 139000.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 145800.0,
+        "countable": true,
+        "end_ms": 145700.0,
+        "event_time_ms": 145700.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c14",
+        "ordinal": 14,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 142700.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 149400.0,
+        "countable": true,
+        "end_ms": 149300.0,
+        "event_time_ms": 149300.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c15",
+        "ordinal": 15,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 146000.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 152500.0,
+        "countable": true,
+        "end_ms": 152400.0,
+        "event_time_ms": 152400.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c16",
+        "ordinal": 16,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 149700.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 155200.0,
+        "countable": true,
+        "end_ms": 155100.0,
+        "event_time_ms": 155100.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c17",
+        "ordinal": 17,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 152900.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 158400.0,
+        "countable": true,
+        "end_ms": 158300.0,
+        "event_time_ms": 158300.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c18",
+        "ordinal": 18,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 155700.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 162300.0,
+        "countable": true,
+        "end_ms": 162200.0,
+        "event_time_ms": 162200.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c19",
+        "ordinal": 19,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 158900.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 166000.0,
+        "countable": true,
+        "end_ms": 165900.0,
+        "event_time_ms": 165900.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c20",
+        "ordinal": 20,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 162900.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 169200.0,
+        "countable": true,
+        "end_ms": 169100.0,
+        "event_time_ms": 169100.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c21",
+        "ordinal": 21,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 166100.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 235100.0,
+        "countable": true,
+        "end_ms": 235000.0,
+        "event_time_ms": 235000.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c22",
+        "ordinal": 22,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 232700.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 238400.0,
+        "countable": true,
+        "end_ms": 238300.0,
+        "event_time_ms": 238300.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c23",
+        "ordinal": 23,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 235400.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 242000.0,
+        "countable": true,
+        "end_ms": 241900.0,
+        "event_time_ms": 241900.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c24",
+        "ordinal": 24,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 238800.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 245500.0,
+        "countable": true,
+        "end_ms": 245400.0,
+        "event_time_ms": 245400.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c25",
+        "ordinal": 25,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 242500.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 249600.0,
+        "countable": true,
+        "end_ms": 249500.0,
+        "event_time_ms": 249500.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c26",
+        "ordinal": 26,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 246100.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 252800.0,
+        "countable": true,
+        "end_ms": 252700.0,
+        "event_time_ms": 252700.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c27",
+        "ordinal": 27,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 249600.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 259000.0,
+        "countable": true,
+        "end_ms": 258900.0,
+        "event_time_ms": 258900.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c28",
+        "ordinal": 28,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 252900.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 262200.0,
+        "countable": true,
+        "end_ms": 262100.0,
+        "event_time_ms": 262100.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c29",
+        "ordinal": 29,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 259000.0,
+        "status": "confirmed"
+      }
+    ],
+    "snapshot_sha256": "4b189a09621593426f4bf7dd49a74c387668c3a5becb5b63c3d9eafc436d8d1d"
+  },
+  "first_divergence": null,
+  "input": {
+    "a02_loaded_session_id": "SIM02:curl",
+    "clock": {
+      "channels": {
+        "emg": {
+          "first_ms": 0.0,
+          "last_ms": 359998.0,
+          "n_positive_jumps": 0,
+          "n_samples": 180000,
+          "nominal_dt_ms": 2.0,
+          "sample_rate_hz": 500.0
+        },
+        "flex": {
+          "first_ms": 0.0,
+          "last_ms": 359980.0,
+          "n_positive_jumps": 0,
+          "n_samples": 18000,
+          "nominal_dt_ms": 20.0,
+          "sample_rate_hz": 50.0
+        },
+        "imu": {
+          "first_ms": 0.0,
+          "last_ms": 359990.0,
+          "n_positive_jumps": 0,
+          "n_samples": 36000,
+          "nominal_dt_ms": 10.0,
+          "sample_rate_hz": 100.0
+        }
+      },
+      "mode": "continuous",
+      "verified_positive_jumps_ms": []
+    },
+    "exercise": "curl",
+    "input_sha256": "9c8533645e2a647de56ba8b6324abdb608cb9b5be8a4e34e3b1b226e1fbe3a55",
+    "pairing_mode": "single_side_only",
+    "sample_counts": {
+      "emg": 180000,
+      "flex": 18000,
+      "imu": 36000
+    },
+    "session_id": "sess-0bde220270e5f598",
+    "side": "right",
+    "source": "SessionSource(subject='SIM02', exercise='curl', raw_emg=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_时序与标签/curl/SIM02/emg.csv'), raw_imu=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_时序与标签/curl/SIM02/imu.csv'), raw_flex=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_时序与标签/curl/SIM02/flex.csv'), device_reencoded=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估/成品输出/curl/SIM02/device_reencoded.log'), replay=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估/成品输出/curl/SIM02/replay.json'), index_row=1, index_meta={'subject': 'SIM02', 'exercise': 'curl', 'exercise_zh': '坐姿屈肘', 'duration_s': '360', 'sets': '3', 'reps': '30', 'flagged_reps': '1', 'rest_median_adc': '24218.0', 'rpe_set1': '10', 'rpe_set2': '13', 'rpe_set3': '12', 'raw_emg': '右大臂五动作训练记录/五动作_时序与标签/curl/SIM02/emg.csv', 'raw_imu': '右大臂五动作训练记录/五动作_时序与标签/curl/SIM02/imu.csv', 'raw_flex': '右大臂五动作训练记录/五动作_时序与标签/curl/SIM02/flex.csv', 'flex_estimate': '成品输出/curl/SIM02/flex_estimate.csv', 'windows': '成品输出/curl/SIM02/windows.csv', 'device_reencoded': '成品输出/curl/SIM02/device_reencoded.log', 'replay': '成品输出/curl/SIM02/replay.json'})",
+    "subject": "SIM02"
+  },
+  "not_run_paths": [
+    "A14",
+    "A16",
+    "A15",
+    "A13",
+    "A17",
+    "A19"
+  ],
+  "offline_only": true,
+  "phase": {
+    "count": 29,
+    "four_stage_complete": 0,
+    "reasons": {
+      "vision_unavailable": 29
+    },
+    "sha256": "fc707055936f22d97d6f9b307ec093f17e084fe97374f67b861eb4d5464eb217",
+    "statuses": {
+      "pending": 29
+    },
+    "summary": [
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 37100.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 36000.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 38800.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 37100.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c1",
+        "status": "pending",
+        "turn_time_ms": 37100.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 39850.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 39000.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 41500.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 39850.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c2",
+        "status": "pending",
+        "turn_time_ms": 39850.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 42970.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 42000.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 44700.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 42970.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c3",
+        "status": "pending",
+        "turn_time_ms": 42970.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 46410.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 45200.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 48400.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 46410.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c4",
+        "status": "pending",
+        "turn_time_ms": 46410.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 50390.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 49100.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 52000.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 50390.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c5",
+        "status": "pending",
+        "turn_time_ms": 50390.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 53820.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 52500.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 55300.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 53820.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c6",
+        "status": "pending",
+        "turn_time_ms": 53820.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 56890.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 55900.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 58700.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 56890.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c7",
+        "status": "pending",
+        "turn_time_ms": 56890.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 60420.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 59000.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 62400.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 60420.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c8",
+        "status": "pending",
+        "turn_time_ms": 60420.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 64140.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 63000.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 65700.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 64140.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c9",
+        "status": "pending",
+        "turn_time_ms": 64140.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 67000.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 65900.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 68700.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 67000.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c10",
+        "status": "pending",
+        "turn_time_ms": 67000.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 132680.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 131400.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 134600.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 132680.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c11",
+        "status": "pending",
+        "turn_time_ms": 132680.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 136430.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 135100.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 138400.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 136430.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c12",
+        "status": "pending",
+        "turn_time_ms": 136430.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 140110.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 139000.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 142400.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 140110.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c13",
+        "status": "pending",
+        "turn_time_ms": 140110.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 143730.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 142700.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 145700.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 143730.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c14",
+        "status": "pending",
+        "turn_time_ms": 143730.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 147130.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 146000.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 149300.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 147130.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c15",
+        "status": "pending",
+        "turn_time_ms": 147130.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 150900.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 149700.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 152400.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 150900.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c16",
+        "status": "pending",
+        "turn_time_ms": 150900.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 153750.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 152900.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 155100.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 153750.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c17",
+        "status": "pending",
+        "turn_time_ms": 153750.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 156720.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 155700.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 158300.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 156720.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c18",
+        "status": "pending",
+        "turn_time_ms": 156720.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 160030.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 158900.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 162200.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 160030.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c19",
+        "status": "pending",
+        "turn_time_ms": 160030.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 164170.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 162900.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 165900.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 164170.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c20",
+        "status": "pending",
+        "turn_time_ms": 164170.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 167330.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 166100.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 169100.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 167330.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c21",
+        "status": "pending",
+        "turn_time_ms": 167330.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 233650.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 232700.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 235000.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 233650.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c22",
+        "status": "pending",
+        "turn_time_ms": 233650.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 236660.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 235400.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 238300.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 236660.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c23",
+        "status": "pending",
+        "turn_time_ms": 236660.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 239940.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 238800.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 241900.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 239940.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c24",
+        "status": "pending",
+        "turn_time_ms": 239940.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 243450.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 242500.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 245400.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 243450.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c25",
+        "status": "pending",
+        "turn_time_ms": 243450.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 247630.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 246100.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 249500.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 247630.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c26",
+        "status": "pending",
+        "turn_time_ms": 247630.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 250790.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 249600.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 252700.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 250790.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c27",
+        "status": "pending",
+        "turn_time_ms": 250790.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 257070.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 252900.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 258900.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 257070.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c28",
+        "status": "pending",
+        "turn_time_ms": 257070.0
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 260240.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 259000.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 262100.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 260240.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c29",
+        "status": "pending",
+        "turn_time_ms": 260240.0
+      }
+    ],
+    "turn_candidate_statuses": {
+      "available": 29
+    }
+  },
+  "prompt_snapshot": [],
+  "prompt_snapshot_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "schema_version": "a00.offline_session_run.v1",
+  "stage_versions": {
+    "a00.offline.a02_input": "A02-B2-R1",
+    "a00.offline.a08_detection": "A08-B3-R1",
+    "a00.offline.a09_events": "A09-B7-R5",
+    "a00.offline.a10_classification": "A10-B5-R1",
+    "a00.offline.a11_phase": "A11-B7-R1"
+  },
+  "status": "partial_real_offline_chain",
+  "via": "chunks"
+}

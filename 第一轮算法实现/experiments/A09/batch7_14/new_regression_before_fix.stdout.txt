@@ -1,0 +1,438 @@
+FF..FF..FFFFFFFFFFFFFFFFFF                                               [100%]
+=================================== FAILURES ===================================
+_ test_batch7_14_delayed_unpaired_snapshot_rejected_atomically[False-False-replan] _
+
+api = 'replan', seen = False, reverse = False
+
+    @pytest.mark.parametrize("api", ["replan", "replace"])
+    @pytest.mark.parametrize("seen", [False, True])
+    @pytest.mark.parametrize("reverse", [False, True])
+    def test_batch7_14_delayed_unpaired_snapshot_rejected_atomically(api, seen, reverse):
+        ledger, old, fresh = _batch7_14_delayed_success(api, seen)
+        assert ledger.counts().event_units == 1
+        assert ledger.counts().completed_roundtrip == 2
+        assert [g.member_ids for g in ledger.active_reps().bilateral_groups] == [
+            ("rep-L1", "rep-R1")
+        ]
+        before = _batch7_14_observable_state(ledger)
+        late = _send_pairing_snapshot(ledger, api, list(reversed(old)) if reverse else old)
+        after = _batch7_14_observable_state(ledger)
+>       assert late.changed is False
+E       AssertionError: assert True is False
+E        +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-R1', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-4ea3e22420df5a8e1b2f7938',)).changed
+
+tests/unit/A09/test_pairing_revision.py:832: AssertionError
+_ test_batch7_14_delayed_unpaired_snapshot_rejected_atomically[False-False-replace] _
+
+api = 'replace', seen = False, reverse = False
+
+    @pytest.mark.parametrize("api", ["replan", "replace"])
+    @pytest.mark.parametrize("seen", [False, True])
+    @pytest.mark.parametrize("reverse", [False, True])
+    def test_batch7_14_delayed_unpaired_snapshot_rejected_atomically(api, seen, reverse):
+        ledger, old, fresh = _batch7_14_delayed_success(api, seen)
+        assert ledger.counts().event_units == 1
+        assert ledger.counts().completed_roundtrip == 2
+        assert [g.member_ids for g in ledger.active_reps().bilateral_groups] == [
+            ("rep-L1", "rep-R1")
+        ]
+        before = _batch7_14_observable_state(ledger)
+        late = _send_pairing_snapshot(ledger, api, list(reversed(old)) if reverse else old)
+        after = _batch7_14_observable_state(ledger)
+>       assert late.changed is False
+E       AssertionError: assert True is False
+E        +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-R1', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-4ea3e22420df5a8e1b2f7938',)).changed
+
+tests/unit/A09/test_pairing_revision.py:832: AssertionError
+_ test_batch7_14_delayed_unpaired_snapshot_rejected_atomically[True-False-replan] _
+
+api = 'replan', seen = False, reverse = True
+
+    @pytest.mark.parametrize("api", ["replan", "replace"])
+    @pytest.mark.parametrize("seen", [False, True])
+    @pytest.mark.parametrize("reverse", [False, True])
+    def test_batch7_14_delayed_unpaired_snapshot_rejected_atomically(api, seen, reverse):
+        ledger, old, fresh = _batch7_14_delayed_success(api, seen)
+        assert ledger.counts().event_units == 1
+        assert ledger.counts().completed_roundtrip == 2
+        assert [g.member_ids for g in ledger.active_reps().bilateral_groups] == [
+            ("rep-L1", "rep-R1")
+        ]
+        before = _batch7_14_observable_state(ledger)
+        late = _send_pairing_snapshot(ledger, api, list(reversed(old)) if reverse else old)
+        after = _batch7_14_observable_state(ledger)
+>       assert late.changed is False
+E       AssertionError: assert True is False
+E        +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-R1', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-4ea3e22420df5a8e1b2f7938',)).changed
+
+tests/unit/A09/test_pairing_revision.py:832: AssertionError
+_ test_batch7_14_delayed_unpaired_snapshot_rejected_atomically[True-False-replace] _
+
+api = 'replace', seen = False, reverse = True
+
+    @pytest.mark.parametrize("api", ["replan", "replace"])
+    @pytest.mark.parametrize("seen", [False, True])
+    @pytest.mark.parametrize("reverse", [False, True])
+    def test_batch7_14_delayed_unpaired_snapshot_rejected_atomically(api, seen, reverse):
+        ledger, old, fresh = _batch7_14_delayed_success(api, seen)
+        assert ledger.counts().event_units == 1
+        assert ledger.counts().completed_roundtrip == 2
+        assert [g.member_ids for g in ledger.active_reps().bilateral_groups] == [
+            ("rep-L1", "rep-R1")
+        ]
+        before = _batch7_14_observable_state(ledger)
+        late = _send_pairing_snapshot(ledger, api, list(reversed(old)) if reverse else old)
+        after = _batch7_14_observable_state(ledger)
+>       assert late.changed is False
+E       AssertionError: assert True is False
+E        +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-R1', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-4ea3e22420df5a8e1b2f7938',)).changed
+
+tests/unit/A09/test_pairing_revision.py:832: AssertionError
+_ test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replan-bool_revision] _
+
+variant = 'bool_revision', api = 'replan'
+
+    @pytest.mark.parametrize("variant", sorted(_BATCH7_14_UNPAIRED_VARIANTS))
+    @pytest.mark.parametrize("api", ["replan", "replace"])
+    def test_batch7_14_unpaired_snapshot_identity_side_revision_validation(variant, api):
+        expected_reason, _, _ = _BATCH7_14_UNPAIRED_VARIANTS[variant]
+        ledger, old, fresh = _batch7_14_delayed_success(api, False)
+        mutated = _batch7_14_mutated_unpaired(old, variant)
+        before = _batch7_14_observable_state(ledger)
+        rejected = _send_pairing_snapshot(ledger, api, mutated)
+        after = _batch7_14_observable_state(ledger)
+>       assert rejected.changed is False
+E       AssertionError: assert True is False
+E        +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-R1', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-4ea3e22420df5a8e1b2f7938',)).changed
+
+tests/unit/A09/test_pairing_revision.py:901: AssertionError
+_ test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replan-declaration_conflict] _
+
+variant = 'declaration_conflict', api = 'replan'
+
+    @pytest.mark.parametrize("variant", sorted(_BATCH7_14_UNPAIRED_VARIANTS))
+    @pytest.mark.parametrize("api", ["replan", "replace"])
+    def test_batch7_14_unpaired_snapshot_identity_side_revision_validation(variant, api):
+        expected_reason, _, _ = _BATCH7_14_UNPAIRED_VARIANTS[variant]
+        ledger, old, fresh = _batch7_14_delayed_success(api, False)
+        mutated = _batch7_14_mutated_unpaired(old, variant)
+        before = _batch7_14_observable_state(ledger)
+        rejected = _send_pairing_snapshot(ledger, api, mutated)
+        after = _batch7_14_observable_state(ledger)
+>       assert rejected.changed is False
+E       AssertionError: assert True is False
+E        +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-R1', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-4ea3e22420df5a8e1b2f7938',)).changed
+
+tests/unit/A09/test_pairing_revision.py:901: AssertionError
+_ test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replan-missing_member_roles] _
+
+variant = 'missing_member_roles', api = 'replan'
+
+    @pytest.mark.parametrize("variant", sorted(_BATCH7_14_UNPAIRED_VARIANTS))
+    @pytest.mark.parametrize("api", ["replan", "replace"])
+    def test_batch7_14_unpaired_snapshot_identity_side_revision_validation(variant, api):
+        expected_reason, _, _ = _BATCH7_14_UNPAIRED_VARIANTS[variant]
+        ledger, old, fresh = _batch7_14_delayed_success(api, False)
+        mutated = _batch7_14_mutated_unpaired(old, variant)
+        before = _batch7_14_observable_state(ledger)
+        rejected = _send_pairing_snapshot(ledger, api, mutated)
+        after = _batch7_14_observable_state(ledger)
+>       assert rejected.changed is False
+E       AssertionError: assert True is False
+E        +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-R1', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-4ea3e22420df5a8e1b2f7938',)).changed
+
+tests/unit/A09/test_pairing_revision.py:901: AssertionError
+_ test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replan-missing_revision] _
+
+variant = 'missing_revision', api = 'replan'
+
+    @pytest.mark.parametrize("variant", sorted(_BATCH7_14_UNPAIRED_VARIANTS))
+    @pytest.mark.parametrize("api", ["replan", "replace"])
+    def test_batch7_14_unpaired_snapshot_identity_side_revision_validation(variant, api):
+        expected_reason, _, _ = _BATCH7_14_UNPAIRED_VARIANTS[variant]
+        ledger, old, fresh = _batch7_14_delayed_success(api, False)
+        mutated = _batch7_14_mutated_unpaired(old, variant)
+        before = _batch7_14_observable_state(ledger)
+        rejected = _send_pairing_snapshot(ledger, api, mutated)
+        after = _batch7_14_observable_state(ledger)
+>       assert rejected.changed is False
+E       AssertionError: assert True is False
+E        +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-R1', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-4ea3e22420df5a8e1b2f7938',)).changed
+
+tests/unit/A09/test_pairing_revision.py:901: AssertionError
+_ test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replan-missing_side] _
+
+variant = 'missing_side', api = 'replan'
+
+    @pytest.mark.parametrize("variant", sorted(_BATCH7_14_UNPAIRED_VARIANTS))
+    @pytest.mark.parametrize("api", ["replan", "replace"])
+    def test_batch7_14_unpaired_snapshot_identity_side_revision_validation(variant, api):
+        expected_reason, _, _ = _BATCH7_14_UNPAIRED_VARIANTS[variant]
+        ledger, old, fresh = _batch7_14_delayed_success(api, False)
+        mutated = _batch7_14_mutated_unpaired(old, variant)
+        before = _batch7_14_observable_state(ledger)
+        rejected = _send_pairing_snapshot(ledger, api, mutated)
+        after = _batch7_14_observable_state(ledger)
+>       assert rejected.changed is False
+E       AssertionError: assert True is False
+E        +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-R1', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-4ea3e22420df5a8e1b2f7938',)).changed
+
+tests/unit/A09/test_pairing_revision.py:901: AssertionError
+_ test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replan-renamed_member] _
+
+variant = 'renamed_member', api = 'replan'
+
+    @pytest.mark.parametrize("variant", sorted(_BATCH7_14_UNPAIRED_VARIANTS))
+    @pytest.mark.parametrize("api", ["replan", "replace"])
+    def test_batch7_14_unpaired_snapshot_identity_side_revision_validation(variant, api):
+        expected_reason, _, _ = _BATCH7_14_UNPAIRED_VARIANTS[variant]
+        ledger, old, fresh = _batch7_14_delayed_success(api, False)
+        mutated = _batch7_14_mutated_unpaired(old, variant)
+        before = _batch7_14_observable_state(ledger)
+        rejected = _send_pairing_snapshot(ledger, api, mutated)
+        after = _batch7_14_observable_state(ledger)
+>       assert rejected.changed is False
+E       AssertionError: assert True is False
+E        +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-R1', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-4ea3e22420df5a8e1b2f7938',)).changed
+
+tests/unit/A09/test_pairing_revision.py:901: AssertionError
+_ test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replan-right_revision] _
+
+variant = 'right_revision', api = 'replan'
+
+    @pytest.mark.parametrize("variant", sorted(_BATCH7_14_UNPAIRED_VARIANTS))
+    @pytest.mark.parametrize("api", ["replan", "replace"])
+    def test_batch7_14_unpaired_snapshot_identity_side_revision_validation(variant, api):
+        expected_reason, _, _ = _BATCH7_14_UNPAIRED_VARIANTS[variant]
+        ledger, old, fresh = _batch7_14_delayed_success(api, False)
+        mutated = _batch7_14_mutated_unpaired(old, variant)
+        before = _batch7_14_observable_state(ledger)
+        rejected = _send_pairing_snapshot(ledger, api, mutated)
+        after = _batch7_14_observable_state(ledger)
+>       assert rejected.changed is False
+E       AssertionError: assert True is False
+E        +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-R1', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-4ea3e22420df5a8e1b2f7938',)).changed
+
+tests/unit/A09/test_pairing_revision.py:901: AssertionError
+_ test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replan-string_revision] _
+
+variant = 'string_revision', api = 'replan'
+
+    @pytest.mark.parametrize("variant", sorted(_BATCH7_14_UNPAIRED_VARIANTS))
+    @pytest.mark.parametrize("api", ["replan", "replace"])
+    def test_batch7_14_unpaired_snapshot_identity_side_revision_validation(variant, api):
+        expected_reason, _, _ = _BATCH7_14_UNPAIRED_VARIANTS[variant]
+        ledger, old, fresh = _batch7_14_delayed_success(api, False)
+        mutated = _batch7_14_mutated_unpaired(old, variant)
+        before = _batch7_14_observable_state(ledger)
+        rejected = _send_pairing_snapshot(ledger, api, mutated)
+        after = _batch7_14_observable_state(ledger)
+>       assert rejected.changed is False
+E       AssertionError: assert True is False
+E        +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-R1', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-4ea3e22420df5a8e1b2f7938',)).changed
+
+tests/unit/A09/test_pairing_revision.py:901: AssertionError
+_ test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replan-wrong_side] _
+
+variant = 'wrong_side', api = 'replan'
+
+    @pytest.mark.parametrize("variant", sorted(_BATCH7_14_UNPAIRED_VARIANTS))
+    @pytest.mark.parametrize("api", ["replan", "replace"])
+    def test_batch7_14_unpaired_snapshot_identity_side_revision_validation(variant, api):
+        expected_reason, _, _ = _BATCH7_14_UNPAIRED_VARIANTS[variant]
+        ledger, old, fresh = _batch7_14_delayed_success(api, False)
+        mutated = _batch7_14_mutated_unpaired(old, variant)
+        before = _batch7_14_observable_state(ledger)
+        rejected = _send_pairing_snapshot(ledger, api, mutated)
+        after = _batch7_14_observable_state(ledger)
+>       assert rejected.changed is False
+E       AssertionError: assert True is False
+E        +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-R1', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-4ea3e22420df5a8e1b2f7938',)).changed
+
+tests/unit/A09/test_pairing_revision.py:901: AssertionError
+_ test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replace-bool_revision] _
+
+variant = 'bool_revision', api = 'replace'
+
+    @pytest.mark.parametrize("variant", sorted(_BATCH7_14_UNPAIRED_VARIANTS))
+    @pytest.mark.parametrize("api", ["replan", "replace"])
+    def test_batch7_14_unpaired_snapshot_identity_side_revision_validation(variant, api):
+        expected_reason, _, _ = _BATCH7_14_UNPAIRED_VARIANTS[variant]
+        ledger, old, fresh = _batch7_14_delayed_success(api, False)
+        mutated = _batch7_14_mutated_unpaired(old, variant)
+        before = _batch7_14_observable_state(ledger)
+        rejected = _send_pairing_snapshot(ledger, api, mutated)
+        after = _batch7_14_observable_state(ledger)
+>       assert rejected.changed is False
+E       AssertionError: assert True is False
+E        +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-R1', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-4ea3e22420df5a8e1b2f7938',)).changed
+
+tests/unit/A09/test_pairing_revision.py:901: AssertionError
+_ test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replace-declaration_conflict] _
+
+variant = 'declaration_conflict', api = 'replace'
+
+    @pytest.mark.parametrize("variant", sorted(_BATCH7_14_UNPAIRED_VARIANTS))
+    @pytest.mark.parametrize("api", ["replan", "replace"])
+    def test_batch7_14_unpaired_snapshot_identity_side_revision_validation(variant, api):
+        expected_reason, _, _ = _BATCH7_14_UNPAIRED_VARIANTS[variant]
+        ledger, old, fresh = _batch7_14_delayed_success(api, False)
+        mutated = _batch7_14_mutated_unpaired(old, variant)
+        before = _batch7_14_observable_state(ledger)
+        rejected = _send_pairing_snapshot(ledger, api, mutated)
+        after = _batch7_14_observable_state(ledger)
+>       assert rejected.changed is False
+E       AssertionError: assert True is False
+E        +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-R1', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-4ea3e22420df5a8e1b2f7938',)).changed
+
+tests/unit/A09/test_pairing_revision.py:901: AssertionError
+_ test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replace-missing_member_roles] _
+
+variant = 'missing_member_roles', api = 'replace'
+
+    @pytest.mark.parametrize("variant", sorted(_BATCH7_14_UNPAIRED_VARIANTS))
+    @pytest.mark.parametrize("api", ["replan", "replace"])
+    def test_batch7_14_unpaired_snapshot_identity_side_revision_validation(variant, api):
+        expected_reason, _, _ = _BATCH7_14_UNPAIRED_VARIANTS[variant]
+        ledger, old, fresh = _batch7_14_delayed_success(api, False)
+        mutated = _batch7_14_mutated_unpaired(old, variant)
+        before = _batch7_14_observable_state(ledger)
+        rejected = _send_pairing_snapshot(ledger, api, mutated)
+        after = _batch7_14_observable_state(ledger)
+>       assert rejected.changed is False
+E       AssertionError: assert True is False
+E        +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-R1', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-4ea3e22420df5a8e1b2f7938',)).changed
+
+tests/unit/A09/test_pairing_revision.py:901: AssertionError
+_ test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replace-missing_revision] _
+
+variant = 'missing_revision', api = 'replace'
+
+    @pytest.mark.parametrize("variant", sorted(_BATCH7_14_UNPAIRED_VARIANTS))
+    @pytest.mark.parametrize("api", ["replan", "replace"])
+    def test_batch7_14_unpaired_snapshot_identity_side_revision_validation(variant, api):
+        expected_reason, _, _ = _BATCH7_14_UNPAIRED_VARIANTS[variant]
+        ledger, old, fresh = _batch7_14_delayed_success(api, False)
+        mutated = _batch7_14_mutated_unpaired(old, variant)
+        before = _batch7_14_observable_state(ledger)
+        rejected = _send_pairing_snapshot(ledger, api, mutated)
+        after = _batch7_14_observable_state(ledger)
+>       assert rejected.changed is False
+E       AssertionError: assert True is False
+E        +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-R1', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-4ea3e22420df5a8e1b2f7938',)).changed
+
+tests/unit/A09/test_pairing_revision.py:901: AssertionError
+_ test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replace-missing_side] _
+
+variant = 'missing_side', api = 'replace'
+
+    @pytest.mark.parametrize("variant", sorted(_BATCH7_14_UNPAIRED_VARIANTS))
+    @pytest.mark.parametrize("api", ["replan", "replace"])
+    def test_batch7_14_unpaired_snapshot_identity_side_revision_validation(variant, api):
+        expected_reason, _, _ = _BATCH7_14_UNPAIRED_VARIANTS[variant]
+        ledger, old, fresh = _batch7_14_delayed_success(api, False)
+        mutated = _batch7_14_mutated_unpaired(old, variant)
+        before = _batch7_14_observable_state(ledger)
+        rejected = _send_pairing_snapshot(ledger, api, mutated)
+        after = _batch7_14_observable_state(ledger)
+>       assert rejected.changed is False
+E       AssertionError: assert True is False
+E        +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-R1', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-4ea3e22420df5a8e1b2f7938',)).changed
+
+tests/unit/A09/test_pairing_revision.py:901: AssertionError
+_ test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replace-renamed_member] _
+
+variant = 'renamed_member', api = 'replace'
+
+    @pytest.mark.parametrize("variant", sorted(_BATCH7_14_UNPAIRED_VARIANTS))
+    @pytest.mark.parametrize("api", ["replan", "replace"])
+    def test_batch7_14_unpaired_snapshot_identity_side_revision_validation(variant, api):
+        expected_reason, _, _ = _BATCH7_14_UNPAIRED_VARIANTS[variant]
+        ledger, old, fresh = _batch7_14_delayed_success(api, False)
+        mutated = _batch7_14_mutated_unpaired(old, variant)
+        before = _batch7_14_observable_state(ledger)
+        rejected = _send_pairing_snapshot(ledger, api, mutated)
+        after = _batch7_14_observable_state(ledger)
+>       assert rejected.changed is False
+E       AssertionError: assert True is False
+E        +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-R1', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-4ea3e22420df5a8e1b2f7938',)).changed
+
+tests/unit/A09/test_pairing_revision.py:901: AssertionError
+_ test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replace-right_revision] _
+
+variant = 'right_revision', api = 'replace'
+
+    @pytest.mark.parametrize("variant", sorted(_BATCH7_14_UNPAIRED_VARIANTS))
+    @pytest.mark.parametrize("api", ["replan", "replace"])
+    def test_batch7_14_unpaired_snapshot_identity_side_revision_validation(variant, api):
+        expected_reason, _, _ = _BATCH7_14_UNPAIRED_VARIANTS[variant]
+        ledger, old, fresh = _batch7_14_delayed_success(api, False)
+        mutated = _batch7_14_mutated_unpaired(old, variant)
+        before = _batch7_14_observable_state(ledger)
+        rejected = _send_pairing_snapshot(ledger, api, mutated)
+        after = _batch7_14_observable_state(ledger)
+>       assert rejected.changed is False
+E       AssertionError: assert True is False
+E        +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-R1', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-4ea3e22420df5a8e1b2f7938',)).changed
+
+tests/unit/A09/test_pairing_revision.py:901: AssertionError
+_ test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replace-string_revision] _
+
+variant = 'string_revision', api = 'replace'
+
+    @pytest.mark.parametrize("variant", sorted(_BATCH7_14_UNPAIRED_VARIANTS))
+    @pytest.mark.parametrize("api", ["replan", "replace"])
+    def test_batch7_14_unpaired_snapshot_identity_side_revision_validation(variant, api):
+        expected_reason, _, _ = _BATCH7_14_UNPAIRED_VARIANTS[variant]
+        ledger, old, fresh = _batch7_14_delayed_success(api, False)
+        mutated = _batch7_14_mutated_unpaired(old, variant)
+        before = _batch7_14_observable_state(ledger)
+        rejected = _send_pairing_snapshot(ledger, api, mutated)
+        after = _batch7_14_observable_state(ledger)
+>       assert rejected.changed is False
+E       AssertionError: assert True is False
+E        +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-R1', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-4ea3e22420df5a8e1b2f7938',)).changed
+
+tests/unit/A09/test_pairing_revision.py:901: AssertionError
+_ test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replace-wrong_side] _
+
+variant = 'wrong_side', api = 'replace'
+
+    @pytest.mark.parametrize("variant", sorted(_BATCH7_14_UNPAIRED_VARIANTS))
+    @pytest.mark.parametrize("api", ["replan", "replace"])
+    def test_batch7_14_unpaired_snapshot_identity_side_revision_validation(variant, api):
+        expected_reason, _, _ = _BATCH7_14_UNPAIRED_VARIANTS[variant]
+        ledger, old, fresh = _batch7_14_delayed_success(api, False)
+        mutated = _batch7_14_mutated_unpaired(old, variant)
+        before = _batch7_14_observable_state(ledger)
+        rejected = _send_pairing_snapshot(ledger, api, mutated)
+        after = _batch7_14_observable_state(ledger)
+>       assert rejected.changed is False
+E       AssertionError: assert True is False
+E        +  where True = LedgerResult(operation='replan_pairing_receipts', changed=True, events=(RepetitionEvent(id='rep-R1', revision=1, sessi...fs=(), alternating_relations=(), new_alternating_ids=(), superseded_group_ids=('bil-bg-a15-4ea3e22420df5a8e1b2f7938',)).changed
+
+tests/unit/A09/test_pairing_revision.py:901: AssertionError
+=========================== short test summary info ============================
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_14_delayed_unpaired_snapshot_rejected_atomically[False-False-replan]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_14_delayed_unpaired_snapshot_rejected_atomically[False-False-replace]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_14_delayed_unpaired_snapshot_rejected_atomically[True-False-replan]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_14_delayed_unpaired_snapshot_rejected_atomically[True-False-replace]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replan-bool_revision]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replan-declaration_conflict]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replan-missing_member_roles]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replan-missing_revision]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replan-missing_side]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replan-renamed_member]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replan-right_revision]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replan-string_revision]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replan-wrong_side]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replace-bool_revision]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replace-declaration_conflict]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replace-missing_member_roles]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replace-missing_revision]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replace-missing_side]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replace-renamed_member]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replace-right_revision]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replace-string_revision]
+FAILED tests/unit/A09/test_pairing_revision.py::test_batch7_14_unpaired_snapshot_identity_side_revision_validation[replace-wrong_side]
+22 failed, 4 passed, 40 deselected in 0.34s

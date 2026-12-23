@@ -17,8 +17,14 @@ import { isClose } from "../src/compare.mjs";
 
 const E = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const REF_REL = "experiments/A17/7c/python_reference_7c.v1.json";
-const OUT_REL = "experiments/A17/7c/node_7c_prompt_result.json";
-const PARITY_REL = "experiments/A17/7c/parity_7c_result.json";
+const EVIDENCE_DIR = process.env.A17_EVIDENCE_DIR
+  ? path.resolve(E, process.env.A17_EVIDENCE_DIR)
+  : path.join(E, "experiments/A17/7c");
+fs.mkdirSync(EVIDENCE_DIR, { recursive: true });
+const OUT_ABS = path.join(EVIDENCE_DIR, "node_7c_prompt_result.json");
+const PARITY_ABS = path.join(EVIDENCE_DIR, "parity_7c_result.json");
+const OUT_REL = path.relative(E, OUT_ABS);
+const PARITY_REL = path.relative(E, PARITY_ABS);
 const ref = JSON.parse(fs.readFileSync(path.join(E, REF_REL), "utf8"));
 const tol = { rtol: 1e-9, atol: 1e-12 };
 
@@ -161,7 +167,7 @@ const nodeOut = {
   audio_log: audio.audioLog(),
   audio_spoken_ids: audio.spokenIds(),
 };
-fs.writeFileSync(path.join(E, OUT_REL), JSON.stringify(nodeOut, null, 2) + "\n");
+fs.writeFileSync(OUT_ABS, JSON.stringify(nodeOut, null, 2) + "\n");
 const parity = {
   schema_version: "a17.7c.prompt_parity.v1",
   delivery_version: "A17-B7C-R1",
@@ -172,7 +178,7 @@ const parity = {
   summary,
   scope_note: "prompt suppression / history / audio dedupe only; no takeover is enabled by this parity run",
 };
-fs.writeFileSync(path.join(E, PARITY_REL), JSON.stringify(parity, null, 2) + "\n");
+fs.writeFileSync(PARITY_ABS, JSON.stringify(parity, null, 2) + "\n");
 console.log(JSON.stringify({
   out: PARITY_REL, node_version: process.version,
   total_checks: summary.total_checks, passed: summary.passed, failed: summary.failed, ok: summary.ok,

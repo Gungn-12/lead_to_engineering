@@ -1,0 +1,807 @@
+..............FFFFFFFF..F.F.FF.FFF.                                      [100%]
+=================================== FAILURES ===================================
+_ test_downsampled_declared_rates_rejected_before_detection[offline-channels0] _
+
+channels = ('emg',), via = 'offline'
+
+    @pytest.mark.parametrize("channels", [("emg",), ("imu",), ("flex",), ("emg", "imu", "flex")])
+    @pytest.mark.parametrize("via", ["offline", "chunks"])
+    def test_downsampled_declared_rates_rejected_before_detection(channels, via) -> None:
+        entry = datasets.build_manifest().sessions[1]
+        loaded = acquisition.load_session(entry.session_source(), mode="csv")
+        streams = dict(loaded.streams)
+        for channel in channels:
+            streams[channel] = _half_native_stream(streams[channel])
+        coverage = {name: replace(cov, sample_count=len(streams[name].values))
+                    for name, cov in loaded.coverage.items()}
+>       _guard_call(entry, replace(loaded, streams=streams, coverage=coverage), via, "sample_rate_hz")
+
+tests/pipeline/test_offline_assembly.py:354: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/pipeline/test_offline_assembly.py:339: in _guard_call
+    build_offline_assembly().run_session(entry, via=via)
+smartmuscle/pipeline/offline_assembly.py:826: in run_session
+    candidate_raw = self._run_detection(state, via)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1169: in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1173: in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <MagicMock name='_run_detection' id='481857362240'>
+args = ({'alignment_summary': {'channels': {'emg': {'available_at_ms': 360000.0, 'coverage_first_sample_index': 0, 'coverage_..._时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估')), ...}, 'offline')
+kwargs = {}, effect = AssertionError('A08 must not be called')
+
+    def _execute_mock_call(self, /, *args, **kwargs):
+        # separate from _increment_mock_call so that awaited functions are
+        # executed separately from their call, also AsyncMock overrides this method
+    
+        effect = self.side_effect
+        if effect is not None:
+            if _is_exception(effect):
+>               raise effect
+E               AssertionError: A08 must not be called
+
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1228: AssertionError
+_ test_downsampled_declared_rates_rejected_before_detection[offline-channels1] _
+
+channels = ('imu',), via = 'offline'
+
+    @pytest.mark.parametrize("channels", [("emg",), ("imu",), ("flex",), ("emg", "imu", "flex")])
+    @pytest.mark.parametrize("via", ["offline", "chunks"])
+    def test_downsampled_declared_rates_rejected_before_detection(channels, via) -> None:
+        entry = datasets.build_manifest().sessions[1]
+        loaded = acquisition.load_session(entry.session_source(), mode="csv")
+        streams = dict(loaded.streams)
+        for channel in channels:
+            streams[channel] = _half_native_stream(streams[channel])
+        coverage = {name: replace(cov, sample_count=len(streams[name].values))
+                    for name, cov in loaded.coverage.items()}
+>       _guard_call(entry, replace(loaded, streams=streams, coverage=coverage), via, "sample_rate_hz")
+
+tests/pipeline/test_offline_assembly.py:354: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/pipeline/test_offline_assembly.py:339: in _guard_call
+    build_offline_assembly().run_session(entry, via=via)
+smartmuscle/pipeline/offline_assembly.py:826: in run_session
+    candidate_raw = self._run_detection(state, via)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1169: in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1173: in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <MagicMock name='_run_detection' id='481852341760'>
+args = ({'alignment_summary': {'channels': {'emg': {'available_at_ms': 360000.0, 'coverage_first_sample_index': 0, 'coverage_..._时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估')), ...}, 'offline')
+kwargs = {}, effect = AssertionError('A08 must not be called')
+
+    def _execute_mock_call(self, /, *args, **kwargs):
+        # separate from _increment_mock_call so that awaited functions are
+        # executed separately from their call, also AsyncMock overrides this method
+    
+        effect = self.side_effect
+        if effect is not None:
+            if _is_exception(effect):
+>               raise effect
+E               AssertionError: A08 must not be called
+
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1228: AssertionError
+_ test_downsampled_declared_rates_rejected_before_detection[offline-channels2] _
+
+channels = ('flex',), via = 'offline'
+
+    @pytest.mark.parametrize("channels", [("emg",), ("imu",), ("flex",), ("emg", "imu", "flex")])
+    @pytest.mark.parametrize("via", ["offline", "chunks"])
+    def test_downsampled_declared_rates_rejected_before_detection(channels, via) -> None:
+        entry = datasets.build_manifest().sessions[1]
+        loaded = acquisition.load_session(entry.session_source(), mode="csv")
+        streams = dict(loaded.streams)
+        for channel in channels:
+            streams[channel] = _half_native_stream(streams[channel])
+        coverage = {name: replace(cov, sample_count=len(streams[name].values))
+                    for name, cov in loaded.coverage.items()}
+>       _guard_call(entry, replace(loaded, streams=streams, coverage=coverage), via, "sample_rate_hz")
+
+tests/pipeline/test_offline_assembly.py:354: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/pipeline/test_offline_assembly.py:339: in _guard_call
+    build_offline_assembly().run_session(entry, via=via)
+smartmuscle/pipeline/offline_assembly.py:826: in run_session
+    candidate_raw = self._run_detection(state, via)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1169: in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1173: in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <MagicMock name='_run_detection' id='481852341760'>
+args = ({'alignment_summary': {'channels': {'emg': {'available_at_ms': 360000.0, 'coverage_first_sample_index': 0, 'coverage_..._时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估')), ...}, 'offline')
+kwargs = {}, effect = AssertionError('A08 must not be called')
+
+    def _execute_mock_call(self, /, *args, **kwargs):
+        # separate from _increment_mock_call so that awaited functions are
+        # executed separately from their call, also AsyncMock overrides this method
+    
+        effect = self.side_effect
+        if effect is not None:
+            if _is_exception(effect):
+>               raise effect
+E               AssertionError: A08 must not be called
+
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1228: AssertionError
+_ test_downsampled_declared_rates_rejected_before_detection[offline-channels3] _
+
+channels = ('emg', 'imu', 'flex'), via = 'offline'
+
+    @pytest.mark.parametrize("channels", [("emg",), ("imu",), ("flex",), ("emg", "imu", "flex")])
+    @pytest.mark.parametrize("via", ["offline", "chunks"])
+    def test_downsampled_declared_rates_rejected_before_detection(channels, via) -> None:
+        entry = datasets.build_manifest().sessions[1]
+        loaded = acquisition.load_session(entry.session_source(), mode="csv")
+        streams = dict(loaded.streams)
+        for channel in channels:
+            streams[channel] = _half_native_stream(streams[channel])
+        coverage = {name: replace(cov, sample_count=len(streams[name].values))
+                    for name, cov in loaded.coverage.items()}
+>       _guard_call(entry, replace(loaded, streams=streams, coverage=coverage), via, "sample_rate_hz")
+
+tests/pipeline/test_offline_assembly.py:354: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/pipeline/test_offline_assembly.py:339: in _guard_call
+    build_offline_assembly().run_session(entry, via=via)
+smartmuscle/pipeline/offline_assembly.py:826: in run_session
+    candidate_raw = self._run_detection(state, via)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1169: in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1173: in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <MagicMock name='_run_detection' id='481852341760'>
+args = ({'alignment_summary': {'channels': {'emg': {'available_at_ms': 360000.0, 'coverage_first_sample_index': 0, 'coverage_..._时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估')), ...}, 'offline')
+kwargs = {}, effect = AssertionError('A08 must not be called')
+
+    def _execute_mock_call(self, /, *args, **kwargs):
+        # separate from _increment_mock_call so that awaited functions are
+        # executed separately from their call, also AsyncMock overrides this method
+    
+        effect = self.side_effect
+        if effect is not None:
+            if _is_exception(effect):
+>               raise effect
+E               AssertionError: A08 must not be called
+
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1228: AssertionError
+_ test_downsampled_declared_rates_rejected_before_detection[chunks-channels0] __
+
+channels = ('emg',), via = 'chunks'
+
+    @pytest.mark.parametrize("channels", [("emg",), ("imu",), ("flex",), ("emg", "imu", "flex")])
+    @pytest.mark.parametrize("via", ["offline", "chunks"])
+    def test_downsampled_declared_rates_rejected_before_detection(channels, via) -> None:
+        entry = datasets.build_manifest().sessions[1]
+        loaded = acquisition.load_session(entry.session_source(), mode="csv")
+        streams = dict(loaded.streams)
+        for channel in channels:
+            streams[channel] = _half_native_stream(streams[channel])
+        coverage = {name: replace(cov, sample_count=len(streams[name].values))
+                    for name, cov in loaded.coverage.items()}
+>       _guard_call(entry, replace(loaded, streams=streams, coverage=coverage), via, "sample_rate_hz")
+
+tests/pipeline/test_offline_assembly.py:354: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/pipeline/test_offline_assembly.py:339: in _guard_call
+    build_offline_assembly().run_session(entry, via=via)
+smartmuscle/pipeline/offline_assembly.py:826: in run_session
+    candidate_raw = self._run_detection(state, via)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1169: in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1173: in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <MagicMock name='_run_detection' id='481857359216'>
+args = ({'alignment_summary': {'channels': {'emg': {'available_at_ms': 360000.0, 'coverage_first_sample_index': 0, 'coverage_...作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估')), ...}, 'chunks')
+kwargs = {}, effect = AssertionError('A08 must not be called')
+
+    def _execute_mock_call(self, /, *args, **kwargs):
+        # separate from _increment_mock_call so that awaited functions are
+        # executed separately from their call, also AsyncMock overrides this method
+    
+        effect = self.side_effect
+        if effect is not None:
+            if _is_exception(effect):
+>               raise effect
+E               AssertionError: A08 must not be called
+
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1228: AssertionError
+_ test_downsampled_declared_rates_rejected_before_detection[chunks-channels1] __
+
+channels = ('imu',), via = 'chunks'
+
+    @pytest.mark.parametrize("channels", [("emg",), ("imu",), ("flex",), ("emg", "imu", "flex")])
+    @pytest.mark.parametrize("via", ["offline", "chunks"])
+    def test_downsampled_declared_rates_rejected_before_detection(channels, via) -> None:
+        entry = datasets.build_manifest().sessions[1]
+        loaded = acquisition.load_session(entry.session_source(), mode="csv")
+        streams = dict(loaded.streams)
+        for channel in channels:
+            streams[channel] = _half_native_stream(streams[channel])
+        coverage = {name: replace(cov, sample_count=len(streams[name].values))
+                    for name, cov in loaded.coverage.items()}
+>       _guard_call(entry, replace(loaded, streams=streams, coverage=coverage), via, "sample_rate_hz")
+
+tests/pipeline/test_offline_assembly.py:354: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/pipeline/test_offline_assembly.py:339: in _guard_call
+    build_offline_assembly().run_session(entry, via=via)
+smartmuscle/pipeline/offline_assembly.py:826: in run_session
+    candidate_raw = self._run_detection(state, via)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1169: in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1173: in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <MagicMock name='_run_detection' id='481857357536'>
+args = ({'alignment_summary': {'channels': {'emg': {'available_at_ms': 360000.0, 'coverage_first_sample_index': 0, 'coverage_...作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估')), ...}, 'chunks')
+kwargs = {}, effect = AssertionError('A08 must not be called')
+
+    def _execute_mock_call(self, /, *args, **kwargs):
+        # separate from _increment_mock_call so that awaited functions are
+        # executed separately from their call, also AsyncMock overrides this method
+    
+        effect = self.side_effect
+        if effect is not None:
+            if _is_exception(effect):
+>               raise effect
+E               AssertionError: A08 must not be called
+
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1228: AssertionError
+_ test_downsampled_declared_rates_rejected_before_detection[chunks-channels2] __
+
+channels = ('flex',), via = 'chunks'
+
+    @pytest.mark.parametrize("channels", [("emg",), ("imu",), ("flex",), ("emg", "imu", "flex")])
+    @pytest.mark.parametrize("via", ["offline", "chunks"])
+    def test_downsampled_declared_rates_rejected_before_detection(channels, via) -> None:
+        entry = datasets.build_manifest().sessions[1]
+        loaded = acquisition.load_session(entry.session_source(), mode="csv")
+        streams = dict(loaded.streams)
+        for channel in channels:
+            streams[channel] = _half_native_stream(streams[channel])
+        coverage = {name: replace(cov, sample_count=len(streams[name].values))
+                    for name, cov in loaded.coverage.items()}
+>       _guard_call(entry, replace(loaded, streams=streams, coverage=coverage), via, "sample_rate_hz")
+
+tests/pipeline/test_offline_assembly.py:354: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/pipeline/test_offline_assembly.py:339: in _guard_call
+    build_offline_assembly().run_session(entry, via=via)
+smartmuscle/pipeline/offline_assembly.py:826: in run_session
+    candidate_raw = self._run_detection(state, via)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1169: in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1173: in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <MagicMock name='_run_detection' id='481857359216'>
+args = ({'alignment_summary': {'channels': {'emg': {'available_at_ms': 360000.0, 'coverage_first_sample_index': 0, 'coverage_...作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估')), ...}, 'chunks')
+kwargs = {}, effect = AssertionError('A08 must not be called')
+
+    def _execute_mock_call(self, /, *args, **kwargs):
+        # separate from _increment_mock_call so that awaited functions are
+        # executed separately from their call, also AsyncMock overrides this method
+    
+        effect = self.side_effect
+        if effect is not None:
+            if _is_exception(effect):
+>               raise effect
+E               AssertionError: A08 must not be called
+
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1228: AssertionError
+_ test_downsampled_declared_rates_rejected_before_detection[chunks-channels3] __
+
+channels = ('emg', 'imu', 'flex'), via = 'chunks'
+
+    @pytest.mark.parametrize("channels", [("emg",), ("imu",), ("flex",), ("emg", "imu", "flex")])
+    @pytest.mark.parametrize("via", ["offline", "chunks"])
+    def test_downsampled_declared_rates_rejected_before_detection(channels, via) -> None:
+        entry = datasets.build_manifest().sessions[1]
+        loaded = acquisition.load_session(entry.session_source(), mode="csv")
+        streams = dict(loaded.streams)
+        for channel in channels:
+            streams[channel] = _half_native_stream(streams[channel])
+        coverage = {name: replace(cov, sample_count=len(streams[name].values))
+                    for name, cov in loaded.coverage.items()}
+>       _guard_call(entry, replace(loaded, streams=streams, coverage=coverage), via, "sample_rate_hz")
+
+tests/pipeline/test_offline_assembly.py:354: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/pipeline/test_offline_assembly.py:339: in _guard_call
+    build_offline_assembly().run_session(entry, via=via)
+smartmuscle/pipeline/offline_assembly.py:826: in run_session
+    candidate_raw = self._run_detection(state, via)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1169: in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1173: in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <MagicMock name='_run_detection' id='481857357536'>
+args = ({'alignment_summary': {'channels': {'emg': {'available_at_ms': 360000.0, 'coverage_first_sample_index': 0, 'coverage_...作_时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估')), ...}, 'chunks')
+kwargs = {}, effect = AssertionError('A08 must not be called')
+
+    def _execute_mock_call(self, /, *args, **kwargs):
+        # separate from _increment_mock_call so that awaited functions are
+        # executed separately from their call, also AsyncMock overrides this method
+    
+        effect = self.side_effect
+        if effect is not None:
+            if _is_exception(effect):
+>               raise effect
+E               AssertionError: A08 must not be called
+
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1228: AssertionError
+___________ test_nonfinite_or_nonpositive_sample_rate_rejected[0.0] ____________
+
+bad_rate = 0.0
+
+    @pytest.mark.parametrize("bad_rate", [float("nan"), float("inf"), 0.0, -100.0, None])
+    def test_nonfinite_or_nonpositive_sample_rate_rejected(bad_rate) -> None:
+        entry = datasets.build_manifest().sessions[1]
+        loaded = acquisition.load_session(entry.session_source(), mode="csv")
+        streams = dict(loaded.streams)
+        streams["imu"] = replace(streams["imu"], sample_rate_hz=bad_rate)
+>       _guard_call(entry, replace(loaded, streams=streams), "offline", "imu")
+
+tests/pipeline/test_offline_assembly.py:363: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/pipeline/test_offline_assembly.py:339: in _guard_call
+    build_offline_assembly().run_session(entry, via=via)
+smartmuscle/pipeline/offline_assembly.py:823: in run_session
+    state.update(self._call(OFFLINE_STAGE_ORDER[0], state, "offline.A02_load"))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:804: in _call
+    output = binding.handler(message, context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:624: in a02
+    clock = validate_offline_clock(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+streams = {'emg': NativeStream(channel='emg', sample_rate_hz=500.0, axes=1, axis_names=('emg_uV',), units=('uV',), seq=(0, 1, 2,...False, False, False), stream_id='SIM02:curl:imu:csv', clock_segment_id=None, filtered=False, seq_source='csv_ordinal')}
+
+    def validate_offline_clock(
+        streams: Mapping[str, Any],
+        *,
+        allow_verified_positive_jump: bool = False,
+        verified_positive_jumps_ms: Iterable[float] = (),
+    ) -> dict[str, Any]:
+        """Check one continuous segment (or explicitly declared positive jumps).
+    
+        A negative delta (rollback/overlap) or an undeclared positive gap is
+        rejected before any downstream state exists.  The returned summary keeps
+        the actual nominal period and first/last sample times.
+        """
+    
+        allowed = sorted({float(x) for x in verified_positive_jumps_ms})
+        channels: dict[str, Any] = {}
+        mode = "continuous"
+        for channel in sorted(streams):
+            stream = streams[channel]
+            times = _clock_array(stream)
+            if len(times) < 2:
+                raise OfflineInputError(f"{channel}: too few samples for clock validation")
+            if not all(math.isfinite(value) for value in times):
+                raise OfflineInputError(f"{channel}: non-finite sample time")
+>           dt_nominal = 1000.0 / float(getattr(stream, "sample_rate_hz"))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           ZeroDivisionError: float division by zero
+
+smartmuscle/pipeline/offline_assembly.py:236: ZeroDivisionError
+___________ test_nonfinite_or_nonpositive_sample_rate_rejected[None] ___________
+
+bad_rate = None
+
+    @pytest.mark.parametrize("bad_rate", [float("nan"), float("inf"), 0.0, -100.0, None])
+    def test_nonfinite_or_nonpositive_sample_rate_rejected(bad_rate) -> None:
+        entry = datasets.build_manifest().sessions[1]
+        loaded = acquisition.load_session(entry.session_source(), mode="csv")
+        streams = dict(loaded.streams)
+        streams["imu"] = replace(streams["imu"], sample_rate_hz=bad_rate)
+>       _guard_call(entry, replace(loaded, streams=streams), "offline", "imu")
+
+tests/pipeline/test_offline_assembly.py:363: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/pipeline/test_offline_assembly.py:339: in _guard_call
+    build_offline_assembly().run_session(entry, via=via)
+smartmuscle/pipeline/offline_assembly.py:823: in run_session
+    state.update(self._call(OFFLINE_STAGE_ORDER[0], state, "offline.A02_load"))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:804: in _call
+    output = binding.handler(message, context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:624: in a02
+    clock = validate_offline_clock(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+streams = {'emg': NativeStream(channel='emg', sample_rate_hz=500.0, axes=1, axis_names=('emg_uV',), units=('uV',), seq=(0, 1, 2,...False, False, False), stream_id='SIM02:curl:imu:csv', clock_segment_id=None, filtered=False, seq_source='csv_ordinal')}
+
+    def validate_offline_clock(
+        streams: Mapping[str, Any],
+        *,
+        allow_verified_positive_jump: bool = False,
+        verified_positive_jumps_ms: Iterable[float] = (),
+    ) -> dict[str, Any]:
+        """Check one continuous segment (or explicitly declared positive jumps).
+    
+        A negative delta (rollback/overlap) or an undeclared positive gap is
+        rejected before any downstream state exists.  The returned summary keeps
+        the actual nominal period and first/last sample times.
+        """
+    
+        allowed = sorted({float(x) for x in verified_positive_jumps_ms})
+        channels: dict[str, Any] = {}
+        mode = "continuous"
+        for channel in sorted(streams):
+            stream = streams[channel]
+            times = _clock_array(stream)
+            if len(times) < 2:
+                raise OfflineInputError(f"{channel}: too few samples for clock validation")
+            if not all(math.isfinite(value) for value in times):
+                raise OfflineInputError(f"{channel}: non-finite sample time")
+>           dt_nominal = 1000.0 / float(getattr(stream, "sample_rate_hz"))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           TypeError: float() argument must be a string or a real number, not 'NoneType'
+
+smartmuscle/pipeline/offline_assembly.py:236: TypeError
+__ test_nonfinite_or_missing_coverage_metadata_rejected[available_at_ms-nan] ___
+
+field = 'available_at_ms', value = nan
+
+    @pytest.mark.parametrize(("field", "value"), [
+        ("available_at_ms", float("nan")),
+        ("coverage_right_ms", float("nan")),
+        ("available_at_ms", None),
+        ("coverage_right_ms", None),
+        ("sample_count", float("nan")),
+        ("sample_count", None),
+    ])
+    def test_nonfinite_or_missing_coverage_metadata_rejected(field, value) -> None:
+        entry = datasets.build_manifest().sessions[1]
+        loaded = acquisition.load_session(entry.session_source(), mode="csv")
+        coverage = dict(loaded.coverage)
+        coverage["imu"] = replace(coverage["imu"], **{field: value})
+>       _guard_call(entry, replace(loaded, coverage=coverage), "offline", "imu")
+
+tests/pipeline/test_offline_assembly.py:387: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/pipeline/test_offline_assembly.py:339: in _guard_call
+    build_offline_assembly().run_session(entry, via=via)
+smartmuscle/pipeline/offline_assembly.py:826: in run_session
+    candidate_raw = self._run_detection(state, via)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1169: in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1173: in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <MagicMock name='_run_detection' id='481857360896'>
+args = ({'alignment_summary': {'channels': {'emg': {'available_at_ms': 360000.0, 'coverage_first_sample_index': 0, 'coverage_..._时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估')), ...}, 'offline')
+kwargs = {}, effect = AssertionError('A08 must not be called')
+
+    def _execute_mock_call(self, /, *args, **kwargs):
+        # separate from _increment_mock_call so that awaited functions are
+        # executed separately from their call, also AsyncMock overrides this method
+    
+        effect = self.side_effect
+        if effect is not None:
+            if _is_exception(effect):
+>               raise effect
+E               AssertionError: A08 must not be called
+
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1228: AssertionError
+_ test_nonfinite_or_missing_coverage_metadata_rejected[coverage_right_ms-nan] __
+
+field = 'coverage_right_ms', value = nan
+
+    @pytest.mark.parametrize(("field", "value"), [
+        ("available_at_ms", float("nan")),
+        ("coverage_right_ms", float("nan")),
+        ("available_at_ms", None),
+        ("coverage_right_ms", None),
+        ("sample_count", float("nan")),
+        ("sample_count", None),
+    ])
+    def test_nonfinite_or_missing_coverage_metadata_rejected(field, value) -> None:
+        entry = datasets.build_manifest().sessions[1]
+        loaded = acquisition.load_session(entry.session_source(), mode="csv")
+        coverage = dict(loaded.coverage)
+        coverage["imu"] = replace(coverage["imu"], **{field: value})
+>       _guard_call(entry, replace(loaded, coverage=coverage), "offline", "imu")
+
+tests/pipeline/test_offline_assembly.py:387: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/pipeline/test_offline_assembly.py:339: in _guard_call
+    build_offline_assembly().run_session(entry, via=via)
+smartmuscle/pipeline/offline_assembly.py:826: in run_session
+    candidate_raw = self._run_detection(state, via)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1169: in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1173: in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <MagicMock name='_run_detection' id='481857357872'>
+args = ({'alignment_summary': {'channels': {'emg': {'available_at_ms': 360000.0, 'coverage_first_sample_index': 0, 'coverage_..._时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估')), ...}, 'offline')
+kwargs = {}, effect = AssertionError('A08 must not be called')
+
+    def _execute_mock_call(self, /, *args, **kwargs):
+        # separate from _increment_mock_call so that awaited functions are
+        # executed separately from their call, also AsyncMock overrides this method
+    
+        effect = self.side_effect
+        if effect is not None:
+            if _is_exception(effect):
+>               raise effect
+E               AssertionError: A08 must not be called
+
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1228: AssertionError
+_ test_nonfinite_or_missing_coverage_metadata_rejected[coverage_right_ms-None] _
+
+field = 'coverage_right_ms', value = None
+
+    @pytest.mark.parametrize(("field", "value"), [
+        ("available_at_ms", float("nan")),
+        ("coverage_right_ms", float("nan")),
+        ("available_at_ms", None),
+        ("coverage_right_ms", None),
+        ("sample_count", float("nan")),
+        ("sample_count", None),
+    ])
+    def test_nonfinite_or_missing_coverage_metadata_rejected(field, value) -> None:
+        entry = datasets.build_manifest().sessions[1]
+        loaded = acquisition.load_session(entry.session_source(), mode="csv")
+        coverage = dict(loaded.coverage)
+        coverage["imu"] = replace(coverage["imu"], **{field: value})
+>       _guard_call(entry, replace(loaded, coverage=coverage), "offline", "imu")
+
+tests/pipeline/test_offline_assembly.py:387: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/pipeline/test_offline_assembly.py:339: in _guard_call
+    build_offline_assembly().run_session(entry, via=via)
+smartmuscle/pipeline/offline_assembly.py:823: in run_session
+    state.update(self._call(OFFLINE_STAGE_ORDER[0], state, "offline.A02_load"))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:804: in _call
+    output = binding.handler(message, context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:637: in a02
+    alignment = validate_channel_alignment(loaded)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loaded = LoadedSession(session_id='SIM02:curl', subject='SIM02', exercise='curl', source_kind='csv', streams={'emg': NativeStre...SV is authoritative).', 'CSV path has no filter state/warmup evidence; warmup flags are all False.'), block_count=None)
+
+    def validate_channel_alignment(loaded: Any) -> dict[str, Any]:
+        """Check common physical origin/coverage before any A08 numeric slicing.
+    
+        A10's IMU slice is indexed by ceil(ms/10) on the native zero-origin grid.
+        Individually continuous channels that start/end at different session
+        times cannot be aligned by this entry; reject rather than silently re-zero.
+        """
+    
+        streams = loaded.streams
+        coverage = getattr(loaded, "coverage", {}) or {}
+        channels: dict[str, Any] = {}
+        issues: list[str] = []
+        for name in ("emg", "imu", "flex"):
+            if name not in streams:
+                issues.append(f"{name}: missing stream")
+                continue
+            stream = streams[name]
+            times = [float(x) for x in stream.t_session_ms]
+            sample_count = len(times)
+            rate = float(getattr(stream, "sample_rate_hz"))
+            dt = 1000.0 / rate
+            first, last = times[0], times[-1]
+            derived_right = last + dt
+            boundary = coverage.get(name)
+            cov_right = getattr(boundary, "coverage_right_ms", None)
+            cov_available = getattr(boundary, "available_at_ms", None)
+            cov_count = getattr(boundary, "sample_count", None)
+            cov_first_index = getattr(boundary, "first_sample_index", None)
+            channels[name] = {
+                "sample_rate_hz": rate, "nominal_dt_ms": dt, "sample_count": sample_count,
+                "first_ms": first, "last_ms": last, "derived_coverage_right_ms": derived_right,
+                "coverage_right_ms": cov_right, "available_at_ms": cov_available,
+                "coverage_sample_count": cov_count, "coverage_first_sample_index": cov_first_index,
+            }
+            if abs(first) > 1e-6:
+                issues.append(f"{name}: channel origin {first} ms is not the common zero origin")
+            if cov_right is None or abs(float(cov_right) - derived_right) > 1e-6:
+                issues.append(f"{name}: coverage_right {cov_right!r} != derived actual end {derived_right}")
+>           if cov_available is None or abs(float(cov_available) - float(cov_right)) > 1e-6:
+                                                                   ^^^^^^^^^^^^^^^^
+E           TypeError: float() argument must be a string or a real number, not 'NoneType'
+
+smartmuscle/pipeline/offline_assembly.py:409: TypeError
+____ test_nonfinite_or_missing_coverage_metadata_rejected[sample_count-nan] ____
+
+field = 'sample_count', value = nan
+
+    @pytest.mark.parametrize(("field", "value"), [
+        ("available_at_ms", float("nan")),
+        ("coverage_right_ms", float("nan")),
+        ("available_at_ms", None),
+        ("coverage_right_ms", None),
+        ("sample_count", float("nan")),
+        ("sample_count", None),
+    ])
+    def test_nonfinite_or_missing_coverage_metadata_rejected(field, value) -> None:
+        entry = datasets.build_manifest().sessions[1]
+        loaded = acquisition.load_session(entry.session_source(), mode="csv")
+        coverage = dict(loaded.coverage)
+        coverage["imu"] = replace(coverage["imu"], **{field: value})
+>       _guard_call(entry, replace(loaded, coverage=coverage), "offline", "imu")
+
+tests/pipeline/test_offline_assembly.py:387: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/pipeline/test_offline_assembly.py:339: in _guard_call
+    build_offline_assembly().run_session(entry, via=via)
+smartmuscle/pipeline/offline_assembly.py:823: in run_session
+    state.update(self._call(OFFLINE_STAGE_ORDER[0], state, "offline.A02_load"))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:804: in _call
+    output = binding.handler(message, context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+smartmuscle/pipeline/offline_assembly.py:637: in a02
+    alignment = validate_channel_alignment(loaded)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loaded = LoadedSession(session_id='SIM02:curl', subject='SIM02', exercise='curl', source_kind='csv', streams={'emg': NativeStre...SV is authoritative).', 'CSV path has no filter state/warmup evidence; warmup flags are all False.'), block_count=None)
+
+    def validate_channel_alignment(loaded: Any) -> dict[str, Any]:
+        """Check common physical origin/coverage before any A08 numeric slicing.
+    
+        A10's IMU slice is indexed by ceil(ms/10) on the native zero-origin grid.
+        Individually continuous channels that start/end at different session
+        times cannot be aligned by this entry; reject rather than silently re-zero.
+        """
+    
+        streams = loaded.streams
+        coverage = getattr(loaded, "coverage", {}) or {}
+        channels: dict[str, Any] = {}
+        issues: list[str] = []
+        for name in ("emg", "imu", "flex"):
+            if name not in streams:
+                issues.append(f"{name}: missing stream")
+                continue
+            stream = streams[name]
+            times = [float(x) for x in stream.t_session_ms]
+            sample_count = len(times)
+            rate = float(getattr(stream, "sample_rate_hz"))
+            dt = 1000.0 / rate
+            first, last = times[0], times[-1]
+            derived_right = last + dt
+            boundary = coverage.get(name)
+            cov_right = getattr(boundary, "coverage_right_ms", None)
+            cov_available = getattr(boundary, "available_at_ms", None)
+            cov_count = getattr(boundary, "sample_count", None)
+            cov_first_index = getattr(boundary, "first_sample_index", None)
+            channels[name] = {
+                "sample_rate_hz": rate, "nominal_dt_ms": dt, "sample_count": sample_count,
+                "first_ms": first, "last_ms": last, "derived_coverage_right_ms": derived_right,
+                "coverage_right_ms": cov_right, "available_at_ms": cov_available,
+                "coverage_sample_count": cov_count, "coverage_first_sample_index": cov_first_index,
+            }
+            if abs(first) > 1e-6:
+                issues.append(f"{name}: channel origin {first} ms is not the common zero origin")
+            if cov_right is None or abs(float(cov_right) - derived_right) > 1e-6:
+                issues.append(f"{name}: coverage_right {cov_right!r} != derived actual end {derived_right}")
+            if cov_available is None or abs(float(cov_available) - float(cov_right)) > 1e-6:
+                issues.append(f"{name}: available_at_ms {cov_available!r} != coverage_right {cov_right!r}")
+>           if cov_count is not None and int(cov_count) != sample_count:
+                                         ^^^^^^^^^^^^^^
+E           ValueError: cannot convert float NaN to integer
+
+smartmuscle/pipeline/offline_assembly.py:411: ValueError
+___ test_nonfinite_or_missing_coverage_metadata_rejected[sample_count-None] ____
+
+field = 'sample_count', value = None
+
+    @pytest.mark.parametrize(("field", "value"), [
+        ("available_at_ms", float("nan")),
+        ("coverage_right_ms", float("nan")),
+        ("available_at_ms", None),
+        ("coverage_right_ms", None),
+        ("sample_count", float("nan")),
+        ("sample_count", None),
+    ])
+    def test_nonfinite_or_missing_coverage_metadata_rejected(field, value) -> None:
+        entry = datasets.build_manifest().sessions[1]
+        loaded = acquisition.load_session(entry.session_source(), mode="csv")
+        coverage = dict(loaded.coverage)
+        coverage["imu"] = replace(coverage["imu"], **{field: value})
+>       _guard_call(entry, replace(loaded, coverage=coverage), "offline", "imu")
+
+tests/pipeline/test_offline_assembly.py:387: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/pipeline/test_offline_assembly.py:339: in _guard_call
+    build_offline_assembly().run_session(entry, via=via)
+smartmuscle/pipeline/offline_assembly.py:826: in run_session
+    candidate_raw = self._run_detection(state, via)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1169: in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1173: in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <MagicMock name='_run_detection' id='481857361232'>
+args = ({'alignment_summary': {'channels': {'emg': {'available_at_ms': 360000.0, 'coverage_first_sample_index': 0, 'coverage_..._时序与标签'), data_root=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估')), ...}, 'offline')
+kwargs = {}, effect = AssertionError('A08 must not be called')
+
+    def _execute_mock_call(self, /, *args, **kwargs):
+        # separate from _increment_mock_call so that awaited functions are
+        # executed separately from their call, also AsyncMock overrides this method
+    
+        effect = self.side_effect
+        if effect is not None:
+            if _is_exception(effect):
+>               raise effect
+E               AssertionError: A08 must not be called
+
+/opt/anaconda3/lib/python3.13/unittest/mock.py:1228: AssertionError
+- generated xml file: /Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A00/batch7_09/test_results_offline_assembly_before.xml -
+=========================== short test summary info ============================
+FAILED tests/pipeline/test_offline_assembly.py::test_downsampled_declared_rates_rejected_before_detection[offline-channels0]
+FAILED tests/pipeline/test_offline_assembly.py::test_downsampled_declared_rates_rejected_before_detection[offline-channels1]
+FAILED tests/pipeline/test_offline_assembly.py::test_downsampled_declared_rates_rejected_before_detection[offline-channels2]
+FAILED tests/pipeline/test_offline_assembly.py::test_downsampled_declared_rates_rejected_before_detection[offline-channels3]
+FAILED tests/pipeline/test_offline_assembly.py::test_downsampled_declared_rates_rejected_before_detection[chunks-channels0]
+FAILED tests/pipeline/test_offline_assembly.py::test_downsampled_declared_rates_rejected_before_detection[chunks-channels1]
+FAILED tests/pipeline/test_offline_assembly.py::test_downsampled_declared_rates_rejected_before_detection[chunks-channels2]
+FAILED tests/pipeline/test_offline_assembly.py::test_downsampled_declared_rates_rejected_before_detection[chunks-channels3]
+FAILED tests/pipeline/test_offline_assembly.py::test_nonfinite_or_nonpositive_sample_rate_rejected[0.0]
+FAILED tests/pipeline/test_offline_assembly.py::test_nonfinite_or_nonpositive_sample_rate_rejected[None]
+FAILED tests/pipeline/test_offline_assembly.py::test_nonfinite_or_missing_coverage_metadata_rejected[available_at_ms-nan]
+FAILED tests/pipeline/test_offline_assembly.py::test_nonfinite_or_missing_coverage_metadata_rejected[coverage_right_ms-nan]
+FAILED tests/pipeline/test_offline_assembly.py::test_nonfinite_or_missing_coverage_metadata_rejected[coverage_right_ms-None]
+FAILED tests/pipeline/test_offline_assembly.py::test_nonfinite_or_missing_coverage_metadata_rejected[sample_count-nan]
+FAILED tests/pipeline/test_offline_assembly.py::test_nonfinite_or_missing_coverage_metadata_rejected[sample_count-None]
+15 failed, 20 passed in 24.69s

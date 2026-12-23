@@ -1,0 +1,15 @@
+{
+  "out": "experiments/A17/7a/first_divergence_demo.json",
+  "float_first_divergence": {
+    "path": "a10.feature.values[2]",
+    "expected": -2.281142732427559,
+    "actual": -2.281143732427559,
+    "abs_diff": 0.000001000000000139778,
+    "rel_diff": 4.3837677753535065e-7
+  },
+  "discrete_first_divergence": {
+    "path": "a10.class.predicted_class",
+    "expected": "lateral_raise",
+    "actual": "curl"
+  }
+}

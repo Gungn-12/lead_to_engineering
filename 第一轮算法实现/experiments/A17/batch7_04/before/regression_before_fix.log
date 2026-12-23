@@ -1,0 +1,177 @@
+✔ A17.4.1 control (no EMG loss) ordered/reversed stay equal (1900ms, warmup last3 6/17/18) (0.478709ms)
+✖ A17.4.1 missing EMG at packet1 then clock jump: ordered and reversed must have identical boxes/watermark/warmups (0.514459ms)
+✖ A17.4.1 the other required channel (IMU) breaking first also gives ordered==reversed (6.157417ms)
+✖ A17.4.1 EMG loss also equalizes with the direct ordered run and preserves arrival-based available times (3.111583ms)
+✖ A17.4.2 optional FLEX t0 rollback: detector snapshot flex becomes current segment 100ms; EMG+IMU 300ms unchanged (0.078125ms)
+✖ A17.4.2 independent diagnostic flag: fixture coverage matches (0.044625ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 1
+ℹ fail 5
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 93.807
+
+✖ failing tests:
+
+test at deployment/tests/14_batch7_04_mixed_stream.test.mjs:56:1
+✖ A17.4.1 missing EMG at packet1 then clock jump: ordered and reversed must have identical boxes/watermark/warmups (0.514459ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  ... Skipped lines
+  
+    [
+      [
+        0,
+        'warmup',
+        0
+  ...
+        6,
+  +     'unavailable',
+  -     'warmup',
+  -     1
+  -   ],
+  -   [
+  -     17,
+  -     'warmup',
+        2
+      ],
+  -   [
+  -     18,
+  -     'warmup',
+  -     2
+  -   ]
+    ]
+  
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/14_batch7_04_mixed_stream.test.mjs:58:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:385:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ [ 0, 'warmup', 0 ], [ 2, 'unavailable', 1 ], [ 3, 'unavailable', 1 ], [ 4, 'unavailable', 1 ], [ 5, 'warmup', 1 ], [ 6, 'unavailable', 2 ] ],
+    expected: [ [ 0, 'warmup', 0 ], [ 2, 'unavailable', 1 ], [ 3, 'unavailable', 1 ], [ 4, 'unavailable', 1 ], [ 5, 'warmup', 1 ], [ 6, 'warmup', 1 ], [ 17, 'warmup', 2 ], [ 18, 'warmup', 2 ] ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at deployment/tests/14_batch7_04_mixed_stream.test.mjs:68:1
+✖ A17.4.1 the other required channel (IMU) breaking first also gives ordered==reversed (6.157417ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  ... Skipped lines
+  
+    [
+      [
+        0,
+        'warmup',
+        0
+  ...
+        6,
+  +     'unavailable',
+  +     2
+  -     'warmup',
+  -     1
+      ],
+      [
+        17,
+  +     'unavailable',
+  +     3
+  -     'warmup',
+  -     2
+      ],
+      [
+        18,
+        'warmup',
+  +     3
+  -     2
+      ]
+    ]
+  
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/14_batch7_04_mixed_stream.test.mjs:70:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ [ 0, 'warmup', 0 ], [ 2, 'unavailable', 1 ], [ 3, 'unavailable', 1 ], [ 4, 'unavailable', 1 ], [ 5, 'unavailable', 1 ], [ 6, 'unavailable', 2 ], [ 17, 'unavailable', 3 ], [ 18, 'warmup', 3 ] ],
+    expected: [ [ 0, 'warmup', 0 ], [ 2, 'unavailable', 1 ], [ 3, 'unavailable', 1 ], [ 4, 'unavailable', 1 ], [ 5, 'unavailable', 1 ], [ 6, 'warmup', 1 ], [ 17, 'warmup', 2 ], [ 18, 'warmup', 2 ] ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at deployment/tests/14_batch7_04_mixed_stream.test.mjs:81:1
+✖ A17.4.1 EMG loss also equalizes with the direct ordered run and preserves arrival-based available times (3.111583ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    {
+  +   emg: 1900,
+  -   emg: null,
+      flex: 1900,
+      imu: 1900
+    }
+  
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/14_batch7_04_mixed_stream.test.mjs:88:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: { emg: 1900, imu: 1900, flex: 1900 },
+    expected: { emg: null, imu: 1900, flex: 1900 },
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at deployment/tests/14_batch7_04_mixed_stream.test.mjs:91:1
+✖ A17.4.2 optional FLEX t0 rollback: detector snapshot flex becomes current segment 100ms; EMG+IMU 300ms unchanged (0.078125ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  200 !== 100
+  
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/14_batch7_04_mixed_stream.test.mjs:94:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 100,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at deployment/tests/14_batch7_04_mixed_stream.test.mjs:105:1
+✖ A17.4.2 independent diagnostic flag: fixture coverage matches (0.044625ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  false !== true
+  
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/14_batch7_04_mixed_stream.test.mjs:107:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

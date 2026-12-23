@@ -1,0 +1,178 @@
+{
+  "a11_source_files": 10,
+  "exact_match": true,
+  "aggregate": "c26f3cfb36836be5f07803ce3aa2e74d9005436cea969acb26f48c15200d790e",
+  "aggregate_match": true,
+  "order": {
+    "n": 36,
+    "passed": 36
+  },
+  "seq": {
+    "n": 36,
+    "passed": 36
+  },
+  "start": {
+    "n": 45,
+    "passed": 45
+  },
+  "clock": {
+    "n": 30,
+    "passed": 30
+  },
+  "A11": {
+    "n": 291,
+    "bad": []
+  },
+  "A17": {
+    "n": 803,
+    "bad": []
+  },
+  "isolation": {
+    "before": 26,
+    "actual": 26,
+    "changed_or_new_or_deleted": [],
+    "prior": 22,
+    "prior_mismatch": [],
+    "targets": 13,
+    "outside_or_linked": []
+  },
+  "agent_work_vs_actual": [],
+  "delivered_matches_live": {
+    "history": true,
+    "time": true,
+    "gap": true,
+    "replay100": true
+  },
+  "time": {
+    "n": 60,
+    "changed": 12,
+    "only_available_time_changed": true,
+    "backwards": 0,
+    "examples": [
+      {
+        "mode": "absent",
+        "offset": 0,
+        "delta": -200,
+        "swap": false,
+        "event": 5000,
+        "end": 5200,
+        "before": 5100,
+        "after": 5200
+      },
+      {
+        "mode": "absent",
+        "offset": 0,
+        "delta": -1000,
+        "swap": false,
+        "event": 5000,
+        "end": 5200,
+        "before": 4300,
+        "after": 5200
+      },
+      {
+        "mode": "absent",
+        "offset": 1000,
+        "delta": -200,
+        "swap": false,
+        "event": 6100,
+        "end": 6200,
+        "before": 6100,
+        "after": 6200
+      },
+      {
+        "mode": "regular",
+        "offset": 1000,
+        "delta": -200,
+        "swap": false,
+        "event": 6100,
+        "end": 6200,
+        "before": 6100,
+        "after": 6200
+      },
+      {
+        "mode": "absent",
+        "offset": 1000,
+        "delta": -1000,
+        "swap": false,
+        "event": 6100,
+        "end": 6200,
+        "before": 5300,
+        "after": 6200
+      },
+      {
+        "mode": "regular",
+        "offset": 1000,
+        "delta": -1000,
+        "swap": false,
+        "event": 6100,
+        "end": 6200,
+        "before": 5300,
+        "after": 6200
+      }
+    ]
+  },
+  "cli": {
+    "run_7b_parity": [
+      29,
+      29
+    ],
+    "run_7c_mode_check": [
+      30,
+      30
+    ],
+    "run_7c_parity": [
+      23,
+      23
+    ],
+    "run_parity_7a": [
+      86,
+      86
+    ],
+    "run_round2_parity": [
+      33,
+      33
+    ],
+    "run_round3_chain": [
+      18,
+      18
+    ]
+  },
+  "verify": {
+    "v03": {
+      "passed": 18,
+      "total": 18
+    },
+    "v04": {
+      "passed": 14,
+      "total": 14
+    },
+    "v06": {
+      "passed": 18,
+      "total": 18
+    },
+    "v07": {
+      "passed": 13,
+      "total": 13
+    },
+    "v08": {
+      "passed": 16,
+      "total": 16
+    },
+    "v09": {
+      "passed": 15,
+      "total": 15
+    },
+    "v10": {
+      "passed": 17,
+      "total": 17
+    },
+    "v11": {
+      "passed": 17,
+      "total": 17
+    },
+    "check": {
+      "passed": 15,
+      "total": 15
+    }
+  }
+}

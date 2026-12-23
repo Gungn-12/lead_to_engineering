@@ -1,0 +1,295 @@
+{
+  "actual": {
+    "by_exercise": {
+      "bench": {
+        "mae_ms": 7.144262295081967,
+        "median_ms": 6.0,
+        "n": 610,
+        "over_100ms": 0,
+        "p95_ms": 16.0
+      },
+      "curl": {
+        "mae_ms": 37.42356687898089,
+        "median_ms": 30.0,
+        "n": 628,
+        "over_100ms": 24,
+        "p95_ms": 90.0
+      },
+      "fly": {
+        "mae_ms": 7.712480252764613,
+        "median_ms": 8.0,
+        "n": 633,
+        "over_100ms": 0,
+        "p95_ms": 16.0
+      },
+      "lateral_raise": {
+        "mae_ms": 7.680511182108626,
+        "median_ms": 8.0,
+        "n": 626,
+        "over_100ms": 0,
+        "p95_ms": 16.0
+      },
+      "shoulder_press": {
+        "mae_ms": 6.9786535303776684,
+        "median_ms": 6.0,
+        "n": 609,
+        "over_100ms": 0,
+        "p95_ms": 16.0
+      }
+    },
+    "by_subject": {
+      "SIM01": {
+        "mae_ms": 11.354430379746836,
+        "median_ms": 8.0,
+        "n": 158,
+        "over_100ms": 0,
+        "p95_ms": 38.0
+      },
+      "SIM02": {
+        "mae_ms": 16.053333333333335,
+        "median_ms": 8.0,
+        "n": 150,
+        "over_100ms": 1,
+        "p95_ms": 53.099999999999966
+      },
+      "SIM03": {
+        "mae_ms": 13.403726708074535,
+        "median_ms": 8.0,
+        "n": 161,
+        "over_100ms": 0,
+        "p95_ms": 46.0
+      },
+      "SIM04": {
+        "mae_ms": 15.207792207792208,
+        "median_ms": 8.0,
+        "n": 154,
+        "over_100ms": 2,
+        "p95_ms": 66.09999999999997
+      },
+      "SIM05": {
+        "mae_ms": 25.359477124183005,
+        "median_ms": 8.0,
+        "n": 153,
+        "over_100ms": 13,
+        "p95_ms": 140.40000000000003
+      },
+      "SIM06": {
+        "mae_ms": 13.87012987012987,
+        "median_ms": 10.0,
+        "n": 154,
+        "over_100ms": 0,
+        "p95_ms": 50.0
+      },
+      "SIM07": {
+        "mae_ms": 15.633986928104575,
+        "median_ms": 8.0,
+        "n": 153,
+        "over_100ms": 0,
+        "p95_ms": 65.60000000000002
+      },
+      "SIM08": {
+        "mae_ms": 7.633986928104576,
+        "median_ms": 6.0,
+        "n": 153,
+        "over_100ms": 0,
+        "p95_ms": 20.0
+      },
+      "SIM09": {
+        "mae_ms": 11.006896551724138,
+        "median_ms": 8.0,
+        "n": 145,
+        "over_100ms": 0,
+        "p95_ms": 34.0
+      },
+      "SIM10": {
+        "mae_ms": 11.704225352112676,
+        "median_ms": 8.0,
+        "n": 142,
+        "over_100ms": 0,
+        "p95_ms": 41.89999999999998
+      },
+      "SIM11": {
+        "mae_ms": 12.26751592356688,
+        "median_ms": 8.0,
+        "n": 157,
+        "over_100ms": 0,
+        "p95_ms": 38.799999999999955
+      },
+      "SIM12": {
+        "mae_ms": 15.197368421052632,
+        "median_ms": 8.0,
+        "n": 152,
+        "over_100ms": 1,
+        "p95_ms": 60.0
+      },
+      "SIM13": {
+        "mae_ms": 11.064102564102564,
+        "median_ms": 8.0,
+        "n": 156,
+        "over_100ms": 0,
+        "p95_ms": 38.5
+      },
+      "SIM14": {
+        "mae_ms": 11.631901840490798,
+        "median_ms": 8.0,
+        "n": 163,
+        "over_100ms": 0,
+        "p95_ms": 45.80000000000001
+      },
+      "SIM15": {
+        "mae_ms": 12.567741935483872,
+        "median_ms": 8.0,
+        "n": 155,
+        "over_100ms": 1,
+        "p95_ms": 46.399999999999864
+      },
+      "SIM16": {
+        "mae_ms": 13.031446540880504,
+        "median_ms": 8.0,
+        "n": 159,
+        "over_100ms": 0,
+        "p95_ms": 48.0
+      },
+      "SIM17": {
+        "mae_ms": 16.810126582278482,
+        "median_ms": 8.0,
+        "n": 158,
+        "over_100ms": 5,
+        "p95_ms": 70.0
+      },
+      "SIM18": {
+        "mae_ms": 13.54140127388535,
+        "median_ms": 8.0,
+        "n": 157,
+        "over_100ms": 1,
+        "p95_ms": 52.0
+      },
+      "SIM19": {
+        "mae_ms": 11.4375,
+        "median_ms": 8.0,
+        "n": 160,
+        "over_100ms": 0,
+        "p95_ms": 36.099999999999966
+      },
+      "SIM20": {
+        "mae_ms": 10.686746987951807,
+        "median_ms": 8.0,
+        "n": 166,
+        "over_100ms": 0,
+        "p95_ms": 29.5
+      }
+    },
+    "curl": {
+      "mae_ms": 37.42356687898089,
+      "median_ms": 30.0,
+      "n": 628,
+      "over_100ms": 24,
+      "p95_ms": 90.0
+    },
+    "non_curl": {
+      "mae_ms": 7.3841807909604515,
+      "median_ms": 6.0,
+      "n": 2478,
+      "over_100ms": 0,
+      "p95_ms": 16.0
+    },
+    "overall": {
+      "mae_ms": 13.457823567289118,
+      "median_ms": 8.0,
+      "n": 3106,
+      "over_100ms": 24,
+      "p95_ms": 50.0
+    }
+  },
+  "batch": 5,
+  "command": "PYTHONDONTWRITEBYTECODE=1 python3 -B experiments/A11/batch5/reproduce_historical_b5.py",
+  "comparison_to_batch4": {
+    "batch4_metrics": "experiments/A11/historical_single_turn_metrics.json",
+    "batch4_metrics_sha256": "16ab0495daf0925245ef44a2d6816f35ddcc80ec9ea1f6cd172a3ddf60f3ef5a",
+    "batch4_module_version": "A11-B4-R1",
+    "batch4_prediction_csv_sha256": "e2373aff550fb03e9585fd8286477536270d685a453a3165769e26ca4269e1d2",
+    "batch5_prediction_csv_sha256": "e2373aff550fb03e9585fd8286477536270d685a453a3165769e26ca4269e1d2",
+    "same_actual_metrics": true,
+    "same_prediction_csv_sha256": true
+  },
+  "evidence_level": "saved_prediction_selection_plus_raw_waveform_offline_recomputation",
+  "formula": {
+    "argmin_tie": "first",
+    "axis": "mean(gyro,0.1<=phase<0.3)-mean(gyro,0.7<=phase<0.9)",
+    "cost": "norm(abs(smooth(projected))[candidate]) + 1 - norm(smooth(FLEX_interp)[candidate])",
+    "phase": "(t-a)/(b-a), candidate phase in [0.2,0.8] inclusive",
+    "selected_candidate": "axis_plus_flex",
+    "smooth": "convolve(x,ones(7)/7,'same') on full grid; abs after smoothing projection",
+    "strategy": "historical",
+    "t": "arange(ceil(a/10),ceil(b/10))*10"
+  },
+  "four_stage_validation": {
+    "historical_single_turn_mae_is_not_a_four_stage_metric": true,
+    "reason": "the supplied historical dataset has plan start/turn/pause boundaries, but no independent top-hold enter/leave or next-onset four-stage reference labels",
+    "status": "not_run"
+  },
+  "is_four_stage_validation": false,
+  "is_independent_measurement": false,
+  "is_online_causal": false,
+  "matching": {
+    "detector": "三路加FLEX拆分",
+    "method": "nearest planned start within 500 ms per session, unique and unused; saved boundary_ok asserted from |planned pause_start - predicted stop| <= 500 ms",
+    "n_double_boundary_matches": 3106,
+    "reference_boundary_for_score": "逐次动作指标.csv:pause_start_ms minus ecc_start_ms is not used; only ecc_start_ms is the reference turn time"
+  },
+  "module_version": "A11-B5-R1",
+  "non_curl_historical_regression": {
+    "mae_ms": 7.3841807909604515,
+    "n": 2478,
+    "note": "unchanged historical formula; batch-5 evidence is a new snapshot",
+    "same_as_batch4": true,
+    "status": "pass"
+  },
+  "numpy": "2.3.5",
+  "pandas": "2.3.3",
+  "prediction_csv": "experiments/A11/batch5/historical_single_turn_predictions.csv",
+  "prediction_csv_sha256": "e2373aff550fb03e9585fd8286477536270d685a453a3165769e26ca4269e1d2",
+  "python": "3.13.9",
+  "runtime_seconds": 1.884,
+  "schema_version": "a11.batch5.historical_single_turn.v1",
+  "source": {
+    "raw_flex_files": 100,
+    "raw_imu_files": 100,
+    "reference_metrics_csv": "05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_分析结果/逐次动作指标.csv",
+    "reference_metrics_sha256": "475199f88b20ed55954a2734634b15d571e8b67d90083b1b25ffd04ca4dd5958",
+    "saved_auto_predictions_csv": "06_算法研究与复算/自动分段逐次预测.csv",
+    "saved_auto_predictions_sha256": "484ed7ed344183de08b62cbf1b128fdb18c021ada08ebc9231990550c74f9e01",
+    "saved_split_boundary_ok": 3106,
+    "saved_split_rows": 3139,
+    "sessions_csv": "05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_时序与标签/sessions.csv",
+    "sessions_sha256": "1e44a136e3b7df314f52f35ae6c00ae90edc5de83b5d1d76d76a7e8e1515c4c4"
+  },
+  "status": "pass",
+  "target_checks": {
+    "curl_mae_rounded_2dp": true,
+    "curl_n": true,
+    "non_curl_mae_rounded_2dp": true,
+    "non_curl_n": true,
+    "overall_mae_rounded_2dp": true,
+    "overall_n": true
+  },
+  "targets_from_taskbook": {
+    "curl": {
+      "mae_ms": 37.42,
+      "n": 628
+    },
+    "non_curl": {
+      "mae_ms": 7.38,
+      "n": 2478
+    },
+    "overall": {
+      "mae_ms": 13.46,
+      "n": 3106
+    }
+  },
+  "upstream_versions": {
+    "A09": "A09-B5-R1",
+    "A10": "A10-B5-R1",
+    "A13": "A13-B5-R1"
+  }
+}

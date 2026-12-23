@@ -1,0 +1,211 @@
+.FFFFFFFF.FF...                                                          [100%]
+=================================== FAILURES ===================================
+_ test_each_noop_after_real_reassignment_does_not_repeat_replay[duplicate_message] _
+
+name = 'duplicate_message'
+
+    @pytest.mark.parametrize(
+        "name", ["duplicate_message", "duplicate_event", "same_watermark", "stale_revision"]
+    )
+    def test_each_noop_after_real_reassignment_does_not_repeat_replay(name):
+        ledger, _initial, revised = _settled_revision_case()
+        assert _has_replay(revised)
+        before = ledger.snapshot().to_dict()
+    
+        update = _noop(ledger, name)
+    
+        assert update.changed is False
+        assert update.new_receipt_ids == ()
+        assert ledger.snapshot().to_dict() == before
+>       assert not _has_replay(update)
+E       AssertionError: assert not True
+E        +  where True = _has_replay(CoordinationUpdate(action='duplicate_message', changed=False, duplicate_message=True, out_of_order=False, revision_upd... notes=('duplicate message ignored without state change', 'requires_replay: prior matched receipt membership changed')))
+
+tests/unit/A15/test_stateful_replay_alert.py:93: AssertionError
+_ test_each_noop_after_real_reassignment_does_not_repeat_replay[duplicate_event] _
+
+name = 'duplicate_event'
+
+    @pytest.mark.parametrize(
+        "name", ["duplicate_message", "duplicate_event", "same_watermark", "stale_revision"]
+    )
+    def test_each_noop_after_real_reassignment_does_not_repeat_replay(name):
+        ledger, _initial, revised = _settled_revision_case()
+        assert _has_replay(revised)
+        before = ledger.snapshot().to_dict()
+    
+        update = _noop(ledger, name)
+    
+        assert update.changed is False
+        assert update.new_receipt_ids == ()
+        assert ledger.snapshot().to_dict() == before
+>       assert not _has_replay(update)
+E       AssertionError: assert not True
+E        +  where True = _has_replay(CoordinationUpdate(action='duplicate_event', changed=False, duplicate_message=False, out_of_order=False, revision_upda...), generation=0, notes=('same event id/revision ignored', 'requires_replay: prior matched receipt membership changed')))
+
+tests/unit/A15/test_stateful_replay_alert.py:93: AssertionError
+_ test_each_noop_after_real_reassignment_does_not_repeat_replay[same_watermark] _
+
+name = 'same_watermark'
+
+    @pytest.mark.parametrize(
+        "name", ["duplicate_message", "duplicate_event", "same_watermark", "stale_revision"]
+    )
+    def test_each_noop_after_real_reassignment_does_not_repeat_replay(name):
+        ledger, _initial, revised = _settled_revision_case()
+        assert _has_replay(revised)
+        before = ledger.snapshot().to_dict()
+    
+        update = _noop(ledger, name)
+    
+        assert update.changed is False
+        assert update.new_receipt_ids == ()
+        assert ledger.snapshot().to_dict() == before
+>       assert not _has_replay(update)
+E       AssertionError: assert not True
+E        +  where True = _has_replay(CoordinationUpdate(action='watermark', changed=False, duplicate_message=False, out_of_order=False, revision_updated=Fa...bounded wait evaluated at supplied session ms watermark', 'requires_replay: prior matched receipt membership changed')))
+
+tests/unit/A15/test_stateful_replay_alert.py:93: AssertionError
+_ test_each_noop_after_real_reassignment_does_not_repeat_replay[stale_revision] _
+
+name = 'stale_revision'
+
+    @pytest.mark.parametrize(
+        "name", ["duplicate_message", "duplicate_event", "same_watermark", "stale_revision"]
+    )
+    def test_each_noop_after_real_reassignment_does_not_repeat_replay(name):
+        ledger, _initial, revised = _settled_revision_case()
+        assert _has_replay(revised)
+        before = ledger.snapshot().to_dict()
+    
+        update = _noop(ledger, name)
+    
+        assert update.changed is False
+        assert update.new_receipt_ids == ()
+        assert ledger.snapshot().to_dict() == before
+>       assert not _has_replay(update)
+E       AssertionError: assert not True
+E        +  where True = _has_replay(CoordinationUpdate(action='stale_revision', changed=False, duplicate_message=False, out_of_order=True, revision_update... revision ignored; newer revision remains authoritative', 'requires_replay: prior matched receipt membership changed')))
+
+tests/unit/A15/test_stateful_replay_alert.py:93: AssertionError
+__________ test_consecutive_noops_after_real_reassignment_stay_silent __________
+
+    def test_consecutive_noops_after_real_reassignment_stay_silent():
+        ledger, _initial, revised = _settled_revision_case()
+        assert _has_replay(revised)
+        before = ledger.snapshot().to_dict()
+    
+        updates = [
+            _noop(ledger, name)
+            for name in (
+                "duplicate_message",
+                "duplicate_event",
+                "same_watermark",
+                "stale_revision",
+            )
+        ]
+    
+        assert all(update.changed is False for update in updates)
+        assert all(update.new_receipt_ids == () for update in updates)
+>       assert all(not _has_replay(update) for update in updates)
+E       assert False
+E        +  where False = all(<generator object test_consecutive_noops_after_real_reassignment_stay_silent.<locals>.<genexpr> at 0x1091768e0>)
+
+tests/unit/A15/test_stateful_replay_alert.py:113: AssertionError
+_________ test_watermark_advance_without_new_maturity_does_not_replay __________
+
+    def test_watermark_advance_without_new_maturity_does_not_replay():
+        ledger, _initial, revised = _settled_revision_case()
+        assert _has_replay(revised)
+        before_version = ledger.snapshot().pairing.pairing_version
+        before_pending = ledger.snapshot().pending_event_ids
+    
+        update = ledger.advance_watermark(5100.0)
+    
+        assert update.changed is True  # watermark cursor changed
+        assert update.new_receipt_ids == ()  # no new maturity/receipt
+        assert update.pending_event_ids == ()
+        assert before_pending == ()
+        assert ledger.snapshot().pairing.pairing_version == before_version
+>       assert not _has_replay(update)
+E       AssertionError: assert not True
+E        +  where True = _has_replay(CoordinationUpdate(action='watermark', changed=True, duplicate_message=False, out_of_order=False, revision_updated=Fal...bounded wait evaluated at supplied session ms watermark', 'requires_replay: prior matched receipt membership changed')))
+
+tests/unit/A15/test_stateful_replay_alert.py:130: AssertionError
+_____ test_first_finalize_set_after_revision_is_silent_and_repeat_is_noop ______
+
+    def test_first_finalize_set_after_revision_is_silent_and_repeat_is_noop():
+        ledger, _initial, revised = _settled_revision_case()
+        assert _has_replay(revised)
+    
+        first_finalize = ledger.finalize_set()
+        assert first_finalize.changed is True  # finalized_set False -> True
+        assert first_finalize.new_receipt_ids == ()
+>       assert not _has_replay(first_finalize)
+E       AssertionError: assert not True
+E        +  where True = _has_replay(CoordinationUpdate(action='finalize_set', changed=True, duplicate_message=False, out_of_order=False, revision_updated=...ation=0, notes=('set end: all accepted events finalized', 'requires_replay: prior matched receipt membership changed')))
+
+tests/unit/A15/test_stateful_replay_alert.py:140: AssertionError
+_ test_reassignment_chain_alert_follows_current_settled_members_and_withdrawal _
+
+    def test_reassignment_chain_alert_follows_current_settled_members_and_withdrawal():
+        ledger, initial, first_change = _settled_revision_case()
+        assert not _has_replay(initial)
+        assert _has_replay(first_change)
+        assert _pairs(first_change) == [("L1", 2, "R2", 1)]
+    
+        silent = ledger.advance_watermark(5000.0)
+>       assert not _has_replay(silent)
+E       AssertionError: assert not True
+E        +  where True = _has_replay(CoordinationUpdate(action='watermark', changed=False, duplicate_message=False, out_of_order=False, revision_updated=Fa...bounded wait evaluated at supplied session ms watermark', 'requires_replay: prior matched receipt membership changed')))
+
+tests/unit/A15/test_stateful_replay_alert.py:157: AssertionError
+______ test_version_only_change_keeps_settled_members_and_does_not_replay ______
+
+    def test_version_only_change_keeps_settled_members_and_does_not_replay():
+        ledger, _initial, revised = _settled_revision_case()
+        assert _has_replay(revised)
+        before_version = ledger.snapshot().pairing.pairing_version
+        before_matches = _pairs(revised)
+    
+        # New right event is not mature yet at watermark 5000. This first computes
+        # the same finalized member set under a changed all-event draft; after the
+        # next watermark only the finalized version/receipts change, not membership.
+        new_event = ledger.ingest(side_event("right", 3, 6000.0), message_id="r3", seq=11)
+        assert _pairs(new_event) == before_matches
+>       assert not _has_replay(new_event)
+E       AssertionError: assert not True
+E        +  where True = _has_replay(CoordinationUpdate(action='accepted', changed=True, duplicate_message=False, out_of_order=False, revision_updated=Fals..._ids=(), pending_event_ids=('R3',), generation=0, notes=('requires_replay: prior matched receipt membership changed',)))
+
+tests/unit/A15/test_stateful_replay_alert.py:225: AssertionError
+_ test_reset_stream_same_membership_replans_silently_without_duplicate_receipts _
+
+    def test_reset_stream_same_membership_replans_silently_without_duplicate_receipts():
+        ledger, _initial, revised = _settled_revision_case()
+        assert _has_replay(revised)
+    
+        reset = ledger.reset_stream("left_link_lost", stream_ids=["left-arm"])
+        assert reset.new_receipts == ()
+        assert ledger.snapshot().finalized_pairing is None
+        assert ledger.snapshot().watermark_ms is None
+    
+        again = ledger.advance_watermark(5000.0)
+        assert _pairs(again) == [("L1", 2, "R2", 1)]
+        assert again.new_receipts == ()  # emitted ids retained across reset
+>       assert not _has_replay(again)
+E       AssertionError: assert not True
+E        +  where True = _has_replay(CoordinationUpdate(action='watermark', changed=True, duplicate_message=False, out_of_order=False, revision_updated=Fal...bounded wait evaluated at supplied session ms watermark', 'requires_replay: prior matched receipt membership changed')))
+
+tests/unit/A15/test_stateful_replay_alert.py:246: AssertionError
+=========================== short test summary info ============================
+FAILED tests/unit/A15/test_stateful_replay_alert.py::test_each_noop_after_real_reassignment_does_not_repeat_replay[duplicate_message]
+FAILED tests/unit/A15/test_stateful_replay_alert.py::test_each_noop_after_real_reassignment_does_not_repeat_replay[duplicate_event]
+FAILED tests/unit/A15/test_stateful_replay_alert.py::test_each_noop_after_real_reassignment_does_not_repeat_replay[same_watermark]
+FAILED tests/unit/A15/test_stateful_replay_alert.py::test_each_noop_after_real_reassignment_does_not_repeat_replay[stale_revision]
+FAILED tests/unit/A15/test_stateful_replay_alert.py::test_consecutive_noops_after_real_reassignment_stay_silent
+FAILED tests/unit/A15/test_stateful_replay_alert.py::test_watermark_advance_without_new_maturity_does_not_replay
+FAILED tests/unit/A15/test_stateful_replay_alert.py::test_first_finalize_set_after_revision_is_silent_and_repeat_is_noop
+FAILED tests/unit/A15/test_stateful_replay_alert.py::test_reassignment_chain_alert_follows_current_settled_members_and_withdrawal
+FAILED tests/unit/A15/test_stateful_replay_alert.py::test_version_only_change_keeps_settled_members_and_does_not_replay
+FAILED tests/unit/A15/test_stateful_replay_alert.py::test_reset_stream_same_membership_replans_silently_without_duplicate_receipts
+10 failed, 5 passed in 0.16s

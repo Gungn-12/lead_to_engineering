@@ -1,0 +1,59 @@
+{
+  "checks": {
+    "legacy.rejected": true,
+    "A09.normal": true,
+    "A15.revision_alert": true,
+    "A15.unchanged.duplicate_message": true,
+    "A15.no_repeat_alert.duplicate_message": false,
+    "A15.unchanged.duplicate_event": true,
+    "A15.no_repeat_alert.duplicate_event": false,
+    "A15.unchanged.same_watermark": true,
+    "A15.no_repeat_alert.same_watermark": false,
+    "A15.unchanged.stale_revision": true,
+    "A15.no_repeat_alert.stale_revision": false,
+    "A09.replace.known_unpaired": true,
+    "A09.replan.known_unpaired": true,
+    "A09.replace.unseen_unpaired": true,
+    "A09.replan.unseen_unpaired": true
+  },
+  "failed": [
+    "A15.no_repeat_alert.duplicate_message",
+    "A15.no_repeat_alert.duplicate_event",
+    "A15.no_repeat_alert.same_watermark",
+    "A15.no_repeat_alert.stale_revision"
+  ],
+  "watermark_observation_only": [
+    {
+      "api": "replan",
+      "seen": false,
+      "units": [
+        2,
+        3
+      ]
+    },
+    {
+      "api": "replan",
+      "seen": true,
+      "units": [
+        2,
+        2
+      ]
+    },
+    {
+      "api": "replace",
+      "seen": false,
+      "units": [
+        2,
+        3
+      ]
+    },
+    {
+      "api": "replace",
+      "seen": true,
+      "units": [
+        2,
+        2
+      ]
+    }
+  ]
+}

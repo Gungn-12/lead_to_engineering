@@ -1,0 +1,110 @@
+{
+  "a11_changed_paths": [
+    {
+      "mtime": "2026-12-21T20:01:07.238307+08:00",
+      "path": "docs/modules/A11.md",
+      "size": 25003
+    },
+    {
+      "mtime": "2026-12-21T20:01:34.810669+08:00",
+      "path": "experiments/A11/batch7_01/README.md",
+      "size": 2029
+    },
+    {
+      "mtime": "2026-12-21T20:00:47.534919+08:00",
+      "path": "experiments/A11/batch7_01/a11_group_after.log",
+      "size": 252
+    },
+    {
+      "mtime": "2026-12-21T20:00:42.708972+08:00",
+      "path": "experiments/A11/batch7_01/p6_after.log",
+      "size": 114
+    },
+    {
+      "mtime": "2026-12-21T19:59:47.529117+08:00",
+      "path": "experiments/A11/batch7_01/p6_before.log",
+      "size": 920
+    },
+    {
+      "mtime": "2026-12-21T20:00:47.361362+08:00",
+      "path": "experiments/A11/batch7_01/pytest_results.xml",
+      "size": 10640
+    },
+    {
+      "mtime": "2026-12-21T20:01:01.671420+08:00",
+      "path": "experiments/A11/batch7_01/result_for_a00.json",
+      "size": 2094
+    },
+    {
+      "mtime": "2026-12-21T20:00:47.561335+08:00",
+      "path": "experiments/A11/batch7_01/ruff.log",
+      "size": 35
+    },
+    {
+      "mtime": "2026-12-21T20:01:01.669083+08:00",
+      "path": "experiments/A11/batch7_01/upstream_snapshot.json",
+      "size": 5809
+    },
+    {
+      "mtime": "2026-12-21T20:00:43.648117+08:00",
+      "path": "experiments/A11/batch7_01/versions_after.txt",
+      "size": 71
+    },
+    {
+      "mtime": "2026-12-21T19:59:48.553953+08:00",
+      "path": "experiments/A11/batch7_01/versions_before.txt",
+      "size": 290
+    },
+    {
+      "mtime": "2026-12-21T20:01:18.284580+08:00",
+      "path": "reports/handoff/A11_交接报告.md",
+      "size": 62399
+    },
+    {
+      "mtime": "2026-12-21T20:00:39.557250+08:00",
+      "path": "tests/unit/A11/test_a11_batch5_integration.py",
+      "size": 19545
+    }
+  ],
+  "a11_outside_scope_writes": [],
+  "authorized_paths": [
+    "smartmuscle/phase/",
+    "tests/unit/A11/",
+    "docs/modules/A11.md",
+    "experiments/A11/",
+    "reports/handoff/A11_交接报告.md",
+    "configs/A11/"
+  ],
+  "notes": [
+    "A11 只修改本角色获准的测试/文档/交接/实验证据路径；未改业务实现、A09/A10/A13、原 App、任务书、共享配置或评审目录。",
+    "未提交 Git，未启动其他 Agent、下一轮或体重秤任务，未开放生产接管。"
+  ],
+  "observed_concurrent_other_role_paths": [
+    {
+      "count": 50,
+      "note": "A17 第七批返修第一轮并行改动；A11 未修改、未删除、未回滚，不计入 A11 范围。",
+      "owner": "A17",
+      "paths_sample": [
+        "configs/A17/repair1.config.json",
+        "deployment/README.md",
+        "docs/modules/A17.md",
+        "experiments/A17/repair1/README.md",
+        "experiments/A17/repair1/after/7a/demo_first_divergence.log",
+        "experiments/A17/repair1/after/7a/first_divergence_demo.json",
+        "experiments/A17/repair1/after/7a/node_parity_7a_result.json",
+        "experiments/A17/repair1/after/7a/real_threshold.log",
+        "experiments/A17/repair1/after/7a/real_threshold_parity_7a_result.json",
+        "experiments/A17/repair1/after/7a/run_parity_7a.log",
+        "experiments/A17/repair1/after/7b/local_injection.log",
+        "experiments/A17/repair1/after/7b/local_injection_7b_result.json"
+      ]
+    }
+  ],
+  "review_dir_modified": false,
+  "role": "A11",
+  "schema_version": "a11.batch7.scope_audit.v1",
+  "scope_ok": true,
+  "session_start_cutoff": "2026-12-21T19:59:00+08:00",
+  "task": "P6 恢复真实回归",
+  "unattributed_outside_scope": []
+}

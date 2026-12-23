@@ -1,0 +1,63 @@
+{
+  "schema_version": "a07.minimal_failures.v1",
+  "module_version": "A07-B5-R1",
+  "note": "Only real mismatches observed during A07 development are kept here; corrected items list their guard test.",
+  "items": [
+    {
+      "id": "MF-001-history-hann-convention",
+      "status": "resolved_pending_independent_acceptance",
+      "summary": "history_bin256 with symmetric numpy.hanning(256) did not reproduce 23/3173 historical table MDF values (off by exactly one discrete bin).",
+      "minimal_input": {
+        "source_table": "05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_分析结果/逐次动作指标.csv",
+        "exercise": "curl",
+        "subject": "SIM03",
+        "set": 1,
+        "rep": 4,
+        "start_ms": 46130,
+        "pause_start_ms": 48558,
+        "slice_rule": "emg_uv[(start_ms+1)//2:(pause_start_ms+1)//2] (1214 samples at 500 Hz)",
+        "raw_file": "05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_时序与标签/curl/SIM03/emg.csv"
+      },
+      "first_deviation": {
+        "table_mdf_hz": 99.60938,
+        "symmetric_hann_bin256_mdf_hz": 101.5625,
+        "periodic_hann_bin256_mdf_hz": 99.609375,
+        "difference_bins": 1,
+        "bin_step_hz": 1.953125,
+        "read_only_note": "historical table values carry 5-decimal rounding; tolerance 5.1e-6 Hz"
+      },
+      "observed_before_fix": {
+        "n_rows": 3173,
+        "n_match_within_table_rounding": 3150,
+        "max_abs_diff_mdf_hz": 1.95313,
+        "max_abs_diff_rms_uV": 4.9996e-06
+      },
+      "root_cause": "The historical H07 computation actually used a periodic Hann (0.5-0.5*cos(2*pi*n/N)) for n=256, not the symmetric numpy.hanning shape.",
+      "fix": "smartmuscle/emg_features/spectrum.py history_bin256 uses hann_periodic(256); welch_v04 also uses periodic Hann as frozen by contract.",
+      "after_fix": {
+        "n_rows": 3173,
+        "n_match_within_table_rounding": 3173,
+        "max_abs_diff_mdf_hz": 5.000000001587068e-06,
+        "max_abs_diff_rms_uV": 4.999592363219563e-06
+      },
+      "guard_tests": [
+        "tests/unit/A07/test_a07_spectrum.py::test_history_bin256_uses_discrete_first_bin_and_not_interpolated_mdf"
+      ],
+      "evidence": "experiments/A07/history_bin256_reproduction.v1.json"
+    },
+    {
+      "id": "MF-002-engine-warmup-off-by-one",
+      "status": "documented_deliberate_difference_not_a_product_failure",
+      "summary": "engine.js increments before comparing (warmup++ < fs*0.25), so the published App marks 124 samples warm; A07 deployment explicitly marks the first 125 samples (250 ms) invalid after every filter reset.",
+      "first_deviation": {
+        "engine_js_observed_warm_samples": 124,
+        "a07_explicit_warmup_samples": 125
+      },
+      "treatment": "Recorded verbatim in filter_provenance() as a deliberate documented deviation; all causal SOS coefficients and Filter.next state arithmetic match engine.js (JS parity fixture).",
+      "guard_tests": [
+        "tests/unit/A07/test_a07_process_state.py::test_filter_provenance_records_sos_order_warmup_and_causal_delay"
+      ],
+      "evidence": "experiments/A07/fixed_vectors/app_legacy_node_parity.v1.json"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "schema_version": "a18.batch7_retry1.probes.v1",
+  "root": "/tmp/a18_batch7_retry1_old",
+  "s1": {
+    "default": {
+      "mutation": null,
+      "request": {
+        "code": "A17_TAKEOVER_BLOCKED_NO_QUALIFIED_PATH",
+        "name": "RuntimeModeError",
+        "message": "[A17_TAKEOVER_BLOCKED_NO_QUALIFIED_PATH] path \"probe\" is not qualified (production qualifiedPaths is empty in 7C)"
+      },
+      "mode": "shadow",
+      "feedback": 0,
+      "rep": 0,
+      "legacy": 0,
+      "readOld": 0
+    },
+    "nonEmptySet": {
+      "mutation": null,
+      "request": null,
+      "mode": "takeover",
+      "feedback": 0,
+      "rep": 0,
+      "legacy": 0,
+      "readOld": 0
+    },
+    "mutatedSet": {
+      "mutation": null,
+      "request": null,
+      "mode": "takeover",
+      "feedback": 0,
+      "rep": 0,
+      "legacy": 0,
+      "readOld": 0
+    }
+  },
+  "s2": {
+    "first_mode": "takeover",
+    "second": null,
+    "afterSecond": {
+      "mode": "takeover",
+      "previous_mode": "takeover",
+      "feedback": 0,
+      "rep": 0,
+      "legacy": 0,
+      "readOld": 0
+    },
+    "afterRollbackBeforeEmit": {
+      "mode": "takeover",
+      "previous_mode": "closed"
+    },
+    "afterRollback": {
+      "status": {
+        "mode": "takeover",
+        "previous_mode": "closed",
+        "qualified_paths": [
+          "probe"
+        ],
+        "test_only": true,
+        "shadow_session": false,
+        "outlet_calls": {
+          "repetition": 0,
+          "feedback": 0
+        },
+        "transitions": [
+          {
+            "from": "closed",
+            "mode": "shadow",
+            "event": "enable_shadow"
+          },
+          {
+            "from": "shadow",
+            "mode": "takeover",
+            "event": "request_takeover",
+            "path": "probe"
+          },
+          {
+            "from": "takeover",
+            "mode": "takeover",
+            "event": "request_takeover",
+            "path": "probe"
+          },
+          {
+            "from": "closed",
+            "mode": "takeover",
+            "event": "rollback",
+            "reason": "probe-one-rollback",
+            "rolled_back_from": "takeover"
+          }
+        ]
+      },
+      "rolled_back_from": "takeover",
+      "mode": "takeover",
+      "reason": "probe-one-rollback"
+    },
+    "emitRepetition": {
+      "emitted": true,
+      "outlet": "a09_equivalent"
+    },
+    "emitFeedback": {
+      "emitted": true,
+      "outlet": "a16_equivalent"
+    },
+    "afterRollbackCalls": {
+      "feedback": 1,
+      "rep": 1,
+      "legacy": 0,
+      "readOld": 0
+    },
+    "mode": "takeover"
+  },
+  "s3": {
+    "uncalibrated": {
+      "mode": "emg_imu_flex",
+      "requested_model_mode": "emg_imu_flex",
+      "boxes": 75,
+      "candidates": 0,
+      "errors": 0
+    },
+    "negative": {
+      "mode": "emg_imu_flex",
+      "requested_model_mode": "emg_imu_flex",
+      "boxes": 75,
+      "candidates": 0,
+      "errors": 0
+    }
+  },
+  "s4": {
+    "absent": {
+      "closed": true,
+      "reason": "closed",
+      "watermark_ms": 300
+    },
+    "recovered": {
+      "closed": true,
+      "reason": "closed"
+    },
+    "clockJump": [
+      {
+        "channel": "emg",
+        "first": 1100,
+        "right": 200
+      },
+      {
+        "channel": "imu",
+        "first": 1100,
+        "right": 200
+      },
+      {
+        "channel": "flex",
+        "first": 1100,
+        "right": 200
+      }
+    ]
+  }
+}

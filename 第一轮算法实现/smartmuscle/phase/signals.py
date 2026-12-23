@@ -36,6 +36,12 @@ def _as_integer_ms(value: Any, name: str) -> int:
 def rep_interval(rep: Any) -> tuple[int, int]:
     """Read only the A09-owned activity interval, never plan labels."""
 
+    status = _get(rep, "status")
+    if isinstance(status, str) and status in {"superseded", "retracted"}:
+        raise PhaseInputError(
+            "inactive_rep_event",
+            f"rep event status {status!r} is not an active A09 leaf",
+        )
     a = _as_integer_ms(_get(rep, "start_ms"), "start_ms")
     b = _as_integer_ms(_get(rep, "end_ms"), "end_ms")
     if a < 0 or b <= a:

@@ -1,0 +1,51 @@
+{
+  "config_version": "A02-B2-R1",
+  "contract_version": "1.0.0",
+  "status": "example_unfrozen",
+  "note": "A02 的示例默认值；只描述 IngestConfig 目前使用的值。warmup_ms 没有经过任何人体/滤波器稳定时间的独立验证，不能当临床或已冻结参数。修改本文件不会自动生效：调用方需显式构造 IngestConfig 并传入 IngestState/load_session。",
+  "parameters": {
+    "warmup_ms": {
+      "value": 1000.0,
+      "unit": "ms",
+      "status": "example",
+      "source": "A02 design example only; not a measured filter settling time",
+      "verified": false
+    },
+    "reorder_window_blocks": {
+      "value": 4,
+      "unit": "blocks",
+      "status": "example",
+      "source": "A02 design example for out-of-order buffering before gap confirmation",
+      "verified": false
+    },
+    "t0_tolerance_us": {
+      "value": 1000,
+      "unit": "us",
+      "status": "example",
+      "source": "A02 design example; 20x smaller than the 80ms nominal block time",
+      "verified": false
+    },
+    "box_ms": {
+      "value": 100.0,
+      "unit": "ms",
+      "status": "contract_semantics",
+      "source": "A01 INTERFACES.md 4.3 / task book section 4: 100ms half-open box",
+      "verified": false
+    }
+  },
+  "frozen_protocol_values_not_in_this_config": {
+    "smb1_version": 1,
+    "smb1_header_bytes": 48,
+    "smb1_crc_bytes": 2,
+    "crc16_ccitt_init": "0xFFFF",
+    "crc16_ccitt_poly": "0x1021",
+    "emg_rate_hz": 500,
+    "imu_rate_hz": 100,
+    "flex_rate_hz": 50,
+    "emg_scale_uV_per_lsb": "400000/8388607",
+    "accel_scale_m_s2_per_lsb": "9.80665/16384",
+    "gyro_scale_rad_s_per_lsb": "pi/(131*180)",
+    "mag_scale_uT_per_lsb": 0.15,
+    "flex_output": "raw ADC code; no mm conversion"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "samples_verified": 10,
+  "all_ok": true,
+  "results": {
+    "01_rest_reference.json": "RestReference matches; duration=3200.0ms; status=valid",
+    "02_three_trials.json": "Calibration matches record; 3 trials, polarity=+1, amplitude=40 ADC, valid",
+    "03_flex_polarity_positive.json": "analysis matches; flex_polarity=+1; delta_peak=40 ADC; relative_drop=0.8",
+    "04_flex_polarity_negative.json": "analysis matches; flex_polarity=-1; delta_peak=40 ADC; relative_drop=0.8",
+    "05_flex_uncalibrated.json": "uncalibrated gate matches; use_flex=false; evidence unavailable flex_polarity_conflict",
+    "06_reposition_reset.json": "reposition replay matches; old calibration frozen; new peak/valley 10/5 (old 100/20 not reused)",
+    "07_flex_bottom_release.json": "decision=bottom_release; split_allowed=True; handoff=A09",
+    "08_flex_top_hold.json": "decision=top_hold; split_allowed=False; handoff=A11",
+    "09_flex_pending_release.json": "decision=pending_release; split_allowed=False; handoff=None",
+    "10_flex_low_snr.json": "flex_low_snr; relative_drop=null; no division by zero"
+  }
+}

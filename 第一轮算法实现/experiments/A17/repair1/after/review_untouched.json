@@ -1,0 +1,27 @@
+{
+ "schema_version": "a17.repair1.review_untouched.v1",
+ "note": "reports/codex_review was read-only; only these probe/report files were snapshot-hashed before editing",
+ "files": {
+  "reports/codex_review/batch7_01/probes.mjs": {
+   "before": "cf5d0ba7f74e7608c27877160c6508258de7441433b26be8811170da3d94f21a",
+   "now": "cf5d0ba7f74e7608c27877160c6508258de7441433b26be8811170da3d94f21a",
+   "unchanged": true
+  },
+  "reports/codex_review/batch7_01/probes_node.json": {
+   "before": "55835b1932f5f3b3ef5190124e2ad72699bc2b032e9f2ae97f6c1eb2a2271253",
+   "now": "55835b1932f5f3b3ef5190124e2ad72699bc2b032e9f2ae97f6c1eb2a2271253",
+   "unchanged": true
+  },
+  "reports/codex_review/batch7_01/probes_py.json": {
+   "before": "92cc1fea0e3ad0fbbc865023af8cac10978adacb4d9066079dd417dd620610ee",
+   "now": "92cc1fea0e3ad0fbbc865023af8cac10978adacb4d9066079dd417dd620610ee",
+   "unchanged": true
+  },
+  "reports/codex_review/batch7_01/replay100.json": {
+   "before": "6c27e3b2d9c2269a20f20cbf3c33f2d4fb7ba1a629ce54c18604c2c29e4ea755",
+   "now": "6c27e3b2d9c2269a20f20cbf3c33f2d4fb7ba1a629ce54c18604c2c29e4ea755",
+   "unchanged": true
+  }
+ },
+ "all_unchanged": true
+}

@@ -166,13 +166,16 @@ test("contract names: processBlock/finalizeSet need explicit shadow runtime conf
 });
 
 test("7B parity CLI: 29/29 checks and exact zero float difference", () => {
+  const scratch = path.join(E, "experiments/A17/repair1/test_scratch/node_06_7b");
+  fs.mkdirSync(scratch, { recursive: true });
   const p = spawnSync(process.execPath, ["deployment/cli/run_7b_parity.mjs"], {
     cwd: E,
     encoding: "utf8",
     timeout: 120000,
+    env: { ...process.env, A17_EVIDENCE_DIR: path.relative(E, scratch) },
   });
   assert.equal(p.status, 0, p.stderr);
-  const parity = JSON.parse(fs.readFileSync(path.join(E, "experiments/A17/7b/parity_7b_result.json"), "utf8"));
+  const parity = JSON.parse(fs.readFileSync(path.join(scratch, "parity_7b_result.json"), "utf8"));
   assert.equal(parity.summary.ok, true);
   assert.equal(parity.summary.total_checks, 29);
   assert.equal(parity.summary.passed, 29);

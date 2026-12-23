@@ -1,0 +1,38 @@
+{
+  "checks": {
+    "A00.six": true,
+    "A00.reject_missing": true,
+    "control.split4500": true,
+    "control.same_start": true,
+    "control.split4200": true,
+    "A11.parent_replay": false,
+    "control.switch": true,
+    "A11.session_replay": false,
+    "control.gap": true,
+    "A17.wrap_finalize": false,
+    "A17.wrap_full_window": false,
+    "A17.wrap_continuation": false,
+    "control.no_jump": true,
+    "control.signal_ordered": true,
+    "A17.visible_ordered": false,
+    "control.signal_swapped": true,
+    "A17.visible_swapped": true
+  },
+  "failed": [
+    "A11.parent_replay",
+    "A11.session_replay",
+    "A17.wrap_finalize",
+    "A17.wrap_full_window",
+    "A17.wrap_continuation",
+    "A17.visible_ordered"
+  ],
+  "advisories": {
+    "A00.channel_named": false
+  },
+  "early_interrupted": {
+    "ordered": 24,
+    "swapped": 0
+  },
+  "gap_passed": 6,
+  "gap_total": 12
+}

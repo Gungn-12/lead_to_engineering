@@ -1,0 +1,201 @@
+{
+ "A00-04": {
+  "id": "A00-04",
+  "title": "替身 T1/T4、as_of 快照；第七批单场/百场/按块接入",
+  "owner": "A00",
+  "requirement": "A00-04：本体替身与 A16 as-of 旧项已有；真实装配仍只有 candidate（本轮复验）",
+  "status": "blocked",
+  "subchecks": [
+   {
+    "name": "A00_04_candidate_readiness",
+    "status": "blocked",
+    "expected": true,
+    "actual": false,
+    "tolerance": null,
+    "detail": "A00 retry1 candidate only; no real ModuleBinding/dispatch; single/100/chunk still not run. candidate={\"status\": \"prepared_not_integrated\", \"candidate_only\": true, \"ready\": false, \"dispatch_enabled\": false, \"node_count\": 16, \"handoff_count\": 25, \"degradation_path_count\": 8}",
+    "first_deviation": null
+   }
+  ],
+  "evidence": [
+   {
+    "path": "experiments/A00/batch7_retry1_prepare/candidate_assembly_diagnostics.json",
+    "sha256": "511f935f1a80093991378f3628328ab4b83373d9975f4af023a92f5b0818a678"
+   },
+   {
+    "path": "configs/runtime/no_scale_candidate.v1.json",
+    "sha256": "c3066775503a6b233822dfdae86b6db6748fdcbb9c0d381e5acb9b1f0334782b"
+   },
+   {
+    "path": "docs/integration/batch7_retry1_a00_assembly_preparation.md",
+    "sha256": "7f73a7aafef61ddf9719639a37c44d7750919394f4943f034bf4e41033bb4670"
+   }
+  ],
+  "first_deviation": null,
+  "conditions": {
+   "candidate_not_ready": true,
+   "candidate_only": true,
+   "no_process_stream": true
+  }
+ },
+ "A16-02": {
+  "id": "A16-02",
+  "title": "前摆下降6°/MDC4°；后仰增大或缩程不得通过；差值=MDC不通过",
+  "owner": "A16",
+  "requirement": "A16-02：返修后实值正例/负例复验（合成固定输入）",
+  "status": "pass",
+  "subchecks": [
+   {
+    "name": "A16_02_conditions",
+    "status": "pass",
+    "expected": true,
+    "actual": {
+     "a16_tests_139_pass": true,
+     "control_positive": true,
+     "p2_load_not_comparable": true,
+     "p2_time_not_comparable": true,
+     "p3_unit_not_improved": true
+    },
+    "tolerance": null,
+    "detail": "P2/P3 fixed probes; 139 A16 tests passed; no real MDC. actual={\"control\": {\"status\": \"short_term_improvement_observed\", \"improved\": true, \"reasons\": [], \"changes\": {\"target_metric\": \"upper_arm_forward_deg\", \"unit\": \"deg\", \"target_deviation_delta\": 6.0, \"trunk_lean_back_delta_deg\": 0.0, \"elbow_rom_delta_deg\": 0.0}}, \"load\": {\"status\": \"not_comparable\", \"improved\": null, \"reasons\": [\"condition_mismatch\", \"pre_window_condition_check_failed\"], \"changes\": {\"target_metric\": \"upper_arm_forward_deg\", \"unit\": \"deg\", \"target_deviation_delta\": null, \"trunk_lean_back_delta_deg\": null, \"elbow_rom_delta_deg\": null}}, \"time\": {\"status\": \"not_comparable\", \"improved\": null, \"reasons\": [\"post_available_before_event_time\", \"post_available_before_prompt\"], \"changes\": {\"target_metric\": \"upper_arm_forward_deg\", \"unit\": \"deg\", \"target_deviation_delta\": null, \"trunk_lean_back_delta_deg\": null, \"elbow_rom_delta_deg\": null}}, \"unit\": {\"status\": \"pending\", \"improved\": null, \"reasons\": [\"compensation_evidence_unavailable\", \"compensation:metric_unit_mismatch\"], \"changes\": {\"target_metric\": \"upper_arm_forward_deg\", \"unit\": \"deg\", \"target_deviation_delta\": null, \"trunk_lean_back_delta_deg\": null, \"elbow_rom_delta_deg\": null}}}",
+    "first_deviation": null
+   }
+  ],
+  "evidence": [
+   {
+    "path": "experiments/A16/batch7_fix/probe_after.json",
+    "sha256": "b0f143ad7e2b46948bcbe409a8068e923016b41b5b76af33d25c2f40512125b1"
+   },
+   {
+    "path": "experiments/A16/batch7_fix/probe_before.json",
+    "sha256": "92cc1fea0e3ad0fbbc865023af8cac10978adacb4d9066079dd417dd620610ee"
+   },
+   {
+    "path": "experiments/A18/batch7_retry1/logs/pytest_A16.log",
+    "sha256": "c55859545a120a85a89a33d79ff333cfb8405356509f410783cb228796c98e13"
+   }
+  ],
+  "first_deviation": null,
+  "conditions": {
+   "a16_tests_139_pass": true,
+   "control_positive": true,
+   "p2_load_not_comparable": true,
+   "p2_time_not_comparable": true,
+   "p3_unit_not_improved": true
+  }
+ },
+ "A11-P6": {
+  "id": "A11-P6",
+  "title": "A11 旧 A09-B5-R1 pin 移除；契约/能力断言覆盖实际 A09/A10/A13；A11 版本复验",
+  "owner": "A11",
+  "requirement": "A11 P6 回归：修后 A11整组仍过；A09 已升 B7，旧 snapshot 过期需刷新",
+  "status": "pass",
+  "subchecks": [
+   {
+    "name": "A11_P6_current_conditions",
+    "status": "pass",
+    "expected": true,
+    "actual": {
+     "a11_tests_69_pass": true,
+     "a11_specific_p6_pass": true,
+     "functional_pin_removed": true,
+     "a09_is_b7": true
+    },
+    "tolerance": null,
+    "detail": "pin removed; 69 group pass; specific test passes; A09 current B7",
+    "first_deviation": null
+   },
+   {
+    "name": "A11_snapshot_refresh",
+    "status": "blocked",
+    "expected": true,
+    "actual": false,
+    "tolerance": null,
+    "detail": "A11 upstream_snapshot records A09-B6 tree; current A09-B7 changed 4 files -> A11 should refresh snapshot (not a failing test).",
+    "first_deviation": null
+   }
+  ],
+  "evidence": [
+   {
+    "path": "experiments/A11/batch7_01/upstream_snapshot.json",
+    "sha256": "1e37ac5f345c35a50fdd6050ee9585f085809d766e358b79f3d3ea13a9036d3e"
+   },
+   {
+    "path": "experiments/A18/batch7_retry1/logs/pytest_A11.log",
+    "sha256": "fdb5302be1521baf746816d2adad05d2e7415199d52f769ca023fe847a01c827"
+   },
+   {
+    "path": "experiments/A18/batch7_retry1/logs/pytest_A11_p6_specific.log",
+    "sha256": "a33286c6a594617561f0e2dcac2a49e43285cbd1cba8a7c7c6e90fb2dbe961c8"
+   },
+   {
+    "path": "tests/unit/A11/test_a11_batch5_integration.py",
+    "sha256": "a070a2e1416d54b3aa5fd04abadd021e869f5512af47cd1359a50c2eecf3e2f9"
+   }
+  ],
+  "first_deviation": null,
+  "conditions": {
+   "a11_tests_69_pass": true,
+   "a11_specific_p6_pass": true,
+   "functional_pin_removed": true,
+   "a09_is_b7": true,
+   "snapshot_is_stale": true
+  }
+ },
+ "A09-P4": {
+  "id": "A09-P4",
+  "title": "双侧改配 A09-B7：原子 replan/回滚/历史/旧 receipt；不是 GAP-02 上下文包装",
+  "owner": "A09",
+  "requirement": "A09 P4：L1/R1→L1/R2 的 T4 改配复验（合成 A15 receipt）",
+  "status": "pass",
+  "subchecks": [
+   {
+    "name": "A09_P4_after_fix",
+    "status": "pass",
+    "expected": true,
+    "actual": {
+     "status_pass": true,
+     "counts_restored_event_units2": true,
+     "bilateral_groups1": true,
+     "history_superseded": true,
+     "replay_changed_false": true,
+     "fresh_rebuild_equal": true
+    },
+    "tolerance": null,
+    "detail": "actual={\"module_version\": \"A09-B7-R1\", \"after_replan_counts\": {\"completed_roundtrip\": 3, \"event_units\": 2, \"attempts\": 0, \"non_target\": 0, \"pending\": 0, \"refused\": 0, \"bilateral_groups\": 1, \"by_side\": {\"left\": {\"completed_roundtrip\": 1, \"attempts\": 0, \"non_target\": 0, \"pending\": 0, \"refused\": 0}, \"right\": {\"completed_roundtrip\": 2, \"attempts\": 0, \"non_target\": 0, \"pending\": 0, \"refused\": 0}, \"midline\": {\"completed_roundtrip\": 0, \"attempts\": 0, \"non_target\": 0, \"pending\": 0, \"refused\": 0}, \"unknown\": {\"completed_roundtrip\": 0, \"attempts\": 0, \"non_target\": 0, \"pending\": 0, \"refused\": 0}, \"not_applicable\": {\"completed_roundtrip\": 0, \"attempts\": 0, \"non_target\": 0, \"pending\": 0, \"refused\": 0}}, \"alternating_relations\": 0}, \"replay_changed\": false, \"fresh_equal\": true}",
+    "first_deviation": null
+   },
+   {
+    "name": "A09_GAP02_context_still_open",
+    "status": "blocked",
+    "expected": false,
+    "actual": true,
+    "tolerance": null,
+    "detail": "A09 leaf still lacks body_site/calibration_id/calibration_version/reference_id/clock_group_id; needs A00/A04/A15 enrichment; not closed.",
+    "first_deviation": null
+   }
+  ],
+  "evidence": [
+   {
+    "path": "experiments/A09/batch7_01/p4_after_fix.json",
+    "sha256": "9f48664aab7d60614abaa3cb48da025c88fb8106af08f6d5d467c797a0bc6850"
+   },
+   {
+    "path": "experiments/A09/batch7_01/p4_reproduction_before_fix.json",
+    "sha256": "f82df741afb6fa303bfa0cda92eed067a8c11ef1af9e7559401bedca29da059d"
+   },
+   {
+    "path": "experiments/A18/batch7_retry1/logs/pytest_A09_pairing.log",
+    "sha256": "2ae8f2817e9958cc181e54334e64cdb0f822408aefd258f49af7ed61b53a91ca"
+   }
+  ],
+  "first_deviation": null,
+  "conditions": {
+   "status_pass": true,
+   "counts_restored_event_units2": true,
+   "bilateral_groups1": true,
+   "history_superseded": true,
+   "replay_changed_false": true,
+   "fresh_rebuild_equal": true
+  }
+ }
+}

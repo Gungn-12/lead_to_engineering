@@ -2,7 +2,7 @@
  "sample_id": "A09-B4-SAMPLE-09",
  "title": "双侧同步：A15 回执配对两个成员 → 一个汇总事件，保留原分侧边界",
  "purpose": "成员仍是 confirmed/countable 叶；bilateral_group 只算 1 个 event_unit。",
- "module_version": "A09-B6-R1",
+ "module_version": "A09-B7-R5",
  "contract_version": "1.0.0",
  "evidence_level": "synthetic_interface_sample",
  "branch": "deployment",
@@ -1015,11 +1015,28 @@
        }
       ],
       "revision_time_ms": 19700.0
+     },
+     {
+      "notice_id": "a09-notice-set-a09-sample-0001",
+      "session_id": "sess-a09-sample",
+      "set_id": "set-a09-sample",
+      "set_revision": 1,
+      "reason": "ingest",
+      "earliest_affected_ms": 18000.0,
+      "affected_ids": [
+       "rep-L",
+       "rep-R"
+      ],
+      "replaces": [],
+      "creates": [],
+      "revision_time_ms": 19700.0
      }
     ],
     "new_event_keys": [],
     "new_replacement_ids": [],
-    "new_notice_set_revisions": [],
+    "new_notice_set_revisions": [
+     1
+    ],
     "new_group_ids": [
      "bil-bg-1"
     ],
@@ -1360,11 +1377,28 @@
        }
       ],
       "revision_time_ms": 19700.0
+     },
+     {
+      "notice_id": "a09-notice-set-a09-sample-0001",
+      "session_id": "sess-a09-sample",
+      "set_id": "set-a09-sample",
+      "set_revision": 1,
+      "reason": "ingest",
+      "earliest_affected_ms": 18000.0,
+      "affected_ids": [
+       "rep-L",
+       "rep-R"
+      ],
+      "replaces": [],
+      "creates": [],
+      "revision_time_ms": 19700.0
      }
     ],
     "new_event_keys": [],
     "new_replacement_ids": [],
-    "new_notice_set_revisions": [],
+    "new_notice_set_revisions": [
+     1
+    ],
     "new_group_ids": [
      "bil-bg-1"
     ],

@@ -1,0 +1,44 @@
+{
+ "schema_version": "a17.batch7_03.repair3.config.v1",
+ "role": "A17",
+ "delivery_version": "A17-B7C-REPAIR3-R1",
+ "date": "2026-12-21",
+ "scope": "batch7_03 phase 1 only: A17.1 A17.2 A17.3a A17.3b A17.4; D2 deferred",
+ "review": "reports/codex_review/batch7_03/第一阶段独立核验.md",
+ "changed": [
+  "deployment/src/detector_stream.mjs",
+  "deployment/src/shadow_session.mjs",
+  "deployment/src/routing_7b.mjs"
+ ],
+ "fixes": {
+  "A17.1": "pushIngest splits accepted chunks by continuity :cN and recursively consumes each group (rebuilds time grid/warmup). ordered/reordered boundaries equal.",
+  "A17.2": "only requiredChannels participate in detection/continuity/time-jump; optional FLEX coverage tracked separately for snapshot; 3-way missing-FLEX degradation preserved.",
+  "A17.3a": "finalize collects pending-stage candidates and delivers them once together with flush candidates.",
+  "A17.3b": "finalize caches terminal result; repeated finalize returns duplicate with same complete/coverage/watermark/state and candidates [].",
+  "A17.4": "flexGate requires actual boolean use_flex; non-boolean downgrades to closed with 'flex_gate_non_boolean'.",
+  "S4b": "finalize adds has_gaps, gap_count, has_partial_bins, has_unresolved_pending; coverage_complete does not mean no gap."
+ },
+ "checks": {
+  "new_regressions": "7/7",
+  "node_tests": "99/99",
+  "pytest": "35 passed",
+  "verify_failed": [],
+  "replay100": "100/100 450000 packets 360000 boxes 3165 candidates 0 writes",
+  "rollback_mode": "30/30",
+  "round3": "18/18",
+  "round2": "33/33",
+  "7a": "86/86",
+  "7b": "29/29",
+  "7c": "23/23",
+  "export": "16/16"
+ },
+ "evidence": "experiments/A17/repair3",
+ "qualified_takeover_paths": [],
+ "production_takeover_enabled": false,
+ "deferred": [
+  "D2 chain integration",
+  "A17-01 full chain",
+  "A18/A19",
+  "real device/video/audio"
+ ]
+}

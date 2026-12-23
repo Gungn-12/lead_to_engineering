@@ -1,0 +1,376 @@
+{
+  "second": "A17_TAKEOVER_ALREADY_ACTIVE",
+  "rolledBack": {
+    "mode": "shadow",
+    "calls": 0
+  },
+  "normal": {
+    "mode": "emg_imu",
+    "polarity": 1,
+    "stats": {
+      "blocksDecoded": 75,
+      "decodeErrors": 0,
+      "acceptedSteps": 75,
+      "duplicateSteps": 0,
+      "sessionMismatchSteps": 0,
+      "boxes": 75,
+      "candidates": 1,
+      "ledgerWrites": 0,
+      "countWrites": 0,
+      "promptWrites": 0,
+      "audioCalls": 0
+    },
+    "pending": {
+      "emg": 0,
+      "imu": 0,
+      "flex": 0
+    },
+    "ingest_ms": 7500,
+    "detector_ms": 7500,
+    "complete": true,
+    "coverage_complete": true,
+    "final_pending": null
+  },
+  "negativeStart": {
+    "mode": "emg_imu_flex",
+    "polarity": -1,
+    "stats": {
+      "blocksDecoded": 75,
+      "decodeErrors": 0,
+      "acceptedSteps": 75,
+      "duplicateSteps": 0,
+      "sessionMismatchSteps": 0,
+      "boxes": 75,
+      "candidates": 0,
+      "ledgerWrites": 0,
+      "countWrites": 0,
+      "promptWrites": 0,
+      "audioCalls": 0
+    },
+    "pending": {
+      "emg": 0,
+      "imu": 0,
+      "flex": 0
+    },
+    "ingest_ms": 7500,
+    "detector_ms": 7500,
+    "complete": true,
+    "coverage_complete": true,
+    "final_pending": null
+  },
+  "switchNegative": {
+    "mode": "emg_imu_flex",
+    "polarity": -1,
+    "stats": {
+      "blocksDecoded": 75,
+      "decodeErrors": 0,
+      "acceptedSteps": 75,
+      "duplicateSteps": 0,
+      "sessionMismatchSteps": 0,
+      "boxes": 75,
+      "candidates": 0,
+      "ledgerWrites": 0,
+      "countWrites": 0,
+      "promptWrites": 0,
+      "audioCalls": 0
+    },
+    "pending": {
+      "emg": 0,
+      "imu": 0,
+      "flex": 0
+    },
+    "ingest_ms": 7500,
+    "detector_ms": 7500,
+    "complete": true,
+    "coverage_complete": true,
+    "final_pending": null
+  },
+  "switchSame": {
+    "mode": "emg_imu",
+    "polarity": 1,
+    "stats": {
+      "blocksDecoded": 75,
+      "decodeErrors": 0,
+      "acceptedSteps": 75,
+      "duplicateSteps": 0,
+      "sessionMismatchSteps": 0,
+      "boxes": 75,
+      "candidates": 1,
+      "ledgerWrites": 0,
+      "countWrites": 0,
+      "promptWrites": 0,
+      "audioCalls": 0
+    },
+    "pending": {
+      "emg": 0,
+      "imu": 0,
+      "flex": 0
+    },
+    "ingest_ms": 7500,
+    "detector_ms": 7500,
+    "complete": true,
+    "coverage_complete": true,
+    "final_pending": null
+  },
+  "gapAtEnd": {
+    "mode": "emg_imu",
+    "polarity": 1,
+    "stats": {
+      "blocksDecoded": 2,
+      "decodeErrors": 0,
+      "acceptedSteps": 2,
+      "duplicateSteps": 0,
+      "sessionMismatchSteps": 0,
+      "boxes": 2,
+      "candidates": 0,
+      "ledgerWrites": 0,
+      "countWrites": 0,
+      "promptWrites": 0,
+      "audioCalls": 0
+    },
+    "pending": {
+      "emg": 1,
+      "imu": 1,
+      "flex": 1
+    },
+    "ingest_ms": 100,
+    "detector_ms": 300,
+    "complete": true,
+    "coverage_complete": true,
+    "final_pending": null
+  },
+  "missingPolarity": {
+    "code": "A17_FLEX_POLARITY_REQUIRED",
+    "message": "[A17_FLEX_POLARITY_REQUIRED] a FLEX route needs an explicit flexPolarity (+1/-1 from A04 Calibration.flex_polarity)"
+  },
+  "missingAtStart": {
+    "code": "A17_FLEX_POLARITY_REQUIRED",
+    "message": "[A17_FLEX_POLARITY_REQUIRED] a FLEX route needs an explicit flexPolarity (+1/-1 from A04 Calibration.flex_polarity)"
+  },
+  "ordered": {
+    "closure": {
+      "box_start_ms": 200,
+      "box_end_ms": 300,
+      "closed": false,
+      "reason": "residual_box",
+      "watermark_ms": 1300,
+      "available_at_ms": 1300,
+      "required_channels": [
+        "emg",
+        "imu",
+        "flex"
+      ],
+      "as_of_ms": null
+    },
+    "gaps": [],
+    "snapshot": {
+      "session_id": "audit",
+      "clock_segment_id": "audit:clock:0",
+      "channels": [
+        "emg",
+        "imu",
+        "flex"
+      ],
+      "watermark_emg_imu": 1300,
+      "watermark_emg_imu_flex": 1300,
+      "coverage": {
+        "emg": {
+          "channel": "emg",
+          "stream_id": "audit:emg:s2",
+          "clock_segment_id": "audit:clock:0",
+          "continuity_id": "audit:emg:c2",
+          "first_sample_index": 100,
+          "sample_count": 50,
+          "coverage_right_ms": 1300,
+          "available_at_ms": 1300,
+          "availability_basis": "coverage_right_floor"
+        },
+        "imu": {
+          "channel": "imu",
+          "stream_id": "audit:imu:s2",
+          "clock_segment_id": "audit:clock:0",
+          "continuity_id": "audit:imu:c2",
+          "first_sample_index": 20,
+          "sample_count": 10,
+          "coverage_right_ms": 1300,
+          "available_at_ms": 1300,
+          "availability_basis": "coverage_right_floor"
+        },
+        "flex": {
+          "channel": "flex",
+          "stream_id": "audit:flex:s2",
+          "clock_segment_id": "audit:clock:0",
+          "continuity_id": "audit:flex:c2",
+          "first_sample_index": 10,
+          "sample_count": 5,
+          "coverage_right_ms": 1300,
+          "available_at_ms": 1300,
+          "availability_basis": "coverage_right_floor"
+        }
+      },
+      "n_gaps": 0,
+      "n_late_blocks": 0,
+      "n_pending": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      }
+    }
+  },
+  "reordered": {
+    "closure": {
+      "box_start_ms": 200,
+      "box_end_ms": 300,
+      "closed": false,
+      "reason": "residual_box",
+      "watermark_ms": 1300,
+      "available_at_ms": 1300,
+      "required_channels": [
+        "emg",
+        "imu",
+        "flex"
+      ],
+      "as_of_ms": null
+    },
+    "gaps": [],
+    "snapshot": {
+      "session_id": "audit",
+      "clock_segment_id": "audit:clock:0",
+      "channels": [
+        "emg",
+        "imu",
+        "flex"
+      ],
+      "watermark_emg_imu": 1300,
+      "watermark_emg_imu_flex": 1300,
+      "coverage": {
+        "emg": {
+          "channel": "emg",
+          "stream_id": "audit:emg:s2",
+          "clock_segment_id": "audit:clock:0",
+          "continuity_id": "audit:emg:c2",
+          "first_sample_index": 100,
+          "sample_count": 50,
+          "coverage_right_ms": 1300,
+          "available_at_ms": 1300,
+          "availability_basis": "coverage_right_floor"
+        },
+        "imu": {
+          "channel": "imu",
+          "stream_id": "audit:imu:s2",
+          "clock_segment_id": "audit:clock:0",
+          "continuity_id": "audit:imu:c2",
+          "first_sample_index": 20,
+          "sample_count": 10,
+          "coverage_right_ms": 1300,
+          "available_at_ms": 1300,
+          "availability_basis": "coverage_right_floor"
+        },
+        "flex": {
+          "channel": "flex",
+          "stream_id": "audit:flex:s2",
+          "clock_segment_id": "audit:clock:0",
+          "continuity_id": "audit:flex:c2",
+          "first_sample_index": 10,
+          "sample_count": 5,
+          "coverage_right_ms": 1300,
+          "available_at_ms": 1300,
+          "availability_basis": "coverage_right_floor"
+        }
+      },
+      "n_gaps": 0,
+      "n_late_blocks": 0,
+      "n_pending": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      }
+    }
+  },
+  "offsetGap": {
+    "closure": {
+      "box_start_ms": 200,
+      "box_end_ms": 300,
+      "closed": false,
+      "reason": "residual_box",
+      "watermark_ms": 1300,
+      "available_at_ms": 1300,
+      "required_channels": [
+        "emg",
+        "imu",
+        "flex"
+      ],
+      "as_of_ms": null
+    },
+    "gaps": [
+      [
+        "emg",
+        1100,
+        1200
+      ],
+      [
+        "imu",
+        1100,
+        1200
+      ],
+      [
+        "flex",
+        1100,
+        1200
+      ]
+    ],
+    "snapshot": {
+      "session_id": "audit",
+      "clock_segment_id": "audit:clock:0",
+      "channels": [
+        "emg",
+        "imu",
+        "flex"
+      ],
+      "watermark_emg_imu": 1300,
+      "watermark_emg_imu_flex": 1300,
+      "coverage": {
+        "emg": {
+          "channel": "emg",
+          "stream_id": "audit:emg:s1",
+          "clock_segment_id": "audit:clock:0",
+          "continuity_id": "audit:emg:c2",
+          "first_sample_index": 100,
+          "sample_count": 50,
+          "coverage_right_ms": 1300,
+          "available_at_ms": 1300,
+          "availability_basis": "arrival_ms"
+        },
+        "imu": {
+          "channel": "imu",
+          "stream_id": "audit:imu:s1",
+          "clock_segment_id": "audit:clock:0",
+          "continuity_id": "audit:imu:c2",
+          "first_sample_index": 20,
+          "sample_count": 10,
+          "coverage_right_ms": 1300,
+          "available_at_ms": 1300,
+          "availability_basis": "arrival_ms"
+        },
+        "flex": {
+          "channel": "flex",
+          "stream_id": "audit:flex:s1",
+          "clock_segment_id": "audit:clock:0",
+          "continuity_id": "audit:flex:c2",
+          "first_sample_index": 10,
+          "sample_count": 5,
+          "coverage_right_ms": 1300,
+          "available_at_ms": 1300,
+          "availability_basis": "arrival_ms"
+        }
+      },
+      "n_gaps": 3,
+      "n_late_blocks": 0,
+      "n_pending": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      }
+    }
+  }
+}

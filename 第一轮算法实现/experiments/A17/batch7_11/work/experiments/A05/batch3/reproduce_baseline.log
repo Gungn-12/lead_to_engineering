@@ -1,0 +1,181 @@
+[001/100] SIM01/curl: 35 reps
+[002/100] SIM02/curl: 30 reps
+[003/100] SIM03/curl: 32 reps
+[004/100] SIM04/curl: 29 reps
+[005/100] SIM05/curl: 33 reps
+[006/100] SIM06/curl: 32 reps
+[007/100] SIM07/curl: 34 reps
+[008/100] SIM08/curl: 34 reps
+[009/100] SIM09/curl: 28 reps
+[010/100] SIM10/curl: 30 reps
+[011/100] SIM11/curl: 34 reps
+[012/100] SIM12/curl: 30 reps
+[013/100] SIM13/curl: 29 reps
+[014/100] SIM14/curl: 33 reps
+[015/100] SIM15/curl: 34 reps
+[016/100] SIM16/curl: 32 reps
+[017/100] SIM17/curl: 36 reps
+[018/100] SIM18/curl: 30 reps
+[019/100] SIM19/curl: 36 reps
+[020/100] SIM20/curl: 34 reps
+[021/100] SIM01/fly: 32 reps
+[022/100] SIM02/fly: 31 reps
+[023/100] SIM03/fly: 31 reps
+[024/100] SIM04/fly: 36 reps
+[025/100] SIM05/fly: 32 reps
+[026/100] SIM06/fly: 29 reps
+[027/100] SIM07/fly: 31 reps
+[028/100] SIM08/fly: 33 reps
+[029/100] SIM09/fly: 28 reps
+[030/100] SIM10/fly: 29 reps
+[031/100] SIM11/fly: 31 reps
+[032/100] SIM12/fly: 31 reps
+[033/100] SIM13/fly: 33 reps
+[034/100] SIM14/fly: 36 reps
+[035/100] SIM15/fly: 34 reps
+[036/100] SIM16/fly: 35 reps
+[037/100] SIM17/fly: 30 reps
+[038/100] SIM18/fly: 33 reps
+[039/100] SIM19/fly: 34 reps
+[040/100] SIM20/fly: 34 reps
+[041/100] SIM01/bench: 30 reps
+[042/100] SIM02/bench: 31 reps
+[043/100] SIM03/bench: 34 reps
+[044/100] SIM04/bench: 28 reps
+[045/100] SIM05/bench: 33 reps
+[046/100] SIM06/bench: 31 reps
+[047/100] SIM07/bench: 31 reps
+[048/100] SIM08/bench: 30 reps
+[049/100] SIM09/bench: 32 reps
+[050/100] SIM10/bench: 31 reps
+[051/100] SIM11/bench: 33 reps
+[052/100] SIM12/bench: 28 reps
+[053/100] SIM13/bench: 32 reps
+[054/100] SIM14/bench: 32 reps
+[055/100] SIM15/bench: 34 reps
+[056/100] SIM16/bench: 32 reps
+[057/100] SIM17/bench: 31 reps
+[058/100] SIM18/bench: 32 reps
+[059/100] SIM19/bench: 32 reps
+[060/100] SIM20/bench: 35 reps
+[061/100] SIM01/shoulder_press: 29 reps
+[062/100] SIM02/shoulder_press: 33 reps
+[063/100] SIM03/shoulder_press: 31 reps
+[064/100] SIM04/shoulder_press: 28 reps
+[065/100] SIM05/shoulder_press: 28 reps
+[066/100] SIM06/shoulder_press: 31 reps
+[067/100] SIM07/shoulder_press: 31 reps
+[068/100] SIM08/shoulder_press: 31 reps
+[069/100] SIM09/shoulder_press: 32 reps
+[070/100] SIM10/shoulder_press: 30 reps
+[071/100] SIM11/shoulder_press: 34 reps
+[072/100] SIM12/shoulder_press: 34 reps
+[073/100] SIM13/shoulder_press: 31 reps
+[074/100] SIM14/shoulder_press: 35 reps
+[075/100] SIM15/shoulder_press: 33 reps
+[076/100] SIM16/shoulder_press: 30 reps
+[077/100] SIM17/shoulder_press: 32 reps
+[078/100] SIM18/shoulder_press: 32 reps
+[079/100] SIM19/shoulder_press: 32 reps
+[080/100] SIM20/shoulder_press: 30 reps
+[081/100] SIM01/lateral_raise: 32 reps
+[082/100] SIM02/lateral_raise: 29 reps
+[083/100] SIM03/lateral_raise: 33 reps
+[084/100] SIM04/lateral_raise: 35 reps
+[085/100] SIM05/lateral_raise: 33 reps
+[086/100] SIM06/lateral_raise: 31 reps
+[087/100] SIM07/lateral_raise: 30 reps
+[088/100] SIM08/lateral_raise: 32 reps
+[089/100] SIM09/lateral_raise: 31 reps
+[090/100] SIM10/lateral_raise: 28 reps
+[091/100] SIM11/lateral_raise: 31 reps
+[092/100] SIM12/lateral_raise: 35 reps
+[093/100] SIM13/lateral_raise: 33 reps
+[094/100] SIM14/lateral_raise: 31 reps
+[095/100] SIM15/lateral_raise: 30 reps
+[096/100] SIM16/lateral_raise: 30 reps
+[097/100] SIM17/lateral_raise: 29 reps
+[098/100] SIM18/lateral_raise: 30 reps
+[099/100] SIM19/lateral_raise: 30 reps
+[100/100] SIM20/lateral_raise: 33 reps
+dim=2 AP=0.47849542492273084 detected=24 fp=12 missed=33 coverage=1.0
+dim=6 AP=0.9233640297276309 detected=52 fp=4 missed=5 coverage=1.0
+dim=9 AP=0.9387397842076102 detected=52 fp=3 missed=5 coverage=1.0
+{
+  "elapsed_seconds": 9.529,
+  "parity_all": true,
+  "result": {
+    "2": {
+      "average_precision": 0.47849542492273084,
+      "threshold": 0.5,
+      "n": 3173,
+      "n_positive": 57,
+      "n_negative": 3116,
+      "coverage": 1.0,
+      "rejection_rate": 0.0,
+      "detected": 24,
+      "false_positives": 12,
+      "missed": 33,
+      "true_negatives": 3104,
+      "precision": 0.6666666666666666,
+      "recall": 0.42105263157894735
+    },
+    "6": {
+      "average_precision": 0.9233640297276309,
+      "threshold": 0.5,
+      "n": 3173,
+      "n_positive": 57,
+      "n_negative": 3116,
+      "coverage": 1.0,
+      "rejection_rate": 0.0,
+      "detected": 52,
+      "false_positives": 4,
+      "missed": 5,
+      "true_negatives": 3112,
+      "precision": 0.9285714285714286,
+      "recall": 0.9122807017543859,
+      "historical_reported": {
+        "average_precision": 0.923364,
+        "detected": 52,
+        "false_positives": 4,
+        "missed": 5
+      },
+      "reproduction_delta": {
+        "average_precision": 2.9727630912468328e-08,
+        "detected": 0,
+        "false_positives": 0,
+        "missed": 0
+      }
+    },
+    "9": {
+      "average_precision": 0.9387397842076102,
+      "threshold": 0.5,
+      "n": 3173,
+      "n_positive": 57,
+      "n_negative": 3116,
+      "coverage": 1.0,
+      "rejection_rate": 0.0,
+      "detected": 52,
+      "false_positives": 3,
+      "missed": 5,
+      "true_negatives": 3113,
+      "precision": 0.9454545454545454,
+      "recall": 0.9122807017543859,
+      "historical_reported": {
+        "average_precision": 0.9387398,
+        "detected": 52,
+        "false_positives": 3,
+        "missed": 5
+      },
+      "reproduction_delta": {
+        "average_precision": -1.5792389840285637e-08,
+        "detected": 0,
+        "false_positives": 0,
+        "missed": 0
+      }
+    }
+  }
+}
+real 10.40
+user 10.23
+sys 3.36

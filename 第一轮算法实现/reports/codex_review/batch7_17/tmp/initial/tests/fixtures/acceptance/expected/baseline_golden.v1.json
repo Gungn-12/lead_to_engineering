@@ -1,0 +1,851 @@
+{
+ "schema_version": "a18.acceptance.baseline_golden.v1",
+ "acceptance_version": "A18-B2-R1",
+ "rule_version": "A18-RULES-B2-R1",
+ "generator": "experiments/A18/batch2_round1/build_expected.py",
+ "provenance": "历史期望来自任务书 §2.2 与只读 R/自动分段与分类对照.csv、D/评估/七组模态指标.csv；逐折/逐人细分由 A18 自写 matcher 独立重算（不使用 A03 evaluation.match_events，不读取其审计数值作为输入）。",
+ "inputs": {
+  "references": {
+   "path": "05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_分析结果/逐次动作指标.csv",
+   "sha256": "475199f88b20ed55954a2734634b15d571e8b67d90083b1b25ffd04ca4dd5958",
+   "rows": 3173
+  },
+  "sessions": {
+   "path": "05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_时序与标签/sessions.csv",
+   "sha256": "1e44a136e3b7df314f52f35ae6c00ae90edc5de83b5d1d76d76a7e8e1515c4c4",
+   "rows": 100
+  },
+  "auto_predictions": {
+   "path": "06_算法研究与复算/自动分段逐次预测.csv",
+   "sha256": "484ed7ed344183de08b62cbf1b128fdb18c021ada08ebc9231990550c74f9e01",
+   "rows": 9310
+  },
+  "historical_auto_table": {
+   "path": "06_算法研究与复算/自动分段与分类对照.csv",
+   "sha256": "2d8eff9c84f12cdbcfeba19dc979942fa9199cfd60e77b0872b1b402b96b8796",
+   "rows": 9
+  },
+  "given_predictions": {
+   "path": "05_训练数据与评估/五动作成品数据与评估/评估/随机森林逐次预测.csv",
+   "sha256": "5e4e56f3f60960fba1dae2e4306774bca8c83d1a3af3afb1ee83510d9b19fd7c",
+   "rows": 22211
+  },
+  "given_metrics": {
+   "path": "05_训练数据与评估/五动作成品数据与评估/评估/七组模态指标.csv",
+   "sha256": "e3066bc25eb16105b2400b3c7576d821e39fd0076a92b515c1193a30f55c62cb",
+   "rows": 7
+  }
+ },
+ "historical": {
+  "task_numbers": {
+   "reference_events": 3173,
+   "n_pred_three_route": 3079,
+   "n_pred_flex": 3092,
+   "n_pred_joint_flex": 3139,
+   "start_matched": 3139,
+   "double_boundary_tp": 3106,
+   "tail": 33,
+   "joint_tp_BP": 3052,
+   "f1_start": {
+    "numerator": 6278,
+    "denominator": 6312
+   },
+   "f1_double_boundary": {
+    "numerator": 6212,
+    "denominator": 6312
+   },
+   "f1_joint": {
+    "numerator": 6104,
+    "denominator": 6312
+   },
+   "source": "A18 任务书 §2.2 / §5；R/自动分段与分类对照.csv 记录的双边界与联合成功数"
+  },
+  "reference_facts": {
+   "rows": 3173,
+   "sessions": 100,
+   "subjects": 20,
+   "flagged": 57,
+   "duplicate_keys": 0,
+   "pause_gt_start": 3173,
+   "pause_before_raw_end": 3173,
+   "positive_duration": 3173,
+   "sorted_within_session": true
+  },
+  "auto_segment_table": {
+   "FLEX|B": {
+    "n_pred": 3092,
+    "double_boundary_tp": 3015,
+    "joint_tp": 2950,
+    "boundary_ok_class_wrong": 65,
+    "joint_f1_reported_6dp": 0.94174
+   },
+   "三路|B": {
+    "n_pred": 3079,
+    "double_boundary_tp": 2995,
+    "joint_tp": 2933,
+    "boundary_ok_class_wrong": 62,
+    "joint_f1_reported_6dp": 0.93826
+   },
+   "三路加FLEX拆分|B": {
+    "n_pred": 3139,
+    "double_boundary_tp": 3106,
+    "joint_tp": 3041,
+    "boundary_ok_class_wrong": 65,
+    "joint_f1_reported_6dp": 0.963561
+   },
+   "FLEX|BP": {
+    "n_pred": 3092,
+    "double_boundary_tp": 3015,
+    "joint_tp": 2963,
+    "boundary_ok_class_wrong": 52,
+    "joint_f1_reported_6dp": 0.94589
+   },
+   "三路|BP": {
+    "n_pred": 3079,
+    "double_boundary_tp": 2995,
+    "joint_tp": 2943,
+    "boundary_ok_class_wrong": 52,
+    "joint_f1_reported_6dp": 0.941459
+   },
+   "三路加FLEX拆分|BP": {
+    "n_pred": 3139,
+    "double_boundary_tp": 3106,
+    "joint_tp": 3052,
+    "boundary_ok_class_wrong": 54,
+    "joint_f1_reported_6dp": 0.967047
+   },
+   "FLEX|SP": {
+    "n_pred": 3092,
+    "double_boundary_tp": 3015,
+    "joint_tp": 2945,
+    "boundary_ok_class_wrong": 70,
+    "joint_f1_reported_6dp": 0.940144
+   },
+   "三路|SP": {
+    "n_pred": 3079,
+    "double_boundary_tp": 2995,
+    "joint_tp": 2927,
+    "boundary_ok_class_wrong": 68,
+    "joint_f1_reported_6dp": 0.93634
+   },
+   "三路加FLEX拆分|SP": {
+    "n_pred": 3139,
+    "double_boundary_tp": 3106,
+    "joint_tp": 3036,
+    "boundary_ok_class_wrong": 70,
+    "joint_f1_reported_6dp": 0.961977
+   }
+  },
+  "given_segment": {
+   "EMG": {
+    "accuracy": 0.40245824,
+    "macro_f1": 0.39625197
+   },
+   "IMU": {
+    "accuracy": 0.97636306,
+    "macro_f1": 0.97615417
+   },
+   "FLEX": {
+    "accuracy": 0.70532619,
+    "macro_f1": 0.69962297
+   },
+   "EMG+IMU": {
+    "accuracy": 0.9760479,
+    "macro_f1": 0.97583725
+   },
+   "EMG+FLEX": {
+    "accuracy": 0.64639143,
+    "macro_f1": 0.64187807
+   },
+   "IMU+FLEX": {
+    "accuracy": 0.9760479,
+    "macro_f1": 0.97583518
+   },
+   "EMG+IMU+FLEX": {
+    "accuracy": 0.97447211,
+    "macro_f1": 0.97424651
+   }
+  }
+ },
+ "independent_note": "folds 是 A18 独立重算的回归 golden（20 折，main 与三路 BP 对比），不是 A03 提供的期望值",
+ "folds": [
+  {
+   "fold_index": 0,
+   "fold_id": "LOSO-SIM01",
+   "held_out_subject": "SIM01",
+   "test_rows": [
+    2,
+    22,
+    42,
+    62,
+    82
+   ],
+   "main_BP": {
+    "n_ref": 158,
+    "n_pred": 158,
+    "start_matched": 158,
+    "double_boundary_tp": 158,
+    "tail": 0,
+    "joint_tp": 158,
+    "joint_f1": 1.0,
+    "double_boundary_f1": 1.0
+   },
+   "three_route_BP": {
+    "n_ref": 158,
+    "n_pred": 156,
+    "start_matched": 156,
+    "double_boundary_tp": 154,
+    "tail": 2,
+    "joint_tp": 154,
+    "joint_f1": 0.9808917197452229,
+    "double_boundary_f1": 0.9808917197452229
+   },
+   "joint_tp_delta_main_minus_three_route": 4
+  },
+  {
+   "fold_index": 1,
+   "fold_id": "LOSO-SIM02",
+   "held_out_subject": "SIM02",
+   "test_rows": [
+    3,
+    23,
+    43,
+    63,
+    83
+   ],
+   "main_BP": {
+    "n_ref": 154,
+    "n_pred": 152,
+    "start_matched": 152,
+    "double_boundary_tp": 150,
+    "tail": 2,
+    "joint_tp": 130,
+    "joint_f1": 0.8496732026143791,
+    "double_boundary_f1": 0.9803921568627451
+   },
+   "three_route_BP": {
+    "n_ref": 154,
+    "n_pred": 149,
+    "start_matched": 149,
+    "double_boundary_tp": 144,
+    "tail": 5,
+    "joint_tp": 124,
+    "joint_f1": 0.8184818481848185,
+    "double_boundary_f1": 0.9504950495049505
+   },
+   "joint_tp_delta_main_minus_three_route": 6
+  },
+  {
+   "fold_index": 2,
+   "fold_id": "LOSO-SIM03",
+   "held_out_subject": "SIM03",
+   "test_rows": [
+    4,
+    24,
+    44,
+    64,
+    84
+   ],
+   "main_BP": {
+    "n_ref": 161,
+    "n_pred": 161,
+    "start_matched": 161,
+    "double_boundary_tp": 161,
+    "tail": 0,
+    "joint_tp": 161,
+    "joint_f1": 1.0,
+    "double_boundary_f1": 1.0
+   },
+   "three_route_BP": {
+    "n_ref": 161,
+    "n_pred": 159,
+    "start_matched": 159,
+    "double_boundary_tp": 157,
+    "tail": 2,
+    "joint_tp": 157,
+    "joint_f1": 0.98125,
+    "double_boundary_f1": 0.98125
+   },
+   "joint_tp_delta_main_minus_three_route": 4
+  },
+  {
+   "fold_index": 3,
+   "fold_id": "LOSO-SIM04",
+   "held_out_subject": "SIM04",
+   "test_rows": [
+    5,
+    25,
+    45,
+    65,
+    85
+   ],
+   "main_BP": {
+    "n_ref": 156,
+    "n_pred": 155,
+    "start_matched": 155,
+    "double_boundary_tp": 154,
+    "tail": 1,
+    "joint_tp": 154,
+    "joint_f1": 0.9903536977491961,
+    "double_boundary_f1": 0.9903536977491961
+   },
+   "three_route_BP": {
+    "n_ref": 156,
+    "n_pred": 151,
+    "start_matched": 151,
+    "double_boundary_tp": 146,
+    "tail": 5,
+    "joint_tp": 146,
+    "joint_f1": 0.9511400651465798,
+    "double_boundary_f1": 0.9511400651465798
+   },
+   "joint_tp_delta_main_minus_three_route": 8
+  },
+  {
+   "fold_index": 4,
+   "fold_id": "LOSO-SIM05",
+   "held_out_subject": "SIM05",
+   "test_rows": [
+    6,
+    26,
+    46,
+    66,
+    86
+   ],
+   "main_BP": {
+    "n_ref": 159,
+    "n_pred": 156,
+    "start_matched": 156,
+    "double_boundary_tp": 153,
+    "tail": 3,
+    "joint_tp": 153,
+    "joint_f1": 0.9714285714285714,
+    "double_boundary_f1": 0.9714285714285714
+   },
+   "three_route_BP": {
+    "n_ref": 159,
+    "n_pred": 142,
+    "start_matched": 142,
+    "double_boundary_tp": 132,
+    "tail": 10,
+    "joint_tp": 132,
+    "joint_f1": 0.8770764119601329,
+    "double_boundary_f1": 0.8770764119601329
+   },
+   "joint_tp_delta_main_minus_three_route": 21
+  },
+  {
+   "fold_index": 5,
+   "fold_id": "LOSO-SIM06",
+   "held_out_subject": "SIM06",
+   "test_rows": [
+    7,
+    27,
+    47,
+    67,
+    87
+   ],
+   "main_BP": {
+    "n_ref": 154,
+    "n_pred": 154,
+    "start_matched": 154,
+    "double_boundary_tp": 154,
+    "tail": 0,
+    "joint_tp": 154,
+    "joint_f1": 1.0,
+    "double_boundary_f1": 1.0
+   },
+   "three_route_BP": {
+    "n_ref": 154,
+    "n_pred": 152,
+    "start_matched": 152,
+    "double_boundary_tp": 150,
+    "tail": 2,
+    "joint_tp": 150,
+    "joint_f1": 0.9803921568627451,
+    "double_boundary_f1": 0.9803921568627451
+   },
+   "joint_tp_delta_main_minus_three_route": 4
+  },
+  {
+   "fold_index": 6,
+   "fold_id": "LOSO-SIM07",
+   "held_out_subject": "SIM07",
+   "test_rows": [
+    8,
+    28,
+    48,
+    68,
+    88
+   ],
+   "main_BP": {
+    "n_ref": 157,
+    "n_pred": 155,
+    "start_matched": 155,
+    "double_boundary_tp": 153,
+    "tail": 2,
+    "joint_tp": 153,
+    "joint_f1": 0.9807692307692307,
+    "double_boundary_f1": 0.9807692307692307
+   },
+   "three_route_BP": {
+    "n_ref": 157,
+    "n_pred": 152,
+    "start_matched": 152,
+    "double_boundary_tp": 147,
+    "tail": 5,
+    "joint_tp": 147,
+    "joint_f1": 0.9514563106796117,
+    "double_boundary_f1": 0.9514563106796117
+   },
+   "joint_tp_delta_main_minus_three_route": 6
+  },
+  {
+   "fold_index": 7,
+   "fold_id": "LOSO-SIM08",
+   "held_out_subject": "SIM08",
+   "test_rows": [
+    9,
+    29,
+    49,
+    69,
+    89
+   ],
+   "main_BP": {
+    "n_ref": 160,
+    "n_pred": 156,
+    "start_matched": 156,
+    "double_boundary_tp": 153,
+    "tail": 3,
+    "joint_tp": 153,
+    "joint_f1": 0.9683544303797469,
+    "double_boundary_f1": 0.9683544303797469
+   },
+   "three_route_BP": {
+    "n_ref": 160,
+    "n_pred": 149,
+    "start_matched": 149,
+    "double_boundary_tp": 140,
+    "tail": 9,
+    "joint_tp": 140,
+    "joint_f1": 0.9061488673139159,
+    "double_boundary_f1": 0.9061488673139159
+   },
+   "joint_tp_delta_main_minus_three_route": 13
+  },
+  {
+   "fold_index": 8,
+   "fold_id": "LOSO-SIM09",
+   "held_out_subject": "SIM09",
+   "test_rows": [
+    10,
+    30,
+    50,
+    70,
+    90
+   ],
+   "main_BP": {
+    "n_ref": 151,
+    "n_pred": 148,
+    "start_matched": 148,
+    "double_boundary_tp": 145,
+    "tail": 3,
+    "joint_tp": 145,
+    "joint_f1": 0.9698996655518395,
+    "double_boundary_f1": 0.9698996655518395
+   },
+   "three_route_BP": {
+    "n_ref": 151,
+    "n_pred": 148,
+    "start_matched": 148,
+    "double_boundary_tp": 145,
+    "tail": 3,
+    "joint_tp": 145,
+    "joint_f1": 0.9698996655518395,
+    "double_boundary_f1": 0.9698996655518395
+   },
+   "joint_tp_delta_main_minus_three_route": 0
+  },
+  {
+   "fold_index": 9,
+   "fold_id": "LOSO-SIM10",
+   "held_out_subject": "SIM10",
+   "test_rows": [
+    11,
+    31,
+    51,
+    71,
+    91
+   ],
+   "main_BP": {
+    "n_ref": 148,
+    "n_pred": 145,
+    "start_matched": 145,
+    "double_boundary_tp": 142,
+    "tail": 3,
+    "joint_tp": 133,
+    "joint_f1": 0.9078498293515358,
+    "double_boundary_f1": 0.9692832764505119
+   },
+   "three_route_BP": {
+    "n_ref": 148,
+    "n_pred": 144,
+    "start_matched": 144,
+    "double_boundary_tp": 140,
+    "tail": 4,
+    "joint_tp": 132,
+    "joint_f1": 0.9041095890410958,
+    "double_boundary_f1": 0.958904109589041
+   },
+   "joint_tp_delta_main_minus_three_route": 1
+  },
+  {
+   "fold_index": 10,
+   "fold_id": "LOSO-SIM11",
+   "held_out_subject": "SIM11",
+   "test_rows": [
+    12,
+    32,
+    52,
+    72,
+    92
+   ],
+   "main_BP": {
+    "n_ref": 163,
+    "n_pred": 160,
+    "start_matched": 160,
+    "double_boundary_tp": 157,
+    "tail": 3,
+    "joint_tp": 157,
+    "joint_f1": 0.9721362229102167,
+    "double_boundary_f1": 0.9721362229102167
+   },
+   "three_route_BP": {
+    "n_ref": 163,
+    "n_pred": 156,
+    "start_matched": 156,
+    "double_boundary_tp": 149,
+    "tail": 7,
+    "joint_tp": 149,
+    "joint_f1": 0.9341692789968652,
+    "double_boundary_f1": 0.9341692789968652
+   },
+   "joint_tp_delta_main_minus_three_route": 8
+  },
+  {
+   "fold_index": 11,
+   "fold_id": "LOSO-SIM12",
+   "held_out_subject": "SIM12",
+   "test_rows": [
+    13,
+    33,
+    53,
+    73,
+    93
+   ],
+   "main_BP": {
+    "n_ref": 158,
+    "n_pred": 155,
+    "start_matched": 155,
+    "double_boundary_tp": 152,
+    "tail": 3,
+    "joint_tp": 144,
+    "joint_f1": 0.9201277955271565,
+    "double_boundary_f1": 0.9712460063897763
+   },
+   "three_route_BP": {
+    "n_ref": 158,
+    "n_pred": 154,
+    "start_matched": 154,
+    "double_boundary_tp": 150,
+    "tail": 4,
+    "joint_tp": 143,
+    "joint_f1": 0.9166666666666666,
+    "double_boundary_f1": 0.9615384615384616
+   },
+   "joint_tp_delta_main_minus_three_route": 1
+  },
+  {
+   "fold_index": 12,
+   "fold_id": "LOSO-SIM13",
+   "held_out_subject": "SIM13",
+   "test_rows": [
+    14,
+    34,
+    54,
+    74,
+    94
+   ],
+   "main_BP": {
+    "n_ref": 158,
+    "n_pred": 157,
+    "start_matched": 157,
+    "double_boundary_tp": 156,
+    "tail": 1,
+    "joint_tp": 156,
+    "joint_f1": 0.9904761904761905,
+    "double_boundary_f1": 0.9904761904761905
+   },
+   "three_route_BP": {
+    "n_ref": 158,
+    "n_pred": 155,
+    "start_matched": 155,
+    "double_boundary_tp": 152,
+    "tail": 3,
+    "joint_tp": 152,
+    "joint_f1": 0.9712460063897763,
+    "double_boundary_f1": 0.9712460063897763
+   },
+   "joint_tp_delta_main_minus_three_route": 4
+  },
+  {
+   "fold_index": 13,
+   "fold_id": "LOSO-SIM14",
+   "held_out_subject": "SIM14",
+   "test_rows": [
+    15,
+    35,
+    55,
+    75,
+    95
+   ],
+   "main_BP": {
+    "n_ref": 167,
+    "n_pred": 165,
+    "start_matched": 165,
+    "double_boundary_tp": 163,
+    "tail": 2,
+    "joint_tp": 163,
+    "joint_f1": 0.9819277108433735,
+    "double_boundary_f1": 0.9819277108433735
+   },
+   "three_route_BP": {
+    "n_ref": 167,
+    "n_pred": 164,
+    "start_matched": 164,
+    "double_boundary_tp": 161,
+    "tail": 3,
+    "joint_tp": 161,
+    "joint_f1": 0.972809667673716,
+    "double_boundary_f1": 0.972809667673716
+   },
+   "joint_tp_delta_main_minus_three_route": 2
+  },
+  {
+   "fold_index": 14,
+   "fold_id": "LOSO-SIM15",
+   "held_out_subject": "SIM15",
+   "test_rows": [
+    16,
+    36,
+    56,
+    76,
+    96
+   ],
+   "main_BP": {
+    "n_ref": 165,
+    "n_pred": 160,
+    "start_matched": 160,
+    "double_boundary_tp": 155,
+    "tail": 5,
+    "joint_tp": 142,
+    "joint_f1": 0.8738461538461538,
+    "double_boundary_f1": 0.9538461538461539
+   },
+   "three_route_BP": {
+    "n_ref": 165,
+    "n_pred": 157,
+    "start_matched": 157,
+    "double_boundary_tp": 149,
+    "tail": 8,
+    "joint_tp": 136,
+    "joint_f1": 0.84472049689441,
+    "double_boundary_f1": 0.9254658385093167
+   },
+   "joint_tp_delta_main_minus_three_route": 6
+  },
+  {
+   "fold_index": 15,
+   "fold_id": "LOSO-SIM16",
+   "held_out_subject": "SIM16",
+   "test_rows": [
+    17,
+    37,
+    57,
+    77,
+    97
+   ],
+   "main_BP": {
+    "n_ref": 159,
+    "n_pred": 159,
+    "start_matched": 159,
+    "double_boundary_tp": 159,
+    "tail": 0,
+    "joint_tp": 159,
+    "joint_f1": 1.0,
+    "double_boundary_f1": 1.0
+   },
+   "three_route_BP": {
+    "n_ref": 159,
+    "n_pred": 159,
+    "start_matched": 159,
+    "double_boundary_tp": 159,
+    "tail": 0,
+    "joint_tp": 159,
+    "joint_f1": 1.0,
+    "double_boundary_f1": 1.0
+   },
+   "joint_tp_delta_main_minus_three_route": 0
+  },
+  {
+   "fold_index": 16,
+   "fold_id": "LOSO-SIM17",
+   "held_out_subject": "SIM17",
+   "test_rows": [
+    18,
+    38,
+    58,
+    78,
+    98
+   ],
+   "main_BP": {
+    "n_ref": 158,
+    "n_pred": 158,
+    "start_matched": 158,
+    "double_boundary_tp": 158,
+    "tail": 0,
+    "joint_tp": 154,
+    "joint_f1": 0.9746835443037974,
+    "double_boundary_f1": 1.0
+   },
+   "three_route_BP": {
+    "n_ref": 158,
+    "n_pred": 155,
+    "start_matched": 155,
+    "double_boundary_tp": 152,
+    "tail": 3,
+    "joint_tp": 148,
+    "joint_f1": 0.9456869009584664,
+    "double_boundary_f1": 0.9712460063897763
+   },
+   "joint_tp_delta_main_minus_three_route": 6
+  },
+  {
+   "fold_index": 17,
+   "fold_id": "LOSO-SIM18",
+   "held_out_subject": "SIM18",
+   "test_rows": [
+    19,
+    39,
+    59,
+    79,
+    99
+   ],
+   "main_BP": {
+    "n_ref": 157,
+    "n_pred": 157,
+    "start_matched": 157,
+    "double_boundary_tp": 157,
+    "tail": 0,
+    "joint_tp": 157,
+    "joint_f1": 1.0,
+    "double_boundary_f1": 1.0
+   },
+   "three_route_BP": {
+    "n_ref": 157,
+    "n_pred": 155,
+    "start_matched": 155,
+    "double_boundary_tp": 153,
+    "tail": 2,
+    "joint_tp": 153,
+    "joint_f1": 0.9807692307692307,
+    "double_boundary_f1": 0.9807692307692307
+   },
+   "joint_tp_delta_main_minus_three_route": 4
+  },
+  {
+   "fold_index": 18,
+   "fold_id": "LOSO-SIM19",
+   "held_out_subject": "SIM19",
+   "test_rows": [
+    20,
+    40,
+    60,
+    80,
+    100
+   ],
+   "main_BP": {
+    "n_ref": 164,
+    "n_pred": 162,
+    "start_matched": 162,
+    "double_boundary_tp": 160,
+    "tail": 2,
+    "joint_tp": 160,
+    "joint_f1": 0.9815950920245399,
+    "double_boundary_f1": 0.9815950920245399
+   },
+   "three_route_BP": {
+    "n_ref": 164,
+    "n_pred": 159,
+    "start_matched": 159,
+    "double_boundary_tp": 155,
+    "tail": 4,
+    "joint_tp": 155,
+    "joint_f1": 0.9597523219814241,
+    "double_boundary_f1": 0.9597523219814241
+   },
+   "joint_tp_delta_main_minus_three_route": 5
+  },
+  {
+   "fold_index": 19,
+   "fold_id": "LOSO-SIM20",
+   "held_out_subject": "SIM20",
+   "test_rows": [
+    21,
+    41,
+    61,
+    81,
+    101
+   ],
+   "main_BP": {
+    "n_ref": 166,
+    "n_pred": 166,
+    "start_matched": 166,
+    "double_boundary_tp": 166,
+    "tail": 0,
+    "joint_tp": 166,
+    "joint_f1": 1.0,
+    "double_boundary_f1": 1.0
+   },
+   "three_route_BP": {
+    "n_ref": 166,
+    "n_pred": 163,
+    "start_matched": 163,
+    "double_boundary_tp": 160,
+    "tail": 3,
+    "joint_tp": 160,
+    "joint_f1": 0.9726443768996961,
+    "double_boundary_f1": 0.9726443768996961
+   },
+   "joint_tp_delta_main_minus_three_route": 6
+  }
+ ],
+ "fold_conservation": {
+  "main_BP": {
+   "n_ref": 3173,
+   "n_pred": 3139,
+   "start_matched": 3139,
+   "double_boundary_tp": 3106,
+   "tail": 33,
+   "joint_tp": 3052
+  },
+  "three_route_BP": {
+   "n_ref": 3173,
+   "n_pred": 3079,
+   "start_matched": 3079,
+   "double_boundary_tp": 2995,
+   "tail": 84,
+   "joint_tp": 2943
+  }
+ }
+}

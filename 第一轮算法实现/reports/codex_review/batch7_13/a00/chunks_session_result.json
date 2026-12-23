@@ -1,0 +1,5165 @@
+{
+  "blocked_nodes": [
+    {
+      "node": "A04.calibration",
+      "reason": "no authoritative calibration or binding context in the saved session input; FLEX-gated route is not enabled",
+      "status": "blocked"
+    },
+    {
+      "node": "A05.quality",
+      "reason": "no authoritative quality-model selection for this offline input in the minimal path; no quality claim",
+      "status": "blocked"
+    },
+    {
+      "node": "A06.orientation",
+      "reason": "vqf is unavailable; gravity-only orientation cannot feed the validated nine-axis path",
+      "status": "blocked"
+    },
+    {
+      "node": "A13.vision",
+      "reason": "no real video/keypoints or calibrated target for this offline session",
+      "status": "blocked"
+    },
+    {
+      "node": "A14.performance",
+      "reason": "no authoritative user goal, load, scale or as-of reference for this input",
+      "status": "blocked"
+    },
+    {
+      "node": "A15.coordination",
+      "reason": "single-side path only; no paired second side or versioned calibration/clock context",
+      "status": "blocked"
+    },
+    {
+      "node": "A16.feedback",
+      "reason": "no authoritative conditions, goal, as-of reference or independent evidence; no prompt/update is issued",
+      "status": "blocked"
+    },
+    {
+      "node": "A17.edge",
+      "reason": "JS/App path is out of this Python offline entry; production takeover remains closed",
+      "status": "blocked"
+    }
+  ],
+  "call_trace": [
+    {
+      "actual_calls": [
+        "smartmuscle.acquisition.load_session",
+        "validate_offline_clock"
+      ],
+      "event_time_range_ms": [
+        0.0,
+        359998.0
+      ],
+      "input": {
+        "dataset_session_id": "sess-0bde220270e5f598",
+        "source": "SessionSource(subject='SIM02', exercise='curl', raw_emg=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_时序与标签/curl/SIM02/emg.csv'), raw_imu=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_时序与标签/curl/SIM02/imu.csv'), raw_flex=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_时序与标签/curl/SIM02/flex.csv'), device_reencoded=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_13/check/05_训练数据与评估/五动作成品数据与评估/成品输出/curl/SIM02/device_reencoded.log'), replay=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_13/check/05_训练数据与评估/五动作成品数据与评估/成品输出/curl/SIM02/replay.json'), index_row=1, index_meta={'subject': 'SIM02', 'exercise': 'curl', 'exercise_zh': '坐姿屈肘', 'duration_s': '360', 'sets': '3', 'reps': '30', 'flagged_reps': '1', 'rest_median_adc': '24218.0', 'rpe_set1': '10', 'rpe_set2': '13', 'rpe_set3': '12', 'raw_emg': '右大臂五动作训练记录/五动作_时序与标签/curl/SIM02/emg.csv', 'raw_imu': '右大臂五动作训练记录/五动作_时序与标签/curl/SIM02/imu.csv', 'raw_flex': '右大臂五动作训练记录/五动作_时序与标签/curl/SIM02/flex.csv', 'flex_estimate': '成品输出/curl/SIM02/flex_estimate.csv', 'windows': '成品输出/curl/SIM02/windows.csv', 'device_reencoded': '成品输出/curl/SIM02/device_reencoded.log', 'replay': '成品输出/curl/SIM02/replay.json'})"
+      },
+      "order": 1,
+      "output": {
+        "a02_loaded_session_id": "SIM02:curl",
+        "clock_mode": "continuous",
+        "sample_counts": {
+          "emg": 180000,
+          "flex": 18000,
+          "imu": 36000
+        }
+      },
+      "owner": "A02",
+      "stage": "a00.offline.a02_input",
+      "status": "called",
+      "version": "A02-B2-R1"
+    },
+    {
+      "actual_calls": [
+        "smartmuscle.detection.push_samples",
+        "smartmuscle.detection.flush"
+      ],
+      "available_at_ms_range": [
+        38900.0,
+        262200.0
+      ],
+      "event_time_range_ms": [
+        36000.0,
+        259000.0
+      ],
+      "input": {
+        "mode": "emg_imu",
+        "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0",
+        "warmup_bins": 50
+      },
+      "order": 2,
+      "output": {
+        "n_bins": 3600,
+        "n_candidates": 29
+      },
+      "owner": "A08",
+      "stage": "a00.offline.a08_detection",
+      "status": "called",
+      "version": "A08-B3-R1"
+    },
+    {
+      "actual_calls": [
+        "smartmuscle.repetitions.RepetitionLedger.ingest_candidates"
+      ],
+      "available_at_ms_range": [
+        38900.0,
+        262200.0
+      ],
+      "event_time_range_ms": [
+        36000.0,
+        262100.0
+      ],
+      "input": {
+        "n_candidates": 29
+      },
+      "order": 3,
+      "output": {
+        "counts": {
+          "alternating_relations": 0,
+          "attempts": 0,
+          "bilateral_groups": 0,
+          "by_side": {
+            "left": {
+              "attempts": 0,
+              "completed_roundtrip": 0,
+              "non_target": 0,
+              "pending": 0,
+              "refused": 0
+            },
+            "midline": {
+              "attempts": 0,
+              "completed_roundtrip": 0,
+              "non_target": 0,
+              "pending": 0,
+              "refused": 0
+            },
+            "not_applicable": {
+              "attempts": 0,
+              "completed_roundtrip": 0,
+              "non_target": 0,
+              "pending": 0,
+              "refused": 0
+            },
+            "right": {
+              "attempts": 0,
+              "completed_roundtrip": 29,
+              "non_target": 0,
+              "pending": 0,
+              "refused": 0
+            },
+            "unknown": {
+              "attempts": 0,
+              "completed_roundtrip": 0,
+              "non_target": 0,
+              "pending": 0,
+              "refused": 0
+            }
+          },
+          "completed_roundtrip": 29,
+          "event_units": 29,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "event_ids": [
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c1",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c2",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c3",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c4",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c5",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c6",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c7",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c8",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c9",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c10",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c11",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c12",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c13",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c14",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c15",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c16",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c17",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c18",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c19",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c20",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c21",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c22",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c23",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c24",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c25",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c26",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c27",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c28",
+          "rep-a08:emg_imu:sess-0bde220270e5f598:c29"
+        ]
+      },
+      "owner": "A09",
+      "stage": "a00.offline.a09_events",
+      "status": "called",
+      "version": "A09-B7-R5"
+    },
+    {
+      "actual_calls": [
+        "smartmuscle.classification.classify_for_a11"
+      ],
+      "input": {
+        "n_events": 29
+      },
+      "input_event_time_range_ms": [
+        36000.0,
+        262100.0
+      ],
+      "order": 4,
+      "output": {
+        "magnetic_reason": null,
+        "magnetic_valid": true,
+        "n_classifications": 29,
+        "paths": {
+          "imu9_bp": 29
+        },
+        "predicted_classes": {
+          "curl": 29
+        },
+        "visible_time_status": "unknown"
+      },
+      "output_visible_at_ms": null,
+      "owner": "A10",
+      "stage": "a00.offline.a10_classification",
+      "status": "called",
+      "version": "A10-B5-R1",
+      "visible_time_reason": "A10 pure classification exposes no measured visible time"
+    },
+    {
+      "actual_calls": [
+        "smartmuscle.phase.turn_candidates",
+        "smartmuscle.phase.resolve_phases"
+      ],
+      "input": {
+        "n_events": 29,
+        "use_vision": false
+      },
+      "input_event_time_range_ms": [
+        36000.0,
+        262100.0
+      ],
+      "order": 5,
+      "output": {
+        "four_stage_complete": 0,
+        "reasons": {
+          "vision_unavailable": 29
+        },
+        "statuses": {
+          "pending": 29
+        },
+        "visible_time_status": "unknown"
+      },
+      "output_visible_at_ms": null,
+      "owner": "A11",
+      "stage": "a00.offline.a11_phase",
+      "status": "called",
+      "version": "A11-B7-R1",
+      "visible_time_reason": "A11 pure phase resolution exposes no independent measured visible time"
+    }
+  ],
+  "candidates": {
+    "available_at_ms_range": [
+      38900.0,
+      262200.0
+    ],
+    "count": 29,
+    "event_time_ms_range": [
+      36000.0,
+      259000.0
+    ],
+    "sha256": "ed725a896dc3203ae0e3d1d5a9883527f9bc77ea0ccb233ab87c80e92e50fd8b",
+    "summary": {
+      "accepted_before_a09": 29,
+      "duplicate_ids": 0
+    }
+  },
+  "classification": {
+    "classification_availability": {
+      "imu_available": true,
+      "mag_valid": true,
+      "per_action": true
+    },
+    "count": 29,
+    "items": [
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "4f2e361c22ee8bfbf45fc9960c462c52d919caa459ea00d9e96896c938921376",
+          "nonzero_norm_samples": 280,
+          "norm_max_uT": 59.00716122897711,
+          "norm_median_uT": 56.79150585188967,
+          "reason": null,
+          "sample_rows": 280,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              3600,
+              3880
+            ],
+            "end_ms": 38800.0,
+            "first_sample_ms": 36000.0,
+            "last_sample_ms": 38790.0,
+            "start_ms": 36000.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c1",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "bae114376b5622bc43236656bb8b1d7182d6281ba0a935ed648380b8f7dc0d19",
+          "nonzero_norm_samples": 250,
+          "norm_max_uT": 58.530585417279056,
+          "norm_median_uT": 56.7148362192671,
+          "reason": null,
+          "sample_rows": 250,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              3900,
+              4150
+            ],
+            "end_ms": 41500.0,
+            "first_sample_ms": 39000.0,
+            "last_sample_ms": 41490.0,
+            "start_ms": 39000.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c2",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "4ccb317777b33ffef2fe1d17ae788ca85dde2d6afde02392ff5be1b10c663a43",
+          "nonzero_norm_samples": 270,
+          "norm_max_uT": 59.00716698825661,
+          "norm_median_uT": 56.7526649125358,
+          "reason": null,
+          "sample_rows": 270,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              4200,
+              4470
+            ],
+            "end_ms": 44700.0,
+            "first_sample_ms": 42000.0,
+            "last_sample_ms": 44690.0,
+            "start_ms": 42000.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c3",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "51ee330340cbdf6d437c5738fd9d7e4c7fc676ba60069f20e4ee99d4d09efda2",
+          "nonzero_norm_samples": 320,
+          "norm_max_uT": 58.585309042284656,
+          "norm_median_uT": 56.8186318884522,
+          "reason": null,
+          "sample_rows": 320,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              4520,
+              4840
+            ],
+            "end_ms": 48400.0,
+            "first_sample_ms": 45200.0,
+            "last_sample_ms": 48390.0,
+            "start_ms": 45200.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c4",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "79e384683daa966ed5cf25c0c57e1691fba3ee44a8be25d4aae37deb2009e5c7",
+          "nonzero_norm_samples": 290,
+          "norm_max_uT": 58.74143463395238,
+          "norm_median_uT": 56.712013825462606,
+          "reason": null,
+          "sample_rows": 290,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              4910,
+              5200
+            ],
+            "end_ms": 52000.0,
+            "first_sample_ms": 49100.0,
+            "last_sample_ms": 51990.0,
+            "start_ms": 49100.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c5",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "edd9a9294e87577b43dd72ae32914303e8305ba68e0d6b3b5807bceaecf55069",
+          "nonzero_norm_samples": 280,
+          "norm_max_uT": 59.00570258646617,
+          "norm_median_uT": 56.804570770556545,
+          "reason": null,
+          "sample_rows": 280,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              5250,
+              5530
+            ],
+            "end_ms": 55300.0,
+            "first_sample_ms": 52500.0,
+            "last_sample_ms": 55290.0,
+            "start_ms": 52500.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c6",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "cee2564154b41c9609a843cc9c82b00afecf9fc0a5fa45967dc1ef1912ea9676",
+          "nonzero_norm_samples": 280,
+          "norm_max_uT": 59.00486354582815,
+          "norm_median_uT": 56.708415964198736,
+          "reason": null,
+          "sample_rows": 280,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              5590,
+              5870
+            ],
+            "end_ms": 58700.0,
+            "first_sample_ms": 55900.0,
+            "last_sample_ms": 58690.0,
+            "start_ms": 55900.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c7",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "81e3211bbcd89878bf94d0d184b998c3bd5e4e3d9794c4cf25a14addf21b3a04",
+          "nonzero_norm_samples": 340,
+          "norm_max_uT": 59.00233231171205,
+          "norm_median_uT": 56.71170441381096,
+          "reason": null,
+          "sample_rows": 340,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              5900,
+              6240
+            ],
+            "end_ms": 62400.0,
+            "first_sample_ms": 59000.0,
+            "last_sample_ms": 62390.0,
+            "start_ms": 59000.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c8",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "06aab578a88f5f130c9347c4109f325929f0fff2b8fb3dadee3f5c89fc3a816f",
+          "nonzero_norm_samples": 270,
+          "norm_max_uT": 59.006916430571934,
+          "norm_median_uT": 56.797700836109954,
+          "reason": null,
+          "sample_rows": 270,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              6300,
+              6570
+            ],
+            "end_ms": 65700.0,
+            "first_sample_ms": 63000.0,
+            "last_sample_ms": 65690.0,
+            "start_ms": 63000.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c9",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "5755b7516747a645a79ca9cc5c9522fc26d4125de0b5d78f21f059639df8ae63",
+          "nonzero_norm_samples": 280,
+          "norm_max_uT": 59.00532938962887,
+          "norm_median_uT": 56.81231691570939,
+          "reason": null,
+          "sample_rows": 280,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              6590,
+              6870
+            ],
+            "end_ms": 68700.0,
+            "first_sample_ms": 65900.0,
+            "last_sample_ms": 68690.0,
+            "start_ms": 65900.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c10",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "60efa477dc6658e5f05148494677e85911b978ff844907a4815e1bc402b65a4d",
+          "nonzero_norm_samples": 320,
+          "norm_max_uT": 59.00714054118536,
+          "norm_median_uT": 56.75754442716341,
+          "reason": null,
+          "sample_rows": 320,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              13140,
+              13460
+            ],
+            "end_ms": 134600.0,
+            "first_sample_ms": 131400.0,
+            "last_sample_ms": 134590.0,
+            "start_ms": 131400.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c11",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "e50054ff7b46eaa0f01e7212b21617557fbdc353c0b2192d4bce2aa11d76ef98",
+          "nonzero_norm_samples": 330,
+          "norm_max_uT": 58.74490222810742,
+          "norm_median_uT": 56.73244366222344,
+          "reason": null,
+          "sample_rows": 330,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              13510,
+              13840
+            ],
+            "end_ms": 138400.0,
+            "first_sample_ms": 135100.0,
+            "last_sample_ms": 138390.0,
+            "start_ms": 135100.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c12",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "907c2ddb59741d2074f45b85673c41e30993ac5b86ae2e74ed9b4b1db60d93b6",
+          "nonzero_norm_samples": 340,
+          "norm_max_uT": 59.004972275639616,
+          "norm_median_uT": 56.76194503243909,
+          "reason": null,
+          "sample_rows": 340,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              13900,
+              14240
+            ],
+            "end_ms": 142400.0,
+            "first_sample_ms": 139000.0,
+            "last_sample_ms": 142390.0,
+            "start_ms": 139000.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c13",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "1a1c82510f9d0f77bcb66216dcb321941c89f13ac75cbed1789310e99a3bf91d",
+          "nonzero_norm_samples": 300,
+          "norm_max_uT": 58.72785908384027,
+          "norm_median_uT": 56.80425016956987,
+          "reason": null,
+          "sample_rows": 300,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              14270,
+              14570
+            ],
+            "end_ms": 145700.0,
+            "first_sample_ms": 142700.0,
+            "last_sample_ms": 145690.0,
+            "start_ms": 142700.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c14",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "f9c38f1ee5f5286f92f954c7c59b64a1f2e4414bbd8f602328d28d1607974286",
+          "nonzero_norm_samples": 330,
+          "norm_max_uT": 59.00701372036463,
+          "norm_median_uT": 56.74706957989734,
+          "reason": null,
+          "sample_rows": 330,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              14600,
+              14930
+            ],
+            "end_ms": 149300.0,
+            "first_sample_ms": 146000.0,
+            "last_sample_ms": 149290.0,
+            "start_ms": 146000.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c15",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "6fc15c2b9be60879bd6d6178654d9e39c9e3c9a5123f3a74161dab435785da10",
+          "nonzero_norm_samples": 270,
+          "norm_max_uT": 59.00459646412049,
+          "norm_median_uT": 56.730924802527554,
+          "reason": null,
+          "sample_rows": 270,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              14970,
+              15240
+            ],
+            "end_ms": 152400.0,
+            "first_sample_ms": 149700.0,
+            "last_sample_ms": 152390.0,
+            "start_ms": 149700.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c16",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "1ac2aecf530d04860c875ab92d05ab86a7746dd5141e1d34a4f4aebf7d855506",
+          "nonzero_norm_samples": 220,
+          "norm_max_uT": 58.60597760935825,
+          "norm_median_uT": 56.66258627197355,
+          "reason": null,
+          "sample_rows": 220,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              15290,
+              15510
+            ],
+            "end_ms": 155100.0,
+            "first_sample_ms": 152900.0,
+            "last_sample_ms": 155090.0,
+            "start_ms": 152900.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c17",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "f3b1f010f88c3c5fa922ba0ae08171788fa30b4e06096add7eddf63921e05f7d",
+          "nonzero_norm_samples": 260,
+          "norm_max_uT": 58.735085023051596,
+          "norm_median_uT": 56.66588828666141,
+          "reason": null,
+          "sample_rows": 260,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              15570,
+              15830
+            ],
+            "end_ms": 158300.0,
+            "first_sample_ms": 155700.0,
+            "last_sample_ms": 158290.0,
+            "start_ms": 155700.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c18",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "214470a1867921d9d133fed18abfc403294727c4d59b37584281c01108d34dec",
+          "nonzero_norm_samples": 330,
+          "norm_max_uT": 58.74403015304109,
+          "norm_median_uT": 56.8166842680702,
+          "reason": null,
+          "sample_rows": 330,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              15890,
+              16220
+            ],
+            "end_ms": 162200.0,
+            "first_sample_ms": 158900.0,
+            "last_sample_ms": 162190.0,
+            "start_ms": 158900.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c19",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "ecc352942b7a1216152bbb6ea72cf13b9a5f40067274227f843582cf0ce48cef",
+          "nonzero_norm_samples": 300,
+          "norm_max_uT": 59.00164411997177,
+          "norm_median_uT": 56.80194974335711,
+          "reason": null,
+          "sample_rows": 300,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              16290,
+              16590
+            ],
+            "end_ms": 165900.0,
+            "first_sample_ms": 162900.0,
+            "last_sample_ms": 165890.0,
+            "start_ms": 162900.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c20",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "bd136d211d448a025e958d200f65a1e3cea128a0d9e173bc7d7964957ddc43a4",
+          "nonzero_norm_samples": 300,
+          "norm_max_uT": 59.00614345968477,
+          "norm_median_uT": 56.784466199073734,
+          "reason": null,
+          "sample_rows": 300,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              16610,
+              16910
+            ],
+            "end_ms": 169100.0,
+            "first_sample_ms": 166100.0,
+            "last_sample_ms": 169090.0,
+            "start_ms": 166100.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c21",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "c626a3b4f6b657629ac1b3e03bd946d237d7b99266b8794052bacb7d35e66853",
+          "nonzero_norm_samples": 230,
+          "norm_max_uT": 59.006743651545456,
+          "norm_median_uT": 56.78033099124374,
+          "reason": null,
+          "sample_rows": 230,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              23270,
+              23500
+            ],
+            "end_ms": 235000.0,
+            "first_sample_ms": 232700.0,
+            "last_sample_ms": 234990.0,
+            "start_ms": 232700.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c22",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "91c45e146b18acdec8d82349826777f23d3887c8da9ec4efa94779f3f1f2f0f9",
+          "nonzero_norm_samples": 290,
+          "norm_max_uT": 59.00473228665816,
+          "norm_median_uT": 56.78855541892176,
+          "reason": null,
+          "sample_rows": 290,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              23540,
+              23830
+            ],
+            "end_ms": 238300.0,
+            "first_sample_ms": 235400.0,
+            "last_sample_ms": 238290.0,
+            "start_ms": 235400.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c23",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "b0cbff1e37d785a69471cd894a58badc67f1fe3665b8a6d1e6510d39419276b2",
+          "nonzero_norm_samples": 310,
+          "norm_max_uT": 58.60942003207846,
+          "norm_median_uT": 56.792567632097914,
+          "reason": null,
+          "sample_rows": 310,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              23880,
+              24190
+            ],
+            "end_ms": 241900.0,
+            "first_sample_ms": 238800.0,
+            "last_sample_ms": 241890.0,
+            "start_ms": 238800.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c24",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "fe2953d71ca07febcc45eb3a3f945b1b53a5e2590cb7058bedb196fa9ea86901",
+          "nonzero_norm_samples": 290,
+          "norm_max_uT": 59.007145622862495,
+          "norm_median_uT": 56.8117576427723,
+          "reason": null,
+          "sample_rows": 290,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              24250,
+              24540
+            ],
+            "end_ms": 245400.0,
+            "first_sample_ms": 242500.0,
+            "last_sample_ms": 245390.0,
+            "start_ms": 242500.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c25",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "0e55ebfc8ab0cc7518678cf383f378b16cef3f7058c9aa0696bb29fa885bd92d",
+          "nonzero_norm_samples": 340,
+          "norm_max_uT": 59.006294555917506,
+          "norm_median_uT": 56.7268850701428,
+          "reason": null,
+          "sample_rows": 340,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              24610,
+              24950
+            ],
+            "end_ms": 249500.0,
+            "first_sample_ms": 246100.0,
+            "last_sample_ms": 249490.0,
+            "start_ms": 246100.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c26",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "f23bb6cbf529b4917a45bb3895ec7b36e4f2e976e2fd9f0202d1413f28f6878d",
+          "nonzero_norm_samples": 310,
+          "norm_max_uT": 59.00560958345741,
+          "norm_median_uT": 56.77102923829611,
+          "reason": null,
+          "sample_rows": 310,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              24960,
+              25270
+            ],
+            "end_ms": 252700.0,
+            "first_sample_ms": 249600.0,
+            "last_sample_ms": 252690.0,
+            "start_ms": 249600.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c27",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "0ecf1dc2bd66579259d748abc8e40940859c6654384d4a63603eb59fe88ab9b9",
+          "nonzero_norm_samples": 600,
+          "norm_max_uT": 59.00422186366752,
+          "norm_median_uT": 56.76908366218339,
+          "reason": null,
+          "sample_rows": 600,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              25290,
+              25890
+            ],
+            "end_ms": 258900.0,
+            "first_sample_ms": 252900.0,
+            "last_sample_ms": 258890.0,
+            "start_ms": 252900.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c28",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "class_order": [
+          "bench",
+          "curl",
+          "fly",
+          "lateral_raise",
+          "shoulder_press"
+        ],
+        "confidence": 1.0,
+        "conflict": false,
+        "conflict_flags": [],
+        "feature_version": "1.0.0+imu-bp",
+        "magnetic_evidence": {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "7b915ae01ba19b897384b36edf9ede39dadf20a4f3226691581b9744e74d2c47",
+          "nonzero_norm_samples": 310,
+          "norm_max_uT": 59.00637843101795,
+          "norm_median_uT": 56.8346278914005,
+          "reason": null,
+          "sample_rows": 310,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              25900,
+              26210
+            ],
+            "end_ms": 262100.0,
+            "first_sample_ms": 259000.0,
+            "last_sample_ms": 262090.0,
+            "start_ms": 259000.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        "model_version": "1.0.0",
+        "path": "imu9_bp",
+        "predicted_class": "curl",
+        "primary_predicted_class": "curl",
+        "reason": null,
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c29",
+        "review_applied": false,
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "available",
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A10 pure classification exposes no measured visible time",
+          "status": "unknown"
+        }
+      }
+    ],
+    "magnetic_evidence": {
+      "actions": [
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "4f2e361c22ee8bfbf45fc9960c462c52d919caa459ea00d9e96896c938921376",
+          "nonzero_norm_samples": 280,
+          "norm_max_uT": 59.00716122897711,
+          "norm_median_uT": 56.79150585188967,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c1",
+          "sample_rows": 280,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              3600,
+              3880
+            ],
+            "end_ms": 38800.0,
+            "first_sample_ms": 36000.0,
+            "last_sample_ms": 38790.0,
+            "start_ms": 36000.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "bae114376b5622bc43236656bb8b1d7182d6281ba0a935ed648380b8f7dc0d19",
+          "nonzero_norm_samples": 250,
+          "norm_max_uT": 58.530585417279056,
+          "norm_median_uT": 56.7148362192671,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c2",
+          "sample_rows": 250,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              3900,
+              4150
+            ],
+            "end_ms": 41500.0,
+            "first_sample_ms": 39000.0,
+            "last_sample_ms": 41490.0,
+            "start_ms": 39000.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "4ccb317777b33ffef2fe1d17ae788ca85dde2d6afde02392ff5be1b10c663a43",
+          "nonzero_norm_samples": 270,
+          "norm_max_uT": 59.00716698825661,
+          "norm_median_uT": 56.7526649125358,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c3",
+          "sample_rows": 270,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              4200,
+              4470
+            ],
+            "end_ms": 44700.0,
+            "first_sample_ms": 42000.0,
+            "last_sample_ms": 44690.0,
+            "start_ms": 42000.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "51ee330340cbdf6d437c5738fd9d7e4c7fc676ba60069f20e4ee99d4d09efda2",
+          "nonzero_norm_samples": 320,
+          "norm_max_uT": 58.585309042284656,
+          "norm_median_uT": 56.8186318884522,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c4",
+          "sample_rows": 320,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              4520,
+              4840
+            ],
+            "end_ms": 48400.0,
+            "first_sample_ms": 45200.0,
+            "last_sample_ms": 48390.0,
+            "start_ms": 45200.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "79e384683daa966ed5cf25c0c57e1691fba3ee44a8be25d4aae37deb2009e5c7",
+          "nonzero_norm_samples": 290,
+          "norm_max_uT": 58.74143463395238,
+          "norm_median_uT": 56.712013825462606,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c5",
+          "sample_rows": 290,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              4910,
+              5200
+            ],
+            "end_ms": 52000.0,
+            "first_sample_ms": 49100.0,
+            "last_sample_ms": 51990.0,
+            "start_ms": 49100.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "edd9a9294e87577b43dd72ae32914303e8305ba68e0d6b3b5807bceaecf55069",
+          "nonzero_norm_samples": 280,
+          "norm_max_uT": 59.00570258646617,
+          "norm_median_uT": 56.804570770556545,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c6",
+          "sample_rows": 280,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              5250,
+              5530
+            ],
+            "end_ms": 55300.0,
+            "first_sample_ms": 52500.0,
+            "last_sample_ms": 55290.0,
+            "start_ms": 52500.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "cee2564154b41c9609a843cc9c82b00afecf9fc0a5fa45967dc1ef1912ea9676",
+          "nonzero_norm_samples": 280,
+          "norm_max_uT": 59.00486354582815,
+          "norm_median_uT": 56.708415964198736,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c7",
+          "sample_rows": 280,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              5590,
+              5870
+            ],
+            "end_ms": 58700.0,
+            "first_sample_ms": 55900.0,
+            "last_sample_ms": 58690.0,
+            "start_ms": 55900.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "81e3211bbcd89878bf94d0d184b998c3bd5e4e3d9794c4cf25a14addf21b3a04",
+          "nonzero_norm_samples": 340,
+          "norm_max_uT": 59.00233231171205,
+          "norm_median_uT": 56.71170441381096,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c8",
+          "sample_rows": 340,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              5900,
+              6240
+            ],
+            "end_ms": 62400.0,
+            "first_sample_ms": 59000.0,
+            "last_sample_ms": 62390.0,
+            "start_ms": 59000.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "06aab578a88f5f130c9347c4109f325929f0fff2b8fb3dadee3f5c89fc3a816f",
+          "nonzero_norm_samples": 270,
+          "norm_max_uT": 59.006916430571934,
+          "norm_median_uT": 56.797700836109954,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c9",
+          "sample_rows": 270,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              6300,
+              6570
+            ],
+            "end_ms": 65700.0,
+            "first_sample_ms": 63000.0,
+            "last_sample_ms": 65690.0,
+            "start_ms": 63000.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "5755b7516747a645a79ca9cc5c9522fc26d4125de0b5d78f21f059639df8ae63",
+          "nonzero_norm_samples": 280,
+          "norm_max_uT": 59.00532938962887,
+          "norm_median_uT": 56.81231691570939,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c10",
+          "sample_rows": 280,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              6590,
+              6870
+            ],
+            "end_ms": 68700.0,
+            "first_sample_ms": 65900.0,
+            "last_sample_ms": 68690.0,
+            "start_ms": 65900.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "60efa477dc6658e5f05148494677e85911b978ff844907a4815e1bc402b65a4d",
+          "nonzero_norm_samples": 320,
+          "norm_max_uT": 59.00714054118536,
+          "norm_median_uT": 56.75754442716341,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c11",
+          "sample_rows": 320,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              13140,
+              13460
+            ],
+            "end_ms": 134600.0,
+            "first_sample_ms": 131400.0,
+            "last_sample_ms": 134590.0,
+            "start_ms": 131400.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "e50054ff7b46eaa0f01e7212b21617557fbdc353c0b2192d4bce2aa11d76ef98",
+          "nonzero_norm_samples": 330,
+          "norm_max_uT": 58.74490222810742,
+          "norm_median_uT": 56.73244366222344,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c12",
+          "sample_rows": 330,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              13510,
+              13840
+            ],
+            "end_ms": 138400.0,
+            "first_sample_ms": 135100.0,
+            "last_sample_ms": 138390.0,
+            "start_ms": 135100.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "907c2ddb59741d2074f45b85673c41e30993ac5b86ae2e74ed9b4b1db60d93b6",
+          "nonzero_norm_samples": 340,
+          "norm_max_uT": 59.004972275639616,
+          "norm_median_uT": 56.76194503243909,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c13",
+          "sample_rows": 340,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              13900,
+              14240
+            ],
+            "end_ms": 142400.0,
+            "first_sample_ms": 139000.0,
+            "last_sample_ms": 142390.0,
+            "start_ms": 139000.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "1a1c82510f9d0f77bcb66216dcb321941c89f13ac75cbed1789310e99a3bf91d",
+          "nonzero_norm_samples": 300,
+          "norm_max_uT": 58.72785908384027,
+          "norm_median_uT": 56.80425016956987,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c14",
+          "sample_rows": 300,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              14270,
+              14570
+            ],
+            "end_ms": 145700.0,
+            "first_sample_ms": 142700.0,
+            "last_sample_ms": 145690.0,
+            "start_ms": 142700.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "f9c38f1ee5f5286f92f954c7c59b64a1f2e4414bbd8f602328d28d1607974286",
+          "nonzero_norm_samples": 330,
+          "norm_max_uT": 59.00701372036463,
+          "norm_median_uT": 56.74706957989734,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c15",
+          "sample_rows": 330,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              14600,
+              14930
+            ],
+            "end_ms": 149300.0,
+            "first_sample_ms": 146000.0,
+            "last_sample_ms": 149290.0,
+            "start_ms": 146000.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "6fc15c2b9be60879bd6d6178654d9e39c9e3c9a5123f3a74161dab435785da10",
+          "nonzero_norm_samples": 270,
+          "norm_max_uT": 59.00459646412049,
+          "norm_median_uT": 56.730924802527554,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c16",
+          "sample_rows": 270,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              14970,
+              15240
+            ],
+            "end_ms": 152400.0,
+            "first_sample_ms": 149700.0,
+            "last_sample_ms": 152390.0,
+            "start_ms": 149700.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "1ac2aecf530d04860c875ab92d05ab86a7746dd5141e1d34a4f4aebf7d855506",
+          "nonzero_norm_samples": 220,
+          "norm_max_uT": 58.60597760935825,
+          "norm_median_uT": 56.66258627197355,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c17",
+          "sample_rows": 220,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              15290,
+              15510
+            ],
+            "end_ms": 155100.0,
+            "first_sample_ms": 152900.0,
+            "last_sample_ms": 155090.0,
+            "start_ms": 152900.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "f3b1f010f88c3c5fa922ba0ae08171788fa30b4e06096add7eddf63921e05f7d",
+          "nonzero_norm_samples": 260,
+          "norm_max_uT": 58.735085023051596,
+          "norm_median_uT": 56.66588828666141,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c18",
+          "sample_rows": 260,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              15570,
+              15830
+            ],
+            "end_ms": 158300.0,
+            "first_sample_ms": 155700.0,
+            "last_sample_ms": 158290.0,
+            "start_ms": 155700.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "214470a1867921d9d133fed18abfc403294727c4d59b37584281c01108d34dec",
+          "nonzero_norm_samples": 330,
+          "norm_max_uT": 58.74403015304109,
+          "norm_median_uT": 56.8166842680702,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c19",
+          "sample_rows": 330,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              15890,
+              16220
+            ],
+            "end_ms": 162200.0,
+            "first_sample_ms": 158900.0,
+            "last_sample_ms": 162190.0,
+            "start_ms": 158900.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "ecc352942b7a1216152bbb6ea72cf13b9a5f40067274227f843582cf0ce48cef",
+          "nonzero_norm_samples": 300,
+          "norm_max_uT": 59.00164411997177,
+          "norm_median_uT": 56.80194974335711,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c20",
+          "sample_rows": 300,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              16290,
+              16590
+            ],
+            "end_ms": 165900.0,
+            "first_sample_ms": 162900.0,
+            "last_sample_ms": 165890.0,
+            "start_ms": 162900.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "bd136d211d448a025e958d200f65a1e3cea128a0d9e173bc7d7964957ddc43a4",
+          "nonzero_norm_samples": 300,
+          "norm_max_uT": 59.00614345968477,
+          "norm_median_uT": 56.784466199073734,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c21",
+          "sample_rows": 300,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              16610,
+              16910
+            ],
+            "end_ms": 169100.0,
+            "first_sample_ms": 166100.0,
+            "last_sample_ms": 169090.0,
+            "start_ms": 166100.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "c626a3b4f6b657629ac1b3e03bd946d237d7b99266b8794052bacb7d35e66853",
+          "nonzero_norm_samples": 230,
+          "norm_max_uT": 59.006743651545456,
+          "norm_median_uT": 56.78033099124374,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c22",
+          "sample_rows": 230,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              23270,
+              23500
+            ],
+            "end_ms": 235000.0,
+            "first_sample_ms": 232700.0,
+            "last_sample_ms": 234990.0,
+            "start_ms": 232700.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "91c45e146b18acdec8d82349826777f23d3887c8da9ec4efa94779f3f1f2f0f9",
+          "nonzero_norm_samples": 290,
+          "norm_max_uT": 59.00473228665816,
+          "norm_median_uT": 56.78855541892176,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c23",
+          "sample_rows": 290,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              23540,
+              23830
+            ],
+            "end_ms": 238300.0,
+            "first_sample_ms": 235400.0,
+            "last_sample_ms": 238290.0,
+            "start_ms": 235400.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "b0cbff1e37d785a69471cd894a58badc67f1fe3665b8a6d1e6510d39419276b2",
+          "nonzero_norm_samples": 310,
+          "norm_max_uT": 58.60942003207846,
+          "norm_median_uT": 56.792567632097914,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c24",
+          "sample_rows": 310,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              23880,
+              24190
+            ],
+            "end_ms": 241900.0,
+            "first_sample_ms": 238800.0,
+            "last_sample_ms": 241890.0,
+            "start_ms": 238800.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "fe2953d71ca07febcc45eb3a3f945b1b53a5e2590cb7058bedb196fa9ea86901",
+          "nonzero_norm_samples": 290,
+          "norm_max_uT": 59.007145622862495,
+          "norm_median_uT": 56.8117576427723,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c25",
+          "sample_rows": 290,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              24250,
+              24540
+            ],
+            "end_ms": 245400.0,
+            "first_sample_ms": 242500.0,
+            "last_sample_ms": 245390.0,
+            "start_ms": 242500.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "0e55ebfc8ab0cc7518678cf383f378b16cef3f7058c9aa0696bb29fa885bd92d",
+          "nonzero_norm_samples": 340,
+          "norm_max_uT": 59.006294555917506,
+          "norm_median_uT": 56.7268850701428,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c26",
+          "sample_rows": 340,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              24610,
+              24950
+            ],
+            "end_ms": 249500.0,
+            "first_sample_ms": 246100.0,
+            "last_sample_ms": 249490.0,
+            "start_ms": 246100.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "f23bb6cbf529b4917a45bb3895ec7b36e4f2e976e2fd9f0202d1413f28f6878d",
+          "nonzero_norm_samples": 310,
+          "norm_max_uT": 59.00560958345741,
+          "norm_median_uT": 56.77102923829611,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c27",
+          "sample_rows": 310,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              24960,
+              25270
+            ],
+            "end_ms": 252700.0,
+            "first_sample_ms": 249600.0,
+            "last_sample_ms": 252690.0,
+            "start_ms": 249600.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "0ecf1dc2bd66579259d748abc8e40940859c6654384d4a63603eb59fe88ab9b9",
+          "nonzero_norm_samples": 600,
+          "norm_max_uT": 59.00422186366752,
+          "norm_median_uT": 56.76908366218339,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c28",
+          "sample_rows": 600,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              25290,
+              25890
+            ],
+            "end_ms": 258900.0,
+            "first_sample_ms": 252900.0,
+            "last_sample_ms": 258890.0,
+            "start_ms": 252900.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        },
+        {
+          "axis_count": 9,
+          "axis_labels_ok": true,
+          "axis_names": [
+            "ax_m_s2",
+            "ay_m_s2",
+            "az_m_s2",
+            "gx_rad_s",
+            "gy_rad_s",
+            "gz_rad_s",
+            "mx_uT",
+            "my_uT",
+            "mz_uT"
+          ],
+          "finite": true,
+          "mag_sha256": "7b915ae01ba19b897384b36edf9ede39dadf20a4f3226691581b9744e74d2c47",
+          "nonzero_norm_samples": 310,
+          "norm_max_uT": 59.00637843101795,
+          "norm_median_uT": 56.8346278914005,
+          "reason": null,
+          "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c29",
+          "sample_rows": 310,
+          "source_stream_id": "SIM02:curl:imu:csv",
+          "valid": true,
+          "window": {
+            "a10_row_range": [
+              25900,
+              26210
+            ],
+            "end_ms": 262100.0,
+            "first_sample_ms": 259000.0,
+            "last_sample_ms": 262090.0,
+            "start_ms": 259000.0,
+            "time_grid_matches": true
+          },
+          "window_scope": "action_actual_window",
+          "zero_norm_samples": 0
+        }
+      ],
+      "all_action_windows_valid": true,
+      "invalid_rep_ids": [],
+      "mode": "per_action_actual_window",
+      "valid": true
+    },
+    "paths": {
+      "imu9_bp": 29
+    },
+    "predicted_classes": {
+      "curl": 29
+    },
+    "sha256": "19398f67257d8f1dcfb861122a9f3c36d8e97c54d4d8adc9dfe5622d718feaf5",
+    "statuses": {
+      "available": 29
+    },
+    "visible_time": {
+      "available_at_ms": null,
+      "reason": "A10 pure classification exposes no measured visible time",
+      "status": "unknown"
+    }
+  },
+  "detector": {
+    "boxes": 3600,
+    "complete": true,
+    "mode": "emg_imu",
+    "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0",
+    "n_bins": 3600,
+    "n_candidates": 29,
+    "profile": "causal_streaming",
+    "warmup_bins": 50
+  },
+  "events": {
+    "counts": {
+      "alternating_relations": 0,
+      "attempts": 0,
+      "bilateral_groups": 0,
+      "by_side": {
+        "left": {
+          "attempts": 0,
+          "completed_roundtrip": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "midline": {
+          "attempts": 0,
+          "completed_roundtrip": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "not_applicable": {
+          "attempts": 0,
+          "completed_roundtrip": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "right": {
+          "attempts": 0,
+          "completed_roundtrip": 29,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "unknown": {
+          "attempts": 0,
+          "completed_roundtrip": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        }
+      },
+      "completed_roundtrip": 29,
+      "event_units": 29,
+      "non_target": 0,
+      "pending": 0,
+      "refused": 0
+    },
+    "snapshot": [
+      {
+        "available_at_ms": 38900.0,
+        "countable": true,
+        "end_ms": 38800.0,
+        "event_time_ms": 38800.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c1",
+        "ordinal": 1,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 36000.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 41600.0,
+        "countable": true,
+        "end_ms": 41500.0,
+        "event_time_ms": 41500.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c2",
+        "ordinal": 2,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 39000.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 44800.0,
+        "countable": true,
+        "end_ms": 44700.0,
+        "event_time_ms": 44700.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c3",
+        "ordinal": 3,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 42000.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 48500.0,
+        "countable": true,
+        "end_ms": 48400.0,
+        "event_time_ms": 48400.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c4",
+        "ordinal": 4,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 45200.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 52100.0,
+        "countable": true,
+        "end_ms": 52000.0,
+        "event_time_ms": 52000.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c5",
+        "ordinal": 5,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 49100.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 55400.0,
+        "countable": true,
+        "end_ms": 55300.0,
+        "event_time_ms": 55300.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c6",
+        "ordinal": 6,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 52500.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 58800.0,
+        "countable": true,
+        "end_ms": 58700.0,
+        "event_time_ms": 58700.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c7",
+        "ordinal": 7,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 55900.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 62500.0,
+        "countable": true,
+        "end_ms": 62400.0,
+        "event_time_ms": 62400.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c8",
+        "ordinal": 8,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 59000.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 65800.0,
+        "countable": true,
+        "end_ms": 65700.0,
+        "event_time_ms": 65700.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c9",
+        "ordinal": 9,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 63000.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 68800.0,
+        "countable": true,
+        "end_ms": 68700.0,
+        "event_time_ms": 68700.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c10",
+        "ordinal": 10,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 65900.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 134700.0,
+        "countable": true,
+        "end_ms": 134600.0,
+        "event_time_ms": 134600.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c11",
+        "ordinal": 11,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 131400.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 138500.0,
+        "countable": true,
+        "end_ms": 138400.0,
+        "event_time_ms": 138400.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c12",
+        "ordinal": 12,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 135100.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 142500.0,
+        "countable": true,
+        "end_ms": 142400.0,
+        "event_time_ms": 142400.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c13",
+        "ordinal": 13,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 139000.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 145800.0,
+        "countable": true,
+        "end_ms": 145700.0,
+        "event_time_ms": 145700.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c14",
+        "ordinal": 14,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 142700.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 149400.0,
+        "countable": true,
+        "end_ms": 149300.0,
+        "event_time_ms": 149300.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c15",
+        "ordinal": 15,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 146000.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 152500.0,
+        "countable": true,
+        "end_ms": 152400.0,
+        "event_time_ms": 152400.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c16",
+        "ordinal": 16,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 149700.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 155200.0,
+        "countable": true,
+        "end_ms": 155100.0,
+        "event_time_ms": 155100.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c17",
+        "ordinal": 17,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 152900.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 158400.0,
+        "countable": true,
+        "end_ms": 158300.0,
+        "event_time_ms": 158300.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c18",
+        "ordinal": 18,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 155700.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 162300.0,
+        "countable": true,
+        "end_ms": 162200.0,
+        "event_time_ms": 162200.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c19",
+        "ordinal": 19,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 158900.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 166000.0,
+        "countable": true,
+        "end_ms": 165900.0,
+        "event_time_ms": 165900.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c20",
+        "ordinal": 20,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 162900.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 169200.0,
+        "countable": true,
+        "end_ms": 169100.0,
+        "event_time_ms": 169100.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c21",
+        "ordinal": 21,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 166100.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 235100.0,
+        "countable": true,
+        "end_ms": 235000.0,
+        "event_time_ms": 235000.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c22",
+        "ordinal": 22,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 232700.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 238400.0,
+        "countable": true,
+        "end_ms": 238300.0,
+        "event_time_ms": 238300.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c23",
+        "ordinal": 23,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 235400.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 242000.0,
+        "countable": true,
+        "end_ms": 241900.0,
+        "event_time_ms": 241900.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c24",
+        "ordinal": 24,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 238800.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 245500.0,
+        "countable": true,
+        "end_ms": 245400.0,
+        "event_time_ms": 245400.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c25",
+        "ordinal": 25,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 242500.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 249600.0,
+        "countable": true,
+        "end_ms": 249500.0,
+        "event_time_ms": 249500.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c26",
+        "ordinal": 26,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 246100.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 252800.0,
+        "countable": true,
+        "end_ms": 252700.0,
+        "event_time_ms": 252700.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c27",
+        "ordinal": 27,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 249600.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 259000.0,
+        "countable": true,
+        "end_ms": 258900.0,
+        "event_time_ms": 258900.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c28",
+        "ordinal": 28,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 252900.0,
+        "status": "confirmed"
+      },
+      {
+        "available_at_ms": 262200.0,
+        "countable": true,
+        "end_ms": 262100.0,
+        "event_time_ms": 262100.0,
+        "id": "rep-a08:emg_imu:sess-0bde220270e5f598:c29",
+        "ordinal": 29,
+        "revision": 1,
+        "revision_time_ms": 262200.0,
+        "session_id": "sess-0bde220270e5f598",
+        "set_id": "offline-sess-0bde220270e5f598",
+        "side": "right",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "start_ms": 259000.0,
+        "status": "confirmed"
+      }
+    ],
+    "snapshot_sha256": "4b189a09621593426f4bf7dd49a74c387668c3a5becb5b63c3d9eafc436d8d1d"
+  },
+  "first_divergence": null,
+  "input": {
+    "a02_loaded_session_id": "SIM02:curl",
+    "alignment": {
+      "channels": {
+        "emg": {
+          "available_at_ms": 360000.0,
+          "coverage_first_sample_index": 0,
+          "coverage_right_ms": 360000.0,
+          "coverage_sample_count": 180000,
+          "derived_coverage_right_ms": 360000.0,
+          "expected_sample_rate_hz": 500.0,
+          "first_ms": 0.0,
+          "last_ms": 359998.0,
+          "nominal_dt_ms": 2.0,
+          "sample_count": 180000,
+          "sample_rate_hz": 500.0,
+          "value_count": 180000
+        },
+        "flex": {
+          "available_at_ms": 360000.0,
+          "coverage_first_sample_index": 0,
+          "coverage_right_ms": 360000.0,
+          "coverage_sample_count": 18000,
+          "derived_coverage_right_ms": 360000.0,
+          "expected_sample_rate_hz": 50.0,
+          "first_ms": 0.0,
+          "last_ms": 359980.0,
+          "nominal_dt_ms": 20.0,
+          "sample_count": 18000,
+          "sample_rate_hz": 50.0,
+          "value_count": 18000
+        },
+        "imu": {
+          "available_at_ms": 360000.0,
+          "coverage_first_sample_index": 0,
+          "coverage_right_ms": 360000.0,
+          "coverage_sample_count": 36000,
+          "derived_coverage_right_ms": 360000.0,
+          "expected_sample_rate_hz": 100.0,
+          "first_ms": 0.0,
+          "last_ms": 359990.0,
+          "nominal_dt_ms": 10.0,
+          "sample_count": 36000,
+          "sample_rate_hz": 100.0,
+          "value_count": 36000
+        }
+      },
+      "common_coverage_right_ms": 360000.0,
+      "common_origin_ms": 0.0,
+      "coverage_rule": "derived last+dt, coverage_right_ms and available_at_ms must agree across channels",
+      "issues": [],
+      "native_sample_rates_hz": {
+        "emg": 500.0,
+        "flex": 50.0,
+        "imu": 100.0
+      },
+      "origin_rule": "all channels must share native zero origin",
+      "ready_for_a08": true,
+      "valid": true
+    },
+    "clock": {
+      "channels": {
+        "emg": {
+          "first_ms": 0.0,
+          "last_ms": 359998.0,
+          "n_positive_jumps": 0,
+          "n_samples": 180000,
+          "nominal_dt_ms": 2.0,
+          "positive_jumps": [],
+          "sample_rate_hz": 500.0
+        },
+        "flex": {
+          "first_ms": 0.0,
+          "last_ms": 359980.0,
+          "n_positive_jumps": 0,
+          "n_samples": 18000,
+          "nominal_dt_ms": 20.0,
+          "positive_jumps": [],
+          "sample_rate_hz": 50.0
+        },
+        "imu": {
+          "first_ms": 0.0,
+          "last_ms": 359990.0,
+          "n_positive_jumps": 0,
+          "n_samples": 36000,
+          "nominal_dt_ms": 10.0,
+          "positive_jumps": [],
+          "sample_rate_hz": 100.0
+        }
+      },
+      "mode": "continuous",
+      "verified_positive_jumps_ms": []
+    },
+    "exercise": "curl",
+    "input_sha256": "9c8533645e2a647de56ba8b6324abdb608cb9b5be8a4e34e3b1b226e1fbe3a55",
+    "pairing_mode": "single_side_only",
+    "sample_counts": {
+      "emg": 180000,
+      "flex": 18000,
+      "imu": 36000
+    },
+    "session_id": "sess-0bde220270e5f598",
+    "side": "right",
+    "source": "SessionSource(subject='SIM02', exercise='curl', raw_emg=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_时序与标签/curl/SIM02/emg.csv'), raw_imu=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_时序与标签/curl/SIM02/imu.csv'), raw_flex=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/05_训练数据与评估/五动作成品数据与评估/右大臂五动作训练记录/五动作_时序与标签/curl/SIM02/flex.csv'), device_reencoded=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_13/check/05_训练数据与评估/五动作成品数据与评估/成品输出/curl/SIM02/device_reencoded.log'), replay=PosixPath('/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_13/check/05_训练数据与评估/五动作成品数据与评估/成品输出/curl/SIM02/replay.json'), index_row=1, index_meta={'subject': 'SIM02', 'exercise': 'curl', 'exercise_zh': '坐姿屈肘', 'duration_s': '360', 'sets': '3', 'reps': '30', 'flagged_reps': '1', 'rest_median_adc': '24218.0', 'rpe_set1': '10', 'rpe_set2': '13', 'rpe_set3': '12', 'raw_emg': '右大臂五动作训练记录/五动作_时序与标签/curl/SIM02/emg.csv', 'raw_imu': '右大臂五动作训练记录/五动作_时序与标签/curl/SIM02/imu.csv', 'raw_flex': '右大臂五动作训练记录/五动作_时序与标签/curl/SIM02/flex.csv', 'flex_estimate': '成品输出/curl/SIM02/flex_estimate.csv', 'windows': '成品输出/curl/SIM02/windows.csv', 'device_reencoded': '成品输出/curl/SIM02/device_reencoded.log', 'replay': '成品输出/curl/SIM02/replay.json'})",
+    "subject": "SIM02"
+  },
+  "not_run_paths": [
+    "A14",
+    "A16",
+    "A15",
+    "A13",
+    "A17",
+    "A19"
+  ],
+  "offline_only": true,
+  "phase": {
+    "count": 29,
+    "four_stage_complete": 0,
+    "reasons": {
+      "vision_unavailable": 29
+    },
+    "sha256": "cd10f475f59b95754ada63f2982b3e599b38255b1158a28d7f62267ed656ff72",
+    "statuses": {
+      "pending": 29
+    },
+    "summary": [
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 37100.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 36000.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 38800.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 37100.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c1",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 37100.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 39850.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 39000.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 41500.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 39850.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c2",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 39850.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 42970.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 42000.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 44700.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 42970.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c3",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 42970.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 46410.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 45200.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 48400.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 46410.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c4",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 46410.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 50390.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 49100.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 52000.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 50390.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c5",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 50390.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 53820.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 52500.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 55300.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 53820.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c6",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 53820.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 56890.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 55900.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 58700.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 56890.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c7",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 56890.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 60420.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 59000.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 62400.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 60420.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c8",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 60420.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 64140.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 63000.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 65700.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 64140.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c9",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 64140.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 67000.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 65900.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 68700.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 67000.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c10",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 67000.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 132680.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 131400.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 134600.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 132680.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c11",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 132680.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 136430.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 135100.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 138400.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 136430.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c12",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 136430.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 140110.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 139000.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 142400.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 140110.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c13",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 140110.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 143730.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 142700.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 145700.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 143730.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c14",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 143730.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 147130.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 146000.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 149300.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 147130.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c15",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 147130.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 150900.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 149700.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 152400.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 150900.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c16",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 150900.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 153750.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 152900.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 155100.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 153750.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c17",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 153750.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 156720.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 155700.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 158300.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 156720.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c18",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 156720.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 160030.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 158900.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 162200.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 160030.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c19",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 160030.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 164170.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 162900.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 165900.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 164170.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c20",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 164170.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 167330.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 166100.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 169100.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 167330.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c21",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 167330.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 233650.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 232700.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 235000.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 233650.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c22",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 233650.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 236660.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 235400.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 238300.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 236660.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c23",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 236660.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 239940.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 238800.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 241900.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 239940.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c24",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 239940.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 243450.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 242500.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 245400.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 243450.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c25",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 243450.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 247630.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 246100.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 249500.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 247630.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c26",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 247630.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 250790.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 249600.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 252700.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 250790.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c27",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 250790.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 257070.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 252900.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 258900.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 257070.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c28",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 257070.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      },
+      {
+        "confidence": 1.0,
+        "four_stage_complete": false,
+        "method": "historical_axis_plus_flex",
+        "phases": [
+          {
+            "confidence": 1.0,
+            "end_ms": 260240.0,
+            "phase_type": "concentric",
+            "reason": "vision_unavailable",
+            "start_ms": 259000.0,
+            "status": "pending"
+          },
+          {
+            "confidence": 1.0,
+            "end_ms": 262100.0,
+            "phase_type": "eccentric",
+            "reason": "vision_unavailable",
+            "start_ms": 260240.0,
+            "status": "pending"
+          }
+        ],
+        "reason": "vision_unavailable",
+        "reasons": [
+          "vision_unavailable"
+        ],
+        "rep_id": "rep-a08:emg_imu:sess-0bde220270e5f598:c29",
+        "source_ids": [
+          "a08:causal_streaming:emg_imu"
+        ],
+        "status": "pending",
+        "turn_time_ms": 260240.0,
+        "visible_time": {
+          "available_at_ms": null,
+          "reason": "A11 pure phase resolution exposes no independent measured visible time",
+          "status": "unknown"
+        }
+      }
+    ],
+    "turn_candidate_statuses": {
+      "available": 29
+    },
+    "visible_time": {
+      "available_at_ms": null,
+      "reason": "A11 pure phase resolution exposes no independent measured visible time",
+      "status": "unknown"
+    }
+  },
+  "prompt_snapshot": [],
+  "prompt_snapshot_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "schema_version": "a00.offline_session_run.v1",
+  "stage_versions": {
+    "a00.offline.a02_input": "A02-B2-R1",
+    "a00.offline.a08_detection": "A08-B3-R1",
+    "a00.offline.a09_events": "A09-B7-R5",
+    "a00.offline.a10_classification": "A10-B5-R1",
+    "a00.offline.a11_phase": "A11-B7-R1"
+  },
+  "status": "partial_real_offline_chain",
+  "via": "chunks"
+}

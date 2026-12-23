@@ -1,0 +1,54 @@
+{
+  "module": "A13",
+  "records": [
+    {
+      "id": "A13-DEV-001",
+      "status": "fixed_in_A13-B5-R1",
+      "minimal_input": "one 1200 ms elbow cycle whose frame series ends at the returned extension max (no following reversal sample)",
+      "minimal_input_data": {
+        "frames": "curl_series([(45.0, 165.0)])[:-1]",
+        "n_frames": 36,
+        "t_ms_first": 0.0,
+        "t_ms_last": 1166.6666666666667
+      },
+      "expected": "one tentative visual candidate [0, 1166.67) (the last visible frame)",
+      "first_deviation": "hysteresis turning-point scan only confirmed a maximum after a >=10 deg drop, so the terminal extension produced 0 candidates instead of 1",
+      "fix": "record a terminal running extreme one hysteresis threshold beyond the last confirmed turn (smartmuscle/vision/candidates.py::_turning_points)",
+      "regression_test": "tests/unit/A13/test_a13_candidates.py::test_terminal_extension_without_a_following_reversal_is_detected"
+    },
+    {
+      "id": "A13-NEG-002",
+      "status": "negative_control_kept_unknown",
+      "minimal_input": "single pixel frame: shoulder == elbow (zero-length upper arm)",
+      "expected": "elbow_angle_deg is null, reason degenerate_upper_arm, confidence 0",
+      "observed": {
+        "angle": null,
+        "reason": "degenerate_upper_arm"
+      },
+      "regression_test": "tests/unit/A13/test_a13_extract.py::test_zero_length_bone_is_unavailable_not_zero"
+    },
+    {
+      "id": "A13-NEG-003",
+      "status": "negative_control_kept_unknown",
+      "minimal_input": "one confirmed rep window whose frames are all below min_confidence (0.10)",
+      "expected": "status unknown, reason visual_occluded, coverage 0, rom null",
+      "observed": {
+        "coverage": 0.0,
+        "rom": null
+      },
+      "regression_test": "tests/unit/A13/test_a13_rom.py::test_full_occlusion_is_unknown_with_zero_coverage_and_no_zero_rom"
+    },
+    {
+      "id": "A13-NEG-004",
+      "status": "negative_control_not_in_denominator",
+      "minimal_input": "9 achieved + 2 below_target + 1 unknown plus 2 failed_attempt items",
+      "expected": "achieved_rate 9/11, coverage 11/12, failed_attempts 2, total 12",
+      "observed": {
+        "achieved_rate": 0.8181818181818182,
+        "coverage": 0.9166666666666666,
+        "total": 12
+      },
+      "regression_test": "tests/unit/A13/test_a13_summary.py::test_failed_attempts_do_not_change_the_denominator"
+    }
+  ]
+}

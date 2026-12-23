@@ -1,8 +1,15 @@
-"""Batch-5 real upstream adapters: A13-B5, A09-B5 and A10-B5 through A11."""
+"""Current upstream contract/capability adapters: A13, A09 and A10 through A11.
+
+The batch-5 test names and evidence paths are retained for traceability.  The
+compatibility gates here are the A01 contract and actual public capabilities,
+not a hard-coded upstream patch-version pin.
+"""
 
 from __future__ import annotations
 
 import copy
+import inspect
+import re
 
 import pytest
 
@@ -16,29 +23,96 @@ from a11_batch5_helpers import (
     fallback_signals,
     zero_axis_signals,
 )
-from smartmuscle.core import validate_record
+import smartmuscle.classification as a10_module
+import smartmuscle.repetitions as a09_module
+import smartmuscle.vision as a13_module
+from smartmuscle.classification import CLASSES as A10_CLASSES
+from smartmuscle.classification import MODULE_VERSION as A10_VERSION
+from smartmuscle.core import CONTRACT_VERSION, validate_record
 from smartmuscle.phase import (
+    CLASS_NAMES,
     DEFAULT_CONFIG,
     coerce_elbow_trajectory,
     evaluate_elbow_minimum,
     resolve_phases,
     turn_candidates,
 )
-from smartmuscle.repetitions import MODULE_VERSION as A09_VERSION
+from smartmuscle.repetitions import (
+    MODULE_VERSION as A09_VERSION,
+    SCHEMA_VERSION as A09_SCHEMA_VERSION,
+    RepetitionEvent,
+    RepetitionLedger,
+)
 from smartmuscle.vision import (
     MODULE_VERSION as A13_VERSION,
+    SCHEMA_VERSION as A13_SCHEMA_VERSION,
     extract_trajectory,
 )
-from smartmuscle.classification import MODULE_VERSION as A10_VERSION
+
+
+def _assert_version_series(version: str, role: str) -> None:
+    """A current implementation series, not one transient patch number."""
+
+    assert isinstance(version, str)
+    assert re.fullmatch(rf"{role}-B\d+(?:-[A-Z0-9]+)?-R\d+", version), version
+
+
+def _assert_a09_event_contract_and_capabilities(event) -> None:
+    """Compatibility is proven by the public API + A01-valid actual event."""
+
+    assert A09_SCHEMA_VERSION == CONTRACT_VERSION
+    assert {"RepetitionLedger", "RepetitionEvent"} <= set(a09_module.__all__)
+    assert "ingest_visual_candidates" in a09_module.__all__
+    assert isinstance(event, RepetitionEvent)
+    method = getattr(RepetitionLedger, "ingest_visual_candidates", None)
+    assert callable(method)
+    assert {"candidates", "evidence"} <= set(inspect.signature(method).parameters)
+    record = event.to_record()
+    check = validate_record(record)
+    assert check.valid, check.to_dict()
+    assert record["schema_version"] == CONTRACT_VERSION
+    assert record["record_type"] == "repetition"
+    assert record["id"] == event.id
+    assert (record["start_ms"], record["end_ms"]) == (event.start_ms, event.end_ms)
+    assert record["side"] == event.side
+    assert record["status"] in {"provisional", "confirmed"} and record["countable"] is True
+    assert record["source_ids"] and record["source_ids"] == list(event.source_ids)
+    assert record["available_at_ms"] >= record["event_time_ms"]
+    assert record["revision"] == event.revision >= 1
+
+
+def _assert_a10_payload_capabilities(payload: dict) -> None:
+    """The A10->A11 handoff has the same class vocabulary as A11 accepts."""
+
+    assert tuple(A10_CLASSES) == tuple(CLASS_NAMES)
+    assert payload["predicted_class"] in A10_CLASSES
+    assert payload["primary_predicted_class"] == payload["predicted_class"]
+    assert payload["status"] == "available"
+    assert payload["class_order"] == list(A10_CLASSES)
 
 
 def test_real_a13_b5_trajectory_and_a11_elbow_mapping_are_consumed():
     _, trajectory, found = a13_curl()
-    assert A13_VERSION == "A13-B5-R1"
+    _assert_version_series(A13_VERSION, "A13")
+    assert A13_SCHEMA_VERSION == CONTRACT_VERSION
+    assert {"extract_trajectory", "visual_candidates", "Trajectory", "VisualCandidateSet"} <= set(
+        a13_module.__all__
+    )
     assert found.status == "available" and len(found.candidates) == 1
     assert found.turns[0]["time_ms"] == pytest.approx(600.0)
     assert found.turns[0]["confidence"] == pytest.approx(0.95)
     assert found.a11_elbow is not None and found.a11_elbow["qualified"] is True
+    assert {
+        "t_ms",
+        "elbow_angle_deg",
+        "visible",
+        "confidence",
+        "view",
+        "side",
+        "qualified",
+        "source_ids",
+        "version",
+    } <= set(found.a11_elbow)
 
     direct = coerce_elbow_trajectory(trajectory)
     assert direct.t_ms == trajectory.t_ms
@@ -46,7 +120,7 @@ def test_real_a13_b5_trajectory_and_a11_elbow_mapping_are_consumed():
     assert direct.session_id == "sess-a13-synth"
     assert direct.projection == "sagittal"
     assert direct.break_before == trajectory.break_before
-    assert direct.version == "A13-B5-R1"
+    assert direct.version == trajectory.version == A13_VERSION
     assert direct.source_ids == ("video-cam-1",)
 
     mapped = coerce_elbow_trajectory(found.a11_elbow)
@@ -63,7 +137,7 @@ def test_real_a13_b5_trajectory_and_a11_elbow_mapping_are_consumed():
     assert evaluation.candidate.time_ms == pytest.approx(600.0)
     assert evaluation.candidate.confidence == pytest.approx(0.95)
     assert evaluation.source_ids == ("video-cam-1",)
-    assert evaluation.version == "A13-B5-R1"
+    assert evaluation.version == A13_VERSION
     assert evaluation.trajectory_id == trajectory.trajectory_id
     assert evaluation.coverage == pytest.approx(1.0)
     assert evaluation.median_confidence == pytest.approx(0.95)
@@ -80,14 +154,16 @@ def test_real_a13_b5_trajectory_and_a11_elbow_mapping_are_consumed():
 def test_real_a09_b5_events_a10_b5_class_and_a13_minimum_drive_a11_curl_route():
     _, trajectory, found = a13_curl()
     _, a09_result, event = a09_main_event()
-    assert A09_VERSION == "A09-B5-R1"
-    assert A09_VERSION == "A09-B5-R1"
+    _assert_version_series(A09_VERSION, "A09")
+    _assert_a09_event_contract_and_capabilities(event)
     assert a09_result.counts.completed_roundtrip == 1
     assert event.start_ms == 0.0 and event.end_ms == 1200.0
     assert event.side == "right" and event.session_id == "sess-a13-synth"
 
     a10 = actual_a10_curl_output()
-    assert A10_VERSION == "A10-B5-R1"
+    _assert_version_series(A10_VERSION, "A10")
+    assert tuple(A10_CLASSES) == tuple(CLASS_NAMES)
+    assert a10["predicted_class"] in A10_CLASSES
     assert a10["predicted_class"] == "curl"
     assert a10["source"].endswith("deployment_backup_loso_predictions.csv")
     # Only the A10 class string is an A11 input; no truth label/probability/file
@@ -254,9 +330,9 @@ def test_a13_break_before_and_gaps_are_not_bridged_by_elbow_minimum():
 
 def test_real_a10_b5_noncurl_payload_does_not_trigger_a13_route_or_change_old_baseline():
     payload = actual_a10_noncurl_payload()
-    assert A10_VERSION == "A10-B5-R1"
+    _assert_version_series(A10_VERSION, "A10")
+    _assert_a10_payload_capabilities(payload)
     assert payload["predicted_class"] == "lateral_raise"
-    assert payload["primary_predicted_class"] == payload["predicted_class"]
     assert payload["review_applied"] is False
     rep = base_rep(end_ms=6000)
     candidates = turn_candidates(rep, asymmetric_signals())
@@ -317,3 +393,30 @@ def test_a13_source_window_mismatch_blocks_vision_and_break_absent_is_recorded()
     assert angle_only.turn_time_ms == pytest.approx(600.0)
     assert "vision_break_metadata_absent" in angle_only.reasons
     assert angle_only.diagnostics["vision"]["break_metadata_present"] is False
+
+
+def test_current_upstream_contracts_and_public_capabilities_are_compatible():
+    """P6: compatibility is capability/contract based, not a stale patch pin."""
+
+    _assert_version_series(A09_VERSION, "A09")
+    _assert_version_series(A10_VERSION, "A10")
+    _assert_version_series(A13_VERSION, "A13")
+    assert CONTRACT_VERSION == A09_SCHEMA_VERSION == A13_SCHEMA_VERSION == "1.0.0"
+    assert a10_module.__contract_version__ == CONTRACT_VERSION
+    assert {"RepetitionLedger", "RepetitionEvent", "ingest_visual_candidates"} <= set(
+        a09_module.__all__
+    )
+    assert {"extract_trajectory", "visual_candidates", "Trajectory", "VisualCandidateSet"} <= set(
+        a13_module.__all__
+    )
+    assert callable(a10_module.classify_for_a11)
+    assert tuple(A10_CLASSES) == tuple(CLASS_NAMES)
+
+    _, _, event = a09_main_event()
+    _assert_a09_event_contract_and_capabilities(event)
+    _assert_a10_payload_capabilities(actual_a10_noncurl_payload())
+
+    _, trajectory, found = a13_curl()
+    assert found.status == "available" and found.a11_elbow is not None
+    assert found.a11_elbow["qualified"] is True and len(found.a11_elbow["t_ms"]) == trajectory.n_frames
+    assert found.turns[0]["time_ms"] == pytest.approx(600.0)

@@ -1,0 +1,15 @@
+✔ batch7_09 all 36 order pairs after fix: candidates equal and ordered baseline unchanged (1.638083ms)
+✔ batch7_09 controls: 28 ordinary pairs, decode warnings none, signal exactly matches (0.102125ms)
+✔ batch7_09 detailed all36: full box order, state, segment, warmup, candidate ends, watermark equal (250.317292ms)
+✔ batch7_09 zero delta stays flushed; all difficult delayed arrivals remain causally later (83.092917ms)
+✔ batch7_09 extension: missing IMU all 18 combinations behave like the expected ordered shape (109.188459ms)
+✔ batch7_09 extension: wrap + first-packet missing combinations stay equal (EMG wrap and common wrap) (226.452292ms)
+✔ batch7_09 extension: uncalibrated multi-source batch is refused with source_order_unresolvable (1.973542ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1035.453041

@@ -1,0 +1,17 @@
+{
+  "added": [],
+  "baseline": "experiments/A00/batch7_09/a11_source_snapshot_compare.json delivery_source_hashes",
+  "baseline_count": 10,
+  "changed": [
+    {
+      "new": "1cbf9f1e07f5b8937695e72c03527179d4425543d20a8e152f205c74c70e881e",
+      "old": "f9f60c948e6815bfd2ae7382b6595b4ac7cf74789e24d292fb4097b0f7ad730a",
+      "path": "smartmuscle/phase/state.py"
+    }
+  ],
+  "current_count": 10,
+  "only_state_py_changed": true,
+  "removed": [],
+  "schema_version": "a00.batch7_13.a11_delivery_delta.v1",
+  "unchanged": 9
+}

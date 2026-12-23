@@ -2,7 +2,7 @@
  "sample_id": "A09-B5-SAMPLE-20",
  "title": "第五批回接：A13 全遮挡只给 unavailable/visual_occluded，主路独立计数不受影响",
  "purpose": "遮挡不是零检测：A13 不编候选；没有候选进来时，已存在的主路叶仍是唯一有效叶。",
- "module_version": "A09-B6-R1",
+ "module_version": "A09-B7-R5",
  "contract_version": "1.0.0",
  "evidence_level": "synthetic_interface_sample",
  "branch": "deployment",

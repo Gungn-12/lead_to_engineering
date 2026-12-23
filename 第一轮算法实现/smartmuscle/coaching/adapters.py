@@ -419,6 +419,7 @@ def review_rep_from_vision(
     rom_result: Any | None = None,
     set_id: str | None = None,
     session_id: str | None = None,
+    subject_id: str | None = None,
     conditions: Mapping[str, Any] | None = None,
     event_version: str | None = None,
     available_at_ms: float | None = None,
@@ -536,6 +537,7 @@ def review_rep_from_vision(
     rep: dict[str, Any] = {
         "rep_id": str(rep_id),
         "session_id": session_id if session_id is not None else data.get("session_id"),
+        "subject_id": subject_id,
         "set_id": set_id,
         "event_version": event_version or f"{rep_id}@{revision}",
         "revision": int(revision),

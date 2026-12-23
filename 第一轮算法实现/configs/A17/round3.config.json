@@ -1,0 +1,82 @@
+{
+ "schema_version": "a17.round3.config.v1",
+ "role": "A17",
+ "round": "第七批返修第二轮续（A17 单固定向量完整链）",
+ "delivery_version": "A17-B7-ROUND3-R1",
+ "date": "2026-12-21",
+ "parent_delivery": "A17-B7-ROUND2-R1",
+ "upstream": {
+  "a18_retry": "A18-B7-RETRY1-R1（A17-01 blocked: single_full_chain=false；A17-03 blocked: full_chain=false,real_video=false）",
+  "a00_freeze": "A00-B7-RETRY1-FREEZE-1（有限冻结；A17-01/A17-03/A00-04 仍未关闭；A00-B7-RETRY1-PREP-1 ready=false dispatch_enabled=false）",
+  "a16": "A16-B7FIX-R1 / A16-CFG-B7FIX-R1",
+  "a09": "A09-B7-R1",
+  "a11": "A11-B5-R1",
+  "a10": "A10-B5-R1"
+ },
+ "single_fixed_vector_chain": {
+  "input": "experiments/A17/7b/fixed_smb1_stream_7b.v1.json (75 synthetic SMB1 lines, sha256 see inputs)",
+  "stages": [
+   "decodeLine",
+   "ShadowSession/A08 candidate",
+   "wholeSessionFeatures (14 values)",
+   "classifyWholeSession (A10)",
+   "RepetitionLedger rev1 → rev2",
+   "turnCandidates/resolvePhases (A11 historical)",
+   "decideFeedback (A16)",
+   "PromptLedger",
+   "AudioPromptScheduler"
+  ],
+  "candidate_id": "a08:emg_imu:a17-7b-demo:c1",
+  "predicted_class": "lateral_raise",
+  "probabilities": {
+   "bench": 0.2303034917496966,
+   "curl": 0.0,
+   "fly": 0.06685765549864389,
+   "lateral_raise": 0.5237688490303216,
+   "shoulder_press": 0.1790700037213379
+  },
+  "a09_rev2_end_ms": 5650,
+  "a11_turn_time_ms": 5520,
+  "feedback_status": "issued",
+  "feedback_selected": "rom_short",
+  "feedback_id": "a16fb-522e4997e951e11caa77",
+  "prompt_log_len": 1,
+  "audio_spoken_once": true,
+  "comparison_mode": "single fixed-vector chain; stage contract projections + A11 full to_dict deep-equal; tolerance rtol 1e-9 / atol 1e-12",
+  "first_divergence": null,
+  "checks": "18/18"
+ },
+ "fixes_this_round": [
+  "A11 phase_stage: for non-zero rep start, flex anchor slice now starts at floor(start_ms/20) and IMU indexes use the actual t_ms grid index (a11.turn_candidates.grid.imu_first_index 0→500, last 599→564, flex anchor first 0→5000, count 301→33 for the 7B event).",
+  "A16 feedback input digest: chain feedback rep decision_time_ms is integer 5900 (same as explicit fixture) so Python and JS canonical digest are identical."
+ ],
+ "checks": {
+  "single_chain": "18/18",
+  "node_tests": "86/86",
+  "pytest": "29 passed",
+  "round2": "33/33",
+  "7a": "86/86",
+  "7b": "29/29",
+  "7c": "23/23",
+  "mode": "30/30",
+  "export": "16/16"
+ },
+ "evidence": {
+  "root": "experiments/A17/round3",
+  "inputs": "round3_inputs.v1.json",
+  "reference": "python_reference_round3.v1.json",
+  "chain": "chain_parity_round3_result.json",
+  "final": "final_verification_round3.json",
+  "manifest": "file_manifest_round3.sha256"
+ },
+ "qualified_takeover_paths": [],
+ "production_takeover_enabled": false,
+ "still_not_qualified": [
+  "A00 real integrated ModuleBinding/pipeline absent (A00-04 blocked); A00 freeze still not passed overall",
+  "no A18 re-acceptance after round3",
+  "no W wiring / original App unmodified",
+  "feedback_evidence is a synthetic A16 ROM fixture; not measured ROM data; video/real device absent",
+  "A09/A11/A16 remain narrow ports; no extended/vision/stateful ledger",
+  "production takeover remains closed"
+ ]
+}

@@ -1,0 +1,13 @@
+✔ batch7_11 72 time rows: availability covers event, onset, end and actual trigger arrival (1.09775ms)
+✔ batch7_11 time rows preserve boundaries/onset/event/reason and changed only lower-bound availability (0.198042ms)
+✔ batch7_11 time matrix: old 72 and new 24 no-jump controls, and exact old-segment lower bound cases (0.131709ms)
+✔ batch7_11 gap30 30/30, monotonic variable arrivals, repeat finalize and unknown pending preserved (0.067167ms)
+✔ batch7_11 variable arrival interval sums to 844ms and is monotonic (fixed prior test constants) (0.056125ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 432.929458

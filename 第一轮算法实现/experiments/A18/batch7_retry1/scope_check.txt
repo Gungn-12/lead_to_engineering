@@ -1,0 +1,64 @@
+A18 B7-RETRY1-R1 scope check (2026-12-21 20:40+)
+root=/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现
+files with mtime after20:40: 52
+A18-owned files in this manifest tree: 51
+out-of-role files with mtime after20:40: 1
+No business code/models/thresholds/data/taskbooks/contracts/shared configs modified by A18.
+All tests rerun in /tmp/a18_retry1_iso2 isolated copy to avoid overwriting A17 evidence; A00/A16/A09/A11/A17 sources unchanged by A18.
+Old version probes used /tmp/a18_batch7_retry1_old from git archive HEAD 70ed439, not the working tree; only results/logs kept under experiments/A18/batch7_retry1.
+R1 reports under reports/acceptance/A18_batch7_overall_round1 and A18_batch7_7c_round1 are preserved read-only.
+
+docs/modules/A18.md
+experiments/A18/batch7_retry1/codex_probe_node_current.err
+experiments/A18/batch7_retry1/codex_probe_node_current.json
+experiments/A18/batch7_retry1/codex_probe_node_old.err
+experiments/A18/batch7_retry1/codex_probe_node_old.json
+experiments/A18/batch7_retry1/codex_probe_py_current.err
+experiments/A18/batch7_retry1/codex_probe_py_current.json
+experiments/A18/batch7_retry1/codex_probe_py_old.err
+experiments/A18/batch7_retry1/codex_probe_py_old.json
+experiments/A18/batch7_retry1/logs/full_pytest_isolated.log
+experiments/A18/batch7_retry1/logs/node_tests_current.log
+experiments/A18/batch7_retry1/logs/pytest_A00.log
+experiments/A18/batch7_retry1/logs/pytest_A09.log
+experiments/A18/batch7_retry1/logs/pytest_A09_pairing.log
+experiments/A18/batch7_retry1/logs/pytest_A11.log
+experiments/A18/batch7_retry1/logs/pytest_A11_p6_specific.log
+experiments/A18/batch7_retry1/logs/pytest_A15.log
+experiments/A18/batch7_retry1/logs/pytest_A16.log
+experiments/A18/batch7_retry1/logs/pytest_A17_current.log
+experiments/A18/batch7_retry1/logs/replay100_retry1_current.err
+experiments/A18/batch7_retry1/logs/replay100_retry1_current.json
+experiments/A18/batch7_retry1/logs/run_7b_parity.log
+experiments/A18/batch7_retry1/logs/run_7c_mode_check.log
+experiments/A18/batch7_retry1/logs/run_7c_parity.log
+experiments/A18/batch7_retry1/logs/run_parity_7a.log
+experiments/A18/batch7_retry1/logs/run_round2_parity.log
+experiments/A18/batch7_retry1/node_exports_retry1.json
+experiments/A18/batch7_retry1/node_exports_retry1.log
+experiments/A18/batch7_retry1/old_snapshot_meta.json
+experiments/A18/batch7_retry1/probes_retry1.mjs
+experiments/A18/batch7_retry1/probes_retry1_current.json
+experiments/A18/batch7_retry1/probes_retry1_current.log
+experiments/A18/batch7_retry1/probes_retry1_old.json
+experiments/A18/batch7_retry1/probes_retry1_old.log
+experiments/A18/batch7_retry1/run_batch7_retry1_acceptance.log
+experiments/A18/batch7_retry1/run_batch7_retry1_acceptance.py
+experiments/A18/batch7_retry1/test_summary.json
+reports/acceptance/A18_batch7_retry1_round1/batch7_retry1_result.json
+reports/acceptance/A18_batch7_retry1_round1/blockers.json
+reports/acceptance/A18_batch7_retry1_round1/counterexamples.json
+reports/acceptance/A18_batch7_retry1_round1/evidence_index.json
+reports/acceptance/A18_batch7_retry1_round1/level_matrix.json
+reports/acceptance/A18_batch7_retry1_round1/minimal_failure_examples.json
+reports/acceptance/A18_batch7_retry1_round1/official_checklist.json
+reports/acceptance/A18_batch7_retry1_round1/related_checks.json
+reports/acceptance/A18_batch7_retry1_round1/results_by_id.json
+reports/acceptance/A18_batch7_retry1_round1/summary.md
+reports/acceptance/README.md
+reports/handoff/A18_交接报告.md
+tests/integration/a18_acceptance/batch7_retry1.py
+tests/unit/A18/test_batch7_retry1_acceptance.py
+
+OUT-OF-ROLE:
+reports/codex_review/.DS_Store

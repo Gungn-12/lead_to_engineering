@@ -1,0 +1,159 @@
+{
+  "captured_local": "2026-12-21T20:01:01.667735+08:00",
+  "note": "Read-only snapshot of upstream Python source trees used by the A11 whole-group run; includes no model weights. A different tree hash means A11 must be rerun.",
+  "roles": {
+    "A09": {
+      "file_count": 9,
+      "files": [
+        {
+          "path": "smartmuscle/repetitions/__init__.py",
+          "sha256": "fe2b4e2d2394e02930579c2d3cc6d2697334ef4433cd3c6802f8c44e65990a6f",
+          "size": 4705
+        },
+        {
+          "path": "smartmuscle/repetitions/config.py",
+          "sha256": "a336c43b4e4178a90e1a0aebe333c1b5bfd747c0add27cac7ffbfc1f3ae12b95",
+          "size": 4243
+        },
+        {
+          "path": "smartmuscle/repetitions/errors.py",
+          "sha256": "994d13b133638db30000916e81046c4e60559ba18b10e63a66f62e8bb8d2fa40",
+          "size": 1528
+        },
+        {
+          "path": "smartmuscle/repetitions/evidence.py",
+          "sha256": "d9981ac0174650b2e215fa5a2b320992690226267f0374f83fd5e7b47d4e63f5",
+          "size": 8497
+        },
+        {
+          "path": "smartmuscle/repetitions/grouping.py",
+          "sha256": "5bee30b8ffd71bba62ad6a3197d1c68c424b52ebe76b9e8a26922fdb7ecf219a",
+          "size": 16761
+        },
+        {
+          "path": "smartmuscle/repetitions/historical.py",
+          "sha256": "6fee3232fbd35ea425e1760df2131516ee0905d43c33702346825e0c24985a20",
+          "size": 5666
+        },
+        {
+          "path": "smartmuscle/repetitions/ledger.py",
+          "sha256": "7a4669483cbbe3290d00e48ee12c218c3550b7d1cba85e2cedbe6b6ac6890e2c",
+          "size": 76050
+        },
+        {
+          "path": "smartmuscle/repetitions/models.py",
+          "sha256": "de3524fdbe1e95f31f2f001fd427475319c156c4aed41aaf1fb6bccff2d17125",
+          "size": 19149
+        },
+        {
+          "path": "smartmuscle/repetitions/splitting.py",
+          "sha256": "b1af3aae251ab974ec0d0385eb897b451fb310c71af2343162cdb93cf809061c",
+          "size": 8310
+        }
+      ],
+      "latest_mtime": "2026-12-21T11:52:14.134950+08:00",
+      "role": "A09",
+      "root": "smartmuscle/repetitions",
+      "tree_sha256": "d01f8936b35d1946600fe252ce97104031e88d2b5aff3e76c7e83dd3544de4f4"
+    },
+    "A10": {
+      "file_count": 7,
+      "files": [
+        {
+          "path": "smartmuscle/classification/__init__.py",
+          "sha256": "15b16b89d547b4ec1d785c320108845b919b1efaa5d6b0536dedd4eb3656e922",
+          "size": 3594
+        },
+        {
+          "path": "smartmuscle/classification/errors.py",
+          "sha256": "32de3ebd4f1cbad6b0fba9c3811932d8cd04986c1afd07e77dde48a1daeba7a0",
+          "size": 2044
+        },
+        {
+          "path": "smartmuscle/classification/features.py",
+          "sha256": "c717cac5d1d2ae04fd854aaf9967e856ca0d13fb8427a9ea99cefff4f5b41202",
+          "size": 21434
+        },
+        {
+          "path": "smartmuscle/classification/model.py",
+          "sha256": "4c19a2b279a8e63638fa45e5906ac308f91b6a882f10c53b8c48bb0e3d63fd17",
+          "size": 18528
+        },
+        {
+          "path": "smartmuscle/classification/routing.py",
+          "sha256": "8b619752f8b9d6c29f7d7d02f473b0184b7a0d8030fcdacc06cac41cd5f57c1f",
+          "size": 27232
+        },
+        {
+          "path": "smartmuscle/classification/specs.py",
+          "sha256": "bad0ed34510ff6ccd68de5c7c566e2a902cbce7b2e1d6f159610a4e7d3e79380",
+          "size": 8734
+        },
+        {
+          "path": "smartmuscle/classification/types.py",
+          "sha256": "829981d43b5b8b9c6a410b787a2981d3765d4096b93b5e39a9a54110eb3d3e61",
+          "size": 16106
+        }
+      ],
+      "latest_mtime": "2026-12-21T07:00:08.529489+08:00",
+      "role": "A10",
+      "root": "smartmuscle/classification",
+      "tree_sha256": "5768ad552f5f49a27cb56cdebdde0d65a743099cf3d6afeee6f9a5c517da3a29"
+    },
+    "A13": {
+      "file_count": 9,
+      "files": [
+        {
+          "path": "smartmuscle/vision/__init__.py",
+          "sha256": "377a65d6838a2eac017a02105faac647bc6cea028a910a1a857061b3c1505649",
+          "size": 2460
+        },
+        {
+          "path": "smartmuscle/vision/candidates.py",
+          "sha256": "d9a2a43067a44d08be8ad403463b76f6146384bc57cac1b96305676c1df2c124",
+          "size": 18275
+        },
+        {
+          "path": "smartmuscle/vision/config.py",
+          "sha256": "27f3d51eeb71aef767c05d9a2735d1110bfb82556149619fe72474154979049c",
+          "size": 5676
+        },
+        {
+          "path": "smartmuscle/vision/errors.py",
+          "sha256": "8de9d685664e2ffdf712717110ca2de5358840693ebfb4e79bb1c798a17b9b10",
+          "size": 730
+        },
+        {
+          "path": "smartmuscle/vision/ledger.py",
+          "sha256": "a487a15dc4e996d5f98bf3b34cf830f26df99c8b4e5619a5645f33ba9750c211",
+          "size": 11768
+        },
+        {
+          "path": "smartmuscle/vision/rom.py",
+          "sha256": "587c79a27e4a932f87efcd61155a8bfd51da94c43fa231d9cefafacc65cd4af3",
+          "size": 29145
+        },
+        {
+          "path": "smartmuscle/vision/specs.py",
+          "sha256": "a45740cba0cba28df49742853382b1071331e6d6e366770fee8bd125ecca2642",
+          "size": 3695
+        },
+        {
+          "path": "smartmuscle/vision/trajectory.py",
+          "sha256": "dbec2b978c9814b6a6e738ffcd8324bc1952f5ba1685d8f18f292065cae60c0b",
+          "size": 35028
+        },
+        {
+          "path": "smartmuscle/vision/types.py",
+          "sha256": "08f0695ca4050f20938bea6208713cbaa4b1c9a9fdafebfe01ef7a7d73c13153",
+          "size": 9690
+        }
+      ],
+      "latest_mtime": "2026-12-21T06:25:50.624130+08:00",
+      "role": "A13",
+      "root": "smartmuscle/vision",
+      "tree_sha256": "db8a9520d82958db5ecad2f96f911adbde6523c2703d6a9bac02335f49078656"
+    }
+  },
+  "schema_version": "a11.batch7.upstream_snapshot.v1"
+}

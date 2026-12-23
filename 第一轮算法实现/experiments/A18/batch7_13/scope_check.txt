@@ -1,0 +1,8 @@
+A18 batch7_13 write-scope check
+- Writer: A18 only for this task; new files are all inside experiments/A18/batch7_13/.
+- Permitted append: reports/handoff/A18_交接报告.md (new batch7_13 section at file end).
+- 36 tracked inputs before/after: 35 hashes identical; only the permitted handoff differs (see input_sha256_before.json and input_sha256_after.json).
+- No source, config, formal test, fixture/golden, contract, Codex material, taskbook, or old experiment was edited by this audit.
+- tmp/ is TMPDIR scratch and is excluded from manifest.
+- No full-suite, formal A18 report generator, D2, freeze, production takeover, device or A19 was executed.
+- Other concurrent sessions in the shared worktree may create unrelated __pycache__/.DS_Store timestamps; this script ran with python -B/PYTHONDONTWRITEBYTECODE and did not use them.

@@ -1,0 +1,58 @@
+{
+ "A14": {
+  "tests": 94,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "log": "experiments/A18/batch6/pytest_A14.log",
+  "junit": "experiments/A18/batch6/pytest_A14.xml"
+ },
+ "A15": {
+  "tests": 50,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "log": "experiments/A18/batch6/pytest_A15.log",
+  "junit": "experiments/A18/batch6/pytest_A15.xml"
+ },
+ "A16": {
+  "tests": 116,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "log": "experiments/A18/batch6/pytest_A16.log",
+  "junit": "experiments/A18/batch6/pytest_A16.xml"
+ },
+ "A09": {
+  "tests": 94,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "log": "experiments/A18/batch6/pytest_A09.log",
+  "junit": "experiments/A18/batch6/pytest_A09.xml"
+ },
+ "all": {
+  "tests": 1245,
+  "failures": 1,
+  "errors": 0,
+  "skipped": 0,
+  "log": "experiments/A18/batch6/pytest_all.log",
+  "junit": "experiments/A18/batch6/pytest_all.xml"
+ },
+ "all_excluding_a11_stale": {
+  "tests": 1244,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "deselected": 1,
+  "log": "experiments/A18/batch6/pytest_all_excluding_a11_stale.log",
+  "junit": "experiments/A18/batch6/pytest_all_excluding_a11_stale.xml"
+ },
+ "A18_batch6": {
+  "tests": 10,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "log": "experiments/A18/batch6/pytest_A18_batch6.log"
+ }
+}

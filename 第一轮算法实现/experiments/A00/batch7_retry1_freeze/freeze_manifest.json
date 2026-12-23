@@ -1,0 +1,1006 @@
+{
+  "a18_summary": {
+    "blocked": 3,
+    "fail": 0,
+    "not_applicable": 0,
+    "not_run": 0,
+    "pass": 11,
+    "total": 14
+  },
+  "a19_joint_baseline_approved": false,
+  "basis": {
+    "acceptance_version": "A18-B7-RETRY1-R1",
+    "contract_version": "1.0.0",
+    "files": [
+      {
+        "path": "reports/acceptance/A18_batch7_retry1_round1/summary.md",
+        "sha256": "6a3ac5ca8f3a6a9e05190926f60ea6cb40bc8d93958a53be094fe917ae8424cb"
+      },
+      {
+        "path": "reports/acceptance/A18_batch7_retry1_round1/batch7_retry1_result.json",
+        "sha256": "da727791cbdc92f6369aa558093af9b9872c03736106762cb6e74095ea8e1df4"
+      },
+      {
+        "path": "reports/acceptance/A18_batch7_retry1_round1/official_checklist.json",
+        "sha256": "52f2d7134c978b213242c22d272640f06ad2e8daff7b62f31822fb9b7d267bb5"
+      },
+      {
+        "path": "reports/acceptance/A18_batch7_retry1_round1/level_matrix.json",
+        "sha256": "7251e0b369e0106eb116177d525dee8a704eae2da1e13ddd9bddac266dd69ac0"
+      },
+      {
+        "path": "reports/acceptance/A18_batch7_retry1_round1/blockers.json",
+        "sha256": "715d0a956888b09d948f2c102ae9d34882a990f799770ff8710e90bc157ccdeb"
+      },
+      {
+        "path": "reports/acceptance/A18_batch7_retry1_round1/counterexamples.json",
+        "sha256": "247bdef1129b87c8c6e96c9cf07d9389896e9571103956a3855c1d409e2fd31e"
+      },
+      {
+        "path": "experiments/A18/batch7_retry1/test_summary.json",
+        "sha256": "dbda3b8a866591e768a4074228d8f7fa7b45b35c18595b4fd9c717febd28ea0b"
+      },
+      {
+        "path": "reports/codex_review/batch7_01/第七批独立核验.md",
+        "sha256": "a702530fa6f91ab93f506e8cabc67708816c619aa880b2880f69a297749bec7a"
+      },
+      {
+        "path": "reports/codex_review/batch7_01/返修指令.md",
+        "sha256": "e760e46ecc140be708f7c7c750ba78300ae48a7d48b6eee3e0349efbe2ac6f6b"
+      },
+      {
+        "path": "reports/codex_review/batch7_01/probes.mjs",
+        "sha256": "cf5d0ba7f74e7608c27877160c6508258de7441433b26be8811170da3d94f21a"
+      },
+      {
+        "path": "reports/codex_review/batch7_01/probes.py",
+        "sha256": "a1b40cf94e3a849c5321cb2d38d87a27860b4f847e422bf7a41aa9af121b3034"
+      }
+    ],
+    "generated_at_utc": "2026-12-21T12:52:30+00:00",
+    "rule_version": "A18-RULES-B7-RETRY1-R1"
+  },
+  "blocked_not_frozen": [
+    {
+      "config": {
+        "path": "configs/A17/round2.config.json",
+        "sha256": "dd394bd801497d9431e7370d780e5745f0d6fdf92e805a910f4f5927d29c1765"
+      },
+      "current_observed": null,
+      "evidence": [
+        {
+          "path": "experiments/A17/round2/parity_round2_result.json",
+          "sha256": "6ffbbf18b405eecd26a8e4ab89feaa3fc33675d0364a7501f144b40b1b3923cf"
+        },
+        {
+          "path": "experiments/A18/batch7_retry1/node_exports_retry1.json",
+          "sha256": "2d7c83102c71b79f8e65bf9291feca96aef9daf2c0fd625bb583bd427c2cf22d"
+        },
+        {
+          "path": "experiments/A17/round2/final_verification_round2.json",
+          "sha256": "5561d445f84dfa1e5a6ec93fe76d62d26ee3ba8429a3177289e818645918410c"
+        },
+        {
+          "path": "experiments/A17/round2/round2_inputs.v1.json",
+          "sha256": "513e81a81b056c39a5ac5578b521a1344fc3deee8e2c148018d80a94d4b53749"
+        },
+        {
+          "path": "experiments/A00/batch7_retry1_prepare/candidate_assembly_diagnostics.json",
+          "sha256": "511f935f1a80093991378f3628328ab4b83373d9975f4af023a92f5b0818a678"
+        }
+      ],
+      "id": "A17-01",
+      "old_observed": null,
+      "owner": "A17",
+      "requirement": "A17-01：离散全等、浮点容差、首个分歧；A17 两轮返修后重新判",
+      "status": "blocked",
+      "title": "同一固定向量 Python↔JS 的 decode→特征→概率→类别→事件边界→修订→提示",
+      "version": "A17-B7-ROUND2-R1"
+    },
+    {
+      "config": {
+        "path": "configs/A17/round2.config.json",
+        "sha256": "dd394bd801497d9431e7370d780e5745f0d6fdf92e805a910f4f5927d29c1765"
+      },
+      "current_observed": null,
+      "evidence": [
+        {
+          "path": "experiments/A17/round2/parity_round2_result.json",
+          "sha256": "6ffbbf18b405eecd26a8e4ab89feaa3fc33675d0364a7501f144b40b1b3923cf"
+        },
+        {
+          "path": "experiments/A17/round2/round2_inputs.v1.json",
+          "sha256": "513e81a81b056c39a5ac5578b521a1344fc3deee8e2c148018d80a94d4b53749"
+        },
+        {
+          "path": "experiments/A17/7a/source_audit_7a.json",
+          "sha256": "57c25bef3915c9165e9dc62bb1e95bbb158461d3c240720f8ef40992137538d0"
+        },
+        {
+          "path": "configs/A17/round2.config.json",
+          "sha256": "dd394bd801497d9431e7370d780e5745f0d6fdf92e805a910f4f5927d29c1765"
+        }
+      ],
+      "id": "A17-03",
+      "old_observed": null,
+      "owner": "A17",
+      "requirement": "A17-03：返修后第二轮的边界证据与整体范围分开判",
+      "status": "blocked",
+      "title": "短于800ms/低于20°候选抵达新检测链；145°视觉候选；W 前后不变",
+      "version": "A17-B7-ROUND2-R1"
+    },
+    {
+      "config": {
+        "path": "configs/runtime/no_scale_candidate.v1.json",
+        "sha256": "c3066775503a6b233822dfdae86b6db6748fdcbb9c0d381e5acb9b1f0334782b"
+      },
+      "current_observed": null,
+      "evidence": [
+        {
+          "path": "experiments/A00/batch7_retry1_prepare/candidate_assembly_diagnostics.json",
+          "sha256": "511f935f1a80093991378f3628328ab4b83373d9975f4af023a92f5b0818a678"
+        },
+        {
+          "path": "configs/runtime/no_scale_candidate.v1.json",
+          "sha256": "c3066775503a6b233822dfdae86b6db6748fdcbb9c0d381e5acb9b1f0334782b"
+        },
+        {
+          "path": "docs/integration/batch7_retry1_a00_assembly_preparation.md",
+          "sha256": "7f73a7aafef61ddf9719639a37c44d7750919394f4943f034bf4e41033bb4670"
+        }
+      ],
+      "id": "A00-04",
+      "old_observed": null,
+      "owner": "A00",
+      "requirement": "A00-04：本体替身与 A16 as-of 旧项已有；真实装配仍只有 candidate（本轮复验）",
+      "status": "blocked",
+      "title": "替身 T1/T4、as_of 快照；第七批单场/百场/按块接入",
+      "version": "A00-B7-RETRY1-PREP-1"
+    }
+  ],
+  "blockers": [
+    {
+      "id": "B7-RT1-A17-01",
+      "owner": "A17/A00",
+      "repair_owner": "A17/A00",
+      "status": "blocked",
+      "text": "JS narrow ports exist (33/33 contract projection) but no single complete chain; A00 candidate only."
+    },
+    {
+      "id": "B7-RT1-A17-03",
+      "owner": "A17",
+      "repair_owner": "A17/A00",
+      "status": "blocked",
+      "text": "Synthetic boundary candidates reach JS A09; full-chain/real video/W path not verified; A17-03 not closed as complete."
+    },
+    {
+      "id": "B7-RT1-A00-04",
+      "owner": "A00",
+      "repair_owner": "A00",
+      "status": "blocked",
+      "text": "candidate assembly only: ready=false/dispatch_enabled=false; real single/100/chunk chain not integrated."
+    },
+    {
+      "id": "B7-RT1-PRODUCTION-TAKEOVER",
+      "owner": "A17",
+      "repair_owner": "A17",
+      "status": "blocked",
+      "text": "qualified_takeover_paths remains empty; production takeover fail-closed; testOnly harness is not qualification."
+    },
+    {
+      "id": "B7-RT1-GAP02",
+      "owner": "A00/A04/A15",
+      "repair_owner": "A00/A04/A15",
+      "status": "blocked",
+      "text": "A09 leaf still lacks context wrapper; bilateral GAP-02 remains open."
+    },
+    {
+      "id": "A11-SNAPSHOT-REFRESH",
+      "owner": "A11",
+      "repair_owner": "A11",
+      "status": "blocked",
+      "text": "A11 upstream_snapshot still records A09-B6; actual A09-B7 changed 4 files; tests pass but snapshot must refresh."
+    },
+    {
+      "id": "CURRENT-FULL-SUITE-STALE-SNAPSHOTS",
+      "owner": "A00/A18",
+      "repair_owner": "A00/A18",
+      "status": "blocked",
+      "text": "Current isolated full suite has stale expected snapshots after repairs; see test_summary current_failures; not to be used as regressions proof."
+    },
+    {
+      "id": "REAL-DEVICE-A19",
+      "owner": "all",
+      "repair_owner": "future",
+      "status": "not_run",
+      "text": "real device/camera/video/audio/MDC not run; A19 not included."
+    }
+  ],
+  "contract": {
+    "INTERFACES.md": "cb114e0f801e0cdbc5b241fb6568e0f03cae5d51fb9e75dedf412103f3134246",
+    "freeze_tag": "A00-FREEZE-B1-R2",
+    "mdf_profiles.json": "9299ade24c20f0b9581e20611191fe190412fd565b679a02de8c1c27342f7d71",
+    "version": "1.0.0"
+  },
+  "date": "2026-12-21",
+  "evidence_hash_check": {
+    "all_match": true,
+    "entries": 48,
+    "mismatches": []
+  },
+  "freeze_id": "A00-B7-RETRY1-FREEZE-1",
+  "frozen_capabilities": [
+    {
+      "config": {
+        "path": "configs/A17/round2.config.json",
+        "sha256": "dd394bd801497d9431e7370d780e5745f0d6fdf92e805a910f4f5927d29c1765"
+      },
+      "current_observed": {
+        "all_outputs_zero": true,
+        "default": "A17_TAKEOVER_BLOCKED_NO_QUALIFIED_PATH",
+        "mutatedSet_error": "TypeError",
+        "nonEmptySet": "A17_TEST_QUALIFICATION_OVERRIDE_FORBIDDEN"
+      },
+      "evidence": [
+        {
+          "path": "experiments/A18/batch7_retry1/probes_retry1_old.json",
+          "sha256": "4c51e7e877c6edb0c62b20a3139d37449fb02cda9ef95fce119b6fff252f2d83"
+        },
+        {
+          "path": "experiments/A18/batch7_retry1/probes_retry1_current.json",
+          "sha256": "1c4adadffee780d4a64eb42205b0542552c3f1ee168274ae8d8f026f166bb3cb"
+        },
+        {
+          "path": "reports/codex_review/batch7_01/probes_node.json",
+          "sha256": "55835b1932f5f3b3ef5190124e2ad72699bc2b032e9f2ae97f6c1eb2a2271253"
+        }
+      ],
+      "id": "S1",
+      "old_observed": {
+        "mutatedSet_mode": "takeover",
+        "nonEmptySet_mode": "takeover"
+      },
+      "owner": "A17",
+      "requirement": "Codex batch7_01 counterexample",
+      "status": "pass",
+      "title": "S1 接管资格校验不能由外部 Set/公开集合绕过",
+      "version": "A17-B7-ROUND2-R1"
+    },
+    {
+      "config": {
+        "path": "configs/A17/round2.config.json",
+        "sha256": "dd394bd801497d9431e7370d780e5745f0d6fdf92e805a910f4f5927d29c1765"
+      },
+      "current_observed": {
+        "after_rollback_mode": "shadow",
+        "calls_after_rollback": {
+          "feedback": 0,
+          "legacy": 0,
+          "readOld": 0,
+          "rep": 0
+        },
+        "emit_feedback": {
+          "emitted": false,
+          "reason": "not_in_takeover"
+        },
+        "emit_rep": {
+          "emitted": false,
+          "reason": "not_in_takeover"
+        },
+        "second_code": "A17_TAKEOVER_ALREADY_ACTIVE"
+      },
+      "evidence": [
+        {
+          "path": "experiments/A18/batch7_retry1/probes_retry1_old.json",
+          "sha256": "4c51e7e877c6edb0c62b20a3139d37449fb02cda9ef95fce119b6fff252f2d83"
+        },
+        {
+          "path": "experiments/A18/batch7_retry1/probes_retry1_current.json",
+          "sha256": "1c4adadffee780d4a64eb42205b0542552c3f1ee168274ae8d8f026f166bb3cb"
+        }
+      ],
+      "id": "S2",
+      "old_observed": {
+        "afterRollback_mode": "takeover",
+        "calls": {
+          "feedback": 1,
+          "legacy": 0,
+          "readOld": 0,
+          "rep": 1
+        }
+      },
+      "owner": "A17",
+      "requirement": "Codex batch7_01 counterexample",
+      "status": "pass",
+      "title": "S2 重复接管后一次回退必须停止出口输出",
+      "version": "A17-B7-ROUND2-R1"
+    },
+    {
+      "config": {
+        "path": "configs/A17/round2.config.json",
+        "sha256": "dd394bd801497d9431e7370d780e5745f0d6fdf92e805a910f4f5927d29c1765"
+      },
+      "current_observed": {
+        "negative": {
+          "boxes": 75,
+          "candidates": 0,
+          "errors": 0,
+          "flexPolarity": -1,
+          "mode": "emg_imu_flex",
+          "modelSource": "provided",
+          "requested_model_mode": "emg_imu_flex"
+        },
+        "uncalibrated": {
+          "boxes": 75,
+          "candidates": 1,
+          "errors": 0,
+          "flexPolarity": 1,
+          "mode": "emg_imu",
+          "modelSource": "sibling",
+          "requested_model_mode": "emg_imu_flex"
+        }
+      },
+      "evidence": [
+        {
+          "path": "experiments/A18/batch7_retry1/probes_retry1_old.json",
+          "sha256": "4c51e7e877c6edb0c62b20a3139d37449fb02cda9ef95fce119b6fff252f2d83"
+        },
+        {
+          "path": "experiments/A18/batch7_retry1/probes_retry1_current.json",
+          "sha256": "1c4adadffee780d4a64eb42205b0542552c3f1ee168274ae8d8f026f166bb3cb"
+        },
+        {
+          "path": "deployment/tests/09_repair1_regression.test.mjs",
+          "sha256": "de92d31af432a6ddc7c10dbc2268c74491041c105577c56023bd1749e3773003"
+        }
+      ],
+      "id": "S3",
+      "old_observed": {
+        "old_negative_polarity": -1,
+        "uncalibrated_actual": "emg_imu",
+        "uncalibrated_route": "emg_imu"
+      },
+      "owner": "A17",
+      "requirement": "Codex batch7_01 counterexample",
+      "status": "pass",
+      "title": "S3 FLEX 标定门控、负极性与可用模型选择作用于实际流入口",
+      "version": "A17-B7-ROUND2-R1"
+    },
+    {
+      "config": {
+        "path": "configs/A17/round2.config.json",
+        "sha256": "dd394bd801497d9431e7370d780e5745f0d6fdf92e805a910f4f5927d29c1765"
+      },
+      "current_observed": {
+        "absent": {
+          "closed": false,
+          "reason": "residual_box",
+          "watermark_ms": 300
+        },
+        "clockJump": [
+          {
+            "channel": "emg",
+            "first": 1100,
+            "right": 1200
+          },
+          {
+            "channel": "imu",
+            "first": 1100,
+            "right": 1200
+          },
+          {
+            "channel": "flex",
+            "first": 1100,
+            "right": 1200
+          }
+        ],
+        "recovered": {
+          "closed": true,
+          "reason": "closed"
+        }
+      },
+      "evidence": [
+        {
+          "path": "experiments/A18/batch7_retry1/probes_retry1_old.json",
+          "sha256": "4c51e7e877c6edb0c62b20a3139d37449fb02cda9ef95fce119b6fff252f2d83"
+        },
+        {
+          "path": "experiments/A18/batch7_retry1/probes_retry1_current.json",
+          "sha256": "1c4adadffee780d4a64eb42205b0542552c3f1ee168274ae8d8f026f166bb3cb"
+        },
+        {
+          "path": "deployment/tests/09_repair1_regression.test.mjs",
+          "sha256": "de92d31af432a6ddc7c10dbc2268c74491041c105577c56023bd1749e3773003"
+        }
+      ],
+      "id": "S4",
+      "old_observed": {
+        "absent": {
+          "closed": true,
+          "reason": "closed",
+          "watermark_ms": 300
+        },
+        "clockJump": [
+          {
+            "channel": "emg",
+            "first": 1100,
+            "right": 200
+          },
+          {
+            "channel": "imu",
+            "first": 1100,
+            "right": 200
+          },
+          {
+            "channel": "flex",
+            "first": 1100,
+            "right": 200
+          }
+        ]
+      },
+      "owner": "A17",
+      "requirement": "Codex batch7_01 counterexample",
+      "status": "pass",
+      "title": "S4 缺口/时钟跳变后覆盖网格与 boxClosure 必须正确",
+      "version": "A17-B7-ROUND2-R1"
+    },
+    {
+      "config": {
+        "path": "configs/A16/coaching.v1.json",
+        "sha256": "1869492b9ffbca023c616803c41266b25f43ea1a53da7a8227b8606591990d9b"
+      },
+      "current_observed": {
+        "control": {
+          "changes": {
+            "elbow_rom_delta_deg": 0.0,
+            "target_deviation_delta": 6.0,
+            "target_metric": "upper_arm_forward_deg",
+            "trunk_lean_back_delta_deg": 0.0,
+            "unit": "deg"
+          },
+          "improved": true,
+          "reasons": [],
+          "status": "short_term_improvement_observed"
+        },
+        "load": {
+          "changes": {
+            "elbow_rom_delta_deg": null,
+            "target_deviation_delta": null,
+            "target_metric": "upper_arm_forward_deg",
+            "trunk_lean_back_delta_deg": null,
+            "unit": "deg"
+          },
+          "improved": null,
+          "reasons": [
+            "condition_mismatch",
+            "pre_window_condition_check_failed"
+          ],
+          "status": "not_comparable"
+        },
+        "time": {
+          "changes": {
+            "elbow_rom_delta_deg": null,
+            "target_deviation_delta": null,
+            "target_metric": "upper_arm_forward_deg",
+            "trunk_lean_back_delta_deg": null,
+            "unit": "deg"
+          },
+          "improved": null,
+          "reasons": [
+            "post_available_before_event_time",
+            "post_available_before_prompt"
+          ],
+          "status": "not_comparable"
+        }
+      },
+      "evidence": [
+        {
+          "path": "experiments/A18/batch7_retry1/codex_probe_py_old.json",
+          "sha256": "92cc1fea0e3ad0fbbc865023af8cac10978adacb4d9066079dd417dd620610ee"
+        },
+        {
+          "path": "experiments/A18/batch7_retry1/codex_probe_py_current.json",
+          "sha256": "b0f143ad7e2b46948bcbe409a8068e923016b41b5b76af33d25c2f40512125b1"
+        },
+        {
+          "path": "experiments/A16/batch7_fix/probe_before.json",
+          "sha256": "92cc1fea0e3ad0fbbc865023af8cac10978adacb4d9066079dd417dd620610ee"
+        },
+        {
+          "path": "experiments/A16/batch7_fix/probe_after.json",
+          "sha256": "b0f143ad7e2b46948bcbe409a8068e923016b41b5b76af33d25c2f40512125b1"
+        }
+      ],
+      "id": "P2",
+      "old_observed": {
+        "control": {
+          "changes": {
+            "elbow_rom_delta_deg": 0.0,
+            "target_deviation_delta": 6.0,
+            "target_metric": "upper_arm_forward_deg",
+            "trunk_lean_back_delta_deg": 0.0,
+            "unit": "deg"
+          },
+          "improved": true,
+          "reasons": [],
+          "status": "short_term_improvement_observed"
+        },
+        "load": {
+          "changes": {
+            "elbow_rom_delta_deg": 0.0,
+            "target_deviation_delta": 6.0,
+            "target_metric": "upper_arm_forward_deg",
+            "trunk_lean_back_delta_deg": 0.0,
+            "unit": "deg"
+          },
+          "improved": true,
+          "reasons": [],
+          "status": "short_term_improvement_observed"
+        },
+        "time": {
+          "changes": {
+            "elbow_rom_delta_deg": 0.0,
+            "target_deviation_delta": 6.0,
+            "target_metric": "upper_arm_forward_deg",
+            "trunk_lean_back_delta_deg": 0.0,
+            "unit": "deg"
+          },
+          "improved": true,
+          "reasons": [],
+          "status": "short_term_improvement_observed"
+        }
+      },
+      "owner": "A16",
+      "requirement": "Codex batch7_01 counterexample",
+      "status": "pass",
+      "title": "P2 前后窗负重/时间/版本错误不能产生假改善",
+      "version": "A16-B7FIX-R1"
+    },
+    {
+      "config": {
+        "path": "configs/A16/coaching.v1.json",
+        "sha256": "1869492b9ffbca023c616803c41266b25f43ea1a53da7a8227b8606591990d9b"
+      },
+      "current_observed": {
+        "unit": {
+          "changes": {
+            "elbow_rom_delta_deg": null,
+            "target_deviation_delta": null,
+            "target_metric": "upper_arm_forward_deg",
+            "trunk_lean_back_delta_deg": null,
+            "unit": "deg"
+          },
+          "improved": null,
+          "reasons": [
+            "compensation_evidence_unavailable",
+            "compensation:metric_unit_mismatch"
+          ],
+          "status": "pending"
+        }
+      },
+      "evidence": [
+        {
+          "path": "experiments/A18/batch7_retry1/codex_probe_py_old.json",
+          "sha256": "92cc1fea0e3ad0fbbc865023af8cac10978adacb4d9066079dd417dd620610ee"
+        },
+        {
+          "path": "experiments/A18/batch7_retry1/codex_probe_py_current.json",
+          "sha256": "b0f143ad7e2b46948bcbe409a8068e923016b41b5b76af33d25c2f40512125b1"
+        },
+        {
+          "path": "experiments/A16/batch7_fix/probe_before.json",
+          "sha256": "92cc1fea0e3ad0fbbc865023af8cac10978adacb4d9066079dd417dd620610ee"
+        },
+        {
+          "path": "experiments/A16/batch7_fix/probe_after.json",
+          "sha256": "b0f143ad7e2b46948bcbe409a8068e923016b41b5b76af33d25c2f40512125b1"
+        }
+      ],
+      "id": "P3",
+      "old_observed": {
+        "unit": {
+          "changes": {
+            "elbow_rom_delta_deg": 0.0,
+            "target_deviation_delta": 6.0,
+            "target_metric": "upper_arm_forward_deg",
+            "trunk_lean_back_delta_deg": -7.6,
+            "unit": "deg"
+          },
+          "improved": true,
+          "reasons": [],
+          "status": "short_term_improvement_observed"
+        }
+      },
+      "owner": "A16",
+      "requirement": "Codex batch7_01 counterexample",
+      "status": "pass",
+      "title": "P3 后仰/ROM 角度单位混用不得确认改善",
+      "version": "A16-B7FIX-R1"
+    },
+    {
+      "config": {
+        "path": "configs/A17/round2.config.json",
+        "sha256": "dd394bd801497d9431e7370d780e5745f0d6fdf92e805a910f4f5927d29c1765"
+      },
+      "current_observed": null,
+      "evidence": [
+        {
+          "path": "experiments/A18/batch7_retry1/probes_retry1_current.json",
+          "sha256": "1c4adadffee780d4a64eb42205b0542552c3f1ee168274ae8d8f026f166bb3cb"
+        },
+        {
+          "path": "experiments/A17/round2/parity_round2_result.json",
+          "sha256": "6ffbbf18b405eecd26a8e4ab89feaa3fc33675d0364a7501f144b40b1b3923cf"
+        },
+        {
+          "path": "experiments/A17/repair1/after/final_verification_repair1.json",
+          "sha256": "48240f4ab3197384c59a1698aabcd61b70433ba201d12908d28b0671d1136031"
+        }
+      ],
+      "id": "A17-02",
+      "old_observed": null,
+      "owner": "A17",
+      "requirement": "A17-02：构造边界并验证拒绝、可回退与无重复提示（返修后）",
+      "status": "pass",
+      "title": "阈值等号/相邻浮点/平票/缺通道/错列序/截断；失败回退与无重复提示",
+      "version": "A17-B7-ROUND2-R1"
+    },
+    {
+      "config": {
+        "path": "configs/A17/round2.config.json",
+        "sha256": "dd394bd801497d9431e7370d780e5745f0d6fdf92e805a910f4f5927d29c1765"
+      },
+      "current_observed": null,
+      "evidence": [
+        {
+          "path": "experiments/A17/7a/node_parity_7a_result.json",
+          "sha256": "2116790ff40ad47f82c104e76a5d3519f21d2390821db3b49f45e08fbeebab6a"
+        },
+        {
+          "path": "experiments/A17/7b/parity_7b_result.json",
+          "sha256": "21bb7d304e8bdb94cb05bbe511957ee338947e0139a41eae7b253cbef0ce5a44"
+        },
+        {
+          "path": "experiments/A17/7c/parity_7c_result.json",
+          "sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0"
+        },
+        {
+          "path": "experiments/A17/7c/mode_controller_7c_result.json",
+          "sha256": "77356b62c91beb7f9a22baaae24112eac9fd31b7e7c20ee6ad89118e6b07c742"
+        }
+      ],
+      "id": "A17-04",
+      "old_observed": null,
+      "owner": "A17",
+      "requirement": "A17-04：7A/7B/7C + repair1/round2 后仍保留边界",
+      "status": "pass",
+      "title": "三轮 Node 版本命令输出；错配 MDF 拒；局部注入不启用完整接管",
+      "version": "A17-B7-ROUND2-R1"
+    },
+    {
+      "config": {
+        "path": "configs/A16/coaching.v1.json",
+        "sha256": "1869492b9ffbca023c616803c41266b25f43ea1a53da7a8227b8606591990d9b"
+      },
+      "current_observed": null,
+      "evidence": [
+        {
+          "path": "experiments/A16/batch7_fix/probe_after.json",
+          "sha256": "b0f143ad7e2b46948bcbe409a8068e923016b41b5b76af33d25c2f40512125b1"
+        },
+        {
+          "path": "experiments/A16/batch7_fix/probe_before.json",
+          "sha256": "92cc1fea0e3ad0fbbc865023af8cac10978adacb4d9066079dd417dd620610ee"
+        },
+        {
+          "path": "experiments/A18/batch7_retry1/logs/pytest_A16.log",
+          "sha256": "c55859545a120a85a89a33d79ff333cfb8405356509f410783cb228796c98e13"
+        }
+      ],
+      "id": "A16-02",
+      "old_observed": null,
+      "owner": "A16",
+      "requirement": "A16-02：返修后实值正例/负例复验（合成固定输入）",
+      "status": "pass",
+      "title": "前摆下降6°/MDC4°；后仰增大或缩程不得通过；差值=MDC不通过",
+      "version": "A16-B7FIX-R1"
+    },
+    {
+      "config": {
+        "path": "configs/A11/phase.v2.json",
+        "sha256": "543ab4fa5128c40ef6edda22220c2d48dcf50046e6dd7e65477713d80c567fe1"
+      },
+      "current_observed": null,
+      "evidence": [
+        {
+          "path": "experiments/A11/batch7_01/upstream_snapshot.json",
+          "sha256": "1e37ac5f345c35a50fdd6050ee9585f085809d766e358b79f3d3ea13a9036d3e"
+        },
+        {
+          "path": "experiments/A18/batch7_retry1/logs/pytest_A11.log",
+          "sha256": "fdb5302be1521baf746816d2adad05d2e7415199d52f769ca023fe847a01c827"
+        },
+        {
+          "path": "experiments/A18/batch7_retry1/logs/pytest_A11_p6_specific.log",
+          "sha256": "a33286c6a594617561f0e2dcac2a49e43285cbd1cba8a7c7c6e90fb2dbe961c8"
+        },
+        {
+          "path": "tests/unit/A11/test_a11_batch5_integration.py",
+          "sha256": "a070a2e1416d54b3aa5fd04abadd021e869f5512af47cd1359a50c2eecf3e2f9"
+        }
+      ],
+      "id": "A11-P6",
+      "old_observed": null,
+      "owner": "A11",
+      "requirement": "A11 P6 回归：修后 A11整组仍过；A09 已升 B7，旧 snapshot 过期需刷新",
+      "status": "pass",
+      "title": "A11 旧 A09-B5-R1 pin 移除；契约/能力断言覆盖实际 A09/A10/A13；A11 版本复验",
+      "version": "A11-B5-R1"
+    },
+    {
+      "config": {
+        "path": "configs/A09/repetition_config.v1.json",
+        "sha256": "ee314a6b306946528574b0a9ebd186407331ecadfdae1cd99c6b7a71397106eb"
+      },
+      "current_observed": null,
+      "evidence": [
+        {
+          "path": "experiments/A09/batch7_01/p4_after_fix.json",
+          "sha256": "9f48664aab7d60614abaa3cb48da025c88fb8106af08f6d5d467c797a0bc6850"
+        },
+        {
+          "path": "experiments/A09/batch7_01/p4_reproduction_before_fix.json",
+          "sha256": "f82df741afb6fa303bfa0cda92eed067a8c11ef1af9e7559401bedca29da059d"
+        },
+        {
+          "path": "experiments/A18/batch7_retry1/logs/pytest_A09_pairing.log",
+          "sha256": "2ae8f2817e9958cc181e54334e64cdb0f822408aefd258f49af7ed61b53a91ca"
+        }
+      ],
+      "id": "A09-P4",
+      "old_observed": null,
+      "owner": "A09",
+      "requirement": "A09 P4：L1/R1→L1/R2 的 T4 改配复验（合成 A15 receipt）",
+      "status": "pass",
+      "title": "双侧改配 A09-B7：原子 replan/回滚/历史/旧 receipt；不是 GAP-02 上下文包装",
+      "version": "A09-B7-R1"
+    }
+  ],
+  "level_matrix": {
+    "complete_chain": {
+      "detail": "A00 candidate ready=false/dispatch=false; no single full Python/JS source→event→prompt chain; production takeover closed.",
+      "status": "blocked"
+    },
+    "local_injection": {
+      "detail": "7B local injection 18/18 LOCAL ONLY, not_end_to_end=true; 7C testOnly mode harness; A17 round2 contract projection.",
+      "status": "covered_local_only"
+    },
+    "raw_input_replay": {
+      "detail": "75-line SMB1 -> JS candidate 29/29; A17 repair1 100/100 sessions 450000 packets/360000 boxes/3165 candidates, zero writes; stops at candidate/A09 test-level, not full business chain.",
+      "status": "covered_js_candidate_only"
+    },
+    "real_device": {
+      "detail": "No real camera/video/audio/sensor/arrival/latency/thermal; no A19.",
+      "status": "not_run"
+    },
+    "synthetic_fixed_vector": {
+      "detail": "S1–S4/P2/P3 + A16 fixed probe; fixed decision/detection vectors; not device.",
+      "status": "covered"
+    }
+  },
+  "next_check_files": [
+    {
+      "path": "smartmuscle/pipeline/candidate_assembly.py",
+      "why": "A00候选入口；A00-04仍需真实ModuleBinding/数据交接，而非ready=false"
+    },
+    {
+      "path": "configs/runtime/no_scale_candidate.v1.json",
+      "why": "16节点/25 handoff/8降级；只声明未注册"
+    },
+    {
+      "path": "tests/pipeline/test_candidate_assembly.py",
+      "why": "候选guardrail/空配置12测试"
+    },
+    {
+      "path": "experiments/A00/batch7_retry1_prepare/candidate_assembly_diagnostics.json",
+      "why": "A00-04 blocked的实际candidate诊断"
+    },
+    {
+      "path": "experiments/A00/batch7_prepare/python_expected_outputs.v1.json",
+      "why": "A16-B7FIX-R1后旧anchor过期；未改旧baseline，待新轮重算"
+    },
+    {
+      "path": "tests/pipeline/test_batch7_prepare.py",
+      "why": "当前全库10个已知失败之一：A00旧anchor"
+    },
+    {
+      "path": "deployment/src/repetition_ledger.mjs",
+      "why": "A17-01窄JS A09端口，非完整链"
+    },
+    {
+      "path": "deployment/src/phase_stage.mjs",
+      "why": "A17-01窄A11端口，extended/vision未移植"
+    },
+    {
+      "path": "deployment/src/coaching_reference.mjs",
+      "why": "A17-01窄A16 pure-mode；非完整outlet"
+    },
+    {
+      "path": "deployment/src/runtime_mode.mjs",
+      "why": "S1/S2已修；production takeover仍须qualified_paths=[]"
+    },
+    {
+      "path": "deployment/src/shadow_session.mjs",
+      "why": "S3已修；JS全链/真实视频仍缺"
+    },
+    {
+      "path": "deployment/src/ingest_state.mjs",
+      "why": "S4已修；时钟/缺口真实到达未验证"
+    },
+    {
+      "path": "smartmuscle/repetitions/ledger.py",
+      "why": "A09-P4已修；GAP-02上下文包装仍未修"
+    },
+    {
+      "path": "smartmuscle/coordination",
+      "why": "GAP-02校准/测点/参考/clock上下文需A04/A15/A00包装"
+    },
+    {
+      "path": "experiments/A11/batch7_01/upstream_snapshot.json",
+      "why": "A11-SNAPSHOT-REFRESH: 记录A09-B6而实际A09-B7；测试69过但快照待刷新"
+    },
+    {
+      "path": "tests/unit/A11/test_a11_batch5_integration.py",
+      "why": "P6旧pin已移除，69 pass；不再是失败入口"
+    },
+    {
+      "path": "tests/unit/A18/test_batch6_acceptance.py",
+      "why": "A18旧R1快照过期失败组之一；需下一轮动态重算"
+    },
+    {
+      "path": "tests/unit/A18/test_batch7_7c_acceptance.py",
+      "why": "A18旧R1快照过期失败组之一"
+    },
+    {
+      "path": "tests/unit/A18/test_batch7_overall_acceptance.py",
+      "why": "A18旧R1快照过期失败组之一"
+    },
+    {
+      "path": "tests/regression/test_a18_acceptance_regression.py",
+      "why": "A18旧R1快照过期失败组之一"
+    },
+    {
+      "path": "experiments/A18/batch7_retry1/test_summary.json",
+      "why": "当前完整隔离测试1362 passed/10 failed的nodeid清单"
+    },
+    {
+      "path": "reports/acceptance/A18_batch7_retry1_round1/blockers.json",
+      "why": "3个顶层blocked、GAP02、A11 snapshot、stale full、real device/A19"
+    }
+  ],
+  "not_claims": [
+    "not overall acceptance",
+    "not production takeover qualification",
+    "not real-device/real-video/audio/latency evidence",
+    "not A19 joint baseline",
+    "not full source->event->prompt chain",
+    "not A00 real assembly"
+  ],
+  "official_a17": {
+    "A17-01": "blocked",
+    "A17-02": "pass",
+    "A17-03": "blocked",
+    "A17-04": "pass"
+  },
+  "old_snapshots_preserved": [
+    {
+      "path": "reports/acceptance/A18_batch7_overall_round1/summary.md",
+      "sha256": "98b267dba33acdec23b26b4e7c498acf601c956448968a3589a5e4a318d065d5"
+    },
+    {
+      "path": "reports/acceptance/A18_batch7_overall_round1/batch7_overall_result.json",
+      "sha256": "b9633124a7ca9102481e9393ee94e9c1ea6ca4955d1e57169093499718920f5f"
+    },
+    {
+      "path": "experiments/A00/batch7_integration/batch8_baseline_digest.v1.json",
+      "sha256": "1f96240e93dfbfd3643e86613a13ad9b8c0ea198a5036b4f23c59f7dff76168e"
+    },
+    {
+      "path": "experiments/A00/batch7_closeout/closeout_audit.json",
+      "sha256": "5099ce414f06ce1309c8cefcb68df6d1dfacad9ff64cd9f008a86622528ef72f"
+    },
+    {
+      "path": "experiments/A00/batch7_retry1_prepare/preparation_evidence.json",
+      "sha256": "63c688bb37b0f8e0a5137dfde4cd7fb02e3d05e971d1ebfbb789600174fccc7c"
+    }
+  ],
+  "overall_decision": "not_passed_full_chain_still_blocked",
+  "overall_pass": false,
+  "owner": "A00",
+  "prior_candidate_file": "experiments/A00/batch7_retry1_prepare/candidate_assembly_diagnostics.json",
+  "production_takeover_allowed": false,
+  "related": {
+    "A00-04": "blocked",
+    "A09-P4": "pass",
+    "A11-P6": "pass",
+    "A16-02": "pass"
+  },
+  "replay100": {
+    "acceptedSteps": 450000,
+    "boxes": 360000,
+    "candidates": 3165,
+    "complete": 100,
+    "decodeErrors": 0,
+    "packets": 450000,
+    "sessions": 100,
+    "writes": 0
+  },
+  "schema_version": "a00.batch7_retry1_freeze.v1",
+  "status": "limited_freeze_overall_not_passed",
+  "tests_current": {
+    "a11_snapshot_a09_mismatches": 4,
+    "current_full_isolated": {
+      "failed": 10,
+      "failed_nodeids": [
+        "tests/pipeline/test_batch7_prepare.py::test_python_expected_nodes_reproduce_on_this_machine",
+        "tests/regression/test_a18_acceptance_regression.py::test_expected_values_regenerate_byte_identically",
+        "tests/unit/A18/test_batch6_acceptance.py::test_batch6_summary_10_pass_no_checklist_fail",
+        "tests/unit/A18/test_batch6_acceptance.py::test_batch6_known_defects_and_minimal_examples",
+        "tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_summary_scope_and_no_false_end_to_end",
+        "tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_versions_thresholds_and_config",
+        "tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_regressions_and_W_unchanged",
+        "tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_tampered_expected_detected",
+        "tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_round_summaries",
+        "tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_baseline_digest_verified"
+      ],
+      "log": "experiments/A18/batch7_retry1/logs/full_pytest_isolated.log",
+      "note": "A18 isolated copy; stale R1 snapshot assertions + A00 old anchor, not current product regression; see failure classification.",
+      "passed": 1362
+    },
+    "node_tests_current": {
+      "fail": 0,
+      "log": "experiments/A18/batch7_retry1/logs/node_tests_current.log",
+      "pass": 82,
+      "skipped": 0,
+      "tests": 82
+    },
+    "pytest_A00_relevant": {
+      "log": "experiments/A18/batch7_retry1/logs/pytest_A00.log",
+      "passed": 25
+    },
+    "pytest_A09": {
+      "log": "experiments/A18/batch7_retry1/logs/pytest_A09.log",
+      "passed": 99
+    },
+    "pytest_A09_pairing": {
+      "log": "experiments/A18/batch7_retry1/logs/pytest_A09_pairing.log",
+      "passed": 5
+    },
+    "pytest_A11": {
+      "log": "experiments/A18/batch7_retry1/logs/pytest_A11.log",
+      "passed": 69
+    },
+    "pytest_A11_specific_p6": {
+      "log": "experiments/A18/batch7_retry1/logs/pytest_A11_p6_specific.log",
+      "passed": 1
+    },
+    "pytest_A15": {
+      "log": "experiments/A18/batch7_retry1/logs/pytest_A15.log",
+      "passed": 50
+    },
+    "pytest_A16": {
+      "log": "experiments/A18/batch7_retry1/logs/pytest_A16.log",
+      "passed": 139
+    },
+    "pytest_A17": {
+      "log": "experiments/A18/batch7_retry1/logs/pytest_A17_current.log",
+      "passed": 26
+    },
+    "versions": {
+      "A09": "A09-B7-R1",
+      "A11": "A11-B5-R1",
+      "A16": "A16-B7FIX-R1",
+      "A17": "A17-B7-ROUND2-R1"
+    }
+  }
+}

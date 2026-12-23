@@ -1,0 +1,190 @@
+{
+  "current": {
+    "changed": true,
+    "units": 2,
+    "groups": [
+      [
+        "rep-L1",
+        "rep-R2"
+      ]
+    ],
+    "receipts": [
+      {
+        "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+        "status": "unpaired",
+        "reason": "no_compatible_counterpart_within_limits",
+        "member_ids": [
+          "rep-R1"
+        ]
+      },
+      {
+        "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+        "status": "grouped",
+        "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+        "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+        "member_ids": [
+          "rep-L1",
+          "rep-R2"
+        ]
+      }
+    ]
+  },
+  "repeat": {
+    "changed": false,
+    "units": 2,
+    "groups": [
+      [
+        "rep-L1",
+        "rep-R2"
+      ]
+    ],
+    "receipts": [
+      {
+        "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+        "status": "unpaired",
+        "reason": "no_compatible_counterpart_within_limits",
+        "member_ids": [
+          "rep-R1"
+        ]
+      },
+      {
+        "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+        "status": "grouped",
+        "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+        "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+        "member_ids": [
+          "rep-L1",
+          "rep-R2"
+        ]
+      }
+    ]
+  },
+  "old_after_new": {
+    "changed": true,
+    "units": 3,
+    "groups": [],
+    "receipts": [
+      {
+        "receipt_id": "ev-a15-bil-1222c49cec560666d052e5c1",
+        "status": "rejected",
+        "reason": "member_revision_mismatch",
+        "member_ids": [
+          "rep-L1",
+          "rep-R1"
+        ],
+        "revision_mismatch": [
+          {
+            "member_id": "rep-L1",
+            "receipt_revision": 1,
+            "leaf_revision": 2
+          }
+        ]
+      },
+      {
+        "receipt_id": "ev-a15-bil-9814fdb7d614cb1a484ff224",
+        "status": "unpaired",
+        "reason": "no_compatible_counterpart_within_limits",
+        "member_ids": [
+          "rep-R2"
+        ]
+      }
+    ]
+  },
+  "restore": {
+    "changed": true,
+    "units": 2,
+    "groups": [
+      [
+        "rep-L1",
+        "rep-R2"
+      ]
+    ],
+    "receipts": [
+      {
+        "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+        "status": "unpaired",
+        "reason": "no_compatible_counterpart_within_limits",
+        "member_ids": [
+          "rep-R1"
+        ]
+      },
+      {
+        "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+        "status": "grouped",
+        "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+        "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+        "member_ids": [
+          "rep-L1",
+          "rep-R2"
+        ]
+      }
+    ]
+  },
+  "positive": {
+    "status": "short_term_improvement_observed",
+    "scope": "same_set_short_term",
+    "improved": true,
+    "review_id": "a16rv-6a0d7a550e46ca672401",
+    "mdc_valid": true,
+    "reasons": [],
+    "delta": 6.0
+  },
+  "prompted_cross_set": {
+    "status": "not_eligible_next_set_prompted",
+    "scope": "next_set_unprompted",
+    "improved": null,
+    "review_id": "a16rv-c4d1ff11cc2e6ba9d21a",
+    "mdc_valid": false,
+    "reasons": [
+      "next_set_had_prompt"
+    ],
+    "delta": null
+  },
+  "prompted_cross_set_no_prompt_set_id": {
+    "status": "short_term_improvement_observed",
+    "scope": "same_set_short_term",
+    "improved": true,
+    "review_id": "a16rv-6a0d7a550e46ca672401",
+    "mdc_valid": true,
+    "reasons": [],
+    "delta": 6.0
+  },
+  "same_evidence_twice": {
+    "status": "short_term_improvement_observed",
+    "scope": "same_set_short_term",
+    "improved": true,
+    "review_id": "a16rv-6a0d7a550e46ca672401",
+    "mdc_valid": true,
+    "reasons": [],
+    "delta": 6.0
+  },
+  "conflict_first": {
+    "status": "short_term_improvement_observed",
+    "scope": "same_set_short_term",
+    "improved": true,
+    "review_id": "a16rv-6a0d7a550e46ca672401",
+    "mdc_valid": true,
+    "reasons": [],
+    "delta": 6.0
+  },
+  "conflict_last": {
+    "status": "not_confirmed",
+    "scope": "same_set_short_term",
+    "improved": false,
+    "review_id": "a16rv-6a0d7a550e46ca672401",
+    "mdc_valid": true,
+    "reasons": [
+      "delta_not_above_mdc"
+    ],
+    "delta": -2.5
+  },
+  "load99_key_and_mdc8": {
+    "status": "short_term_improvement_observed",
+    "scope": "same_set_short_term",
+    "improved": true,
+    "review_id": "a16rv-6a0d7a550e46ca672401",
+    "mdc_valid": true,
+    "reasons": [],
+    "delta": 6.0
+  }
+}

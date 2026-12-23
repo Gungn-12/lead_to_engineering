@@ -1,0 +1,43 @@
+{
+ "schema_version": "a17.repair1.w_unchanged.v1",
+ "w_files": {
+  "W/assets/studio/filters.js": {
+   "sha256_7a": "b68ac1ffcd597cca023dc4d8390e865dd6ff3cf89f57c97074045c4f59f8d3b4",
+   "sha256_now": "b68ac1ffcd597cca023dc4d8390e865dd6ff3cf89f57c97074045c4f59f8d3b4",
+   "unchanged": true
+  },
+  "W/assets/studio/engine.js": {
+   "sha256_7a": "0736fa3df1a181133c3a2b1504a0babf528967b6135d6520cd8d733bb669d002",
+   "sha256_now": "0736fa3df1a181133c3a2b1504a0babf528967b6135d6520cd8d733bb669d002",
+   "unchanged": true
+  },
+  "W/assets/studio/camera.js": {
+   "sha256_7a": "cd79bee8790e74dfa444fcf4d3c25068a7cd665e5ad752d1a53b9817872a8f48",
+   "sha256_now": "cd79bee8790e74dfa444fcf4d3c25068a7cd665e5ad752d1a53b9817872a8f48",
+   "unchanged": true
+  },
+  "W/assets/studio/index.src.html": {
+   "sha256_7a": "666cdac5f7c5a77ca4613667d1075238d4483392d1f8c2f2749076398de8ff48",
+   "sha256_now": "666cdac5f7c5a77ca4613667d1075238d4483392d1f8c2f2749076398de8ff48",
+   "unchanged": true
+  },
+  "W/assets/studio/smartmuscle-protocol.js": {
+   "sha256_7a": "28f5909d3f73440dadee05c8ebd8a2b1c155a09cce7b136e769c42e2773beb37",
+   "sha256_now": "28f5909d3f73440dadee05c8ebd8a2b1c155a09cce7b136e769c42e2773beb37",
+   "unchanged": true
+  }
+ },
+ "all_unchanged": true,
+ "patch_dry_run": {
+  "w_shadow_wiring.proposed.patch": {
+   "exit_code": 0,
+   "applied": false,
+   "output_tail": "46\\226\\207\\346\\241\\243/1. \\350\\275\\257\\344\\273\\266\\351\\203\\250\\345\\210\\206/SmartMuscle-source/assets/studio/transport.js\"...\nChecking patch \"\\345\\267\\245\\347\\250\\213\\346\\226\\207\\346\\241\\243/1. \\350\\275\\257\\344\\273\\266\\351\\203\\250\\345\\210\\206/SmartMuscle-source/assets/studio/a17-shadow-bridge.js\"...\n"
+  },
+  "w_prompt_takeover_wiring.proposed.patch": {
+   "exit_code": 0,
+   "applied": false,
+   "output_tail": "3\\346\\226\\207\\346\\241\\243/1. \\350\\275\\257\\344\\273\\266\\351\\203\\250\\345\\210\\206/SmartMuscle-source/assets/studio/advice.js\"...\nChecking patch \"\\345\\267\\245\\347\\250\\213\\346\\226\\207\\346\\241\\243/1. \\350\\275\\257\\344\\273\\266\\351\\203\\250\\345\\210\\206/SmartMuscle-source/assets/studio/a17-prompt-bridge.js\"...\n"
+  }
+ }
+}

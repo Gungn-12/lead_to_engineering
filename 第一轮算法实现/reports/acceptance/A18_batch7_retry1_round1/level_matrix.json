@@ -1,0 +1,22 @@
+{
+ "synthetic_fixed_vector": {
+  "status": "covered",
+  "detail": "S1–S4/P2/P3 + A16 fixed probe; fixed decision/detection vectors; not device."
+ },
+ "local_injection": {
+  "status": "covered_local_only",
+  "detail": "7B local injection 18/18 LOCAL ONLY, not_end_to_end=true; 7C testOnly mode harness; A17 round2 contract projection."
+ },
+ "raw_input_replay": {
+  "status": "covered_js_candidate_only",
+  "detail": "75-line SMB1 -> JS candidate 29/29; A17 repair1 100/100 sessions 450000 packets/360000 boxes/3165 candidates, zero writes; stops at candidate/A09 test-level, not full business chain."
+ },
+ "complete_chain": {
+  "status": "blocked",
+  "detail": "A00 candidate ready=false/dispatch=false; no single full Python/JS source→event→prompt chain; production takeover closed."
+ },
+ "real_device": {
+  "status": "not_run",
+  "detail": "No real camera/video/audio/sensor/arrival/latency/thermal; no A19."
+ }
+}

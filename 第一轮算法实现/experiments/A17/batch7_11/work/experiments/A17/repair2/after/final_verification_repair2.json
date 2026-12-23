@@ -1,0 +1,317 @@
+{
+  "schema_version": "a17.batch7_02.repair2.final_verification.v1",
+  "delivery_version": "A17-B7C-REPAIR2-R1",
+  "date": "2026-12-21",
+  "owner": "A17",
+  "scope": "batch7_02 phase 1 only: S3a S3b S4a S4b S4c; D2 chain not touched",
+  "all_exit_zero": true,
+  "steps": [
+    {
+      "name": "edge_after",
+      "cmd": [
+        "node",
+        "reports/codex_review/batch7_02/edge.mjs"
+      ],
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 0.058,
+      "log": "experiments/A17/repair2/after/edge_node_after.json",
+      "stdout_tail": "ms\": 1300,\n          \"available_at_ms\": 1300,\n          \"availability_basis\": \"arrival_ms\"\n        }\n      },\n      \"n_gaps\": 3,\n      \"n_late_blocks\": 0,\n      \"n_pending\": {\n        \"emg\": 0,\n        \"imu\": 0,\n        \"flex\": 0\n      }\n    }\n  }\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "new_regressions",
+      "cmd": [
+        "node",
+        "--test",
+        "deployment/tests/12_batch7_02_edge.test.mjs"
+      ],
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 0.086,
+      "log": "experiments/A17/repair2/after/regression_after_fix.log",
+      "stdout_tail": "orts true coverage (0 + 2) (1.627083ms)\n✔ S4c nonzero-offset stream: gap record uses session time [1100,1200) while keeping sample indices (0.130792ms)\nℹ tests 6\nℹ suites 0\nℹ pass 6\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 61.643708\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "node_test_suite",
+      "cmd": [
+        "node",
+        "--test",
+        "deployment/tests/01_bundle_loader.test.mjs",
+        "deployment/tests/02_parity.test.mjs",
+        "deployment/tests/03_numerics.test.mjs",
+        "deployment/tests/04_smb1_stream.test.mjs",
+        "deployment/tests/05_ingest_state.test.mjs",
+        "deployment/tests/06_detector_stream_7b.test.mjs",
+        "deployment/tests/07_prompt_7c.test.mjs",
+        "deployment/tests/08_mode_7c.test.mjs",
+        "deployment/tests/09_repair1_regression.test.mjs",
+        "deployment/tests/10_round2_ports.test.mjs",
+        "deployment/tests/11_round3_chain.test.mjs",
+        "deployment/tests/12_batch7_02_edge.test.mjs"
+      ],
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 0.291,
+      "log": "experiments/A17/repair2/after/node_test_after_fix.log",
+      "stdout_tail": "s true coverage (0 + 2) (2.086833ms)\n✔ S4c nonzero-offset stream: gap record uses session time [1100,1200) while keeping sample indices (0.176042ms)\nℹ tests 92\nℹ suites 0\nℹ pass 92\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 267.574459\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "pytest_a17",
+      "cmd": [
+        "python3",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "tests/unit/A17/",
+        "-q",
+        "--junitxml=experiments/A17/repair2/after/pytest_after_fix.xml"
+      ],
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 2.588,
+      "log": "experiments/A17/repair2/after/pytest_after_fix.log",
+      "stdout_tail": "................................                                         [100%]\n- generated xml file: /Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A17/repair2/after/pytest_after_fix.xml -\n32 passed in 2.31s\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "rollback_mode_check",
+      "cmd": [
+        "node",
+        "deployment/cli/run_7c_mode_check.mjs"
+      ],
+      "env_extra": {
+        "A17_EVIDENCE_DIR": "experiments/A17/repair2/after/mode"
+      },
+      "exit_code": 0,
+      "seconds": 0.029,
+      "log": "experiments/A17/repair2/after/mode/run_mode_check.log",
+      "stdout_tail": "{\n  \"out\": \"experiments/A17/repair2/after/mode/mode_controller_7c_result.json\",\n  \"summary\": {\n    \"total_checks\": 30,\n    \"passed\": 30,\n    \"failed\": 0,\n    \"ok\": true\n  },\n  \"first_failure\": null\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "replay100_80ms",
+      "cmd": [
+        "node",
+        "experiments/A17/repair1/replay100_repair1.mjs"
+      ],
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 6.574,
+      "log": "experiments/A17/repair2/after/replay100_after.json",
+      "stdout_tail": "ask\": \"shoulder_press\",\n      \"code\": \"SIM20\",\n      \"packets\": 4500,\n      \"acceptedSteps\": 4500,\n      \"decodeErrors\": 0,\n      \"boxes\": 3600,\n      \"candidates\": 31,\n      \"writes\": 0,\n      \"coverage\": true,\n      \"watermark\": 360000\n    }\n  ]\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "round3_chain_regression",
+      "cmd": [
+        "node",
+        "deployment/cli/run_round3_chain.mjs"
+      ],
+      "env_extra": {
+        "A17_EVIDENCE_DIR": "experiments/A17/repair2/after/round3"
+      },
+      "exit_code": 0,
+      "seconds": 0.07,
+      "log": "experiments/A17/repair2/after/round3/run_round3_chain.log",
+      "stdout_tail": "l_checks\": 18,\n    \"passed\": 18,\n    \"failed\": 0,\n    \"ok\": true,\n    \"first_divergence\": null\n  },\n  \"candidate\": \"a08:emg_imu:a17-7b-demo:c1\",\n  \"predicted\": \"lateral_raise\",\n  \"turn_time\": 5520,\n  \"feedback\": \"issued\",\n  \"selected\": \"rom_short\"\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "round2_parity_regression",
+      "cmd": [
+        "node",
+        "deployment/cli/run_round2_parity.mjs"
+      ],
+      "env_extra": {
+        "A17_EVIDENCE_DIR": "experiments/A17/repair2/after/round2"
+      },
+      "exit_code": 0,
+      "seconds": 0.033,
+      "log": "experiments/A17/repair2/after/round2/run_round2_parity.log",
+      "stdout_tail": "\": true\n      },\n      \"a13\": {\n        \"visual_status\": \"available\",\n        \"candidate_count\": 1,\n        \"assess_rom_status\": \"achieved\",\n        \"assess_rom_reason\": \"ok\",\n        \"assess_rom_rom\": 70\n      },\n      \"reachable\": true\n    }\n  ]\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "7a_regression",
+      "cmd": [
+        "node",
+        "deployment/cli/run_parity_7a.mjs",
+        "--quiet"
+      ],
+      "env_extra": {
+        "A17_EVIDENCE_DIR": "experiments/A17/repair2/after/7a"
+      },
+      "exit_code": 0,
+      "seconds": 0.068,
+      "log": "experiments/A17/repair2/after/7a/run_parity_7a.log",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "name": "7b_regression",
+      "cmd": [
+        "node",
+        "deployment/cli/run_7b_parity.mjs"
+      ],
+      "env_extra": {
+        "A17_EVIDENCE_DIR": "experiments/A17/repair2/after/7b"
+      },
+      "exit_code": 0,
+      "seconds": 0.041,
+      "log": "experiments/A17/repair2/after/7b/run_7b_parity.log",
+      "stdout_tail": "5,\n    \"duplicateSteps\": 0,\n    \"sessionMismatchSteps\": 0,\n    \"boxes\": 75,\n    \"candidates\": 1,\n    \"ledgerWrites\": 0,\n    \"countWrites\": 0,\n    \"promptWrites\": 0,\n    \"audioCalls\": 0\n  },\n  \"ingest_ok\": true,\n  \"n_boxes\": 75,\n  \"n_candidates\": 1\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "7c_regression",
+      "cmd": [
+        "node",
+        "deployment/cli/run_7c_parity.mjs"
+      ],
+      "env_extra": {
+        "A17_EVIDENCE_DIR": "experiments/A17/repair2/after/7c"
+      },
+      "exit_code": 0,
+      "seconds": 0.031,
+      "log": "experiments/A17/repair2/after/7c/run_7c_parity.log",
+      "stdout_tail": "{\n  \"out\": \"experiments/A17/repair2/after/7c/parity_7c_result.json\",\n  \"node_version\": \"v24.15.0\",\n  \"total_checks\": 23,\n  \"passed\": 23,\n  \"failed\": 0,\n  \"ok\": true,\n  \"first_divergence\": null,\n  \"n_decisions\": 14,\n  \"ledger_flow\": 5\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "export_check",
+      "cmd": [
+        "python3",
+        "-B",
+        "deployment/export_model.py",
+        "--check"
+      ],
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 1.335,
+      "log": "experiments/A17/repair2/after/export_check.log",
+      "stdout_tail": "{\"checked\": 16, \"problems\": [], \"ok\": true}\n",
+      "stderr_tail": ""
+    }
+  ],
+  "repair_checks": {
+    "S3a_switchNegative_boxes_before_after": [
+      1,
+      75
+    ],
+    "S3a_switchNegative_detector_ms_before_after": [
+      null,
+      7500
+    ],
+    "S3a_switchSame_boxes_before_after": [
+      1,
+      75
+    ],
+    "S3b_missingPolarity_before_after": [
+      "emg_imu_flex",
+      "A17_FLEX_POLARITY_REQUIRED"
+    ],
+    "S4a_ordered_closed": [
+      false,
+      false
+    ],
+    "S4a_reordered_closed": [
+      true,
+      false
+    ],
+    "S4b_gapAtEnd_detector_ms": [
+      100,
+      300
+    ],
+    "S4b_gapAtEnd_boxes": [
+      1,
+      2
+    ],
+    "S4b_gapAtEnd_acceptedSteps": [
+      1,
+      2
+    ],
+    "S4c_offsetGap_gaps_before": [
+      [
+        "emg",
+        100,
+        200
+      ],
+      [
+        "imu",
+        100,
+        200
+      ],
+      [
+        "flex",
+        100,
+        200
+      ]
+    ],
+    "S4c_offsetGap_gaps_after": [
+      [
+        "emg",
+        1100,
+        1200
+      ],
+      [
+        "imu",
+        1100,
+        1200
+      ],
+      [
+        "flex",
+        1100,
+        1200
+      ]
+    ],
+    "before_equals_review_edge": true
+  },
+  "counts": {
+    "node_tests": "ℹ tests 92 / ℹ pass 92 / ℹ fail 0",
+    "pytest": "32 passed",
+    "new_regressions": "6/6",
+    "rollback_mode": {
+      "total_checks": 30,
+      "passed": 30,
+      "failed": 0,
+      "ok": true
+    },
+    "replay100_80ms": {
+      "sessions": 100,
+      "complete": 100,
+      "packets": 450000,
+      "acceptedSteps": 450000,
+      "decodeErrors": 0,
+      "boxes": 360000,
+      "candidates": 3165,
+      "writes": 0
+    },
+    "round3_chain": {
+      "total_checks": 18,
+      "passed": 18,
+      "failed": 0,
+      "ok": true,
+      "first_divergence": null
+    },
+    "round2_parity": {
+      "total_checks": 33,
+      "passed": 33,
+      "failed": 0,
+      "ok": true,
+      "first_divergence": null
+    }
+  },
+  "notes": [
+    "S3a: switch now reuses the detector and soft-resets indices/time grid on an actual mode/polarity switch; same-mode switch keeps warmup/history. 74 packets after switching negative now yield 75 boxes and watermark 7500.",
+    "S3b: switchPath applies the same explicit flexPolarity-or-calibration validation as the constructor; missing polarity in gate-open calibration rejects (A17_FLEX_POLARITY_REQUIRED), old state unchanged.",
+    "S4a: _drainPending applies the same t0 jump check as direct arrival; both ordered [0,1,2] and reordered [0,2,1] with shifted block2 leave [200,300) residual (no closed).",
+    "S4b: finalizeSet consumes ingest pending via expirePending before detector.flush; after 0+2, watermark moves 100→300, boxes 1→2, acceptedSteps 1→2; pending before {emg:1,imu:1,flex:1}, resolved 3, remaining 0, ingest_gaps 3.",
+    "S4c: gap start/end session ms now use expected_t0_us/1000 and period; offset [0,2] gaps are [1100,1200) while sample indices stay 50→100.",
+    "D2 chain integration deferred per instruction; no edits to round3 chain/CLI/reference. No app patch; no takeover; no A19."
+  ]
+}

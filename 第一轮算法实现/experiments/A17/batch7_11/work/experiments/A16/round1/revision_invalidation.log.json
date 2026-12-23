@@ -1,0 +1,71 @@
+{
+  "after_revision": 2,
+  "before_revision": 1,
+  "before_snapshot_id": "a16ref-2d1dbe12280f978831c9",
+  "description": "A later revision marks rep-2's EMG contaminated.  The later snapshot excludes it and bumps the snapshot revision; the already-returned snapshot is unchanged and old as-of replay is the same frozen object.",
+  "old_snapshot_sha256": "4dc6db07a825c55eebf0a6288990e43ee63673d3b8faa1bcb110585e1d321644",
+  "old_snapshot_sha256_after": "4dc6db07a825c55eebf0a6288990e43ee63673d3b8faa1bcb110585e1d321644",
+  "old_snapshot_unchanged": true,
+  "record_valid_after": true,
+  "record_valid_before": true,
+  "same_snapshot_family_id": true,
+  "sequence": [
+    {
+      "action": "get_reference",
+      "as_of_ms": 4500.0,
+      "contributing_event_versions": [
+        "rep-1@1",
+        "rep-2@1",
+        "rep-3@1"
+      ],
+      "n_valid": 4,
+      "snapshot_revision": 1,
+      "step": 1,
+      "value": 120.0
+    },
+    {
+      "accepted": true,
+      "action": "update_reference",
+      "available_at_ms": 5000.0,
+      "rep_id": "rep-2",
+      "revision": 2,
+      "status": "accepted",
+      "step": 2,
+      "superseded_observations": [
+        "obs-rep-2-emg_rms_concentric_uv-r1"
+      ]
+    },
+    {
+      "action": "get_reference",
+      "as_of_ms": 6000.0,
+      "contributing_event_versions": [
+        "rep-1@1",
+        "rep-3@1",
+        "rep-4@1"
+      ],
+      "excluded": [
+        {
+          "observation_id": "obs-rep-2-emg_rms_concentric_uv-r2",
+          "reason": "emg_contaminated"
+        }
+      ],
+      "n_valid": 3,
+      "snapshot_revision": 2,
+      "step": 3,
+      "superseded": [
+        {
+          "event_version": "rep-2@1",
+          "observation_id": "obs-rep-2-emg_rms_concentric_uv-r1"
+        }
+      ],
+      "value": 140.0
+    },
+    {
+      "action": "get_reference",
+      "as_of_ms": 4500.0,
+      "matches_original": true,
+      "same_object_as_before": true,
+      "step": 4
+    }
+  ]
+}

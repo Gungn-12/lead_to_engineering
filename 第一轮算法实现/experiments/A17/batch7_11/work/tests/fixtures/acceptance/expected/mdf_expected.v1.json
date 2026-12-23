@@ -1,0 +1,53 @@
+{
+ "schema_version": "a18.acceptance.mdf_expected.v1",
+ "rule_source": "A18 任务书 §2 MDF 口径与模型兼容性；app_legacy 的 n 为不超过输入长度的最大 2 的幂（≤512，下限 64）",
+ "app_legacy_window_samples": {
+  "input_lengths": [
+   0,
+   63,
+   64,
+   100,
+   127,
+   128,
+   300,
+   512,
+   5000
+  ],
+  "expected": [
+   null,
+   null,
+   64,
+   64,
+   64,
+   128,
+   256,
+   512,
+   512
+  ]
+ },
+ "app_legacy_band_upper_hz": {
+  "fs_hz": [
+   500,
+   100,
+   1000
+  ],
+  "expected": [
+   225.0,
+   45.0,
+   450.0
+  ]
+ },
+ "history_bin256_band_hz": [
+  20,
+  210
+ ],
+ "welch_v04_interpolation_endpoints_hz": [
+  20,
+  60,
+  120,
+  210
+ ],
+ "welch_v04_window_samples": 256,
+ "welch_v04_overlap_samples": 128,
+ "note": "只核对接口与口径声明；A07 的频谱数值向量尚未交付，未运行。"
+}

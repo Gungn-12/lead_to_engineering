@@ -1,0 +1,53 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>智慧增肌 · 信号盲标</title>
+<style>body{background:#eff5f3;color:#173933;font:16px/1.6 system-ui;margin:4% auto;padding:0 3%;max-width:1100px}canvas{width:100%;background:#102e2a;display:block;border-radius:16px;cursor:crosshair;margin:16px 0}button,select,input{border:1px solid #ccdcd6;border-radius:10px;padding:10px;background:white;color:inherit;font:inherit;margin:4px}button{cursor:pointer}button.primary{background:#155e4a;color:white}#seek{width:92%}#log{max-height:200px;overflow:auto}small{display:block}</style>
+<h1>信号盲标</h1><p>仅显示三路测量，不展示计划时间或模型预测。选择事件后点击曲线，按 20 ms 定位。无法确认时标为不确定。信号判断不能替代同步视频复核。</p>
+<input id="who" placeholder="标注员代号" maxlength="32"><select id="session"></select><select id="kind"><option value="start">向心起点</option><option value="ecc">离心起点</option><option value="end">离心结束</option><option value="uncertain">不确定</option></select>
+<canvas id="plot" width="1200" height="470"></canvas>
+<button id="prev">上一段</button><button id="next">下一段</button><span id="range"></span><input id="seek" type="range" min="0" max="17400" step="50" value="0">
+<small>每屏 12 秒。各通道按本场分位数归一化，极值截断，仅供定位。导出前请勿关闭页面。</small>
+<button id="undo">撤销上一个标记</button><button class="primary" id="save">导出全部标记</button><span id="count"></span><div id="log"></div>
+<script>
+const data=/*DATA*/,el=id=>document.getElementById(id),sel=el('session'),seek=el('seek'),plot=el('plot'),ctx=plot.getContext('2d'),events=[]
+for(const name of Object.keys(data))sel.add(new Option(name,name))
+function render(){
+ const start=+seek.value
+ ctx.clearRect(0,0,1200,470)
+ ctx.font='17px system-ui'
+ for(let j=0;j<13;j++){
+  ctx.fillStyle='#c4d8d4';ctx.fillText((start/50+j)+'s',j*100+3,460)
+  ctx.fillStyle='#284b43';ctx.fillRect(j*100,0,1,440)
+ }
+ data[sel.value].forEach((a,k)=>{
+  ctx.fillStyle=ctx.strokeStyle=['#8aeece','#d8fb8d','#f6b983'][k]
+  ctx.fillText(['肌电 RMS','角速度模长','柔性 ADC'][k],12,24+k*145)
+  ctx.beginPath()
+  for(let j=0;j<600;j++)ctx.lineTo(j*2,139+k*145-a[start+j]*.40)
+  ctx.stroke()
+ })
+ const list=events.filter(e=>e.key===sel.value)
+ for(const e of list){
+  const x=(e.ms/20-start)*2
+  if(x>=0&&x<1200){ctx.fillStyle='#ff9090';ctx.fillRect(x,0,2,440);ctx.fillText(e.kind,x+3,42)}
+ }
+ el('range').textContent=(start/50)+' – '+(start/50+12)+' 秒'
+ el('count').textContent='本场 '+list.length+' 条，共 '+events.length+' 条'
+ el('log').textContent=list.map(e=>e.ms+' ms '+e.kind).join(' · ')
+}
+sel.onchange=()=>{seek.value=0;render()};seek.oninput=render
+el('prev').onclick=()=>{seek.value=+seek.value-500;render()}
+el('next').onclick=()=>{seek.value=+seek.value+500;render()}
+plot.onclick=e=>{
+ const who=el('who').value.trim()
+ if(!who)return alert('请填写标注员代号')
+ el('who').disabled=true
+ const box=plot.getBoundingClientRect(),ms=20*(+seek.value+Math.min(599,Math.floor(600*(e.clientX-box.left)/box.width)))
+ events.push({who,key:sel.value,kind:el('kind').value,ms});render()
+}
+el('undo').onclick=()=>{const i=events.map(e=>e.key).lastIndexOf(sel.value);if(i>=0)events.splice(i,1);render()}
+el('save').onclick=()=>{
+ if(!events.length)return alert('尚无标记')
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({schema:'blind-signal-1',events})],{type:'application/json'}));a.download='blind-'+Date.now()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
+}
+render()
+</script></html>

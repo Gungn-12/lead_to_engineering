@@ -1,0 +1,569 @@
+{
+  "probe": "A09 batch7_01 P4 after-fix replay",
+  "module_version": "A09-B7-R1",
+  "before_fix_evidence": "p4_reproduction_before_fix.json",
+  "input": {
+    "R1": [
+      1000.0,
+      2200.0
+    ],
+    "R2": [
+      3000.0,
+      4200.0
+    ],
+    "L1_rev1": [
+      1020.0,
+      2220.0,
+      1
+    ],
+    "L1_rev2": [
+      3020.0,
+      4220.0,
+      2
+    ]
+  },
+  "a15_revision": {
+    "action": "revision_updated",
+    "notes": [
+      "newer revision replaced older event; full history re-evaluated",
+      "requires_replay: prior matched receipt membership changed",
+      "new_finalized_receipts_available"
+    ],
+    "pairing_version": "A15-B6-R1:3892b0e49b9f89a5061ff2f3",
+    "new_matches": [
+      [
+        "rep-L1",
+        2,
+        "rep-R2",
+        1
+      ]
+    ],
+    "snapshot_receipt_count": 2
+  },
+  "a09_initial": {
+    "counts": {
+      "completed_roundtrip": 3,
+      "event_units": 2,
+      "attempts": 0,
+      "non_target": 0,
+      "pending": 0,
+      "refused": 0,
+      "bilateral_groups": 1,
+      "by_side": {
+        "left": {
+          "completed_roundtrip": 1,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "right": {
+          "completed_roundtrip": 2,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "midline": {
+          "completed_roundtrip": 0,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "unknown": {
+          "completed_roundtrip": 0,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "not_applicable": {
+          "completed_roundtrip": 0,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        }
+      },
+      "alternating_relations": 0
+    },
+    "groups": [
+      {
+        "id": "bil-bg-a15-1222c49cec560666d052e5c1",
+        "group_event_id": "bg-a15-1222c49cec560666d052e5c1",
+        "revision": 1,
+        "status": "confirmed",
+        "member_ids": [
+          "rep-L1",
+          "rep-R1"
+        ],
+        "member_roles": {
+          "rep-L1": "left",
+          "rep-R1": "right"
+        },
+        "start_ms": 1000.0,
+        "end_ms": 2220.0,
+        "pairing_version": "A15-B6-R1:a4f85dec5c10b3826e8d5aaa",
+        "counts_as_single_event": true
+      }
+    ]
+  },
+  "a09_after_leaf_revision": {
+    "counts": {
+      "completed_roundtrip": 3,
+      "event_units": 3,
+      "attempts": 0,
+      "non_target": 0,
+      "pending": 0,
+      "refused": 0,
+      "bilateral_groups": 0,
+      "by_side": {
+        "left": {
+          "completed_roundtrip": 1,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "right": {
+          "completed_roundtrip": 2,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "midline": {
+          "completed_roundtrip": 0,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "unknown": {
+          "completed_roundtrip": 0,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "not_applicable": {
+          "completed_roundtrip": 0,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        }
+      },
+      "alternating_relations": 0
+    },
+    "groups": [],
+    "superseded_group_ids": [
+      "bil-bg-a15-1222c49cec560666d052e5c1"
+    ],
+    "rejected_reasons": [
+      "member_revision_mismatch"
+    ],
+    "new_notices": [
+      {
+        "notice_id": "a09-notice-set-a15-p4-0002",
+        "set_revision": 2,
+        "reason": "ingest",
+        "earliest_affected_ms": 1000.0,
+        "affected_ids": [
+          "rep-L1",
+          "rep-R1"
+        ],
+        "replaces": [],
+        "creates": []
+      }
+    ]
+  },
+  "a09_after_replan": {
+    "changed": true,
+    "counts": {
+      "completed_roundtrip": 3,
+      "event_units": 2,
+      "attempts": 0,
+      "non_target": 0,
+      "pending": 0,
+      "refused": 0,
+      "bilateral_groups": 1,
+      "by_side": {
+        "left": {
+          "completed_roundtrip": 1,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "right": {
+          "completed_roundtrip": 2,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "midline": {
+          "completed_roundtrip": 0,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "unknown": {
+          "completed_roundtrip": 0,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "not_applicable": {
+          "completed_roundtrip": 0,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        }
+      },
+      "alternating_relations": 0
+    },
+    "groups": [
+      {
+        "id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+        "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+        "revision": 1,
+        "status": "confirmed",
+        "member_ids": [
+          "rep-L1",
+          "rep-R2"
+        ],
+        "member_roles": {
+          "rep-L1": "left",
+          "rep-R2": "right"
+        },
+        "start_ms": 3000.0,
+        "end_ms": 4220.0,
+        "pairing_version": "A15-B6-R1:3892b0e49b9f89a5061ff2f3",
+        "counts_as_single_event": true
+      }
+    ],
+    "receipt_results": [
+      {
+        "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+        "status": "unpaired",
+        "reason": "no_compatible_counterpart_within_limits",
+        "member_ids": [
+          "rep-R1"
+        ]
+      },
+      {
+        "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+        "status": "grouped",
+        "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+        "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+        "member_ids": [
+          "rep-L1",
+          "rep-R2"
+        ]
+      }
+    ],
+    "new_notices": [
+      {
+        "notice_id": "a09-notice-set-a15-p4-0003",
+        "set_revision": 3,
+        "reason": "pairing_replan",
+        "earliest_affected_ms": 3000.0,
+        "affected_ids": [
+          "rep-L1",
+          "rep-R2"
+        ],
+        "replaces": [],
+        "creates": []
+      }
+    ],
+    "superseded_group_ids": []
+  },
+  "history": {
+    "superseded_bilateral_groups": [
+      {
+        "id": "bil-bg-a15-1222c49cec560666d052e5c1",
+        "group_event_id": "bg-a15-1222c49cec560666d052e5c1",
+        "revision": 2,
+        "status": "superseded",
+        "member_ids": [
+          "rep-L1",
+          "rep-R1"
+        ],
+        "member_roles": {
+          "rep-L1": "left",
+          "rep-R1": "right"
+        },
+        "start_ms": 1000.0,
+        "end_ms": 2220.0,
+        "pairing_version": "A15-B6-R1:a4f85dec5c10b3826e8d5aaa",
+        "counts_as_single_event": true
+      }
+    ],
+    "all_notices": [
+      {
+        "notice_id": "a09-notice-set-a15-p4-0000",
+        "set_revision": 0,
+        "reason": "ingest",
+        "earliest_affected_ms": 1000.0,
+        "affected_ids": [
+          "rep-L1",
+          "rep-R1",
+          "rep-R2"
+        ],
+        "replaces": [],
+        "creates": [
+          {
+            "rep_id": "rep-L1",
+            "start_ms": 1020.0,
+            "end_ms": 2220.0,
+            "source_ids": [
+              "stream-left-arm"
+            ],
+            "session_id": "sess-a15-p4"
+          },
+          {
+            "rep_id": "rep-R1",
+            "start_ms": 1000.0,
+            "end_ms": 2200.0,
+            "source_ids": [
+              "stream-right-arm"
+            ],
+            "session_id": "sess-a15-p4"
+          },
+          {
+            "rep_id": "rep-R2",
+            "start_ms": 3000.0,
+            "end_ms": 4200.0,
+            "source_ids": [
+              "stream-right-arm"
+            ],
+            "session_id": "sess-a15-p4"
+          }
+        ]
+      },
+      {
+        "notice_id": "a09-notice-set-a15-p4-0001",
+        "set_revision": 1,
+        "reason": "ingest",
+        "earliest_affected_ms": 1000.0,
+        "affected_ids": [
+          "rep-L1",
+          "rep-R1"
+        ],
+        "replaces": [],
+        "creates": []
+      },
+      {
+        "notice_id": "a09-notice-set-a15-p4-0002",
+        "set_revision": 2,
+        "reason": "ingest",
+        "earliest_affected_ms": 1000.0,
+        "affected_ids": [
+          "rep-L1",
+          "rep-R1"
+        ],
+        "replaces": [],
+        "creates": []
+      },
+      {
+        "notice_id": "a09-notice-set-a15-p4-0003",
+        "set_revision": 3,
+        "reason": "pairing_replan",
+        "earliest_affected_ms": 3000.0,
+        "affected_ids": [
+          "rep-L1",
+          "rep-R2"
+        ],
+        "replaces": [],
+        "creates": []
+      }
+    ]
+  },
+  "replay": {
+    "changed": false,
+    "counts": {
+      "completed_roundtrip": 3,
+      "event_units": 2,
+      "attempts": 0,
+      "non_target": 0,
+      "pending": 0,
+      "refused": 0,
+      "bilateral_groups": 1,
+      "by_side": {
+        "left": {
+          "completed_roundtrip": 1,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "right": {
+          "completed_roundtrip": 2,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "midline": {
+          "completed_roundtrip": 0,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "unknown": {
+          "completed_roundtrip": 0,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "not_applicable": {
+          "completed_roundtrip": 0,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        }
+      },
+      "alternating_relations": 0
+    },
+    "new_notice_count": 0,
+    "all_notice_count": 4
+  },
+  "old_receipt_replay": {
+    "changed": false,
+    "counts": {
+      "completed_roundtrip": 3,
+      "event_units": 2,
+      "attempts": 0,
+      "non_target": 0,
+      "pending": 0,
+      "refused": 0,
+      "bilateral_groups": 1,
+      "by_side": {
+        "left": {
+          "completed_roundtrip": 1,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "right": {
+          "completed_roundtrip": 2,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "midline": {
+          "completed_roundtrip": 0,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "unknown": {
+          "completed_roundtrip": 0,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "not_applicable": {
+          "completed_roundtrip": 0,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        }
+      },
+      "alternating_relations": 0
+    },
+    "group_members": [
+      [
+        "rep-L1",
+        "rep-R2"
+      ]
+    ]
+  },
+  "equivalent_fresh_rebuild": {
+    "counts_equal": true,
+    "counts": {
+      "completed_roundtrip": 3,
+      "event_units": 2,
+      "attempts": 0,
+      "non_target": 0,
+      "pending": 0,
+      "refused": 0,
+      "bilateral_groups": 1,
+      "by_side": {
+        "left": {
+          "completed_roundtrip": 1,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "right": {
+          "completed_roundtrip": 2,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "midline": {
+          "completed_roundtrip": 0,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "unknown": {
+          "completed_roundtrip": 0,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        },
+        "not_applicable": {
+          "completed_roundtrip": 0,
+          "attempts": 0,
+          "non_target": 0,
+          "pending": 0,
+          "refused": 0
+        }
+      },
+      "alternating_relations": 0
+    },
+    "groups": [
+      {
+        "id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+        "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+        "revision": 1,
+        "status": "confirmed",
+        "member_ids": [
+          "rep-L1",
+          "rep-R2"
+        ],
+        "member_roles": {
+          "rep-L1": "left",
+          "rep-R2": "right"
+        },
+        "start_ms": 3000.0,
+        "end_ms": 4220.0,
+        "pairing_version": "A15-B6-R1:3892b0e49b9f89a5061ff2f3",
+        "counts_as_single_event": true
+      }
+    ],
+    "member_sets_equal": true,
+    "pairing_version_equal": true
+  },
+  "status": "pass"
+}

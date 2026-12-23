@@ -1,0 +1,48 @@
+{
+  "role": "A15",
+  "batch": "batch7_14",
+  "generated_at": "2026-12-23T11:15:15+08:00",
+  "source": "after_R_verify.stdout.txt key watermark_observation_only; identical before/after: True",
+  "verify_failed_does_not_include_it": true,
+  "data": [
+    {
+      "api": "replan",
+      "seen": false,
+      "units": [
+        2,
+        3
+      ]
+    },
+    {
+      "api": "replan",
+      "seen": true,
+      "units": [
+        2,
+        2
+      ]
+    },
+    {
+      "api": "replace",
+      "seen": false,
+      "units": [
+        2,
+        3
+      ]
+    },
+    {
+      "api": "replace",
+      "seen": true,
+      "units": [
+        2,
+        2
+      ]
+    }
+  ],
+  "meaning": {
+    "vector": "non-single delayed watermark scenario",
+    "seen_false": "old 2700ms mature subset never delivered before arrives after current 5000ms snapshot; member revisions still match",
+    "seen_true": "old snapshot had already been delivered once, so version/member guards reject",
+    "observed": "seen=False: A09 unit counts 2 -> 3; seen=True: 2 -> 2; both replan and replace_existing, both orders same"
+  },
+  "handling": "watermark_observation_only. NOT changed in this repair, not a failed verify item. Do not order snapshots by lexical digest; do not change public API; do not extend into A00 wiring in this task. Caller owns per-session/set/continuity finalized watermark ordering; late older subsets must not blindly replace a newer full snapshot. Record for A00/A09 caller follow-up."
+}

@@ -1,0 +1,261 @@
+{
+  "schema_version": "a09.batch7_13.result_for_codex.v1",
+  "role": "A09",
+  "batch": "batch7_13",
+  "status": "passed",
+  "status_detail": "A09 same-ledger revision/withdraw independent probe completed: 43/43 expectation checks, 51/51 targeted pytest. This is not overall acceptance, a full-suite pass, or production signoff.",
+  "generated_at_utc": "2026-12-23T01:20:35.892898+00:00",
+  "task": "reports/parallel13/a09.md",
+  "module_version": "A09-B7-R5",
+  "config_version": "A09-CFG-B4-R1",
+  "contract_version": "1.0.0",
+  "passed": {
+    "count": 43,
+    "definition": "expectation checks passed; plus targeted pytest 51/51",
+    "ids": [
+      "initial_candidates_ready_units3",
+      "initial_first_receipts_old_group",
+      "a15_revision_matches_L1v2_R2_while_a09_leaf_still_v1",
+      "a15_revision_does_not_change_a09_leaves",
+      "legacy_append_new_receipts_rejected_but_old_group_remains",
+      "legacy_append_repeat_does_not_duplicate_evidence",
+      "legacy_append_then_leaf_eventually_swaps_but_via_evidence_added_early",
+      "legacy_append_after_leaf_replan_is_idempotent",
+      "leaf_revision_invalidates_old_group_units_3_history_1",
+      "leaf_update_notice_earliest1000_affects_old_pair",
+      "replan_snapshot_creates_L1v2_R2_group_units_2",
+      "replan_new_leaf_revisions_L1v2_R2v1",
+      "replan_new_notice_reason_pairing_replan_earliest3000",
+      "replan_R1_released_from_old_group_but_right_completed_2",
+      "replan_active_receipts_are_new_and_old_are_retired",
+      "replan_same_snapshot_replay_changed_false_no_notice",
+      "api_order_same_final_state:leaf_then_snapshot_replan_reverse",
+      "api_order_same_final_state:leaf_then_snapshot_replace",
+      "api_order_same_final_state:leaf_then_snapshot_replace_reverse",
+      "duplicate_idempotent:replan_same_again",
+      "duplicate_idempotent:replan_reverse_again",
+      "duplicate_idempotent:replace_same_again",
+      "duplicate_idempotent:replace_reverse_again",
+      "stale_snapshot_rejected_atomic:replan_old_snapshot",
+      "stale_snapshot_rejected_atomic:replan_old_snapshot_reverse",
+      "stale_snapshot_rejected_atomic:replace_old_snapshot",
+      "stale_snapshot_rejected_atomic:replace_old_snapshot_reverse",
+      "early_snapshot_before_leaf_rejected_no_mutation:snapshot_early_retry_replan",
+      "early_snapshot_then_leaf_then_retry:snapshot_early_retry_replan",
+      "early_snapshot_before_leaf_rejected_no_mutation:snapshot_early_retry_replace",
+      "early_snapshot_then_leaf_then_retry:snapshot_early_retry_replace",
+      "early_append_accepts_evidence_but_rejects_new_pair",
+      "early_append_leaf_swaps_automatically_retry_idempotent",
+      "empty_snapshot_withdraw_units3_no_active_groups",
+      "empty_snapshot_withdraw_repeat_changed_false",
+      "restore_current_snapshot_units2_group_back",
+      "replace_api_withdraw_restore_units3_then_units2",
+      "mixed_invalid_old_new_snapshot_atomic:mixed_old_paired_replan",
+      "mixed_invalid_old_new_snapshot_atomic:mixed_old_paired_replan_reverse",
+      "mixed_invalid_old_new_snapshot_atomic:mixed_old_paired_replace",
+      "mixed_invalid_old_new_snapshot_atomic:mixed_old_paired_replace_reverse",
+      "invariant_completed_roundtrip_3_and_by_side_1_2_all_steps",
+      "no_record_has_unhandled_alternating_or_missing_match"
+    ]
+  },
+  "failed": {
+    "count": 0,
+    "definition": "expectation check failures; targeted pytest failures 0",
+    "ids": []
+  },
+  "blocked": {
+    "count": 0,
+    "ids": [],
+    "detail": [
+      "No blocker for the assigned in-memory probe; upstream/context limits are in uncovered."
+    ]
+  },
+  "uncovered": [
+    "No shared-directory full-suite run (per instruction; Codex runs full suite in isolated copy). R/pytest.log 1600 passed/8 failed is historical evidence, not re-measured here.",
+    "No real device, video, real-time audio, independent calibration/clock residual or production wiring; all records are synthetic in-memory with real A15/A09 offline APIs.",
+    "GAP-02 remains: A09 leaf has no body_site/calibration_id/calibration_version/reference_id/clock_group_id; the probe's A15 SideEvent context is synthetic only and no production enrichment adapter exists (A00/A04/A15).",
+    "No ordering/supersedes metadata for a never-seen old snapshot with identical member revisions; stale protection covers versions already observed (stale_pairing_snapshot_version) and member-revision mismatch.",
+    "No alternate/mixed-mode or multi-session/clock-boundary scenario in this common vector; no A18 formal acceptance, D2, freeze, production takeover, A19 or other agents run."
+  ],
+  "counts": {
+    "trace_scenarios": 12,
+    "trace_records": 86,
+    "expectation_checks": 43,
+    "expectation_passed": 43,
+    "expectation_failed": 0,
+    "targeted_pytest_passed": 51,
+    "targeted_pytest_failed": 0,
+    "input_files_hash_compared": 20,
+    "input_files_changed": 0,
+    "old_probe_replay_equal": true
+  },
+  "first_failure": null,
+  "key_findings": [
+    "leaf_then_snapshot: initial units2/completed3 group L1-R1 -> A15 revision leaves A09 untouched -> A09 leaf update units3/no active group, old L1-R1 retired rev2 superseded (notice ingest earliest1000) -> replan final snapshot units2 group L1v2-R2, notice pairing_replan earliest3000 affected L1/R2.",
+    "legacy_append old probe is not a valid closure witness: it never delivers L1 rev2 nor calls snapshot replan/replace; append accepts new evidence while keeping old leaf (changed=False, rejected member_revision_mismatch), then leaf update auto-swaps via ingest rebuild. history_probe not_reproduced must not be read as GAP-01 closure.",
+    "Four complete-snapshot API/order variants (replan/replace x normal/reversed) yield identical final state signature; replan/replace empty withdraw and restore, duplicate repeats, stale old snapshot and mixed old+new invalid snapshot all behave as expected; mixed/stale reject atomically with unchanged state.",
+    "Early snapshot before leaf rejects stale_pairing_snapshot_member_revision_mismatch with no mutation; leaf then retry succeeds. Early append stores evidence first (accepted2, changedFalse), then leaf update swaps using stored receipts (notice ingest, not pairing_replan).",
+    "Leaf update ingest_candidates and receipt snapshot replan/replace are separately atomic operations, NOT one transaction; intermediate units3/no-group state is reachable and reached during the supported sequence. Caller must sequence leaf then snapshot and retry early snapshots."
+  ],
+  "old_probe_assessment": {
+    "violates_precondition": true,
+    "why": "tests/integration/a18_acceptance/batch6.py::_probe_known_defects calls A09.ingest_pairing_receipts(revised.new_receipts) on an A09 ledger whose L1 leaf is still rev1 and never supplies L1 rev2 nor calls replan_pairing_receipts/replace_existing with snapshot().finalized_receipts. before/after bilateral_groups=1 are both the old L1-R1 group, so not_reproduced is only absence of old member_already_grouped string, not proof that the revised match became active.",
+    "history_probe_json_status": {
+      "A15-B6-GAP-01": "not_reproduced",
+      "A15-B6-GAP-02": "open",
+      "A18-B6-D01": "open/actual A09-B7-R5"
+    },
+    "replay_equal": true
+  },
+  "current_supported_order": [
+    "1. A15 CoordinationLedger.ingest(L1 rev2, message_id=l1-rev2, seq=10); pairing.matches -> (rep-L1 rev2, rep-R2 rev1), new pairing_version.",
+    "2. A09 ingest_candidates(L1 rev2 [3020,4220]) -> old group retired superseded rev2; units2->3; active groups0; notice ingest earliest1000; evidence unchanged.",
+    "3. A09 replan_pairing_receipts(snapshot().finalized_receipts) OR ingest_pairing_receipts(snapshot, replace_existing=True), normal/reversed -> active group L1v2-R2; units3->2; completed3 unchanged; notice pairing_replan earliest3000; evidence2->4; old receipts retired, new active.",
+    "4. Replay same snapshot -> changedFalse, identical state; replay old snapshot -> changedFalse stale_pairing_snapshot_version; mixed old+new snapshot rejects atomically unchanged.",
+    "5. Empty snapshot withdraws; replaying current snapshot restores (both APIs); leaf ingest and snapshot replan are two separate atomic calls, not one transaction."
+  ],
+  "criteria": {
+    "old_L1_R1_inactive_when": "A09 leaf revision ingest_candidates(L1 rev2) makes old group superseded rev2; not at A15 ingest",
+    "L1v2_R2_appears_when": "A09 snapshot_replanned (leaf_then_snapshot); after leaf only A15 matches changed, no active A09 group",
+    "R1_released": "After replan no active group contains rep-R1; completed_roundtrip stays3, by_side right2",
+    "notice_earliest": {
+      "after_leaf": 1000.0,
+      "after_replan": 3000.0,
+      "after_withdraw": 3000.0,
+      "affected_after_replan": [
+        "rep-L1",
+        "rep-R2"
+      ]
+    },
+    "units_path": {
+      "initial_candidates": 3,
+      "initial_receipts": 2,
+      "leaf_revision": 3,
+      "snapshot_replanned": 2,
+      "empty_withdraw": 3,
+      "restore": 2
+    }
+  },
+  "evidence": {
+    "dir": "experiments/A09/batch7_13",
+    "trace": "experiments/A09/batch7_13/pairing_trace.json",
+    "expectation_checks": "experiments/A09/batch7_13/expectation_checks.json",
+    "command_records": "experiments/A09/batch7_13/command_records.json",
+    "pytest_stdout": "experiments/A09/batch7_13/pytest_targeted.stdout.txt",
+    "pytest_stderr": "experiments/A09/batch7_13/pytest_targeted.stderr.txt",
+    "pytest_exit": "experiments/A09/batch7_13/pytest_targeted.exitcode",
+    "history_probe_replayed": "experiments/A09/batch7_13/history_probe_replayed.json",
+    "readonly_input_sha_compare": "experiments/A09/batch7_13/readonly_input_sha_compare.json",
+    "readonly_input_sha_before": "experiments/A09/batch7_13/readonly_input_sha_before.json",
+    "readonly_input_sha_after": "experiments/A09/batch7_13/readonly_input_sha_after.json",
+    "readme": "experiments/A09/batch7_13/README.md",
+    "manifest": "experiments/A09/batch7_13/file_manifest.sha256",
+    "evidence_dir_all_files": "experiments/A09/batch7_13/file_manifest.sha256"
+  },
+  "next_owner": {
+    "A18": [
+      "Use A09 leaf_then_snapshot trace to independently confirm H-2 GAP-01 closure; do not treat old history_probe not_reproduced as proof; preserve old assertion and create versioned current evidence."
+    ],
+    "A15/A00": [
+      "Confirm snapshot ordering/precondition and support previous_pairing_version/supersedes metadata for never-seen old snapshots."
+    ],
+    "A00/A04/A15": [
+      "GAP-02 context wrapper body_site/calibration_id/calibration_version/reference_id/clock_group_id still pending; probe context is synthetic."
+    ],
+    "all": "No overall acceptance, freeze, production takeover or A19 implied by this report."
+  },
+  "commands": {
+    "source": "experiments/A09/batch7_13/command_records.json",
+    "all_expected_exit_codes": true,
+    "invocations": [
+      {
+        "id": "build_pairing_trace",
+        "argv": [
+          "/opt/anaconda3/bin/python3",
+          "-B",
+          "experiments/A09/batch7_13/build_pairing_trace.py"
+        ],
+        "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+        "exit_code": 0,
+        "stdout_path": "experiments/A09/batch7_13/build_trace.stdout.txt",
+        "stderr_path": "experiments/A09/batch7_13/build_trace.stderr.txt",
+        "started_at": "2026-12-23T01:19:33.284734+00:00",
+        "finished_at": "2026-12-23T01:19:33.504949+00:00"
+      },
+      {
+        "id": "verify_expectations",
+        "argv": [
+          "/opt/anaconda3/bin/python3",
+          "-B",
+          "experiments/A09/batch7_13/verify_expectations.py"
+        ],
+        "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+        "exit_code": 0,
+        "stdout_path": "experiments/A09/batch7_13/verify_expectations.stdout.txt",
+        "stderr_path": "experiments/A09/batch7_13/verify_expectations.stderr.txt",
+        "started_at": "2026-12-23T01:19:33.505430+00:00",
+        "finished_at": "2026-12-23T01:19:33.532333+00:00"
+      },
+      {
+        "id": "a09_targeted_pytest",
+        "argv": [
+          "/opt/anaconda3/bin/python3",
+          "-B",
+          "-m",
+          "pytest",
+          "-p",
+          "no:cacheprovider",
+          "-q",
+          "tests/unit/A09/test_pairing_revision.py",
+          "tests/unit/A09/test_a15_pairing_integration.py",
+          "tests/unit/A09/test_bilateral_receipt.py"
+        ],
+        "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+        "exit_code": 0,
+        "stdout_path": "experiments/A09/batch7_13/pytest_targeted.stdout.txt",
+        "stderr_path": "experiments/A09/batch7_13/pytest_targeted.stderr.txt",
+        "started_at": "2026-12-23T01:19:33.532975+00:00",
+        "finished_at": "2026-12-23T01:19:34.039316+00:00"
+      },
+      {
+        "id": "history_probe_readonly_replay",
+        "argv": [
+          "/opt/anaconda3/bin/python3",
+          "-B",
+          "reports/codex_review/batch7_13/history_probe.py"
+        ],
+        "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+        "exit_code": 0,
+        "stdout_path": "experiments/A09/batch7_13/history_probe_replayed.json",
+        "stderr_path": "experiments/A09/batch7_13/history_probe_replayed.stderr.txt",
+        "started_at": "2026-12-23T01:19:34.039706+00:00",
+        "finished_at": "2026-12-23T01:19:34.223944+00:00"
+      },
+      {
+        "id": "hash_readonly_inputs_after",
+        "argv": [
+          "/opt/anaconda3/bin/python3",
+          "-B",
+          "experiments/A09/batch7_13/hash_readonly_inputs.py",
+          "readonly_input_sha_after.json"
+        ],
+        "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+        "exit_code": 0,
+        "stdout_path": "experiments/A09/batch7_13/hash_after.stdout.txt",
+        "stderr_path": "experiments/A09/batch7_13/hash_after.stderr.txt",
+        "started_at": "2026-12-23T01:19:34.224392+00:00",
+        "finished_at": "2026-12-23T01:19:34.245078+00:00"
+      }
+    ]
+  },
+  "changed_files": [
+    "experiments/A09/batch7_13/ (new evidence/scripts only)",
+    "reports/handoff/A09_交接报告.md (append only)"
+  ],
+  "unchanged_assertion": {
+    "readonly_input_files_hash_same": true,
+    "input_files_count": 20,
+    "no_source_tests_config_history_modified": true
+  },
+  "source_note": "Synthetic records + real A15/A09 offline code; no production wiring claim."
+}

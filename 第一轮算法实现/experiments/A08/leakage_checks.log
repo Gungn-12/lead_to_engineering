@@ -1,0 +1,13 @@
+{
+  "prefix_messages_identical_full_vs_prefix_only_vs_mutated_suffix": true,
+  "prefix_messages_unchanged_after_suffix": true,
+  "suffix_original_vs_mutated_probabilities_equal": false,
+  "suffix_is_not_the_same_after_cutoff": true,
+  "state_vs_predict_offline_max_abs_probability_diff": 0.0,
+  "predict_offline_prefix_probability_max_abs_diff_under_mutated_suffix": 0.0,
+  "offline_baseline_model_rejected_by_stream_state": {
+    "code": "offline_model_not_streamable",
+    "expected": "offline_model_not_streamable",
+    "model_id": "a08.offline_baseline.emg_imu_flex.LOSO-SIM01.v1.0.0"
+  }
+}

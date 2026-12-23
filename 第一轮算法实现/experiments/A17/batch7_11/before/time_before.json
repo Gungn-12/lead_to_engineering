@@ -1,0 +1,8096 @@
+[
+  {
+    "mode": "absent",
+    "offset": 0,
+    "delta": -5,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": null,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            5100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": null,
+        "watermark": 5200,
+        "available": 5200,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            5200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": null,
+        "watermark": 5295,
+        "available": 5295,
+        "boxes": [],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 5295,
+            "onset_available_at_ms": 5100,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": null,
+        "watermark": 5395,
+        "available": 5395,
+        "boxes": [
+          [
+            52,
+            "warmup",
+            1,
+            5395
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": null,
+        "watermark": 5495,
+        "available": 5495,
+        "boxes": [
+          [
+            53,
+            "warmup",
+            1,
+            5495
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "regular",
+    "offset": 0,
+    "delta": -5,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 5100,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            5100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": 5200,
+        "watermark": 5200,
+        "available": 5200,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            5200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": 5300,
+        "watermark": 5295,
+        "available": 5300,
+        "boxes": [],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 5300,
+            "onset_available_at_ms": 5100,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 5400,
+        "watermark": 5395,
+        "available": 5400,
+        "boxes": [
+          [
+            52,
+            "warmup",
+            1,
+            5400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 5500,
+        "watermark": 5495,
+        "available": 5500,
+        "boxes": [
+          [
+            53,
+            "warmup",
+            1,
+            5500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "variable",
+    "offset": 0,
+    "delta": -5,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 14440,
+        "watermark": 5100,
+        "available": 14440,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            14440
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": 14477,
+        "watermark": 5200,
+        "available": 14477,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            14477
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": 14688,
+        "watermark": 5295,
+        "available": 14688,
+        "boxes": [],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 14688,
+            "onset_available_at_ms": 14440,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 14752,
+        "watermark": 5395,
+        "available": 14752,
+        "boxes": [
+          [
+            52,
+            "warmup",
+            1,
+            14752
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 14895,
+        "watermark": 5495,
+        "available": 14895,
+        "boxes": [
+          [
+            53,
+            "warmup",
+            1,
+            14895
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "absent",
+    "offset": 0,
+    "delta": -5,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": null,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            5100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": null,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": null,
+        "watermark": 5295,
+        "available": 5295,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            5200
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 5295,
+            "onset_available_at_ms": 5100,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": null,
+        "watermark": 5395,
+        "available": 5395,
+        "boxes": [
+          [
+            52,
+            "warmup",
+            1,
+            5395
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": null,
+        "watermark": 5495,
+        "available": 5495,
+        "boxes": [
+          [
+            53,
+            "warmup",
+            1,
+            5495
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "regular",
+    "offset": 0,
+    "delta": -5,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 5100,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            5100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": 5200,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": 5300,
+        "watermark": 5295,
+        "available": 5300,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            5300
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 5300,
+            "onset_available_at_ms": 5100,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 5400,
+        "watermark": 5395,
+        "available": 5400,
+        "boxes": [
+          [
+            52,
+            "warmup",
+            1,
+            5400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 5500,
+        "watermark": 5495,
+        "available": 5500,
+        "boxes": [
+          [
+            53,
+            "warmup",
+            1,
+            5500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "variable",
+    "offset": 0,
+    "delta": -5,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 14440,
+        "watermark": 5100,
+        "available": 14440,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            14440
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": 14477,
+        "watermark": 5100,
+        "available": 14440,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": 14688,
+        "watermark": 5295,
+        "available": 14688,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            14688
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 14688,
+            "onset_available_at_ms": 14440,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 14752,
+        "watermark": 5395,
+        "available": 14752,
+        "boxes": [
+          [
+            52,
+            "warmup",
+            1,
+            14752
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 14895,
+        "watermark": 5495,
+        "available": 14895,
+        "boxes": [
+          [
+            53,
+            "warmup",
+            1,
+            14895
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "absent",
+    "offset": 0,
+    "delta": -100,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": null,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            5100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": null,
+        "watermark": 5200,
+        "available": 5200,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            5200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": null,
+        "watermark": 5200,
+        "available": 5200,
+        "boxes": [
+          [
+            51,
+            "warmup",
+            1,
+            5200
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 5200,
+            "onset_available_at_ms": 5100,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": null,
+        "watermark": 5300,
+        "available": 5300,
+        "boxes": [
+          [
+            52,
+            "warmup",
+            1,
+            5300
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": null,
+        "watermark": 5400,
+        "available": 5400,
+        "boxes": [
+          [
+            53,
+            "warmup",
+            1,
+            5400
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "regular",
+    "offset": 0,
+    "delta": -100,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 5100,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            5100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": 5200,
+        "watermark": 5200,
+        "available": 5200,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            5200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": 5300,
+        "watermark": 5200,
+        "available": 5300,
+        "boxes": [
+          [
+            51,
+            "warmup",
+            1,
+            5300
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 5300,
+            "onset_available_at_ms": 5100,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 5400,
+        "watermark": 5300,
+        "available": 5400,
+        "boxes": [
+          [
+            52,
+            "warmup",
+            1,
+            5400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 5500,
+        "watermark": 5400,
+        "available": 5500,
+        "boxes": [
+          [
+            53,
+            "warmup",
+            1,
+            5500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "variable",
+    "offset": 0,
+    "delta": -100,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 14440,
+        "watermark": 5100,
+        "available": 14440,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            14440
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": 14477,
+        "watermark": 5200,
+        "available": 14477,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            14477
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": 14688,
+        "watermark": 5200,
+        "available": 14688,
+        "boxes": [
+          [
+            51,
+            "warmup",
+            1,
+            14688
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 14688,
+            "onset_available_at_ms": 14440,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 14752,
+        "watermark": 5300,
+        "available": 14752,
+        "boxes": [
+          [
+            52,
+            "warmup",
+            1,
+            14752
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 14895,
+        "watermark": 5400,
+        "available": 14895,
+        "boxes": [
+          [
+            53,
+            "warmup",
+            1,
+            14895
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "absent",
+    "offset": 0,
+    "delta": -100,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": null,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            5100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": null,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": null,
+        "watermark": 5200,
+        "available": 5200,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            5200
+          ],
+          [
+            51,
+            "warmup",
+            1,
+            5200
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 5200,
+            "onset_available_at_ms": 5100,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": null,
+        "watermark": 5300,
+        "available": 5300,
+        "boxes": [
+          [
+            52,
+            "warmup",
+            1,
+            5300
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": null,
+        "watermark": 5400,
+        "available": 5400,
+        "boxes": [
+          [
+            53,
+            "warmup",
+            1,
+            5400
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "regular",
+    "offset": 0,
+    "delta": -100,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 5100,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            5100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": 5200,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": 5300,
+        "watermark": 5200,
+        "available": 5300,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            5300
+          ],
+          [
+            51,
+            "warmup",
+            1,
+            5300
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 5300,
+            "onset_available_at_ms": 5100,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 5400,
+        "watermark": 5300,
+        "available": 5400,
+        "boxes": [
+          [
+            52,
+            "warmup",
+            1,
+            5400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 5500,
+        "watermark": 5400,
+        "available": 5500,
+        "boxes": [
+          [
+            53,
+            "warmup",
+            1,
+            5500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "variable",
+    "offset": 0,
+    "delta": -100,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 14440,
+        "watermark": 5100,
+        "available": 14440,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            14440
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": 14477,
+        "watermark": 5100,
+        "available": 14440,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": 14688,
+        "watermark": 5200,
+        "available": 14688,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            14688
+          ],
+          [
+            51,
+            "warmup",
+            1,
+            14688
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 14688,
+            "onset_available_at_ms": 14440,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 14752,
+        "watermark": 5300,
+        "available": 14752,
+        "boxes": [
+          [
+            52,
+            "warmup",
+            1,
+            14752
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 14895,
+        "watermark": 5400,
+        "available": 14895,
+        "boxes": [
+          [
+            53,
+            "warmup",
+            1,
+            14895
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "absent",
+    "offset": 0,
+    "delta": -200,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": null,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            5100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": null,
+        "watermark": 5200,
+        "available": 5200,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            5200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": null,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [
+          [
+            50,
+            "warmup",
+            1,
+            5100
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 5100,
+            "onset_available_at_ms": 5100,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": null,
+        "watermark": 5200,
+        "available": 5200,
+        "boxes": [
+          [
+            51,
+            "warmup",
+            1,
+            5200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": null,
+        "watermark": 5300,
+        "available": 5300,
+        "boxes": [
+          [
+            52,
+            "warmup",
+            1,
+            5300
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": true
+  },
+  {
+    "mode": "regular",
+    "offset": 0,
+    "delta": -200,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 5100,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            5100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": 5200,
+        "watermark": 5200,
+        "available": 5200,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            5200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": 5300,
+        "watermark": 5100,
+        "available": 5300,
+        "boxes": [
+          [
+            50,
+            "warmup",
+            1,
+            5300
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 5300,
+            "onset_available_at_ms": 5100,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 5400,
+        "watermark": 5200,
+        "available": 5400,
+        "boxes": [
+          [
+            51,
+            "warmup",
+            1,
+            5400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 5500,
+        "watermark": 5300,
+        "available": 5500,
+        "boxes": [
+          [
+            52,
+            "warmup",
+            1,
+            5500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "variable",
+    "offset": 0,
+    "delta": -200,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 14440,
+        "watermark": 5100,
+        "available": 14440,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            14440
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": 14477,
+        "watermark": 5200,
+        "available": 14477,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            14477
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": 14688,
+        "watermark": 5100,
+        "available": 14688,
+        "boxes": [
+          [
+            50,
+            "warmup",
+            1,
+            14688
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 14688,
+            "onset_available_at_ms": 14440,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 14752,
+        "watermark": 5200,
+        "available": 14752,
+        "boxes": [
+          [
+            51,
+            "warmup",
+            1,
+            14752
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 14895,
+        "watermark": 5300,
+        "available": 14895,
+        "boxes": [
+          [
+            52,
+            "warmup",
+            1,
+            14895
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "absent",
+    "offset": 0,
+    "delta": -200,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": null,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            5100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": null,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": null,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            5200
+          ],
+          [
+            50,
+            "warmup",
+            1,
+            5100
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 5100,
+            "onset_available_at_ms": 5100,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": null,
+        "watermark": 5200,
+        "available": 5200,
+        "boxes": [
+          [
+            51,
+            "warmup",
+            1,
+            5200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": null,
+        "watermark": 5300,
+        "available": 5300,
+        "boxes": [
+          [
+            52,
+            "warmup",
+            1,
+            5300
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": true
+  },
+  {
+    "mode": "regular",
+    "offset": 0,
+    "delta": -200,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 5100,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            5100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": 5200,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": 5300,
+        "watermark": 5100,
+        "available": 5300,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            5300
+          ],
+          [
+            50,
+            "warmup",
+            1,
+            5300
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 5300,
+            "onset_available_at_ms": 5100,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 5400,
+        "watermark": 5200,
+        "available": 5400,
+        "boxes": [
+          [
+            51,
+            "warmup",
+            1,
+            5400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 5500,
+        "watermark": 5300,
+        "available": 5500,
+        "boxes": [
+          [
+            52,
+            "warmup",
+            1,
+            5500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "variable",
+    "offset": 0,
+    "delta": -200,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 14440,
+        "watermark": 5100,
+        "available": 14440,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            14440
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": 14477,
+        "watermark": 5100,
+        "available": 14440,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": 14688,
+        "watermark": 5100,
+        "available": 14688,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            14688
+          ],
+          [
+            50,
+            "warmup",
+            1,
+            14688
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 14688,
+            "onset_available_at_ms": 14440,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 14752,
+        "watermark": 5200,
+        "available": 14752,
+        "boxes": [
+          [
+            51,
+            "warmup",
+            1,
+            14752
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 14895,
+        "watermark": 5300,
+        "available": 14895,
+        "boxes": [
+          [
+            52,
+            "warmup",
+            1,
+            14895
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "absent",
+    "offset": 0,
+    "delta": -1000,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": null,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            5100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": null,
+        "watermark": 5200,
+        "available": 5200,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            5200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": null,
+        "watermark": 4300,
+        "available": 4300,
+        "boxes": [
+          [
+            42,
+            "warmup",
+            1,
+            4300
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 4300,
+            "onset_available_at_ms": 5100,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": null,
+        "watermark": 4400,
+        "available": 4400,
+        "boxes": [
+          [
+            43,
+            "warmup",
+            1,
+            4400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": null,
+        "watermark": 4500,
+        "available": 4500,
+        "boxes": [
+          [
+            44,
+            "warmup",
+            1,
+            4500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": true,
+    "invalid": true
+  },
+  {
+    "mode": "regular",
+    "offset": 0,
+    "delta": -1000,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 5100,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            5100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": 5200,
+        "watermark": 5200,
+        "available": 5200,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            5200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": 5300,
+        "watermark": 4300,
+        "available": 5300,
+        "boxes": [
+          [
+            42,
+            "warmup",
+            1,
+            5300
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 5300,
+            "onset_available_at_ms": 5100,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 5400,
+        "watermark": 4400,
+        "available": 5400,
+        "boxes": [
+          [
+            43,
+            "warmup",
+            1,
+            5400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 5500,
+        "watermark": 4500,
+        "available": 5500,
+        "boxes": [
+          [
+            44,
+            "warmup",
+            1,
+            5500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "variable",
+    "offset": 0,
+    "delta": -1000,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 14440,
+        "watermark": 5100,
+        "available": 14440,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            14440
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": 14477,
+        "watermark": 5200,
+        "available": 14477,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            14477
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": 14688,
+        "watermark": 4300,
+        "available": 14688,
+        "boxes": [
+          [
+            42,
+            "warmup",
+            1,
+            14688
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 14688,
+            "onset_available_at_ms": 14440,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 14752,
+        "watermark": 4400,
+        "available": 14752,
+        "boxes": [
+          [
+            43,
+            "warmup",
+            1,
+            14752
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 14895,
+        "watermark": 4500,
+        "available": 14895,
+        "boxes": [
+          [
+            44,
+            "warmup",
+            1,
+            14895
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "absent",
+    "offset": 0,
+    "delta": -1000,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": null,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            5100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": null,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": null,
+        "watermark": 4300,
+        "available": 4300,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            5200
+          ],
+          [
+            42,
+            "warmup",
+            1,
+            4300
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 4300,
+            "onset_available_at_ms": 5100,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": null,
+        "watermark": 4400,
+        "available": 4400,
+        "boxes": [
+          [
+            43,
+            "warmup",
+            1,
+            4400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": null,
+        "watermark": 4500,
+        "available": 4500,
+        "boxes": [
+          [
+            44,
+            "warmup",
+            1,
+            4500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": true,
+    "invalid": true
+  },
+  {
+    "mode": "regular",
+    "offset": 0,
+    "delta": -1000,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 5100,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            5100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": 5200,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": 5300,
+        "watermark": 4300,
+        "available": 5300,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            5300
+          ],
+          [
+            42,
+            "warmup",
+            1,
+            5300
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 5300,
+            "onset_available_at_ms": 5100,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 5400,
+        "watermark": 4400,
+        "available": 5400,
+        "boxes": [
+          [
+            43,
+            "warmup",
+            1,
+            5400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 5500,
+        "watermark": 4500,
+        "available": 5500,
+        "boxes": [
+          [
+            44,
+            "warmup",
+            1,
+            5500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "variable",
+    "offset": 0,
+    "delta": -1000,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 14440,
+        "watermark": 5100,
+        "available": 14440,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            14440
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": 14477,
+        "watermark": 5100,
+        "available": 14440,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": 14688,
+        "watermark": 4300,
+        "available": 14688,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            14688
+          ],
+          [
+            42,
+            "warmup",
+            1,
+            14688
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 14688,
+            "onset_available_at_ms": 14440,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 14752,
+        "watermark": 4400,
+        "available": 14752,
+        "boxes": [
+          [
+            43,
+            "warmup",
+            1,
+            14752
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 14895,
+        "watermark": 4500,
+        "available": 14895,
+        "boxes": [
+          [
+            44,
+            "warmup",
+            1,
+            14895
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "absent",
+    "offset": 0,
+    "delta": 0,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": null,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            5100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": null,
+        "watermark": 5200,
+        "available": 5200,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            5200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": null,
+        "watermark": 5300,
+        "available": 5300,
+        "boxes": [
+          [
+            52,
+            "closed",
+            0,
+            5300
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": null,
+        "watermark": 5400,
+        "available": 5400,
+        "boxes": [
+          [
+            53,
+            "closed",
+            0,
+            5400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": null,
+        "watermark": 5500,
+        "available": 5500,
+        "boxes": [
+          [
+            54,
+            "closed",
+            0,
+            5500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [
+      {
+        "candidate_id": "a08:emg_imu:shadow-session:c1",
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming",
+        "source_path": "a08:causal_streaming:emg_imu",
+        "start_ms": 5000,
+        "end_ms": 5500,
+        "score": 0.6856902356902358,
+        "status": "flushed",
+        "complete": false,
+        "reason": "stream_flushed_before_exit_confirmation",
+        "event_time_ms": 5000,
+        "available_at_ms": 5500,
+        "onset_available_at_ms": 5100,
+        "n_bins": 5,
+        "segment_id": 0,
+        "session_id": "shadow-session",
+        "source_ids": [],
+        "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+      }
+    ],
+    "interrupts": 0,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "regular",
+    "offset": 0,
+    "delta": 0,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 5100,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            5100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": 5200,
+        "watermark": 5200,
+        "available": 5200,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            5200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": 5300,
+        "watermark": 5300,
+        "available": 5300,
+        "boxes": [
+          [
+            52,
+            "closed",
+            0,
+            5300
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 5400,
+        "watermark": 5400,
+        "available": 5400,
+        "boxes": [
+          [
+            53,
+            "closed",
+            0,
+            5400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 5500,
+        "watermark": 5500,
+        "available": 5500,
+        "boxes": [
+          [
+            54,
+            "closed",
+            0,
+            5500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [
+      {
+        "candidate_id": "a08:emg_imu:shadow-session:c1",
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming",
+        "source_path": "a08:causal_streaming:emg_imu",
+        "start_ms": 5000,
+        "end_ms": 5500,
+        "score": 0.6856902356902358,
+        "status": "flushed",
+        "complete": false,
+        "reason": "stream_flushed_before_exit_confirmation",
+        "event_time_ms": 5000,
+        "available_at_ms": 5500,
+        "onset_available_at_ms": 5100,
+        "n_bins": 5,
+        "segment_id": 0,
+        "session_id": "shadow-session",
+        "source_ids": [],
+        "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+      }
+    ],
+    "interrupts": 0,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "variable",
+    "offset": 0,
+    "delta": 0,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 14440,
+        "watermark": 5100,
+        "available": 14440,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            14440
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": 14477,
+        "watermark": 5200,
+        "available": 14477,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            14477
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": 14688,
+        "watermark": 5300,
+        "available": 14688,
+        "boxes": [
+          [
+            52,
+            "closed",
+            0,
+            14688
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 14752,
+        "watermark": 5400,
+        "available": 14752,
+        "boxes": [
+          [
+            53,
+            "closed",
+            0,
+            14752
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 14895,
+        "watermark": 5500,
+        "available": 14895,
+        "boxes": [
+          [
+            54,
+            "closed",
+            0,
+            14895
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [
+      {
+        "candidate_id": "a08:emg_imu:shadow-session:c1",
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming",
+        "source_path": "a08:causal_streaming:emg_imu",
+        "start_ms": 5000,
+        "end_ms": 5500,
+        "score": 0.6856902356902358,
+        "status": "flushed",
+        "complete": false,
+        "reason": "stream_flushed_before_exit_confirmation",
+        "event_time_ms": 5000,
+        "available_at_ms": 14895,
+        "onset_available_at_ms": 14440,
+        "n_bins": 5,
+        "segment_id": 0,
+        "session_id": "shadow-session",
+        "source_ids": [],
+        "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+      }
+    ],
+    "interrupts": 0,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "absent",
+    "offset": 0,
+    "delta": 0,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": null,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            5100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": null,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": null,
+        "watermark": 5300,
+        "available": 5300,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            5200
+          ],
+          [
+            52,
+            "closed",
+            0,
+            5300
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": null,
+        "watermark": 5400,
+        "available": 5400,
+        "boxes": [
+          [
+            53,
+            "closed",
+            0,
+            5400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": null,
+        "watermark": 5500,
+        "available": 5500,
+        "boxes": [
+          [
+            54,
+            "closed",
+            0,
+            5500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [
+      {
+        "candidate_id": "a08:emg_imu:shadow-session:c1",
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming",
+        "source_path": "a08:causal_streaming:emg_imu",
+        "start_ms": 5000,
+        "end_ms": 5500,
+        "score": 0.6856902356902358,
+        "status": "flushed",
+        "complete": false,
+        "reason": "stream_flushed_before_exit_confirmation",
+        "event_time_ms": 5000,
+        "available_at_ms": 5500,
+        "onset_available_at_ms": 5100,
+        "n_bins": 5,
+        "segment_id": 0,
+        "session_id": "shadow-session",
+        "source_ids": [],
+        "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+      }
+    ],
+    "interrupts": 0,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "regular",
+    "offset": 0,
+    "delta": 0,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 5100,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            5100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": 5200,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": 5300,
+        "watermark": 5300,
+        "available": 5300,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            5300
+          ],
+          [
+            52,
+            "closed",
+            0,
+            5300
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 5400,
+        "watermark": 5400,
+        "available": 5400,
+        "boxes": [
+          [
+            53,
+            "closed",
+            0,
+            5400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 5500,
+        "watermark": 5500,
+        "available": 5500,
+        "boxes": [
+          [
+            54,
+            "closed",
+            0,
+            5500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [
+      {
+        "candidate_id": "a08:emg_imu:shadow-session:c1",
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming",
+        "source_path": "a08:causal_streaming:emg_imu",
+        "start_ms": 5000,
+        "end_ms": 5500,
+        "score": 0.6856902356902358,
+        "status": "flushed",
+        "complete": false,
+        "reason": "stream_flushed_before_exit_confirmation",
+        "event_time_ms": 5000,
+        "available_at_ms": 5500,
+        "onset_available_at_ms": 5100,
+        "n_bins": 5,
+        "segment_id": 0,
+        "session_id": "shadow-session",
+        "source_ids": [],
+        "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+      }
+    ],
+    "interrupts": 0,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "variable",
+    "offset": 0,
+    "delta": 0,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 14440,
+        "watermark": 5100,
+        "available": 14440,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            14440
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": 14477,
+        "watermark": 5100,
+        "available": 14440,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": 14688,
+        "watermark": 5300,
+        "available": 14688,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            14688
+          ],
+          [
+            52,
+            "closed",
+            0,
+            14688
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 14752,
+        "watermark": 5400,
+        "available": 14752,
+        "boxes": [
+          [
+            53,
+            "closed",
+            0,
+            14752
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 14895,
+        "watermark": 5500,
+        "available": 14895,
+        "boxes": [
+          [
+            54,
+            "closed",
+            0,
+            14895
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [
+      {
+        "candidate_id": "a08:emg_imu:shadow-session:c1",
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming",
+        "source_path": "a08:causal_streaming:emg_imu",
+        "start_ms": 5000,
+        "end_ms": 5500,
+        "score": 0.6856902356902358,
+        "status": "flushed",
+        "complete": false,
+        "reason": "stream_flushed_before_exit_confirmation",
+        "event_time_ms": 5000,
+        "available_at_ms": 14895,
+        "onset_available_at_ms": 14440,
+        "n_bins": 5,
+        "segment_id": 0,
+        "session_id": "shadow-session",
+        "source_ids": [],
+        "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+      }
+    ],
+    "interrupts": 0,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "absent",
+    "offset": 0,
+    "delta": 1000,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": null,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            5100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": null,
+        "watermark": 5200,
+        "available": 5200,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            5200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": null,
+        "watermark": 6300,
+        "available": 6300,
+        "boxes": [
+          [
+            62,
+            "warmup",
+            1,
+            6300
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 6300,
+            "onset_available_at_ms": 5100,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": null,
+        "watermark": 6400,
+        "available": 6400,
+        "boxes": [
+          [
+            63,
+            "warmup",
+            1,
+            6400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": null,
+        "watermark": 6500,
+        "available": 6500,
+        "boxes": [
+          [
+            64,
+            "warmup",
+            1,
+            6500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "regular",
+    "offset": 0,
+    "delta": 1000,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 5100,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            5100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": 5200,
+        "watermark": 5200,
+        "available": 5200,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            5200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": 5300,
+        "watermark": 6300,
+        "available": 6300,
+        "boxes": [
+          [
+            62,
+            "warmup",
+            1,
+            6300
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 6300,
+            "onset_available_at_ms": 5100,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 5400,
+        "watermark": 6400,
+        "available": 6400,
+        "boxes": [
+          [
+            63,
+            "warmup",
+            1,
+            6400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 5500,
+        "watermark": 6500,
+        "available": 6500,
+        "boxes": [
+          [
+            64,
+            "warmup",
+            1,
+            6500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "variable",
+    "offset": 0,
+    "delta": 1000,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 14440,
+        "watermark": 5100,
+        "available": 14440,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            14440
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": 14477,
+        "watermark": 5200,
+        "available": 14477,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            14477
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": 14688,
+        "watermark": 6300,
+        "available": 14688,
+        "boxes": [
+          [
+            62,
+            "warmup",
+            1,
+            14688
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 14688,
+            "onset_available_at_ms": 14440,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 14752,
+        "watermark": 6400,
+        "available": 14752,
+        "boxes": [
+          [
+            63,
+            "warmup",
+            1,
+            14752
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 14895,
+        "watermark": 6500,
+        "available": 14895,
+        "boxes": [
+          [
+            64,
+            "warmup",
+            1,
+            14895
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "absent",
+    "offset": 0,
+    "delta": 1000,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": null,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            5100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": null,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": null,
+        "watermark": 6300,
+        "available": 6300,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            5200
+          ],
+          [
+            62,
+            "warmup",
+            1,
+            6300
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 6300,
+            "onset_available_at_ms": 5100,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": null,
+        "watermark": 6400,
+        "available": 6400,
+        "boxes": [
+          [
+            63,
+            "warmup",
+            1,
+            6400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": null,
+        "watermark": 6500,
+        "available": 6500,
+        "boxes": [
+          [
+            64,
+            "warmup",
+            1,
+            6500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "regular",
+    "offset": 0,
+    "delta": 1000,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 5100,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            5100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": 5200,
+        "watermark": 5100,
+        "available": 5100,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": 5300,
+        "watermark": 6300,
+        "available": 6300,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            5300
+          ],
+          [
+            62,
+            "warmup",
+            1,
+            6300
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 6300,
+            "onset_available_at_ms": 5100,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 5400,
+        "watermark": 6400,
+        "available": 6400,
+        "boxes": [
+          [
+            63,
+            "warmup",
+            1,
+            6400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 5500,
+        "watermark": 6500,
+        "available": 6500,
+        "boxes": [
+          [
+            64,
+            "warmup",
+            1,
+            6500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "variable",
+    "offset": 0,
+    "delta": 1000,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 14440,
+        "watermark": 5100,
+        "available": 14440,
+        "boxes": [
+          [
+            50,
+            "closed",
+            0,
+            14440
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": 14477,
+        "watermark": 5100,
+        "available": 14440,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": 14688,
+        "watermark": 6300,
+        "available": 14688,
+        "boxes": [
+          [
+            51,
+            "closed",
+            0,
+            14688
+          ],
+          [
+            62,
+            "warmup",
+            1,
+            14688
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 5000,
+            "end_ms": 5200,
+            "score": 0.6856902356902358,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 5000,
+            "available_at_ms": 14688,
+            "onset_available_at_ms": 14440,
+            "n_bins": 2,
+            "segment_id": 0,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 14752,
+        "watermark": 6400,
+        "available": 14752,
+        "boxes": [
+          [
+            63,
+            "warmup",
+            1,
+            14752
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 14895,
+        "watermark": 6500,
+        "available": 14895,
+        "boxes": [
+          [
+            64,
+            "warmup",
+            1,
+            14895
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "absent",
+    "offset": 1000,
+    "delta": -5,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": null,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            6100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": null,
+        "watermark": 6200,
+        "available": 6200,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            6200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": null,
+        "watermark": 6295,
+        "available": 6295,
+        "boxes": [],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 6295,
+            "onset_available_at_ms": 6200,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": null,
+        "watermark": 6395,
+        "available": 6395,
+        "boxes": [
+          [
+            62,
+            "warmup",
+            2,
+            6395
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": null,
+        "watermark": 6495,
+        "available": 6495,
+        "boxes": [
+          [
+            63,
+            "warmup",
+            2,
+            6495
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "regular",
+    "offset": 1000,
+    "delta": -5,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 5100,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            6100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": 5200,
+        "watermark": 6200,
+        "available": 6200,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            6200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": 5300,
+        "watermark": 6295,
+        "available": 6295,
+        "boxes": [],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 6295,
+            "onset_available_at_ms": 6200,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 5400,
+        "watermark": 6395,
+        "available": 6395,
+        "boxes": [
+          [
+            62,
+            "warmup",
+            2,
+            6395
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 5500,
+        "watermark": 6495,
+        "available": 6495,
+        "boxes": [
+          [
+            63,
+            "warmup",
+            2,
+            6495
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "variable",
+    "offset": 1000,
+    "delta": -5,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 14440,
+        "watermark": 6100,
+        "available": 14440,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            14440
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": 14477,
+        "watermark": 6200,
+        "available": 14477,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            14477
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": 14688,
+        "watermark": 6295,
+        "available": 14688,
+        "boxes": [],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 14688,
+            "onset_available_at_ms": 14477,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 14752,
+        "watermark": 6395,
+        "available": 14752,
+        "boxes": [
+          [
+            62,
+            "warmup",
+            2,
+            14752
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 14895,
+        "watermark": 6495,
+        "available": 14895,
+        "boxes": [
+          [
+            63,
+            "warmup",
+            2,
+            14895
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "absent",
+    "offset": 1000,
+    "delta": -5,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": null,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            6100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": null,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": null,
+        "watermark": 6295,
+        "available": 6295,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            6200
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 6295,
+            "onset_available_at_ms": 6200,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": null,
+        "watermark": 6395,
+        "available": 6395,
+        "boxes": [
+          [
+            62,
+            "warmup",
+            2,
+            6395
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": null,
+        "watermark": 6495,
+        "available": 6495,
+        "boxes": [
+          [
+            63,
+            "warmup",
+            2,
+            6495
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "regular",
+    "offset": 1000,
+    "delta": -5,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 5100,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            6100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": 5200,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": 5300,
+        "watermark": 6295,
+        "available": 6295,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            6200
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 6295,
+            "onset_available_at_ms": 6200,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 5400,
+        "watermark": 6395,
+        "available": 6395,
+        "boxes": [
+          [
+            62,
+            "warmup",
+            2,
+            6395
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 5500,
+        "watermark": 6495,
+        "available": 6495,
+        "boxes": [
+          [
+            63,
+            "warmup",
+            2,
+            6495
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "variable",
+    "offset": 1000,
+    "delta": -5,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 14440,
+        "watermark": 6100,
+        "available": 14440,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            14440
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": 14477,
+        "watermark": 6100,
+        "available": 14440,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": 14688,
+        "watermark": 6295,
+        "available": 14688,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            14688
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 14688,
+            "onset_available_at_ms": 14688,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 14752,
+        "watermark": 6395,
+        "available": 14752,
+        "boxes": [
+          [
+            62,
+            "warmup",
+            2,
+            14752
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 14895,
+        "watermark": 6495,
+        "available": 14895,
+        "boxes": [
+          [
+            63,
+            "warmup",
+            2,
+            14895
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "absent",
+    "offset": 1000,
+    "delta": -100,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": null,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            6100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": null,
+        "watermark": 6200,
+        "available": 6200,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            6200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": null,
+        "watermark": 6200,
+        "available": 6200,
+        "boxes": [
+          [
+            61,
+            "warmup",
+            2,
+            6200
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 6200,
+            "onset_available_at_ms": 6200,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": null,
+        "watermark": 6300,
+        "available": 6300,
+        "boxes": [
+          [
+            62,
+            "warmup",
+            2,
+            6300
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": null,
+        "watermark": 6400,
+        "available": 6400,
+        "boxes": [
+          [
+            63,
+            "warmup",
+            2,
+            6400
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "regular",
+    "offset": 1000,
+    "delta": -100,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 5100,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            6100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": 5200,
+        "watermark": 6200,
+        "available": 6200,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            6200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": 5300,
+        "watermark": 6200,
+        "available": 6200,
+        "boxes": [
+          [
+            61,
+            "warmup",
+            2,
+            6200
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 6200,
+            "onset_available_at_ms": 6200,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 5400,
+        "watermark": 6300,
+        "available": 6300,
+        "boxes": [
+          [
+            62,
+            "warmup",
+            2,
+            6300
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 5500,
+        "watermark": 6400,
+        "available": 6400,
+        "boxes": [
+          [
+            63,
+            "warmup",
+            2,
+            6400
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "variable",
+    "offset": 1000,
+    "delta": -100,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 14440,
+        "watermark": 6100,
+        "available": 14440,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            14440
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": 14477,
+        "watermark": 6200,
+        "available": 14477,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            14477
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": 14688,
+        "watermark": 6200,
+        "available": 14688,
+        "boxes": [
+          [
+            61,
+            "warmup",
+            2,
+            14688
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 14688,
+            "onset_available_at_ms": 14477,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 14752,
+        "watermark": 6300,
+        "available": 14752,
+        "boxes": [
+          [
+            62,
+            "warmup",
+            2,
+            14752
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 14895,
+        "watermark": 6400,
+        "available": 14895,
+        "boxes": [
+          [
+            63,
+            "warmup",
+            2,
+            14895
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "absent",
+    "offset": 1000,
+    "delta": -100,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": null,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            6100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": null,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": null,
+        "watermark": 6200,
+        "available": 6200,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            6200
+          ],
+          [
+            61,
+            "warmup",
+            2,
+            6200
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 6200,
+            "onset_available_at_ms": 6200,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": null,
+        "watermark": 6300,
+        "available": 6300,
+        "boxes": [
+          [
+            62,
+            "warmup",
+            2,
+            6300
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": null,
+        "watermark": 6400,
+        "available": 6400,
+        "boxes": [
+          [
+            63,
+            "warmup",
+            2,
+            6400
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "regular",
+    "offset": 1000,
+    "delta": -100,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 5100,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            6100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": 5200,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": 5300,
+        "watermark": 6200,
+        "available": 6200,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            6200
+          ],
+          [
+            61,
+            "warmup",
+            2,
+            6200
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 6200,
+            "onset_available_at_ms": 6200,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 5400,
+        "watermark": 6300,
+        "available": 6300,
+        "boxes": [
+          [
+            62,
+            "warmup",
+            2,
+            6300
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 5500,
+        "watermark": 6400,
+        "available": 6400,
+        "boxes": [
+          [
+            63,
+            "warmup",
+            2,
+            6400
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "variable",
+    "offset": 1000,
+    "delta": -100,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 14440,
+        "watermark": 6100,
+        "available": 14440,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            14440
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": 14477,
+        "watermark": 6100,
+        "available": 14440,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": 14688,
+        "watermark": 6200,
+        "available": 14688,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            14688
+          ],
+          [
+            61,
+            "warmup",
+            2,
+            14688
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 14688,
+            "onset_available_at_ms": 14688,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 14752,
+        "watermark": 6300,
+        "available": 14752,
+        "boxes": [
+          [
+            62,
+            "warmup",
+            2,
+            14752
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 14895,
+        "watermark": 6400,
+        "available": 14895,
+        "boxes": [
+          [
+            63,
+            "warmup",
+            2,
+            14895
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "absent",
+    "offset": 1000,
+    "delta": -200,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": null,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            6100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": null,
+        "watermark": 6200,
+        "available": 6200,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            6200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": null,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            2,
+            6100
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 6100,
+            "onset_available_at_ms": 6200,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": null,
+        "watermark": 6200,
+        "available": 6200,
+        "boxes": [
+          [
+            61,
+            "warmup",
+            2,
+            6200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": null,
+        "watermark": 6300,
+        "available": 6300,
+        "boxes": [
+          [
+            62,
+            "warmup",
+            2,
+            6300
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": true
+  },
+  {
+    "mode": "regular",
+    "offset": 1000,
+    "delta": -200,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 5100,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            6100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": 5200,
+        "watermark": 6200,
+        "available": 6200,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            6200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": 5300,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            2,
+            6100
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 6100,
+            "onset_available_at_ms": 6200,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 5400,
+        "watermark": 6200,
+        "available": 6200,
+        "boxes": [
+          [
+            61,
+            "warmup",
+            2,
+            6200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 5500,
+        "watermark": 6300,
+        "available": 6300,
+        "boxes": [
+          [
+            62,
+            "warmup",
+            2,
+            6300
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": true
+  },
+  {
+    "mode": "variable",
+    "offset": 1000,
+    "delta": -200,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 14440,
+        "watermark": 6100,
+        "available": 14440,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            14440
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": 14477,
+        "watermark": 6200,
+        "available": 14477,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            14477
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": 14688,
+        "watermark": 6100,
+        "available": 14688,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            2,
+            14688
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 14688,
+            "onset_available_at_ms": 14477,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 14752,
+        "watermark": 6200,
+        "available": 14752,
+        "boxes": [
+          [
+            61,
+            "warmup",
+            2,
+            14752
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 14895,
+        "watermark": 6300,
+        "available": 14895,
+        "boxes": [
+          [
+            62,
+            "warmup",
+            2,
+            14895
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "absent",
+    "offset": 1000,
+    "delta": -200,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": null,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            6100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": null,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": null,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            6200
+          ],
+          [
+            60,
+            "warmup",
+            2,
+            6100
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 6100,
+            "onset_available_at_ms": 6200,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": null,
+        "watermark": 6200,
+        "available": 6200,
+        "boxes": [
+          [
+            61,
+            "warmup",
+            2,
+            6200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": null,
+        "watermark": 6300,
+        "available": 6300,
+        "boxes": [
+          [
+            62,
+            "warmup",
+            2,
+            6300
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": true
+  },
+  {
+    "mode": "regular",
+    "offset": 1000,
+    "delta": -200,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 5100,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            6100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": 5200,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": 5300,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            6200
+          ],
+          [
+            60,
+            "warmup",
+            2,
+            6100
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 6100,
+            "onset_available_at_ms": 6200,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 5400,
+        "watermark": 6200,
+        "available": 6200,
+        "boxes": [
+          [
+            61,
+            "warmup",
+            2,
+            6200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 5500,
+        "watermark": 6300,
+        "available": 6300,
+        "boxes": [
+          [
+            62,
+            "warmup",
+            2,
+            6300
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": true
+  },
+  {
+    "mode": "variable",
+    "offset": 1000,
+    "delta": -200,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 14440,
+        "watermark": 6100,
+        "available": 14440,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            14440
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": 14477,
+        "watermark": 6100,
+        "available": 14440,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": 14688,
+        "watermark": 6100,
+        "available": 14688,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            14688
+          ],
+          [
+            60,
+            "warmup",
+            2,
+            14688
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 14688,
+            "onset_available_at_ms": 14688,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 14752,
+        "watermark": 6200,
+        "available": 14752,
+        "boxes": [
+          [
+            61,
+            "warmup",
+            2,
+            14752
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 14895,
+        "watermark": 6300,
+        "available": 14895,
+        "boxes": [
+          [
+            62,
+            "warmup",
+            2,
+            14895
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "absent",
+    "offset": 1000,
+    "delta": -1000,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": null,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            6100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": null,
+        "watermark": 6200,
+        "available": 6200,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            6200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": null,
+        "watermark": 5300,
+        "available": 5300,
+        "boxes": [
+          [
+            52,
+            "warmup",
+            2,
+            5300
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 5300,
+            "onset_available_at_ms": 6200,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": null,
+        "watermark": 5400,
+        "available": 5400,
+        "boxes": [
+          [
+            53,
+            "warmup",
+            2,
+            5400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": null,
+        "watermark": 5500,
+        "available": 5500,
+        "boxes": [
+          [
+            54,
+            "warmup",
+            2,
+            5500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": true,
+    "invalid": true
+  },
+  {
+    "mode": "regular",
+    "offset": 1000,
+    "delta": -1000,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 5100,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            6100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": 5200,
+        "watermark": 6200,
+        "available": 6200,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            6200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": 5300,
+        "watermark": 5300,
+        "available": 5300,
+        "boxes": [
+          [
+            52,
+            "warmup",
+            2,
+            5300
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 5300,
+            "onset_available_at_ms": 6200,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 5400,
+        "watermark": 5400,
+        "available": 5400,
+        "boxes": [
+          [
+            53,
+            "warmup",
+            2,
+            5400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 5500,
+        "watermark": 5500,
+        "available": 5500,
+        "boxes": [
+          [
+            54,
+            "warmup",
+            2,
+            5500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": true,
+    "invalid": true
+  },
+  {
+    "mode": "variable",
+    "offset": 1000,
+    "delta": -1000,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 14440,
+        "watermark": 6100,
+        "available": 14440,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            14440
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": 14477,
+        "watermark": 6200,
+        "available": 14477,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            14477
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": 14688,
+        "watermark": 5300,
+        "available": 14688,
+        "boxes": [
+          [
+            52,
+            "warmup",
+            2,
+            14688
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 14688,
+            "onset_available_at_ms": 14477,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 14752,
+        "watermark": 5400,
+        "available": 14752,
+        "boxes": [
+          [
+            53,
+            "warmup",
+            2,
+            14752
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 14895,
+        "watermark": 5500,
+        "available": 14895,
+        "boxes": [
+          [
+            54,
+            "warmup",
+            2,
+            14895
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "absent",
+    "offset": 1000,
+    "delta": -1000,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": null,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            6100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": null,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": null,
+        "watermark": 5300,
+        "available": 5300,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            6200
+          ],
+          [
+            52,
+            "warmup",
+            2,
+            5300
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 5300,
+            "onset_available_at_ms": 6200,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": null,
+        "watermark": 5400,
+        "available": 5400,
+        "boxes": [
+          [
+            53,
+            "warmup",
+            2,
+            5400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": null,
+        "watermark": 5500,
+        "available": 5500,
+        "boxes": [
+          [
+            54,
+            "warmup",
+            2,
+            5500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": true,
+    "invalid": true
+  },
+  {
+    "mode": "regular",
+    "offset": 1000,
+    "delta": -1000,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 5100,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            6100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": 5200,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": 5300,
+        "watermark": 5300,
+        "available": 5300,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            6200
+          ],
+          [
+            52,
+            "warmup",
+            2,
+            5300
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 5300,
+            "onset_available_at_ms": 6200,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 5400,
+        "watermark": 5400,
+        "available": 5400,
+        "boxes": [
+          [
+            53,
+            "warmup",
+            2,
+            5400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 5500,
+        "watermark": 5500,
+        "available": 5500,
+        "boxes": [
+          [
+            54,
+            "warmup",
+            2,
+            5500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": true,
+    "invalid": true
+  },
+  {
+    "mode": "variable",
+    "offset": 1000,
+    "delta": -1000,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 14440,
+        "watermark": 6100,
+        "available": 14440,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            14440
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": 14477,
+        "watermark": 6100,
+        "available": 14440,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": 14688,
+        "watermark": 5300,
+        "available": 14688,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            14688
+          ],
+          [
+            52,
+            "warmup",
+            2,
+            14688
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 14688,
+            "onset_available_at_ms": 14688,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 14752,
+        "watermark": 5400,
+        "available": 14752,
+        "boxes": [
+          [
+            53,
+            "warmup",
+            2,
+            14752
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 14895,
+        "watermark": 5500,
+        "available": 14895,
+        "boxes": [
+          [
+            54,
+            "warmup",
+            2,
+            14895
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "absent",
+    "offset": 1000,
+    "delta": 0,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": null,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            6100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": null,
+        "watermark": 6200,
+        "available": 6200,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            6200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": null,
+        "watermark": 6300,
+        "available": 6300,
+        "boxes": [
+          [
+            62,
+            "closed",
+            1,
+            6300
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": null,
+        "watermark": 6400,
+        "available": 6400,
+        "boxes": [
+          [
+            63,
+            "closed",
+            1,
+            6400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": null,
+        "watermark": 6500,
+        "available": 6500,
+        "boxes": [
+          [
+            64,
+            "closed",
+            1,
+            6500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [
+      {
+        "candidate_id": "a08:emg_imu:shadow-session:c1",
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming",
+        "source_path": "a08:causal_streaming:emg_imu",
+        "start_ms": 6100,
+        "end_ms": 6500,
+        "score": 0.6816708754208753,
+        "status": "flushed",
+        "complete": false,
+        "reason": "stream_flushed_before_exit_confirmation",
+        "event_time_ms": 6100,
+        "available_at_ms": 6500,
+        "onset_available_at_ms": 6200,
+        "n_bins": 4,
+        "segment_id": 1,
+        "session_id": "shadow-session",
+        "source_ids": [],
+        "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+      }
+    ],
+    "interrupts": 0,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "regular",
+    "offset": 1000,
+    "delta": 0,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 5100,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            6100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": 5200,
+        "watermark": 6200,
+        "available": 6200,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            6200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": 5300,
+        "watermark": 6300,
+        "available": 6300,
+        "boxes": [
+          [
+            62,
+            "closed",
+            1,
+            6300
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 5400,
+        "watermark": 6400,
+        "available": 6400,
+        "boxes": [
+          [
+            63,
+            "closed",
+            1,
+            6400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 5500,
+        "watermark": 6500,
+        "available": 6500,
+        "boxes": [
+          [
+            64,
+            "closed",
+            1,
+            6500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [
+      {
+        "candidate_id": "a08:emg_imu:shadow-session:c1",
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming",
+        "source_path": "a08:causal_streaming:emg_imu",
+        "start_ms": 6100,
+        "end_ms": 6500,
+        "score": 0.6816708754208753,
+        "status": "flushed",
+        "complete": false,
+        "reason": "stream_flushed_before_exit_confirmation",
+        "event_time_ms": 6100,
+        "available_at_ms": 6500,
+        "onset_available_at_ms": 6200,
+        "n_bins": 4,
+        "segment_id": 1,
+        "session_id": "shadow-session",
+        "source_ids": [],
+        "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+      }
+    ],
+    "interrupts": 0,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "variable",
+    "offset": 1000,
+    "delta": 0,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 14440,
+        "watermark": 6100,
+        "available": 14440,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            14440
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": 14477,
+        "watermark": 6200,
+        "available": 14477,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            14477
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": 14688,
+        "watermark": 6300,
+        "available": 14688,
+        "boxes": [
+          [
+            62,
+            "closed",
+            1,
+            14688
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 14752,
+        "watermark": 6400,
+        "available": 14752,
+        "boxes": [
+          [
+            63,
+            "closed",
+            1,
+            14752
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 14895,
+        "watermark": 6500,
+        "available": 14895,
+        "boxes": [
+          [
+            64,
+            "closed",
+            1,
+            14895
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [
+      {
+        "candidate_id": "a08:emg_imu:shadow-session:c1",
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming",
+        "source_path": "a08:causal_streaming:emg_imu",
+        "start_ms": 6100,
+        "end_ms": 6500,
+        "score": 0.6816708754208753,
+        "status": "flushed",
+        "complete": false,
+        "reason": "stream_flushed_before_exit_confirmation",
+        "event_time_ms": 6100,
+        "available_at_ms": 14895,
+        "onset_available_at_ms": 14477,
+        "n_bins": 4,
+        "segment_id": 1,
+        "session_id": "shadow-session",
+        "source_ids": [],
+        "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+      }
+    ],
+    "interrupts": 0,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "absent",
+    "offset": 1000,
+    "delta": 0,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": null,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            6100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": null,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": null,
+        "watermark": 6300,
+        "available": 6300,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            6200
+          ],
+          [
+            62,
+            "closed",
+            1,
+            6300
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": null,
+        "watermark": 6400,
+        "available": 6400,
+        "boxes": [
+          [
+            63,
+            "closed",
+            1,
+            6400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": null,
+        "watermark": 6500,
+        "available": 6500,
+        "boxes": [
+          [
+            64,
+            "closed",
+            1,
+            6500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [
+      {
+        "candidate_id": "a08:emg_imu:shadow-session:c1",
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming",
+        "source_path": "a08:causal_streaming:emg_imu",
+        "start_ms": 6100,
+        "end_ms": 6500,
+        "score": 0.6816708754208753,
+        "status": "flushed",
+        "complete": false,
+        "reason": "stream_flushed_before_exit_confirmation",
+        "event_time_ms": 6100,
+        "available_at_ms": 6500,
+        "onset_available_at_ms": 6200,
+        "n_bins": 4,
+        "segment_id": 1,
+        "session_id": "shadow-session",
+        "source_ids": [],
+        "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+      }
+    ],
+    "interrupts": 0,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "regular",
+    "offset": 1000,
+    "delta": 0,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 5100,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            6100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": 5200,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": 5300,
+        "watermark": 6300,
+        "available": 6300,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            6200
+          ],
+          [
+            62,
+            "closed",
+            1,
+            6300
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 5400,
+        "watermark": 6400,
+        "available": 6400,
+        "boxes": [
+          [
+            63,
+            "closed",
+            1,
+            6400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 5500,
+        "watermark": 6500,
+        "available": 6500,
+        "boxes": [
+          [
+            64,
+            "closed",
+            1,
+            6500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [
+      {
+        "candidate_id": "a08:emg_imu:shadow-session:c1",
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming",
+        "source_path": "a08:causal_streaming:emg_imu",
+        "start_ms": 6100,
+        "end_ms": 6500,
+        "score": 0.6816708754208753,
+        "status": "flushed",
+        "complete": false,
+        "reason": "stream_flushed_before_exit_confirmation",
+        "event_time_ms": 6100,
+        "available_at_ms": 6500,
+        "onset_available_at_ms": 6200,
+        "n_bins": 4,
+        "segment_id": 1,
+        "session_id": "shadow-session",
+        "source_ids": [],
+        "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+      }
+    ],
+    "interrupts": 0,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "variable",
+    "offset": 1000,
+    "delta": 0,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 14440,
+        "watermark": 6100,
+        "available": 14440,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            14440
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": 14477,
+        "watermark": 6100,
+        "available": 14440,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": 14688,
+        "watermark": 6300,
+        "available": 14688,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            14688
+          ],
+          [
+            62,
+            "closed",
+            1,
+            14688
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 14752,
+        "watermark": 6400,
+        "available": 14752,
+        "boxes": [
+          [
+            63,
+            "closed",
+            1,
+            14752
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 14895,
+        "watermark": 6500,
+        "available": 14895,
+        "boxes": [
+          [
+            64,
+            "closed",
+            1,
+            14895
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [
+      {
+        "candidate_id": "a08:emg_imu:shadow-session:c1",
+        "path_id": "a08:causal_streaming:emg_imu",
+        "mode": "emg_imu",
+        "profile": "causal_streaming",
+        "source_path": "a08:causal_streaming:emg_imu",
+        "start_ms": 6100,
+        "end_ms": 6500,
+        "score": 0.6816708754208753,
+        "status": "flushed",
+        "complete": false,
+        "reason": "stream_flushed_before_exit_confirmation",
+        "event_time_ms": 6100,
+        "available_at_ms": 14895,
+        "onset_available_at_ms": 14688,
+        "n_bins": 4,
+        "segment_id": 1,
+        "session_id": "shadow-session",
+        "source_ids": [],
+        "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+      }
+    ],
+    "interrupts": 0,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "absent",
+    "offset": 1000,
+    "delta": 1000,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": null,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            6100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": null,
+        "watermark": 6200,
+        "available": 6200,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            6200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": null,
+        "watermark": 7300,
+        "available": 7300,
+        "boxes": [
+          [
+            72,
+            "warmup",
+            2,
+            7300
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 7300,
+            "onset_available_at_ms": 6200,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": null,
+        "watermark": 7400,
+        "available": 7400,
+        "boxes": [
+          [
+            73,
+            "warmup",
+            2,
+            7400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": null,
+        "watermark": 7500,
+        "available": 7500,
+        "boxes": [
+          [
+            74,
+            "warmup",
+            2,
+            7500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "regular",
+    "offset": 1000,
+    "delta": 1000,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 5100,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            6100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": 5200,
+        "watermark": 6200,
+        "available": 6200,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            6200
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": 5300,
+        "watermark": 7300,
+        "available": 7300,
+        "boxes": [
+          [
+            72,
+            "warmup",
+            2,
+            7300
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 7300,
+            "onset_available_at_ms": 6200,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 5400,
+        "watermark": 7400,
+        "available": 7400,
+        "boxes": [
+          [
+            73,
+            "warmup",
+            2,
+            7400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 5500,
+        "watermark": 7500,
+        "available": 7500,
+        "boxes": [
+          [
+            74,
+            "warmup",
+            2,
+            7500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "variable",
+    "offset": 1000,
+    "delta": 1000,
+    "swap": false,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 14440,
+        "watermark": 6100,
+        "available": 14440,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            14440
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 51,
+        "arrivalMs": 14477,
+        "watermark": 6200,
+        "available": 14477,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            14477
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 52,
+        "arrivalMs": 14688,
+        "watermark": 7300,
+        "available": 14688,
+        "boxes": [
+          [
+            72,
+            "warmup",
+            2,
+            14688
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 14688,
+            "onset_available_at_ms": 14477,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 14752,
+        "watermark": 7400,
+        "available": 14752,
+        "boxes": [
+          [
+            73,
+            "warmup",
+            2,
+            14752
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 14895,
+        "watermark": 7500,
+        "available": 14895,
+        "boxes": [
+          [
+            74,
+            "warmup",
+            2,
+            14895
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "absent",
+    "offset": 1000,
+    "delta": 1000,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": null,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            6100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": null,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": null,
+        "watermark": 7300,
+        "available": 7300,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            6200
+          ],
+          [
+            72,
+            "warmup",
+            2,
+            7300
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 7300,
+            "onset_available_at_ms": 6200,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": null,
+        "watermark": 7400,
+        "available": 7400,
+        "boxes": [
+          [
+            73,
+            "warmup",
+            2,
+            7400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": null,
+        "watermark": 7500,
+        "available": 7500,
+        "boxes": [
+          [
+            74,
+            "warmup",
+            2,
+            7500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "regular",
+    "offset": 1000,
+    "delta": 1000,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 5100,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            6100
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": 5200,
+        "watermark": 6100,
+        "available": 6100,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": 5300,
+        "watermark": 7300,
+        "available": 7300,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            6200
+          ],
+          [
+            72,
+            "warmup",
+            2,
+            7300
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 7300,
+            "onset_available_at_ms": 6200,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 5400,
+        "watermark": 7400,
+        "available": 7400,
+        "boxes": [
+          [
+            73,
+            "warmup",
+            2,
+            7400
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 5500,
+        "watermark": 7500,
+        "available": 7500,
+        "boxes": [
+          [
+            74,
+            "warmup",
+            2,
+            7500
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  },
+  {
+    "mode": "variable",
+    "offset": 1000,
+    "delta": 1000,
+    "swap": true,
+    "steps": [
+      {
+        "i": 50,
+        "j": 50,
+        "arrivalMs": 14440,
+        "watermark": 6100,
+        "available": 14440,
+        "boxes": [
+          [
+            60,
+            "warmup",
+            1,
+            14440
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 51,
+        "j": 52,
+        "arrivalMs": 14477,
+        "watermark": 6100,
+        "available": 14440,
+        "boxes": [],
+        "events": []
+      },
+      {
+        "i": 52,
+        "j": 51,
+        "arrivalMs": 14688,
+        "watermark": 7300,
+        "available": 14688,
+        "boxes": [
+          [
+            61,
+            "closed",
+            1,
+            14688
+          ],
+          [
+            72,
+            "warmup",
+            2,
+            14688
+          ]
+        ],
+        "events": [
+          {
+            "candidate_id": "a08:emg_imu:shadow-session:c1",
+            "path_id": "a08:causal_streaming:emg_imu",
+            "mode": "emg_imu",
+            "profile": "causal_streaming",
+            "source_path": "a08:causal_streaming:emg_imu",
+            "start_ms": 6100,
+            "end_ms": 6200,
+            "score": 0.6187369729036395,
+            "status": "interrupted",
+            "complete": false,
+            "reason": "continuity_changed:emg;continuity_changed:imu",
+            "event_time_ms": 6100,
+            "available_at_ms": 14688,
+            "onset_available_at_ms": 14688,
+            "n_bins": 1,
+            "segment_id": 1,
+            "session_id": "shadow-session",
+            "source_ids": [],
+            "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+          }
+        ]
+      },
+      {
+        "i": 53,
+        "j": 53,
+        "arrivalMs": 14752,
+        "watermark": 7400,
+        "available": 14752,
+        "boxes": [
+          [
+            73,
+            "warmup",
+            2,
+            14752
+          ]
+        ],
+        "events": []
+      },
+      {
+        "i": 54,
+        "j": 54,
+        "arrivalMs": 14895,
+        "watermark": 7500,
+        "available": 14895,
+        "boxes": [
+          [
+            74,
+            "warmup",
+            2,
+            14895
+          ]
+        ],
+        "events": []
+      }
+    ],
+    "flush": [],
+    "interrupts": 1,
+    "violates_contract": false,
+    "invalid": false
+  }
+]

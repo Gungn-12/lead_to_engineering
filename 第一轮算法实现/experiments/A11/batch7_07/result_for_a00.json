@@ -1,0 +1,218 @@
+{
+  "a11_API_impact_for_A00": "No call signature change. PhaseResolution adds optional next_rep_ref. A00 current chain does not pass next_rep; no effect. If A00 starts passing it, pass A09 active_reps().events (not history/refused) as formal to_record to resolve_phases and the same value to to_a01_records, or omit in serializer. Invalid next_rep now raises PhaseInputError and never closes a rest interval.",
+  "after": {
+    "A09_A10_A13_regression": {
+      "log": "experiments/A11/batch7_07/after_upstream_regression.log",
+      "result": "268 passed in 1.64s"
+    },
+    "A11_group": {
+      "errors": 0,
+      "failures": 0,
+      "junit": "experiments/A11/batch7_07/pytest_results.xml",
+      "passed": 100,
+      "skipped": 0,
+      "time_s": 1.069
+    },
+    "edge_key_io": {
+      "A11_refused_False": {
+        "next_record_valid": true,
+        "nxt": {
+          "available_at_ms": 7600.0,
+          "countable": true,
+          "id": "rep-x",
+          "session_id": null,
+          "set_id": "set-1",
+          "status": "confirmed"
+        },
+        "resolution": "available",
+        "rest": [
+          {
+            "available_at_ms": 7600.0,
+            "before_rep_id": "rep-x",
+            "end_ms": 4500.0,
+            "start_ms": 3630.0,
+            "status": "pending",
+            "valid": true
+          }
+        ]
+      },
+      "A11_refused_True": {
+        "error": "PhaseInputError",
+        "reason": "next_rep_inactive: next_rep status 'retracted' is not an active confirmed leaf"
+      }
+    },
+    "full_repo": "not_run_by_A11 (Codex isolated verification)",
+    "ruff": "passed",
+    "verify_checks": {
+      "A00.config": true,
+      "A00.gap": true,
+      "A00.grid": true,
+      "A00.mag": true,
+      "A00.session": true,
+      "A11.retracted": true,
+      "A11.visible": true,
+      "A17.candidate_equivalence": true,
+      "A17.clock_equivalence": true,
+      "control.clock": true,
+      "control.interrupted": true,
+      "control.normal": true,
+      "control.undeclared": true
+    },
+    "verify_exit": 0,
+    "verify_failed": []
+  },
+  "before": {
+    "a11_group_baseline": "before this repair, batch7_06 evidence: 75 passed; current repair evidence keeps only before verify/edge (not relabelled as current)",
+    "edge_key_io": {
+      "A11_refused_False": {
+        "next_record_valid": true,
+        "nxt": {
+          "available_at_ms": 7600.0,
+          "countable": true,
+          "id": "rep-x",
+          "session_id": null,
+          "set_id": "set-1",
+          "status": "confirmed"
+        },
+        "resolution": "available",
+        "rest": [
+          {
+            "available_at_ms": 4500.0,
+            "before_rep_id": "rep-x",
+            "end_ms": 4500.0,
+            "start_ms": 3630.0,
+            "status": "pending",
+            "valid": true
+          }
+        ]
+      },
+      "A11_refused_True": {
+        "next_record_valid": true,
+        "nxt": {
+          "available_at_ms": 7600.0,
+          "countable": false,
+          "id": "rep-x",
+          "session_id": null,
+          "set_id": "set-1",
+          "status": "retracted"
+        },
+        "resolution": "available",
+        "rest": [
+          {
+            "available_at_ms": 4500.0,
+            "before_rep_id": "rep-x",
+            "end_ms": 4500.0,
+            "start_ms": 3630.0,
+            "status": "pending",
+            "valid": true
+          }
+        ]
+      }
+    },
+    "verify_checks": {
+      "A00.config": false,
+      "A00.gap": false,
+      "A00.grid": false,
+      "A00.mag": false,
+      "A00.session": false,
+      "A11.retracted": false,
+      "A11.visible": false,
+      "A17.candidate_equivalence": true,
+      "A17.clock_equivalence": true,
+      "control.clock": true,
+      "control.interrupted": true,
+      "control.normal": true,
+      "control.undeclared": true
+    },
+    "verify_exit": 1,
+    "verify_failed": [
+      "A11.retracted",
+      "A11.visible",
+      "A00.gap",
+      "A00.grid",
+      "A00.session",
+      "A00.mag",
+      "A00.config"
+    ]
+  },
+  "changed_paths": [
+    "smartmuscle/phase/nextrep.py",
+    "smartmuscle/phase/resolver.py",
+    "smartmuscle/phase/types.py",
+    "tests/unit/A11/test_a11_batch7_07_next_rep.py",
+    "docs/modules/A11.md",
+    "reports/handoff/A11_交接报告.md",
+    "experiments/A11/batch7_07/"
+  ],
+  "config_version": "A11-CFG-B5-R1",
+  "contract_version": "1.0.0",
+  "created_local": "2026-12-22T10:33:05.780861+08:00",
+  "error_codes_verified": [
+    "next_rep_inactive",
+    "next_rep_replaced",
+    "next_rep_not_confirmed",
+    "next_rep_not_countable",
+    "next_rep_lifecycle_incomplete",
+    "next_rep_is_same_rep",
+    "next_rep_session_mismatch",
+    "next_rep_set_mismatch",
+    "next_rep_side_mismatch",
+    "invalid_next_rep_identity",
+    "invalid_next_rep_available_time",
+    "invalid_next_rep_time",
+    "invalid_next_rep_revision",
+    "invalid_next_onset",
+    "next_rep_context_mismatch",
+    "revision_before_available"
+  ],
+  "evidence": {
+    "after_edge": "experiments/A11/batch7_07/after_edge.json",
+    "after_verify": "experiments/A11/batch7_07/after_verify.json",
+    "before_edge": "experiments/A11/batch7_07/before_edge.json",
+    "before_verify": "experiments/A11/batch7_07/before_verify.json",
+    "pytest_log": "experiments/A11/batch7_07/after_a11_group.log",
+    "ruff": "experiments/A11/batch7_07/ruff.log",
+    "upstream_regression": "experiments/A11/batch7_07/after_upstream_regression.log"
+  },
+  "limitations": [
+    "Real current modules with synthetic A09 ledger events/signals; no real capture/video/device/online causal evidence.",
+    "A11 pure function cannot determine whether caller passes an old same-id revision object; caller must use active_reps().events.",
+    "Legacy minimal next_rep without lifecycle/available accepted with start fallback for backwards compatibility; formal A01 record requires lifecycle/available.",
+    "Full repo not run; Codex handles isolated acceptance."
+  ],
+  "module_version": "A11-B7-R1",
+  "positive_control": {
+    "confirmed_record_available_at_ms": 7600.0,
+    "next_record_valid": true,
+    "note": "confirmed truly returns a rest interval; not blanket refusal/delete/fixed delay",
+    "resolution": "available",
+    "rest_interval": [
+      {
+        "available_at_ms": 7600.0,
+        "before_rep_id": "rep-x",
+        "end_ms": 4500.0,
+        "start_ms": 3630.0,
+        "status": "pending",
+        "valid": true
+      }
+    ]
+  },
+  "rerun_condition": "Rerun tests/unit/A11 (100) and A09/A10/A13 (268) and R/verify if A09/A10/A13/A11 tree SHA changes or A00 starts supplying next_rep/revision recomputation.",
+  "role": "A11",
+  "schema_version": "a11.batch7_07.result_for_a00.v1",
+  "task": "batch7_07 定向返修 · 下一次动作有效性与休息段可见时间",
+  "upstream_comparison": {
+    "A09_same_as_batch7_06": true,
+    "A10_same_as_batch7_06": true,
+    "A11_tree_now": "dcbd129a021042ee3b839b87f076d211c5ff30124c180066bf74c52559c2c803",
+    "A11_tree_previous": "497e1dc24415717bb7da38ca4cc760770ee5e8d1eb597c99ffecef1289a36601",
+    "A13_same_as_batch7_06": true
+  },
+  "upstream_snapshot": "experiments/A11/batch7_07/upstream_snapshot.json",
+  "versions_measured": {
+    "A09": "A09-B7-R5",
+    "A10": "A10-B5-R1",
+    "A11": "A11-B7-R1",
+    "A13": "A13-B5-R1"
+  }
+}

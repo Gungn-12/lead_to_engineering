@@ -1,0 +1,170 @@
+{
+  "schema_version": "a18.batch7_retry1.probes.v1",
+  "root": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+  "s1": {
+    "default": {
+      "mutation": null,
+      "request": {
+        "code": "A17_TAKEOVER_BLOCKED_NO_QUALIFIED_PATH",
+        "name": "RuntimeModeError",
+        "message": "[A17_TAKEOVER_BLOCKED_NO_QUALIFIED_PATH] path \"probe\" is not qualified (production qualifiedPaths is empty in 7C)"
+      },
+      "mode": "shadow",
+      "feedback": 0,
+      "rep": 0,
+      "legacy": 0,
+      "readOld": 0
+    },
+    "nonEmptySet": {
+      "constructor_error": {
+        "code": "A17_TEST_QUALIFICATION_OVERRIDE_FORBIDDEN",
+        "name": "RuntimeModeError",
+        "message": "[A17_TEST_QUALIFICATION_OVERRIDE_FORBIDDEN] production qualification is empty; a non-empty qualifiedPaths is rejected outside a testOnly:true harness"
+      },
+      "mode": null,
+      "feedback": 0,
+      "rep": 0,
+      "legacy": 0,
+      "readOld": 0
+    },
+    "mutatedSet": {
+      "mutation": {
+        "code": null,
+        "name": "TypeError",
+        "message": "c.qualifiedPaths.add is not a function"
+      },
+      "request": {
+        "code": "A17_TAKEOVER_BLOCKED_NO_QUALIFIED_PATH",
+        "name": "RuntimeModeError",
+        "message": "[A17_TAKEOVER_BLOCKED_NO_QUALIFIED_PATH] path \"probe\" is not qualified (production qualifiedPaths is empty in 7C)"
+      },
+      "mode": "shadow",
+      "feedback": 0,
+      "rep": 0,
+      "legacy": 0,
+      "readOld": 0
+    }
+  },
+  "s2": {
+    "first_mode": "takeover",
+    "second": {
+      "code": "A17_TAKEOVER_ALREADY_ACTIVE",
+      "name": "RuntimeModeError",
+      "message": "[A17_TAKEOVER_ALREADY_ACTIVE] takeover is already active; repeated takeover is rejected and previousMode is preserved"
+    },
+    "afterSecond": {
+      "mode": "takeover",
+      "previous_mode": "shadow",
+      "feedback": 0,
+      "rep": 0,
+      "legacy": 0,
+      "readOld": 0
+    },
+    "afterRollbackBeforeEmit": {
+      "mode": "shadow",
+      "previous_mode": "closed"
+    },
+    "afterRollback": {
+      "status": {
+        "mode": "shadow",
+        "previous_mode": "closed",
+        "qualified_paths": [
+          "probe"
+        ],
+        "test_only": true,
+        "shadow_session": false,
+        "takeover_path": null,
+        "outlet_calls": {
+          "repetition": 0,
+          "feedback": 0
+        },
+        "transitions": [
+          {
+            "from": "closed",
+            "mode": "shadow",
+            "event": "enable_shadow"
+          },
+          {
+            "from": "shadow",
+            "mode": "takeover",
+            "event": "request_takeover",
+            "path": "probe"
+          },
+          {
+            "from": "closed",
+            "mode": "shadow",
+            "event": "rollback",
+            "reason": "probe-one-rollback",
+            "rolled_back_from": "takeover"
+          }
+        ]
+      },
+      "rolled_back_from": "takeover",
+      "mode": "shadow",
+      "reason": "probe-one-rollback"
+    },
+    "emitRepetition": {
+      "emitted": false,
+      "reason": "not_in_takeover"
+    },
+    "emitFeedback": {
+      "emitted": false,
+      "reason": "not_in_takeover"
+    },
+    "afterRollbackCalls": {
+      "feedback": 0,
+      "rep": 0,
+      "legacy": 0,
+      "readOld": 0
+    },
+    "mode": "shadow"
+  },
+  "s3": {
+    "uncalibrated": {
+      "mode": "emg_imu",
+      "requested_model_mode": "emg_imu_flex",
+      "modelSource": "sibling",
+      "flexPolarity": 1,
+      "boxes": 75,
+      "candidates": 1,
+      "errors": 0
+    },
+    "negative": {
+      "mode": "emg_imu_flex",
+      "requested_model_mode": "emg_imu_flex",
+      "modelSource": "provided",
+      "flexPolarity": -1,
+      "boxes": 75,
+      "candidates": 0,
+      "errors": 0
+    }
+  },
+  "s4": {
+    "absent": {
+      "closed": false,
+      "reason": "residual_box",
+      "watermark_ms": 300
+    },
+    "recovered": {
+      "closed": true,
+      "reason": "closed"
+    },
+    "clockJump": [
+      {
+        "channel": "emg",
+        "first": 1100,
+        "right": 1200
+      },
+      {
+        "channel": "imu",
+        "first": 1100,
+        "right": 1200
+      },
+      {
+        "channel": "flex",
+        "first": 1100,
+        "right": 1200
+      }
+    ]
+  }
+}

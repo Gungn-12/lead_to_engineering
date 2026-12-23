@@ -1,0 +1,71 @@
+{
+ "schema_version": "a18.acceptance.watermark_ledger_sequence.v1",
+ "rule_source": "A18 任务书 §2：重包不推进、乱序留待补齐、缺口/重启/换路重建水位、同段单调、只在同一连续段内推进；跨 session 隔离",
+ "note": "期望由独立状态机语义推演（不是照抄 A01 运行输出）；构造输入见 contracts_acceptance.evaluate CT-08",
+ "generator": "experiments/A18/batch2_round1/build_expected.py",
+ "steps": [
+  {
+   "label": "initial",
+   "status": "initial",
+   "accepted": true,
+   "state_changed": true,
+   "effective_watermark_ms": 500.0
+  },
+  {
+   "label": "duplicate",
+   "status": "duplicate",
+   "accepted": true,
+   "state_changed": false,
+   "effective_watermark_ms": 500.0
+  },
+  {
+   "label": "unchanged",
+   "status": "unchanged",
+   "accepted": true,
+   "state_changed": false,
+   "effective_watermark_ms": 500.0
+  },
+  {
+   "label": "rewound",
+   "status": "rewound",
+   "accepted": false,
+   "state_changed": false,
+   "effective_watermark_ms": 500.0
+  },
+  {
+   "label": "advance",
+   "status": "advance",
+   "accepted": true,
+   "state_changed": true,
+   "effective_watermark_ms": 600.0
+  },
+  {
+   "label": "stale_visibility",
+   "status": "stale_visibility",
+   "accepted": false,
+   "state_changed": false,
+   "effective_watermark_ms": 600.0
+  },
+  {
+   "label": "new_segment",
+   "status": "new_segment",
+   "accepted": true,
+   "state_changed": true,
+   "effective_watermark_ms": 400.0
+  },
+  {
+   "label": "stale_segment",
+   "status": "stale_segment",
+   "accepted": false,
+   "state_changed": false,
+   "effective_watermark_ms": 400.0
+  },
+  {
+   "label": "other_session",
+   "status": "initial",
+   "accepted": true,
+   "state_changed": true,
+   "effective_watermark_ms": 600.0
+  }
+ ]
+}

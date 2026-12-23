@@ -1,0 +1,16 @@
+EIF paired 95% interval TCN_end minus A08 (pp) 100 [-42.73467796 -31.18557728]
+EIF paired 95% interval TCN_pair minus A08 (pp) 100 [-35.89348523 -23.85617617]
+EIF paired 95% interval TCN_pair_left minus A08 (pp) 100 [-13.58819896  -3.2165762 ]
+EIF paired 95% interval TCN_end minus A08 (pp) 500 [-13.97718564  -8.94098595]
+EIF paired 95% interval TCN_pair minus A08 (pp) 500 [0.18811717 3.92714322]
+EIF paired 95% interval TCN_pair_left minus A08 (pp) 500 [0.18811717 3.92714322]
+MAE on historical subset 3106 A11        13.457824
+TCN_end    50.009659
+dtype: float64                       A11         TCN_end     
+                     mean size       mean size
+exercise                                      
+bench            7.144262  610  50.567213  610
+curl            37.423567  628  47.331210  628
+fly              7.712480  633  51.371248  633
+lateral_raise    7.680511  626  50.252396  626
+shoulder_press   6.978654  609  50.548440  609

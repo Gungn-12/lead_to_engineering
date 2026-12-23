@@ -1,0 +1,132 @@
+{
+  "schema_version": "a17.repair1.loss_80ms_compare.v1",
+  "delivery_version": "A17-B7C-REPAIR1",
+  "source": {
+    "path": "../05_训练数据与评估/五动作成品数据与评估/成品输出/curl/SIM01/device_reencoded.log",
+    "packets": 4500,
+    "interval_ms": 80,
+    "dropped_index": 100,
+    "dropped_block_range_ms": [
+      8000,
+      8080
+    ]
+  },
+  "normal": {
+    "packets": 4500,
+    "stats": {
+      "blocksDecoded": 4500,
+      "decodeErrors": 0,
+      "acceptedSteps": 4500,
+      "duplicateSteps": 0,
+      "sessionMismatchSteps": 0,
+      "boxes": 3600,
+      "candidates": 35,
+      "ledgerWrites": 0,
+      "countWrites": 0,
+      "promptWrites": 0,
+      "audioCalls": 0
+    },
+    "coverage_complete": true,
+    "watermark_ms": 360000,
+    "n_gaps": 0,
+    "box_8000_8080_emg_imu": {
+      "box_start_ms": 8000,
+      "box_end_ms": 8080,
+      "closed": true,
+      "reason": "closed",
+      "watermark_ms": 360000,
+      "available_at_ms": 360000,
+      "required_channels": [
+        "emg",
+        "imu"
+      ],
+      "as_of_ms": null
+    },
+    "gaps_first3": []
+  },
+  "lost": {
+    "packets": 4499,
+    "stats": {
+      "blocksDecoded": 4499,
+      "decodeErrors": 0,
+      "acceptedSteps": 4496,
+      "duplicateSteps": 0,
+      "sessionMismatchSteps": 0,
+      "boxes": 3599,
+      "candidates": 35,
+      "ledgerWrites": 0,
+      "countWrites": 0,
+      "promptWrites": 0,
+      "audioCalls": 0
+    },
+    "coverage_complete": true,
+    "watermark_ms": 360000,
+    "n_gaps": 3,
+    "box_8000_8080_emg_imu": {
+      "box_start_ms": 8000,
+      "box_end_ms": 8080,
+      "closed": false,
+      "reason": "residual_box",
+      "watermark_ms": 360000,
+      "available_at_ms": 360000,
+      "required_channels": [
+        "emg",
+        "imu"
+      ],
+      "as_of_ms": null
+    },
+    "gaps_first3": [
+      {
+        "channel": "emg",
+        "stream_id": "shadow-session:emg:s1",
+        "clock_segment_id": "shadow-session:clock:0",
+        "continuity_id": "shadow-session:emg:c1",
+        "next_continuity_id": "shadow-session:emg:c2",
+        "start_ms": 8000,
+        "end_ms": 8080,
+        "start_sample_index": 4000,
+        "end_sample_index": 4040,
+        "reason": "packet_loss",
+        "confirmed": true
+      },
+      {
+        "channel": "imu",
+        "stream_id": "shadow-session:imu:s1",
+        "clock_segment_id": "shadow-session:clock:0",
+        "continuity_id": "shadow-session:imu:c1",
+        "next_continuity_id": "shadow-session:imu:c2",
+        "start_ms": 8000,
+        "end_ms": 8080,
+        "start_sample_index": 800,
+        "end_sample_index": 808,
+        "reason": "packet_loss",
+        "confirmed": true
+      },
+      {
+        "channel": "flex",
+        "stream_id": "shadow-session:flex:s1",
+        "clock_segment_id": "shadow-session:clock:0",
+        "continuity_id": "shadow-session:flex:c1",
+        "next_continuity_id": "shadow-session:flex:c2",
+        "start_ms": 8000,
+        "end_ms": 8080,
+        "start_sample_index": 400,
+        "end_sample_index": 404,
+        "reason": "packet_loss",
+        "confirmed": true
+      }
+    ]
+  },
+  "comparison": {
+    "normal_box_closed": true,
+    "lost_box_closed": false,
+    "lost_box_reason": "residual_box",
+    "boxes_difference": 1,
+    "candidates_difference": 0,
+    "both_watermark_360000": true,
+    "both_coverage_complete": true,
+    "normal_gaps": 0,
+    "lost_gaps": 3,
+    "all_zero_writes": true
+  }
+}

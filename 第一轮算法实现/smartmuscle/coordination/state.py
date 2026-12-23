@@ -7,10 +7,14 @@ owns committed counts and group records.
 
 Only finalized receipts should be handed to A09.  Before the T3 wait expires
 an event is a draft suggestion; ``advance_watermark`` or ``finalize_set``
-returns stable receipt IDs for replay.  A late event (T4) is accepted,
-triggers a new deterministic pairing version and marks ``requires_replay``;
-A09 must then rebuild its set from the complete event/receipt history because
-its current evidence store has no receipt-retraction API.
+returns stable receipt IDs for replay.  ``new_receipts`` is an incremental
+delta for that update, never a substitute for the complete current set.
+After a T4 revision, first sync the revised leaf into A09 and then hand the
+full ``snapshot().finalized_receipts`` to A09's replan/replace-existing
+entry; A09 alone owns counts.  ``requires_replay`` is emitted when a newly
+settled result replaces or withdraws a previously settled matched pair; it
+is not emitted for a pure addition, a version-only change or a no-op, and is
+never a count or a fresh-receipt signal.
 """
 
 from __future__ import annotations
@@ -146,6 +150,9 @@ class CoordinationLedger:
         self._finalized_set = False
         self._finalized_pairing: PairingResult | None = None
         self._emitted_ids: set[str] = set()
+        # Last settled (finalized) match set, not a cumulative history of every
+        # match ever seen.  A replay alert is emitted only when a newly settled
+        # result drops/replaces a member pair from this previous baseline.
         self._emitted_matches: set[tuple[str, int, str, int]] = set()
         self._generation = 0
 
@@ -213,7 +220,16 @@ class CoordinationLedger:
         notes: tuple[str, ...] = (),
         new_status: str | None = None,
     ) -> CoordinationUpdate:
-        """Compute a new finalized receipt delta if a finalization boundary exists."""
+        """Compute a new finalized receipt delta if a finalization boundary exists.
+
+        ``requires_replay`` is based on the previously settled match set versus
+        the newly settled one: replacing/removing a previously settled member
+        pair alerts; a pure addition or a version-only change does not.  The
+        baseline is replaced (not accumulated) after each comparison so later
+        no-op updates remain silent, while a real next reassignment alerts
+        again.  ``reset_stream`` intentionally keeps the baseline because old
+        receipts remain offered; session/set/reset boundaries clear it.
+        """
 
         new_receipts: list[dict[str, Any]] = []
         notes_list = list(notes)
@@ -248,13 +264,18 @@ class CoordinationLedger:
                 (m.left_id, m.left_revision, m.right_id, m.right_revision)
                 for m in result.matches
             }
-            if self._emitted_matches and not self._emitted_matches.issubset(
+            previous_settled_matches = self._emitted_matches
+            if previous_settled_matches and not previous_settled_matches.issubset(
                 new_matches
             ):
                 notes_list.append(
                     "requires_replay: prior matched receipt membership changed"
                 )
-            self._emitted_matches.update(new_matches)
+            # Replace, do not union, so later no-op updates compare against the
+            # same settled baseline and do not repeat the alert.  Keep this
+            # baseline across reset_stream (its old receipts remain offered);
+            # _switch_reset clears it for a new session/set/reset.
+            self._emitted_matches = new_matches
             if new_receipts and new_status not in ("watermark", "finalize_set"):
                 notes_list.append("new_finalized_receipts_available")
             changed = changed or bool(new_receipts)
@@ -458,8 +479,23 @@ class CoordinationLedger:
         ``None`` is the explicit set end and finalizes every currently
         accepted event (no further unknown real-time arrival can be waited
         for).  A numeric watermark may not move backward within a continuity;
-        use ``reset_stream`` for a new continuity.  The returned
-        ``new_receipts`` are the only receipt records to hand to A09.
+        use ``reset_stream`` for a new continuity.
+
+        The returned ``new_receipts`` is only this call's incremental receipt
+        delta (it may be empty while a finalized snapshot still exists, and it
+        need not contain unchanged groups).  It cannot replace a full A09
+        snapshot.  Before any finalized result, empty receipts mean "not
+        settled", not "withdraw pairing".  A partially mature snapshot has
+        non-empty ``pending_event_ids`` and only covers the mature subset.
+        To replace A09 relations after a T4 revision: sync the revised A09
+        leaf first, then submit ``snapshot().finalized_receipts`` in full via
+        A09's replan / ``replace_existing=True`` entry.  A deliberately
+        withdrawn pairing is represented by a settled snapshot whose complete
+        set contains no paired receipt, not by an unset/reset finalization.
+        After ``reset_stream`` wait for the next settled watermark; never send
+        an empty snapshot merely because ``finalized_pairing is None``.  A09
+        remains the sole owner of counts; never recount because a replay alert
+        appears.
         """
 
         if watermark_ms is None:
@@ -509,6 +545,14 @@ class CoordinationLedger:
         from the complete retained event set rather than pairing by ordinal.
         ``stream_ids`` is recorded only as a caller label; no event is deleted
         and no missing event is fabricated.
+
+        This leaves ``finalized_pairing=None`` and ``finalized_receipts=()``
+        until re-settlement: that is a waiting state, not an active withdrawal
+        and not an empty full snapshot to submit to A09.  The last settled
+        match baseline is kept so re-settlement with the same members stays
+        silent, while re-settlement after a changed revision can still emit
+        the required ``requires_replay`` alert.  Emitted receipt IDs remain
+        deduplicated across the reset.
         """
 
         if not isinstance(reason, str) or not reason:

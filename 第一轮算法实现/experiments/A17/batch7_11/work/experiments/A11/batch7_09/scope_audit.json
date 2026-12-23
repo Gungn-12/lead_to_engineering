@@ -1,0 +1,342 @@
+{
+  "a11_changed_paths": [
+    {
+      "mtime": "2026-12-23T03:35:16.461252+08:00",
+      "path": "docs/modules/A11.md",
+      "size": 40859
+    },
+    {
+      "mtime": "2026-12-23T03:35:56.110285+08:00",
+      "path": "experiments/A11/batch7_09/README.md",
+      "size": 3363
+    },
+    {
+      "mtime": "2026-12-23T03:33:54.833351+08:00",
+      "path": "experiments/A11/batch7_09/after_a11_group.log",
+      "size": 333
+    },
+    {
+      "mtime": "2026-12-23T03:33:58.321573+08:00",
+      "path": "experiments/A11/batch7_09/after_insert.exit",
+      "size": 2
+    },
+    {
+      "mtime": "2026-12-23T03:33:58.293897+08:00",
+      "path": "experiments/A11/batch7_09/after_insert.jsonl",
+      "size": 420
+    },
+    {
+      "mtime": "2026-12-23T03:33:58.034048+08:00",
+      "path": "experiments/A11/batch7_09/after_insert.stderr",
+      "size": 0
+    },
+    {
+      "mtime": "2026-12-23T03:32:12.032229+08:00",
+      "path": "experiments/A11/batch7_09/after_prelim_insert.jsonl",
+      "size": 420
+    },
+    {
+      "mtime": "2026-12-23T03:32:11.772173+08:00",
+      "path": "experiments/A11/batch7_09/after_prelim_insert.stderr",
+      "size": 0
+    },
+    {
+      "mtime": "2026-12-23T03:32:12.338734+08:00",
+      "path": "experiments/A11/batch7_09/after_prelim_replace.jsonl",
+      "size": 629
+    },
+    {
+      "mtime": "2026-12-23T03:32:12.071122+08:00",
+      "path": "experiments/A11/batch7_09/after_prelim_replace.stderr",
+      "size": 0
+    },
+    {
+      "mtime": "2026-12-23T03:32:12.721985+08:00",
+      "path": "experiments/A11/batch7_09/after_prelim_session.json",
+      "size": 1268
+    },
+    {
+      "mtime": "2026-12-23T03:32:12.420959+08:00",
+      "path": "experiments/A11/batch7_09/after_prelim_session.stderr",
+      "size": 0
+    },
+    {
+      "mtime": "2026-12-23T03:33:58.627634+08:00",
+      "path": "experiments/A11/batch7_09/after_replace.exit",
+      "size": 2
+    },
+    {
+      "mtime": "2026-12-23T03:33:58.596738+08:00",
+      "path": "experiments/A11/batch7_09/after_replace.jsonl",
+      "size": 629
+    },
+    {
+      "mtime": "2026-12-23T03:33:58.322465+08:00",
+      "path": "experiments/A11/batch7_09/after_replace.stderr",
+      "size": 0
+    },
+    {
+      "mtime": "2026-12-23T03:33:58.955452+08:00",
+      "path": "experiments/A11/batch7_09/after_session.exit",
+      "size": 2
+    },
+    {
+      "mtime": "2026-12-23T03:33:58.913110+08:00",
+      "path": "experiments/A11/batch7_09/after_session.json",
+      "size": 1268
+    },
+    {
+      "mtime": "2026-12-23T03:33:58.628547+08:00",
+      "path": "experiments/A11/batch7_09/after_session.stderr",
+      "size": 0
+    },
+    {
+      "mtime": "2026-12-23T03:33:59.294844+08:00",
+      "path": "experiments/A11/batch7_09/after_spec_ledger.exit",
+      "size": 2
+    },
+    {
+      "mtime": "2026-12-23T03:33:59.252734+08:00",
+      "path": "experiments/A11/batch7_09/after_spec_ledger.jsonl",
+      "size": 1961
+    },
+    {
+      "mtime": "2026-12-23T03:33:59.253715+08:00",
+      "path": "experiments/A11/batch7_09/after_spec_ledger.stderr",
+      "size": 1475
+    },
+    {
+      "mtime": "2026-12-23T03:33:58.016979+08:00",
+      "path": "experiments/A11/batch7_09/after_upstream_regression.log",
+      "size": 356
+    },
+    {
+      "mtime": "2026-12-23T03:34:04.899674+08:00",
+      "path": "experiments/A11/batch7_09/after_verify.exit",
+      "size": 2
+    },
+    {
+      "mtime": "2026-12-23T03:34:04.895731+08:00",
+      "path": "experiments/A11/batch7_09/after_verify.json",
+      "size": 704
+    },
+    {
+      "mtime": "2026-12-23T03:34:00.954784+08:00",
+      "path": "experiments/A11/batch7_09/after_verify.stderr",
+      "size": 0
+    },
+    {
+      "mtime": "2026-12-23T03:34:53.607978+08:00",
+      "path": "experiments/A11/batch7_09/after_verify08.exit",
+      "size": 2
+    },
+    {
+      "mtime": "2026-12-23T03:34:53.604730+08:00",
+      "path": "experiments/A11/batch7_09/after_verify08.json",
+      "size": 943
+    },
+    {
+      "mtime": "2026-12-23T03:34:07.399527+08:00",
+      "path": "experiments/A11/batch7_09/after_verify08.stderr",
+      "size": 0
+    },
+    {
+      "mtime": "2026-12-23T03:35:42.301912+08:00",
+      "path": "experiments/A11/batch7_09/after_verify_b7_07.exit",
+      "size": 2
+    },
+    {
+      "mtime": "2026-12-23T03:35:42.297999+08:00",
+      "path": "experiments/A11/batch7_09/after_verify_b7_07.json",
+      "size": 485
+    },
+    {
+      "mtime": "2026-12-23T03:35:38.709859+08:00",
+      "path": "experiments/A11/batch7_09/after_verify_b7_07.stderr",
+      "size": 0
+    },
+    {
+      "mtime": "2026-12-23T03:30:30.545425+08:00",
+      "path": "experiments/A11/batch7_09/before_a11_group.log",
+      "size": 340
+    },
+    {
+      "mtime": "2026-12-23T03:30:38.132274+08:00",
+      "path": "experiments/A11/batch7_09/before_insert.exit",
+      "size": 2
+    },
+    {
+      "mtime": "2026-12-23T03:30:38.087140+08:00",
+      "path": "experiments/A11/batch7_09/before_insert.jsonl",
+      "size": 440
+    },
+    {
+      "mtime": "2026-12-23T03:30:37.790193+08:00",
+      "path": "experiments/A11/batch7_09/before_insert.stderr",
+      "size": 0
+    },
+    {
+      "mtime": "2026-12-23T03:30:30.230831+08:00",
+      "path": "experiments/A11/batch7_09/before_pytest_results.xml",
+      "size": 17537
+    },
+    {
+      "mtime": "2026-12-23T03:30:38.547583+08:00",
+      "path": "experiments/A11/batch7_09/before_replace.exit",
+      "size": 2
+    },
+    {
+      "mtime": "2026-12-23T03:30:38.511783+08:00",
+      "path": "experiments/A11/batch7_09/before_replace.jsonl",
+      "size": 646
+    },
+    {
+      "mtime": "2026-12-23T03:30:38.133163+08:00",
+      "path": "experiments/A11/batch7_09/before_replace.stderr",
+      "size": 0
+    },
+    {
+      "mtime": "2026-12-23T03:30:38.900958+08:00",
+      "path": "experiments/A11/batch7_09/before_session.exit",
+      "size": 2
+    },
+    {
+      "mtime": "2026-12-23T03:30:38.845826+08:00",
+      "path": "experiments/A11/batch7_09/before_session.json",
+      "size": 1250
+    },
+    {
+      "mtime": "2026-12-23T03:30:38.548497+08:00",
+      "path": "experiments/A11/batch7_09/before_session.stderr",
+      "size": 0
+    },
+    {
+      "mtime": "2026-12-23T03:30:39.264764+08:00",
+      "path": "experiments/A11/batch7_09/before_spec_ledger.exit",
+      "size": 2
+    },
+    {
+      "mtime": "2026-12-23T03:30:39.236654+08:00",
+      "path": "experiments/A11/batch7_09/before_spec_ledger.jsonl",
+      "size": 2730
+    },
+    {
+      "mtime": "2026-12-23T03:30:38.901736+08:00",
+      "path": "experiments/A11/batch7_09/before_spec_ledger.stderr",
+      "size": 0
+    },
+    {
+      "mtime": "2026-12-23T03:30:36.105444+08:00",
+      "path": "experiments/A11/batch7_09/before_verify.exit",
+      "size": 2
+    },
+    {
+      "mtime": "2026-12-23T03:30:36.099596+08:00",
+      "path": "experiments/A11/batch7_09/before_verify.json",
+      "size": 857
+    },
+    {
+      "mtime": "2026-12-23T03:30:32.286824+08:00",
+      "path": "experiments/A11/batch7_09/before_verify.stderr",
+      "size": 0
+    },
+    {
+      "mtime": "2026-12-23T03:31:25.412833+08:00",
+      "path": "experiments/A11/batch7_09/before_verify08.exit",
+      "size": 2
+    },
+    {
+      "mtime": "2026-12-23T03:31:25.409813+08:00",
+      "path": "experiments/A11/batch7_09/before_verify08.json",
+      "size": 943
+    },
+    {
+      "mtime": "2026-12-23T03:30:41.857254+08:00",
+      "path": "experiments/A11/batch7_09/before_verify08.stderr",
+      "size": 0
+    },
+    {
+      "mtime": "2026-12-23T03:33:54.631431+08:00",
+      "path": "experiments/A11/batch7_09/pytest_results.xml",
+      "size": 18922
+    },
+    {
+      "mtime": "2026-12-23T03:35:51.114942+08:00",
+      "path": "experiments/A11/batch7_09/result_for_a00.json",
+      "size": 12813
+    },
+    {
+      "mtime": "2026-12-23T03:34:57.417891+08:00",
+      "path": "experiments/A11/batch7_09/ruff.log",
+      "size": 35
+    },
+    {
+      "mtime": "2026-12-23T03:35:35.356434+08:00",
+      "path": "experiments/A11/batch7_09/upstream_snapshot.json",
+      "size": 9303
+    },
+    {
+      "mtime": "2026-12-23T03:35:28.093567+08:00",
+      "path": "reports/handoff/A11_交接报告.md",
+      "size": 100086
+    },
+    {
+      "mtime": "2026-12-23T03:32:51.537134+08:00",
+      "path": "smartmuscle/phase/nextrep.py",
+      "size": 11184
+    },
+    {
+      "mtime": "2026-12-23T03:33:01.788909+08:00",
+      "path": "smartmuscle/phase/resolver.py",
+      "size": 31245
+    },
+    {
+      "mtime": "2026-12-23T03:33:45.051209+08:00",
+      "path": "smartmuscle/phase/state.py",
+      "size": 26618
+    },
+    {
+      "mtime": "2026-12-23T03:32:54.128959+08:00",
+      "path": "smartmuscle/phase/types.py",
+      "size": 15630
+    },
+    {
+      "mtime": "2026-12-23T03:34:55.784616+08:00",
+      "path": "tests/unit/A11/test_a11_batch7_09_ledger_association.py",
+      "size": 17018
+    }
+  ],
+  "authorized_paths": [
+    "smartmuscle/phase/",
+    "tests/unit/A11/",
+    "experiments/A11/batch7_09/",
+    "docs/modules/A11.md",
+    "reports/handoff/A11_交接报告.md"
+  ],
+  "cutoff": "2026-12-23T03:25:00+08:00",
+  "notes": [
+    "A11 只改 smartmuscle/phase、tests/unit/A11、experiments/A11/batch7_09、docs/modules/A11.md、reports/handoff/A11_交接报告.md。",
+    "reports/codex_review 与 reports/repair09 只读；verify08 原样副本在 D/review_copy_08。",
+    "输出与临时目录均在 D；TMPDIR=D/tmp（pytest临时目录已清理）。",
+    "未联网、未安装、未起代理、未 Git 提交。"
+  ],
+  "observed_concurrent_other_roles": {
+    "count": 104,
+    "groups": {
+      "deployment": 3,
+      "experiments/A00": 37,
+      "experiments/A17": 57,
+      "reports/repair09": 3,
+      "smartmuscle": 1,
+      "tests/pipeline": 1,
+      "tests/unit": 2
+    },
+    "note": "同窗口有 A00/A17 并行改动；A11 未改也未回滚。"
+  },
+  "persistent_outside_scope_writes": [],
+  "review_and_tasksets_readonly": true,
+  "role": "A11",
+  "schema_version": "a11.batch7_09.scope_audit.v1",
+  "scope_ok": true,
+  "task": "batch7_09 并行补修 · 下一动作替代、迟到插入与会话校验"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "10_source_snapshot_after_check",
+  "argv": [
+    "shasum",
+    "-a",
+    "256",
+    "-c",
+    "experiments/A16/batch7_13/source_snapshot.sha256"
+  ],
+  "command": "cd /Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现 && TMPDIR=/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A16/batch7_13/tmp PYTHONDONTWRITEBYTECODE=1 shasum -a 256 -c experiments/A16/batch7_13/source_snapshot.sha256",
+  "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+  "started_at": "2026-12-23T09:19:15+08:00",
+  "ended_at": "2026-12-23T09:19:15+08:00",
+  "exit_code": 0,
+  "expected_exit": 0,
+  "ok": true,
+  "stdout_path": "experiments/A16/batch7_13/commands/10_source_snapshot_after_check.stdout",
+  "stderr_path": "experiments/A16/batch7_13/commands/10_source_snapshot_after_check.stderr",
+  "stdout_bytes": 867,
+  "stderr_bytes": 0
+}

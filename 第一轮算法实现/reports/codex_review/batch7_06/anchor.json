@@ -1,0 +1,46 @@
+{
+  "verify": {
+    "schema_version": "a00.batch7_prepare.verification_result.v1",
+    "all_checks_ok": false,
+    "checks": {
+      "fixed_replay_input_sha_matches_expected_pointer": true,
+      "decode_matches_current_python": true,
+      "a07_filter_matches_current_python": true,
+      "a10_whole_session_features_and_classification_match": true,
+      "a08_7_modes_match_current_python": true,
+      "downstream_anchors_still_match": false,
+      "source_model_inventory_matches_current_disk": true,
+      "contract_dependency_status_matches_current_environment": true,
+      "inventory_all_weight_hashes_match": true,
+      "inventory_all_card_hashes_match": true,
+      "inventory_no_missing_files": true,
+      "a10_freeze_critical_artifacts_all_match": true,
+      "a19_not_included": true
+    },
+    "input_sha256": "2de1a327644a59836459bd6934f0e543a1f1c4e23e4a3f040cfa6370842589d1",
+    "model_weights_checked": 546,
+    "a08_modes": 7
+  },
+  "diff": [
+    [
+      "/a16_prompt_reference_write_order/round2_versions/algorithm",
+      "A16-B6-R2",
+      "A16-B7FIX-R4"
+    ],
+    [
+      "/a16_prompt_reference_write_order/round2_versions/config",
+      "A16-CFG-B6-R2",
+      "A16-CFG-B7FIX-R4"
+    ],
+    [
+      "/a16_prompt_reference_write_order/round2_versions/module",
+      "A16-B6-R2",
+      "A16-B7FIX-R4"
+    ],
+    [
+      "/a16_prompt_reference_write_order/source_round2_evidence_sha256",
+      "8c98f55bf91ca948cf62f21df25e0297b6f5732eec4bae8629f0a62fae9a6fca",
+      "0ab90c363525c14533b2b26f1a17402779e38949d33bc638a8d21eb94201d9aa"
+    ]
+  ]
+}

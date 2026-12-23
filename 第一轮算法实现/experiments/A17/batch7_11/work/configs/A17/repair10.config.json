@@ -1,0 +1,48 @@
+{
+ "schema_version": "a17.batch7_10.repair10.config.v1",
+ "role": "A17",
+ "delivery_version": "A17-B7C-REPAIR10-R1",
+ "date": "2026-12-23",
+ "scope": "batch7_10 Standards 1-2 only: u32-nearest pending release + interrupted candidate visibility; D2 deferred",
+ "review": "reports/codex_review/batch7_10/三角色补修验收.md",
+ "changed": [
+  "deployment/src/ingest_state.mjs",
+  "deployment/src/detector_stream.mjs"
+ ],
+ "fix": {
+  "Standards1": "_nearestPendingSeq uses u32 modular forward distance from expected_seq (not Math.min raw); _releaseOnePending for full-window/expire; stale/ambiguous discarded with diagnostics; no large gap from old block.",
+  "Standards2": "_softResetPath/_finishActiveInterrupted accept evidence availableAtMs; pushIngest passes max accepted entries availability; no fixed +100ms; physical boundaries/even_time/onset/reason preserved."
+ },
+ "checks": {
+  "new_regressions": "5/5",
+  "node_tests": "129/129",
+  "pytest": "54 passed",
+  "gap_passed": "12/12",
+  "early_interrupted": "ordered0/swapped0",
+  "check": "15/15",
+  "order36": "36/36",
+  "seq36": "36/36",
+  "start45": "45/45",
+  "clock30": "30/30",
+  "verify10_failed": [],
+  "verify09_failed": [],
+  "verify08_failed": [],
+  "replay100": "100/100 450000 packets 360000 boxes 3165 candidates 0 err/write",
+  "rollback_mode": "30/30",
+  "round3": "18/18",
+  "round2": "33/33",
+  "7a": "86/86",
+  "7b": "29/29",
+  "7c": "23/23",
+  "export": "16/16"
+ },
+ "evidence": "experiments/A17/batch7_10",
+ "qualified_takeover_paths": [],
+ "production_takeover_enabled": false,
+ "deferred": [
+  "D2 chain integration",
+  "A17-01 full chain",
+  "A18/A19",
+  "real device/video/audio"
+ ]
+}

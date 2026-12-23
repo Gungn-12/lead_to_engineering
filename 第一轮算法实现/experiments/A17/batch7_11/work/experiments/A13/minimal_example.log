@@ -1,0 +1,408 @@
+{
+  "note": "synthetic one-rep curl; deterministic; no real video/keypoint data",
+  "input": {
+    "n_frames": 37,
+    "view": "side",
+    "side": "right",
+    "rep": {
+      "rep_id": "rep-0",
+      "start_ms": 0.0,
+      "end_ms": 1200.0,
+      "variant": "full",
+      "predicted_class": "curl",
+      "status": "confirmed"
+    },
+    "target": {
+      "target_id": "tgt-curl-full-right-v1",
+      "action": "curl",
+      "variant": "full",
+      "side": "right",
+      "metric": "elbow_angle_deg",
+      "unit": "deg",
+      "comparator": "range",
+      "target_low": 105.0,
+      "target_high": 135.0,
+      "tolerance": 3.0,
+      "start": {
+        "low": 155.0,
+        "high": 175.0
+      },
+      "end": {
+        "low": 40.0,
+        "high": 55.0
+      },
+      "start_tolerance": 3.0,
+      "end_tolerance": 3.0,
+      "confirmed": true,
+      "confirmed_by": "A16",
+      "reference_id": "ref-snap-synth-1"
+    }
+  },
+  "extract_trajectory": {
+    "trajectory_id": "traj-r-35d1b2a22d",
+    "n_frames": 37,
+    "t_ms": [
+      0.0,
+      33.333333333333336,
+      66.66666666666667,
+      100.0,
+      133.33333333333334,
+      166.66666666666666,
+      200.0,
+      233.33333333333334,
+      266.6666666666667,
+      300.0,
+      333.3333333333333,
+      366.6666666666667,
+      400.0,
+      433.3333333333333,
+      466.6666666666667,
+      500.0,
+      533.3333333333334,
+      566.6666666666666,
+      600.0,
+      633.3333333333334,
+      666.6666666666666,
+      700.0,
+      733.3333333333334,
+      766.6666666666666,
+      800.0,
+      833.3333333333334,
+      866.6666666666666,
+      900.0,
+      933.3333333333334,
+      966.6666666666666,
+      1000.0,
+      1033.3333333333333,
+      1066.6666666666667,
+      1100.0,
+      1133.3333333333333,
+      1166.6666666666667,
+      1200.0
+    ],
+    "elbow_angle_deg": [
+      165.0,
+      164.08846518073247,
+      161.3815572471545,
+      156.96152422706632,
+      150.96266658713867,
+      143.56725658119237,
+      135.00000000000003,
+      125.5212085995401,
+      115.41889066001582,
+      105.00000000000001,
+      94.58110933998418,
+      84.4787914004599,
+      75.00000000000001,
+      66.43274341880763,
+      59.03733341286132,
+      53.03847577293372,
+      48.618442752845546,
+      45.91153481926753,
+      45.00000000000003,
+      45.91153481926753,
+      48.618442752845546,
+      53.03847577293371,
+      59.03733341286131,
+      66.43274341880763,
+      74.99999999999997,
+      84.4787914004599,
+      94.58110933998418,
+      104.99999999999999,
+      115.41889066001579,
+      125.5212085995401,
+      135.00000000000003,
+      143.56725658119234,
+      150.96266658713867,
+      156.96152422706632,
+      161.3815572471545,
+      164.08846518073247,
+      165.0
+    ],
+    "visible": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "confidence": [
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95,
+      0.95
+    ],
+    "view": "side",
+    "projection": "sagittal",
+    "side": "right",
+    "qualified": true,
+    "source_ids": [
+      "video-cam-1"
+    ],
+    "version": "A13-B5-R1"
+  },
+  "visual_candidates": {
+    "status": "available",
+    "signal": "elbow_angle_deg",
+    "n_candidates": 1,
+    "candidates": [
+      {
+        "id": "vc-r-elb-0-1200000-9b9ea5e4",
+        "start_ms": 0.0,
+        "end_ms": 1200.0,
+        "score": 0.95,
+        "status": "tentative",
+        "countable": false,
+        "evidence_ids": [
+          "vc-r-elb-0-1200000-9b9ea5e4-ev"
+        ]
+      }
+    ],
+    "turns": [
+      {
+        "time_ms": 600.0,
+        "elbow_angle_deg": 45.00000000000003,
+        "prominence_deg": 119.99999999999997,
+        "confidence": 0.95
+      }
+    ],
+    "evidence_id": "vc-r-elb-0-1200000-9b9ea5e4-ev",
+    "validation": {
+      "candidate_valid": true,
+      "evidence_valid": true
+    }
+  },
+  "a11_elbow_minimum": {
+    "status": "available",
+    "reason": null,
+    "time_ms": 600.0,
+    "confidence": 0.95,
+    "prominence_deg": 119.08846518073244
+  },
+  "assess_rom": {
+    "rep_id": "rep-0",
+    "session_id": "sess-a13-synth",
+    "set_id": "set-a13-synth",
+    "action": "curl",
+    "variant": "full",
+    "side": "right",
+    "start_ms": 0.0,
+    "end_ms": 1200.0,
+    "status": "achieved",
+    "count_class": "achieved",
+    "reason": "ok",
+    "rom": 119.99999999999997,
+    "unit": "deg",
+    "coverage": 1.0,
+    "quality": 0.95,
+    "measured": {
+      "peak": 165.0,
+      "trough": 45.00000000000003,
+      "excursion": 119.99999999999997,
+      "peak_time_ms": 0.0,
+      "trough_time_ms": 600.0,
+      "start_value": 165.0,
+      "end_value": 45.00000000000003,
+      "elbow_min_deg": 45.00000000000003,
+      "elbow_max_deg": 165.0
+    },
+    "checks": [
+      {
+        "name": "rom",
+        "measured": 119.99999999999997,
+        "comparator": "range",
+        "low": 102.0,
+        "high": 138.0,
+        "nominal_low": 105.0,
+        "nominal_high": 135.0,
+        "tolerance": 3.0,
+        "pass": true
+      },
+      {
+        "name": "start",
+        "measured": 165.0,
+        "low": 152.0,
+        "high": 178.0,
+        "nominal_low": 155.0,
+        "nominal_high": 175.0,
+        "tolerance": 3.0,
+        "pass": true
+      },
+      {
+        "name": "end",
+        "measured": 45.00000000000003,
+        "low": 37.0,
+        "high": 58.0,
+        "nominal_low": 40.0,
+        "nominal_high": 55.0,
+        "tolerance": 3.0,
+        "pass": true
+      }
+    ],
+    "target_id": "tgt-curl-full-right-v1",
+    "source_ids": [
+      "video-cam-1"
+    ],
+    "n_frames": 36,
+    "n_visible": 36,
+    "details": {
+      "required_metric": "elbow_angle_deg",
+      "view": "side",
+      "projection": "sagittal",
+      "target": {
+        "action": "curl",
+        "metric": "elbow_angle_deg",
+        "unit": "deg",
+        "comparator": "range",
+        "target_low": 105.0,
+        "target_high": 135.0,
+        "target_value": null,
+        "tolerance": 3.0,
+        "start": {
+          "low": 155.0,
+          "high": 175.0
+        },
+        "end": {
+          "low": 40.0,
+          "high": 55.0
+        },
+        "start_tolerance": 3.0,
+        "end_tolerance": 3.0,
+        "confirmed": true,
+        "variant": "full",
+        "side": "right",
+        "target_id": "tgt-curl-full-right-v1"
+      },
+      "failure_codes": [],
+      "window_start_ms": 0.0,
+      "window_end_ms": 1166.6666666666667,
+      "elapsed_ms": 1166.6666666666667,
+      "n_conf_used": 36
+    },
+    "version": "A13-B5-R1"
+  },
+  "summarize_rom": {
+    "total_roundtrips": 1,
+    "achieved": 1,
+    "below_target": 0,
+    "unknown": 0,
+    "judgeable": 1,
+    "coverage": 1.0,
+    "achieved_rate": 1.0,
+    "failed_attempts": 0,
+    "non_target": 0,
+    "results_seen": 1,
+    "unique_items": 1,
+    "duplicates_merged": 0,
+    "duplicate_conflicts": 0,
+    "conservation_ok": true,
+    "reason": null,
+    "reasons": {
+      "coverage": null,
+      "achieved_rate": null
+    },
+    "fractions": {
+      "achieved_rate": "1/1",
+      "coverage": "1/1"
+    },
+    "by_action": {
+      "curl": {
+        "total_roundtrips": 1,
+        "achieved": 1,
+        "below_target": 0,
+        "unknown": 0,
+        "judgeable": 1,
+        "coverage": 1.0,
+        "achieved_rate": 1.0
+      }
+    },
+    "by_variant": {
+      "full": {
+        "total_roundtrips": 1,
+        "achieved": 1,
+        "below_target": 0,
+        "unknown": 0,
+        "judgeable": 1,
+        "coverage": 1.0,
+        "achieved_rate": 1.0
+      }
+    },
+    "by_side": {
+      "right": {
+        "total_roundtrips": 1,
+        "achieved": 1,
+        "below_target": 0,
+        "unknown": 0,
+        "judgeable": 1,
+        "coverage": 1.0,
+        "achieved_rate": 1.0
+      }
+    },
+    "version": "A13-B5-R1"
+  }
+}

@@ -1,0 +1,593 @@
+{
+  "schema_version": "a17.batch7_11.final_verification.v1",
+  "delivery_version": "A17-B7C-REPAIR11-R1",
+  "date": "2026-12-23",
+  "owner": "A17",
+  "scope": "batch7_11 Standards 1-3 only: rollback interrupted availability lower bounds + correct isolation + variable-arrival test; D2 deferred",
+  "all_own_checks_ok": true,
+  "exit_codes": {
+    "verify11": {
+      "before": 1,
+      "after": 0
+    },
+    "verify10": {
+      "before": 0,
+      "after": 0
+    },
+    "verify09": {
+      "before": 0,
+      "after": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "time_after",
+      "cmd": [
+        "node",
+        "reports/codex_review/batch7_11/time.mjs"
+      ],
+      "cwd": ".",
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 0.251,
+      "log": "experiments/A17/batch7_11/after/time_after.json",
+      "stdout_tail": "\"boxes\": [\n          [\n            74,\n            \"warmup\",\n            2,\n            14895\n          ]\n        ],\n        \"events\": []\n      }\n    ],\n    \"flush\": [],\n    \"interrupts\": 1,\n    \"violates_contract\": false,\n    \"invalid\": false\n  }\n]\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "gap_after",
+      "cmd": [
+        "node",
+        "reports/codex_review/batch7_11/gap.mjs"
+      ],
+      "cwd": ".",
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 0.149,
+      "log": "experiments/A17/batch7_11/after/gap_after.json",
+      "stdout_tail": "     520,\n        530\n      ],\n      [\n        \"flex\",\n        5200,\n        5300,\n        260,\n        265\n      ]\n    ],\n    \"pending\": {\n      \"emg\": 0,\n      \"imu\": 0,\n      \"flex\": 0\n    },\n    \"repeat\": [\n      \"duplicate\",\n      0\n    ]\n  }\n]\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "verify11_after",
+      "cmd": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "reports/codex_review/batch7_11/verify.py"
+      ],
+      "cwd": ".",
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 0.765,
+      "log": "experiments/A17/batch7_11/after/verify11_after.json",
+      "stdout_tail": "before_end\": 0\n    },\n    \"regular\": {\n      \"n\": 20,\n      \"before_event\": 0,\n      \"before_onset\": 0,\n      \"before_end\": 0\n    },\n    \"variable\": {\n      \"n\": 20,\n      \"before_event\": 0,\n      \"before_onset\": 0,\n      \"before_end\": 0\n    }\n  }\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "verify10_after",
+      "cmd": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "reports/codex_review/batch7_10/verify.py"
+      ],
+      "cwd": ".",
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 4.521,
+      "log": "experiments/A17/batch7_11/after/verify10_after.json",
+      "stdout_tail": ",\n    \"control.signal_swapped\": true,\n    \"A17.visible_swapped\": true\n  },\n  \"failed\": [],\n  \"advisories\": {\n    \"A00.channel_named\": false\n  },\n  \"early_interrupted\": {\n    \"ordered\": 0,\n    \"swapped\": 0\n  },\n  \"gap_passed\": 12,\n  \"gap_total\": 12\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "verify09_after",
+      "cmd": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "reports/codex_review/batch7_09/verify.py"
+      ],
+      "cwd": ".",
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 3.147,
+      "log": "experiments/A17/batch7_11/after/verify09_after.json",
+      "stdout_tail": "\"synthetic_A00_rejected\": {\n    \"half_offline\": true,\n    \"half_chunks\": true,\n    \"nonfinite_offline\": true,\n    \"nonfinite_chunks\": true,\n    \"right_nan_offline\": true,\n    \"right_nan_chunks\": true\n  },\n  \"matched\": 36,\n  \"candidate_matches\": 36\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "check10_after",
+      "cmd": [
+        "node",
+        "reports/codex_review/batch7_10/standards/check.mjs"
+      ],
+      "cwd": ".",
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 0.332,
+      "log": "experiments/A17/batch7_11/after/check10_after.json",
+      "stdout_tail": "6\": true,\n    \"emg_0_2_3_4_5_6\": true,\n    \"all_0_2_3_4_5_6\": true,\n    \"control_0_2_3_1\": true,\n    \"emg_0_2_3_1\": true,\n    \"all_0_2_3_1\": true,\n    \"causal_ordered\": true,\n    \"causal_swapped\": true,\n    \"control_zero\": true\n  },\n  \"failed\": []\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "wrap10_after",
+      "cmd": [
+        "node",
+        "reports/codex_review/batch7_10/standards/wrap.mjs"
+      ],
+      "cwd": ".",
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 0.055,
+      "log": "experiments/A17/batch7_11/after/wrap10_after.json",
+      "stdout_tail": "     0,\n        2900\n      ]\n    ],\n    \"events\": [],\n    \"watermark\": 400,\n    \"coverage\": {\n      \"emg\": 400,\n      \"imu\": 400,\n      \"flex\": 400\n    },\n    \"gaps\": [],\n    \"remaining\": {\n      \"emg\": 0,\n      \"imu\": 0,\n      \"flex\": 0\n    }\n  }\n]\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "visibility10_after",
+      "cmd": [
+        "node",
+        "reports/codex_review/batch7_10/standards/visibility.mjs"
+      ],
+      "cwd": ".",
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 0.248,
+      "log": "experiments/A17/batch7_11/after/visibility10_after.json",
+      "stdout_tail": "arrivalMs\": 8100,\n        \"watermark\": 7600,\n        \"avail\": 8100,\n        \"boxes\": [\n          [\n            75,\n            \"warmup\",\n            2,\n            8100\n          ]\n        ],\n        \"events\": []\n      }\n    ],\n    \"flush\": []\n  }\n]\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "order36_after",
+      "cmd": [
+        "node",
+        "reports/codex_review/batch7_09/standards/order.mjs"
+      ],
+      "cwd": ".",
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 0.251,
+      "log": "experiments/A17/batch7_11/after/order_after.json",
+      "stdout_tail": "          75,\n          \"warmup\",\n          2,\n          8100\n        ]\n      ],\n      \"events\": [\n        [\n          6100,\n          6300,\n          \"interrupted\"\n        ]\n      ],\n      \"watermark\": 7600\n    },\n    \"equal_candidates\": true\n  }\n]\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "seq36_after",
+      "cmd": [
+        "node",
+        "reports/codex_review/batch7_08/seq.mjs"
+      ],
+      "cwd": ".",
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 0.243,
+      "log": "experiments/A17/batch7_11/after/seq_after.json",
+      "stdout_tail": "  [\n          53,\n          \"closed\",\n          0,\n          6400\n        ]\n      ],\n      \"events\": [\n        [\n          5000,\n          5400,\n          \"flushed\"\n        ]\n      ],\n      \"watermark\": 5400\n    },\n    \"equal_candidates\": true\n  }\n]\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "start45_after",
+      "cmd": [
+        "node",
+        "reports/codex_review/batch7_07/start.mjs"
+      ],
+      "cwd": ".",
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 0.201,
+      "log": "experiments/A17/batch7_11/after/start_after.json",
+      "stdout_tail": "\n          \"warmup\",\n          1\n        ]\n      ],\n      \"events\": [\n        [\n          5100,\n          5200,\n          \"interrupted\"\n        ]\n      ],\n      \"watermark\": 200,\n      \"ingest\": 200,\n      \"detector\": 200\n    },\n    \"ok\": true\n  }\n]\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "clock30_after",
+      "cmd": [
+        "node",
+        "reports/codex_review/batch7_06/clock.mjs"
+      ],
+      "cwd": ".",
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 0.14,
+      "log": "experiments/A17/batch7_11/after/clock_after.json",
+      "stdout_tail": "   [\n          0,\n          \"warmup\",\n          2\n        ],\n        [\n          1,\n          \"warmup\",\n          2\n        ]\n      ],\n      \"events\": [],\n      \"watermark\": 200,\n      \"ingest\": 200,\n      \"detector\": 200\n    },\n    \"ok\": true\n  }\n]\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "new_regressions",
+      "cmd": [
+        "node",
+        "--test",
+        "deployment/tests/20_batch7_11_time_boundary.test.mjs"
+      ],
+      "cwd": ".",
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 0.458,
+      "log": "experiments/A17/batch7_11/after/regression_after_fix.log",
+      "stdout_tail": " unknown pending preserved (0.067167ms)\n✔ batch7_11 variable arrival interval sums to 844ms and is monotonic (fixed prior test constants) (0.056125ms)\nℹ tests 5\nℹ suites 0\nℹ pass 5\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 432.929458\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "prepare_work_copy",
+      "cmd": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "experiments/A17/batch7_11/prepare_work_copy.py"
+      ],
+      "cwd": ".",
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 0.835,
+      "log": "experiments/A17/batch7_11/after/prepare_work_copy.log",
+      "stdout_tail": "{\"work\": \"/Users/huangleran/Desktop/lead_to_engineering/\\u7b2c\\u4e00\\u8f6e\\u7b97\\u6cd5\\u5b9e\\u73b0/experiments/A17/batch7_11/work\", \"all_targets_in_D\": true, \"bad_links\": []}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "node_tests_isolated",
+      "cmd": [
+        "node",
+        "--test",
+        "deployment/tests/01_bundle_loader.test.mjs",
+        "deployment/tests/02_parity.test.mjs",
+        "deployment/tests/03_numerics.test.mjs",
+        "deployment/tests/04_smb1_stream.test.mjs",
+        "deployment/tests/05_ingest_state.test.mjs",
+        "deployment/tests/06_detector_stream_7b.test.mjs",
+        "deployment/tests/07_prompt_7c.test.mjs",
+        "deployment/tests/08_mode_7c.test.mjs",
+        "deployment/tests/09_repair1_regression.test.mjs",
+        "deployment/tests/10_round2_ports.test.mjs",
+        "deployment/tests/11_round3_chain.test.mjs",
+        "deployment/tests/12_batch7_02_edge.test.mjs",
+        "deployment/tests/13_batch7_03_stream.test.mjs",
+        "deployment/tests/14_batch7_04_mixed_stream.test.mjs",
+        "deployment/tests/15_batch7_06_clock.test.mjs",
+        "deployment/tests/16_batch7_07_start.test.mjs",
+        "deployment/tests/17_batch7_08_seq_origin.test.mjs",
+        "deployment/tests/18_batch7_09_order.test.mjs",
+        "deployment/tests/19_batch7_10_wrap_visibility.test.mjs",
+        "deployment/tests/20_batch7_11_time_boundary.test.mjs"
+      ],
+      "cwd": "experiments/A17/batch7_11/work",
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 1.174,
+      "log": "experiments/A17/batch7_11/after/node_test_isolated.log",
+      "stdout_tail": "known pending preserved (0.07325ms)\n✔ batch7_11 variable arrival interval sums to 844ms and is monotonic (fixed prior test constants) (0.06875ms)\nℹ tests 134\nℹ suites 0\nℹ pass 134\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 1146.952666\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "pytest_isolated",
+      "cmd": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "tests/unit/A17",
+        "-q",
+        "--junitxml=experiments/A17/batch7_11/after/pytest_isolated.xml"
+      ],
+      "cwd": "experiments/A17/batch7_11/work",
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 4.294,
+      "log": "experiments/A17/batch7_11/after/pytest_isolated.log",
+      "stdout_tail": "...............................................                [100%]\n- generated xml file: /Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/experiments/A17/batch7_11/work/experiments/A17/batch7_11/after/pytest_isolated.xml -\n57 passed in 3.98s\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "replay100_80ms",
+      "cmd": [
+        "node",
+        "reports/codex_review/batch7_01/replay100.mjs"
+      ],
+      "cwd": ".",
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 7.279,
+      "log": "experiments/A17/batch7_11/after/replay100_after.json",
+      "stdout_tail": "ask\": \"shoulder_press\",\n      \"code\": \"SIM20\",\n      \"packets\": 4500,\n      \"acceptedSteps\": 4500,\n      \"decodeErrors\": 0,\n      \"boxes\": 3600,\n      \"candidates\": 31,\n      \"writes\": 0,\n      \"coverage\": true,\n      \"watermark\": 360000\n    }\n  ]\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "rollback_mode_regression",
+      "cmd": [
+        "node",
+        "deployment/cli/run_7c_mode_check.mjs"
+      ],
+      "cwd": ".",
+      "env_extra": {
+        "A17_EVIDENCE_DIR": "experiments/A17/batch7_11/after/mode"
+      },
+      "exit_code": 0,
+      "seconds": 0.029,
+      "log": "experiments/A17/batch7_11/after/mode/run_mode_check.log",
+      "stdout_tail": "{\n  \"out\": \"experiments/A17/batch7_11/after/mode/mode_controller_7c_result.json\",\n  \"summary\": {\n    \"total_checks\": 30,\n    \"passed\": 30,\n    \"failed\": 0,\n    \"ok\": true\n  },\n  \"first_failure\": null\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "round3_regression",
+      "cmd": [
+        "node",
+        "deployment/cli/run_round3_chain.mjs"
+      ],
+      "cwd": ".",
+      "env_extra": {
+        "A17_EVIDENCE_DIR": "experiments/A17/batch7_11/after/round3"
+      },
+      "exit_code": 0,
+      "seconds": 0.072,
+      "log": "experiments/A17/batch7_11/after/round3/run_round3_chain.log",
+      "stdout_tail": "l_checks\": 18,\n    \"passed\": 18,\n    \"failed\": 0,\n    \"ok\": true,\n    \"first_divergence\": null\n  },\n  \"candidate\": \"a08:emg_imu:a17-7b-demo:c1\",\n  \"predicted\": \"lateral_raise\",\n  \"turn_time\": 5520,\n  \"feedback\": \"issued\",\n  \"selected\": \"rom_short\"\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "round2_regression",
+      "cmd": [
+        "node",
+        "deployment/cli/run_round2_parity.mjs"
+      ],
+      "cwd": ".",
+      "env_extra": {
+        "A17_EVIDENCE_DIR": "experiments/A17/batch7_11/after/round2"
+      },
+      "exit_code": 0,
+      "seconds": 0.035,
+      "log": "experiments/A17/batch7_11/after/round2/run_round2_parity.log",
+      "stdout_tail": "\": true\n      },\n      \"a13\": {\n        \"visual_status\": \"available\",\n        \"candidate_count\": 1,\n        \"assess_rom_status\": \"achieved\",\n        \"assess_rom_reason\": \"ok\",\n        \"assess_rom_rom\": 70\n      },\n      \"reachable\": true\n    }\n  ]\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "7a_regression",
+      "cmd": [
+        "node",
+        "deployment/cli/run_parity_7a.mjs",
+        "--quiet"
+      ],
+      "cwd": ".",
+      "env_extra": {
+        "A17_EVIDENCE_DIR": "experiments/A17/batch7_11/after/7a"
+      },
+      "exit_code": 0,
+      "seconds": 0.072,
+      "log": "experiments/A17/batch7_11/after/7a/run_parity_7a.log",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "name": "7b_regression",
+      "cmd": [
+        "node",
+        "deployment/cli/run_7b_parity.mjs"
+      ],
+      "cwd": ".",
+      "env_extra": {
+        "A17_EVIDENCE_DIR": "experiments/A17/batch7_11/after/7b"
+      },
+      "exit_code": 0,
+      "seconds": 0.044,
+      "log": "experiments/A17/batch7_11/after/7b/run_7b_parity.log",
+      "stdout_tail": "5,\n    \"duplicateSteps\": 0,\n    \"sessionMismatchSteps\": 0,\n    \"boxes\": 75,\n    \"candidates\": 1,\n    \"ledgerWrites\": 0,\n    \"countWrites\": 0,\n    \"promptWrites\": 0,\n    \"audioCalls\": 0\n  },\n  \"ingest_ok\": true,\n  \"n_boxes\": 75,\n  \"n_candidates\": 1\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "7c_regression",
+      "cmd": [
+        "node",
+        "deployment/cli/run_7c_parity.mjs"
+      ],
+      "cwd": ".",
+      "env_extra": {
+        "A17_EVIDENCE_DIR": "experiments/A17/batch7_11/after/7c"
+      },
+      "exit_code": 0,
+      "seconds": 0.032,
+      "log": "experiments/A17/batch7_11/after/7c/run_7c_parity.log",
+      "stdout_tail": "{\n  \"out\": \"experiments/A17/batch7_11/after/7c/parity_7c_result.json\",\n  \"node_version\": \"v24.15.0\",\n  \"total_checks\": 23,\n  \"passed\": 23,\n  \"failed\": 0,\n  \"ok\": true,\n  \"first_divergence\": null,\n  \"n_decisions\": 14,\n  \"ledger_flow\": 5\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "export_check",
+      "cmd": [
+        "/opt/anaconda3/bin/python3",
+        "-B",
+        "deployment/export_model.py",
+        "--check"
+      ],
+      "cwd": ".",
+      "env_extra": {},
+      "exit_code": 0,
+      "seconds": 1.508,
+      "log": "experiments/A17/batch7_11/after/export_check.log",
+      "stdout_tail": "{\"checked\": 16, \"problems\": [], \"ok\": true}\n",
+      "stderr_tail": ""
+    }
+  ],
+  "repair_checks": {
+    "before_time_equals_review": true,
+    "before_gap_equals_review": true,
+    "before_time_counts": {
+      "absent": {
+        "n": 20,
+        "before_event": 4,
+        "before_onset": 6,
+        "before_end": 8,
+        "before_arrival": 0
+      },
+      "regular": {
+        "n": 20,
+        "before_event": 2,
+        "before_onset": 4,
+        "before_end": 4,
+        "before_arrival": 0
+      },
+      "variable": {
+        "n": 20,
+        "before_event": 0,
+        "before_onset": 0,
+        "before_end": 0,
+        "before_arrival": 0
+      }
+    },
+    "after_time_counts": {
+      "absent": {
+        "n": 20,
+        "before_event": 0,
+        "before_onset": 0,
+        "before_end": 0,
+        "before_arrival": 0
+      },
+      "regular": {
+        "n": 20,
+        "before_event": 0,
+        "before_onset": 0,
+        "before_end": 0,
+        "before_arrival": 0
+      },
+      "variable": {
+        "n": 20,
+        "before_event": 0,
+        "before_onset": 0,
+        "before_end": 0,
+        "before_arrival": 0
+      }
+    },
+    "after_time_all_invalid_false": true,
+    "after_gap30_all_ok": true,
+    "after_gap30_count": 30,
+    "before_verify11_failed": [
+      "A11.old_content_new_id",
+      "A11.original_time",
+      "A17.absent",
+      "A17.regular"
+    ],
+    "after_verify11_failed": [],
+    "after_verify10_failed": [],
+    "after_verify09_failed": [],
+    "after_verify11_timing": {
+      "absent": {
+        "n": 20,
+        "before_event": 0,
+        "before_onset": 0,
+        "before_end": 0
+      },
+      "regular": {
+        "n": 20,
+        "before_event": 0,
+        "before_onset": 0,
+        "before_end": 0
+      },
+      "variable": {
+        "n": 20,
+        "before_event": 0,
+        "before_onset": 0,
+        "before_end": 0
+      }
+    },
+    "after_check10_failed": [],
+    "after_order36": 36,
+    "after_seq36": 36,
+    "after_start45": 45,
+    "after_clock30": 30,
+    "after_replay100": {
+      "sessions": 100,
+      "complete": 100,
+      "packets": 450000,
+      "boxes": 360000,
+      "candidates": 3165,
+      "decodeErrors": 0,
+      "writes": 0
+    },
+    "isolation_preflight_all_in_D": true,
+    "isolation_preflight_bad_links": [],
+    "scratch_same_as_before": true,
+    "scratch_changed": [],
+    "scratch_files": 26,
+    "before_verify11_checks": {
+      "control.time_matrix": true,
+      "control.no_jump": true,
+      "control.interrupts": true,
+      "A17.absent": false,
+      "A17.regular": false,
+      "A17.variable": true
+    }
+  },
+  "counts": {
+    "new_regressions": "5/5",
+    "node_tests": "ℹ tests 134 / ℹ pass 134 / ℹ fail 0",
+    "pytest": "57 passed",
+    "time_rows": "72/72",
+    "time_invalid": 0,
+    "gap30": "30/30",
+    "check10": "15/15",
+    "order36": "36/36",
+    "seq36": "36/36",
+    "start45": "45/45",
+    "clock30": "30/30",
+    "replay100": {
+      "sessions": 100,
+      "complete": 100,
+      "packets": 450000,
+      "boxes": 360000,
+      "candidates": 3165,
+      "decodeErrors": 0,
+      "writes": 0
+    },
+    "verify11_failed": [],
+    "verify10_failed": [],
+    "verify09_failed": [],
+    "scratch_unchanged": true,
+    "rollback_mode": {
+      "total_checks": 30,
+      "passed": 30,
+      "failed": 0,
+      "ok": true
+    },
+    "round3_chain": {
+      "total_checks": 18,
+      "passed": 18,
+      "failed": 0,
+      "ok": true,
+      "first_divergence": null
+    },
+    "round2_parity": {
+      "total_checks": 33,
+      "passed": 33,
+      "failed": 0,
+      "ok": true,
+      "first_divergence": null
+    },
+    "7a": {
+      "total_checks": 86,
+      "passed": 86,
+      "failed": 0,
+      "ok": true,
+      "max_abs_diff_any_float": 1.7763568394002505e-15
+    },
+    "7b": {
+      "total_checks": 29,
+      "passed": 29,
+      "failed": 0,
+      "ok": true,
+      "first_divergence": null,
+      "max_abs_diff_any_float": 0
+    },
+    "7c": {
+      "total_checks": 23,
+      "passed": 23,
+      "failed": 0,
+      "ok": true,
+      "first_divergence": null
+    }
+  },
+  "notes": [
+    "Before: time_before==review time.json; {absent: before_event4 onset6 end8, regular2/4/4, variable0}; gap30 all ok; before verify11 failed A17.absent/regular + A11 other; verify10/09 passed. cause new segment rollback evidence avail overwrote old onset/end lower bound.",
+    "Fix: _finishActiveInterrupted takes max(old event time, onset_available, physical end, _lastAvailableAtMs, trigger evidence availableAtMs); no fixed offset; physical boundaries/onset/event/reason preserved; max over old used evidence y trigger.",
+    "Isolation: before snapshot of 26 original scratch files (relative path/size/mtime_ns/sha256); D/work built as full copy (source+tests+experiments incl round2/round3 real scratch, models/reports read-only/copy, no D batch7_11, no old work symlinks, no D recursion), SIM01 dependency symlink in D. Node/pytest only in D/work. Original scratch after all: 0 changed. Preflight all target resolve in D and no scratch symlinks. pytest now isolated too (previous flaw).",
+    "Variable-arrival test fixed: cycle 37+211+64+143+389=844, cumulative across cycles; assert monotonic and exact intervals; unblocks prior wrong 300ms cycle.",
+    "After: time 72 all invalid=false, all three mode 20 interrupts and before_event/before_onset/before_end zero; gap30/30; verify11 failed=[], verify10/09 failed=[]; check10 15/15; order36/seq36/start45/clock30 all preserved.",
+    "Node 134/134 (129+5), pytest57 (54+3), new test20 5/5; replay100 from batch7_01 100/100 450000/360000/3165, 0 err/write; CLI regressions 86/29/23/30/33/18 and export16.",
+    "D2/A18/A19 not done; no Python algorithm/model/App/contracts/history change; no deployment README change; no Git/takeover/network/install; synthetic SMB1 protocol-level only."
+  ]
+}

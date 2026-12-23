@@ -1,0 +1,66 @@
+{
+  "items": [
+    {
+      "status": "passed",
+      "task_item": "A10-01 non-multiple-of-4 remainder / outer-quarter swap / <4 no P",
+      "tests": [
+        "tests/unit/A10/test_a10_features.py"
+      ]
+    },
+    {
+      "status": "passed (no-IMU actual weights reserved)",
+      "task_item": "A10-02 nine->six->no-IMU routing / wrong feature order / missing col / no label-path read / class dictionary probability column",
+      "tests": [
+        "tests/unit/A10/test_a10_routing.py",
+        "tests/unit/A10/test_a10_models.py"
+      ]
+    },
+    {
+      "evidence": [
+        "experiments/A10/historical_auto_metrics.json",
+        "experiments/A10/historical_given_metrics.json"
+      ],
+      "status": "passed",
+      "task_item": "A10-03 historical BP split 3052/3106; joint F1 denominator 3173+3139; given 14d 73.34%",
+      "tests": [
+        "tests/unit/A10/test_a10_historical_evidence.py"
+      ]
+    },
+    {
+      "not_run": [
+        "batch-5 A07 whole-session retrain",
+        "A06/A07 net-benefit re-evaluation"
+      ],
+      "status": "passed rejection; batch-5 blocked on A07",
+      "task_item": "A10-04 historical 14d model rejects new welch_v04; batch-5 retrain not run",
+      "tests": [
+        "tests/unit/A10/test_a10_models.py::test_historical_14d_model_rejects_new_welch_v04_whole_session_features"
+      ]
+    },
+    {
+      "status": "not applicable: A10 entry is pure/stateless; replay equality tests passed",
+      "task_item": "stateful duplicate/session switch/stream reset/out-of-order",
+      "tests": [
+        "tests/unit/A10/test_a10_routing.py::test_pure_replay_order_duplicate_session_switch_and_reset_are_not_applicable"
+      ]
+    },
+    {
+      "status": "passed",
+      "task_item": "artifacts per mode/version/fold and manifests/digests",
+      "tests": [
+        "tests/unit/A10/test_a10_artifacts.py"
+      ]
+    },
+    {
+      "entry": "smartmuscle.classification.classify_for_a11",
+      "status": "passed",
+      "task_item": "A11 predicted_class interface",
+      "tests": [
+        "tests/unit/A10/test_a10_public_api.py",
+        "tests/unit/A10/test_a10_routing.py::test_a11_category_interface_and_unavailable_never_returns_a_guessed_class"
+      ]
+    }
+  ],
+  "module_version": "A10-B4-R1",
+  "schema_version": "a10.acceptance_map.v1"
+}

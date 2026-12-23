@@ -1,0 +1,99 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "record_type": "evidence",
+    "id": "ev-pose-review-1",
+    "revision": 1,
+    "source_ids": [
+      "rep-1",
+      "stream-imu-1"
+    ],
+    "event_time_ms": 4300.0,
+    "available_at_ms": 4400.0,
+    "revision_time_ms": 4500.0,
+    "kind": "pose_review",
+    "subject_ids": [
+      "rep-1"
+    ],
+    "quality": 0.88,
+    "status": "available",
+    "payload": {
+      "initial_class": "curl",
+      "reviewed_class": "curl",
+      "outcome": "accepted",
+      "orientation_confidence": 0.88
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "record_type": "evidence",
+    "id": "ev-whole-session-emg-1",
+    "revision": 1,
+    "source_ids": [
+      "stream-emg-1",
+      "cov-emg-1"
+    ],
+    "event_time_ms": 7200.0,
+    "available_at_ms": 7300.0,
+    "revision_time_ms": 7400.0,
+    "kind": "whole_session_emg_features",
+    "subject_ids": [
+      "stream-emg-1"
+    ],
+    "quality": 0.9,
+    "status": "available",
+    "feature_spec": {
+      "feature_id": "emg_stats_14d",
+      "feature_version": "1.0.0",
+      "feature_scope": "whole_session",
+      "mdf_profile": "welch_v04",
+      "branch": "raw",
+      "sampling_rate_hz": 500.0,
+      "window_type": "hann_periodic",
+      "window_samples": 256,
+      "overlap_samples": 128,
+      "band_hz": [
+        20,
+        210
+      ],
+      "algorithm_version": "welch_v04"
+    },
+    "payload": {
+      "feature_scope": "whole_session",
+      "feature_version": "1.0.0",
+      "feature_vector_names": [
+        "rms_uV",
+        "mdf_hz"
+      ],
+      "feature_vector": [
+        123.4,
+        78.56
+      ],
+      "synthetic": true
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "record_type": "evidence",
+    "id": "ev-rom-short-1",
+    "revision": 1,
+    "source_ids": [
+      "rep-1",
+      "stream-video-1"
+    ],
+    "event_time_ms": 4300.0,
+    "available_at_ms": 4500.0,
+    "revision_time_ms": 4600.0,
+    "kind": "rom_assessment",
+    "subject_ids": [
+      "rep-1"
+    ],
+    "quality": 0.8,
+    "status": "available",
+    "payload": {
+      "rom_class": "below_target",
+      "classification_scope": "amplitude_only",
+      "note": "does not alter repetition.status or repetition.countable"
+    }
+  }
+]

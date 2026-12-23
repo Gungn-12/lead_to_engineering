@@ -1,0 +1,36 @@
+[
+  {
+    "defect_id": "A18-B6-D01",
+    "status": "open",
+    "source_lines": [],
+    "actual": "A09-B7-R5"
+  },
+  {
+    "id": "A15-B6-GAP-01",
+    "status": "not_reproduced",
+    "a15_new_match": [
+      [
+        "rep-L1",
+        2,
+        "rep-R2",
+        1
+      ]
+    ],
+    "first_bilateral_groups": 1,
+    "after_revision_bilateral_groups": 1,
+    "rejected_reasons": [
+      "member_revision_mismatch"
+    ]
+  },
+  {
+    "id": "A15-B6-GAP-02",
+    "status": "open",
+    "missing_leaf_fields": [
+      "body_site",
+      "calibration_id",
+      "calibration_version",
+      "reference_id",
+      "clock_group_id"
+    ]
+  }
+]

@@ -1,0 +1,129 @@
+{
+  "schema_version": "a11.acceptance_map.v1",
+  "module_version": "A11-B4-R1",
+  "contract_version": "1.0.0",
+  "test_command": "PYTHONDONTWRITEBYTECODE=1 python3 -B -m pytest -p no:cacheprovider tests/unit/A11/ -q --junitxml=experiments/A11/pytest_results.xml",
+  "items": [
+    {
+      "id": "A11-01",
+      "requirement": "1 s up + 5 s down turn about 16.7%; extended selects or clearly refuses; synthetic top hold is not counted twice",
+      "status": "pass_synthetic",
+      "tests": [
+        "tests/unit/A11/test_a11_extended.py::test_1s_up_5s_down_baseline_is_biased_but_extended_target_route_selects_16_7pct",
+        "tests/unit/A11/test_a11_extended.py::test_synthetic_top_hold_yields_exactly_one_hold_phase_and_no_extra_rep_or_overlap",
+        "tests/unit/A11/test_a11_extended.py::test_a04_top_hold_support_is_consumed_and_complete_unvalidated_order_becomes_available"
+      ],
+      "evidence": [
+        "experiments/A11/synthetic_checks.json",
+        "experiments/A11/minimal_failures.json"
+      ],
+      "numeric_result": {
+        "ground_truth_synthetic_ms": 1000.0,
+        "historical_fixed_window_ms": 1200.0,
+        "extended_target_route_ms": 1020.0,
+        "top_hold_phase_count": 1
+      },
+      "limits": "Synthetic only; no independent four-stage labels or device measurement."
+    },
+    {
+      "id": "A11-02",
+      "requirement": "Missing FLEX, zero motion axis, occluded vision and unclosed final bottom must not fabricate phases; half-open intervals must not overlap",
+      "status": "pass_synthetic_negative_controls",
+      "tests": [
+        "tests/unit/A11/test_a11_baseline.py::test_axis_degenerate_zero_and_constant_are_gated_without_plan_labels",
+        "tests/unit/A11/test_a11_baseline.py::test_missing_flex_never_fabricates_hold_or_complete_four_stage",
+        "tests/unit/A11/test_a11_extended.py::test_extended_axis_degenerate_with_occluded_vision_has_no_phases",
+        "tests/unit/A11/test_a11_vision.py::test_occluded_elbow_never_creates_a_turn_and_falls_back_as_pending",
+        "tests/unit/A11/test_a11_extended.py::test_eccentric_bottom_not_closed_keeps_only_observed_phases_and_pending_rest_absent",
+        "tests/unit/A11/test_a11_state_contract.py::test_extended_a01_phase_and_rest_records_validate_and_stay_half_open"
+      ],
+      "evidence": [
+        "experiments/A11/synthetic_checks.json",
+        "experiments/A11/minimal_failures.json"
+      ],
+      "limits": "Fallback from occlusion to an independent valid IMU direction is explicitly pending and has no vision-derived turn; absence of both directions gives no phases."
+    },
+    {
+      "id": "A11-03",
+      "requirement": "Dual-boundary matched 3,106 segments: single-turn MAE 7.38 ms non-curl (2,478), 37.42 ms curl (628), 13.46 ms overall; report complete four-stage separately as unvalidated",
+      "status": "single_turn_historical_pass_four_stage_not_run",
+      "tests": [
+        "tests/unit/A11/test_a11_evidence.py::test_historical_single_turn_3106_evidence_matches_frozen_targets",
+        "tests/unit/A11/test_a11_evidence.py::test_historical_prediction_csv_is_complete_and_matches_metrics"
+      ],
+      "evidence": [
+        "experiments/A11/historical_single_turn_metrics.json",
+        "experiments/A11/historical_single_turn_predictions.csv"
+      ],
+      "numeric_result": {
+        "overall_n": 3106,
+        "overall_mae_ms": 13.457823567289118,
+        "non_curl_n": 2478,
+        "non_curl_mae_ms": 7.3841807909604515,
+        "curl_n": 628,
+        "curl_mae_ms": 37.42356687898089,
+        "curl_errors_gt_100ms": 24
+      },
+      "four_stage": {
+        "status": "not_run",
+        "reason": "No independent top-hold enter/leave or next-onset four-stage reference labels in supplied data."
+      }
+    },
+    {
+      "id": "A11-04",
+      "requirement": "a=37000,b=37452 => last t=37450 and last phase=450/452; FLEX last anchor=37440; changing 37460 does not alter historical interpolation",
+      "status": "pass_synthetic_exact",
+      "tests": [
+        "tests/unit/A11/test_a11_baseline.py::test_phase_grid_uses_strict_denominator_and_last_historical_sample",
+        "tests/unit/A11/test_a11_baseline.py::test_flex_last_anchor_right_clamp_and_next_anchor_value_is_not_read",
+        "tests/unit/A11/test_a11_baseline.py::test_missing_flex_terminal_anchor_is_incomplete_not_padded_from_next_sample"
+      ],
+      "evidence": [
+        "experiments/A11/synthetic_checks.json#phase_denominator_and_flex_terminal_anchor"
+      ],
+      "numeric_result": {
+        "last_t_ms": 37450.0,
+        "last_phase": 0.995575221238938,
+        "expected_450_over_452": 0.995575221238938,
+        "flex_last_anchor_ms": 37440.0,
+        "flex_right_clamped_count": 1
+      }
+    },
+    {
+      "id": "A11-state",
+      "requirement": "Stateful entry must cover duplicate messages, stream/session reset and out-of-order arrival",
+      "status": "pass_synthetic",
+      "tests": [
+        "tests/unit/A11/test_a11_state_contract.py::test_duplicate_message_and_duplicate_content_do_not_bump_revision_or_count",
+        "tests/unit/A11/test_a11_state_contract.py::test_changed_evidence_increments_revision_and_stale_or_conflicting_revisions_are_rejected",
+        "tests/unit/A11/test_a11_state_contract.py::test_out_of_order_arrival_rejected_while_duplicate_old_message_is_idempotent",
+        "tests/unit/A11/test_a11_state_contract.py::test_session_switch_clears_active_view_and_epoch_but_preserves_history_audit",
+        "tests/unit/A11/test_a11_state_contract.py::test_stream_reset_clears_active_and_watermark_but_replay_cannot_resurrect_old",
+        "tests/unit/A11/test_a11_state_contract.py::test_invalid_new_session_message_rolls_back_session_switch_and_dedupe_mutation"
+      ],
+      "evidence": [
+        "experiments/A11/pytest.log",
+        "experiments/A11/pytest_results.xml"
+      ]
+    },
+    {
+      "id": "A11-extra-A13-A04",
+      "requirement": "Reserve A13 elbow trajectory; qualified curl prioritizes it; occluded vision/axis degeneration gates; A04 cross-check",
+      "status": "pass_synthetic",
+      "tests": [
+        "tests/unit/A11/test_a11_vision.py::test_confirmed_curl_prefers_qualified_elbow_minimum_over_imu_candidate",
+        "tests/unit/A11/test_a11_vision.py::test_axis_degenerate_curl_uses_qualified_elbow_replacement_as_coarse_pending_only",
+        "tests/unit/A11/test_a11_vision.py::test_invisible_frame_breaks_trough_so_visible_runs_are_not_bridged",
+        "tests/unit/A11/test_a11_extended.py::test_a04_bottom_release_conflict_prevents_hold_and_complete_claim"
+      ],
+      "limits": "A13 has not delivered real vision in batch 4; this is an explicit adapter shape and synthetic unit coverage only."
+    }
+  ],
+  "not_run": [
+    "complete four-stage accuracy/coverage on independent labels",
+    "real A13 camera trajectory linkage",
+    "real A04 object linkage (same-shape synthetic/mapping is tested)",
+    "A00/A07/A12/A14/A15/A16 integration",
+    "online causal T1, edge/T2 latency, device or independent measurement"
+  ]
+}

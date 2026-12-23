@@ -16,7 +16,7 @@ from typing import Any, Mapping
 
 from .errors import PhaseInputError
 
-MODULE_VERSION = "A11-B5-R1"
+MODULE_VERSION = "A11-B7-R1"
 CONFIG_VERSION = "A11-CFG-B5-R1"
 CONTRACT_VERSION = "1.0.0"
 TURN_STRATEGIES = ("historical", "extended")

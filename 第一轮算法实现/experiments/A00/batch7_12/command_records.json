@@ -1,0 +1,153 @@
+{
+  "commands": [
+    {
+      "command": "/opt/anaconda3/bin/python3 -B reports/codex_review/verify09/verify.py",
+      "exit": 0,
+      "exit_file": "experiments/A00/batch7_12/verify09_before.exit",
+      "name": "verify09_before",
+      "stderr": "experiments/A00/batch7_12/verify09_before.err",
+      "stdout": "experiments/A00/batch7_12/verify09_before.json"
+    },
+    {
+      "command": "/opt/anaconda3/bin/python3 -B reports/codex_review/verify10/verify.py",
+      "exit": 0,
+      "exit_file": "experiments/A00/batch7_12/verify10_before.exit",
+      "name": "verify10_before",
+      "stderr": "experiments/A00/batch7_12/verify10_before.err",
+      "stdout": "experiments/A00/batch7_12/verify10_before.json"
+    },
+    {
+      "command": "/opt/anaconda3/bin/python3 -B reports/codex_review/verify11/verify.py",
+      "exit": 0,
+      "exit_file": "experiments/A00/batch7_12/verify11_before.exit",
+      "name": "verify11_before",
+      "stderr": "experiments/A00/batch7_12/verify11_before.err",
+      "stdout": "experiments/A00/batch7_12/verify11_before.json"
+    },
+    {
+      "command": "/opt/anaconda3/bin/python3 -B reports/codex_review/batch7_12/verify.py",
+      "exit": 0,
+      "exit_file": "experiments/A00/batch7_12/verify12_before.exit",
+      "name": "verify12_before",
+      "stderr": "experiments/A00/batch7_12/verify12_before.err",
+      "stdout": "experiments/A00/batch7_12/verify12_before.json"
+    },
+    {
+      "command": "/opt/anaconda3/bin/python3 -B reports/codex_review/verify09/verify.py",
+      "exit": 0,
+      "exit_file": "experiments/A00/batch7_12/verify09_after.exit",
+      "name": "verify09_after",
+      "stderr": "experiments/A00/batch7_12/verify09_after.err",
+      "stdout": "experiments/A00/batch7_12/verify09_after.json"
+    },
+    {
+      "command": "/opt/anaconda3/bin/python3 -B reports/codex_review/verify10/verify.py",
+      "exit": 0,
+      "exit_file": "experiments/A00/batch7_12/verify10_after.exit",
+      "name": "verify10_after",
+      "stderr": "experiments/A00/batch7_12/verify10_after.err",
+      "stdout": "experiments/A00/batch7_12/verify10_after.json"
+    },
+    {
+      "command": "/opt/anaconda3/bin/python3 -B reports/codex_review/verify11/verify.py",
+      "exit": 0,
+      "exit_file": "experiments/A00/batch7_12/verify11_after.exit",
+      "name": "verify11_after",
+      "stderr": "experiments/A00/batch7_12/verify11_after.err",
+      "stdout": "experiments/A00/batch7_12/verify11_after.json"
+    },
+    {
+      "command": "/opt/anaconda3/bin/python3 -B reports/codex_review/batch7_12/verify.py",
+      "exit": 0,
+      "exit_file": "experiments/A00/batch7_12/verify12_after.exit",
+      "name": "verify12_after",
+      "stderr": "experiments/A00/batch7_12/verify12_after.err",
+      "stdout": "experiments/A00/batch7_12/verify12_after.json"
+    },
+    {
+      "command": "/opt/anaconda3/bin/python3 -B reports/codex_review/batch7_10/spec/guard_check.py",
+      "exit": 0,
+      "exit_file": "experiments/A00/batch7_12/guard_check_before.exit",
+      "name": "guard_check_before",
+      "stderr": "experiments/A00/batch7_12/guard_check_before.err",
+      "stdout": "experiments/A00/batch7_12/guard_check_before.out"
+    },
+    {
+      "command": "/opt/anaconda3/bin/python3 -B reports/codex_review/batch7_10/spec/guard_check.py",
+      "exit": 0,
+      "exit_file": "experiments/A00/batch7_12/guard_check_after.exit",
+      "name": "guard_check_after",
+      "stderr": "experiments/A00/batch7_12/guard_check_after.err",
+      "stdout": "experiments/A00/batch7_12/guard_check_after.out"
+    },
+    {
+      "command": "/opt/anaconda3/bin/python3 -B reports/codex_review/batch7_12/revisions.py",
+      "exit": 0,
+      "exit_file": "experiments/A00/batch7_12/revisions_before.exit",
+      "name": "revisions_before",
+      "stderr": "experiments/A00/batch7_12/revisions_before.err",
+      "stdout": "experiments/A00/batch7_12/revisions_before.json"
+    },
+    {
+      "command": "/opt/anaconda3/bin/python3 -B reports/codex_review/batch7_12/revisions.py",
+      "exit": 0,
+      "exit_file": "experiments/A00/batch7_12/revisions_after.exit",
+      "name": "revisions_after",
+      "stderr": "experiments/A00/batch7_12/revisions_after.err",
+      "stdout": "experiments/A00/batch7_12/revisions_after.json"
+    },
+    {
+      "command": "node reports/codex_review/batch7_12/clock_bounds.mjs",
+      "exit": 0,
+      "exit_file": "experiments/A00/batch7_12/clock_bounds_before.exit",
+      "name": "clock_bounds_before",
+      "stderr": "experiments/A00/batch7_12/clock_bounds_before.err",
+      "stdout": "experiments/A00/batch7_12/clock_bounds_before.json"
+    },
+    {
+      "command": "node reports/codex_review/batch7_12/clock_bounds.mjs",
+      "exit": 0,
+      "exit_file": "experiments/A00/batch7_12/clock_bounds_after.exit",
+      "name": "clock_bounds_after",
+      "stderr": "experiments/A00/batch7_12/clock_bounds_after.err",
+      "stdout": "experiments/A00/batch7_12/clock_bounds_after.json"
+    },
+    {
+      "command": "/opt/anaconda3/bin/python3 -B -m pytest -p no:cacheprovider tests/pipeline/test_offline_assembly.py -q --junitxml=experiments/A00/batch7_12/test_results_offline_assembly_before.xml",
+      "exit": 1,
+      "exit_file": "experiments/A00/batch7_12/pytest_offline_assembly_before.exit",
+      "name": "pytest_offline_before",
+      "stderr": null,
+      "stdout": "experiments/A00/batch7_12/pytest_offline_assembly_before.log"
+    },
+    {
+      "command": "/opt/anaconda3/bin/python3 -B -m pytest -p no:cacheprovider tests/pipeline/test_offline_assembly.py -q --junitxml=experiments/A00/batch7_12/test_results_offline_assembly.xml",
+      "exit": 0,
+      "exit_file": "experiments/A00/batch7_12/pytest_offline_assembly.exit",
+      "name": "pytest_offline_after",
+      "stderr": null,
+      "stdout": "experiments/A00/batch7_12/pytest_offline_assembly.log"
+    },
+    {
+      "command": "/opt/anaconda3/bin/python3 -B -m pytest -p no:cacheprovider -q tests/pipeline/test_offline_assembly.py tests/pipeline/test_candidate_assembly.py tests/unit/A11 tests/unit/A09 tests/unit/A10 tests/unit/A13 tests/unit/A14/test_a14_tempo.py",
+      "exit": 0,
+      "exit_file": "experiments/A00/batch7_12/pytest_required.exit",
+      "name": "pytest_required",
+      "stderr": null,
+      "stdout": "experiments/A00/batch7_12/pytest_required.log"
+    },
+    {
+      "command": "/opt/anaconda3/bin/python3 -B experiments/A00/batch7_12/run_offline_assembly.py",
+      "exit": 0,
+      "exit_file": "experiments/A00/batch7_12/run_offline_all.exit",
+      "name": "run_offline",
+      "stderr": null,
+      "stdout": "experiments/A00/batch7_12/run_offline_all.log"
+    }
+  ],
+  "cwd": "E",
+  "env": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "TMPDIR": "E/experiments/A00/batch7_12/tmp"
+  }
+}

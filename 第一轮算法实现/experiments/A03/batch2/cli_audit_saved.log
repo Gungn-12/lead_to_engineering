@@ -1,0 +1,68 @@
+{
+  "checks_summary": {
+    "failed": 0,
+    "passed": 35,
+    "total": 35
+  },
+  "evidence_level": "saved_prediction_offline_audit",
+  "f1": {
+    "double_boundary": {
+      "denominator": 6312,
+      "f1": 0.9841571609632446,
+      "note": "起终点均 ≤500ms；历史 98.42%",
+      "numerator": 6212,
+      "tp": 3106
+    },
+    "joint_BP": {
+      "denominator": 6312,
+      "f1": 0.9670468948035488,
+      "note": "双边界 + BP 类别正确；历史 96.70%",
+      "numerator": 6104,
+      "tp": 3052
+    },
+    "start_match": {
+      "denominator": 6312,
+      "f1": 0.9946134347275032,
+      "note": "起点配对成功即 TP（含 tail）；历史 99.46%",
+      "numerator": 6278,
+      "tp": 3139
+    }
+  },
+  "ok": true,
+  "out_dir": "experiments/A03/batch2",
+  "required_numbers": {
+    "3052": {
+      "f1": 0.9670468948035488,
+      "formula": "2*3052/(3173+3139) = 6104/6312",
+      "is_tp": true,
+      "meaning": "双边界 TP 中且 BP 分类器预测类别正确的联合 TP（三路加FLEX拆分+BP）",
+      "source": "独立 match_events + score_predictions 复核",
+      "tp_level": "joint_BP",
+      "value": 3052
+    },
+    "3106": {
+      "f1": 0.9841571609632446,
+      "formula": "2*3106/(3173+3139) = 6212/6312",
+      "is_tp": true,
+      "meaning": "起点 ≤500ms 已配对且终点 ≤500ms 的双边界 TP（不要求类别正确）",
+      "source": "独立 match_events + score_predictions 复核",
+      "tp_level": "double_boundary",
+      "value": 3106
+    },
+    "3139": {
+      "f1": null,
+      "is_tp": false,
+      "meaning": "三路加FLEX拆分 detector 的预测段数 Npred（全部进入配对；F1 分母项）",
+      "source": "自动分段逐次预测.csv detector=三路加FLEX拆分",
+      "value": 3139
+    },
+    "3173": {
+      "f1": null,
+      "is_tp": false,
+      "meaning": "计划参照重复总数 Nref（逐次动作指标.csv 的 3,173 行；F1 分母项）",
+      "source": "逐次动作指标.csv",
+      "value": 3173
+    }
+  },
+  "retraining_performed": false
+}

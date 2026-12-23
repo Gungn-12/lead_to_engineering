@@ -1,0 +1,641 @@
+{
+ "schema_version": "a18.acceptance.matcher_cases.v1",
+ "rule_source": "A18 任务书 §2.2：起点≤500ms 的 (误差,参考序号,预测序号) 排序贪心唯一配对，再检查终点≤500ms 和类别",
+ "units": "ms; error sign = prediction - reference",
+ "note": "expected 为手算/规则推演的离散断言；独立 matcher 是执行器，不是这些期望的来源",
+ "cases": [
+  {
+   "id": "M-01-tie-by-index",
+   "description": "相同误差候选按 (误差, ref_idx, pred_idx) 升序贪心；起点交错 50 ms 时按索引先配 r0-p0/r1-p1",
+   "references": [
+    {
+     "reference_id": "r0",
+     "start_ms": 1000,
+     "end_ms": 2000,
+     "class_label": "curl"
+    },
+    {
+     "reference_id": "r1",
+     "start_ms": 1050,
+     "end_ms": 2050,
+     "class_label": "curl"
+    }
+   ],
+   "predictions": [
+    {
+     "prediction_id": "p0",
+     "start_ms": 1000,
+     "end_ms": 2000,
+     "predicted_class": "curl"
+    },
+    {
+     "prediction_id": "p1",
+     "start_ms": 1050,
+     "end_ms": 2050,
+     "predicted_class": "curl"
+    }
+   ],
+   "expected_counts": {
+    "n_ref": 2,
+    "n_pred": 2,
+    "start_matched": 2,
+    "double_boundary_tp": 2,
+    "tail": 0,
+    "joint_tp": 2
+   },
+   "expected_rows": [
+    {
+     "reference_index": 0,
+     "prediction_index": 0,
+     "status": "tp"
+    },
+    {
+     "reference_index": 1,
+     "prediction_index": 1,
+     "status": "tp"
+    }
+   ]
+  },
+  {
+   "id": "M-02-tolerance-500-inclusive",
+   "description": "起点和终点误差都恰好 +500 ms，含等号 → tp/joint 成功",
+   "references": [
+    {
+     "reference_id": "r0",
+     "start_ms": 1000,
+     "end_ms": 2000,
+     "class_label": "curl"
+    }
+   ],
+   "predictions": [
+    {
+     "prediction_id": "p0",
+     "start_ms": 1500,
+     "end_ms": 2500,
+     "predicted_class": "curl"
+    }
+   ],
+   "expected_counts": {
+    "n_ref": 1,
+    "n_pred": 1,
+    "start_matched": 1,
+    "double_boundary_tp": 1,
+    "tail": 0,
+    "joint_tp": 1
+   },
+   "expected_rows": [
+    {
+     "reference_index": 0,
+     "prediction_index": 0,
+     "status": "tp",
+     "start_error_ms": 500.0,
+     "end_error_ms": 500.0,
+     "boundary_ok": true,
+     "class_correct": true,
+     "joint_success": true
+    }
+   ],
+   "expected_f1_numerator_denominator": {
+    "start": [
+     2,
+     2
+    ],
+    "double_boundary": [
+     2,
+     2
+    ],
+    "joint": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "M-03-tolerance-500.001-no-start-candidate",
+   "description": "起点误差 500.001 ms 超过容差 → 不是 tail；参考 FN、预测 FP，误差不补零",
+   "references": [
+    {
+     "reference_id": "r0",
+     "start_ms": 1000,
+     "end_ms": 2000,
+     "class_label": "curl"
+    }
+   ],
+   "predictions": [
+    {
+     "prediction_id": "p0",
+     "start_ms": 1500.001,
+     "end_ms": 2500,
+     "predicted_class": "curl"
+    }
+   ],
+   "expected_counts": {
+    "n_ref": 1,
+    "n_pred": 1,
+    "start_matched": 0,
+    "start_fn": 1,
+    "start_fp": 1,
+    "double_boundary_tp": 0,
+    "tail": 0,
+    "joint_tp": 0
+   },
+   "expected_rows": [
+    {
+     "reference_index": 0,
+     "prediction_index": null,
+     "status": "fn",
+     "start_error_ms": null
+    },
+    {
+     "reference_index": null,
+     "prediction_index": 0,
+     "status": "fp",
+     "end_error_ms": null
+    }
+   ]
+  },
+  {
+   "id": "M-04-end-500.001-is-tail",
+   "description": "起点 0 误差、终点误差 500.001 ms → tail；双边界 F1 同时计 FN+FP，不是正常 TP",
+   "references": [
+    {
+     "reference_id": "r0",
+     "start_ms": 1000,
+     "end_ms": 2000,
+     "class_label": "curl"
+    }
+   ],
+   "predictions": [
+    {
+     "prediction_id": "p0",
+     "start_ms": 1000,
+     "end_ms": 2500.001,
+     "predicted_class": "curl"
+    }
+   ],
+   "expected_counts": {
+    "n_ref": 1,
+    "n_pred": 1,
+    "start_matched": 1,
+    "double_boundary_tp": 0,
+    "tail": 1,
+    "double_boundary_fn": 1,
+    "double_boundary_fp": 1,
+    "joint_tp": 0
+   },
+   "expected_rows": [
+    {
+     "reference_index": 0,
+     "prediction_index": 0,
+     "status": "tail",
+     "start_error_ms": 0.0,
+     "end_error_ms": 500.001,
+     "start_ok": true,
+     "end_ok": false,
+     "boundary_ok": false,
+     "class_correct": true,
+     "joint_success": false
+    }
+   ]
+  },
+  {
+   "id": "M-05-no-repair-by-end",
+   "description": "起点更近的 p0 终点超差 → tail；即使 p1 终点完美、起点也 ≤500，也不能按终点改选（p1=FP）",
+   "references": [
+    {
+     "reference_id": "r0",
+     "start_ms": 1000,
+     "end_ms": 2000,
+     "class_label": "curl"
+    }
+   ],
+   "predictions": [
+    {
+     "prediction_id": "p0",
+     "start_ms": 1100,
+     "end_ms": 3000,
+     "predicted_class": "curl"
+    },
+    {
+     "prediction_id": "p1",
+     "start_ms": 1500,
+     "end_ms": 2000,
+     "predicted_class": "curl"
+    }
+   ],
+   "expected_counts": {
+    "n_ref": 1,
+    "n_pred": 2,
+    "start_matched": 1,
+    "start_fp": 1,
+    "double_boundary_tp": 0,
+    "tail": 1,
+    "joint_tp": 0
+   },
+   "expected_rows": [
+    {
+     "reference_index": 0,
+     "prediction_index": 0,
+     "status": "tail",
+     "start_error_ms": 100.0,
+     "end_error_ms": 1000.0
+    },
+    {
+     "reference_index": null,
+     "prediction_index": 1,
+     "status": "fp"
+    }
+   ]
+  },
+  {
+   "id": "M-06-one-to-one",
+   "description": "1 个参考 + 2 个 ≤500ms 预测只配起点最近的一个，另一个 FP；绝不双配",
+   "references": [
+    {
+     "reference_id": "r0",
+     "start_ms": 1000,
+     "end_ms": 2000,
+     "class_label": "curl"
+    }
+   ],
+   "predictions": [
+    {
+     "prediction_id": "p0",
+     "start_ms": 1200,
+     "end_ms": 2000,
+     "predicted_class": "curl"
+    },
+    {
+     "prediction_id": "p1",
+     "start_ms": 1300,
+     "end_ms": 2000,
+     "predicted_class": "curl"
+    }
+   ],
+   "expected_counts": {
+    "n_ref": 1,
+    "n_pred": 2,
+    "start_matched": 1,
+    "start_fp": 1,
+    "double_boundary_tp": 1,
+    "joint_tp": 1
+   },
+   "expected_rows": [
+    {
+     "reference_index": 0,
+     "prediction_index": 0,
+     "status": "tp"
+    },
+    {
+     "reference_index": null,
+     "prediction_index": 1,
+     "status": "fp"
+    }
+   ]
+  },
+  {
+   "id": "M-07-greedy-not-global-optimum",
+   "description": "tie 按索引先配 r0-p0/r1-p1 均 boundary TP 但类别错、joint=0；交换配对可得 joint=2，但规则禁止优化",
+   "references": [
+    {
+     "reference_id": "r0",
+     "start_ms": 1000,
+     "end_ms": 2000,
+     "class_label": "curl"
+    },
+    {
+     "reference_id": "r1",
+     "start_ms": 1000,
+     "end_ms": 2000,
+     "class_label": "bench"
+    }
+   ],
+   "predictions": [
+    {
+     "prediction_id": "p0",
+     "start_ms": 1000,
+     "end_ms": 2000,
+     "predicted_class": "bench"
+    },
+    {
+     "prediction_id": "p1",
+     "start_ms": 1000,
+     "end_ms": 2000,
+     "predicted_class": "curl"
+    }
+   ],
+   "expected_counts": {
+    "n_ref": 2,
+    "n_pred": 2,
+    "start_matched": 2,
+    "double_boundary_tp": 2,
+    "tail": 0,
+    "joint_tp": 0
+   },
+   "expected_rows": [
+    {
+     "reference_index": 0,
+     "prediction_index": 0,
+     "status": "tp",
+     "class_correct": false,
+     "joint_success": false
+    },
+    {
+     "reference_index": 1,
+     "prediction_index": 1,
+     "status": "tp",
+     "class_correct": false,
+     "joint_success": false
+    }
+   ],
+   "expected_f1_numerator_denominator": {
+    "double_boundary": [
+     4,
+     4
+    ],
+    "joint": [
+     0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "M-08-class-mismatch",
+   "description": "边界成功但类别错 → boundary_ok True，class_correct False，joint_success False",
+   "references": [
+    {
+     "reference_id": "r0",
+     "start_ms": 1000,
+     "end_ms": 2000,
+     "class_label": "curl"
+    }
+   ],
+   "predictions": [
+    {
+     "prediction_id": "p0",
+     "start_ms": 1000,
+     "end_ms": 2000,
+     "predicted_class": "shoulder_press"
+    }
+   ],
+   "expected_counts": {
+    "double_boundary_tp": 1,
+    "tail": 0,
+    "joint_tp": 0
+   },
+   "expected_rows": [
+    {
+     "reference_index": 0,
+     "prediction_index": 0,
+     "status": "tp",
+     "boundary_ok": true,
+     "class_correct": false,
+     "joint_success": false,
+     "reason": "wrong_class"
+    }
+   ]
+  },
+  {
+   "id": "M-09-missing-class-is-not-true",
+   "description": "require_class=True 且预测类别缺失 → boundary TP 但不 joint（class_correct=None）",
+   "references": [
+    {
+     "reference_id": "r0",
+     "start_ms": 1000,
+     "end_ms": 2000,
+     "class_label": "curl"
+    }
+   ],
+   "predictions": [
+    {
+     "prediction_id": "p0",
+     "start_ms": 1000,
+     "end_ms": 2000,
+     "predicted_class": null
+    }
+   ],
+   "require_class": true,
+   "expected_counts": {
+    "double_boundary_tp": 1,
+    "joint_tp": 0
+   },
+   "expected_rows": [
+    {
+     "reference_index": 0,
+     "prediction_index": 0,
+     "status": "tp",
+     "class_correct": null,
+     "joint_success": false,
+     "reason": "missing_class"
+    }
+   ]
+  },
+  {
+   "id": "M-10-rejected-not-candidate-not-fp",
+   "description": "拒判预测不进候选池、不算 FP；同起点合格 p1 可正常命中，拒判 p0 单列并保留原因",
+   "references": [
+    {
+     "reference_id": "r0",
+     "start_ms": 1000,
+     "end_ms": 2000,
+     "class_label": "curl"
+    }
+   ],
+   "predictions": [
+    {
+     "prediction_id": "p0",
+     "start_ms": 1000,
+     "end_ms": 2000,
+     "predicted_class": "curl",
+     "rejected": true,
+     "reject_reason": "low_confidence"
+    },
+    {
+     "prediction_id": "p1",
+     "start_ms": 1000,
+     "end_ms": 2000,
+     "predicted_class": "curl"
+    }
+   ],
+   "expected_counts": {
+    "n_ref": 1,
+    "n_pred": 1,
+    "n_pred_raw": 2,
+    "n_pred_rejected": 1,
+    "start_matched": 1,
+    "start_fp": 0,
+    "double_boundary_tp": 1,
+    "joint_tp": 1
+   },
+   "expected_rows": [
+    {
+     "reference_index": 0,
+     "prediction_index": 1,
+     "status": "tp"
+    },
+    {
+     "reference_index": null,
+     "prediction_index": 0,
+     "status": "rejected",
+     "reject_reason": "low_confidence",
+     "boundary_ok": null,
+     "joint_success": null
+    }
+   ]
+  },
+  {
+   "id": "M-11-empty-denominator-null",
+   "description": "空输入：不伪造 0；F1 分子/分母=0/0、value=None、reason=denominator_zero",
+   "references": [],
+   "predictions": [],
+   "require_class": true,
+   "expected_counts": {
+    "n_ref": 0,
+    "n_pred": 0,
+    "start_matched": 0,
+    "double_boundary_tp": 0,
+    "joint_tp": 0
+   },
+   "expected_f1_null": [
+    "start",
+    "double_boundary",
+    "joint"
+   ],
+   "expected_rows": []
+  },
+  {
+   "id": "M-12-equal-start-index-order-classes",
+   "description": "全平局时严格按 ref_idx/pred_idx；正确索引顺序可得 joint=2，不能被别的 tie 打乱",
+   "references": [
+    {
+     "reference_id": "r0",
+     "start_ms": 1000,
+     "end_ms": 2000,
+     "class_label": "curl"
+    },
+    {
+     "reference_id": "r1",
+     "start_ms": 1000,
+     "end_ms": 2000,
+     "class_label": "bench"
+    }
+   ],
+   "predictions": [
+    {
+     "prediction_id": "p0",
+     "start_ms": 1000,
+     "end_ms": 2000,
+     "predicted_class": "curl"
+    },
+    {
+     "prediction_id": "p1",
+     "start_ms": 1000,
+     "end_ms": 2000,
+     "predicted_class": "bench"
+    }
+   ],
+   "expected_counts": {
+    "double_boundary_tp": 2,
+    "joint_tp": 2
+   },
+   "expected_rows": [
+    {
+     "reference_index": 0,
+     "prediction_index": 0,
+     "status": "tp",
+     "class_correct": true
+    },
+    {
+     "reference_index": 1,
+     "prediction_index": 1,
+     "status": "tp",
+     "class_correct": true
+    }
+   ]
+  }
+ ],
+ "error_cases": [
+  {
+   "id": "E-01-negative-tolerance",
+   "references": [
+    {
+     "reference_id": "r0",
+     "start_ms": 1000,
+     "end_ms": 2000,
+     "class_label": "curl"
+    }
+   ],
+   "predictions": [],
+   "start_tolerance_ms": -1.0,
+   "expected_error": "invalid_tolerance"
+  },
+  {
+   "id": "E-02-duplicate-reference-id",
+   "references": [
+    {
+     "reference_id": "r0",
+     "start_ms": 1000,
+     "end_ms": 2000,
+     "class_label": "curl"
+    },
+    {
+     "reference_id": "r0",
+     "start_ms": 1500,
+     "end_ms": 2500,
+     "class_label": "curl"
+    }
+   ],
+   "predictions": [],
+   "expected_error": "duplicate_event_id"
+  },
+  {
+   "id": "E-03-missing-start",
+   "references": [
+    {
+     "reference_id": "r0",
+     "end_ms": 2000
+    }
+   ],
+   "predictions": [],
+   "expected_error": "missing_event_start"
+  },
+  {
+   "id": "E-04-invalid-interval",
+   "references": [
+    {
+     "reference_id": "r0",
+     "start_ms": 2000,
+     "end_ms": 2000
+    }
+   ],
+   "predictions": [],
+   "expected_error": "invalid_event_interval"
+  },
+  {
+   "id": "E-05-non-numeric-time",
+   "references": [
+    {
+     "reference_id": "r0",
+     "start_ms": "abc",
+     "end_ms": 2000
+    }
+   ],
+   "predictions": [],
+   "expected_error": "invalid_event_time"
+  },
+  {
+   "id": "E-06-reference-rejected",
+   "references": [
+    {
+     "reference_id": "r0",
+     "start_ms": 1000,
+     "end_ms": 2000,
+     "class_label": "curl",
+     "rejected": true
+    }
+   ],
+   "predictions": [],
+   "expected_error": "reference_rejected"
+  }
+ ]
+}

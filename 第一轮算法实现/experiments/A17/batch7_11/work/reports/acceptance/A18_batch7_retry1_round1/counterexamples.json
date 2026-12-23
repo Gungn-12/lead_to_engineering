@@ -1,0 +1,308 @@
+{
+ "S1": {
+  "title": "S1 接管资格校验不能由外部 Set/公开集合绕过",
+  "current_fixed": true,
+  "old_failed": true,
+  "old_observed": {
+   "nonEmptySet_mode": "takeover",
+   "mutatedSet_mode": "takeover"
+  },
+  "current_observed": {
+   "default": "A17_TAKEOVER_BLOCKED_NO_QUALIFIED_PATH",
+   "nonEmptySet": "A17_TEST_QUALIFICATION_OVERRIDE_FORBIDDEN",
+   "mutatedSet_error": "TypeError",
+   "all_outputs_zero": true
+  },
+  "evidence": [
+   "experiments/A18/batch7_retry1/probes_retry1_old.json",
+   "experiments/A18/batch7_retry1/probes_retry1_current.json",
+   "reports/codex_review/batch7_01/probes_node.json"
+  ],
+  "status": "pass",
+  "old_version_failed_as_expected": true,
+  "current_fixed_pass": true
+ },
+ "S2": {
+  "title": "S2 重复接管后一次回退必须停止出口输出",
+  "current_fixed": true,
+  "old_failed": true,
+  "old_observed": {
+   "afterRollback_mode": "takeover",
+   "calls": {
+    "feedback": 1,
+    "rep": 1,
+    "legacy": 0,
+    "readOld": 0
+   }
+  },
+  "current_observed": {
+   "second_code": "A17_TAKEOVER_ALREADY_ACTIVE",
+   "after_rollback_mode": "shadow",
+   "emit_rep": {
+    "emitted": false,
+    "reason": "not_in_takeover"
+   },
+   "emit_feedback": {
+    "emitted": false,
+    "reason": "not_in_takeover"
+   },
+   "calls_after_rollback": {
+    "feedback": 0,
+    "rep": 0,
+    "legacy": 0,
+    "readOld": 0
+   }
+  },
+  "evidence": [
+   "experiments/A18/batch7_retry1/probes_retry1_old.json",
+   "experiments/A18/batch7_retry1/probes_retry1_current.json"
+  ],
+  "status": "pass",
+  "old_version_failed_as_expected": true,
+  "current_fixed_pass": true
+ },
+ "S3": {
+  "title": "S3 FLEX 标定门控、负极性与可用模型选择作用于实际流入口",
+  "current_fixed": true,
+  "old_failed": true,
+  "old_observed": {
+   "uncalibrated_route": "emg_imu",
+   "uncalibrated_actual": "emg_imu",
+   "old_negative_polarity": -1
+  },
+  "current_observed": {
+   "uncalibrated": {
+    "mode": "emg_imu",
+    "requested_model_mode": "emg_imu_flex",
+    "modelSource": "sibling",
+    "flexPolarity": 1,
+    "boxes": 75,
+    "candidates": 1,
+    "errors": 0
+   },
+   "negative": {
+    "mode": "emg_imu_flex",
+    "requested_model_mode": "emg_imu_flex",
+    "modelSource": "provided",
+    "flexPolarity": -1,
+    "boxes": 75,
+    "candidates": 0,
+    "errors": 0
+   }
+  },
+  "evidence": [
+   "experiments/A18/batch7_retry1/probes_retry1_old.json",
+   "experiments/A18/batch7_retry1/probes_retry1_current.json",
+   "deployment/tests/09_repair1_regression.test.mjs"
+  ],
+  "status": "pass",
+  "old_version_failed_as_expected": true,
+  "current_fixed_pass": true
+ },
+ "S4": {
+  "title": "S4 缺口/时钟跳变后覆盖网格与 boxClosure 必须正确",
+  "current_fixed": true,
+  "old_failed": true,
+  "old_observed": {
+   "absent": {
+    "closed": true,
+    "reason": "closed",
+    "watermark_ms": 300
+   },
+   "clockJump": [
+    {
+     "channel": "emg",
+     "first": 1100,
+     "right": 200
+    },
+    {
+     "channel": "imu",
+     "first": 1100,
+     "right": 200
+    },
+    {
+     "channel": "flex",
+     "first": 1100,
+     "right": 200
+    }
+   ]
+  },
+  "current_observed": {
+   "absent": {
+    "closed": false,
+    "reason": "residual_box",
+    "watermark_ms": 300
+   },
+   "recovered": {
+    "closed": true,
+    "reason": "closed"
+   },
+   "clockJump": [
+    {
+     "channel": "emg",
+     "first": 1100,
+     "right": 1200
+    },
+    {
+     "channel": "imu",
+     "first": 1100,
+     "right": 1200
+    },
+    {
+     "channel": "flex",
+     "first": 1100,
+     "right": 1200
+    }
+   ]
+  },
+  "evidence": [
+   "experiments/A18/batch7_retry1/probes_retry1_old.json",
+   "experiments/A18/batch7_retry1/probes_retry1_current.json",
+   "deployment/tests/09_repair1_regression.test.mjs"
+  ],
+  "status": "pass",
+  "old_version_failed_as_expected": true,
+  "current_fixed_pass": true
+ },
+ "P2": {
+  "title": "P2 前后窗负重/时间/版本错误不能产生假改善",
+  "current_fixed": true,
+  "old_failed": true,
+  "old_observed": {
+   "load": {
+    "status": "short_term_improvement_observed",
+    "improved": true,
+    "reasons": [],
+    "changes": {
+     "target_metric": "upper_arm_forward_deg",
+     "unit": "deg",
+     "target_deviation_delta": 6.0,
+     "trunk_lean_back_delta_deg": 0.0,
+     "elbow_rom_delta_deg": 0.0
+    }
+   },
+   "time": {
+    "status": "short_term_improvement_observed",
+    "improved": true,
+    "reasons": [],
+    "changes": {
+     "target_metric": "upper_arm_forward_deg",
+     "unit": "deg",
+     "target_deviation_delta": 6.0,
+     "trunk_lean_back_delta_deg": 0.0,
+     "elbow_rom_delta_deg": 0.0
+    }
+   },
+   "control": {
+    "status": "short_term_improvement_observed",
+    "improved": true,
+    "reasons": [],
+    "changes": {
+     "target_metric": "upper_arm_forward_deg",
+     "unit": "deg",
+     "target_deviation_delta": 6.0,
+     "trunk_lean_back_delta_deg": 0.0,
+     "elbow_rom_delta_deg": 0.0
+    }
+   }
+  },
+  "current_observed": {
+   "load": {
+    "status": "not_comparable",
+    "improved": null,
+    "reasons": [
+     "condition_mismatch",
+     "pre_window_condition_check_failed"
+    ],
+    "changes": {
+     "target_metric": "upper_arm_forward_deg",
+     "unit": "deg",
+     "target_deviation_delta": null,
+     "trunk_lean_back_delta_deg": null,
+     "elbow_rom_delta_deg": null
+    }
+   },
+   "time": {
+    "status": "not_comparable",
+    "improved": null,
+    "reasons": [
+     "post_available_before_event_time",
+     "post_available_before_prompt"
+    ],
+    "changes": {
+     "target_metric": "upper_arm_forward_deg",
+     "unit": "deg",
+     "target_deviation_delta": null,
+     "trunk_lean_back_delta_deg": null,
+     "elbow_rom_delta_deg": null
+    }
+   },
+   "control": {
+    "status": "short_term_improvement_observed",
+    "improved": true,
+    "reasons": [],
+    "changes": {
+     "target_metric": "upper_arm_forward_deg",
+     "unit": "deg",
+     "target_deviation_delta": 6.0,
+     "trunk_lean_back_delta_deg": 0.0,
+     "elbow_rom_delta_deg": 0.0
+    }
+   }
+  },
+  "evidence": [
+   "experiments/A18/batch7_retry1/codex_probe_py_old.json",
+   "experiments/A18/batch7_retry1/codex_probe_py_current.json",
+   "experiments/A16/batch7_fix/probe_before.json",
+   "experiments/A16/batch7_fix/probe_after.json"
+  ],
+  "status": "pass",
+  "old_version_failed_as_expected": true,
+  "current_fixed_pass": true
+ },
+ "P3": {
+  "title": "P3 后仰/ROM 角度单位混用不得确认改善",
+  "current_fixed": true,
+  "old_failed": true,
+  "old_observed": {
+   "unit": {
+    "status": "short_term_improvement_observed",
+    "improved": true,
+    "reasons": [],
+    "changes": {
+     "target_metric": "upper_arm_forward_deg",
+     "unit": "deg",
+     "target_deviation_delta": 6.0,
+     "trunk_lean_back_delta_deg": -7.6,
+     "elbow_rom_delta_deg": 0.0
+    }
+   }
+  },
+  "current_observed": {
+   "unit": {
+    "status": "pending",
+    "improved": null,
+    "reasons": [
+     "compensation_evidence_unavailable",
+     "compensation:metric_unit_mismatch"
+    ],
+    "changes": {
+     "target_metric": "upper_arm_forward_deg",
+     "unit": "deg",
+     "target_deviation_delta": null,
+     "trunk_lean_back_delta_deg": null,
+     "elbow_rom_delta_deg": null
+    }
+   }
+  },
+  "evidence": [
+   "experiments/A18/batch7_retry1/codex_probe_py_old.json",
+   "experiments/A18/batch7_retry1/codex_probe_py_current.json",
+   "experiments/A16/batch7_fix/probe_before.json",
+   "experiments/A16/batch7_fix/probe_after.json"
+  ],
+  "status": "pass",
+  "old_version_failed_as_expected": true,
+  "current_fixed_pass": true
+ }
+}

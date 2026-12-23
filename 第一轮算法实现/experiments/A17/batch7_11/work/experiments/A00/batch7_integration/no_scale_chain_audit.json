@@ -1,0 +1,118 @@
+{
+  "A17_7a_export": {
+    "a05_deployable_model": false,
+    "bundle_count_real": 8,
+    "fixture_count_separate": 2,
+    "parity_checks": 86,
+    "passed": 86
+  },
+  "A17_7b_shadow": {
+    "accepted_steps": 75,
+    "audioCalls": 0,
+    "boxes": 75,
+    "candidates": 1,
+    "countWrites": 0,
+    "final": {
+      "available_at_ms": 7500,
+      "candidates": [],
+      "complete": true,
+      "coverage_complete": true,
+      "diagnostics": [],
+      "pending": null,
+      "state": "rest",
+      "status": "finalized",
+      "watermark_ms": 7500
+    },
+    "ledgerWrites": 0,
+    "not_in_js_scope": [
+      "A09 RepetitionLedger (global clustering/split/revision) is NOT ported to JS; python_reference_7b.a09 is the oracle from the same raw stream",
+      "A11 turn_candidates/resolve_phases is NOT ported to JS; python_reference_7b.a11 is the oracle from the same raw stream",
+      "A16 prompt/feedback, takeover/rollback = 7C, not implemented"
+    ],
+    "parity_checks": 29,
+    "passed": 29,
+    "promptWrites": 0,
+    "raw_smb1_lines": 75,
+    "scope_warning": "JS shadow reaches A08 candidate only; A09 ledger/revision and A11 phase are Python-only"
+  },
+  "A17_7c_prompt": {
+    "decisions": 14,
+    "mode_checks": 30,
+    "parity_checks": 23,
+    "parity_first_divergence": null,
+    "passed": 23,
+    "passed_mode": 30,
+    "production_qualified_paths": [],
+    "rollback_checks": {
+      "after_rollback_outlets_not_called": true,
+      "old_session_readable_after_rollback": true,
+      "re_takeover_still_requires_explicit": true,
+      "rollback_from_shadow_closes": true,
+      "rollback_returns_to_previous_shadow": true,
+      "rollback_when_closed_throws": true,
+      "takeover_needs_explicit_true": true
+    },
+    "scope_warning": "prompt layer verified; production takeover closed; A16 reference/review/update not ported",
+    "testOnlyHarness": true
+  },
+  "A18_independent": {
+    "7a": "10/10 pass",
+    "7b": "10 pass / 0 fail / 0 blocked / 1 not_run",
+    "7c": "not_run; no reports/acceptance/A18_batch7_7c_round1",
+    "full_7b_complete": false
+  },
+  "a19_included": false,
+  "audit": "A00-B7-I1 no-scale chain review",
+  "conclusion": "无秤主线Python侧与A17影子/提示层可回归；完整端到端无秤链未闭合，整体验收未完成。",
+  "contract_version": "1.0.0",
+  "full_no_scale_chain_complete": false,
+  "python": {
+    "algorithm_count": 18,
+    "algorithm_entries_resolve": true,
+    "all_algorithm_ids": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18"
+    ],
+    "full_suite_excluding_known_stale": true,
+    "known_stale_failure": {
+      "classification": "stale_A09_version_pin_not_business_regression",
+      "failure": "assert 'A09-B6-R1' == 'A09-B5-R1'",
+      "location": "tests/unit/A11/test_a11_batch5_integration.py:83-84",
+      "next_action": "A11 refresh the old A09 pin or assert capability; A00 does not edit A11.",
+      "nodeid": "tests.unit.A11.test_a11_batch5_integration::test_real_a09_b5_events_a10_b5_class_and_a13_minimum_drive_a11_curl_route",
+      "owner": "A11"
+    },
+    "scope": "全部18个算法入口存在；Python 端回归在排除A11旧pin后1294 passed。"
+  },
+  "scale_input_present": false,
+  "what_passed_here": [
+    "Python algorithms 01–18 entry inventory still resolves",
+    "Python suite 1294 passed after excluding known stale A11 pin",
+    "7A 86/86 parity, 7B 29/29 raw-SMB1-to-candidate, 7C 23/23 prompt parity",
+    "7C mode 30/30 testOnly rollback harness; production qualifiedPaths=[]",
+    "7B shadow zero writes (ledger/count/prompt/audio all 0)"
+  ],
+  "why_not_complete": [
+    "JS A09 RepetitionLedger/split/revision is not ported",
+    "JS A11 phase is not ported",
+    "JS A16 reference/review/update and qualified production outlet are not ported",
+    "A18 has not delivered 7C/overall acceptance",
+    "A11 stale A09 version pin leaves full Python suite 1 failed"
+  ]
+}

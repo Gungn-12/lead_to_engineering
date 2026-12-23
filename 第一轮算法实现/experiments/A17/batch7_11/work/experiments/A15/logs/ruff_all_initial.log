@@ -1,0 +1,24 @@
+experiments/A15/minimal_example.py:13:1: E402 Module level import not at top of file
+   |
+11 |       sys.path.insert(0, str(ROOT))
+12 |
+13 | / from smartmuscle.coordination import (
+14 | |     decompose_delays,
+15 | |     pair_bilateral,
+16 | |     shoulder_arm_metrics,
+17 | | )
+   | |_^ E402
+18 |   from smartmuscle.repetitions import RepetitionLedger
+   |
+
+experiments/A15/minimal_example.py:18:1: E402 Module level import not at top of file
+   |
+16 |     shoulder_arm_metrics,
+17 | )
+18 | from smartmuscle.repetitions import RepetitionLedger
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ E402
+19 |
+20 | SESSION = "sess-a15-minimal"
+   |
+
+Found 2 errors.

@@ -1,0 +1,55 @@
+{
+ "blockers": [
+  {
+   "id": "7C-09-PRODUCTION-ONLY-TESTONLY",
+   "owner": "A17",
+   "severity": "blocking-production",
+   "text": "production qualified_takeover_paths=[]; only testOnly harness can enter takeover; cannot use it as production qualification."
+  },
+  {
+   "id": "7C-10-JS-A09-A11-A16",
+   "owner": "A17",
+   "severity": "blocking-end-to-end",
+   "text": "JS A09 RepetitionLedger, A11 phases and A16 reference/review/update not ported; prompt parity is not full end-to-end."
+  },
+  {
+   "id": "7C-11-real-device",
+   "owner": "all",
+   "severity": "medium",
+   "text": "No real audio/device/browser/video measurement; A19 not included."
+  },
+  {
+   "id": "A18-B6-D01",
+   "owner": "A11",
+   "severity": "high",
+   "text": "stale A09-B5-R1 pin remains in prior full-suite; not a 7C failure."
+  }
+ ],
+ "unresolved_limitations": [
+  {
+   "id": "JS-A09-A11-A16",
+   "owner": "A17",
+   "text": "not ported; JS ends at A08 candidate/A16 prompt static cases."
+  },
+  {
+   "id": "production-takeover",
+   "owner": "A17",
+   "text": "qualified_paths empty; production fail-closed."
+  },
+  {
+   "id": "real-device-audio",
+   "owner": "A17/all",
+   "text": "no actual audio output/device/browser/real data."
+  },
+  {
+   "id": "A05-no-model",
+   "owner": "A05/A17",
+   "text": "A05 has no deployable frozen streaming model."
+  },
+  {
+   "id": "A11-stale-pin",
+   "owner": "A11",
+   "text": "A18-B6-D01 remains open in prior suite."
+  }
+ ]
+}

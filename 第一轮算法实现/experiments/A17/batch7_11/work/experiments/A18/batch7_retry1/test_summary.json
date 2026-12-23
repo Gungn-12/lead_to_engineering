@@ -1,0 +1,66 @@
+{
+ "node_tests_current": {
+  "tests": 82,
+  "pass": 82,
+  "fail": 0,
+  "skipped": 0,
+  "log": "experiments/A18/batch7_retry1/logs/node_tests_current.log"
+ },
+ "pytest_A17": {
+  "passed": 26,
+  "log": "experiments/A18/batch7_retry1/logs/pytest_A17_current.log"
+ },
+ "pytest_A16": {
+  "passed": 139,
+  "log": "experiments/A18/batch7_retry1/logs/pytest_A16.log"
+ },
+ "pytest_A11": {
+  "passed": 69,
+  "log": "experiments/A18/batch7_retry1/logs/pytest_A11.log"
+ },
+ "pytest_A11_specific_p6": {
+  "passed": 1,
+  "log": "experiments/A18/batch7_retry1/logs/pytest_A11_p6_specific.log"
+ },
+ "pytest_A09": {
+  "passed": 99,
+  "log": "experiments/A18/batch7_retry1/logs/pytest_A09.log"
+ },
+ "pytest_A09_pairing": {
+  "passed": 5,
+  "log": "experiments/A18/batch7_retry1/logs/pytest_A09_pairing.log"
+ },
+ "pytest_A15": {
+  "passed": 50,
+  "log": "experiments/A18/batch7_retry1/logs/pytest_A15.log"
+ },
+ "pytest_A00_relevant": {
+  "passed": 25,
+  "log": "experiments/A18/batch7_retry1/logs/pytest_A00.log"
+ },
+ "current_full_isolated": {
+  "failed": 10,
+  "passed": 1362,
+  "failed_nodeids": [
+   "tests/pipeline/test_batch7_prepare.py::test_python_expected_nodes_reproduce_on_this_machine",
+   "tests/regression/test_a18_acceptance_regression.py::test_expected_values_regenerate_byte_identically",
+   "tests/unit/A18/test_batch6_acceptance.py::test_batch6_summary_10_pass_no_checklist_fail",
+   "tests/unit/A18/test_batch6_acceptance.py::test_batch6_known_defects_and_minimal_examples",
+   "tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_summary_scope_and_no_false_end_to_end",
+   "tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_versions_thresholds_and_config",
+   "tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_regressions_and_W_unchanged",
+   "tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_tampered_expected_detected",
+   "tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_round_summaries",
+   "tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_baseline_digest_verified"
+  ],
+  "log": "experiments/A18/batch7_retry1/logs/full_pytest_isolated.log",
+  "note": "A18 isolated copy; stale R1 snapshot assertions + A00 old anchor, not current product regression; see failure classification."
+ },
+ "versions": {
+  "A09": "A09-B7-R1",
+  "A11": "A11-B5-R1",
+  "A16": "A16-B7FIX-R1",
+  "A17": "A17-B7-ROUND2-R1"
+ },
+ "a11_snapshot_a09_mismatches": 4
+}

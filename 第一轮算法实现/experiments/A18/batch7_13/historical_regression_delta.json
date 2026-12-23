@@ -1,0 +1,41 @@
+{
+ "schema_version": "a18.batch7_13.historical_regression_delta.v1",
+ "current_pytest_log": "reports/codex_review/batch7_13/pytest.log",
+ "previous_pytest_log": "reports/codex_review/batch7_12/pytest.log",
+ "current": {
+  "failed": 8,
+  "passed": 1600,
+  "skipped": 0,
+  "failed_nodeids": [
+   "tests/pipeline/test_batch7_prepare.py::test_python_expected_nodes_reproduce_on_this_machine",
+   "tests/unit/A18/test_batch6_acceptance.py::test_batch6_known_defects_and_minimal_examples",
+   "tests/unit/A18/test_batch6_acceptance.py::test_batch6_summary_10_pass_no_checklist_fail",
+   "tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_summary_scope_and_no_false_end_to_end",
+   "tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_tampered_expected_detected",
+   "tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_versions_thresholds_and_config",
+   "tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_baseline_digest_verified",
+   "tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_round_summaries"
+  ],
+  "summary_line": "8 failed, 1600 passed in 114.69s (0:01:54)"
+ },
+ "previous": {
+  "failed": 8,
+  "passed": 1578,
+  "skipped": 0,
+  "failed_nodeids": [
+   "tests/pipeline/test_batch7_prepare.py::test_python_expected_nodes_reproduce_on_this_machine",
+   "tests/unit/A18/test_batch6_acceptance.py::test_batch6_known_defects_and_minimal_examples",
+   "tests/unit/A18/test_batch6_acceptance.py::test_batch6_summary_10_pass_no_checklist_fail",
+   "tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_summary_scope_and_no_false_end_to_end",
+   "tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_tampered_expected_detected",
+   "tests/unit/A18/test_batch7_7c_acceptance.py::test_batch7c_versions_thresholds_and_config",
+   "tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_baseline_digest_verified",
+   "tests/unit/A18/test_batch7_overall_acceptance.py::test_batch7_overall_round_summaries"
+  ],
+  "summary_line": "8 failed, 1578 passed in 70.13s (0:01:10)"
+ },
+ "new_failures_this_round": [],
+ "no_longer_failing": [],
+ "failed_names_same": true,
+ "note": "Parsed from existing reviewer logs, read-only; did not run full suite. Same eight failures across prior and this review log."
+}

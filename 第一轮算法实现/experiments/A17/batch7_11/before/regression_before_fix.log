@@ -1,0 +1,52 @@
+✖ batch7_11 72 time rows: availability covers event, onset, end and actual trigger arrival (1.100708ms)
+✔ batch7_11 time rows preserve boundaries/onset/event/reason and changed only lower-bound availability (0.32575ms)
+✖ batch7_11 time matrix: old 72 and new 24 no-jump controls, and exact old-segment lower bound cases (0.304291ms)
+✔ batch7_11 gap30 30/30, monotonic variable arrivals, repeat finalize and unknown pending preserved (0.08625ms)
+✔ batch7_11 variable arrival interval sums to 844ms and is monotonic (fixed prior test constants) (0.069958ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 3
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 484.83025
+
+✖ failing tests:
+
+test at deployment/tests/20_batch7_11_time_boundary.test.mjs:22:1
+✖ batch7_11 72 time rows: availability covers event, onset, end and actual trigger arrival (1.100708ms)
+  AssertionError [ERR_ASSERTION]: absent available 5100 < 5200
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/20_batch7_11_time_boundary.test.mjs:34:14)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.start (node:internal/test_runner/test:1096:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:385:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at deployment/tests/20_batch7_11_time_boundary.test.mjs:58:1
+✖ batch7_11 time matrix: old 72 and new 24 no-jump controls, and exact old-segment lower bound cases (0.304291ms)
+  AssertionError [ERR_ASSERTION]: old onset/end lower bound wins when trigger arrival is earlier (5300)
+  
+  6100 !== 6200
+  
+      at TestContext.<anonymous> (file:///Users/huangleran/Desktop/lead_to_engineering/%E7%AC%AC%E4%B8%80%E8%BD%AE%E7%AE%97%E6%B3%95%E5%AE%9E%E7%8E%B0/deployment/tests/20_batch7_11_time_boundary.test.mjs:67:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 6100,
+    expected: 6200,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

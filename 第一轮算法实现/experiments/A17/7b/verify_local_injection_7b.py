@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import copy
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -21,6 +22,8 @@ import numpy as np
 
 E = Path(__file__).resolve().parents[3]
 OUT = E / "experiments/A17/7b"
+EVIDENCE_DIR = (E / os.environ["A17_EVIDENCE_DIR"]).resolve() if os.environ.get("A17_EVIDENCE_DIR") else OUT
+EVIDENCE_DIR.mkdir(parents=True, exist_ok=True)
 if str(E) not in sys.path:
     sys.path.insert(0, str(E))
 
@@ -43,7 +46,7 @@ def event_view(events):
 
 def main() -> int:
     ref = json.loads((OUT / "python_reference_7b.v1.json").read_text(encoding="utf-8"))
-    node = json.loads((OUT / "node_7b_replay_result.json").read_text(encoding="utf-8"))
+    node = json.loads((EVIDENCE_DIR / "node_7b_replay_result.json").read_text(encoding="utf-8"))
     stream = json.loads((OUT / "fixed_smb1_stream_7b.v1.json").read_text(encoding="utf-8"))
 
     js_candidates = []
@@ -144,7 +147,7 @@ def main() -> int:
         "checks": checks,
         "first_failure": failed[0] if failed else None,
     }
-    (OUT / "local_injection_7b_result.json").write_text(
+    (EVIDENCE_DIR / "local_injection_7b_result.json").write_text(
         json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8"
     )
     print(json.dumps(out["summary"], ensure_ascii=False))

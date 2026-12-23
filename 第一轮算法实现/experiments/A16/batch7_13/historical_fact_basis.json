@@ -1,0 +1,142 @@
+{
+  "H-1": {
+    "a16_independent_result": "A00 prepare-vector downstream anchor differs from historical expected only in 4 leaf fields: three A16 versions and round2 evidence sha.",
+    "actual_round2_sha256": "00f5df8bcf23f5a854f5b5abd5826f68b9be48f287a1c2c6a266452ecbc2c606",
+    "actual_versions": {
+      "algorithm": "A16-B7FIX-R5",
+      "config": "A16-CFG-B7FIX-R5",
+      "contract": "1.0.0",
+      "module": "A16-B7FIX-R5"
+    },
+    "diff_paths": [
+      "a16_prompt_reference_write_order.round2_versions.algorithm",
+      "a16_prompt_reference_write_order.round2_versions.config",
+      "a16_prompt_reference_write_order.round2_versions.module",
+      "a16_prompt_reference_write_order.source_round2_evidence_sha256"
+    ],
+    "evidence": "experiments/A16/batch7_13/anchor_recheck.json",
+    "expected_round2_sha256": "8c98f55bf91ca948cf62f21df25e0297b6f5732eec4bae8629f0a62fae9a6fca",
+    "expected_versions": {
+      "algorithm": "A16-B6-R2",
+      "config": "A16-CFG-B6-R2",
+      "contract": "1.0.0",
+      "module": "A16-B6-R2"
+    },
+    "first_difference": {
+      "actual": "A16-B7FIX-R5",
+      "expected": "A16-B6-R2",
+      "path": "a16_prompt_reference_write_order.round2_versions.algorithm"
+    }
+  },
+  "H-2": {
+    "a16_scope": "not their role; untouched",
+    "note": "No A16 conclusion; other role evidence remains authoritative."
+  },
+  "H-3": {
+    "a16_scope": "not their role; untouched",
+    "note": "No A16 conclusion; other role evidence remains authoritative."
+  },
+  "H-4": {
+    "a16_evidence": "experiments/A16/batch7_13/seven_c01_recheck.json",
+    "a16_fact_basis": "7C-01 fails because A16 version/config fields changed; six thresholds equal and takeover paths empty. Current 7C summary was not rerun by A16.",
+    "caveat": "Summary above is A18 audit observation, not our independent A18 run.",
+    "reported_summary_from_A18_audit": {
+      "blocked": 1,
+      "fail": 1,
+      "not_applicable": 0,
+      "not_run": 2,
+      "pass": 7,
+      "total": 11
+    }
+  },
+  "H-5": {
+    "a16_independent_result": "7C-01 differs from historical expected for A16 algorithm version, config version and config sha256; all six thresholds equal and qualified takeover paths both empty.",
+    "differing_field_count": 3,
+    "differing_fields": [
+      {
+        "actual": "A16-B7FIX-R5",
+        "expected": "A16-B6-R2",
+        "field": "a16_algorithm_version"
+      },
+      {
+        "actual": "12821412e8601a95d99b6ba54be8ab0ed3ccd258bd30e664273c9f5bbf534d18",
+        "expected": "a01aa629761d8fecb34d3b9541e4e1529cae78ed63954e91bb2686156c02773a",
+        "field": "a16_config_sha256"
+      },
+      {
+        "actual": "A16-CFG-B7FIX-R5",
+        "expected": "A16-CFG-B6-R2",
+        "field": "a16_config_version"
+      }
+    ],
+    "evidence": "experiments/A16/batch7_13/seven_c01_recheck.json",
+    "qualified_takeover_paths_empty": true,
+    "qualified_takeover_paths_equal": true,
+    "reported_first_deviation_from_A18": {
+      "actual": "12821412e8601a95d99b6ba54be8ab0ed3ccd258bd30e664273c9f5bbf534d18",
+      "expected": "a01aa629761d8fecb34d3b9541e4e1529cae78ed63954e91bb2686156c02773a",
+      "path": "7C-01.a16_config_sha256"
+    },
+    "thresholds_equal_a16": true
+  },
+  "H-6": {
+    "a16_fact_basis": "Because historical 7C-01 already fails for the A16 version/config mismatch, the old expectation of one failure after tampering 7C-02 does not hold; report/A18 records failure count moves 1->2.",
+    "a16_scope": "inherits H-5; A16 did not rerun the A18 tamper harness.",
+    "a18_observation_used": {
+      "baseline_failure_set": [
+        "7C-01"
+      ],
+      "summary_fail_count_after": 2,
+      "summary_fail_count_before": 1,
+      "tampered_failure_set": [
+        "7C-01",
+        "7C-02"
+      ]
+    },
+    "caveat": "Tamper observation inherited from A18 audit; not an A16 run."
+  },
+  "H-7": {
+    "a16_fact_basis": "Overall 7C summary would retain the current 7C-01 fail until a new versioned expectation is approved; old overall expectation remains historical.",
+    "a16_scope": "inherits H-4/H-5; A16 did not rerun aggregate acceptance.",
+    "a18_observation_used": {
+      "overall_round_7c_summary": {
+        "blocked": 1,
+        "fail": 1,
+        "not_applicable": 0,
+        "not_run": 2,
+        "pass": 7,
+        "total": 11
+      },
+      "propagation_equal": true
+    },
+    "caveat": "Inherited from A18 audit; not an A16 formal acceptance."
+  },
+  "H-8": {
+    "a16_independent_result": "21 baseline path+sha256 references recomputed: 20 match, 1 mismatch (configs/A16/coaching.v1.json), 0 missing.",
+    "evidence": "experiments/A16/batch7_13/baseline_refs_recheck.json",
+    "matched_count": 20,
+    "mismatched": [
+      {
+        "actual": "12821412e8601a95d99b6ba54be8ab0ed3ccd258bd30e664273c9f5bbf534d18",
+        "expected": "a01aa629761d8fecb34d3b9541e4e1529cae78ed63954e91bb2686156c02773a",
+        "path": "configs/A16/coaching.v1.json",
+        "pointer": "parameters.A16_threshold_source"
+      }
+    ],
+    "mismatched_count": 1,
+    "missing_count": 0,
+    "reference_count": 21
+  },
+  "batch": "batch7_13",
+  "checked_at": "2026-12-23T09:19:36+08:00",
+  "not_measured": [
+    "No A18 formal rerun",
+    "No A00 anchor/baseline rewrite",
+    "No full-suite rerun",
+    "No D2/A18 acceptance/freeze/A19/production"
+  ],
+  "note": "A16 independent facts + inherited report/A18 observations. No A18 acceptance or full-suite rerun in this task.",
+  "role": "A16",
+  "schema_version": "a16.batch7_13.historical_fact_basis.v1",
+  "suggested_next_owner": "A00/A18: review a new versioned anchor/7C baseline; preserve historical expectations; A16 provides these findings only."
+}

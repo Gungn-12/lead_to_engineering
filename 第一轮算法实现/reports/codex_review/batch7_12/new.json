@@ -1,0 +1,12 @@
+{
+  "checks": {
+    "prior_09": true,
+    "prior_10": true,
+    "prior_11": true,
+    "A11.replay_and_reuse": true,
+    "A11.explicit_revision": true,
+    "A17.clock_bounds": true,
+    "A17.physical_order": true
+  },
+  "failed": []
+}

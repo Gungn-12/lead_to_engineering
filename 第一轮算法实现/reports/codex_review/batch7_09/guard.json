@@ -1,0 +1,45 @@
+{
+  "normal_offline": {
+    "rejected": false
+  },
+  "normal_chunks": {
+    "rejected": false
+  },
+  "shift_offline": {
+    "rejected": true,
+    "reason": "channel alignment unsupported: imu: channel origin 40000.0 ms is not the common zero origin; imu: coverage_right 360000.0 != derived actual end 400000.0; channel origins differ: {'emg': 0.0, 'imu': 40000.0, 'flex': 0.0}; channel coverage rights differ: {'emg': 360000.0, 'imu': 400000.0, 'flex': 360000.0}; refusing before A08/A09 (no numeric-only re-zeroing)"
+  },
+  "shift_chunks": {
+    "rejected": true,
+    "reason": "channel alignment unsupported: imu: channel origin 40000.0 ms is not the common zero origin; imu: coverage_right 360000.0 != derived actual end 400000.0; channel origins differ: {'emg': 0.0, 'imu': 40000.0, 'flex': 0.0}; channel coverage rights differ: {'emg': 360000.0, 'imu': 400000.0, 'flex': 360000.0}; refusing before A08/A09 (no numeric-only re-zeroing)"
+  },
+  "csv_emg": "emg: t_ms grid has 89999 spacing violations (first at index 1, dt=4.0 ms; expected 2.0 ms)",
+  "csv_imu": "imu: t_ms grid has 17999 spacing violations (first at index 1, dt=20.0 ms; expected 10.0 ms)",
+  "csv_flex": "flex: t_ms grid has 8999 spacing violations (first at index 1, dt=40.0 ms; expected 20.0 ms)",
+  "half_offline": {
+    "rejected": false
+  },
+  "half_chunks": {
+    "rejected": false
+  },
+  "nonfinite_offline": {
+    "rejected": false
+  },
+  "nonfinite_chunks": {
+    "rejected": false
+  },
+  "right_nan_offline": {
+    "rejected": false
+  },
+  "right_nan_chunks": {
+    "rejected": false
+  },
+  "later_offline": {
+    "rejected": true,
+    "reason": "channel alignment unsupported: imu: available_at_ms 360100 != coverage_right 360000.0; refusing before A08/A09 (no numeric-only re-zeroing)"
+  },
+  "later_chunks": {
+    "rejected": true,
+    "reason": "channel alignment unsupported: imu: available_at_ms 360100 != coverage_right 360000.0; refusing before A08/A09 (no numeric-only re-zeroing)"
+  }
+}

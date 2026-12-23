@@ -1,0 +1,28 @@
+{
+  "a00_checks_after": {
+    "A00.config": true,
+    "A00.gap": true,
+    "A00.grid": true,
+    "A00.mag": true,
+    "A00.session": true
+  },
+  "a00_checks_before": {
+    "A00.config": false,
+    "A00.gap": false,
+    "A00.grid": false,
+    "A00.mag": false,
+    "A00.session": false
+  },
+  "all_after_true": true,
+  "controls_after": {
+    "control.clock": true,
+    "control.interrupted": true,
+    "control.normal": true,
+    "control.undeclared": true
+  },
+  "note": "before is the independent reviewer capture; this session changed code before re-running verify (no local pre-fix rerun claimed).",
+  "source": {
+    "after": "experiments/A00/batch7_07/after_verify_final.json (local after-fix rerun, exit 0)",
+    "before": "reports/codex_review/batch7_07/extended.json (reviewer pre-fix capture, recorded verify exit 1)"
+  }
+}

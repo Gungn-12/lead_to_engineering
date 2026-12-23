@@ -1,0 +1,40 @@
+{
+  "base_fail": [
+    "7C-01"
+  ],
+  "inject_fail": [
+    "7C-01",
+    "7C-02"
+  ],
+  "fields_7c01": {
+    "a16_config_sha256": [
+      "a01aa629761d8fecb34d3b9541e4e1529cae78ed63954e91bb2686156c02773a",
+      "12821412e8601a95d99b6ba54be8ab0ed3ccd258bd30e664273c9f5bbf534d18"
+    ],
+    "a16_config_version": [
+      "A16-CFG-B6-R2",
+      "A16-CFG-B7FIX-R5"
+    ],
+    "a16_algorithm_version": [
+      "A16-B6-R2",
+      "A16-B7FIX-R5"
+    ]
+  },
+  "thresholds": {
+    "feedback_min_evidence_quality": 0.6,
+    "feedback_cooldown_ms": 8000.0,
+    "feedback_cooldown_min_rep_gap": 1,
+    "compensation_trunk_lean_deg": 15.0,
+    "compensation_arm_forward_deg": 25.0,
+    "fast_lowering_ratio_max": 0.8
+  },
+  "delta": [],
+  "neg": [
+    "feedback_cooldown_ms"
+  ],
+  "n_refs": 21,
+  "diff": [
+    "configs/A16/coaching.v1.json"
+  ],
+  "evidence_sha": "00f5df8bcf23f5a854f5b5abd5826f68b9be48f287a1c2c6a266452ecbc2c606"
+}

@@ -11,7 +11,12 @@ import { fileURLToPath } from "node:url";
 import { RuntimeModeController, A17_MODES } from "../src/index.mjs";
 
 const E = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
-const OUT_REL = "experiments/A17/7c/mode_controller_7c_result.json";
+const EVIDENCE_DIR = process.env.A17_EVIDENCE_DIR
+  ? path.resolve(E, process.env.A17_EVIDENCE_DIR)
+  : path.join(E, "experiments/A17/7c");
+fs.mkdirSync(EVIDENCE_DIR, { recursive: true });
+const OUT_ABS = path.join(EVIDENCE_DIR, "mode_controller_7c_result.json");
+const OUT_REL = path.relative(E, OUT_ABS);
 
 const checks = [];
 function addCheck(id, ok, detail = null) {
@@ -143,6 +148,6 @@ const out = {
   calls,
   first_failure: failed[0] || null,
 };
-fs.writeFileSync(path.join(E, OUT_REL), JSON.stringify(out, null, 2) + "\n");
+fs.writeFileSync(OUT_ABS, JSON.stringify(out, null, 2) + "\n");
 console.log(JSON.stringify({ out: OUT_REL, summary: out.summary, first_failure: out.first_failure }, null, 2));
 process.exitCode = failed.length === 0 ? 0 : 1;

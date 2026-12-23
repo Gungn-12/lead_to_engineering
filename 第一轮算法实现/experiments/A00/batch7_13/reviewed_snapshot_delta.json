@@ -1,0 +1,20 @@
+{
+  "changed_after_our_round": [
+    "reports/handoff/A00_交接报告.md",
+    "reports/handoff/A16_交接报告.md",
+    "reports/handoff/A18_交接报告.md"
+  ],
+  "changed_by_this_role": [
+    "reports/handoff/A00_交接报告.md"
+  ],
+  "count": 597,
+  "missing": [],
+  "note": "After our append, reviewed snapshot has three handoff changes: A00 (ours), plus A16 and A18 handoffs changed by parallel roles. No source/test/config/doc except handoffs changed. We did not edit A16/A18 handoff files.",
+  "only_allowed_handoff_changed": null,
+  "parallel_role_handoff_changes_observed": [
+    "reports/handoff/A16_交接报告.md",
+    "reports/handoff/A18_交接报告.md"
+  ],
+  "reviewed_sha256": "reports/codex_review/batch7_13/reviewed.sha256",
+  "schema_version": "a00.batch7_13.reviewed_snapshot_delta.v1"
+}

@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_16/variants.py", line 6, in <module>
+    import reproduce_a09_integration as g
+  File "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_16/tmp/old/experiments/A15/reproduce_a09_integration.py", line 18, in <module>
+    from smartmuscle.coordination import (  # noqa: E402
+    ...<2 lines>...
+    )
+  File "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_16/tmp/old/smartmuscle/__init__.py", line 3, in <module>
+    from .core import CONTRACT_VERSION
+  File "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_16/tmp/old/smartmuscle/core/__init__.py", line 10, in <module>
+    from .compatibility import COMPATIBILITY_FIELDS, check_model_compatibility
+  File "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_16/tmp/old/smartmuscle/core/compatibility.py", line 8, in <module>
+    from .validation import validate_record
+  File "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_16/tmp/old/smartmuscle/core/validation.py", line 102, in <module>
+    _SCHEMA = load_contract_schema()
+  File "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_16/tmp/old/smartmuscle/core/schema.py", line 1043, in load_contract_schema
+    with schema_path().open("r", encoding="utf-8") as handle:
+         ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.13/pathlib/_local.py", line 537, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现/reports/codex_review/batch7_16/tmp/old/contracts/v1/schema/contract.schema.json'

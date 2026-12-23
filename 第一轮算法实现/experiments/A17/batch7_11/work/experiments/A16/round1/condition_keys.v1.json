@@ -1,0 +1,141 @@
+{
+  "example_conditions": {
+    "action_variant": "curl/dumbbell/right_sagittal",
+    "calibration_version": "cal-a04-demo-v1",
+    "camera_position": "right_sagittal",
+    "load_kg": 8.0,
+    "side": "right",
+    "strap_tightness": "3",
+    "wear_orientation": "band_arrow_proximal_to_distal"
+  },
+  "example_context_key": "action_variant=\"curl/dumbbell/right_sagittal\"|load_kg=8|camera_position=\"right_sagittal\"|side=\"right\"|wear_orientation=\"band_arrow_proximal_to_distal\"|strap_tightness=\"3\"|calibration_version=\"cal-a04-demo-v1\"",
+  "example_support_conditions": {
+    "action_variant": "shoulder_press/dumbbell",
+    "filter_version": "raw_v1",
+    "foot_position_orientation": "shoulder_width_forward",
+    "load_kg": 8.0,
+    "loaded_side": "bilateral",
+    "platform_calibration": "force-plate-a04-v2",
+    "support_condition": "both_feet_planted",
+    "support_task": "dynamic_shoulder_press",
+    "time_window": "baseline_stable"
+  },
+  "example_support_context_key": "platform_calibration=\"force-plate-a04-v2\"|foot_position_orientation=\"shoulder_width_forward\"|support_condition=\"both_feet_planted\"|support_task=\"dynamic_shoulder_press\"|action_variant=\"shoulder_press/dumbbell\"|loaded_side=\"bilateral\"|load_kg=8|time_window=\"baseline_stable\"|filter_version=\"raw_v1\"",
+  "example_tempo_conditions": {
+    "action_variant": "curl/dumbbell/right_sagittal",
+    "calibration_version": "cal-a04-demo-v1",
+    "camera_position": "right_sagittal",
+    "load_kg": 8.0,
+    "measurement_method": "calibrated_video",
+    "rom_band": "80-100%",
+    "side": "right",
+    "strap_tightness": "3",
+    "target_tempo": "concentric=2000ms|eccentric=3000ms|top=0ms|bottom=0ms",
+    "wear_orientation": "band_arrow_proximal_to_distal"
+  },
+  "example_tempo_context_key": "action_variant=\"curl/dumbbell/right_sagittal\"|load_kg=8|camera_position=\"right_sagittal\"|side=\"right\"|wear_orientation=\"band_arrow_proximal_to_distal\"|strap_tightness=\"3\"|calibration_version=\"cal-a04-demo-v1\"|target_tempo=\"concentric=2000ms|eccentric=3000ms|top=0ms|bottom=0ms\"|rom_band=\"80-100%\"|measurement_method=\"calibrated_video\"",
+  "key_docs": {
+    "action_variant": "动作与变式（如 curl / dumbbell_bench_curl，一个规范化串）",
+    "calibration_version": "标定版本 id（A04 产生；新标定新版本）",
+    "camera_position": "机位（如 right_sagittal / front）",
+    "filter_version": "滤波版本（原始/高通/低通定义 id）",
+    "foot_position_orientation": "足位与朝向",
+    "load_kg": "负重，kg（数值；无负重写明 0.0，不写未知为 0）",
+    "loaded_side": "持重侧",
+    "measurement_method": "测量方式（encoder_linear / calibrated_video / duration_angle_only）",
+    "platform_calibration": "支撑平台及标定版本",
+    "rom_band": "相近行程分档（A13 评估后由调用方给出，如 80-100%）",
+    "side": "训练侧别（left / right；双侧需先拆分）",
+    "strap_tightness": "绑带松紧档位（站点自定义有序列举，不跨站比较数值）",
+    "support_condition": "支撑条件（如 both_feet_planted / one_foot_off）",
+    "support_task": "支撑任务（static_stand / dynamic_shoulder_press）",
+    "target_tempo": "A14 目标节奏四元组（显式带阶段次序，不凭字符串位置猜测）",
+    "time_window": "时间窗定义（如 baseline_stable / phase_linked）",
+    "wear_orientation": "佩戴方向（如 band_arrow_proximal_to_distal）"
+  },
+  "notes": [
+    "standard = v0.4 7.1 required 7 cross-day keys (exact order shown)",
+    "tempo adds target_tempo / rom_band / measurement_method for A14",
+    "support is optional and missing support data never pauses EMG/ROM references",
+    "missing keys render as <missing> in the context key; comparability pauses"
+  ],
+  "profile_keys": {
+    "standard": [
+      "action_variant",
+      "load_kg",
+      "camera_position",
+      "side",
+      "wear_orientation",
+      "strap_tightness",
+      "calibration_version"
+    ],
+    "support": [
+      "platform_calibration",
+      "foot_position_orientation",
+      "support_condition",
+      "support_task",
+      "action_variant",
+      "loaded_side",
+      "load_kg",
+      "time_window",
+      "filter_version"
+    ],
+    "tempo": [
+      "action_variant",
+      "load_kg",
+      "camera_position",
+      "side",
+      "wear_orientation",
+      "strap_tightness",
+      "calibration_version",
+      "target_tempo",
+      "rom_band",
+      "measurement_method"
+    ]
+  },
+  "profiles": {
+    "standard": {
+      "keys": [
+        "action_variant",
+        "load_kg",
+        "camera_position",
+        "side",
+        "wear_orientation",
+        "strap_tightness",
+        "calibration_version"
+      ],
+      "requirement": "v0.4 7.1 跨日/跨侧强制核对 7 项；任一缺失或不等暂停趋势推断"
+    },
+    "support": {
+      "keys": [
+        "platform_calibration",
+        "foot_position_orientation",
+        "support_condition",
+        "support_task",
+        "action_variant",
+        "loaded_side",
+        "load_kg",
+        "time_window",
+        "filter_version"
+      ],
+      "requirement": "可选支撑参考：平台标定、足位朝向、支撑条件、任务、变式、持重侧、负重、时窗、滤波版本"
+    },
+    "tempo": {
+      "keys": [
+        "action_variant",
+        "load_kg",
+        "camera_position",
+        "side",
+        "wear_orientation",
+        "strap_tightness",
+        "calibration_version",
+        "target_tempo",
+        "rom_band",
+        "measurement_method"
+      ],
+      "requirement": "A14 只读快照：标准 7 项 + 目标节奏 / 相近行程 / 测量方式，共 10 项"
+    }
+  },
+  "rule": "Cross-day / cross-side reference requires all keys of the chosen profile to be present and equal.  Any missing or mismatching condition pauses trend inference and leaves the visible history side by side.",
+  "version": "A16-COND-1.0.0"
+}

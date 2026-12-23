@@ -1,0 +1,307 @@
+{
+  "A00_followup_recheck_scope": [
+    "A00 does not pass next_rep in reviewed百场; confirm no regression. If it passes next_rep later use A09 active_reps().events formal to_record and same session; no interface signature change this round.",
+    "Recompute/compare A11 10 source files and tree c26f3cfb36836be5f07803ce3aa2e74d9005436cea969acb26f48c15200d790e using the explicit aggregate_algorithm before accepting.",
+    "Rerun A11 130 tests, upstream 286, and batch7_11/batch7_10/batch7_09 verify if A11 or integration changes.",
+    "Preserve history replay contract: no message-id should make old accepted fingerprint new; genuinely new evidence (different fingerprint) may re-switch. Do not send history parents as next or use old-session rejected envelopes to switch; use fresh evidence."
+  ],
+  "a11_source_file_count": 10,
+  "a11_source_files": [
+    {
+      "path": "smartmuscle/phase/__init__.py",
+      "sha256": "b79e8878b4c6e8f01b5bcb8a4f6124a3d294ada98e276d4fb5fd5bac575bf959",
+      "size": 2498
+    },
+    {
+      "path": "smartmuscle/phase/config.py",
+      "sha256": "a858e719a84c9165309f875f4d648cd8a6b7f53044698256819aae6253f0e991",
+      "size": 7136
+    },
+    {
+      "path": "smartmuscle/phase/core.py",
+      "sha256": "aed18509174b2f8bf9a7ba44670a3af8d404dd8b746c12b8daace58809ae532b",
+      "size": 32001
+    },
+    {
+      "path": "smartmuscle/phase/errors.py",
+      "sha256": "39f4a86b791803cca25d51b4f8d4e557fbe6c83338ac3ef315f0aedb00dc6c8e",
+      "size": 674
+    },
+    {
+      "path": "smartmuscle/phase/nextrep.py",
+      "sha256": "49ba43357880de3f73acf35133c0b9bb1f4b7c243d14ccb2fa6f3ef2c3552b55",
+      "size": 11184
+    },
+    {
+      "path": "smartmuscle/phase/resolver.py",
+      "sha256": "18486857f205feaa025be247168b3acda98b6f341f41d8b4d352d200531326ec",
+      "size": 31245
+    },
+    {
+      "path": "smartmuscle/phase/signals.py",
+      "sha256": "a1975da25b71d0613eeac5c6992fefccf32ad038bc282fa1d3030c7a204fdb68",
+      "size": 14685
+    },
+    {
+      "path": "smartmuscle/phase/state.py",
+      "sha256": "1cbf9f1e07f5b8937695e72c03527179d4425543d20a8e152f205c74c70e881e",
+      "size": 30802
+    },
+    {
+      "path": "smartmuscle/phase/types.py",
+      "sha256": "e3da1f42979380db38348d4900f80e7fa5c9de1f7ccbc1897ca637ea33deb45e",
+      "size": 15630
+    },
+    {
+      "path": "smartmuscle/phase/vision.py",
+      "sha256": "fee57a00690ee841b274c346ff77a32cdbe42610fd797033fb559afa6a830bb0",
+      "size": 18012
+    }
+  ],
+  "a11_source_tree_sha256": "c26f3cfb36836be5f07803ce3aa2e74d9005436cea969acb26f48c15200d790e",
+  "aggregate_algorithm": {
+    "digest": "sha256 over UTF-8 bytes of joined sorted lines; file-hash manifest digest, not tar bytes",
+    "digest_value": "c26f3cfb36836be5f07803ce3aa2e74d9005436cea969acb26f48c15200d790e",
+    "file_count": 10,
+    "line_format": "<file_sha256>  <relative_path> (two spaces)",
+    "line_separator": "LF (\\n)",
+    "note": "different hash/format from A00 self-reported aggregate or other roles cannot be interchanged; recompute with this field.",
+    "selection": "all regular files recursively under smartmuscle/phase, excluding any __pycache__ path",
+    "sort_by": "POSIX relative path ascending (Unicode codepoint; Python sorted)",
+    "trailing_newline": false
+  },
+  "behavior_fixed": "Each (effective session, current rep_id) stores accepted input fingerprint history content_fingerprints. For automatic revision only (revision is None), after next/association checks if incoming fingerprint was accepted before -> duplicate_content, accepted/changed/session_switched false, no state or message-id mutation. Explicit revision keeps stale_revision/revision_conflict/future-revision contract. True new fingerprints can switch back.",
+  "changed_paths": [
+    "smartmuscle/phase/state.py",
+    "tests/unit/A11/test_a11_batch7_11_history_replay.py",
+    "docs/modules/A11.md",
+    "reports/handoff/A11_交接报告.md",
+    "experiments/A11/batch7_11/"
+  ],
+  "config_version": "A11-CFG-B5-R1",
+  "contract_version": "1.0.0",
+  "delivery_status": "ready_for_independent_recheck",
+  "delivery_status_note": "A11修复与自测已完成，等待Codex隔离复验和A00后续源码核对/集成复核；不宣称整批/生产通过。",
+  "evidence": {
+    "after_a11_group_log": "experiments/A11/batch7_11/after_a11_group.log",
+    "after_history": "experiments/A11/batch7_11/after_history.json",
+    "after_verify09": "experiments/A11/batch7_11/after_verify09.json",
+    "after_verify10": "experiments/A11/batch7_11/after_verify10.json",
+    "after_verify11": "experiments/A11/batch7_11/after_verify11.json",
+    "before_history": "experiments/A11/batch7_11/before_history.json",
+    "before_new_tests_clean": "experiments/A11/batch7_11/before_new_tests_clean.log",
+    "before_verify09": "experiments/A11/batch7_11/before_verify09.json",
+    "before_verify10": "experiments/A11/batch7_11/before_verify10.json",
+    "before_verify11": "experiments/A11/batch7_11/before_verify11.json",
+    "junit": "experiments/A11/batch7_11/pytest_results.xml",
+    "manifest": "experiments/A11/batch7_11/file_manifest.sha256"
+  },
+  "finalized_local": "2026-12-23T06:54:56.573780+08:00",
+  "history_traces": {
+    "after": "experiments/A11/batch7_11/after_history.json",
+    "after_final_result": {
+      "fresh": {
+        "accepted": true,
+        "active": [
+          [
+            "A",
+            "rep-r",
+            2
+          ]
+        ],
+        "changed": true,
+        "epoch": 2,
+        "ledger": "A",
+        "reason": "session_switch",
+        "watermark": 8600.0
+      },
+      "latest": {
+        "accepted": false,
+        "active": [
+          [
+            "B",
+            "rep-r",
+            1
+          ]
+        ],
+        "changed": false,
+        "epoch": 1,
+        "ledger": "B",
+        "reason": "duplicate_content",
+        "watermark": 8500.0
+      },
+      "old_content_new_id": {
+        "accepted": false,
+        "active": [
+          [
+            "B",
+            "rep-r",
+            1
+          ]
+        ],
+        "changed": false,
+        "epoch": 1,
+        "ledger": "B",
+        "reason": "duplicate_content",
+        "watermark": 8500.0
+      },
+      "original_id": {
+        "accepted": false,
+        "active": [
+          [
+            "B",
+            "rep-r",
+            1
+          ]
+        ],
+        "changed": false,
+        "epoch": 1,
+        "ledger": "B",
+        "reason": "duplicate_message",
+        "watermark": 8500.0
+      },
+      "original_time": {
+        "accepted": false,
+        "active": [
+          [
+            "B",
+            "rep-r",
+            1
+          ]
+        ],
+        "changed": false,
+        "epoch": 1,
+        "ledger": "B",
+        "reason": "duplicate_content",
+        "watermark": 8500.0
+      }
+    },
+    "before": "experiments/A11/batch7_11/before_history.json"
+  },
+  "module_version": "A11-B7-R1",
+  "new_tests": {
+    "after": "7 passed in 0.16 s",
+    "before_fixed_test_source": "4 failed, 3 passed on batch7_10 delivered state.py; before_new_tests_clean.log",
+    "count": 7,
+    "covers": [
+      "old-content new message id at 8600",
+      "old-content original time 8000",
+      "latest/original_id/fresh controls",
+      "no message_id",
+      "multiple revisions old fingerprints",
+      "in-session old content",
+      "reset persistence and fresh switch after reset",
+      "same-message conflict",
+      "invalid predicted exception rollback",
+      "cross-session same-name rep-r independent"
+    ],
+    "file": "tests/unit/A11/test_a11_batch7_11_history_replay.py"
+  },
+  "risks_remaining": [
+    "Historical fingerprints are exact canonical input (candidates/vision/predicted_class/next context/next_onset). Explicit higher revision with old content is accepted by prior contract and is ambiguous with intentional recomputation; A00 must increment revision deliberately and not treat it as replay.",
+    "A11 no A09 active view access; caller must pass current active leaf; previous batch7_09/10 guard and no-session/record equivalence retained.",
+    "Synthetic A09 ledger events + current modules; no real capture/device/online evidence.",
+    "No full repo run by A11; historical A16/A18 failures remain for Codex.",
+    "Production/D2/A18 formal/freeze/A19 closed."
+  ],
+  "role": "A11",
+  "schema_version": "a11.batch7_11.result_for_a00.v1",
+  "task": "batch7_11 并行补修 · 多版本历史内容重放",
+  "upstream_snapshot": "experiments/A11/batch7_11/upstream_snapshot.json",
+  "upstream_summary": {
+    "A09": {
+      "file_count": 9,
+      "tree_sha256": "c135a7bda4c984dcc91baca0abbe907176ac0404da3f978ab5ebc444db27cd15",
+      "unchanged_vs_batch7_10": true,
+      "version": "A09-B7-R5"
+    },
+    "A10": {
+      "file_count": 7,
+      "tree_sha256": "5768ad552f5f49a27cb56cdebdde0d65a743099cf3d6afeee6f9a5c517da3a29",
+      "unchanged_vs_batch7_10": true,
+      "version": "A10-B5-R1"
+    },
+    "A13": {
+      "file_count": 9,
+      "tree_sha256": "db8a9520d82958db5ecad2f96f911adbde6523c2703d6a9bac02335f49078656",
+      "unchanged_vs_batch7_10": true,
+      "version": "A13-B5-R1"
+    }
+  },
+  "verified_scope": {
+    "A11_suite": {
+      "after": {
+        "errors": 0,
+        "failures": 0,
+        "passed": 130,
+        "skipped": 0,
+        "time_s": 1.274
+      },
+      "before": {
+        "passed": 123,
+        "time_s": 1.23
+      },
+      "junit": "experiments/A11/batch7_11/pytest_results.xml"
+    },
+    "full_repo": "not run by A11; Codex isolated verification",
+    "ruff": "All checks passed!",
+    "upstream_regression": {
+      "command": "tests/unit/A09 tests/unit/A10 tests/unit/A13 tests/unit/A14/test_a14_tempo.py",
+      "exit": 0,
+      "log": "experiments/A11/batch7_11/after_upstream_regression.log",
+      "result": "286 passed in 1.66 s"
+    },
+    "verify09": {
+      "after_A11": {
+        "A11.event_record": true,
+        "A11.insert": true,
+        "A11.record_event": true,
+        "A11.replace": true,
+        "A11.session": true
+      },
+      "after_exit": 0,
+      "after_failed": [],
+      "before_exit": 0,
+      "before_failed": []
+    },
+    "verify10": {
+      "after_A11": {
+        "A11.parent_replay": true,
+        "A11.session_replay": true
+      },
+      "after_exit": 0,
+      "after_failed": [],
+      "before_exit": 0,
+      "before_failed": []
+    },
+    "verify11": {
+      "after_A11": {
+        "A11.latest": true,
+        "A11.old_content_new_id": true,
+        "A11.original_id": true,
+        "A11.original_time": true
+      },
+      "after_control": {
+        "control.fresh": true,
+        "control.gap_wrap": true,
+        "control.interrupts": true,
+        "control.no_jump": true,
+        "control.setup.fresh": true,
+        "control.setup.latest": true,
+        "control.setup.old_content_new_id": true,
+        "control.setup.original_id": true,
+        "control.setup.original_time": true,
+        "control.time_matrix": true
+      },
+      "after_exit": 0,
+      "after_failed": [],
+      "before_exit": 1,
+      "before_failed": [
+        "A11.old_content_new_id",
+        "A11.original_time",
+        "A17.absent",
+        "A17.regular"
+      ]
+    }
+  }
+}

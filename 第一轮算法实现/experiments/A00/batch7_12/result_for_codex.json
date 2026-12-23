@@ -1,0 +1,68 @@
+{
+  "changed_code": [
+    {
+      "path": "smartmuscle/pipeline/offline_assembly.py",
+      "sha256": "3fa4d613e84b933ccc4b84a88139adf16e730e609293d6ece3bf04bea5fee702"
+    },
+    {
+      "path": "tests/pipeline/test_offline_assembly.py",
+      "sha256": "65825b0d8770cec7ffb00fd6de3ee34a179c20d76e2591383489820bc77a5eb5"
+    }
+  ],
+  "command_records": "experiments/A00/batch7_12/command_records.json",
+  "commands": {
+    "clock_bounds": "exit 0; n=240 interrupts=192 failed=0",
+    "guard_check_after": "same; exit 0; four channel_named true",
+    "guard_check_before": "python -B reports/codex_review/batch7_10/spec/guard_check.py; exit 0; old messages channel_named false",
+    "pytest_offline_after": "exit 0; 58 passed",
+    "pytest_offline_before": "exit 1; 12 failed/46 passed (new regression on pre-fix)",
+    "pytest_required": "python -B -m pytest -p no:cacheprovider -q <listed targets>; exit 0; 486 passed",
+    "revisions": "exit 0; 48/48; explicit [[1,stale_revision,false,1,B,true],[2,revision_conflict,false,1,B,true],[5,session_switch,true,5,A,false]]",
+    "run_offline": "exit 0; SIM02 offline/chunks 29 each; 100 sessions 3165 events",
+    "verify09": "before/after exit 0 both 15/15 true, synthetic_A00_rejected 6/6 true",
+    "verify10": "before exit0 17/17, advisories A00.channel_named=false; after exit0 17/17, advisory true",
+    "verify11": "before/after exit0 17/17",
+    "verify12": "before/after exit0 7/7"
+  },
+  "evidence_dir": "experiments/A00/batch7_12",
+  "historical_failures": "experiments/A00/batch7_12/historical_failures.json",
+  "next_stage_recommendation": [
+    "A00/A11/A17 targeted recheck evidence is complete; await Codex independent revalidation.",
+    "Do not treat 8 historical test failures as fixed; assign versioned historical baseline reconciliation to A18/A16/A11 as listed.",
+    "No D2 full chain, A18 formal reacceptance, freeze, production takeover or A19 without a new instruction."
+  ],
+  "not_passed": [
+    "historical only, not new: A00 test_batch7_prepare old A16 anchor (A16-B6-R2 -> B7FIX-R5) remains failed; 7 A18 historical assertions remain failed (same 8 test names as review; see historical_failures.json). No old expected changed."
+  ],
+  "passed": [
+    "A11 phase 10-file aggregate c26f3cfb... matches batch7_11 receipt exactly; vs previous A00 delivery only smartmuscle/phase/state.py changed (f9f60c... -> 1cbf9f...).",
+    "A03/A09/A10/A13 upstream trees match recorded A11 receipt: A09-B7-R5 / A10-B5-R1 / A13-B5-R1; no A09/A10/A13 diff.",
+    "pipeline A11 boundary audit: only pure turn_candidates/resolve_phases at offline_assembly.py:861/862; PhaseLedger/next_rep/revision= calls 0; message_id only chunk A08 push_samples at 1152; no A17 JS/subprocess adapter in pipeline.",
+    "diagnostic fix: missing t_session_ms and None item now channel-prefixed in both entries; guard_check before channel_named all false (4), after all true (4).",
+    "verify09 after 15/15 true exit0; synthetic_A00_rejected six expected keys all true. verify10 after 17/17 true exit0; advisories.A00.channel_named true. verify11 17/17 exit0; verify12 7/7 exit0.",
+    "tests/pipeline/test_offline_assembly.py 58 passed; required combined pytest 486 passed (candidate_assembly, A11, A09, A10, A13, A14 tempo included).",
+    "R revisions 48/48 true; R clock_bounds 240 groups, 192 interrupts, failed0, all valid.",
+    "current SIM02 offline/chunks 29 events each; 100 sessions 3165 events, phase available2506/pending659, prompts 0; events snapshot and prompt snapshot equal previous A00 and reviewer a00 archives after path normalization for single/chunks.",
+    "current 100-session labels/status/path/rep_id/source_ids/visible_time diff counts all 0 vs previous; confidence 84 events changed max 2.220446049250313e-16 vs previous (per-run count), reviewer archive 101 changes max same; not claiming exact float identity."
+  ],
+  "report": "docs/integration/batch7_12_a00_recheck.md",
+  "role": "A00",
+  "schema_version": "a00.batch7_12.result_for_codex.v1",
+  "status": "A00_recheck_complete_targeted_checks_pass_historical_expected_failures_remain",
+  "uncovered": [
+    "A04/A05/A06/A13/A14/A15/A16/A17 blocked; feedback, GAP-02 context, A15 order, revision/reset/prompt persistence not integrated; no D2/full chain/freeze/production takeover/A18/A19.",
+    "No shared full suite run by A00 (reviewer R/pytest.log 1578 passed/8 failed is cited, not rerun); no A17 full suite/A18 formal acceptance.",
+    "100-session Python and JS totals equal 3165 do not prove per-event cross-end identity; no such claim."
+  ],
+  "version": "A00-B7-12-RECHECK-1",
+  "versions": {
+    "A00_contract": "1.0.0",
+    "A09": "A09-B7-R5",
+    "A10": "A10-B5-R1",
+    "A11_config": "A11-CFG-B5-R1",
+    "A11_source_tree_sha256": "c26f3cfb36836be5f07803ce3aa2e74d9005436cea969acb26f48c15200d790e",
+    "A11_version": "A11-B7-R1",
+    "A13": "A13-B5-R1",
+    "A17": "A17-B7C-REPAIR11-R1"
+  }
+}

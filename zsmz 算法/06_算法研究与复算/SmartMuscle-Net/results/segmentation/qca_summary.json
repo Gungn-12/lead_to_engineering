@@ -1,0 +1,64 @@
+{
+  "accuracy": 0.9906111111111111,
+  "macro_f1": 0.9846351686887139,
+  "f1_rest": 0.9940222418571178,
+  "f1_concentric": 0.9683143811147173,
+  "f1_eccentric": 0.9915688830943068,
+  "precision_macro": 0.9797192253617536,
+  "recall_macro": 0.9896944747655323,
+  "n_windows": 360000,
+  "confusion": [
+    [
+      263814,
+      1793,
+      633
+    ],
+    [
+      714,
+      41470,
+      57
+    ],
+    [
+      33,
+      150,
+      51336
+    ]
+  ],
+  "boundary_f1_100ms": 0.9228407290015848,
+  "boundary_precision_100ms": 0.8729504356788157,
+  "boundary_recall_100ms": 0.9787792835381868,
+  "boundary_mae_100ms": 22.07792207792208,
+  "boundary_f1_200ms": 0.9371038034865293,
+  "boundary_precision_200ms": 0.8864424248102689,
+  "boundary_recall_200ms": 0.993906922996113,
+  "boundary_mae_200ms": 24.785963428813023,
+  "boundary_f1_500ms": 0.9428486529318542,
+  "boundary_precision_500ms": 0.8918766982104376,
+  "boundary_recall_500ms": 1.0,
+  "boundary_mae_500ms": 26.60993801869944,
+  "run": "qca",
+  "parameters": 252376,
+  "epochs": 35,
+  "elapsed_train_s": 554.42,
+  "device": "cuda",
+  "seed": 20261223,
+  "first_loss_mean": 0.4527103396398681,
+  "last_loss_mean": 0.045265919449073926,
+  "subject_macro_f1_bootstrap": {
+    "mean": 0.9846026015241259,
+    "ci_low": 0.9834506045834305,
+    "ci_high": 0.9856930693517464
+  },
+  "subject_accuracy_bootstrap": {
+    "mean": 0.9906111111111111,
+    "ci_low": 0.9898443749999998,
+    "ci_high": 0.9913250694444445
+  },
+  "clean_test_macro_f1_folds": [
+    0.9844771025925994,
+    0.9857538661770812,
+    0.9843631957597112,
+    0.9868398067401106,
+    0.9817874144360289
+  ]
+}

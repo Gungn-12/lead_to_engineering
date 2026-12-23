@@ -1,0 +1,270 @@
+{
+ "item": {
+  "id": "SIM06:curl",
+  "title": "单场原始数据贯通（独立选场 SIM06:curl）A02→A08保存候选→A09→A10→A11→A05-B4",
+  "owner": "A02/A08/A09/A10/A11/A05",
+  "requirement": "A18 第4批用户要求 + A00-B4-I1",
+  "status": "pass",
+  "subchecks": [
+   {
+    "name": "SIM06_curl_raw_to_nine_candidates_and_ledger",
+    "status": "pass",
+    "expected": {
+     "raw": {
+      "emg": 180000,
+      "imu": 36000,
+      "flex": 18000
+     },
+     "labels": {
+      "n": 32,
+      "flags": 0
+     },
+     "candidates": {
+      "main": 31,
+      "flex": 32
+     },
+     "ledger": {
+      "completed_roundtrip": 32,
+      "event_units": 32,
+      "pending": 0,
+      "events": 32
+     },
+     "split": {
+      "n_children": 2,
+      "children_intervals": [
+       [
+        37400.0,
+        40200.0
+       ],
+       [
+        40400.0,
+        43400.0
+       ]
+      ],
+      "gap_ms": [
+       40200.0,
+       40400.0
+      ],
+      "parent_interval": [
+       37400.0,
+       43400.0
+      ],
+      "same_as_materialized": true
+     },
+     "classification": {
+      "n": 32,
+      "available": 32,
+      "predicted_curl": 32,
+      "path_imu9_bp": 32,
+      "saved_mismatch": 0
+     },
+     "phase": {
+      "n": 32,
+      "candidate_available": 32,
+      "preferred_axis_plus_flex": 32,
+      "status_pending": 32,
+      "reason_vision_unavailable": 32,
+      "four_stage_complete_false": 32,
+      "saved_turn_mismatch": 0
+     },
+     "quality": {
+      "n": 32,
+      "clean": 32,
+      "contaminated": 0,
+      "saved_probability_mismatch": 0,
+      "boundary_source": "a09_auto",
+      "feature_set": 9,
+      "max_probability": 0.01239538855678907
+     }
+    },
+    "actual": {
+     "raw": {
+      "emg": 180000,
+      "imu": 36000,
+      "flex": 18000
+     },
+     "labels": {
+      "n": 32,
+      "flags": 0
+     },
+     "candidates": {
+      "main": 31,
+      "flex": 32
+     },
+     "ledger": {
+      "completed_roundtrip": 32,
+      "event_units": 32,
+      "pending": 0,
+      "events": 32
+     },
+     "split": {
+      "n_children": 2,
+      "children_intervals": [
+       [
+        37400.0,
+        40200.0
+       ],
+       [
+        40400.0,
+        43400.0
+       ]
+      ],
+      "gap_ms": [
+       40200.0,
+       40400.0
+      ],
+      "parent_interval": [
+       37400.0,
+       43400.0
+      ],
+      "parent_status": "superseded",
+      "parent_countable": false,
+      "same_as_materialized": true
+     },
+     "classification": {
+      "n": 32,
+      "available": 32,
+      "predicted_curl": 32,
+      "path_imu9_bp": 32,
+      "saved_mismatch": 0
+     },
+     "phase": {
+      "n": 32,
+      "candidate_available": 32,
+      "preferred_axis_plus_flex": 32,
+      "status_pending": 32,
+      "reason_vision_unavailable": 32,
+      "four_stage_complete_false": 32,
+      "saved_turn_mismatch": 0
+     },
+     "quality": {
+      "n": 32,
+      "clean": 32,
+      "contaminated": 0,
+      "saved_probability_mismatch": 0,
+      "boundary_source": "a09_auto",
+      "feature_set": 9,
+      "max_probability": 0.01239538855678907
+     }
+    },
+    "tolerance": "counts discrete; probability/error abs<=1e-12",
+    "detail": "",
+    "first_deviation": null
+   }
+  ],
+  "evidence": [
+   {
+    "path": "experiments/A08/historical_predictions.csv",
+    "sha256": "97e17beac6184ef8f4ead52f07f9f3555b68e2954e4141b938af90fcd6f113a6"
+   },
+   {
+    "path": "experiments/A10/a09_actual_prediction_segments.json",
+    "sha256": "a09d8df3117db859f8fad9702be5f962a8afd4a1328c6032a94b3c68d828bcc0"
+   },
+   {
+    "path": "experiments/A10/historical_auto_predictions.csv",
+    "sha256": "3c5643b6344c1e0da680086188811cfdc2b7b1be5df700ea32b25492eb5ae19d"
+   },
+   {
+    "path": "experiments/A11/historical_single_turn_predictions.csv",
+    "sha256": "e2373aff550fb03e9585fd8286477536270d685a453a3165769e26ca4269e1d2"
+   },
+   {
+    "path": "experiments/A05/batch4/auto_loso_predictions.csv",
+    "sha256": "c9b067a0d7031118310e14b03c705e1ff3f9b6a65b831246ad0412c7ac214e80"
+   },
+   {
+    "path": "models/A10/auto_segment/1.0.0/manifest.json",
+    "sha256": "9f4eac2bc0a5eb39bfd0c0da504ae9d87fadc34199feafe95cfd1f4537a9f1cd"
+   },
+   {
+    "path": "models/A05/auto_segment/1.0.0/manifest.json",
+    "sha256": "5729ac36049e830b5c937b24c05f7ad092b76cc14100982fa9ab18eb85edbe46"
+   }
+  ],
+  "first_deviation": null,
+  "session_id": "sess-dced394359f733c1",
+  "evidence_level": "saved_A08_prediction_replay_plus_raw_waveform_retrained_loso_models_offline",
+  "not_claims": {
+   "online_causal": false,
+   "independent_measurement": false,
+   "deployment": false,
+   "four_stage_validated": false
+  }
+ },
+ "actual": {
+  "subject": "SIM06",
+  "exercise": "curl",
+  "session_id": "sess-dced394359f733c1",
+  "raw": {
+   "emg": 180000,
+   "imu": 36000,
+   "flex": 18000
+  },
+  "labels": {
+   "n": 32,
+   "flags": 0
+  },
+  "candidates": {
+   "main": 31,
+   "flex": 32
+  },
+  "ledger": {
+   "completed_roundtrip": 32,
+   "event_units": 32,
+   "pending": 0,
+   "events": 32
+  },
+  "split": {
+   "n_children": 2,
+   "children_intervals": [
+    [
+     37400.0,
+     40200.0
+    ],
+    [
+     40400.0,
+     43400.0
+    ]
+   ],
+   "gap_ms": [
+    40200.0,
+    40400.0
+   ],
+   "parent_interval": [
+    37400.0,
+    43400.0
+   ],
+   "parent_status": "superseded",
+   "parent_countable": false,
+   "same_as_materialized": true
+  },
+  "classification": {
+   "n": 32,
+   "available": 32,
+   "predicted_curl": 32,
+   "path_imu9_bp": 32,
+   "saved_mismatch": 0
+  },
+  "phase": {
+   "n": 32,
+   "candidate_available": 32,
+   "preferred_axis_plus_flex": 32,
+   "status_pending": 32,
+   "reason_vision_unavailable": 32,
+   "four_stage_complete_false": 32,
+   "saved_turn_mismatch": 0
+  },
+  "quality": {
+   "n": 32,
+   "clean": 32,
+   "contaminated": 0,
+   "saved_probability_mismatch": 0,
+   "boundary_source": "a09_auto",
+   "feature_set": 9,
+   "max_probability": 0.01239538855678907
+  }
+ },
+ "ok": true,
+ "all_invariants_match": true
+}

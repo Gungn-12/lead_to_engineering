@@ -1,0 +1,1795 @@
+{
+  "schema_version": "a17.7c.node_prompt_result.v1",
+  "delivery_version": "A17-B7C-R1",
+  "node_version": "v24.15.0",
+  "config_version": "A16-CFG-B6-R2",
+  "decisions": {
+    "priority_select_rom": {
+      "status": "issued",
+      "reason": null,
+      "feedback": {
+        "schema_version": "1.0.0",
+        "record_type": "feedback",
+        "id": "a16fb-8fc2b348bad8a07f7823",
+        "revision": 1,
+        "source_ids": [
+          "ev-rom-1"
+        ],
+        "event_time_ms": 100000,
+        "available_at_ms": 100000,
+        "revision_time_ms": 100000,
+        "feedback_key": "a16.rom_restore.v1",
+        "message": "下一次动作恢复目标幅度，把动作做完整。",
+        "channel": "app",
+        "status": "issued",
+        "priority": 10,
+        "rep_id": "rep-1",
+        "reference_snapshot_id": null,
+        "basis_evidence_ids": [
+          "ev-rom-1"
+        ],
+        "reason": "rom_short"
+      },
+      "candidates": [
+        {
+          "code": "rom_short",
+          "feedback_key": "a16.rom_restore.v1",
+          "priority": 10,
+          "algorithm_refs": [
+            "16"
+          ],
+          "eligible": true,
+          "suppression_reason": null,
+          "evidence_ids": [
+            "ev-rom-1"
+          ],
+          "quality": 0.9,
+          "considered": [],
+          "selected": true
+        },
+        {
+          "code": "compensation_obvious",
+          "feedback_key": "a16.arm_by_side.v1",
+          "priority": 20,
+          "algorithm_refs": [
+            "17"
+          ],
+          "eligible": false,
+          "suppression_reason": "compensation_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "lowering_fast",
+          "feedback_key": "a16.slower_lowering.v1",
+          "priority": 30,
+          "algorithm_refs": [
+            "11",
+            "13",
+            "18"
+          ],
+          "eligible": true,
+          "suppression_reason": "lower_priority_than_selected",
+          "evidence_ids": [
+            "ev-tempo-1"
+          ],
+          "quality": 0.8,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "bilateral_onset_lag",
+          "feedback_key": "a16.start_together.v1",
+          "priority": 35,
+          "algorithm_refs": [
+            "18"
+          ],
+          "eligible": false,
+          "suppression_reason": "bilateral_onset_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "emg_local_clue",
+          "feedback_key": "a16.emg_cue.v1",
+          "priority": 40,
+          "algorithm_refs": [
+            "01",
+            "06",
+            "08",
+            "15"
+          ],
+          "eligible": false,
+          "suppression_reason": "emg_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        }
+      ],
+      "selected": "rom_short",
+      "selected_evidence_ids": [
+        "ev-rom-1"
+      ],
+      "cooldown": {
+        "config": {
+          "window_ms": 8000,
+          "min_rep_gap": 1
+        },
+        "active": false,
+        "hits": []
+      },
+      "evaluated_at_ms": 100000,
+      "dedupe_key": "s17|set-1|rep-1|r1|a16.rom_restore.v1",
+      "review_prompt": null,
+      "duplicate": false,
+      "snapshot_id": null,
+      "message_id": null,
+      "session_id": "s17",
+      "set_id": "set-1",
+      "rep_ordinal": 1,
+      "input_digest": "794917c45c7e97ece199"
+    },
+    "duplicate_dedupe_key": {
+      "status": "duplicate",
+      "reason": "duplicate_dedupe_key",
+      "feedback": {
+        "schema_version": "1.0.0",
+        "record_type": "feedback",
+        "id": "a16fb-8fc2b348bad8a07f7823",
+        "revision": 1,
+        "source_ids": [
+          "ev-rom-1"
+        ],
+        "event_time_ms": 100000,
+        "available_at_ms": 100000,
+        "revision_time_ms": 100000,
+        "feedback_key": "a16.rom_restore.v1",
+        "message": "下一次动作恢复目标幅度，把动作做完整。",
+        "channel": "app",
+        "status": "issued",
+        "priority": 10,
+        "rep_id": "rep-1",
+        "reference_snapshot_id": null,
+        "basis_evidence_ids": [
+          "ev-rom-1"
+        ],
+        "reason": "rom_short"
+      },
+      "candidates": [
+        {
+          "code": "rom_short",
+          "feedback_key": "a16.rom_restore.v1",
+          "priority": 10,
+          "algorithm_refs": [
+            "16"
+          ],
+          "eligible": true,
+          "suppression_reason": null,
+          "evidence_ids": [
+            "ev-rom-1"
+          ],
+          "quality": 0.9,
+          "considered": [],
+          "selected": true
+        },
+        {
+          "code": "compensation_obvious",
+          "feedback_key": "a16.arm_by_side.v1",
+          "priority": 20,
+          "algorithm_refs": [
+            "17"
+          ],
+          "eligible": false,
+          "suppression_reason": "compensation_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "lowering_fast",
+          "feedback_key": "a16.slower_lowering.v1",
+          "priority": 30,
+          "algorithm_refs": [
+            "11",
+            "13",
+            "18"
+          ],
+          "eligible": true,
+          "suppression_reason": "lower_priority_than_selected",
+          "evidence_ids": [
+            "ev-tempo-1"
+          ],
+          "quality": 0.8,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "bilateral_onset_lag",
+          "feedback_key": "a16.start_together.v1",
+          "priority": 35,
+          "algorithm_refs": [
+            "18"
+          ],
+          "eligible": false,
+          "suppression_reason": "bilateral_onset_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "emg_local_clue",
+          "feedback_key": "a16.emg_cue.v1",
+          "priority": 40,
+          "algorithm_refs": [
+            "01",
+            "06",
+            "08",
+            "15"
+          ],
+          "eligible": false,
+          "suppression_reason": "emg_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        }
+      ],
+      "selected": "rom_short",
+      "selected_evidence_ids": [
+        "ev-rom-1"
+      ],
+      "cooldown": {
+        "config": {
+          "window_ms": 8000,
+          "min_rep_gap": 1
+        },
+        "active": false,
+        "hits": []
+      },
+      "evaluated_at_ms": 100000,
+      "dedupe_key": "s17|set-1|rep-1|r1|a16.rom_restore.v1",
+      "review_prompt": null,
+      "duplicate": true,
+      "snapshot_id": null,
+      "message_id": null,
+      "session_id": "s17",
+      "set_id": "set-1",
+      "rep_ordinal": 1,
+      "input_digest": "794917c45c7e97ece199"
+    },
+    "suppressed_cooldown_only_rom": {
+      "status": "suppressed_cooldown",
+      "reason": "cooldown_active",
+      "feedback": null,
+      "candidates": [
+        {
+          "code": "rom_short",
+          "feedback_key": "a16.rom_restore.v1",
+          "priority": 10,
+          "algorithm_refs": [
+            "16"
+          ],
+          "eligible": true,
+          "suppression_reason": "cooldown_active",
+          "evidence_ids": [
+            "ev-rom-2"
+          ],
+          "quality": 0.9,
+          "considered": [],
+          "selected": false,
+          "cooldown_detail": {
+            "rule": "cooldown_ms",
+            "last_feedback_id": "a16fb-8fc2b348bad8a07f7823",
+            "last_event_time_ms": 100000,
+            "elapsed_ms": 5000,
+            "window_ms": 8000
+          }
+        },
+        {
+          "code": "compensation_obvious",
+          "feedback_key": "a16.arm_by_side.v1",
+          "priority": 20,
+          "algorithm_refs": [
+            "17"
+          ],
+          "eligible": false,
+          "suppression_reason": "compensation_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "lowering_fast",
+          "feedback_key": "a16.slower_lowering.v1",
+          "priority": 30,
+          "algorithm_refs": [
+            "11",
+            "13",
+            "18"
+          ],
+          "eligible": false,
+          "suppression_reason": "tempo_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "bilateral_onset_lag",
+          "feedback_key": "a16.start_together.v1",
+          "priority": 35,
+          "algorithm_refs": [
+            "18"
+          ],
+          "eligible": false,
+          "suppression_reason": "bilateral_onset_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "emg_local_clue",
+          "feedback_key": "a16.emg_cue.v1",
+          "priority": 40,
+          "algorithm_refs": [
+            "01",
+            "06",
+            "08",
+            "15"
+          ],
+          "eligible": false,
+          "suppression_reason": "emg_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        }
+      ],
+      "selected": null,
+      "selected_evidence_ids": [],
+      "cooldown": {
+        "config": {
+          "window_ms": 8000,
+          "min_rep_gap": 1
+        },
+        "active": true,
+        "hits": [
+          {
+            "code": "rom_short",
+            "rule": "cooldown_ms",
+            "last_feedback_id": "a16fb-8fc2b348bad8a07f7823",
+            "last_event_time_ms": 100000,
+            "elapsed_ms": 5000,
+            "window_ms": 8000
+          }
+        ]
+      },
+      "evaluated_at_ms": 105000,
+      "dedupe_key": null,
+      "review_prompt": null,
+      "duplicate": false,
+      "snapshot_id": null,
+      "message_id": null,
+      "session_id": "s17",
+      "set_id": "set-1",
+      "rep_ordinal": 2,
+      "input_digest": "7528f9cee35b046479c5"
+    },
+    "cooldown_fallback_to_lowering_fast": {
+      "status": "issued",
+      "reason": null,
+      "feedback": {
+        "schema_version": "1.0.0",
+        "record_type": "feedback",
+        "id": "a16fb-17d73abde58c32a4bfd9",
+        "revision": 1,
+        "source_ids": [
+          "ev-tempo-2"
+        ],
+        "event_time_ms": 105000,
+        "available_at_ms": 105000,
+        "revision_time_ms": 105000,
+        "feedback_key": "a16.slower_lowering.v1",
+        "message": "下一次下放放慢一些，保持动作受控。",
+        "channel": "app",
+        "status": "issued",
+        "priority": 30,
+        "rep_id": "rep-2",
+        "reference_snapshot_id": null,
+        "basis_evidence_ids": [
+          "ev-tempo-2"
+        ],
+        "reason": "lowering_fast"
+      },
+      "candidates": [
+        {
+          "code": "rom_short",
+          "feedback_key": "a16.rom_restore.v1",
+          "priority": 10,
+          "algorithm_refs": [
+            "16"
+          ],
+          "eligible": true,
+          "suppression_reason": "cooldown_active",
+          "evidence_ids": [
+            "ev-rom-2"
+          ],
+          "quality": 0.9,
+          "considered": [],
+          "selected": false,
+          "cooldown_detail": {
+            "rule": "cooldown_ms",
+            "last_feedback_id": "a16fb-8fc2b348bad8a07f7823",
+            "last_event_time_ms": 100000,
+            "elapsed_ms": 5000,
+            "window_ms": 8000
+          }
+        },
+        {
+          "code": "compensation_obvious",
+          "feedback_key": "a16.arm_by_side.v1",
+          "priority": 20,
+          "algorithm_refs": [
+            "17"
+          ],
+          "eligible": false,
+          "suppression_reason": "compensation_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "lowering_fast",
+          "feedback_key": "a16.slower_lowering.v1",
+          "priority": 30,
+          "algorithm_refs": [
+            "11",
+            "13",
+            "18"
+          ],
+          "eligible": true,
+          "suppression_reason": null,
+          "evidence_ids": [
+            "ev-tempo-2"
+          ],
+          "quality": 0.8,
+          "considered": [],
+          "selected": true
+        },
+        {
+          "code": "bilateral_onset_lag",
+          "feedback_key": "a16.start_together.v1",
+          "priority": 35,
+          "algorithm_refs": [
+            "18"
+          ],
+          "eligible": false,
+          "suppression_reason": "bilateral_onset_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "emg_local_clue",
+          "feedback_key": "a16.emg_cue.v1",
+          "priority": 40,
+          "algorithm_refs": [
+            "01",
+            "06",
+            "08",
+            "15"
+          ],
+          "eligible": false,
+          "suppression_reason": "emg_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        }
+      ],
+      "selected": "lowering_fast",
+      "selected_evidence_ids": [
+        "ev-tempo-2"
+      ],
+      "cooldown": {
+        "config": {
+          "window_ms": 8000,
+          "min_rep_gap": 1
+        },
+        "active": true,
+        "hits": [
+          {
+            "code": "rom_short",
+            "rule": "cooldown_ms",
+            "last_feedback_id": "a16fb-8fc2b348bad8a07f7823",
+            "last_event_time_ms": 100000,
+            "elapsed_ms": 5000,
+            "window_ms": 8000
+          }
+        ]
+      },
+      "evaluated_at_ms": 105000,
+      "dedupe_key": "s17|set-1|rep-2|r1|a16.slower_lowering.v1",
+      "review_prompt": null,
+      "duplicate": false,
+      "snapshot_id": null,
+      "message_id": null,
+      "session_id": "s17",
+      "set_id": "set-1",
+      "rep_ordinal": 2,
+      "input_digest": "5b236bb646b841f5cbee"
+    },
+    "after_cooldown_issued_rom": {
+      "status": "issued",
+      "reason": null,
+      "feedback": {
+        "schema_version": "1.0.0",
+        "record_type": "feedback",
+        "id": "a16fb-93c80485ffd8d5dbe7fc",
+        "revision": 1,
+        "source_ids": [
+          "ev-rom-3"
+        ],
+        "event_time_ms": 200000,
+        "available_at_ms": 200000,
+        "revision_time_ms": 200000,
+        "feedback_key": "a16.rom_restore.v1",
+        "message": "下一次动作恢复目标幅度，把动作做完整。",
+        "channel": "app",
+        "status": "issued",
+        "priority": 10,
+        "rep_id": "rep-3",
+        "reference_snapshot_id": null,
+        "basis_evidence_ids": [
+          "ev-rom-3"
+        ],
+        "reason": "rom_short"
+      },
+      "candidates": [
+        {
+          "code": "rom_short",
+          "feedback_key": "a16.rom_restore.v1",
+          "priority": 10,
+          "algorithm_refs": [
+            "16"
+          ],
+          "eligible": true,
+          "suppression_reason": null,
+          "evidence_ids": [
+            "ev-rom-3"
+          ],
+          "quality": 0.9,
+          "considered": [],
+          "selected": true
+        },
+        {
+          "code": "compensation_obvious",
+          "feedback_key": "a16.arm_by_side.v1",
+          "priority": 20,
+          "algorithm_refs": [
+            "17"
+          ],
+          "eligible": false,
+          "suppression_reason": "compensation_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "lowering_fast",
+          "feedback_key": "a16.slower_lowering.v1",
+          "priority": 30,
+          "algorithm_refs": [
+            "11",
+            "13",
+            "18"
+          ],
+          "eligible": false,
+          "suppression_reason": "tempo_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "bilateral_onset_lag",
+          "feedback_key": "a16.start_together.v1",
+          "priority": 35,
+          "algorithm_refs": [
+            "18"
+          ],
+          "eligible": false,
+          "suppression_reason": "bilateral_onset_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "emg_local_clue",
+          "feedback_key": "a16.emg_cue.v1",
+          "priority": 40,
+          "algorithm_refs": [
+            "01",
+            "06",
+            "08",
+            "15"
+          ],
+          "eligible": false,
+          "suppression_reason": "emg_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        }
+      ],
+      "selected": "rom_short",
+      "selected_evidence_ids": [
+        "ev-rom-3"
+      ],
+      "cooldown": {
+        "config": {
+          "window_ms": 8000,
+          "min_rep_gap": 1
+        },
+        "active": false,
+        "hits": []
+      },
+      "evaluated_at_ms": 200000,
+      "dedupe_key": "s17|set-1|rep-3|r1|a16.rom_restore.v1",
+      "review_prompt": null,
+      "duplicate": false,
+      "snapshot_id": null,
+      "message_id": null,
+      "session_id": "s17",
+      "set_id": "set-1",
+      "rep_ordinal": 3,
+      "input_digest": "5fbe13cc3295211a7505"
+    },
+    "frozen_suspected_merge": {
+      "status": "frozen_suspected_merge",
+      "reason": "suspected_merge_frozen",
+      "feedback": null,
+      "candidates": [
+        {
+          "code": "rom_short",
+          "feedback_key": "a16.rom_restore.v1",
+          "priority": 10,
+          "algorithm_refs": [
+            "16"
+          ],
+          "eligible": true,
+          "suppression_reason": "suspected_merge_frozen",
+          "evidence_ids": [
+            "ev-rom-1"
+          ],
+          "quality": 0.9,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "compensation_obvious",
+          "feedback_key": "a16.arm_by_side.v1",
+          "priority": 20,
+          "algorithm_refs": [
+            "17"
+          ],
+          "eligible": false,
+          "suppression_reason": "compensation_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "lowering_fast",
+          "feedback_key": "a16.slower_lowering.v1",
+          "priority": 30,
+          "algorithm_refs": [
+            "11",
+            "13",
+            "18"
+          ],
+          "eligible": true,
+          "suppression_reason": "suspected_merge_frozen",
+          "evidence_ids": [
+            "ev-tempo-1"
+          ],
+          "quality": 0.8,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "bilateral_onset_lag",
+          "feedback_key": "a16.start_together.v1",
+          "priority": 35,
+          "algorithm_refs": [
+            "18"
+          ],
+          "eligible": false,
+          "suppression_reason": "bilateral_onset_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "emg_local_clue",
+          "feedback_key": "a16.emg_cue.v1",
+          "priority": 40,
+          "algorithm_refs": [
+            "01",
+            "06",
+            "08",
+            "15"
+          ],
+          "eligible": false,
+          "suppression_reason": "emg_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        }
+      ],
+      "selected": null,
+      "selected_evidence_ids": [],
+      "cooldown": {
+        "config": {
+          "window_ms": 8000,
+          "min_rep_gap": 1
+        },
+        "active": false
+      },
+      "evaluated_at_ms": 100000,
+      "dedupe_key": null,
+      "review_prompt": null,
+      "duplicate": false,
+      "snapshot_id": null,
+      "message_id": null,
+      "session_id": "s17",
+      "set_id": "set-1",
+      "rep_ordinal": 1,
+      "input_digest": "54d2cda7abf76bca34bc"
+    },
+    "pending_confirmation": {
+      "status": "pending_confirmation",
+      "reason": "pending_confirmation",
+      "feedback": null,
+      "candidates": [
+        {
+          "code": "rom_short",
+          "feedback_key": "a16.rom_restore.v1",
+          "priority": 10,
+          "algorithm_refs": [
+            "16"
+          ],
+          "eligible": true,
+          "suppression_reason": "pending_confirmation",
+          "evidence_ids": [
+            "ev-rom-1"
+          ],
+          "quality": 0.9,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "compensation_obvious",
+          "feedback_key": "a16.arm_by_side.v1",
+          "priority": 20,
+          "algorithm_refs": [
+            "17"
+          ],
+          "eligible": false,
+          "suppression_reason": "compensation_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "lowering_fast",
+          "feedback_key": "a16.slower_lowering.v1",
+          "priority": 30,
+          "algorithm_refs": [
+            "11",
+            "13",
+            "18"
+          ],
+          "eligible": false,
+          "suppression_reason": "tempo_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "bilateral_onset_lag",
+          "feedback_key": "a16.start_together.v1",
+          "priority": 35,
+          "algorithm_refs": [
+            "18"
+          ],
+          "eligible": false,
+          "suppression_reason": "bilateral_onset_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "emg_local_clue",
+          "feedback_key": "a16.emg_cue.v1",
+          "priority": 40,
+          "algorithm_refs": [
+            "01",
+            "06",
+            "08",
+            "15"
+          ],
+          "eligible": false,
+          "suppression_reason": "emg_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        }
+      ],
+      "selected": null,
+      "selected_evidence_ids": [],
+      "cooldown": {
+        "config": {
+          "window_ms": 8000,
+          "min_rep_gap": 1
+        },
+        "active": false
+      },
+      "evaluated_at_ms": 100000,
+      "dedupe_key": null,
+      "review_prompt": null,
+      "duplicate": false,
+      "snapshot_id": null,
+      "message_id": null,
+      "session_id": "s17",
+      "set_id": "set-1",
+      "rep_ordinal": 1,
+      "input_digest": "a0a5155768f489ff7e92"
+    },
+    "invalid_rep": {
+      "status": "not_eligible",
+      "reason": "invalid_rep",
+      "feedback": null,
+      "candidates": [
+        {
+          "code": "rom_short",
+          "feedback_key": "a16.rom_restore.v1",
+          "priority": 10,
+          "algorithm_refs": [
+            "16"
+          ],
+          "eligible": true,
+          "suppression_reason": "invalid_rep",
+          "evidence_ids": [
+            "ev-rom-1"
+          ],
+          "quality": 0.9,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "compensation_obvious",
+          "feedback_key": "a16.arm_by_side.v1",
+          "priority": 20,
+          "algorithm_refs": [
+            "17"
+          ],
+          "eligible": false,
+          "suppression_reason": "compensation_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "lowering_fast",
+          "feedback_key": "a16.slower_lowering.v1",
+          "priority": 30,
+          "algorithm_refs": [
+            "11",
+            "13",
+            "18"
+          ],
+          "eligible": false,
+          "suppression_reason": "tempo_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "bilateral_onset_lag",
+          "feedback_key": "a16.start_together.v1",
+          "priority": 35,
+          "algorithm_refs": [
+            "18"
+          ],
+          "eligible": false,
+          "suppression_reason": "bilateral_onset_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "emg_local_clue",
+          "feedback_key": "a16.emg_cue.v1",
+          "priority": 40,
+          "algorithm_refs": [
+            "01",
+            "06",
+            "08",
+            "15"
+          ],
+          "eligible": false,
+          "suppression_reason": "emg_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        }
+      ],
+      "selected": null,
+      "selected_evidence_ids": [],
+      "cooldown": {
+        "config": {
+          "window_ms": 8000,
+          "min_rep_gap": 1
+        },
+        "active": false
+      },
+      "evaluated_at_ms": 100000,
+      "dedupe_key": null,
+      "review_prompt": null,
+      "duplicate": false,
+      "snapshot_id": null,
+      "message_id": null,
+      "session_id": "s17",
+      "set_id": "set-1",
+      "rep_ordinal": 1,
+      "input_digest": "4ec79a0599fbd1d4061d"
+    },
+    "tempo_only_lowering_fast": {
+      "status": "issued",
+      "reason": null,
+      "feedback": {
+        "schema_version": "1.0.0",
+        "record_type": "feedback",
+        "id": "a16fb-65b70665664569c4ba1b",
+        "revision": 1,
+        "source_ids": [
+          "ev-tempo-1"
+        ],
+        "event_time_ms": 100000,
+        "available_at_ms": 100000,
+        "revision_time_ms": 100000,
+        "feedback_key": "a16.slower_lowering.v1",
+        "message": "下一次下放放慢一些，保持动作受控。",
+        "channel": "app",
+        "status": "issued",
+        "priority": 30,
+        "rep_id": "rep-1",
+        "reference_snapshot_id": null,
+        "basis_evidence_ids": [
+          "ev-tempo-1"
+        ],
+        "reason": "lowering_fast"
+      },
+      "candidates": [
+        {
+          "code": "rom_short",
+          "feedback_key": "a16.rom_restore.v1",
+          "priority": 10,
+          "algorithm_refs": [
+            "16"
+          ],
+          "eligible": false,
+          "suppression_reason": "amplitude_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "compensation_obvious",
+          "feedback_key": "a16.arm_by_side.v1",
+          "priority": 20,
+          "algorithm_refs": [
+            "17"
+          ],
+          "eligible": false,
+          "suppression_reason": "compensation_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "lowering_fast",
+          "feedback_key": "a16.slower_lowering.v1",
+          "priority": 30,
+          "algorithm_refs": [
+            "11",
+            "13",
+            "18"
+          ],
+          "eligible": true,
+          "suppression_reason": null,
+          "evidence_ids": [
+            "ev-tempo-1"
+          ],
+          "quality": 0.8,
+          "considered": [],
+          "selected": true
+        },
+        {
+          "code": "bilateral_onset_lag",
+          "feedback_key": "a16.start_together.v1",
+          "priority": 35,
+          "algorithm_refs": [
+            "18"
+          ],
+          "eligible": false,
+          "suppression_reason": "bilateral_onset_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "emg_local_clue",
+          "feedback_key": "a16.emg_cue.v1",
+          "priority": 40,
+          "algorithm_refs": [
+            "01",
+            "06",
+            "08",
+            "15"
+          ],
+          "eligible": false,
+          "suppression_reason": "emg_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        }
+      ],
+      "selected": "lowering_fast",
+      "selected_evidence_ids": [
+        "ev-tempo-1"
+      ],
+      "cooldown": {
+        "config": {
+          "window_ms": 8000,
+          "min_rep_gap": 1
+        },
+        "active": false,
+        "hits": []
+      },
+      "evaluated_at_ms": 100000,
+      "dedupe_key": "s17|set-1|rep-1|r1|a16.slower_lowering.v1",
+      "review_prompt": null,
+      "duplicate": false,
+      "snapshot_id": null,
+      "message_id": null,
+      "session_id": "s17",
+      "set_id": "set-1",
+      "rep_ordinal": 1,
+      "input_digest": "12d24b89ae1582a3b1a0"
+    },
+    "no_evidence_missing_amplitude": {
+      "status": "no_actionable_candidate",
+      "reason": "amplitude_evidence_missing",
+      "feedback": null,
+      "candidates": [
+        {
+          "code": "rom_short",
+          "feedback_key": "a16.rom_restore.v1",
+          "priority": 10,
+          "algorithm_refs": [
+            "16"
+          ],
+          "eligible": false,
+          "suppression_reason": "amplitude_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "compensation_obvious",
+          "feedback_key": "a16.arm_by_side.v1",
+          "priority": 20,
+          "algorithm_refs": [
+            "17"
+          ],
+          "eligible": false,
+          "suppression_reason": "compensation_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "lowering_fast",
+          "feedback_key": "a16.slower_lowering.v1",
+          "priority": 30,
+          "algorithm_refs": [
+            "11",
+            "13",
+            "18"
+          ],
+          "eligible": false,
+          "suppression_reason": "tempo_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "bilateral_onset_lag",
+          "feedback_key": "a16.start_together.v1",
+          "priority": 35,
+          "algorithm_refs": [
+            "18"
+          ],
+          "eligible": false,
+          "suppression_reason": "bilateral_onset_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "emg_local_clue",
+          "feedback_key": "a16.emg_cue.v1",
+          "priority": 40,
+          "algorithm_refs": [
+            "01",
+            "06",
+            "08",
+            "15"
+          ],
+          "eligible": false,
+          "suppression_reason": "emg_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        }
+      ],
+      "selected": null,
+      "selected_evidence_ids": [],
+      "cooldown": {
+        "config": {
+          "window_ms": 8000,
+          "min_rep_gap": 1
+        },
+        "active": false,
+        "hits": []
+      },
+      "evaluated_at_ms": 100000,
+      "dedupe_key": null,
+      "review_prompt": null,
+      "duplicate": false,
+      "snapshot_id": null,
+      "message_id": null,
+      "session_id": "s17",
+      "set_id": "set-1",
+      "rep_ordinal": 1,
+      "input_digest": "178f00b959ec73c23d38"
+    },
+    "message_id_first": {
+      "status": "issued",
+      "reason": null,
+      "feedback": {
+        "schema_version": "1.0.0",
+        "record_type": "feedback",
+        "id": "a16fb-8fc2b348bad8a07f7823",
+        "revision": 1,
+        "source_ids": [
+          "ev-rom-1"
+        ],
+        "event_time_ms": 100000,
+        "available_at_ms": 100000,
+        "revision_time_ms": 100000,
+        "feedback_key": "a16.rom_restore.v1",
+        "message": "下一次动作恢复目标幅度，把动作做完整。",
+        "channel": "app",
+        "status": "issued",
+        "priority": 10,
+        "rep_id": "rep-1",
+        "reference_snapshot_id": null,
+        "basis_evidence_ids": [
+          "ev-rom-1"
+        ],
+        "reason": "rom_short"
+      },
+      "candidates": [
+        {
+          "code": "rom_short",
+          "feedback_key": "a16.rom_restore.v1",
+          "priority": 10,
+          "algorithm_refs": [
+            "16"
+          ],
+          "eligible": true,
+          "suppression_reason": null,
+          "evidence_ids": [
+            "ev-rom-1"
+          ],
+          "quality": 0.9,
+          "considered": [],
+          "selected": true
+        },
+        {
+          "code": "compensation_obvious",
+          "feedback_key": "a16.arm_by_side.v1",
+          "priority": 20,
+          "algorithm_refs": [
+            "17"
+          ],
+          "eligible": false,
+          "suppression_reason": "compensation_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "lowering_fast",
+          "feedback_key": "a16.slower_lowering.v1",
+          "priority": 30,
+          "algorithm_refs": [
+            "11",
+            "13",
+            "18"
+          ],
+          "eligible": false,
+          "suppression_reason": "tempo_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "bilateral_onset_lag",
+          "feedback_key": "a16.start_together.v1",
+          "priority": 35,
+          "algorithm_refs": [
+            "18"
+          ],
+          "eligible": false,
+          "suppression_reason": "bilateral_onset_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "emg_local_clue",
+          "feedback_key": "a16.emg_cue.v1",
+          "priority": 40,
+          "algorithm_refs": [
+            "01",
+            "06",
+            "08",
+            "15"
+          ],
+          "eligible": false,
+          "suppression_reason": "emg_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        }
+      ],
+      "selected": "rom_short",
+      "selected_evidence_ids": [
+        "ev-rom-1"
+      ],
+      "cooldown": {
+        "config": {
+          "window_ms": 8000,
+          "min_rep_gap": 1
+        },
+        "active": false,
+        "hits": []
+      },
+      "evaluated_at_ms": 100000,
+      "dedupe_key": "s17|set-1|rep-1|r1|a16.rom_restore.v1",
+      "review_prompt": null,
+      "duplicate": false,
+      "snapshot_id": null,
+      "message_id": "msg-1",
+      "session_id": "s17",
+      "set_id": "set-1",
+      "rep_ordinal": 1,
+      "input_digest": "510a0e691cb63a5b77cb"
+    },
+    "duplicate_message_id": {
+      "status": "duplicate",
+      "reason": "duplicate_message_id",
+      "feedback": {
+        "schema_version": "1.0.0",
+        "record_type": "feedback",
+        "id": "a16fb-8fc2b348bad8a07f7823",
+        "revision": 1,
+        "source_ids": [
+          "ev-rom-1"
+        ],
+        "event_time_ms": 100000,
+        "available_at_ms": 100000,
+        "revision_time_ms": 100000,
+        "feedback_key": "a16.rom_restore.v1",
+        "message": "下一次动作恢复目标幅度，把动作做完整。",
+        "channel": "app",
+        "status": "issued",
+        "priority": 10,
+        "rep_id": "rep-1",
+        "reference_snapshot_id": null,
+        "basis_evidence_ids": [
+          "ev-rom-1"
+        ],
+        "reason": "rom_short"
+      },
+      "candidates": [
+        {
+          "code": "rom_short",
+          "feedback_key": "a16.rom_restore.v1",
+          "priority": 10,
+          "algorithm_refs": [
+            "16"
+          ],
+          "eligible": true,
+          "suppression_reason": null,
+          "evidence_ids": [
+            "ev-rom-1"
+          ],
+          "quality": 0.9,
+          "considered": [],
+          "selected": true
+        },
+        {
+          "code": "compensation_obvious",
+          "feedback_key": "a16.arm_by_side.v1",
+          "priority": 20,
+          "algorithm_refs": [
+            "17"
+          ],
+          "eligible": false,
+          "suppression_reason": "compensation_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "lowering_fast",
+          "feedback_key": "a16.slower_lowering.v1",
+          "priority": 30,
+          "algorithm_refs": [
+            "11",
+            "13",
+            "18"
+          ],
+          "eligible": false,
+          "suppression_reason": "tempo_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "bilateral_onset_lag",
+          "feedback_key": "a16.start_together.v1",
+          "priority": 35,
+          "algorithm_refs": [
+            "18"
+          ],
+          "eligible": false,
+          "suppression_reason": "bilateral_onset_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "emg_local_clue",
+          "feedback_key": "a16.emg_cue.v1",
+          "priority": 40,
+          "algorithm_refs": [
+            "01",
+            "06",
+            "08",
+            "15"
+          ],
+          "eligible": false,
+          "suppression_reason": "emg_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        }
+      ],
+      "selected": "rom_short",
+      "selected_evidence_ids": [
+        "ev-rom-1"
+      ],
+      "cooldown": {
+        "config": {
+          "window_ms": 8000,
+          "min_rep_gap": 1
+        },
+        "active": false,
+        "hits": []
+      },
+      "evaluated_at_ms": 100000,
+      "dedupe_key": "s17|set-1|rep-1|r1|a16.rom_restore.v1",
+      "review_prompt": null,
+      "duplicate": true,
+      "snapshot_id": null,
+      "message_id": "msg-1",
+      "session_id": "s17",
+      "set_id": "set-1",
+      "rep_ordinal": 1,
+      "input_digest": "510a0e691cb63a5b77cb"
+    },
+    "quality_below_threshold": {
+      "status": "no_actionable_candidate",
+      "reason": "evidence_quality_below_threshold",
+      "feedback": null,
+      "candidates": [
+        {
+          "code": "rom_short",
+          "feedback_key": "a16.rom_restore.v1",
+          "priority": 10,
+          "algorithm_refs": [
+            "16"
+          ],
+          "eligible": false,
+          "suppression_reason": "evidence_quality_below_threshold",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [
+            {
+              "evidence_id": "ev-rom-lowq",
+              "kind": "rom_assessment",
+              "reason": "evidence_quality_below_threshold"
+            }
+          ],
+          "selected": false
+        },
+        {
+          "code": "compensation_obvious",
+          "feedback_key": "a16.arm_by_side.v1",
+          "priority": 20,
+          "algorithm_refs": [
+            "17"
+          ],
+          "eligible": false,
+          "suppression_reason": "compensation_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "lowering_fast",
+          "feedback_key": "a16.slower_lowering.v1",
+          "priority": 30,
+          "algorithm_refs": [
+            "11",
+            "13",
+            "18"
+          ],
+          "eligible": false,
+          "suppression_reason": "tempo_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "bilateral_onset_lag",
+          "feedback_key": "a16.start_together.v1",
+          "priority": 35,
+          "algorithm_refs": [
+            "18"
+          ],
+          "eligible": false,
+          "suppression_reason": "bilateral_onset_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "emg_local_clue",
+          "feedback_key": "a16.emg_cue.v1",
+          "priority": 40,
+          "algorithm_refs": [
+            "01",
+            "06",
+            "08",
+            "15"
+          ],
+          "eligible": false,
+          "suppression_reason": "emg_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        }
+      ],
+      "selected": null,
+      "selected_evidence_ids": [],
+      "cooldown": {
+        "config": {
+          "window_ms": 8000,
+          "min_rep_gap": 1
+        },
+        "active": false,
+        "hits": []
+      },
+      "evaluated_at_ms": 100000,
+      "dedupe_key": null,
+      "review_prompt": null,
+      "duplicate": false,
+      "snapshot_id": null,
+      "message_id": null,
+      "session_id": "s17",
+      "set_id": "set-1",
+      "rep_ordinal": 1,
+      "input_digest": "25e96b0e2bb5b4f6970f"
+    },
+    "evidence_forward_copy_dedupe": {
+      "status": "issued",
+      "reason": null,
+      "feedback": {
+        "schema_version": "1.0.0",
+        "record_type": "feedback",
+        "id": "a16fb-8fc2b348bad8a07f7823",
+        "revision": 1,
+        "source_ids": [
+          "ev-rom-1"
+        ],
+        "event_time_ms": 100000,
+        "available_at_ms": 100000,
+        "revision_time_ms": 100000,
+        "feedback_key": "a16.rom_restore.v1",
+        "message": "下一次动作恢复目标幅度，把动作做完整。",
+        "channel": "app",
+        "status": "issued",
+        "priority": 10,
+        "rep_id": "rep-1",
+        "reference_snapshot_id": null,
+        "basis_evidence_ids": [
+          "ev-rom-1"
+        ],
+        "reason": "rom_short"
+      },
+      "candidates": [
+        {
+          "code": "rom_short",
+          "feedback_key": "a16.rom_restore.v1",
+          "priority": 10,
+          "algorithm_refs": [
+            "16"
+          ],
+          "eligible": true,
+          "suppression_reason": null,
+          "evidence_ids": [
+            "ev-rom-1"
+          ],
+          "quality": 0.9,
+          "considered": [],
+          "selected": true
+        },
+        {
+          "code": "compensation_obvious",
+          "feedback_key": "a16.arm_by_side.v1",
+          "priority": 20,
+          "algorithm_refs": [
+            "17"
+          ],
+          "eligible": false,
+          "suppression_reason": "compensation_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "lowering_fast",
+          "feedback_key": "a16.slower_lowering.v1",
+          "priority": 30,
+          "algorithm_refs": [
+            "11",
+            "13",
+            "18"
+          ],
+          "eligible": false,
+          "suppression_reason": "tempo_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "bilateral_onset_lag",
+          "feedback_key": "a16.start_together.v1",
+          "priority": 35,
+          "algorithm_refs": [
+            "18"
+          ],
+          "eligible": false,
+          "suppression_reason": "bilateral_onset_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        },
+        {
+          "code": "emg_local_clue",
+          "feedback_key": "a16.emg_cue.v1",
+          "priority": 40,
+          "algorithm_refs": [
+            "01",
+            "06",
+            "08",
+            "15"
+          ],
+          "eligible": false,
+          "suppression_reason": "emg_evidence_missing",
+          "evidence_ids": [],
+          "quality": null,
+          "considered": [],
+          "selected": false
+        }
+      ],
+      "selected": "rom_short",
+      "selected_evidence_ids": [
+        "ev-rom-1"
+      ],
+      "cooldown": {
+        "config": {
+          "window_ms": 8000,
+          "min_rep_gap": 1
+        },
+        "active": false,
+        "hits": []
+      },
+      "evaluated_at_ms": 100000,
+      "dedupe_key": "s17|set-1|rep-1|r1|a16.rom_restore.v1",
+      "review_prompt": null,
+      "duplicate": false,
+      "snapshot_id": null,
+      "message_id": null,
+      "session_id": "s17",
+      "set_id": "set-1",
+      "rep_ordinal": 1,
+      "input_digest": "e3152199771a9a7c08bc"
+    }
+  },
+  "ledger_flow": [
+    {
+      "id": "flow_1_issue",
+      "status": "issued",
+      "reason": null,
+      "selected": "rom_short",
+      "duplicate": false,
+      "feedback_id": "a16fb-8fc2b348bad8a07f7823",
+      "decision_log_len": 1,
+      "feedback_log_len": 1
+    },
+    {
+      "id": "flow_2_duplicate",
+      "status": "duplicate",
+      "reason": "duplicate_dedupe_key",
+      "selected": "rom_short",
+      "duplicate": true,
+      "feedback_id": "a16fb-8fc2b348bad8a07f7823",
+      "decision_log_len": 1,
+      "feedback_log_len": 1
+    },
+    {
+      "id": "flow_3_suppressed",
+      "status": "suppressed_cooldown",
+      "reason": "cooldown_active",
+      "selected": null,
+      "duplicate": false,
+      "feedback_id": null,
+      "decision_log_len": 2,
+      "feedback_log_len": 1
+    },
+    {
+      "id": "flow_4_fallback",
+      "status": "issued",
+      "reason": null,
+      "selected": "lowering_fast",
+      "duplicate": false,
+      "feedback_id": "a16fb-17d73abde58c32a4bfd9",
+      "decision_log_len": 3,
+      "feedback_log_len": 2
+    },
+    {
+      "id": "flow_5_after",
+      "status": "issued",
+      "reason": null,
+      "selected": "rom_short",
+      "duplicate": false,
+      "feedback_id": "a16fb-93c80485ffd8d5dbe7fc",
+      "decision_log_len": 4,
+      "feedback_log_len": 3
+    }
+  ],
+  "ledger_before_switch": {
+    "decision_log_len": 4,
+    "feedback_log_len": 3,
+    "feedback_ids": [
+      "a16fb-8fc2b348bad8a07f7823",
+      "a16fb-17d73abde58c32a4bfd9",
+      "a16fb-93c80485ffd8d5dbe7fc"
+    ]
+  },
+  "ledger_after_switch": {
+    "decision_log_len": 4,
+    "feedback_log_len": 3,
+    "feedback_ids": [
+      "a16fb-8fc2b348bad8a07f7823",
+      "a16fb-17d73abde58c32a4bfd9",
+      "a16fb-93c80485ffd8d5dbe7fc"
+    ]
+  },
+  "audio_log": [
+    {
+      "feedback_id": "a16fb-8fc2b348bad8a07f7823",
+      "dedupe_key": "s17|set-1|rep-1|r1|a16.rom_restore.v1",
+      "spoken": true,
+      "reason": null
+    },
+    {
+      "feedback_id": "a16fb-8fc2b348bad8a07f7823",
+      "dedupe_key": "s17|set-1|rep-1|r1|a16.rom_restore.v1",
+      "spoken": false,
+      "reason": "already_spoken"
+    },
+    {
+      "feedback_id": "a16fb-17d73abde58c32a4bfd9",
+      "dedupe_key": "s17|set-1|rep-2|r1|a16.slower_lowering.v1",
+      "spoken": true,
+      "reason": null
+    },
+    {
+      "feedback_id": null,
+      "dedupe_key": null,
+      "spoken": false,
+      "reason": "not_issued_feedback"
+    }
+  ],
+  "audio_spoken_ids": [
+    "a16fb-8fc2b348bad8a07f7823",
+    "a16fb-17d73abde58c32a4bfd9"
+  ]
+}

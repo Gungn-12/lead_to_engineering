@@ -2,7 +2,7 @@
  "sample_id": "A09-B4-SAMPLE-04",
  "title": "重复消息：同一 candidate 原样重放两次 → 不累计次数",
  "purpose": "消息级幂等：同 id、同 revision、同 payload 的重复只返回 duplicate，不新增事件/通知。",
- "module_version": "A09-B6-R1",
+ "module_version": "A09-B7-R5",
  "contract_version": "1.0.0",
  "evidence_level": "synthetic_interface_sample",
  "branch": "deployment",

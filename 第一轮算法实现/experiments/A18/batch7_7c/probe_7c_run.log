@@ -1,0 +1,77 @@
+{
+  "schema_version": "a18.batch7_7c.independent_probe.v1",
+  "node_version": "v24.15.0",
+  "production": {
+    "default_mode": "closed",
+    "qualified_paths": [],
+    "request_blocked_code": "A17_TAKEOVER_BLOCKED_NO_QUALIFIED_PATH",
+    "mode_after": "closed"
+  },
+  "override_forbidden_code": "A17_TEST_QUALIFICATION_OVERRIDE_FORBIDDEN",
+  "testonly": {
+    "shadow_mode_after_enable": "shadow",
+    "non_explicit_code": "A17_TAKEOVER_NOT_EXPLICIT",
+    "mode_after_non_explicit": "shadow",
+    "missing_outlets_code": "A17_TAKEOVER_BLOCKED_OUTLET_MISSING",
+    "mode_after_missing_outlets": "shadow",
+    "takeover_mode": "takeover",
+    "calls_before_takeover_emit": {
+      "repetition": 0,
+      "feedback": 0,
+      "readOldSession": 0,
+      "legacyWrites": 0
+    },
+    "emit_repetition": {
+      "emitted": true,
+      "outlet": "a09_equivalent"
+    },
+    "emit_feedback": {
+      "emitted": true,
+      "outlet": "a16_equivalent"
+    },
+    "read_old_session": {
+      "id": "s-old",
+      "readable": true,
+      "source": "mock-old-session"
+    },
+    "outlet_calls_before_rollback": {
+      "repetition": 1,
+      "feedback": 1
+    },
+    "rollback": {
+      "mode_after": "shadow",
+      "rolled_back_from": "takeover",
+      "reason": "a18-probe"
+    },
+    "calls_after_rollback": {
+      "repetition": 1,
+      "feedback": 1,
+      "readOldSession": 1,
+      "legacyWrites": 0
+    },
+    "emit_after_rollback": {
+      "emitted": false,
+      "reason": "not_in_takeover"
+    },
+    "calls_after_rollback_emit": {
+      "repetition": 1,
+      "feedback": 1,
+      "readOldSession": 1,
+      "legacyWrites": 0
+    },
+    "re_takeover_non_explicit_code": "A17_TAKEOVER_NOT_EXPLICIT",
+    "mode_after_re_non_explicit": "shadow",
+    "second_takeover_mode": "takeover",
+    "enable_shadow_in_takeover_code": "A17_MODE_TRANSITION_INVALID",
+    "mode_after_second_rollback": "shadow",
+    "final_rollback_mode": "closed",
+    "final_mode": "closed",
+    "rollback_when_closed_code": "A17_ROLLBACK_NOT_ACTIVE"
+  },
+  "calls": {
+    "repetition": 1,
+    "feedback": 1,
+    "readOldSession": 1,
+    "legacyWrites": 0
+  }
+}

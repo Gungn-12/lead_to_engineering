@@ -1,0 +1,16 @@
+{
+  "tests": {
+    "a08_command": "PYTHONDONTWRITEBYTECODE=1 python3 -B -m pytest -p no:cacheprovider tests/unit/A08/ -q",
+    "a08_tests": 51,
+    "a08_passed": 51,
+    "a08_failed": 0,
+    "a08_errors": 0,
+    "a08_skipped": 0,
+    "a08_log": "experiments/A08/pytest_A08_final.log",
+    "a08_junit": "experiments/A08/pytest_A08_final.xml",
+    "full_repo_command": "PYTHONDONTWRITEBYTECODE=1 python3 -B -m pytest -p no:cacheprovider -q",
+    "full_repo_passed": 414,
+    "full_repo_log": "experiments/A08/pytest_all_final.log"
+  },
+  "leakage": true
+}

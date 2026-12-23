@@ -1,0 +1,3099 @@
+{
+  "schema_version": "a17.7b.node_shadow_replay.v1",
+  "delivery_version": "A17-B7B-R1",
+  "node_version": "v24.15.0",
+  "runtime_mode": "shadow",
+  "read_only": true,
+  "stream_sha256": "c67febb016fd0e23c57ccd53c0f6e204f0bba60c5bdf46a8816661fb7308cddf",
+  "steps": [
+    {
+      "step": 0,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 100,
+      "available_at_ms": 100,
+      "coverage_right_ms": {
+        "emg": 100,
+        "imu": 100,
+        "flex": 100
+      },
+      "coverage_available_at_ms": {
+        "emg": 100,
+        "imu": 100,
+        "flex": 100
+      },
+      "path_watermark_emg_imu": 100,
+      "boxes": [
+        {
+          "box_index": 0,
+          "start_ms": 0,
+          "end_ms": 100,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 100,
+          "watermark_ms": 100,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 1,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 200,
+      "available_at_ms": 200,
+      "coverage_right_ms": {
+        "emg": 200,
+        "imu": 200,
+        "flex": 200
+      },
+      "coverage_available_at_ms": {
+        "emg": 200,
+        "imu": 200,
+        "flex": 200
+      },
+      "path_watermark_emg_imu": 200,
+      "boxes": [
+        {
+          "box_index": 1,
+          "start_ms": 100,
+          "end_ms": 200,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 200,
+          "watermark_ms": 200,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 2,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 300,
+      "available_at_ms": 300,
+      "coverage_right_ms": {
+        "emg": 300,
+        "imu": 300,
+        "flex": 300
+      },
+      "coverage_available_at_ms": {
+        "emg": 300,
+        "imu": 300,
+        "flex": 300
+      },
+      "path_watermark_emg_imu": 300,
+      "boxes": [
+        {
+          "box_index": 2,
+          "start_ms": 200,
+          "end_ms": 300,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 300,
+          "watermark_ms": 300,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 3,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 400,
+      "available_at_ms": 400,
+      "coverage_right_ms": {
+        "emg": 400,
+        "imu": 400,
+        "flex": 400
+      },
+      "coverage_available_at_ms": {
+        "emg": 400,
+        "imu": 400,
+        "flex": 400
+      },
+      "path_watermark_emg_imu": 400,
+      "boxes": [
+        {
+          "box_index": 3,
+          "start_ms": 300,
+          "end_ms": 400,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 400,
+          "watermark_ms": 400,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 4,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 500,
+      "available_at_ms": 500,
+      "coverage_right_ms": {
+        "emg": 500,
+        "imu": 500,
+        "flex": 500
+      },
+      "coverage_available_at_ms": {
+        "emg": 500,
+        "imu": 500,
+        "flex": 500
+      },
+      "path_watermark_emg_imu": 500,
+      "boxes": [
+        {
+          "box_index": 4,
+          "start_ms": 400,
+          "end_ms": 500,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 500,
+          "watermark_ms": 500,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 5,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 600,
+      "available_at_ms": 600,
+      "coverage_right_ms": {
+        "emg": 600,
+        "imu": 600,
+        "flex": 600
+      },
+      "coverage_available_at_ms": {
+        "emg": 600,
+        "imu": 600,
+        "flex": 600
+      },
+      "path_watermark_emg_imu": 600,
+      "boxes": [
+        {
+          "box_index": 5,
+          "start_ms": 500,
+          "end_ms": 600,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 600,
+          "watermark_ms": 600,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 6,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 700,
+      "available_at_ms": 700,
+      "coverage_right_ms": {
+        "emg": 700,
+        "imu": 700,
+        "flex": 700
+      },
+      "coverage_available_at_ms": {
+        "emg": 700,
+        "imu": 700,
+        "flex": 700
+      },
+      "path_watermark_emg_imu": 700,
+      "boxes": [
+        {
+          "box_index": 6,
+          "start_ms": 600,
+          "end_ms": 700,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 700,
+          "watermark_ms": 700,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 7,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 800,
+      "available_at_ms": 800,
+      "coverage_right_ms": {
+        "emg": 800,
+        "imu": 800,
+        "flex": 800
+      },
+      "coverage_available_at_ms": {
+        "emg": 800,
+        "imu": 800,
+        "flex": 800
+      },
+      "path_watermark_emg_imu": 800,
+      "boxes": [
+        {
+          "box_index": 7,
+          "start_ms": 700,
+          "end_ms": 800,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 800,
+          "watermark_ms": 800,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 8,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 900,
+      "available_at_ms": 900,
+      "coverage_right_ms": {
+        "emg": 900,
+        "imu": 900,
+        "flex": 900
+      },
+      "coverage_available_at_ms": {
+        "emg": 900,
+        "imu": 900,
+        "flex": 900
+      },
+      "path_watermark_emg_imu": 900,
+      "boxes": [
+        {
+          "box_index": 8,
+          "start_ms": 800,
+          "end_ms": 900,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 900,
+          "watermark_ms": 900,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 9,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 1000,
+      "available_at_ms": 1000,
+      "coverage_right_ms": {
+        "emg": 1000,
+        "imu": 1000,
+        "flex": 1000
+      },
+      "coverage_available_at_ms": {
+        "emg": 1000,
+        "imu": 1000,
+        "flex": 1000
+      },
+      "path_watermark_emg_imu": 1000,
+      "boxes": [
+        {
+          "box_index": 9,
+          "start_ms": 900,
+          "end_ms": 1000,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 1000,
+          "watermark_ms": 1000,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 10,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 1100,
+      "available_at_ms": 1100,
+      "coverage_right_ms": {
+        "emg": 1100,
+        "imu": 1100,
+        "flex": 1100
+      },
+      "coverage_available_at_ms": {
+        "emg": 1100,
+        "imu": 1100,
+        "flex": 1100
+      },
+      "path_watermark_emg_imu": 1100,
+      "boxes": [
+        {
+          "box_index": 10,
+          "start_ms": 1000,
+          "end_ms": 1100,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 1100,
+          "watermark_ms": 1100,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 11,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 1200,
+      "available_at_ms": 1200,
+      "coverage_right_ms": {
+        "emg": 1200,
+        "imu": 1200,
+        "flex": 1200
+      },
+      "coverage_available_at_ms": {
+        "emg": 1200,
+        "imu": 1200,
+        "flex": 1200
+      },
+      "path_watermark_emg_imu": 1200,
+      "boxes": [
+        {
+          "box_index": 11,
+          "start_ms": 1100,
+          "end_ms": 1200,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 1200,
+          "watermark_ms": 1200,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 12,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 1300,
+      "available_at_ms": 1300,
+      "coverage_right_ms": {
+        "emg": 1300,
+        "imu": 1300,
+        "flex": 1300
+      },
+      "coverage_available_at_ms": {
+        "emg": 1300,
+        "imu": 1300,
+        "flex": 1300
+      },
+      "path_watermark_emg_imu": 1300,
+      "boxes": [
+        {
+          "box_index": 12,
+          "start_ms": 1200,
+          "end_ms": 1300,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 1300,
+          "watermark_ms": 1300,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 13,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 1400,
+      "available_at_ms": 1400,
+      "coverage_right_ms": {
+        "emg": 1400,
+        "imu": 1400,
+        "flex": 1400
+      },
+      "coverage_available_at_ms": {
+        "emg": 1400,
+        "imu": 1400,
+        "flex": 1400
+      },
+      "path_watermark_emg_imu": 1400,
+      "boxes": [
+        {
+          "box_index": 13,
+          "start_ms": 1300,
+          "end_ms": 1400,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 1400,
+          "watermark_ms": 1400,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 14,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 1500,
+      "available_at_ms": 1500,
+      "coverage_right_ms": {
+        "emg": 1500,
+        "imu": 1500,
+        "flex": 1500
+      },
+      "coverage_available_at_ms": {
+        "emg": 1500,
+        "imu": 1500,
+        "flex": 1500
+      },
+      "path_watermark_emg_imu": 1500,
+      "boxes": [
+        {
+          "box_index": 14,
+          "start_ms": 1400,
+          "end_ms": 1500,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 1500,
+          "watermark_ms": 1500,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 15,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 1600,
+      "available_at_ms": 1600,
+      "coverage_right_ms": {
+        "emg": 1600,
+        "imu": 1600,
+        "flex": 1600
+      },
+      "coverage_available_at_ms": {
+        "emg": 1600,
+        "imu": 1600,
+        "flex": 1600
+      },
+      "path_watermark_emg_imu": 1600,
+      "boxes": [
+        {
+          "box_index": 15,
+          "start_ms": 1500,
+          "end_ms": 1600,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 1600,
+          "watermark_ms": 1600,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 16,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 1700,
+      "available_at_ms": 1700,
+      "coverage_right_ms": {
+        "emg": 1700,
+        "imu": 1700,
+        "flex": 1700
+      },
+      "coverage_available_at_ms": {
+        "emg": 1700,
+        "imu": 1700,
+        "flex": 1700
+      },
+      "path_watermark_emg_imu": 1700,
+      "boxes": [
+        {
+          "box_index": 16,
+          "start_ms": 1600,
+          "end_ms": 1700,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 1700,
+          "watermark_ms": 1700,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 17,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 1800,
+      "available_at_ms": 1800,
+      "coverage_right_ms": {
+        "emg": 1800,
+        "imu": 1800,
+        "flex": 1800
+      },
+      "coverage_available_at_ms": {
+        "emg": 1800,
+        "imu": 1800,
+        "flex": 1800
+      },
+      "path_watermark_emg_imu": 1800,
+      "boxes": [
+        {
+          "box_index": 17,
+          "start_ms": 1700,
+          "end_ms": 1800,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 1800,
+          "watermark_ms": 1800,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 18,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 1900,
+      "available_at_ms": 1900,
+      "coverage_right_ms": {
+        "emg": 1900,
+        "imu": 1900,
+        "flex": 1900
+      },
+      "coverage_available_at_ms": {
+        "emg": 1900,
+        "imu": 1900,
+        "flex": 1900
+      },
+      "path_watermark_emg_imu": 1900,
+      "boxes": [
+        {
+          "box_index": 18,
+          "start_ms": 1800,
+          "end_ms": 1900,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 1900,
+          "watermark_ms": 1900,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 19,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 2000,
+      "available_at_ms": 2000,
+      "coverage_right_ms": {
+        "emg": 2000,
+        "imu": 2000,
+        "flex": 2000
+      },
+      "coverage_available_at_ms": {
+        "emg": 2000,
+        "imu": 2000,
+        "flex": 2000
+      },
+      "path_watermark_emg_imu": 2000,
+      "boxes": [
+        {
+          "box_index": 19,
+          "start_ms": 1900,
+          "end_ms": 2000,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 2000,
+          "watermark_ms": 2000,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 20,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 2100,
+      "available_at_ms": 2100,
+      "coverage_right_ms": {
+        "emg": 2100,
+        "imu": 2100,
+        "flex": 2100
+      },
+      "coverage_available_at_ms": {
+        "emg": 2100,
+        "imu": 2100,
+        "flex": 2100
+      },
+      "path_watermark_emg_imu": 2100,
+      "boxes": [
+        {
+          "box_index": 20,
+          "start_ms": 2000,
+          "end_ms": 2100,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 2100,
+          "watermark_ms": 2100,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 21,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 2200,
+      "available_at_ms": 2200,
+      "coverage_right_ms": {
+        "emg": 2200,
+        "imu": 2200,
+        "flex": 2200
+      },
+      "coverage_available_at_ms": {
+        "emg": 2200,
+        "imu": 2200,
+        "flex": 2200
+      },
+      "path_watermark_emg_imu": 2200,
+      "boxes": [
+        {
+          "box_index": 21,
+          "start_ms": 2100,
+          "end_ms": 2200,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 2200,
+          "watermark_ms": 2200,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 22,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 2300,
+      "available_at_ms": 2300,
+      "coverage_right_ms": {
+        "emg": 2300,
+        "imu": 2300,
+        "flex": 2300
+      },
+      "coverage_available_at_ms": {
+        "emg": 2300,
+        "imu": 2300,
+        "flex": 2300
+      },
+      "path_watermark_emg_imu": 2300,
+      "boxes": [
+        {
+          "box_index": 22,
+          "start_ms": 2200,
+          "end_ms": 2300,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 2300,
+          "watermark_ms": 2300,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 23,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 2400,
+      "available_at_ms": 2400,
+      "coverage_right_ms": {
+        "emg": 2400,
+        "imu": 2400,
+        "flex": 2400
+      },
+      "coverage_available_at_ms": {
+        "emg": 2400,
+        "imu": 2400,
+        "flex": 2400
+      },
+      "path_watermark_emg_imu": 2400,
+      "boxes": [
+        {
+          "box_index": 23,
+          "start_ms": 2300,
+          "end_ms": 2400,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 2400,
+          "watermark_ms": 2400,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 24,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 2500,
+      "available_at_ms": 2500,
+      "coverage_right_ms": {
+        "emg": 2500,
+        "imu": 2500,
+        "flex": 2500
+      },
+      "coverage_available_at_ms": {
+        "emg": 2500,
+        "imu": 2500,
+        "flex": 2500
+      },
+      "path_watermark_emg_imu": 2500,
+      "boxes": [
+        {
+          "box_index": 24,
+          "start_ms": 2400,
+          "end_ms": 2500,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 2500,
+          "watermark_ms": 2500,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 25,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 2600,
+      "available_at_ms": 2600,
+      "coverage_right_ms": {
+        "emg": 2600,
+        "imu": 2600,
+        "flex": 2600
+      },
+      "coverage_available_at_ms": {
+        "emg": 2600,
+        "imu": 2600,
+        "flex": 2600
+      },
+      "path_watermark_emg_imu": 2600,
+      "boxes": [
+        {
+          "box_index": 25,
+          "start_ms": 2500,
+          "end_ms": 2600,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 2600,
+          "watermark_ms": 2600,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 26,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 2700,
+      "available_at_ms": 2700,
+      "coverage_right_ms": {
+        "emg": 2700,
+        "imu": 2700,
+        "flex": 2700
+      },
+      "coverage_available_at_ms": {
+        "emg": 2700,
+        "imu": 2700,
+        "flex": 2700
+      },
+      "path_watermark_emg_imu": 2700,
+      "boxes": [
+        {
+          "box_index": 26,
+          "start_ms": 2600,
+          "end_ms": 2700,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 2700,
+          "watermark_ms": 2700,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 27,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 2800,
+      "available_at_ms": 2800,
+      "coverage_right_ms": {
+        "emg": 2800,
+        "imu": 2800,
+        "flex": 2800
+      },
+      "coverage_available_at_ms": {
+        "emg": 2800,
+        "imu": 2800,
+        "flex": 2800
+      },
+      "path_watermark_emg_imu": 2800,
+      "boxes": [
+        {
+          "box_index": 27,
+          "start_ms": 2700,
+          "end_ms": 2800,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 2800,
+          "watermark_ms": 2800,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 28,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 2900,
+      "available_at_ms": 2900,
+      "coverage_right_ms": {
+        "emg": 2900,
+        "imu": 2900,
+        "flex": 2900
+      },
+      "coverage_available_at_ms": {
+        "emg": 2900,
+        "imu": 2900,
+        "flex": 2900
+      },
+      "path_watermark_emg_imu": 2900,
+      "boxes": [
+        {
+          "box_index": 28,
+          "start_ms": 2800,
+          "end_ms": 2900,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 2900,
+          "watermark_ms": 2900,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 29,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 3000,
+      "available_at_ms": 3000,
+      "coverage_right_ms": {
+        "emg": 3000,
+        "imu": 3000,
+        "flex": 3000
+      },
+      "coverage_available_at_ms": {
+        "emg": 3000,
+        "imu": 3000,
+        "flex": 3000
+      },
+      "path_watermark_emg_imu": 3000,
+      "boxes": [
+        {
+          "box_index": 29,
+          "start_ms": 2900,
+          "end_ms": 3000,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 3000,
+          "watermark_ms": 3000,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 30,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 3100,
+      "available_at_ms": 3100,
+      "coverage_right_ms": {
+        "emg": 3100,
+        "imu": 3100,
+        "flex": 3100
+      },
+      "coverage_available_at_ms": {
+        "emg": 3100,
+        "imu": 3100,
+        "flex": 3100
+      },
+      "path_watermark_emg_imu": 3100,
+      "boxes": [
+        {
+          "box_index": 30,
+          "start_ms": 3000,
+          "end_ms": 3100,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 3100,
+          "watermark_ms": 3100,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 31,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 3200,
+      "available_at_ms": 3200,
+      "coverage_right_ms": {
+        "emg": 3200,
+        "imu": 3200,
+        "flex": 3200
+      },
+      "coverage_available_at_ms": {
+        "emg": 3200,
+        "imu": 3200,
+        "flex": 3200
+      },
+      "path_watermark_emg_imu": 3200,
+      "boxes": [
+        {
+          "box_index": 31,
+          "start_ms": 3100,
+          "end_ms": 3200,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 3200,
+          "watermark_ms": 3200,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 32,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 3300,
+      "available_at_ms": 3300,
+      "coverage_right_ms": {
+        "emg": 3300,
+        "imu": 3300,
+        "flex": 3300
+      },
+      "coverage_available_at_ms": {
+        "emg": 3300,
+        "imu": 3300,
+        "flex": 3300
+      },
+      "path_watermark_emg_imu": 3300,
+      "boxes": [
+        {
+          "box_index": 32,
+          "start_ms": 3200,
+          "end_ms": 3300,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 3300,
+          "watermark_ms": 3300,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 33,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 3400,
+      "available_at_ms": 3400,
+      "coverage_right_ms": {
+        "emg": 3400,
+        "imu": 3400,
+        "flex": 3400
+      },
+      "coverage_available_at_ms": {
+        "emg": 3400,
+        "imu": 3400,
+        "flex": 3400
+      },
+      "path_watermark_emg_imu": 3400,
+      "boxes": [
+        {
+          "box_index": 33,
+          "start_ms": 3300,
+          "end_ms": 3400,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 3400,
+          "watermark_ms": 3400,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 34,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 3500,
+      "available_at_ms": 3500,
+      "coverage_right_ms": {
+        "emg": 3500,
+        "imu": 3500,
+        "flex": 3500
+      },
+      "coverage_available_at_ms": {
+        "emg": 3500,
+        "imu": 3500,
+        "flex": 3500
+      },
+      "path_watermark_emg_imu": 3500,
+      "boxes": [
+        {
+          "box_index": 34,
+          "start_ms": 3400,
+          "end_ms": 3500,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 3500,
+          "watermark_ms": 3500,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 35,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 3600,
+      "available_at_ms": 3600,
+      "coverage_right_ms": {
+        "emg": 3600,
+        "imu": 3600,
+        "flex": 3600
+      },
+      "coverage_available_at_ms": {
+        "emg": 3600,
+        "imu": 3600,
+        "flex": 3600
+      },
+      "path_watermark_emg_imu": 3600,
+      "boxes": [
+        {
+          "box_index": 35,
+          "start_ms": 3500,
+          "end_ms": 3600,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 3600,
+          "watermark_ms": 3600,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 36,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 3700,
+      "available_at_ms": 3700,
+      "coverage_right_ms": {
+        "emg": 3700,
+        "imu": 3700,
+        "flex": 3700
+      },
+      "coverage_available_at_ms": {
+        "emg": 3700,
+        "imu": 3700,
+        "flex": 3700
+      },
+      "path_watermark_emg_imu": 3700,
+      "boxes": [
+        {
+          "box_index": 36,
+          "start_ms": 3600,
+          "end_ms": 3700,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 3700,
+          "watermark_ms": 3700,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 37,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 3800,
+      "available_at_ms": 3800,
+      "coverage_right_ms": {
+        "emg": 3800,
+        "imu": 3800,
+        "flex": 3800
+      },
+      "coverage_available_at_ms": {
+        "emg": 3800,
+        "imu": 3800,
+        "flex": 3800
+      },
+      "path_watermark_emg_imu": 3800,
+      "boxes": [
+        {
+          "box_index": 37,
+          "start_ms": 3700,
+          "end_ms": 3800,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 3800,
+          "watermark_ms": 3800,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 38,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 3900,
+      "available_at_ms": 3900,
+      "coverage_right_ms": {
+        "emg": 3900,
+        "imu": 3900,
+        "flex": 3900
+      },
+      "coverage_available_at_ms": {
+        "emg": 3900,
+        "imu": 3900,
+        "flex": 3900
+      },
+      "path_watermark_emg_imu": 3900,
+      "boxes": [
+        {
+          "box_index": 38,
+          "start_ms": 3800,
+          "end_ms": 3900,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 3900,
+          "watermark_ms": 3900,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 39,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 4000,
+      "available_at_ms": 4000,
+      "coverage_right_ms": {
+        "emg": 4000,
+        "imu": 4000,
+        "flex": 4000
+      },
+      "coverage_available_at_ms": {
+        "emg": 4000,
+        "imu": 4000,
+        "flex": 4000
+      },
+      "path_watermark_emg_imu": 4000,
+      "boxes": [
+        {
+          "box_index": 39,
+          "start_ms": 3900,
+          "end_ms": 4000,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 4000,
+          "watermark_ms": 4000,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 40,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 4100,
+      "available_at_ms": 4100,
+      "coverage_right_ms": {
+        "emg": 4100,
+        "imu": 4100,
+        "flex": 4100
+      },
+      "coverage_available_at_ms": {
+        "emg": 4100,
+        "imu": 4100,
+        "flex": 4100
+      },
+      "path_watermark_emg_imu": 4100,
+      "boxes": [
+        {
+          "box_index": 40,
+          "start_ms": 4000,
+          "end_ms": 4100,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 4100,
+          "watermark_ms": 4100,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 41,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 4200,
+      "available_at_ms": 4200,
+      "coverage_right_ms": {
+        "emg": 4200,
+        "imu": 4200,
+        "flex": 4200
+      },
+      "coverage_available_at_ms": {
+        "emg": 4200,
+        "imu": 4200,
+        "flex": 4200
+      },
+      "path_watermark_emg_imu": 4200,
+      "boxes": [
+        {
+          "box_index": 41,
+          "start_ms": 4100,
+          "end_ms": 4200,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 4200,
+          "watermark_ms": 4200,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 42,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 4300,
+      "available_at_ms": 4300,
+      "coverage_right_ms": {
+        "emg": 4300,
+        "imu": 4300,
+        "flex": 4300
+      },
+      "coverage_available_at_ms": {
+        "emg": 4300,
+        "imu": 4300,
+        "flex": 4300
+      },
+      "path_watermark_emg_imu": 4300,
+      "boxes": [
+        {
+          "box_index": 42,
+          "start_ms": 4200,
+          "end_ms": 4300,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 4300,
+          "watermark_ms": 4300,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 43,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 4400,
+      "available_at_ms": 4400,
+      "coverage_right_ms": {
+        "emg": 4400,
+        "imu": 4400,
+        "flex": 4400
+      },
+      "coverage_available_at_ms": {
+        "emg": 4400,
+        "imu": 4400,
+        "flex": 4400
+      },
+      "path_watermark_emg_imu": 4400,
+      "boxes": [
+        {
+          "box_index": 43,
+          "start_ms": 4300,
+          "end_ms": 4400,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 4400,
+          "watermark_ms": 4400,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 44,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 4500,
+      "available_at_ms": 4500,
+      "coverage_right_ms": {
+        "emg": 4500,
+        "imu": 4500,
+        "flex": 4500
+      },
+      "coverage_available_at_ms": {
+        "emg": 4500,
+        "imu": 4500,
+        "flex": 4500
+      },
+      "path_watermark_emg_imu": 4500,
+      "boxes": [
+        {
+          "box_index": 44,
+          "start_ms": 4400,
+          "end_ms": 4500,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 4500,
+          "watermark_ms": 4500,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 45,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 4600,
+      "available_at_ms": 4600,
+      "coverage_right_ms": {
+        "emg": 4600,
+        "imu": 4600,
+        "flex": 4600
+      },
+      "coverage_available_at_ms": {
+        "emg": 4600,
+        "imu": 4600,
+        "flex": 4600
+      },
+      "path_watermark_emg_imu": 4600,
+      "boxes": [
+        {
+          "box_index": 45,
+          "start_ms": 4500,
+          "end_ms": 4600,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 4600,
+          "watermark_ms": 4600,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 46,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 4700,
+      "available_at_ms": 4700,
+      "coverage_right_ms": {
+        "emg": 4700,
+        "imu": 4700,
+        "flex": 4700
+      },
+      "coverage_available_at_ms": {
+        "emg": 4700,
+        "imu": 4700,
+        "flex": 4700
+      },
+      "path_watermark_emg_imu": 4700,
+      "boxes": [
+        {
+          "box_index": 46,
+          "start_ms": 4600,
+          "end_ms": 4700,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 4700,
+          "watermark_ms": 4700,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 47,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 4800,
+      "available_at_ms": 4800,
+      "coverage_right_ms": {
+        "emg": 4800,
+        "imu": 4800,
+        "flex": 4800
+      },
+      "coverage_available_at_ms": {
+        "emg": 4800,
+        "imu": 4800,
+        "flex": 4800
+      },
+      "path_watermark_emg_imu": 4800,
+      "boxes": [
+        {
+          "box_index": 47,
+          "start_ms": 4700,
+          "end_ms": 4800,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 4800,
+          "watermark_ms": 4800,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 48,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 4900,
+      "available_at_ms": 4900,
+      "coverage_right_ms": {
+        "emg": 4900,
+        "imu": 4900,
+        "flex": 4900
+      },
+      "coverage_available_at_ms": {
+        "emg": 4900,
+        "imu": 4900,
+        "flex": 4900
+      },
+      "path_watermark_emg_imu": 4900,
+      "boxes": [
+        {
+          "box_index": 48,
+          "start_ms": 4800,
+          "end_ms": 4900,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_learning",
+          "available_at_ms": 4900,
+          "watermark_ms": 4900,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 49,
+      "ingest_status": "accepted",
+      "state": "prep",
+      "watermark_ms": 5000,
+      "available_at_ms": 5000,
+      "coverage_right_ms": {
+        "emg": 5000,
+        "imu": 5000,
+        "flex": 5000
+      },
+      "coverage_available_at_ms": {
+        "emg": 5000,
+        "imu": 5000,
+        "flex": 5000
+      },
+      "path_watermark_emg_imu": 5000,
+      "boxes": [
+        {
+          "box_index": 49,
+          "start_ms": 4900,
+          "end_ms": 5000,
+          "probability": null,
+          "state": "warmup",
+          "status": "warmup",
+          "reason": "rest_reference_ready",
+          "available_at_ms": 5000,
+          "watermark_ms": 5000,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 50,
+      "ingest_status": "accepted",
+      "state": "active",
+      "watermark_ms": 5100,
+      "available_at_ms": 5100,
+      "coverage_right_ms": {
+        "emg": 5100,
+        "imu": 5100,
+        "flex": 5100
+      },
+      "coverage_available_at_ms": {
+        "emg": 5100,
+        "imu": 5100,
+        "flex": 5100
+      },
+      "path_watermark_emg_imu": 5100,
+      "boxes": [
+        {
+          "box_index": 50,
+          "start_ms": 5000,
+          "end_ms": 5100,
+          "probability": 0.6856902356902358,
+          "state": "active",
+          "status": "closed",
+          "reason": "enter_confirmed",
+          "available_at_ms": 5100,
+          "watermark_ms": 5100,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 51,
+      "ingest_status": "accepted",
+      "state": "active",
+      "watermark_ms": 5200,
+      "available_at_ms": 5200,
+      "coverage_right_ms": {
+        "emg": 5200,
+        "imu": 5200,
+        "flex": 5200
+      },
+      "coverage_available_at_ms": {
+        "emg": 5200,
+        "imu": 5200,
+        "flex": 5200
+      },
+      "path_watermark_emg_imu": 5200,
+      "boxes": [
+        {
+          "box_index": 51,
+          "start_ms": 5100,
+          "end_ms": 5200,
+          "probability": 0.6187369729036395,
+          "state": "active",
+          "status": "closed",
+          "reason": null,
+          "available_at_ms": 5200,
+          "watermark_ms": 5200,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 52,
+      "ingest_status": "accepted",
+      "state": "active",
+      "watermark_ms": 5300,
+      "available_at_ms": 5300,
+      "coverage_right_ms": {
+        "emg": 5300,
+        "imu": 5300,
+        "flex": 5300
+      },
+      "coverage_available_at_ms": {
+        "emg": 5300,
+        "imu": 5300,
+        "flex": 5300
+      },
+      "path_watermark_emg_imu": 5300,
+      "boxes": [
+        {
+          "box_index": 52,
+          "start_ms": 5200,
+          "end_ms": 5300,
+          "probability": 0.6706940436107103,
+          "state": "active",
+          "status": "closed",
+          "reason": null,
+          "available_at_ms": 5300,
+          "watermark_ms": 5300,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 53,
+      "ingest_status": "accepted",
+      "state": "active",
+      "watermark_ms": 5400,
+      "available_at_ms": 5400,
+      "coverage_right_ms": {
+        "emg": 5400,
+        "imu": 5400,
+        "flex": 5400
+      },
+      "coverage_available_at_ms": {
+        "emg": 5400,
+        "imu": 5400,
+        "flex": 5400
+      },
+      "path_watermark_emg_imu": 5400,
+      "boxes": [
+        {
+          "box_index": 53,
+          "start_ms": 5300,
+          "end_ms": 5400,
+          "probability": 0.6816708754208753,
+          "state": "active",
+          "status": "closed",
+          "reason": null,
+          "available_at_ms": 5400,
+          "watermark_ms": 5400,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 54,
+      "ingest_status": "accepted",
+      "state": "active",
+      "watermark_ms": 5500,
+      "available_at_ms": 5500,
+      "coverage_right_ms": {
+        "emg": 5500,
+        "imu": 5500,
+        "flex": 5500
+      },
+      "coverage_available_at_ms": {
+        "emg": 5500,
+        "imu": 5500,
+        "flex": 5500
+      },
+      "path_watermark_emg_imu": 5500,
+      "boxes": [
+        {
+          "box_index": 54,
+          "start_ms": 5400,
+          "end_ms": 5500,
+          "probability": 0.5847472743306077,
+          "state": "active",
+          "status": "closed",
+          "reason": null,
+          "available_at_ms": 5500,
+          "watermark_ms": 5500,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 55,
+      "ingest_status": "accepted",
+      "state": "active",
+      "watermark_ms": 5600,
+      "available_at_ms": 5600,
+      "coverage_right_ms": {
+        "emg": 5600,
+        "imu": 5600,
+        "flex": 5600
+      },
+      "coverage_available_at_ms": {
+        "emg": 5600,
+        "imu": 5600,
+        "flex": 5600
+      },
+      "path_watermark_emg_imu": 5600,
+      "boxes": [
+        {
+          "box_index": 55,
+          "start_ms": 5500,
+          "end_ms": 5600,
+          "probability": 0.3192960588793922,
+          "state": "active",
+          "status": "closed",
+          "reason": null,
+          "available_at_ms": 5600,
+          "watermark_ms": 5600,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 56,
+      "ingest_status": "accepted",
+      "state": "active",
+      "watermark_ms": 5700,
+      "available_at_ms": 5700,
+      "coverage_right_ms": {
+        "emg": 5700,
+        "imu": 5700,
+        "flex": 5700
+      },
+      "coverage_available_at_ms": {
+        "emg": 5700,
+        "imu": 5700,
+        "flex": 5700
+      },
+      "path_watermark_emg_imu": 5700,
+      "boxes": [
+        {
+          "box_index": 56,
+          "start_ms": 5600,
+          "end_ms": 5700,
+          "probability": 0.32423828383223285,
+          "state": "active",
+          "status": "closed",
+          "reason": null,
+          "available_at_ms": 5700,
+          "watermark_ms": 5700,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 57,
+      "ingest_status": "accepted",
+      "state": "rest",
+      "watermark_ms": 5800,
+      "available_at_ms": 5800,
+      "coverage_right_ms": {
+        "emg": 5800,
+        "imu": 5800,
+        "flex": 5800
+      },
+      "coverage_available_at_ms": {
+        "emg": 5800,
+        "imu": 5800,
+        "flex": 5800
+      },
+      "path_watermark_emg_imu": 5800,
+      "boxes": [
+        {
+          "box_index": 57,
+          "start_ms": 5700,
+          "end_ms": 5800,
+          "probability": 0.2243436347603014,
+          "state": "rest",
+          "status": "closed",
+          "reason": "exit_confirmed",
+          "available_at_ms": 5800,
+          "watermark_ms": 5800,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [
+        {
+          "candidate_id": "a08:emg_imu:a17-7b-demo:c1",
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming",
+          "source_path": "a08:causal_streaming:emg_imu",
+          "start_ms": 5000,
+          "end_ms": 5700,
+          "score": 0.6856902356902358,
+          "status": "closed",
+          "complete": true,
+          "reason": "hysteresis_exit_confirmed",
+          "event_time_ms": 5000,
+          "available_at_ms": 5800,
+          "onset_available_at_ms": 5100,
+          "n_bins": 7,
+          "segment_id": 0,
+          "session_id": "a17-7b-demo",
+          "source_ids": [
+            "arm-ring-1"
+          ],
+          "model_id": "a08.causal_streaming.emg_imu.deployment_full.v1.0.0"
+        }
+      ],
+      "diagnostics": []
+    },
+    {
+      "step": 58,
+      "ingest_status": "accepted",
+      "state": "rest",
+      "watermark_ms": 5900,
+      "available_at_ms": 5900,
+      "coverage_right_ms": {
+        "emg": 5900,
+        "imu": 5900,
+        "flex": 5900
+      },
+      "coverage_available_at_ms": {
+        "emg": 5900,
+        "imu": 5900,
+        "flex": 5900
+      },
+      "path_watermark_emg_imu": 5900,
+      "boxes": [
+        {
+          "box_index": 58,
+          "start_ms": 5800,
+          "end_ms": 5900,
+          "probability": 0.15987253487253486,
+          "state": "rest",
+          "status": "closed",
+          "reason": null,
+          "available_at_ms": 5900,
+          "watermark_ms": 5900,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 59,
+      "ingest_status": "accepted",
+      "state": "rest",
+      "watermark_ms": 6000,
+      "available_at_ms": 6000,
+      "coverage_right_ms": {
+        "emg": 6000,
+        "imu": 6000,
+        "flex": 6000
+      },
+      "coverage_available_at_ms": {
+        "emg": 6000,
+        "imu": 6000,
+        "flex": 6000
+      },
+      "path_watermark_emg_imu": 6000,
+      "boxes": [
+        {
+          "box_index": 59,
+          "start_ms": 5900,
+          "end_ms": 6000,
+          "probability": 0.11882982089471766,
+          "state": "rest",
+          "status": "closed",
+          "reason": null,
+          "available_at_ms": 6000,
+          "watermark_ms": 6000,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 60,
+      "ingest_status": "accepted",
+      "state": "rest",
+      "watermark_ms": 6100,
+      "available_at_ms": 6100,
+      "coverage_right_ms": {
+        "emg": 6100,
+        "imu": 6100,
+        "flex": 6100
+      },
+      "coverage_available_at_ms": {
+        "emg": 6100,
+        "imu": 6100,
+        "flex": 6100
+      },
+      "path_watermark_emg_imu": 6100,
+      "boxes": [
+        {
+          "box_index": 60,
+          "start_ms": 6000,
+          "end_ms": 6100,
+          "probability": 0.17504557945976704,
+          "state": "rest",
+          "status": "closed",
+          "reason": null,
+          "available_at_ms": 6100,
+          "watermark_ms": 6100,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 61,
+      "ingest_status": "accepted",
+      "state": "rest",
+      "watermark_ms": 6200,
+      "available_at_ms": 6200,
+      "coverage_right_ms": {
+        "emg": 6200,
+        "imu": 6200,
+        "flex": 6200
+      },
+      "coverage_available_at_ms": {
+        "emg": 6200,
+        "imu": 6200,
+        "flex": 6200
+      },
+      "path_watermark_emg_imu": 6200,
+      "boxes": [
+        {
+          "box_index": 61,
+          "start_ms": 6100,
+          "end_ms": 6200,
+          "probability": 0.12665940093034317,
+          "state": "rest",
+          "status": "closed",
+          "reason": null,
+          "available_at_ms": 6200,
+          "watermark_ms": 6200,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 62,
+      "ingest_status": "accepted",
+      "state": "rest",
+      "watermark_ms": 6300,
+      "available_at_ms": 6300,
+      "coverage_right_ms": {
+        "emg": 6300,
+        "imu": 6300,
+        "flex": 6300
+      },
+      "coverage_available_at_ms": {
+        "emg": 6300,
+        "imu": 6300,
+        "flex": 6300
+      },
+      "path_watermark_emg_imu": 6300,
+      "boxes": [
+        {
+          "box_index": 62,
+          "start_ms": 6200,
+          "end_ms": 6300,
+          "probability": 0.128974215745158,
+          "state": "rest",
+          "status": "closed",
+          "reason": null,
+          "available_at_ms": 6300,
+          "watermark_ms": 6300,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 63,
+      "ingest_status": "accepted",
+      "state": "rest",
+      "watermark_ms": 6400,
+      "available_at_ms": 6400,
+      "coverage_right_ms": {
+        "emg": 6400,
+        "imu": 6400,
+        "flex": 6400
+      },
+      "coverage_available_at_ms": {
+        "emg": 6400,
+        "imu": 6400,
+        "flex": 6400
+      },
+      "path_watermark_emg_imu": 6400,
+      "boxes": [
+        {
+          "box_index": 63,
+          "start_ms": 6300,
+          "end_ms": 6400,
+          "probability": 0.000027396102710479614,
+          "state": "rest",
+          "status": "closed",
+          "reason": null,
+          "available_at_ms": 6400,
+          "watermark_ms": 6400,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 64,
+      "ingest_status": "accepted",
+      "state": "rest",
+      "watermark_ms": 6500,
+      "available_at_ms": 6500,
+      "coverage_right_ms": {
+        "emg": 6500,
+        "imu": 6500,
+        "flex": 6500
+      },
+      "coverage_available_at_ms": {
+        "emg": 6500,
+        "imu": 6500,
+        "flex": 6500
+      },
+      "path_watermark_emg_imu": 6500,
+      "boxes": [
+        {
+          "box_index": 64,
+          "start_ms": 6400,
+          "end_ms": 6500,
+          "probability": 0.08562815116408672,
+          "state": "rest",
+          "status": "closed",
+          "reason": null,
+          "available_at_ms": 6500,
+          "watermark_ms": 6500,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 65,
+      "ingest_status": "accepted",
+      "state": "rest",
+      "watermark_ms": 6600,
+      "available_at_ms": 6600,
+      "coverage_right_ms": {
+        "emg": 6600,
+        "imu": 6600,
+        "flex": 6600
+      },
+      "coverage_available_at_ms": {
+        "emg": 6600,
+        "imu": 6600,
+        "flex": 6600
+      },
+      "path_watermark_emg_imu": 6600,
+      "boxes": [
+        {
+          "box_index": 65,
+          "start_ms": 6500,
+          "end_ms": 6600,
+          "probability": 0.00003712981716048499,
+          "state": "rest",
+          "status": "closed",
+          "reason": null,
+          "available_at_ms": 6600,
+          "watermark_ms": 6600,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 66,
+      "ingest_status": "accepted",
+      "state": "rest",
+      "watermark_ms": 6700,
+      "available_at_ms": 6700,
+      "coverage_right_ms": {
+        "emg": 6700,
+        "imu": 6700,
+        "flex": 6700
+      },
+      "coverage_available_at_ms": {
+        "emg": 6700,
+        "imu": 6700,
+        "flex": 6700
+      },
+      "path_watermark_emg_imu": 6700,
+      "boxes": [
+        {
+          "box_index": 66,
+          "start_ms": 6600,
+          "end_ms": 6700,
+          "probability": 0.000027396102710479614,
+          "state": "rest",
+          "status": "closed",
+          "reason": null,
+          "available_at_ms": 6700,
+          "watermark_ms": 6700,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 67,
+      "ingest_status": "accepted",
+      "state": "rest",
+      "watermark_ms": 6800,
+      "available_at_ms": 6800,
+      "coverage_right_ms": {
+        "emg": 6800,
+        "imu": 6800,
+        "flex": 6800
+      },
+      "coverage_available_at_ms": {
+        "emg": 6800,
+        "imu": 6800,
+        "flex": 6800
+      },
+      "path_watermark_emg_imu": 6800,
+      "boxes": [
+        {
+          "box_index": 67,
+          "start_ms": 6700,
+          "end_ms": 6800,
+          "probability": 0.00003712981716048499,
+          "state": "rest",
+          "status": "closed",
+          "reason": null,
+          "available_at_ms": 6800,
+          "watermark_ms": 6800,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 68,
+      "ingest_status": "accepted",
+      "state": "rest",
+      "watermark_ms": 6900,
+      "available_at_ms": 6900,
+      "coverage_right_ms": {
+        "emg": 6900,
+        "imu": 6900,
+        "flex": 6900
+      },
+      "coverage_available_at_ms": {
+        "emg": 6900,
+        "imu": 6900,
+        "flex": 6900
+      },
+      "path_watermark_emg_imu": 6900,
+      "boxes": [
+        {
+          "box_index": 68,
+          "start_ms": 6800,
+          "end_ms": 6900,
+          "probability": 0.0031235495702469046,
+          "state": "rest",
+          "status": "closed",
+          "reason": null,
+          "available_at_ms": 6900,
+          "watermark_ms": 6900,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 69,
+      "ingest_status": "accepted",
+      "state": "rest",
+      "watermark_ms": 7000,
+      "available_at_ms": 7000,
+      "coverage_right_ms": {
+        "emg": 7000,
+        "imu": 7000,
+        "flex": 7000
+      },
+      "coverage_available_at_ms": {
+        "emg": 7000,
+        "imu": 7000,
+        "flex": 7000
+      },
+      "path_watermark_emg_imu": 7000,
+      "boxes": [
+        {
+          "box_index": 69,
+          "start_ms": 6900,
+          "end_ms": 7000,
+          "probability": 0.10785037338630893,
+          "state": "rest",
+          "status": "closed",
+          "reason": null,
+          "available_at_ms": 7000,
+          "watermark_ms": 7000,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 70,
+      "ingest_status": "accepted",
+      "state": "rest",
+      "watermark_ms": 7100,
+      "available_at_ms": 7100,
+      "coverage_right_ms": {
+        "emg": 7100,
+        "imu": 7100,
+        "flex": 7100
+      },
+      "coverage_available_at_ms": {
+        "emg": 7100,
+        "imu": 7100,
+        "flex": 7100
+      },
+      "path_watermark_emg_imu": 7100,
+      "boxes": [
+        {
+          "box_index": 70,
+          "start_ms": 7000,
+          "end_ms": 7100,
+          "probability": 0.08562815116408672,
+          "state": "rest",
+          "status": "closed",
+          "reason": null,
+          "available_at_ms": 7100,
+          "watermark_ms": 7100,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 71,
+      "ingest_status": "accepted",
+      "state": "rest",
+      "watermark_ms": 7200,
+      "available_at_ms": 7200,
+      "coverage_right_ms": {
+        "emg": 7200,
+        "imu": 7200,
+        "flex": 7200
+      },
+      "coverage_available_at_ms": {
+        "emg": 7200,
+        "imu": 7200,
+        "flex": 7200
+      },
+      "path_watermark_emg_imu": 7200,
+      "boxes": [
+        {
+          "box_index": 71,
+          "start_ms": 7100,
+          "end_ms": 7200,
+          "probability": 0.0638027543386899,
+          "state": "rest",
+          "status": "closed",
+          "reason": null,
+          "available_at_ms": 7200,
+          "watermark_ms": 7200,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 72,
+      "ingest_status": "accepted",
+      "state": "rest",
+      "watermark_ms": 7300,
+      "available_at_ms": 7300,
+      "coverage_right_ms": {
+        "emg": 7300,
+        "imu": 7300,
+        "flex": 7300
+      },
+      "coverage_available_at_ms": {
+        "emg": 7300,
+        "imu": 7300,
+        "flex": 7300
+      },
+      "path_watermark_emg_imu": 7300,
+      "boxes": [
+        {
+          "box_index": 72,
+          "start_ms": 7200,
+          "end_ms": 7300,
+          "probability": 0.00003712981716048499,
+          "state": "rest",
+          "status": "closed",
+          "reason": null,
+          "available_at_ms": 7300,
+          "watermark_ms": 7300,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 73,
+      "ingest_status": "accepted",
+      "state": "rest",
+      "watermark_ms": 7400,
+      "available_at_ms": 7400,
+      "coverage_right_ms": {
+        "emg": 7400,
+        "imu": 7400,
+        "flex": 7400
+      },
+      "coverage_available_at_ms": {
+        "emg": 7400,
+        "imu": 7400,
+        "flex": 7400
+      },
+      "path_watermark_emg_imu": 7400,
+      "boxes": [
+        {
+          "box_index": 73,
+          "start_ms": 7300,
+          "end_ms": 7400,
+          "probability": 0.003126850946260427,
+          "state": "rest",
+          "status": "closed",
+          "reason": null,
+          "available_at_ms": 7400,
+          "watermark_ms": 7400,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    },
+    {
+      "step": 74,
+      "ingest_status": "accepted",
+      "state": "rest",
+      "watermark_ms": 7500,
+      "available_at_ms": 7500,
+      "coverage_right_ms": {
+        "emg": 7500,
+        "imu": 7500,
+        "flex": 7500
+      },
+      "coverage_available_at_ms": {
+        "emg": 7500,
+        "imu": 7500,
+        "flex": 7500
+      },
+      "path_watermark_emg_imu": 7500,
+      "boxes": [
+        {
+          "box_index": 74,
+          "start_ms": 7400,
+          "end_ms": 7500,
+          "probability": 0.10785037338630893,
+          "state": "rest",
+          "status": "closed",
+          "reason": null,
+          "available_at_ms": 7500,
+          "watermark_ms": 7500,
+          "segment_id": 0,
+          "path_id": "a08:causal_streaming:emg_imu",
+          "mode": "emg_imu",
+          "profile": "causal_streaming"
+        }
+      ],
+      "candidates": [],
+      "diagnostics": []
+    }
+  ],
+  "final": {
+    "status": "finalized",
+    "candidates": [],
+    "complete": true,
+    "coverage_complete": true,
+    "state": "rest",
+    "watermark_ms": 7500,
+    "available_at_ms": 7500,
+    "pending": null,
+    "diagnostics": []
+  },
+  "stats": {
+    "blocksDecoded": 75,
+    "decodeErrors": 0,
+    "acceptedSteps": 75,
+    "duplicateSteps": 0,
+    "sessionMismatchSteps": 0,
+    "boxes": 75,
+    "candidates": 1,
+    "ledgerWrites": 0,
+    "countWrites": 0,
+    "promptWrites": 0,
+    "audioCalls": 0
+  },
+  "final_snapshot": {
+    "mode": "emg_imu",
+    "runtime_mode": "shadow",
+    "read_only": true,
+    "session_id": "a17-7b-demo",
+    "steps": 75,
+    "finalized": true,
+    "flex_polarity": 1,
+    "model_source": "provided",
+    "route": {
+      "primary": "emg_imu",
+      "allowed_modes": [
+        "imu",
+        "emg_imu"
+      ],
+      "flex_gate": {
+        "use_flex": false,
+        "reason": "calibration_missing"
+      }
+    },
+    "switches": [],
+    "stats": {
+      "blocksDecoded": 75,
+      "decodeErrors": 0,
+      "acceptedSteps": 75,
+      "duplicateSteps": 0,
+      "sessionMismatchSteps": 0,
+      "boxes": 75,
+      "candidates": 1,
+      "ledgerWrites": 0,
+      "countWrites": 0,
+      "promptWrites": 0,
+      "audioCalls": 0
+    },
+    "ingest": {
+      "session_id": "a17-7b-demo",
+      "clock_segment_id": "a17-7b-demo:clock:0",
+      "channels": [
+        "emg",
+        "imu",
+        "flex"
+      ],
+      "watermark_emg_imu": 7500,
+      "watermark_emg_imu_flex": 7500,
+      "coverage": {
+        "emg": {
+          "channel": "emg",
+          "stream_id": "a17-7b-demo:emg:s1",
+          "clock_segment_id": "a17-7b-demo:clock:0",
+          "continuity_id": "a17-7b-demo:emg:c1",
+          "first_sample_index": 0,
+          "sample_count": 3750,
+          "coverage_right_ms": 7500,
+          "available_at_ms": 7500,
+          "availability_basis": "arrival_ms"
+        },
+        "imu": {
+          "channel": "imu",
+          "stream_id": "a17-7b-demo:imu:s1",
+          "clock_segment_id": "a17-7b-demo:clock:0",
+          "continuity_id": "a17-7b-demo:imu:c1",
+          "first_sample_index": 0,
+          "sample_count": 750,
+          "coverage_right_ms": 7500,
+          "available_at_ms": 7500,
+          "availability_basis": "arrival_ms"
+        },
+        "flex": {
+          "channel": "flex",
+          "stream_id": "a17-7b-demo:flex:s1",
+          "clock_segment_id": "a17-7b-demo:clock:0",
+          "continuity_id": "a17-7b-demo:flex:c1",
+          "first_sample_index": 0,
+          "sample_count": 375,
+          "coverage_right_ms": 7500,
+          "available_at_ms": 7500,
+          "availability_basis": "arrival_ms"
+        }
+      },
+      "n_gaps": 0,
+      "n_late_blocks": 0,
+      "n_pending": {
+        "emg": 0,
+        "imu": 0,
+        "flex": 0
+      }
+    },
+    "detector": {
+      "mode": "emg_imu",
+      "profile": "causal_streaming",
+      "flex_polarity": 1,
+      "session_id": "a17-7b-demo",
+      "segment_id": 0,
+      "machine_state": "rest",
+      "watermark_ms": 7500,
+      "available_at_ms": 7500,
+      "next_box_index": 75,
+      "last_closed_box_index": 74,
+      "rest_ready": true,
+      "rest_reference": {
+        "emg_rms_median_uv": 60.73662432500901,
+        "imu_accel_median_m_s2": [
+          -0.05734112976074217,
+          -0.013048399047851557,
+          0.00038905776977536926
+        ],
+        "flex_median_adc": null,
+        "emg_bins": 50,
+        "imu_bins": 50,
+        "flex_raw_points": 250
+      },
+      "coverage": {
+        "emg": 7500,
+        "imu": 7500,
+        "flex": 7500
+      },
+      "coverage_available": {
+        "emg": 7500,
+        "imu": 7500,
+        "flex": 7500
+      },
+      "pending": null,
+      "flushed": true,
+      "has_partial_samples": false,
+      "candidate_seq": 1
+    }
+  },
+  "routing": [
+    {
+      "allowed_modes": [
+        "imu",
+        "emg_imu"
+      ],
+      "disabled_reasons": {
+        "emg_imu_flex": "flex_gate_closed:calibration_missing",
+        "flex": "flex_gate_closed:calibration_missing",
+        "emg_flex": "flex_gate_closed:calibration_missing"
+      },
+      "flex_gate": {
+        "use_flex": false,
+        "reason": "calibration_missing"
+      },
+      "primary": "emg_imu",
+      "independent_flex": null,
+      "flex_fallback_modes": [],
+      "available_modalities": [
+        "emg",
+        "flex",
+        "imu"
+      ]
+    },
+    {
+      "allowed_modes": [
+        "imu",
+        "emg_imu"
+      ],
+      "disabled_reasons": {
+        "emg_imu_flex": "missing_modality:flex",
+        "flex": "missing_modality:flex",
+        "emg_flex": "missing_modality:flex"
+      },
+      "flex_gate": {
+        "use_flex": false,
+        "reason": "calibration_missing"
+      },
+      "primary": "emg_imu",
+      "independent_flex": null,
+      "flex_fallback_modes": [],
+      "available_modalities": [
+        "emg",
+        "imu"
+      ]
+    },
+    {
+      "allowed_modes": [
+        "imu",
+        "emg_imu",
+        "emg_imu_flex",
+        "flex",
+        "emg_flex"
+      ],
+      "disabled_reasons": {},
+      "flex_gate": {
+        "use_flex": true,
+        "reason": null
+      },
+      "primary": "emg_imu_flex",
+      "independent_flex": "flex",
+      "flex_fallback_modes": [
+        "emg_flex",
+        "flex"
+      ],
+      "available_modalities": [
+        "emg",
+        "flex",
+        "imu"
+      ]
+    },
+    {
+      "allowed_modes": [
+        "imu",
+        "emg_imu"
+      ],
+      "disabled_reasons": {
+        "emg_imu_flex": "missing_modality:flex",
+        "flex": "missing_modality:flex",
+        "emg_flex": "missing_modality:flex"
+      },
+      "flex_gate": {
+        "use_flex": true,
+        "reason": null
+      },
+      "primary": "emg_imu",
+      "independent_flex": null,
+      "flex_fallback_modes": [],
+      "available_modalities": [
+        "emg",
+        "imu"
+      ]
+    },
+    {
+      "allowed_modes": [
+        "imu",
+        "emg_imu"
+      ],
+      "disabled_reasons": {
+        "emg_imu_flex": "flex_gate_closed:flex_polarity_conflict",
+        "flex": "flex_gate_closed:flex_polarity_conflict",
+        "emg_flex": "flex_gate_closed:flex_polarity_conflict"
+      },
+      "flex_gate": {
+        "use_flex": false,
+        "reason": "flex_polarity_conflict"
+      },
+      "primary": "emg_imu",
+      "independent_flex": null,
+      "flex_fallback_modes": [],
+      "available_modalities": [
+        "emg",
+        "flex",
+        "imu"
+      ]
+    },
+    {
+      "allowed_modes": [
+        "imu",
+        "emg_imu"
+      ],
+      "disabled_reasons": {
+        "emg_imu_flex": "missing_modality:flex",
+        "flex": "missing_modality:flex",
+        "emg_flex": "missing_modality:flex"
+      },
+      "flex_gate": {
+        "use_flex": false,
+        "reason": "flex_polarity_conflict"
+      },
+      "primary": "emg_imu",
+      "independent_flex": null,
+      "flex_fallback_modes": [],
+      "available_modalities": [
+        "emg",
+        "imu"
+      ]
+    }
+  ]
+}

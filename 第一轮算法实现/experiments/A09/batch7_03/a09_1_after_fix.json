@@ -1,0 +1,483 @@
+{
+  "probe": "A09 batch7_03 A09.1a/1b after fix",
+  "phase": "after_fix",
+  "cases": {
+    "missing_group_id_replan": {
+      "before": {
+        "units": 2,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R2"
+          ]
+        ],
+        "history": 1,
+        "notices": 4,
+        "receipt_results": [
+          {
+            "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+            "status": "unpaired",
+            "reason": "no_compatible_counterpart_within_limits",
+            "member_ids": [
+              "rep-R1"
+            ]
+          },
+          {
+            "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+            "status": "grouped",
+            "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L1",
+              "rep-R2"
+            ]
+          }
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R2"
+          ]
+        ],
+        "history": 1,
+        "notices": 4,
+        "receipt_results": [
+          {
+            "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+            "status": "unpaired",
+            "reason": "no_compatible_counterpart_within_limits",
+            "member_ids": [
+              "rep-R1"
+            ]
+          },
+          {
+            "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+            "status": "grouped",
+            "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L1",
+              "rep-R2"
+            ]
+          }
+        ]
+      },
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_missing_group_event_id"
+      ],
+      "receipts": [
+        {
+          "status": "unpaired",
+          "reason": "no_compatible_counterpart_within_limits"
+        },
+        {
+          "status": "grouped",
+          "reason": null
+        }
+      ]
+    },
+    "missing_group_id_replace": {
+      "before": {
+        "units": 2,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R2"
+          ]
+        ],
+        "history": 1,
+        "notices": 4,
+        "receipt_results": [
+          {
+            "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+            "status": "unpaired",
+            "reason": "no_compatible_counterpart_within_limits",
+            "member_ids": [
+              "rep-R1"
+            ]
+          },
+          {
+            "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+            "status": "grouped",
+            "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L1",
+              "rep-R2"
+            ]
+          }
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R2"
+          ]
+        ],
+        "history": 1,
+        "notices": 4,
+        "receipt_results": [
+          {
+            "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+            "status": "unpaired",
+            "reason": "no_compatible_counterpart_within_limits",
+            "member_ids": [
+              "rep-R1"
+            ]
+          },
+          {
+            "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+            "status": "grouped",
+            "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L1",
+              "rep-R2"
+            ]
+          }
+        ]
+      },
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_missing_group_event_id"
+      ],
+      "receipts": [
+        {
+          "status": "unpaired",
+          "reason": "no_compatible_counterpart_within_limits"
+        },
+        {
+          "status": "grouped",
+          "reason": null
+        }
+      ]
+    },
+    "one_member_replan": {
+      "before": {
+        "units": 2,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R2"
+          ]
+        ],
+        "history": 1,
+        "notices": 4,
+        "receipt_results": [
+          {
+            "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+            "status": "unpaired",
+            "reason": "no_compatible_counterpart_within_limits",
+            "member_ids": [
+              "rep-R1"
+            ]
+          },
+          {
+            "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+            "status": "grouped",
+            "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L1",
+              "rep-R2"
+            ]
+          }
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R2"
+          ]
+        ],
+        "history": 1,
+        "notices": 4,
+        "receipt_results": [
+          {
+            "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+            "status": "unpaired",
+            "reason": "no_compatible_counterpart_within_limits",
+            "member_ids": [
+              "rep-R1"
+            ]
+          },
+          {
+            "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+            "status": "grouped",
+            "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L1",
+              "rep-R2"
+            ]
+          }
+        ]
+      },
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_paired_requires_two_members"
+      ],
+      "receipts": [
+        {
+          "status": "unpaired",
+          "reason": "no_compatible_counterpart_within_limits"
+        },
+        {
+          "status": "grouped",
+          "reason": null
+        }
+      ]
+    },
+    "one_member_replace": {
+      "before": {
+        "units": 2,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R2"
+          ]
+        ],
+        "history": 1,
+        "notices": 4,
+        "receipt_results": [
+          {
+            "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+            "status": "unpaired",
+            "reason": "no_compatible_counterpart_within_limits",
+            "member_ids": [
+              "rep-R1"
+            ]
+          },
+          {
+            "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+            "status": "grouped",
+            "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L1",
+              "rep-R2"
+            ]
+          }
+        ]
+      },
+      "after": {
+        "units": 2,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R2"
+          ]
+        ],
+        "history": 1,
+        "notices": 4,
+        "receipt_results": [
+          {
+            "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+            "status": "unpaired",
+            "reason": "no_compatible_counterpart_within_limits",
+            "member_ids": [
+              "rep-R1"
+            ]
+          },
+          {
+            "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+            "status": "grouped",
+            "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L1",
+              "rep-R2"
+            ]
+          }
+        ]
+      },
+      "changed": false,
+      "notes": [
+        "stale_pairing_snapshot_rejected:invalid_pairing_snapshot_paired_requires_two_members"
+      ],
+      "receipts": [
+        {
+          "status": "unpaired",
+          "reason": "no_compatible_counterpart_within_limits"
+        },
+        {
+          "status": "grouped",
+          "reason": null
+        }
+      ]
+    },
+    "empty_restore_replan": {
+      "before": {
+        "units": 2,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R2"
+          ]
+        ],
+        "history": 1,
+        "notices": 4,
+        "receipt_results": [
+          {
+            "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+            "status": "unpaired",
+            "reason": "no_compatible_counterpart_within_limits",
+            "member_ids": [
+              "rep-R1"
+            ]
+          },
+          {
+            "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+            "status": "grouped",
+            "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L1",
+              "rep-R2"
+            ]
+          }
+        ]
+      },
+      "after": {
+        "units": 3,
+        "groups": [],
+        "history": 2,
+        "notices": 5,
+        "receipt_results": []
+      },
+      "changed": true,
+      "notes": [],
+      "receipts": [],
+      "restored": {
+        "units": 2,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R2"
+          ]
+        ],
+        "history": 2,
+        "notices": 6,
+        "receipt_results": [
+          {
+            "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+            "status": "unpaired",
+            "reason": "no_compatible_counterpart_within_limits",
+            "member_ids": [
+              "rep-R1"
+            ]
+          },
+          {
+            "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+            "status": "grouped",
+            "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L1",
+              "rep-R2"
+            ]
+          }
+        ]
+      }
+    },
+    "empty_restore_replace": {
+      "before": {
+        "units": 2,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R2"
+          ]
+        ],
+        "history": 1,
+        "notices": 4,
+        "receipt_results": [
+          {
+            "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+            "status": "unpaired",
+            "reason": "no_compatible_counterpart_within_limits",
+            "member_ids": [
+              "rep-R1"
+            ]
+          },
+          {
+            "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+            "status": "grouped",
+            "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L1",
+              "rep-R2"
+            ]
+          }
+        ]
+      },
+      "after": {
+        "units": 3,
+        "groups": [],
+        "history": 2,
+        "notices": 5,
+        "receipt_results": []
+      },
+      "changed": true,
+      "notes": [],
+      "receipts": [],
+      "restored": {
+        "units": 2,
+        "groups": [
+          [
+            "rep-L1",
+            "rep-R2"
+          ]
+        ],
+        "history": 2,
+        "notices": 6,
+        "receipt_results": [
+          {
+            "receipt_id": "ev-a15-bil-58ac73f5c904fcc8e23a5ff1",
+            "status": "unpaired",
+            "reason": "no_compatible_counterpart_within_limits",
+            "member_ids": [
+              "rep-R1"
+            ]
+          },
+          {
+            "receipt_id": "ev-a15-bil-ee01d9a3077fae6178d01124",
+            "status": "grouped",
+            "group_id": "bil-bg-a15-ee01d9a3077fae6178d01124",
+            "group_event_id": "bg-a15-ee01d9a3077fae6178d01124",
+            "member_ids": [
+              "rep-L1",
+              "rep-R2"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "checks": {
+    "missing_group_id_replan_unchanged": true,
+    "missing_group_id_replan_noted": true,
+    "missing_group_id_replace_unchanged": true,
+    "missing_group_id_replace_noted": true,
+    "one_member_replan_unchanged": true,
+    "one_member_replan_noted": true,
+    "one_member_replace_unchanged": true,
+    "one_member_replace_noted": true,
+    "empty_restore_replan_withdraw_3": true,
+    "empty_restore_replan_restore_2": true,
+    "empty_restore_replace_withdraw_3": true,
+    "empty_restore_replace_restore_2": true
+  },
+  "checks_passed": 12,
+  "checks_total": 12,
+  "status": "pass"
+}

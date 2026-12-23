@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "control_0_2_3": true,
+    "emg_0_2_3": false,
+    "all_0_2_3": false,
+    "control_0_2_3_4_5": true,
+    "emg_0_2_3_4_5": false,
+    "all_0_2_3_4_5": false,
+    "control_0_2_3_4_5_6": true,
+    "emg_0_2_3_4_5_6": false,
+    "all_0_2_3_4_5_6": false,
+    "control_0_2_3_1": true,
+    "emg_0_2_3_1": true,
+    "all_0_2_3_1": true,
+    "causal_ordered": false,
+    "causal_swapped": true,
+    "control_zero": true
+  },
+  "failed": [
+    "emg_0_2_3",
+    "all_0_2_3",
+    "emg_0_2_3_4_5",
+    "all_0_2_3_4_5",
+    "emg_0_2_3_4_5_6",
+    "all_0_2_3_4_5_6",
+    "causal_ordered"
+  ]
+}

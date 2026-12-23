@@ -1,0 +1,400 @@
+{
+  "A00_recheck_scope": "A00 currently does not pass next_rep: no impact. If integrated: use A09 active_reps().events formal to_record; same session; pass same next_rep to observe and to_a01_records/omission allowed; expect late-earlier and split-child association change to phase rev+1, and reject old parent/unrelated later id. Re-run A11 tests (117), A09/A10/A13/A14 tempo (286), batch7_09 verify and verify08 copy after A00 integration/source changes.",
+  "A11_source_file_sha256": {
+    "__init__.py": "b79e8878b4c6e8f01b5bcb8a4f6124a3d294ada98e276d4fb5fd5bac575bf959",
+    "config.py": "a858e719a84c9165309f875f4d648cd8a6b7f53044698256819aae6253f0e991",
+    "core.py": "aed18509174b2f8bf9a7ba44670a3af8d404dd8b746c12b8daace58809ae532b",
+    "errors.py": "39f4a86b791803cca25d51b4f8d4e557fbe6c83338ac3ef315f0aedb00dc6c8e",
+    "nextrep.py": "49ba43357880de3f73acf35133c0b9bb1f4b7c243d14ccb2fa6f3ef2c3552b55",
+    "resolver.py": "18486857f205feaa025be247168b3acda98b6f341f41d8b4d352d200531326ec",
+    "signals.py": "a1975da25b71d0613eeac5c6992fefccf32ad038bc282fa1d3030c7a204fdb68",
+    "state.py": "f9f60c948e6815bfd2ae7382b6595b4ac7cf74789e24d292fb4097b0f7ad730a",
+    "types.py": "e3da1f42979380db38348d4900f80e7fa5c9de1f7ccbc1897ca637ea33deb45e",
+    "vision.py": "fee57a00690ee841b274c346ff77a32cdbe42610fd797033fb559afa6a830bb0"
+  },
+  "changed_paths": [
+    "smartmuscle/phase/state.py",
+    "smartmuscle/phase/nextrep.py",
+    "smartmuscle/phase/resolver.py",
+    "smartmuscle/phase/types.py",
+    "tests/unit/A11/test_a11_batch7_09_ledger_association.py",
+    "docs/modules/A11.md",
+    "reports/handoff/A11_交接报告.md",
+    "experiments/A11/batch7_09/"
+  ],
+  "config_version": "A11-CFG-B5-R1",
+  "contract_version": "1.0.0",
+  "delivery_status": "ready_for_independent_recheck",
+  "delivery_status_note": "A11 自测和两轮实时 verify 已完成并落盘；等待 Codex 隔离复验，不宣称整体验收/生产通过。",
+  "finalized_local": "2026-12-23T03:35:51.113603+08:00",
+  "minimal_repro_after": {
+    "insert": [
+      {
+        "active": [
+          "rep-x"
+        ],
+        "active_next_id": "rep-x",
+        "direct_rest_end": 8000.0,
+        "ledger_rest_end": 8000.0,
+        "next_available": 11100.0,
+        "next_id": "rep-x",
+        "next_revision": 1,
+        "reason": null,
+        "rest_valid": true
+      },
+      {
+        "active": [
+          "rep-y",
+          "rep-x"
+        ],
+        "active_next_id": "rep-y",
+        "direct_rest_end": 4500.0,
+        "ledger_rest_end": 4500.0,
+        "next_available": 7600.0,
+        "next_id": "rep-y",
+        "next_revision": 1,
+        "reason": null,
+        "rest_valid": true
+      }
+    ],
+    "replace": [
+      {
+        "active": [
+          [
+            "rep-x",
+            "confirmed",
+            1,
+            []
+          ]
+        ],
+        "active_next_id": "rep-x",
+        "direct_next_id": "rep-x",
+        "direct_rest_end": 4500.0,
+        "ledger_rest_end": 4500.0,
+        "next_available": 7600.0,
+        "next_id": "rep-x",
+        "next_revision": 1,
+        "parent_status": "confirmed",
+        "reason": null,
+        "rest_valid": true
+      },
+      {
+        "active": [
+          [
+            "rep-x-s1",
+            "confirmed",
+            1,
+            [
+              "rep-x"
+            ]
+          ],
+          [
+            "rep-x-s2",
+            "confirmed",
+            1,
+            [
+              "rep-x"
+            ]
+          ]
+        ],
+        "active_next_id": "rep-x-s1",
+        "direct_next_id": "rep-x-s1",
+        "direct_rest_end": 4500.0,
+        "ledger_rest_end": 4500.0,
+        "next_available": 7600.0,
+        "next_id": "rep-x-s1",
+        "next_revision": 1,
+        "parent_status": "superseded",
+        "reason": null,
+        "rest_valid": true
+      }
+    ],
+    "session": {
+      "event_record": [
+        {
+          "accepted": true,
+          "ledger_session": "session-1",
+          "next_session": "session-1",
+          "reason": null,
+          "rest_valid": true,
+          "revision": 1,
+          "state_unchanged": false,
+          "watermark": 8000.0
+        },
+        {
+          "accepted": false,
+          "ledger_session": "session-1",
+          "next_session": "session-1",
+          "reason": "duplicate_content",
+          "rest_valid": true,
+          "revision": 1,
+          "state_unchanged": true,
+          "watermark": 8000.0
+        }
+      ],
+      "other": {
+        "accepted": false,
+        "ledger_session": "session-1",
+        "next_session": null,
+        "reason": "next_rep_session_mismatch",
+        "rest_valid": false,
+        "revision": null,
+        "state_unchanged": true,
+        "watermark": null
+      },
+      "record_event": [
+        {
+          "accepted": true,
+          "ledger_session": "session-1",
+          "next_session": "session-1",
+          "reason": null,
+          "rest_valid": true,
+          "revision": 1,
+          "state_unchanged": false,
+          "watermark": 8000.0
+        },
+        {
+          "accepted": false,
+          "ledger_session": "session-1",
+          "next_session": "session-1",
+          "reason": "duplicate_content",
+          "rest_valid": true,
+          "revision": 1,
+          "state_unchanged": true,
+          "watermark": 8000.0
+        }
+      ]
+    }
+  },
+  "minimal_repro_before": {
+    "insert": [
+      {
+        "active": [
+          "rep-x"
+        ],
+        "active_next_id": "rep-x",
+        "direct_rest_end": 8000.0,
+        "ledger_rest_end": 8000.0,
+        "next_available": 11100.0,
+        "next_id": "rep-x",
+        "next_revision": 1,
+        "reason": null,
+        "rest_valid": true
+      },
+      {
+        "active": [
+          "rep-y",
+          "rep-x"
+        ],
+        "active_next_id": "rep-x",
+        "direct_rest_end": 4500.0,
+        "ledger_rest_end": 8000.0,
+        "next_available": 7600.0,
+        "next_id": "rep-y",
+        "next_revision": 1,
+        "reason": "next_revision_conflict",
+        "rest_valid": true
+      }
+    ],
+    "replace": [
+      {
+        "active": [
+          [
+            "rep-x",
+            "confirmed",
+            1,
+            []
+          ]
+        ],
+        "active_next_id": "rep-x",
+        "direct_next_id": "rep-x",
+        "direct_rest_end": 4500.0,
+        "ledger_rest_end": 4500.0,
+        "next_available": 7600.0,
+        "next_id": "rep-x",
+        "next_revision": 1,
+        "parent_status": "confirmed",
+        "reason": null,
+        "rest_valid": true
+      },
+      {
+        "active": [
+          [
+            "rep-x-s1",
+            "confirmed",
+            1,
+            [
+              "rep-x"
+            ]
+          ],
+          [
+            "rep-x-s2",
+            "confirmed",
+            1,
+            [
+              "rep-x"
+            ]
+          ]
+        ],
+        "active_next_id": "rep-x",
+        "direct_next_id": "rep-x-s1",
+        "direct_rest_end": 4500.0,
+        "ledger_rest_end": 4500.0,
+        "next_available": 7600.0,
+        "next_id": "rep-x-s1",
+        "next_revision": 1,
+        "parent_status": "superseded",
+        "reason": "next_revision_conflict",
+        "rest_valid": true
+      }
+    ],
+    "session": {
+      "event_record": [
+        {
+          "accepted": true,
+          "ledger_session": "session-1",
+          "next_session": "session-1",
+          "reason": null,
+          "rest_valid": true,
+          "revision": 1,
+          "state_unchanged": false,
+          "watermark": 8000.0
+        },
+        {
+          "accepted": false,
+          "ledger_session": "session-1",
+          "next_session": "session-1",
+          "reason": "next_revision_conflict",
+          "rest_valid": true,
+          "revision": 1,
+          "state_unchanged": true,
+          "watermark": 8000.0
+        }
+      ],
+      "other": {
+        "accepted": true,
+        "ledger_session": "session-1",
+        "next_session": "other-session",
+        "reason": null,
+        "rest_valid": true,
+        "revision": 1,
+        "state_unchanged": false,
+        "watermark": 8000.0
+      },
+      "record_event": [
+        {
+          "accepted": true,
+          "ledger_session": "session-1",
+          "next_session": null,
+          "reason": null,
+          "rest_valid": true,
+          "revision": 1,
+          "state_unchanged": false,
+          "watermark": 8000.0
+        },
+        {
+          "accepted": false,
+          "ledger_session": "session-1",
+          "next_session": null,
+          "reason": "next_revision_conflict",
+          "rest_valid": true,
+          "revision": 1,
+          "state_unchanged": true,
+          "watermark": 8000.0
+        }
+      ]
+    }
+  },
+  "module_version": "A11-B7-R1",
+  "new_behavior": {
+    "late_insert": "next y v1 (start4500) accepted after current x (start8000): phase revision 1->2, supersedes_revision=1, next_rep_ref rep-y, rest end 4500, available 7600, A01 valid",
+    "per_identity_revision": "next revision high-water keyed by (session,next_rep_id); no cross-ID numeric comparison; same ID stale/conflicting still blocked; new different id requires incoming.supersedes contains current next or earlier start else next_association_conflict",
+    "session": "ledger session-1 + formal current record without session_id rejects other-session next by PhaseInputError(next_rep_session_mismatch) without mutation; event vs record same-session both directions duplicate_content revision1 watermark8000",
+    "split_replace": "next rep-x-s1 v1 supersedes parent rep-x accepted: phase revision 1->2, supersedes_revision=1, next_rep_ref rep-x-s1; parent and sibling cannot replace current child"
+  },
+  "remaining_limits": [
+    "A11 does not access A09 active view; different next id with neither supersedes current nor earlier start is rejected next_association_conflict (caller must pass active leaf and legitimate child/earlier).",
+    "Old same-id objects and malformed A01 records still depend on caller using active leaf; formal A01 current record missing session_id is filled from known ledger session, never fabricated into A01 inputs.",
+    "No real capture/device/online evidence; synthetic A09 ledger events + current modules.",
+    "Full repo not run by A11; Codex isolated acceptance."
+  ],
+  "review_copy_hashes": {
+    "boundaries.py": {
+      "copy_sha256": "978555b0b04c30e9a4f99b0e9a67c34c713f2da9f66fdd44c2162d61308b86c5",
+      "original_sha256": "978555b0b04c30e9a4f99b0e9a67c34c713f2da9f66fdd44c2162d61308b86c5",
+      "same": true
+    },
+    "seq.mjs": {
+      "copy_sha256": "c138e9e36c833f4ddfdc29b3cd663245359a2f4ac7471b418b91409a57327b67",
+      "original_sha256": "c138e9e36c833f4ddfdc29b3cd663245359a2f4ac7471b418b91409a57327b67",
+      "same": true
+    },
+    "verify08.py": {
+      "copy_sha256": "5acbc3cce75e1455c9ec4b9d4b7d670fecf9ae3bea7b454d489c5cb4f055e1a1",
+      "original_sha256": "5acbc3cce75e1455c9ec4b9d4b7d670fecf9ae3bea7b454d489c5cb4f055e1a1",
+      "same": true
+    }
+  },
+  "role": "A11",
+  "schema_version": "a11.batch7_09.result_for_a00.v1",
+  "source_tree_sha256": {
+    "A09": "c135a7bda4c984dcc91baca0abbe907176ac0404da3f978ab5ebc444db27cd15",
+    "A10": "5768ad552f5f49a27cb56cdebdde0d65a743099cf3d6afeee6f9a5c517da3a29",
+    "A11": "e6b1627fba0598866aff1d2345e9d104b21812544961c48264b0c60bd2110594",
+    "A13": "db8a9520d82958db5ecad2f96f911adbde6523c2703d6a9bac02335f49078656"
+  },
+  "task": "batch7_09 并行补修 · 修复下一动作替代、迟到插入和会话校验",
+  "upstream_changed_vs_batch7_08": {
+    "A09": false,
+    "A10": false,
+    "A11": true,
+    "A13": false
+  },
+  "upstream_snapshot": "experiments/A11/batch7_09/upstream_snapshot.json",
+  "verified_scope": {
+    "A11.event_record": true,
+    "A11.insert": true,
+    "A11.record_event": true,
+    "A11.replace": true,
+    "A11.session": true,
+    "control.event_record": true,
+    "control.insert": true,
+    "control.record_event": true,
+    "control.replace": true,
+    "full_A11_suite": {
+      "errors": 0,
+      "failures": 0,
+      "passed": 117,
+      "skipped": 0,
+      "time_s": 1.277
+    },
+    "previous16_checks": true,
+    "previous_A11_retracted_visible": true,
+    "previous_A11_revision": true,
+    "upstream_regression": "286 passed in 1.83 s (A09/A10/A13/A14 tempo)"
+  },
+  "verify": {
+    "after_exit": 0,
+    "after_failed": [],
+    "b7_07_failed": [],
+    "b7_07_verify_after_exit": 0,
+    "before_exit": 1,
+    "before_failed": [
+      "A11.insert",
+      "A11.replace",
+      "A11.session",
+      "A11.event_record",
+      "A11.record_event",
+      "A17.cut52",
+      "A17.cut53"
+    ],
+    "verify08_after_exit": 0,
+    "verify08_failed": []
+  },
+  "versions_measured": {
+    "A09": "A09-B7-R5",
+    "A10": "A10-B5-R1",
+    "A11": "A11-B7-R1",
+    "A13": "A13-B5-R1"
+  }
+}

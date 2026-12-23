@@ -1,0 +1,35 @@
+{
+ "7A": {
+  "acceptance_version": "A18-B7A-R1",
+  "summary": {
+   "total": 10,
+   "pass": 10,
+   "fail": 0,
+   "blocked": 0,
+   "not_run": 0,
+   "not_applicable": 0
+  }
+ },
+ "7B": {
+  "acceptance_version": "A18-B7B-R1",
+  "summary": {
+   "total": 11,
+   "pass": 10,
+   "fail": 0,
+   "blocked": 0,
+   "not_run": 1,
+   "not_applicable": 0
+  }
+ },
+ "7C": {
+  "acceptance_version": "A18-B7C-R1",
+  "summary": {
+   "total": 11,
+   "pass": 8,
+   "fail": 0,
+   "blocked": 1,
+   "not_run": 2,
+   "not_applicable": 0
+  }
+ }
+}

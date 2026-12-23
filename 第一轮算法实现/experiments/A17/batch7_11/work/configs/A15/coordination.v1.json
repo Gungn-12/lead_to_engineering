@@ -1,0 +1,81 @@
+{
+  "schema": "smartmuscle.a15.config.v1",
+  "config_version": "A15-CFG-B6-R1",
+  "algorithm_version": "A15-B6-R1",
+  "contract_schema_version": "1.0.0",
+  "frozen": false,
+  "description": "A15 same-side shoulder/arm coordination and bilateral upper-arm pairing. Every numeric value below is an explicit, versioned proposal with no independent device-backed validation; replace only after a labelled training/calibration round.",
+  "pairing": {
+    "max_time_diff_ms": {
+      "value": 600.0,
+      "unit": "ms",
+      "source": "A15 proposal: clear-spacing and delayed-packet synthetic checks only",
+      "validation_status": "example_not_frozen"
+    },
+    "min_overlap_iou": {
+      "value": 0.15,
+      "unit": "1",
+      "source": "A15 proposal: requires positive repetition-interval overlap",
+      "validation_status": "example_not_frozen"
+    },
+    "time_cost_weight": {
+      "value": 0.7,
+      "unit": "1",
+      "source": "A15 proposal: normalized |alignment time difference| / max_time_diff_ms",
+      "validation_status": "example_not_frozen"
+    },
+    "overlap_cost_weight": {
+      "value": 0.3,
+      "unit": "1",
+      "source": "A15 proposal: 1 - repetition-interval IoU",
+      "validation_status": "example_not_frozen"
+    },
+    "max_match_cost": {
+      "value": 0.9,
+      "unit": "cost",
+      "source": "A15 proposal: hard upper bound for a feasible match",
+      "validation_status": "example_not_frozen"
+    },
+    "skip_left_cost": {
+      "value": 1.0,
+      "unit": "cost",
+      "source": "A15 proposal: symmetric unpaired-event penalty",
+      "validation_status": "example_not_frozen"
+    },
+    "skip_right_cost": {
+      "value": 1.0,
+      "unit": "cost",
+      "source": "A15 proposal: symmetric unpaired-event penalty",
+      "validation_status": "example_not_frozen"
+    },
+    "ambiguity_margin": {
+      "value": 0.01,
+      "unit": "cost",
+      "source": "A15 proposal: reject when best/next distinct alignment gap is at or below this value",
+      "validation_status": "example_not_frozen"
+    },
+    "t3_wait_ms": {
+      "value": 3000.0,
+      "unit": "ms",
+      "source": "A15 proposal: bounded wait after event end before finalizing an unmatched suggestion",
+      "validation_status": "example_not_frozen"
+    },
+    "alternating_max_overlap_ms": {
+      "value": 0.0,
+      "unit": "ms",
+      "source": "A15 proposal: consecutive alternating turns may touch, not overlap beyond this tolerance",
+      "validation_status": "example_not_frozen"
+    }
+  },
+  "synergy": {
+    "interval_convention": "half_open_session_ms",
+    "onset_difference_convention": "shoulder_minus_arm",
+    "bilateral_difference_convention": "left_minus_right",
+    "minimum_common_valid_ms_for_metrics": {
+      "value": 0.0,
+      "unit": "ms",
+      "source": "A15 proposal: a strictly positive common valid intersection is required",
+      "validation_status": "example_not_frozen"
+    }
+  }
+}

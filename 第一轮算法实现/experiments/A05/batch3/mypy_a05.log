@@ -1,0 +1,209 @@
+smartmuscle/core/errors.py:39: error: Incompatible types in assignment (expression has type "tuple[Violation, ...]", variable has type "tuple[Violation]")  [assignment]
+smartmuscle/core/runtime.py:17: error: Library stubs not installed for "jsonschema"  [import-untyped]
+smartmuscle/core/runtime.py:17: note: Hint: "python3 -m pip install types-jsonschema"
+smartmuscle/core/runtime.py:17: note: (or run "mypy --install-types" to install all missing stub packages)
+smartmuscle/core/validation.py:21: error: Library stubs not installed for "jsonschema"  [import-untyped]
+smartmuscle/core/validation.py:290: error: Unsupported operand types for < ("int" and "None")  [operator]
+smartmuscle/core/validation.py:290: note: Left operand is of type "Any | None"
+smartmuscle/core/validation.py:291: error: Argument 1 to "float" has incompatible type "Any | None"; expected "str | Buffer | SupportsFloat | SupportsIndex"  [arg-type]
+smartmuscle/core/validation.py:305: error: Unsupported left operand type for < ("None")  [operator]
+smartmuscle/core/validation.py:305: note: Both left and right operands are unions
+smartmuscle/core/validation.py:313: error: Unsupported left operand type for < ("None")  [operator]
+smartmuscle/core/validation.py:313: note: Both left and right operands are unions
+smartmuscle/core/validation.py:326: error: Unsupported left operand type for > ("None")  [operator]
+smartmuscle/core/validation.py:326: note: Both left and right operands are unions
+smartmuscle/core/validation.py:336: error: Unsupported left operand type for > ("None")  [operator]
+smartmuscle/core/validation.py:336: note: Both left and right operands are unions
+smartmuscle/core/validation.py:346: error: Unsupported left operand type for > ("None")  [operator]
+smartmuscle/core/validation.py:346: note: Both left and right operands are unions
+smartmuscle/core/validation.py:363: error: Unsupported left operand type for > ("None")  [operator]
+smartmuscle/core/validation.py:363: note: Both left and right operands are unions
+smartmuscle/core/validation.py:376: error: Unsupported left operand type for > ("None")  [operator]
+smartmuscle/core/validation.py:376: note: Both left and right operands are unions
+smartmuscle/core/validation.py:384: error: Unsupported left operand type for <= ("None")  [operator]
+smartmuscle/core/validation.py:384: note: Both left and right operands are unions
+smartmuscle/core/validation.py:532: error: Unsupported left operand type for > ("None")  [operator]
+smartmuscle/core/validation.py:532: note: Both left and right operands are unions
+smartmuscle/core/validation.py:546: error: Unsupported left operand type for > ("None")  [operator]
+smartmuscle/core/validation.py:546: note: Both left and right operands are unions
+smartmuscle/core/validation.py:564: error: Unsupported left operand type for > ("None")  [operator]
+smartmuscle/core/validation.py:564: note: Both left and right operands are unions
+smartmuscle/core/validation.py:574: error: Unsupported left operand type for > ("None")  [operator]
+smartmuscle/core/validation.py:574: note: Both left and right operands are unions
+smartmuscle/core/validation.py:647: error: Unsupported operand types for <= ("int" and "None")  [operator]
+smartmuscle/core/validation.py:647: note: Right operand is of type "Any | None"
+smartmuscle/core/validation.py:647: error: Unsupported left operand type for < ("None")  [operator]
+smartmuscle/core/validation.py:647: note: Both left and right operands are unions
+smartmuscle/core/validation.py:884: error: Incompatible types in assignment (expression has type "set[Any | None]", target has type "set[str]")  [assignment]
+smartmuscle/core/validation.py:890: error: Value of type variable "SupportsRichComparisonT" of "sorted" cannot be "Any | None"  [type-var]
+smartmuscle/core/validation.py:980: error: Unsupported left operand type for <= ("None")  [operator]
+smartmuscle/core/validation.py:980: note: Both left and right operands are unions
+smartmuscle/core/validation.py:1131: error: Incompatible types in assignment (expression has type "list[tuple[float, float | None, str, int]]", variable has type "list[tuple[float, float | None, str]]")  [assignment]
+smartmuscle/core/validation.py:1134: error: Need more than 3 values to unpack (4 expected)  [misc]
+smartmuscle/core/validation.py:1142: error: Argument 1 to "add" of "set" has incompatible type "Any | None"; expected "int"  [arg-type]
+smartmuscle/core/validation.py:1144: error: Need more than 3 values to unpack (4 expected)  [misc]
+smartmuscle/core/validation.py:1145: error: Need more than 3 values to unpack (4 expected)  [misc]
+smartmuscle/core/validation.py:1158: error: Argument 1 to "get" of "dict" has incompatible type "Any | None"; expected "str"  [arg-type]
+smartmuscle/core/validation.py:1162: error: Argument 1 to "get" of "dict" has incompatible type "Any | None"; expected "str"  [arg-type]
+smartmuscle/core/validation.py:1166: error: Argument 1 to "get" of "dict" has incompatible type "Any | None"; expected "str"  [arg-type]
+smartmuscle/core/validation.py:1202: error: Argument 1 to "get" of "dict" has incompatible type "Any | None"; expected "str"  [arg-type]
+smartmuscle/core/validation.py:1203: error: Argument 1 to "get" of "dict" has incompatible type "Any | None"; expected "str"  [arg-type]
+smartmuscle/core/validation.py:1222: error: Argument 1 to "get" of "dict" has incompatible type "Any | None"; expected "str"  [arg-type]
+smartmuscle/core/validation.py:1231: error: Argument 1 to "get" of "dict" has incompatible type "Any | None"; expected "str"  [arg-type]
+smartmuscle/core/validation.py:1247: error: Argument 1 to "get" of "dict" has incompatible type "Any | None"; expected "str"  [arg-type]
+smartmuscle/core/validation.py:1289: error: Argument 1 to "get" of "dict" has incompatible type "Any | None"; expected "str"  [arg-type]
+smartmuscle/core/validation.py:1290: error: Argument 1 to "get" of "dict" has incompatible type "Any | None"; expected "str"  [arg-type]
+smartmuscle/core/validation.py:1346: error: Argument 1 to "get" of "dict" has incompatible type "Any | None"; expected "str"  [arg-type]
+smartmuscle/core/validation.py:1363: error: Value of type variable "SupportsRichComparisonT" of "min" cannot be "Any | None"  [type-var]
+smartmuscle/core/validation.py:1373: error: Value of type variable "SupportsRichComparisonT" of "max" cannot be "Any | None"  [type-var]
+smartmuscle/core/validation.py:1414: error: Value of type variable "SupportsRichComparisonT" of "min" cannot be "float | None"  [type-var]
+smartmuscle/core/validation.py:1415: error: Value of type variable "SupportsRichComparisonT" of "max" cannot be "float | None"  [type-var]
+smartmuscle/core/validation.py:1426: error: Argument 1 to "get" of "dict" has incompatible type "Any | None"; expected "str"  [arg-type]
+smartmuscle/core/validation.py:1427: error: Argument 1 to "get" of "dict" has incompatible type "Any | None"; expected "str"  [arg-type]
+smartmuscle/core/watermarks.py:129: error: Value of type variable "SupportsRichComparisonT" of "sorted" cannot be "Any | None"  [type-var]
+smartmuscle/core/watermarks.py:135: error: Unsupported operand types for - ("float" and "None")  [operator]
+smartmuscle/core/watermarks.py:135: note: Right operand is of type "Any | None"
+smartmuscle/core/watermarks.py:135: error: Value of type variable "SupportsRichComparisonT" of "min" cannot be "Any | None"  [type-var]
+smartmuscle/emg_quality/features.py:80: error: Argument 1 to "float" has incompatible type "float | None"; expected "str | Buffer | SupportsFloat | SupportsIndex"  [arg-type]
+smartmuscle/emg_quality/features.py:160: error: Argument 1 to "float" has incompatible type "object"; expected "str | Buffer | SupportsFloat | SupportsIndex"  [arg-type]
+smartmuscle/emg_quality/features.py:213: error: Incompatible return value type (got "tuple[None, TimeWindow, int, str]", expected "tuple[tuple[float, float, float], TimeWindow | None, int, str | None]")  [return-value]
+smartmuscle/emg_quality/features.py:215: error: Incompatible return value type (got "tuple[None, TimeWindow, int, str]", expected "tuple[tuple[float, float, float], TimeWindow | None, int, str | None]")  [return-value]
+smartmuscle/emg_quality/features.py:217: error: Incompatible return value type (got "tuple[None, TimeWindow, int, str]", expected "tuple[tuple[float, float, float], TimeWindow | None, int, str | None]")  [return-value]
+smartmuscle/emg_quality/features.py:219: error: Incompatible return value type (got "tuple[None, TimeWindow, int, str]", expected "tuple[tuple[float, float, float], TimeWindow | None, int, str | None]")  [return-value]
+smartmuscle/emg_quality/features.py:226: error: Incompatible return value type (got "tuple[None, TimeWindow, int, str]", expected "tuple[tuple[float, float, float], TimeWindow | None, int, str | None]")  [return-value]
+smartmuscle/emg_quality/features.py:228: error: Incompatible return value type (got "tuple[None, TimeWindow, int, str]", expected "tuple[tuple[float, float, float], TimeWindow | None, int, str | None]")  [return-value]
+smartmuscle/emg_quality/features.py:231: error: Incompatible return value type (got "tuple[None, TimeWindow, int, str]", expected "tuple[tuple[float, float, float], TimeWindow | None, int, str | None]")  [return-value]
+smartmuscle/emg_quality/features.py:237: error: Incompatible return value type (got "tuple[None, TimeWindow, int, str]", expected "tuple[tuple[float, float, float], TimeWindow | None, int, str | None]")  [return-value]
+smartmuscle/emg_quality/features.py:251: error: Incompatible return value type (got "tuple[dict[str, None], TimeWindow, int, str]", expected "tuple[dict[str, float | None], TimeWindow | None, int, str | None]")  [return-value]
+smartmuscle/emg_quality/features.py:283: error: Argument 1 to "float" has incompatible type "object"; expected "str | Buffer | SupportsFloat | SupportsIndex"  [arg-type]
+smartmuscle/emg_quality/features.py:313: error: No overload variant of "int" matches argument type "object"  [call-overload]
+smartmuscle/emg_quality/features.py:313: note: Possible overload variants:
+smartmuscle/emg_quality/features.py:313: note:     def __new__(cls, str | Buffer | SupportsInt | SupportsIndex | SupportsTrunc = ..., /) -> int
+smartmuscle/emg_quality/features.py:313: note:     def __new__(cls, str | bytes | bytearray, /, base: SupportsIndex) -> int
+smartmuscle/emg_quality/features.py:323: error: No overload variant of "int" matches argument type "object"  [call-overload]
+smartmuscle/emg_quality/features.py:323: note: Possible overload variants:
+smartmuscle/emg_quality/features.py:323: note:     def __new__(cls, str | Buffer | SupportsInt | SupportsIndex | SupportsTrunc = ..., /) -> int
+smartmuscle/emg_quality/features.py:323: note:     def __new__(cls, str | bytes | bytearray, /, base: SupportsIndex) -> int
+smartmuscle/emg_quality/features.py:324: error: No overload variant of "int" matches argument type "object"  [call-overload]
+smartmuscle/emg_quality/features.py:324: note: Possible overload variants:
+smartmuscle/emg_quality/features.py:324: note:     def __new__(cls, str | Buffer | SupportsInt | SupportsIndex | SupportsTrunc = ..., /) -> int
+smartmuscle/emg_quality/features.py:324: note:     def __new__(cls, str | bytes | bytearray, /, base: SupportsIndex) -> int
+smartmuscle/emg_quality/features.py:354: error: Argument 1 to "float" has incompatible type "object"; expected "str | Buffer | SupportsFloat | SupportsIndex"  [arg-type]
+smartmuscle/emg_quality/features.py:373: error: No overload variant of "__setitem__" of "list" matches argument types "int", "tuple[float, float, float]"  [call-overload]
+smartmuscle/emg_quality/features.py:373: note: Possible overload variants:
+smartmuscle/emg_quality/features.py:373: note:     def __setitem__(self, SupportsIndex, float | None, /) -> None
+smartmuscle/emg_quality/features.py:373: note:     def __setitem__(self, slice[Any, Any, Any], Iterable[float | None], /) -> None
+smartmuscle/emg_quality/causal.py:316: error: No overload variant of "int" matches argument type "object"  [call-overload]
+smartmuscle/emg_quality/causal.py:316: note: Possible overload variants:
+smartmuscle/emg_quality/causal.py:316: note:     def __new__(cls, str | Buffer | SupportsInt | SupportsIndex | SupportsTrunc = ..., /) -> int
+smartmuscle/emg_quality/causal.py:316: note:     def __new__(cls, str | bytes | bytearray, /, base: SupportsIndex) -> int
+smartmuscle/emg_quality/causal.py:339: error: Argument 1 to "float" has incompatible type "object"; expected "str | Buffer | SupportsFloat | SupportsIndex"  [arg-type]
+smartmuscle/emg_quality/causal.py:341: error: Argument 1 to "float" has incompatible type "object"; expected "str | Buffer | SupportsFloat | SupportsIndex"  [arg-type]
+smartmuscle/emg_quality/causal.py:350: error: No overload variant of "int" matches argument type "object"  [call-overload]
+smartmuscle/emg_quality/causal.py:350: note: Possible overload variants:
+smartmuscle/emg_quality/causal.py:350: note:     def __new__(cls, str | Buffer | SupportsInt | SupportsIndex | SupportsTrunc = ..., /) -> int
+smartmuscle/emg_quality/causal.py:350: note:     def __new__(cls, str | bytes | bytearray, /, base: SupportsIndex) -> int
+smartmuscle/emg_quality/causal.py:358: error: Argument 1 to "float" has incompatible type "object"; expected "str | Buffer | SupportsFloat | SupportsIndex"  [arg-type]
+smartmuscle/emg_quality/causal.py:359: error: Argument 1 to "float" has incompatible type "object"; expected "str | Buffer | SupportsFloat | SupportsIndex"  [arg-type]
+smartmuscle/emg_quality/causal.py:360: error: Argument 1 to "float" has incompatible type "object"; expected "str | Buffer | SupportsFloat | SupportsIndex"  [arg-type]
+smartmuscle/emg_quality/causal.py:363: error: Incompatible return value type (got "tuple[tuple[float, ...], tuple[float, ...]]", expected "tuple[tuple[float, float, float], tuple[float, float, float]] | None")  [return-value]
+smartmuscle/emg_quality/causal.py:389: error: Argument 1 to "float" has incompatible type "object"; expected "str | Buffer | SupportsFloat | SupportsIndex"  [arg-type]
+smartmuscle/emg_quality/causal.py:416: error: Argument 1 to "float" has incompatible type "object"; expected "str | Buffer | SupportsFloat | SupportsIndex"  [arg-type]
+smartmuscle/emg_quality/causal.py:459: error: No overload variant of "int" matches argument type "object"  [call-overload]
+smartmuscle/emg_quality/causal.py:459: note: Possible overload variants:
+smartmuscle/emg_quality/causal.py:459: note:     def __new__(cls, str | Buffer | SupportsInt | SupportsIndex | SupportsTrunc = ..., /) -> int
+smartmuscle/emg_quality/causal.py:459: note:     def __new__(cls, str | bytes | bytearray, /, base: SupportsIndex) -> int
+smartmuscle/emg_quality/causal.py:568: error: No overload variant of "int" matches argument type "object"  [call-overload]
+smartmuscle/emg_quality/causal.py:568: note: Possible overload variants:
+smartmuscle/emg_quality/causal.py:568: note:     def __new__(cls, str | Buffer | SupportsInt | SupportsIndex | SupportsTrunc = ..., /) -> int
+smartmuscle/emg_quality/causal.py:568: note:     def __new__(cls, str | bytes | bytearray, /, base: SupportsIndex) -> int
+smartmuscle/emg_quality/causal.py:587: error: No overload variant of "int" matches argument type "object"  [call-overload]
+smartmuscle/emg_quality/causal.py:587: note: Possible overload variants:
+smartmuscle/emg_quality/causal.py:587: note:     def __new__(cls, str | Buffer | SupportsInt | SupportsIndex | SupportsTrunc = ..., /) -> int
+smartmuscle/emg_quality/causal.py:587: note:     def __new__(cls, str | bytes | bytearray, /, base: SupportsIndex) -> int
+smartmuscle/emg_quality/causal.py:600: error: No overload variant of "int" matches argument type "object"  [call-overload]
+smartmuscle/emg_quality/causal.py:600: note: Possible overload variants:
+smartmuscle/emg_quality/causal.py:600: note:     def __new__(cls, str | Buffer | SupportsInt | SupportsIndex | SupportsTrunc = ..., /) -> int
+smartmuscle/emg_quality/causal.py:600: note:     def __new__(cls, str | bytes | bytearray, /, base: SupportsIndex) -> int
+smartmuscle/emg_quality/causal.py:616: error: No overload variant of "int" matches argument type "object"  [call-overload]
+smartmuscle/emg_quality/causal.py:616: note: Possible overload variants:
+smartmuscle/emg_quality/causal.py:616: note:     def __new__(cls, str | Buffer | SupportsInt | SupportsIndex | SupportsTrunc = ..., /) -> int
+smartmuscle/emg_quality/causal.py:616: note:     def __new__(cls, str | bytes | bytearray, /, base: SupportsIndex) -> int
+smartmuscle/emg_quality/causal.py:639: error: No overload variant of "int" matches argument type "object"  [call-overload]
+smartmuscle/emg_quality/causal.py:639: note: Possible overload variants:
+smartmuscle/emg_quality/causal.py:639: note:     def __new__(cls, str | Buffer | SupportsInt | SupportsIndex | SupportsTrunc = ..., /) -> int
+smartmuscle/emg_quality/causal.py:639: note:     def __new__(cls, str | bytes | bytearray, /, base: SupportsIndex) -> int
+smartmuscle/emg_quality/causal.py:653: error: No overload variant of "int" matches argument type "object"  [call-overload]
+smartmuscle/emg_quality/causal.py:653: note: Possible overload variants:
+smartmuscle/emg_quality/causal.py:653: note:     def __new__(cls, str | Buffer | SupportsInt | SupportsIndex | SupportsTrunc = ..., /) -> int
+smartmuscle/emg_quality/causal.py:653: note:     def __new__(cls, str | bytes | bytearray, /, base: SupportsIndex) -> int
+smartmuscle/emg_quality/causal.py:654: error: No overload variant of "int" matches argument type "object"  [call-overload]
+smartmuscle/emg_quality/causal.py:654: note: Possible overload variants:
+smartmuscle/emg_quality/causal.py:654: note:     def __new__(cls, str | Buffer | SupportsInt | SupportsIndex | SupportsTrunc = ..., /) -> int
+smartmuscle/emg_quality/causal.py:654: note:     def __new__(cls, str | bytes | bytearray, /, base: SupportsIndex) -> int
+smartmuscle/emg_quality/causal.py:667: error: No overload variant of "int" matches argument type "object"  [call-overload]
+smartmuscle/emg_quality/causal.py:667: note: Possible overload variants:
+smartmuscle/emg_quality/causal.py:667: note:     def __new__(cls, str | Buffer | SupportsInt | SupportsIndex | SupportsTrunc = ..., /) -> int
+smartmuscle/emg_quality/causal.py:667: note:     def __new__(cls, str | bytes | bytearray, /, base: SupportsIndex) -> int
+smartmuscle/emg_quality/causal.py:680: error: Argument 1 to "float" has incompatible type "object"; expected "str | Buffer | SupportsFloat | SupportsIndex"  [arg-type]
+smartmuscle/emg_quality/causal.py:681: error: Argument 1 to "float" has incompatible type "object"; expected "str | Buffer | SupportsFloat | SupportsIndex"  [arg-type]
+smartmuscle/emg_quality/causal.py:686: error: No overload variant of "int" matches argument type "object"  [call-overload]
+smartmuscle/emg_quality/causal.py:686: note: Possible overload variants:
+smartmuscle/emg_quality/causal.py:686: note:     def __new__(cls, str | Buffer | SupportsInt | SupportsIndex | SupportsTrunc = ..., /) -> int
+smartmuscle/emg_quality/causal.py:686: note:     def __new__(cls, str | bytes | bytearray, /, base: SupportsIndex) -> int
+smartmuscle/emg_quality/causal.py:716: error: Argument 1 to "float" has incompatible type "object"; expected "str | Buffer | SupportsFloat | SupportsIndex"  [arg-type]
+smartmuscle/emg_quality/causal.py:740: error: No overload variant of "int" matches argument type "object"  [call-overload]
+smartmuscle/emg_quality/causal.py:740: note: Possible overload variants:
+smartmuscle/emg_quality/causal.py:740: note:     def __new__(cls, str | Buffer | SupportsInt | SupportsIndex | SupportsTrunc = ..., /) -> int
+smartmuscle/emg_quality/causal.py:740: note:     def __new__(cls, str | bytes | bytearray, /, base: SupportsIndex) -> int
+smartmuscle/emg_quality/causal.py:741: error: No overload variant of "int" matches argument type "object"  [call-overload]
+smartmuscle/emg_quality/causal.py:741: note: Possible overload variants:
+smartmuscle/emg_quality/causal.py:741: note:     def __new__(cls, str | Buffer | SupportsInt | SupportsIndex | SupportsTrunc = ..., /) -> int
+smartmuscle/emg_quality/causal.py:741: note:     def __new__(cls, str | bytes | bytearray, /, base: SupportsIndex) -> int
+smartmuscle/emg_quality/models.py:156: error: No overload variant of "int" matches argument type "object"  [call-overload]
+smartmuscle/emg_quality/models.py:156: note: Possible overload variants:
+smartmuscle/emg_quality/models.py:156: note:     def __new__(cls, str | Buffer | SupportsInt | SupportsIndex | SupportsTrunc = ..., /) -> int
+smartmuscle/emg_quality/models.py:156: note:     def __new__(cls, str | bytes | bytearray, /, base: SupportsIndex) -> int
+smartmuscle/emg_quality/models.py:157: error: No overload variant of "int" matches argument type "object"  [call-overload]
+smartmuscle/emg_quality/models.py:157: note: Possible overload variants:
+smartmuscle/emg_quality/models.py:157: note:     def __new__(cls, str | Buffer | SupportsInt | SupportsIndex | SupportsTrunc = ..., /) -> int
+smartmuscle/emg_quality/models.py:157: note:     def __new__(cls, str | bytes | bytearray, /, base: SupportsIndex) -> int
+smartmuscle/emg_quality/models.py:159: error: No overload variant of "int" matches argument type "object"  [call-overload]
+smartmuscle/emg_quality/models.py:159: note: Possible overload variants:
+smartmuscle/emg_quality/models.py:159: note:     def __new__(cls, str | Buffer | SupportsInt | SupportsIndex | SupportsTrunc = ..., /) -> int
+smartmuscle/emg_quality/models.py:159: note:     def __new__(cls, str | bytes | bytearray, /, base: SupportsIndex) -> int
+smartmuscle/emg_quality/models.py:218: error: Argument 1 to "float" has incompatible type "object"; expected "str | Buffer | SupportsFloat | SupportsIndex"  [arg-type]
+smartmuscle/emg_quality/models.py:219: error: No overload variant of "int" matches argument type "object"  [call-overload]
+smartmuscle/emg_quality/models.py:219: note: Possible overload variants:
+smartmuscle/emg_quality/models.py:219: note:     def __new__(cls, str | Buffer | SupportsInt | SupportsIndex | SupportsTrunc = ..., /) -> int
+smartmuscle/emg_quality/models.py:219: note:     def __new__(cls, str | bytes | bytearray, /, base: SupportsIndex) -> int
+smartmuscle/emg_quality/models.py:308: error: Skipping analyzing "sklearn.ensemble": module is installed, but missing library stubs or py.typed marker  [import-untyped]
+smartmuscle/emg_quality/models.py:308: note: See https://mypy.readthedocs.io/en/stable/running_mypy.html#missing-imports
+smartmuscle/emg_quality/models.py:311: error: No overload variant of "int" matches argument type "object"  [call-overload]
+smartmuscle/emg_quality/models.py:311: note: Possible overload variants:
+smartmuscle/emg_quality/models.py:311: note:     def __new__(cls, str | Buffer | SupportsInt | SupportsIndex | SupportsTrunc = ..., /) -> int
+smartmuscle/emg_quality/models.py:311: note:     def __new__(cls, str | bytes | bytearray, /, base: SupportsIndex) -> int
+smartmuscle/emg_quality/models.py:312: error: No overload variant of "int" matches argument type "object"  [call-overload]
+smartmuscle/emg_quality/models.py:312: note: Possible overload variants:
+smartmuscle/emg_quality/models.py:312: note:     def __new__(cls, str | Buffer | SupportsInt | SupportsIndex | SupportsTrunc = ..., /) -> int
+smartmuscle/emg_quality/models.py:312: note:     def __new__(cls, str | bytes | bytearray, /, base: SupportsIndex) -> int
+smartmuscle/emg_quality/models.py:314: error: No overload variant of "int" matches argument type "object"  [call-overload]
+smartmuscle/emg_quality/models.py:314: note: Possible overload variants:
+smartmuscle/emg_quality/models.py:314: note:     def __new__(cls, str | Buffer | SupportsInt | SupportsIndex | SupportsTrunc = ..., /) -> int
+smartmuscle/emg_quality/models.py:314: note:     def __new__(cls, str | bytes | bytearray, /, base: SupportsIndex) -> int
+smartmuscle/emg_quality/models.py:326: error: Argument 1 to "float" has incompatible type "object"; expected "str | Buffer | SupportsFloat | SupportsIndex"  [arg-type]
+smartmuscle/emg_quality/models.py:327: error: No overload variant of "int" matches argument type "object"  [call-overload]
+smartmuscle/emg_quality/models.py:327: note: Possible overload variants:
+smartmuscle/emg_quality/models.py:327: note:     def __new__(cls, str | Buffer | SupportsInt | SupportsIndex | SupportsTrunc = ..., /) -> int
+smartmuscle/emg_quality/models.py:327: note:     def __new__(cls, str | bytes | bytearray, /, base: SupportsIndex) -> int
+smartmuscle/emg_quality/models.py:353: error: Skipping analyzing "joblib": module is installed, but missing library stubs or py.typed marker  [import-untyped]
+smartmuscle/emg_quality/records.py:62: error: Item "StreamScreenResult" of "StreamScreenResult | RepAssessment" has no attribute "rep_id"  [union-attr]
+smartmuscle/emg_quality/records.py:63: error: Item "StreamScreenResult" of "StreamScreenResult | RepAssessment" has no attribute "rep_id"  [union-attr]
+smartmuscle/emg_quality/records.py:87: error: Item "RepAssessment" of "StreamScreenResult | RepAssessment" has no attribute "risk"  [union-attr]
+smartmuscle/emg_quality/records.py:88: error: Item "RepAssessment" of "StreamScreenResult | RepAssessment" has no attribute "risk"  [union-attr]
+smartmuscle/emg_quality/records.py:89: error: Item "StreamScreenResult" of "StreamScreenResult | RepAssessment" has no attribute "probability"  [union-attr]
+smartmuscle/emg_quality/records.py:90: error: Item "StreamScreenResult" of "StreamScreenResult | RepAssessment" has no attribute "probability"  [union-attr]
+smartmuscle/emg_quality/records.py:138: error: Item "RepAssessment" of "StreamScreenResult | RepAssessment" has no attribute "window"  [union-attr]
+smartmuscle/emg_quality/records.py:143: error: Item "RepAssessment" of "StreamScreenResult | RepAssessment" has no attribute "risk"  [union-attr]
+smartmuscle/emg_quality/records.py:144: error: Item "RepAssessment" of "StreamScreenResult | RepAssessment" has no attribute "risk"  [union-attr]
+Found 110 errors in 8 files (checked 9 source files)

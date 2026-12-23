@@ -1,0 +1,137 @@
+{
+  "a16_algorithm_version_current": "A16-B7FIX-R5",
+  "a16_algorithm_version_equal": false,
+  "a16_algorithm_version_expected": "A16-B6-R2",
+  "a16_config_sha256_current": "12821412e8601a95d99b6ba54be8ab0ed3ccd258bd30e664273c9f5bbf534d18",
+  "a16_config_sha256_equal": false,
+  "a16_config_sha256_expected": "a01aa629761d8fecb34d3b9541e4e1529cae78ed63954e91bb2686156c02773a",
+  "a16_config_version_current": "A16-CFG-B7FIX-R5",
+  "a16_config_version_equal": false,
+  "a16_config_version_expected": "A16-CFG-B6-R2",
+  "a16_current_thresholds": {
+    "compensation_arm_forward_deg": 25.0,
+    "compensation_trunk_lean_deg": 15.0,
+    "fast_lowering_ratio_max": 0.8,
+    "feedback_cooldown_min_rep_gap": 1,
+    "feedback_cooldown_ms": 8000.0,
+    "feedback_min_evidence_quality": 0.6
+  },
+  "a17_7c_config_sha256_current": "57f05cf353ab16ffcdaee4f445a1605751b5a572c4c85aaf1252d74f20abb7cc",
+  "a17_7c_config_sha256_equal": true,
+  "a17_7c_config_sha256_expected": "57f05cf353ab16ffcdaee4f445a1605751b5a572c4c85aaf1252d74f20abb7cc",
+  "a17_7c_thresholds_from_a16": {
+    "compensation_arm_forward_deg": 25.0,
+    "compensation_trunk_lean_deg": 15.0,
+    "fast_lowering_ratio_max": 0.8,
+    "feedback_cooldown_min_rep_gap": 1,
+    "feedback_cooldown_ms": 8000.0,
+    "feedback_min_evidence_quality": 0.6
+  },
+  "audit_current_matches_our_threshold_and_version_computation": true,
+  "batch": "batch7_13",
+  "checked_at": "2026-12-23T09:19:11+08:00",
+  "cwd": "/Users/huangleran/Desktop/lead_to_engineering/第一轮算法实现",
+  "differing_field_count": 3,
+  "differing_fields": [
+    {
+      "actual": "A16-B7FIX-R5",
+      "expected": "A16-B6-R2",
+      "field": "a16_algorithm_version"
+    },
+    {
+      "actual": "12821412e8601a95d99b6ba54be8ab0ed3ccd258bd30e664273c9f5bbf534d18",
+      "expected": "a01aa629761d8fecb34d3b9541e4e1529cae78ed63954e91bb2686156c02773a",
+      "field": "a16_config_sha256"
+    },
+    {
+      "actual": "A16-CFG-B7FIX-R5",
+      "expected": "A16-CFG-B6-R2",
+      "field": "a16_config_version"
+    }
+  ],
+  "first_difference": {
+    "actual": "A16-B7FIX-R5",
+    "expected": "A16-B6-R2",
+    "field": "a16_algorithm_version"
+  },
+  "mode_controller_check_count_current": 30,
+  "mode_controller_check_count_equal": true,
+  "mode_controller_check_count_expected": 30,
+  "parity_check_count_current": 23,
+  "parity_check_count_equal": true,
+  "parity_check_count_expected": 23,
+  "qualified_takeover_paths_current": [],
+  "qualified_takeover_paths_empty": true,
+  "qualified_takeover_paths_equal": true,
+  "qualified_takeover_paths_expected": [],
+  "role": "A16",
+  "schema_version": "a16.batch7_13.seven_c01_recheck.v1",
+  "source_hashes": {
+    "configs/A16/coaching.v1.json": "12821412e8601a95d99b6ba54be8ab0ed3ccd258bd30e664273c9f5bbf534d18",
+    "configs/A17/7c.config.json": "57f05cf353ab16ffcdaee4f445a1605751b5a572c4c85aaf1252d74f20abb7cc",
+    "reports/codex_review/batch7_13/audit.json": "d3f55f534d5d6b4995595b1a6dff46bbce45db701ba1dfdf03dc43c997e6b218",
+    "tests/fixtures/acceptance/batch7_7c/expected.v1.json": "8d83f094b936e8e2746e200698f1c7cfde1750ae0460497724c5f3cd010a8067"
+  },
+  "threshold_keys": [
+    "compensation_arm_forward_deg",
+    "compensation_trunk_lean_deg",
+    "fast_lowering_ratio_max",
+    "feedback_cooldown_min_rep_gap",
+    "feedback_cooldown_ms",
+    "feedback_min_evidence_quality"
+  ],
+  "threshold_rows": [
+    {
+      "a16_current": 25.0,
+      "a17_7c_config": 25.0,
+      "equal": true,
+      "expected": 25.0,
+      "key": "compensation_arm_forward_deg"
+    },
+    {
+      "a16_current": 15.0,
+      "a17_7c_config": 15.0,
+      "equal": true,
+      "expected": 15.0,
+      "key": "compensation_trunk_lean_deg"
+    },
+    {
+      "a16_current": 0.8,
+      "a17_7c_config": 0.8,
+      "equal": true,
+      "expected": 0.8,
+      "key": "fast_lowering_ratio_max"
+    },
+    {
+      "a16_current": 1,
+      "a17_7c_config": 1,
+      "equal": true,
+      "expected": 1,
+      "key": "feedback_cooldown_min_rep_gap"
+    },
+    {
+      "a16_current": 8000.0,
+      "a17_7c_config": 8000.0,
+      "equal": true,
+      "expected": 8000.0,
+      "key": "feedback_cooldown_ms"
+    },
+    {
+      "a16_current": 0.6,
+      "a17_7c_config": 0.6,
+      "equal": true,
+      "expected": 0.6,
+      "key": "feedback_min_evidence_quality"
+    }
+  ],
+  "thresholds_all_equal_expected_and_7c_config": true,
+  "thresholds_equal_a16": true,
+  "thresholds_expected": {
+    "compensation_arm_forward_deg": 25.0,
+    "compensation_trunk_lean_deg": 15.0,
+    "fast_lowering_ratio_max": 0.8,
+    "feedback_cooldown_min_rep_gap": 1,
+    "feedback_cooldown_ms": 8000.0,
+    "feedback_min_evidence_quality": 0.6
+  }
+}

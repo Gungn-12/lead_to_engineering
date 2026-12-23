@@ -1,0 +1,231 @@
+{
+ "A17-01": {
+  "id": "A17-01",
+  "title": "同一固定向量 Python↔JS 的 decode→特征→概率→类别→事件边界→修订→提示",
+  "owner": "A17",
+  "requirement": "A17-01：离散全等、浮点容差、首个分歧；A17 两轮返修后重新判",
+  "status": "blocked",
+  "subchecks": [
+   {
+    "name": "A17_01_round_and_round2_parities",
+    "status": "pass",
+    "expected": true,
+    "actual": true,
+    "tolerance": null,
+    "detail": "round2 + 7A/7B/7C parity: {\"7a_checks\": 86, \"7b_checks\": 29, \"7c_checks\": 23, \"round2_checks\": 33, \"all_subsets_no_first_divergence\": true, \"js_narrow_ports\": {\"has_RepetitionLedger\": true, \"has_turnCandidates\": true, \"has_resolvePhases\": true, \"has_getReference\": true, \"has_updateReference\": true, \"has_reviewResponse\": true}, \"a00_candidate_ready\": false, \"a00_dispatch_enabled\": false, \"comparison_mode\": \"contract-field projection; not a claim of full A09/A16 object equality\", \"full_chain_verified\": false, \"still_not_qualified\": [\"full single fixed-vector chain through A09->A11->A16 is not claimed\", \"no A18 independent re-acceptance\", \"no W wiring / original App unmodified\", \"no real video or end-to-end A13 JS\", \"production takeover disabled; qualifiedPaths=[]\"]}",
+    "first_deviation": null
+   },
+   {
+    "name": "A17_01_single_full_chain",
+    "status": "blocked",
+    "expected": true,
+    "actual": false,
+    "tolerance": null,
+    "detail": "narrow A09/A11/A16 ports exist but contract-cost projection and no single complete chain; A00 candidate ready=false",
+    "first_deviation": null
+   }
+  ],
+  "evidence": [
+   {
+    "path": "experiments/A17/round2/parity_round2_result.json",
+    "sha256": "6ffbbf18b405eecd26a8e4ab89feaa3fc33675d0364a7501f144b40b1b3923cf"
+   },
+   {
+    "path": "experiments/A18/batch7_retry1/node_exports_retry1.json",
+    "sha256": "2d7c83102c71b79f8e65bf9291feca96aef9daf2c0fd625bb583bd427c2cf22d"
+   },
+   {
+    "path": "experiments/A17/round2/final_verification_round2.json",
+    "sha256": "5561d445f84dfa1e5a6ec93fe76d62d26ee3ba8429a3177289e818645918410c"
+   },
+   {
+    "path": "experiments/A17/round2/round2_inputs.v1.json",
+    "sha256": "513e81a81b056c39a5ac5578b521a1344fc3deee8e2c148018d80a94d4b53749"
+   },
+   {
+    "path": "experiments/A00/batch7_retry1_prepare/candidate_assembly_diagnostics.json",
+    "sha256": "511f935f1a80093991378f3628328ab4b83373d9975f4af023a92f5b0818a678"
+   }
+  ],
+  "first_deviation": null,
+  "conditions": {
+   "round_subsets_pass": true,
+   "narrow_ports_present": true,
+   "single_full_chain": false
+  },
+  "actual": {
+   "7a_checks": 86,
+   "7b_checks": 29,
+   "7c_checks": 23,
+   "round2_checks": 33,
+   "all_subsets_no_first_divergence": true,
+   "js_narrow_ports": {
+    "has_RepetitionLedger": true,
+    "has_turnCandidates": true,
+    "has_resolvePhases": true,
+    "has_getReference": true,
+    "has_updateReference": true,
+    "has_reviewResponse": true
+   },
+   "a00_candidate_ready": false,
+   "a00_dispatch_enabled": false,
+   "comparison_mode": "contract-field projection; not a claim of full A09/A16 object equality",
+   "full_chain_verified": false,
+   "still_not_qualified": [
+    "full single fixed-vector chain through A09->A11->A16 is not claimed",
+    "no A18 independent re-acceptance",
+    "no W wiring / original App unmodified",
+    "no real video or end-to-end A13 JS",
+    "production takeover disabled; qualifiedPaths=[]"
+   ]
+  }
+ },
+ "A17-02": {
+  "id": "A17-02",
+  "title": "阈值等号/相邻浮点/平票/缺通道/错列序/截断；失败回退与无重复提示",
+  "owner": "A17",
+  "requirement": "A17-02：构造边界并验证拒绝、可回退与无重复提示（返修后）",
+  "status": "pass",
+  "subchecks": [
+   {
+    "name": "A17_02_conditions",
+    "status": "pass",
+    "expected": true,
+    "actual": {
+     "s1_fixed": true,
+     "s2_fixed": true,
+     "node82_pass": true,
+     "prompt_parity_23": true,
+     "rollback_probe_pass": true
+    },
+    "tolerance": null,
+    "detail": "S1/S2 current fixed; 7A thresholds/tie/reject via node82; 7C prompt parity/audio/testOnly rollback",
+    "first_deviation": null
+   }
+  ],
+  "evidence": [
+   {
+    "path": "experiments/A18/batch7_retry1/probes_retry1_current.json",
+    "sha256": "1c4adadffee780d4a64eb42205b0542552c3f1ee168274ae8d8f026f166bb3cb"
+   },
+   {
+    "path": "experiments/A17/round2/parity_round2_result.json",
+    "sha256": "6ffbbf18b405eecd26a8e4ab89feaa3fc33675d0364a7501f144b40b1b3923cf"
+   },
+   {
+    "path": "experiments/A17/repair1/after/final_verification_repair1.json",
+    "sha256": "48240f4ab3197384c59a1698aabcd61b70433ba201d12908d28b0671d1136031"
+   }
+  ],
+  "first_deviation": null,
+  "conditions": {
+   "s1_fixed": true,
+   "s2_fixed": true,
+   "node82_pass": true,
+   "prompt_parity_23": true,
+   "rollback_probe_pass": true
+  }
+ },
+ "A17-03": {
+  "id": "A17-03",
+  "title": "短于800ms/低于20°候选抵达新检测链；145°视觉候选；W 前后不变",
+  "owner": "A17",
+  "requirement": "A17-03：返修后第二轮的边界证据与整体范围分开判",
+  "status": "blocked",
+  "subchecks": [
+   {
+    "name": "A17_03_synthetic_boundary",
+    "status": "pass",
+    "expected": true,
+    "actual": true,
+    "tolerance": null,
+    "detail": "Python A13-B5-R1 synthetic helper candidates into JS A09; not JS A13/video/real. cases={\"short_400ms\": {\"reachable\": true, \"duration_ms\": 400, \"rom_deg\": 119.99999999999997, \"max_elbow_deg\": 165}, \"low_15deg\": {\"reachable\": true, \"duration_ms\": 1200, \"rom_deg\": 15, \"max_elbow_deg\": 165}, \"peak_130_not_145\": {\"reachable\": true, \"duration_ms\": 1200, \"rom_deg\": 70, \"max_elbow_deg\": 130}}",
+    "first_deviation": null
+   },
+   {
+    "name": "A17_03_full_chain_and_real",
+    "status": "blocked",
+    "expected": true,
+    "actual": false,
+    "tolerance": null,
+    "detail": "W only read-only and A00 candidate only; no complete/real chain",
+    "first_deviation": null
+   }
+  ],
+  "evidence": [
+   {
+    "path": "experiments/A17/round2/parity_round2_result.json",
+    "sha256": "6ffbbf18b405eecd26a8e4ab89feaa3fc33675d0364a7501f144b40b1b3923cf"
+   },
+   {
+    "path": "experiments/A17/round2/round2_inputs.v1.json",
+    "sha256": "513e81a81b056c39a5ac5578b521a1344fc3deee8e2c148018d80a94d4b53749"
+   },
+   {
+    "path": "experiments/A17/7a/source_audit_7a.json",
+    "sha256": "57c25bef3915c9165e9dc62bb1e95bbb158461d3c240720f8ef40992137538d0"
+   },
+   {
+    "path": "configs/A17/round2.config.json",
+    "sha256": "dd394bd801497d9431e7370d780e5745f0d6fdf92e805a910f4f5927d29c1765"
+   }
+  ],
+  "first_deviation": null,
+  "conditions": {
+   "synthetic_boundary_reachable": true,
+   "w_files_unchanged": true,
+   "full_chain": false,
+   "real_video": false
+  }
+ },
+ "A17-04": {
+  "id": "A17-04",
+  "title": "三轮 Node 版本命令输出；错配 MDF 拒；局部注入不启用完整接管",
+  "owner": "A17",
+  "requirement": "A17-04：7A/7B/7C + repair1/round2 后仍保留边界",
+  "status": "pass",
+  "subchecks": [
+   {
+    "name": "A17_04_conditions",
+    "status": "pass",
+    "expected": true,
+    "actual": {
+     "three_round_parity": true,
+     "node_82_pass": true,
+     "mode_30_pass": true,
+     "qualified_paths_empty": true,
+     "mdf_expect_reject_7a": true
+    },
+    "tolerance": null,
+    "detail": "7A/7B/7C parity + mode; wrong-mdf from 7A acceptance; qualified_paths=[]; testOnly harness only",
+    "first_deviation": null
+   }
+  ],
+  "evidence": [
+   {
+    "path": "experiments/A17/7a/node_parity_7a_result.json",
+    "sha256": "2116790ff40ad47f82c104e76a5d3519f21d2390821db3b49f45e08fbeebab6a"
+   },
+   {
+    "path": "experiments/A17/7b/parity_7b_result.json",
+    "sha256": "21bb7d304e8bdb94cb05bbe511957ee338947e0139a41eae7b253cbef0ce5a44"
+   },
+   {
+    "path": "experiments/A17/7c/parity_7c_result.json",
+    "sha256": "1475ae581e23811dc81ff9c537d903153efe0cd397156e883179e87540a47aa0"
+   },
+   {
+    "path": "experiments/A17/7c/mode_controller_7c_result.json",
+    "sha256": "77356b62c91beb7f9a22baaae24112eac9fd31b7e7c20ee6ad89118e6b07c742"
+   }
+  ],
+  "first_deviation": null,
+  "conditions": {
+   "three_round_parity": true,
+   "node_82_pass": true,
+   "mode_30_pass": true,
+   "qualified_paths_empty": true,
+   "mdf_expect_reject_7a": true
+  }
+ }
+}
