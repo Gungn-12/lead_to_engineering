@@ -1,0 +1,91 @@
+{
+  "batch": "batch7_16",
+  "blocked": [
+    "A09 and A15 did not deliver batch7_16 or file_manifest.sha256 within 20-minute wait after contract READY (checked every 20s, 60 polls; see wait_for_deliveries.json).",
+    "Final joint validation, test_after.*, verify15_after.*, joint_validation.json and deliveries.json intentionally absent; cannot claim manifests match or after green."
+  ],
+  "commands": [
+    {
+      "command": "/opt/anaconda3/bin/python3 -B reports/codex_review/batch7_14/pair.py",
+      "cwd": "E",
+      "exit": 0,
+      "name": "pair_before",
+      "stdout": "pair_before.json"
+    },
+    {
+      "command": "/opt/anaconda3/bin/python3 -B reports/codex_review/batch7_15/verify.py",
+      "cwd": "E",
+      "exit": 0,
+      "name": "verify15_before",
+      "stdout": "verify15_before.json"
+    },
+    {
+      "command": "python3 -B -m pytest tests/unit/A09 tests/unit/A15 -q --tb=short -p no:cacheprovider",
+      "cwd": "E",
+      "exit": 0,
+      "name": "targeted_before",
+      "stdout": "targeted_before.log"
+    },
+    {
+      "command": "python3 -B -m pytest tests/pipeline/test_pairing_order_16.py -q --tb=short -p no:cacheprovider",
+      "cwd": "E",
+      "exit": 1,
+      "name": "pytest_before",
+      "stdout": "pytest_before.log"
+    },
+    {
+      "command": "60 iterations x 20s check for A09/A15 batch7_16/file_manifest.sha256",
+      "cwd": "E",
+      "exit": 1,
+      "name": "wait_for_manifests",
+      "stdout": "wait_for_deliveries.json"
+    },
+    {
+      "command": "python3 -B -m pytest tests/pipeline/test_pairing_order_16.py -q --tb=short -p no:cacheprovider",
+      "cwd": "E",
+      "exit": 1,
+      "name": "pytest_blocked",
+      "stdout": "pytest_blocked.log"
+    }
+  ],
+  "evidence": [
+    "contract.md",
+    "README.md",
+    "before_summary.json",
+    "pair_before.json",
+    "pair_before.exit",
+    "verify15_before.json",
+    "verify15_before.exit",
+    "targeted_before.log",
+    "pytest_before.log",
+    "pytest_blocked.log",
+    "source_before.sha256",
+    "source_after_wait.sha256",
+    "wait_for_deliveries.json",
+    "run_joint_validation.py",
+    "rerun_joint_validation.sh",
+    "command_records.json"
+  ],
+  "failed": [
+    "No joint after-fix validation was possible: experiments/A09/batch7_16 and experiments/A15/batch7_16 did not appear. Current new A00 suite is red (19 failed) because A15 CoordinationSnapshot lacks snapshot_seq / pairing_order and A09 has no ordered-envelope gate yet; see pytest_blocked.log.",
+    "Not a claim of post-fix failure: this is dependency-blocked state. Pre-fix historical 8 full-suite failures were not re-run (no full suite allowed here)."
+  ],
+  "next_owner": {
+    "A00": "after both manifests match: run rerun_joint_validation.sh, then complete joint results/handoff/manifest",
+    "A09": "deliver experiments/A09/batch7_16 and its file_manifest.sha256 per contract",
+    "A15": "deliver experiments/A15/batch7_16 and its file_manifest.sha256 per contract"
+  },
+  "passed": [
+    "contract.md published with final standalone READY at 2026-12-23 16:28:56; field names, types, envelope, both entry semantics, reset and non-guarantees fixed and not revised.",
+    "Added A00 pipeline entry smartmuscle/pipeline/pairing_order_16.py and package exports; no A09/A15 implementation or production switch touched.",
+    "Added tests/pipeline/test_pairing_order_16.py (19 pytest items) and docs/integration/pairing_order_16.md.",
+    "Pre-fix evidence saved: pair_before exit0 showing 4 unseen watermark rows units 2->3; verify15_before 19/19 exit0 with watermark_observation_only showing same risk; targeted_before tests/unit/A09+A15 249 passed; source before == after wait."
+  ],
+  "role": "A00",
+  "schema_version": "a00.repair16.result_for_codex.v1",
+  "status": "blocked_waiting_a09_a15_batch7_16_deliveries_own_work_ready",
+  "uncovered": [
+    "Post-fix pair.py and verify15 after-runs; real joint A15->A00->A09 ordered validation; either other role manifest verification.",
+    "No full-suite pytest, D2, official A18, freeze, production takeover, A19, device or GAP-02 closure. All only synthetic in-memory."
+  ]
+}

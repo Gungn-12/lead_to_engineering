@@ -1,0 +1,126 @@
+[
+  {
+    "case": "full",
+    "api": "replan",
+    "source": 2,
+    "projected": 2,
+    "status": "submitted",
+    "reason": null,
+    "forwarded_sizes": [
+      2
+    ]
+  },
+  {
+    "case": "missing_block",
+    "api": "replan",
+    "source": 2,
+    "projected": 2,
+    "status": "blocked_precondition",
+    "reason": "pairing_order_missing",
+    "forwarded_sizes": []
+  },
+  {
+    "case": "wrong_seq",
+    "api": "replan",
+    "source": 2,
+    "projected": 2,
+    "status": "blocked_precondition",
+    "reason": "pairing_order_conflict",
+    "forwarded_sizes": []
+  },
+  {
+    "case": "lost_one",
+    "api": "replan",
+    "source": 2,
+    "projected": 1,
+    "status": "submitted",
+    "reason": null,
+    "forwarded_sizes": [
+      1
+    ]
+  },
+  {
+    "case": "lost_all",
+    "api": "replan",
+    "source": 2,
+    "projected": 0,
+    "status": "submitted",
+    "reason": null,
+    "forwarded_sizes": [
+      0
+    ]
+  },
+  {
+    "case": "bool_generation",
+    "api": "replan",
+    "source": 2,
+    "projected": 2,
+    "status": "submitted",
+    "reason": null,
+    "forwarded_sizes": [
+      2
+    ]
+  },
+  {
+    "case": "full",
+    "api": "replace",
+    "source": 2,
+    "projected": 2,
+    "status": "submitted",
+    "reason": null,
+    "forwarded_sizes": [
+      2
+    ]
+  },
+  {
+    "case": "missing_block",
+    "api": "replace",
+    "source": 2,
+    "projected": 2,
+    "status": "blocked_precondition",
+    "reason": "pairing_order_missing",
+    "forwarded_sizes": []
+  },
+  {
+    "case": "wrong_seq",
+    "api": "replace",
+    "source": 2,
+    "projected": 2,
+    "status": "blocked_precondition",
+    "reason": "pairing_order_conflict",
+    "forwarded_sizes": []
+  },
+  {
+    "case": "lost_one",
+    "api": "replace",
+    "source": 2,
+    "projected": 1,
+    "status": "submitted",
+    "reason": null,
+    "forwarded_sizes": [
+      1
+    ]
+  },
+  {
+    "case": "lost_all",
+    "api": "replace",
+    "source": 2,
+    "projected": 0,
+    "status": "submitted",
+    "reason": null,
+    "forwarded_sizes": [
+      0
+    ]
+  },
+  {
+    "case": "bool_generation",
+    "api": "replace",
+    "source": 2,
+    "projected": 2,
+    "status": "submitted",
+    "reason": null,
+    "forwarded_sizes": [
+      2
+    ]
+  }
+]
